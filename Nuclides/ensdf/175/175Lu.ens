@@ -1,446 +1,717 @@
-175LU    ADOPTED LEVELS, GAMMAS                                  93NDS    199311
-175LU  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU  Q -686.3    297667.2  235508.9  141621.1  18    1985WA02                 
-175LU CQ           Q-=-611 8 from K-electron capture probabilities.             
-175LU2CQ See 1985Wa02 for discussion.                                           
-175LU CL E$From 176YB(P,2NG), unless otherwise specified.                       
-175LU CL J$In addition to specific arguments given with individual levels,      
-175LU2CL JPI assignments are based on rotational structure, G-ray decay         
+175LU    ADOPTED LEVELS, GAMMAS                                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU  Q -686.8    197666.7  105510.1  131620.0  16    2003Au03                 
+175LU CG E               From 176YB(P,2NG), except as noted.                    
+175LU CG RI(E)           From 176YB(P,2NG).                                     
+175LU CG E(A)$From 175LU(N,N'G).                                                
+175LU CG E(B),RI(B)$From 175LU(N,N'G).                                          
+175LU CG RI(T)           From 175LU(N,N'G).                                     
+175LU CG E(X),RI(C),M(U)$From 175YB B- decay.                                   
+175LU CG MR              From 175YB B- decay, except as noted.                  
+175LU CG E(Y),RI(D),MR(F),M(V)$From 175HF EC decay.                             
+175LU CG E(Z)            From COULOMB excitation.                               
+175LU CG E(L),RI(L)$From 175LU(G,G')                                            
+175LU CG E(M)            From 175LU(G,G')                                       
+175LU CG E(N)            From 175LU(238U,238U'G)                                
+175LU CG RI,M            From Coulomb excitation, except as noted.              
+175LU CG MR(G)           From Coulomb excitation.                               
+175LU CL E$Deduced by evaluator from a least-squares fit to adopted G-ray       
+175LU2CL energies, except as noted.                                             
+175LU CL E(P)$From 174YB(A,T)175LU.                                             
+175LU CL E(R)$From 176LU(D,T)175LU. For tentative spin assignments              
+175LU2CL see 176LU(D,T)175LU.                                                   
+175LU CL J$Assignments are based on rotational structure, G-ray decay           
 175LU3CL patterns and systematics of level energies in other ODD-A LU           
 175LU4CL isotopes.                                                              
-175LU CL BAND(A)$7/2(404)                                                       
-175LU CL BAND(B)$5/2(402)                                                       
-175LU CL BAND(C)$1/2(541)                                                       
-175LU CL BAND(D)$9/2(514)                                                       
-175LU CL BAND(E)$1/2(411)                                                       
-175LU CL BAND(F)$3/2(532)?                                                      
-175LU CL BAND(G)$3/2(411)?                                                      
-175LU CL BAND(H)$1/2(530)?                                                      
-175LU CL E(P)      From 174YB(A,T)175LU. DE AP 2 KEV.                           
-175LU CL E(Q)      From 174YB(3HE,D)175LU. DE AP 2 KEV.                         
-175LU CL E(R)      From 176LU(D,T)175LU. For tentative spin assignments         
-175LU2CL see 176LU(D,T)175LU.                                                   
-175LU CL T(S)      From weighted average of DOPPLER shift attenuation and       
-175LU2CL recoil distance measurements in COULOMB excitation (1981Sk01).         
-175LU CG E$From 176YB(P,2NG), unless otherwise specified.                       
-175LU CG RI$From a statistical analysis of RI from 175YB B- decay, 175HF EC     
-175LU2CG decay, 176YB(P,2NG) and COULOMB excitation.                            
-175LU CG M(U)      From 175YB B- decay.                                         
-175LU CG M(V)      From 175HF EC decay.                                         
-175LU CG M(W)      From COULOMB excitation.                                     
-175LU CL E(X)      From 175YB B- decay.                                         
-175LU CG E(X)      From 175YB B- decay.                                         
-175LU CL E(Y)      From 175HF EC decay.                                         
-175LU CG E(Y)      From 175HF EC decay.                                         
-175LU CL E(Z)      From COULOMB excitation.                                     
-175LU CG E(Z)      From COULOMB excitation.                                     
+175LU CL BAND(A)$7/2(404) band                                                  
+175LU CL BAND(B)$5/2(402) band                                                  
+175LU CL BAND(C)$1/2(541) band                                                  
+175LU CL BAND(D)$9/2(514) band                                                  
+175LU CL BAND(E)$1/2(411) band                                                  
+175LU CL BAND(F)$3/2(532)? band                                                 
+175LU CL BAND(G)$3/2(411)? band                                                 
+175LU CL BAND(H)$1/2(530)? band                                                 
+175LU CL BAND(J)$7/2(523) band                                                  
+175LU CL BAND(N)$K=19/2                                                         
+175LU2CL : Probable configuration=(|p7/2[404])+(|n7/2[514])+(|n5/2[512]).       
+175LU CL BAND(I)$^0{+-}~#7/2[404] Vibrational band                              
 175LU  XA175YB B- DECAY                                                         
 175LU  XB175HF EC DECAY                                                         
 175LU  XCCOULOMB EXCITATION                                                     
-175LU  XD174YB(P,2NG)                                                           
+175LU  XD176YB(P,2NG)                                                           
 175LU  XE174YB(3HE,D)                                                           
 175LU  XF174YB(A,T)                                                             
 175LU  XG176LU(D,T)                                                             
 175LU  XH175LU(G,G')                                                            
+175LU  XI175LU(238U,238U'G)                                                     
+175LU  XJ175LU(N,N'G)                                                           
+175LU PN                                                                     6  
 175LU  L        0.0  7/2+              STABLE                               A   
-175LUX L XREF=ABCDEFGH                                                          
+175LUX L XREF=+$                                                                
 175LU CL J$optical spectroscopy (1969Fu11). L=4 in (A,T) and (3HE,D).           
 175LU CL T$partial T(A) GT 10E+17 Y (1954Po27).                                 
 175LU3 L MOMM1=+2.2327 11                                                       
 175LU CL MOMM1     Nuclear magnetic resonance optical pumping (1989Ra17)        
 175LU4 L MOME2=+3.49 2                                                          
 175LU CL MOME2     Muonic x rays (1989Ra17).                                    
-175LU  L    113.804 49/2+              99 PS     3                          A   
-175LU2 L FLAG=X                                                                 
-175LUX L XREF=ABCDFG                                                            
-175LU CL J$113G M1+E2 to 7/2+. L=4 in (A,T).                                    
-175LU CL T$weighted average of 101 PS 7 (1960Bl10), 99 PS 9 (1965Ro17), 106 PS  
-175LU2CL 11 (1965Ay04) from 175YB B- decay; 90 PS 10 (1963Li05) from 175HF EC   
-175LU3CL decay; and 95 PS 6 (1971Da17), 110 PS 10 (1962Be46) from COULOMB       
-175LUxCL excitation.                                                            
-175LU CL T$78 PS 10, from BE2=2.28 4 in COULOMB excitation.                     
+175LU  L 113.806    49/2+              90 PS     4                          A   
+175LUX L XREF=ABCDFGHIJ                                                         
+175LU CL J$113G M1+E2 to 7/2+. L=4 in (A,T); GS band member.                    
+175LU CL T$Using the Limitation of Relative Statistical Weight Method(LWM) of   
+175LU2CL 101 PS 7 (1960Bl10), 99 PS 9 (1965Ro17),                               
+175LU3CL 106 PS 11 (1965Ay04) from 175YB B- decay; 90 PS 10 (1963Li05) from     
+175LU4CL 175HF EC decay; 95 PS 6 (1971Da17) from COULOMB excitation; 110 PS 10  
+175LU5CL (1962Be46) by center-of-gravity method; and 82 PS 3 from BE2=2.28 4    
+175LU6CL in COULOMB excitation. Weighted average of these data is               
+175LU7CL 89.6 PS 22(internal) 4(external).                                      
 175LU3 L MOMM1=+2.01 15                                                         
 175LU CL MOMM1     IMPAC (1989Ra17).                                            
 175LU  G    113.805 4   100    M1+E2     +0.464   5       2.51                  
 175LU3 G FLAG=UX                                                                
 175LUB G BM1W=0.0354 14$BE2W=260 11                                             
-175LU  L    251.463 611/2+             32.1 PS   21                         A   
-175LU2 L FLAG=X                                                                 
-175LUX L XREF=ACDG                                                              
-175LU CL J$137G M1+E2 to 9/2+.                                                  
-175LU CL T$from BE2=0.586 14 in COULOMB excitation and adopted branching        
-175LU2CL of 251G.                                                               
+175LU  L 251.465    711/2+             32.4 PS   16                         A   
+175LUX L XREF=ACDGIJ                                                            
+175LU CL J$Intraband 137G M1+E2 to 9/2+. E2 251G to 7/2+ G.S.                   
+175LU CL T$from weighted average of 29.1 PS 14 (from RDM) (1981Sk01) and        
+175LU2CL 32.5 PS 10 in COULOMB excitation.                                      
 175LU3 L MOMM1=+2.6 10                                                          
-175LU CL MOMM1     IMPAC (1989Ra17). Value recalculated by evaluators using     
-175LU2CL adopted T.                                                             
+175LU CL MOMM1     IMPAC (1989Ra17).                                            
 175LU  G    137.658 6   100.0 7M1+E2     +0.480  17       1.42                  
 175LU3 G FLAG=UX                                                                
 175LUB G BM1W=0.063 3$BE2W=339 25                                               
 175LU  G    251.47417    77.1 7E2                        0.133                  
 175LU3 G FLAG=UX                                                                
 175LUB G BE2W=68.7 24                                                           
-175LU  L     343.41 85/2+              0.281 NS  10                         B   
-175LU2 L FLAG=Y                                                                 
-175LUX L XREF=BDEFH                                                             
-175LU CL J$343G M1+E2 to 7/2+.                                                  
-175LU CL T$from 1991De24 in 175HF EC decay.                                     
-175LU  G      229.6 6  0.813 20E2                        0.178                  
+175LU  L 343.38     85/2+              0.281 NS  10                         B   
+175LUX L XREF=BDE(*347)F(*347)HJ                                                
+175LU CL J$343G M1+E2 to 7/2+. E2 229.6G to 9/2+. From Alaga rules in           
+175LU2CL 175LU(G,G').                                                           
+175LU CL T$from 1991De24 in 175HF EC decay. Other value: 0.26 NS 2 (1969Ho18).  
+175LU  G      229.6 6  0.813 20E2                        0.178              D   
 175LU3 G FLAG=VY                                                                
 175LUB G BE2W=0.39  8                                                           
-175LU  G     343.40 8    100   M1+E2     -0.27   2       0.118                  
-175LU3 G FLAG=VY                                                                
+175LU  G     343.40 8    100   M1+E2     -0.27   2       0.118              D   
+175LU3 G FLAG=VYF                                                               
 175LUB G BM1W=0.0017 5$BE2W=0.45 16                                             
-175LU  L      353.3 25/2-              1.49 US   7                          C   
-175LU2 L FLAG=Y                                                                 
-175LUX L XREF=BDEF                                                              
-175LU CL J$353G E1 to GS                                                        
+175LU  L 353.48    135/2-              1.49 US   7                          C   
+175LUX L XREF=BDE(*347)F(*347)J                                                 
+175LU CL J$By analogy to the 173YB isomer, which also supported by the large    
+175LU2CL partial cross section observed in 176YB(P,2N) reaction (1965Bj01).     
+175LU3CL 343G M1+E2 to 7/2+.                                                    
 175LU CL T$from 175HF EC decay (1969Jo16). Other: 1.3 US 1 (1965Bj01).          
 175LU  G      353.3 2   100    E1                       0.0140                  
 175LU3 G FLAG=VY                                                                
 175LUB G BE1W=3.24E-9 16                                                        
-175LU  L     370.8913(1/2-)                                                 C   
-175LUX L XREF=BDEF                                                              
-175LU  L    396.327 79/2-              3.28 NS   6                          D   
-175LU2 L FLAG=X                                                                 
-175LUX L XREF=AD                                                                
-175LU CL J$396G E1+M2 to 7/2+, 145G E1(+M2) to 11/2+.                           
+175LU  L 370.79    15(1/2-)                                                 C   
+175LUX L XREF=BDE(*347)F(*347)J                                                 
+175LU  G 17                                                                 A  ?
+175LU  L 396.328    79/2-              3.28 NS   6                          D   
+175LUX L XREF=ADJ                                                               
+175LU CL J$396G E1 M2 to 7/2+, 145G E1(+M2) to 11/2+.                           
 175LU CL T$weighted average of 3.25 NS 10 (1962Be46), 3.29 NS 16 (1965Ay01) and 
 175LU2CL 3.31 NS 10 (1966Mc08), from 175YB B- decay.                            
-175LU  G    144.863 5   5.15 17E1(+M2)   -0.014  23     0.134 10                
+175LU  G    144.863 5   5.11 5 E1(+M2)   -0.014  23     0.134 10            C   
 175LU3 G FLAG=UX                                                                
 175LUB G BE1W=7.0E-7 3                                                          
-175LU  G    282.52214    47.0 7E1(+M2)   0.06    6      0.0271                  
+175LU  G    282.52214    46.6 3E1(+M2)   0.06    6      0.0271              C   
 175LU3 G FLAG=UX                                                                
 175LUB G BE1W=8.62E-7 24                                                        
-175LU  G    396.32920  100.0 15E1+M2     +0.105  8      0.047                   
+175LU  G    396.32920  100.0 15E1+M2     +0.105  8      0.047               C   
 175LU3 G FLAG=UX                                                                
 175LUB G BE1W=6.59E-7 18$BM2W=0.21 4                                            
-175LU  L     412.491013/2+             12.7 PS   4                          A   
-175LUX L XREF=CDG                                                               
-175LU2 L FLAG=SZ                                                                
-175LU CL J$161G M1+E2 to 11/2+.                                                 
+175LU  L 412.39     713/2+             12.7 PS   4                          A   
+175LUX L XREF=CDGI                                                              
+175LU CL J$161G M1+E2 to 11/2+. 298.7G E2 to 9/2+ 113.8 level; GS band member.  
 175LU  G      160.9 1    50.8 5M1+E2     0.42    2      0.917                   
-175LU3 G FLAG=WZ                                                                
+175LU3 G FLAG=ZG                                                                
 175LUB G BM1W=0.088 4$BE2W=264 24                                               
 175LU  G      298.7 1   100.0 9E2                      0.0783                   
-175LU3 G FLAG=WZ                                                                
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=157 6                                                             
-175LU  L     415.0815(9/2)-                                                 C   
-175LUX L XREF=DEF                                                               
-175LU CL J$L=5 in (A,T) and (3HE,D).                                            
-175LU  L      432.8 17/2+              0.1 NS    LT                         B   
-175LU2 L FLAG=Y                                                                 
-175LUX L XREF=BD                                                                
+175LU  L 414.98    18(9/2)-                                                 C   
+175LUX L XREF=DEF(418)J                                                         
+175LU CL J$L=5 in (A,T) and (3HE,D). Member of the 1/2[541] band.               
+175LU  G 62                                                                 A   
+175LU  L 432.74     87/2+              0.1 NS    LT                         B   
+175LUX L XREF=BDJ                                                               
 175LU CL J$319G M1+E2 to 9/2+, 89G M1+E2 to 5/2+.                               
 175LU CL T$from 175HF EC decay (1969Ho18).                                      
-175LU  G      89.36 1   100.0 7M1+E2     +0.12   1       5.22                   
+175LU  G      89.36 1   100   8M1+E2     +0.12   1       5.22               D   
+175LU3 G FLAG=VYF                                                               
+175LU  G      318.9 6    7.0 17M1+E2     +0.146  12      0.147              D   
+175LU3 G FLAG=VYF                                                               
+175LU  G      433.0 5   59.8 10M1                      0.0664               D   
 175LU3 G FLAG=VY                                                                
-175LU  G      318.9 6      7 17M1+E2     +0.146  12      0.147                  
-175LU3 G FLAG=VY                                                                
-175LU  G      433.0 5   59.1 10M1                      0.0664                   
-175LU3 G FLAG=VY                                                                
-175LU  L     514.76113/2-                                                   C   
-175LUX L XREF=BDEF                                                              
-175LU CL J$161G M1 to 5/2-.                                                     
-175LU  G     143.8910      17 3                                                 
-175LU  G     161.2010    100   M1                       0.970                   
+175LU  L 514.66    14(3/2-)                                                 C   
+175LUX L XREF=BDE(*518)F(*529)J                                                 
+175LU CL J$161G M1 to 5/2-. Rotational parameters A=7.35 and B=8.4 of the       
+175LU2CL 1/2[541] band (1974Fo01).                                              
+175LU  G     143.8910 35     6                                                  
+175LU CG RI        From 175LU(N,N'G).                                           
+175LU  G     161.2010 100      M1                       0.970                   
 175LU3 G FLAG=V$                                                                
-175LU  L     529.2214(11/2-)                                                D   
-175LUX L XREF=DEF                                                               
+175LU CG RI        From 175LU(N,N'G).                                           
+175LU  L 529.25    10(11/2-)                                                D   
+175LUX L XREF=DE(*518)FJ                                                        
 175LU  G     132.9210   100                                                     
 175LU  L      546.4 3(9/2+)                                                 B   
-175LUX L XREF=D                                                                 
+175LUX L XREF=DJ                                                                
 175LU  G      113.6 4                                                           
 175LU  G      203.0 4                                                           
-175LU  L      562.4 4(13/2-)                                                C   
-175LUX L XREF=D                                                                 
+175LU  L 562.3      4(13/2-)                                                C   
+175LUX L XREF=DJ                                                                
+175LU CL J$147.4G E2 by comparison with the neighboring Lu isotope (1974Fo01).  
 175LU  G      147.4 4   100                                                     
-175LU  L     595.421115/2+             7.65 PS   13                         A   
-175LUX L XREF=CDG                                                               
-175LU2 L FLAG=SZ                                                                
-175LU CL J$183G M1+E2 to 13/2+.                                                 
-175LU  G      183.6 1    37.4 6M1+E2     0.40    4      0.640                   
-175LU3 G FLAG=WZ                                                                
+175LU  L 595.25     815/2+             7.65 PS   13                         A   
+175LUX L XREF=CDGI                                                              
+175LU CL J$183G M1+E2 to 13/2+. 343.7G E2 to 11/2+.                             
+175LU  G      182.9 1    37.4 6M1+E2     0.40    4      0.640                   
+175LU3 G FLAG=ZG                                                                
 175LUB G BM1W=0.091 4$BE2W=190 40                                               
-175LU  G      343.8 1  100.0 10E2                      0.0517                   
-175LU3 G FLAG=WZ                                                                
+175LU  G      343.7 1  100.0 10E2                      0.0517                   
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=159 4                                                             
-175LU  L     626.6313(1/2+)            10.6 NS   5                          E   
-175LUX L XREF=D(*)E(*)F(*)                                                      
-175LU CL T$weighted average of 10 NS 1 (1974Wi06) and 10.7 NS 5 (1974Fo01), from
+175LU  L 626.53    15(1/2+)            10.6 NS   5                          E   
+175LUX L XREF=DJ                                                                
+175LU CL J$1/2[411] bandhead. 1/2[411] band rotational parameters A=13.67 and   
+175LU2CL B=-10.4 (1974Fo01).                                                    
+175LU CL T$weighted average of 10 NS 1 (1974Wi06) and 10.7 NS 5 (1974Fo01) in   
 175LU2CL 174YB(P,2NG).                                                          
-175LU  G      111.9 4   10.7 25                                                 
-175LU  G     255.7210    100                                                    
-175LU  L     632.8410(3/2+)                                                 E   
-175LUX L XREF=D(*)E(*)F(*)                                                      
-175LU  G      261.9 4      15 3                                                 
-175LU  G     279.2510      33 7                                                 
+175LU  G      111.9 4   10.7                                                E   
+175LU  G     255.7210    100                                                E   
+175LU  L 632.76    11(3/2+)                                                 E   
+175LUX L XREF=DE(634)F(635)J                                                    
+175LU  G      261.9 4    23  3                                                  
+175LU CG RI        From (N,N'G). 15 in (P,2NG).                                 
+175LU  G     279.2510    38  4                                                  
+175LU CG RI        From (N,N'G). 33 in (P,2NG).                                 
 175LU  G     289.4310    100                                                    
-175LU  L     672.9412(7/2-)                                                 C   
-175LUX L XREF=D(*)E(*)F(*)                                                      
+175LU CG RI        From (N,N'G).                                                
+175LU  L 672.83    15(7/2-)                                                 C   
+175LUX L XREF=DE(*674)F(*679)J                                                  
 175LU  G     158.2310                                                           
-175LU  G     257.8610    100                                                    
+175LU  G     257.8610     94 11                                                 
+175LU CG RI        From (N,N'G).                                                
 175LU  G     319.2910    100                                                    
+175LU CG RI        From (N,N'G).                                                
 175LU  L      684.3 3(11/2+)                                                B   
-175LUX L XREF=D(*)E(*)F(*)                                                      
+175LUX L XREF=DE(*674)F(*679)J                                                  
 175LU  G      137.9 4                                                           
 175LU  G      251.5 4                                                           
-175LU  L     685.2817(13/2-)                                                D   
-175LUX L XREF=D(*)E(*)F(*)                                                      
-175LU  G     156.0710   100                                                     
-175LU  L     757.4412(5/2+)                                                 E   
-175LUX L XREF=DEF                                                               
+175LU  L 685.32    14(13/2-)                                                D   
+175LUX L XREF=DE(*674)F(*679)J                                                  
+175LU  G     156.0710    100                                                    
+175LU  G     289.1       15  2                                              B   
+175LU  L 757.35    13(5/2+)                                                 E   
+175LUX L XREF=DE(762)F(761)J                                                    
 175LU  G     124.5710    100                                                    
-175LU  G     130.8010      27 5                                                 
-175LU  L     773.5412(7/2+)                                                 E   
-175LUX L XREF=D                                                                 
+175LU  G     130.8010     15 3                                                  
+175LU CG RI        From (N,N'G). 27 in (P,2NG).                                 
+175LU  G     413.7       13  2                                              B   
+175LU  L 773.44    14(7/2+)                                                 E   
+175LUX L XREF=DJ                                                                
 175LU  G     140.7310    100                                                    
-175LU  G      419.9 4                                                           
-175LU  L      798.011(17/2-)                                                C   
-175LUX L XREF=D                                                                 
+175LU  G 226.4         19    3                                              B   
+175LU  G 340.4         46    6                                              B   
+175LU  G      419.9 4  28    4                                                  
+175LU CG RI        From (N,N'G).                                                
+175LU  L 798.1      9(17/2-)                                                C   
+175LUX L XREF=DJ                                                                
+175LU CL J$Intraband 235.6G E2 by comparison with the neighboring Lu isotopes   
+175LU2CL (1974Fo01).                                                            
 175LU  G      235.6     100                                                     
-175LU  L     800.091117/2+             4.05 PS   14                         A   
-175LUX L XREF=CDG                                                               
-175LU2 L FLAG=SZ                                                                
-175LU CL J$205G M1+E2 to 15/2+.                                                 
-175LU  G      204.7 1    23.6 7M1+E2     0.39    4      0.467                   
-175LU3 G FLAG=WZ                                                                
+175LU  L 799.95     917/2+             4.05 PS   14                         A   
+175LUX L XREF=CDG(804)I                                                         
+175LU CL J$Intraband 205G M1+E2 to 15/2+; E2 387.6G to 13/2+ at 412.5 keV level.
+175LU  G      204.7 1    23.5 7M1+E2     0.39    4      0.467                   
+175LU CG RI$In 176YB(P,2NG) 61.                                                 
+175LU3 G FLAG=ZG                                                                
 175LUB G BM1W=0.094 6$BE2W=150 30                                               
 175LU  G      387.6 1  100.0 13E2                       0.0368                  
-175LU3 G FLAG=WZ                                                                
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=199 8                                                             
-175LU  L      863.3 6(15/2-)                                                D   
-175LUX L XREF=D                                                                 
-175LU  G      178.5      100                                                    
-175LU  G      333.3                                                             
+175LU  L 845.1      7(13/2+)                                                B   
+175LUX L XREF=J                                                                 
+175LU  G 160.9                                                              A   
+175LU  G 298.5                                                              A   
+175LU  L 863.7      7(15/2-)                                                D   
+175LUX L XREF=DJ                                                                
+175LU  G      178.8      100                                                B   
+175LUF G FL=685.32                                                              
+175LU  G      334.8      33                                                 B   
 175LU  L        866AP                                                           
 175LUX L XREF=F                                                                 
-175LU2 L FLAG=P$                                                                
-175LU  L      886.4 3(11/2-)                                                C   
-175LUX L XREF=DE(881)F(891)                                                     
-175LU  G      213.2        19 4                                                 
-175LU  G      324.0 4     85 15                                                 
-175LU  G      471.3 4    100                                                    
+175LU  L 886.3      4(11/2-)                                                C   
+175LUX L XREF=DE(881)F(891)J                                                    
+175LU  G      213.2       17 3                                              E   
+175LU  G      324.0 4     92 12                                             E   
+175LU  G      471.3 4    100                                                E   
 175LU  L        960AP                                                           
 175LUX L XREF=E                                                                 
-175LU2 L FLAG=Q$                                                                
-175LU  L     990.2513(9/2+)                                                 E   
-175LUX L XREF=D                                                                 
+175LU  L 990.15    15(9/2+)                                                 E   
+175LUX L XREF=DJ                                                                
 175LU  G     216.7410    100                                                    
-175LU  G     232.7810     50                                                    
-175LU  L      999.0 3(3/2-)                                                 F   
+175LU CG RI        From (N,N'G).                                                
+175LU  G     232.7810     70 9                                                  
+175LU CG RI        From (N,N'G). 50 in (P,2NG).                                 
+175LU  L 998.9      4(3/2-)                                                 F   
 175LUX L XREF=DE                                                                
-175LU CL J$L=(1) in (3HE,D).                                                    
+175LU CL J$L=(1) in (3HE,D). 3/2[532] bandhead from the Nilson model            
+175LU2CL predictions (1971On02).                                                
 175LU  G      484.2 4                                                           
 175LU  G      628.1 4                                                           
-175LU  L    1019.6916(11/2+)                                                E   
-175LUX L XREF=D                                                                 
+175LU  L 1005.2    10(7/2-)                                                 J   
+175LUX L XREF=J                                                                 
+175LU CL J$From a good rotational model fit for an I(I+1) sequence with K=7/2,  
+175LU2CL assuming the established levels at 9/2- to 13/2- from a rotational     
+175LU3CL band and the 1005.2 keV level as a bandhead in 175LU(N,N'G).           
+175LU  G 608.9                                                              A   
+175LU  G 1005.3                                                             A  ?
+175LU  L 1019.59   17(11/2+)                                                E   
+175LUX L XREF=DJ                                                                
 175LU  G     246.1510   100                                                     
-175LU  L    1024.551319/2+             2.25 PS   17                         A   
-175LUX L XREF=CD                                                                
-175LU2 L FLAG=SZ                                                                
-175LU CL J$224G M1+E2 to 17/2+.                                                 
-175LU  G      224.5 1      21 3(M1+E2)                   0.29 10                
-175LU3 G FLAG=WZ                                                                
-175LU  G      429.1 1  100.0   E2                       0.0278                  
-175LU3 G FLAG=WZ                                                                
+175LU  L 1024.39   1019/2+             2.25 PS   17                         A   
+175LUX L XREF=CDI                                                               
+175LU CL J$Intraband 224G M1+E2 to 17/2+; 429.1G E2 to 15/2+ at 595.4 keV level.
+175LU  G      224.5 1      17 1(M1+E2)                   0.29 10                
+175LU3 G FLAG=Z                                                                 
+175LU CG RI$54 in 176YB(P,2NG).                                                 
+175LU  G      429.1 1  100.0 21E2                       0.0278                  
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=229 20                                                            
-175LU  L     1063.4 3(5/2)-                                                 F   
-175LUX L XREF=DEF                                                               
-175LU CL J$L=3 in (A,T) and (3HE,D).                                            
+175LU  L 1028.2     915/2+                                                  B   
+175LUX L XREF=J                                                                 
+175LU  G 183.1                                                              A   
+175LU  G 343.9                                                              A   
+175LUF G FL=684.3                                                               
+175LU  L 1063.3     3(5/2)-                                                 F   
+175LUX L XREF=DE(1066)F(1068)J                                                  
+175LU CL J$L=3 in (A,T) and (3HE,D). 3/2[532] band member.                      
 175LU  G      548.6 4                                                           
 175LU  G      709.8 4                                                           
-175LU  L     1063.4 3(17/2-)                                                D   
+175LU  L 1064.2     8(17/2-)                                                D   
 175LUX L XREF=D                                                                 
-175LU  G      200.8 7    100                                                    
-175LU  G      378.8 7                                                           
-175LUF G FL=685.28                                                              
-175LU  L     1150.8 3(3/2+)                                                 G   
-175LUX L XREF=D                                                                 
-175LU  G      518.1 4                                                           
-175LU  G      524.0 4                                                           
-175LU  L     1167.115(15/2-)                                                C   
-175LUX L XREF=D                                                                 
+175LU  G      200.4      100                                                B   
+175LU  G      379.1      41  6                                              B   
+175LUF G FL=685.32                                                              
+175LU  L 1112.2     7(19/2-)                                                J   
+175LUX L XREF=J                                                                 
+175LU  G 582.8        100                                                   B   
+175LU  G 716.1         27    5                                              B   
+175LU  L 1121.8    13(21/2-)                                                C   
+175LUX L XREF=DJ                                                                
+175LU CL J$Intraband 323.7G E2 in comparison with the neighboring Lu isotopes   
+175LU2CL (1974Fo01).                                                            
+175LU  G      323.7  100                                                     C  
+175LUF G FL=798.1                                                               
+175LU  L 1150.7     3(3/2+)                                                 G   
+175LUX L XREF=DJ                                                                
+175LU  G      518.1 4 100                                                       
+175LU CG RI        From (N,N'G).                                                
+175LU  G      524.0 4 93     14                                                 
+175LU CG RI        From (N,N'G).                                                
+175LU  L 1167.3     8(15/2-)                                                C   
+175LUX L XREF=DJ                                                                
+175LU  G   281.3                                                            A   
 175LU  G      369.1     100                                                     
-175LU  L     1167.115(7/2)-                                                 F   
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=3 in (A,T) and (3HE,D)                                             
-175LU  L     1219.1 3(5/2+)                                                 G   
-175LUX L XREF=DE(1223)F(1222)                                                   
-175LU  G      461.6 4                                                           
-175LU  G      586.4 4                                                           
-175LU  L    1268.811421/2+             1.52 PS   12                         A   
+175LU  G   604.8                                                            A   
+175LU  L     1180  2 (7/2)-                                                 F   
+175LUX L XREF=E(1168)F                                                          
+175LU CL J$L=3 in (A,T) and (3HE,D). Member of the 3/2[532] band.               
+175LU  L 1219.0     3(5/2+)                                                 G   
+175LUX L XREF=DE(1223)F(1222)J                                                  
+175LU  G      461.6 4  87    13                                                 
+175LU CG RI        From (N,N'G).                                                
+175LU  G      586.4 4  100                                                      
+175LU CG RI        From (N,N'G).                                                
+175LU  L 1233.2      (17/2+)                                                B  ?
+175LUX L XREF=J                                                                 
+175LU  G 204.9                                                              A  ?
+175LU  G 388.0                                                              A  ?
+175LU  L 1242.2     8(11/2-)                                                J   
+175LUX L XREF=J                                                                 
+175LU  G 556.8        100                                                   B   
+175LUF G FL=685.32                                                              
+175LU  G 713.1         69    12                                             B   
+175LU  L 1268.68   11(21/2+)           1.52 PS   12                         A   
 175LUX L XREF=C                                                                 
-175LU2 L FLAG=SZ                                                                
-175LU CL J$469G E2 to 17/2+, 244G to 19/2+.                                     
+175LU CL J$Intraband 469G E2 to 17/2+.                                          
 175LU  G      244.3 1                                                       Z   
 175LU  G      468.7 1     100 3E2                       0.0220                  
-175LU3 G FLAG=WZ                                                                
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=277 25                                                            
-175LU  L       1270   (9/2)-                                                F   
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=5 in (A,T) and (3HE,D).                                            
-175LU  L     1285.1 9(19/2-)                                                D   
-175LUX L XREF=D                                                                 
-175LU  G      220.8      100                                                    
-175LUF G FL=1063.4                                                              
-175LU  G        422                                                             
-175LU  L       1317  (3/2)-                                                 H   
+175LU  L       1270 2 (9/2)-                                                F   
+175LUX L XREF=E(1273)F                                                          
+175LU CL J$L=5 in (A,T) and (3HE,D). Member of the 3/2[532] band.               
+175LU  L 1285.0    10(19/2-)                                                D   
+175LUX L XREF=DJ                                                                
+175LU  G      220.9      85                                                 B   
+175LUF G FL=1064.2                                                              
+175LU  G      421.3    100   19                                             B   
+175LU  L 1311.6    10(7/2+)                                                 G   
+175LUX L XREF=J                                                                 
+175LU CL J$From the 538.2G decay pattern to the 7/2+ level at 773.0 of 1/2[411] 
+175LU2CL band and the good agreement with the level energies prediction based on
+175LU3CL a rotational parameter 13.6 keV extracted from the 5/2+ to 3/2+ energy 
+175LU4CL difference in 175LU(N,N'G).                                            
+175LU  G 538.2        100                                                   B   
+175LU  L     1317  2 (3/2)-                                                 H   
 175LUX L XREF=DEF                                                               
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=1 in (A,T) and (3HE,D).                                            
-175LU  L       1346  (3/2+)                                                     
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=(2) in (A,T) and (3HE,D).                                          
+175LU CL J$L=1 in (A,T) and (3HE,D). The characteristic dip at THETA=15 DEG     
+175LU2CL of the 1320 keV peak in (3HE,D) combined with a spectroscopic factor   
+175LU3CL similar to that of the 1166 keV state in 173LU.                        
+175LU  L 1317.4     8(13/2+)                                                E   
+175LUX L XREF=J                                                                 
+175LU  G 297.9        50     8                                              B   
+175LU  G 327.2        100                                                   B   
+175LU  L      1346   (3/2+)                                                     
+175LUX L XREF=E(1349)F                                                          
+175LU CL J$L=(2) in (A,T) and (3HE,D) with a population strength about one third
+175LU2CL of that expected for the 3/2[402] band.                                
+175LU  L 1363.8    11(15/2+)                                                E   
+175LUX L XREF=J                                                                 
+175LU  G 344.2       100                                                    B   
+175LU  L 1392.2     6 (19/2+)           984 US   30                         NM  
+175LUX L XREF=I                                                                 
+175LU CL J$From systematics of reduced G-ray transition probabilities for this  
+175LU2CL isomer in other N=104 neighboring nuclei.                              
+175LU CL T$984 US 13(stat) 30 (sys) in (N,N'G) from 797G single spectrum during 
+175LU3CL the out-of-beam period gated on the event times 3.375<t{-G}>6.575 after
+175LU4CL a macropulse subtraction from a spectrum gated on the event times      
+175LU5CL 0.175<t{-G}>3.375. Other value: 930 US 80 from (238U,238U'G).          
+175LU  G 368                                                                N   
+175LU  G 592                                                                N   
+175LUF G FL=799.95                                                              
+175LU  G 797                                                                N   
+175LU  L 1394.1    12(13/2-)                                                J   
+175LUX L XREF=J                                                                 
+175LU  G 530.4        100                                                   B   
 175LU  L       1401 2                                                           
 175LUX L XREF=G                                                                 
 175LU2 L FLAG=R$                                                                
 175LU  L       1415  (7/2)-                                                 H   
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=3 in (A,T) and (3HE,D).                                            
+175LUX L XREF=E(1418)F                                                          
+175LU CL J$L=3 in (A,T) and (3HE,D). Member of the 1/2[530] band.               
+175LU  L 1434.6    11(9/2+)                                                 G   
+175LUX L XREF=J                                                                 
+175LU CL J$From the 444.4G decay pattern to the 9/2+ level at 989.7 of 1/2[411] 
+175LU2CL band and the good agreement with the level energies predicted based on 
+175LU3CL a rotational parameter 13.6 keV extracted from the 5/2+ to 3/2+ energy 
+175LU4CL difference in 175LU(G,G').                                             
+175LU  G 444.4        100                                                   B   
 175LU  L       1437AP                                                           
 175LUX L XREF=F                                                                 
-175LU2 L FLAG=P$                                                                
 175LU  L       1511 3                                                           
 175LUX L XREF=E(1516)F(1513)G                                                   
 175LU2 L FLAG=R$                                                                
-175LU  L    1530.931423/2+             1.05 PS   9                          A   
+175LU  L 1526.8    14(21/2-)                                                D   
+175LUX L XREF=J                                                                 
+175LU  G 241.8       100                                                    B   
+175LU  L 1530.78   12(23/2+)           1.05 PS   9                          A   
 175LUX L XREF=C                                                                 
-175LU2 L FLAG=SZ                                                                
-175LU CL J$506G E2 to 17/2+, 262G to 19/2+.                                     
+175LU CL J$506G (E2) to 17/2+, 262G to 19/2+.                                   
 175LU  G      262.1 1                                                       Z   
-175LUF G FL=1268.81                                                             
-175LU  G      506.4 1     100  E2                       0.0182                  
-175LU3 G FLAG=WZ                                                                
+175LUF G FL=1268.68                                                             
+175LU  G      506.4 1          (E2)                     0.0182                  
+175LU3 G FLAG=Z                                                                 
 175LUB G BE2W=270 40                                                            
+175LU  L 1544.9     7(7/2-)                                                 I   
+175LUX L XREF=H                                                                 
+175LU  G 1431        22      3                                              L   
+175LU  G 1545        100                                                    L   
 175LU  L       1566                                                             
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
-175LU  L       1590 2                                                           
-175LUX L XREF=G                                                                 
-175LU2 L FLAG=R$                                                                
-175LU  L       1609                                                             
-175LUX L XREF=EF                                                                
-175LU2 L FLAG=P$                                                                
+175LUX L XREF=E(1563)F                                                          
+175LU  L 1574.1    11(11/2+)                                                G   
+175LUX L XREF=J                                                                 
+175LU CL J$From the 554.5G decay pattern to the 11/2+ level at 1018.9 of        
+175LU2CL 1/2[411] band and the good agreement with the level energies predicted 
+175LU3CL energy based on a rotational parameter 13.6 keV extracted from the     
+175LU4CL 5/2+ to 3/2+ energy difference in 175LU(G,G').                         
+175LU  G 554.5        100                                                   B   
+175LU  L     1588.010                                                           
+175LUX L XREF=G(1590)H                                                          
+175LU  G 1588         100                                                   M   
+175LU  L 1611.4     7(9/2-)                                                 I   
+175LUX L XREF=EF(1609)H                                                         
+175LU CL J$1611G to 7/2+ GS                                                     
+175LU  G 1498        45                                                     L   
+175LU  G 1611        100     21                                             L   
 175LU  L       1622 2                                                           
 175LUX L XREF=G                                                                 
 175LU  L       1638  (11/2-)                                                H   
-175LUX L XREF=E(1642)F(1638)                                                    
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=(5) in (A,T) and (3HE,D).                                          
+175LUX L XREF=E(1642)F                                                          
+175LU CL J$L=(5) in (A,T) and (3HE,D). Member of the 1/2[530] band.             
 175LU  L       1644 2                                                           
 175LUX L XREF=G                                                                 
-175LU  L       1704  (9/2-)                                                     
+175LU  L     1689.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1689         100                                                   M   
+175LU  L     1693.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1693         100                                                   M   
+175LU  L       1704  (9/2-)                                                 H   
 175LUX L XREF=F                                                                 
-175LU2 L FLAG=P$                                                                
-175LU CL J$L=(5) in (A,T) and (3HE,D).                                          
+175LU CL J$L=(5) in (A,T) and (3HE,D). Possible member of the 1/2[530] band.    
+175LU  L     1715.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1715         100                                                   M   
+175LU  L     1725.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1725         100                                                   M   
 175LU  L       1732 2                                                           
 175LUX L XREF=G                                                                 
 175LU  L       1752AP                                                           
-175LUX L XREF=FE(1769)                                                          
-175LU2 L FLAG=P$                                                                
+175LUX L XREF=E(1769)F                                                          
 175LU  L       1785 2                                                           
 175LUX L XREF=G                                                                 
 175LU  L       1799 5                                                           
-175LUX L XREF=EFG                                                               
+175LUX L XREF=E(1803)F(1797)G                                                   
 175LU2 L FLAG=R$                                                                
-175LU  L    1810.9117(25/2+)           0.72 PS   9                          A   
+175LU  L 1810.78   15(25/2+)           0.72 PS   9                          A   
 175LUX L XREF=C                                                                 
-175LU2 L FLAG=SZ                                                                
-175LU CL J$542G to 21/2+, 280G to 23/2+.                                        
+175LU CL J$Intraband 542G to 21/2+, 280G to 23/2+.                              
 175LU  G        280                                                         Z   
 175LU  G      542.1 1                                                       Z   
-175LUF G FL=1268.81                                                             
-175LU  L       1818 4                                                           
-175LUX L XREF=G                                                                 
-175LU  L       1870 5                                                           
-175LUX L XREF=G                                                                 
+175LUF G FL=1268.68                                                             
+175LU  L    1816.0 10                                                           
+175LUX L XREF=G(1818)H                                                          
+175LU  G 1816         100                                                   M   
+175LU  L     1827.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1827         100                                                   M   
+175LU  L    1874.0 10                                                           
+175LUX L XREF=G(1870)H                                                          
+175LU  G 1874         100                                                   M   
 175LU  L       1899                                                             
 175LUX L XREF=E(1902)FG(1908)                                                   
-175LU2 L FLAG=P$                                                                
+175LU  L     1931.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1931         100                                                   M   
+175LU  L 1945.0     7                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1831.2      26      10                                             L   
+175LU  G 1945        100                                                    L   
+175LU  L     1949.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1949         100                                                   M   
 175LU  L       1977                                                             
 175LUX L XREF=E                                                                 
-175LU2 L FLAG=Q$                                                                
 175LU  L       1981 3                                                           
 175LUX L XREF=G                                                                 
 175LU2 L FLAG=R$                                                                
-175LU  L     2106.0 2(27/2+)                                                A   
+175LU  L     1992.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1992         100                                                   M   
+175LU  L 2012.0     7                                                           
+175LUX L XREF=H                                                                 
+175LU  G 1898.2      55      18                                             L   
+175LU  G 2012        100                                                    L   
+175LU  L     2089.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2089         100                                                   M   
+175LU  L 2105.88   16(27/2+)                                                A   
 175LUX L XREF=C                                                                 
-175LU2 L FLAG=Z                                                                 
-175LU  G      575.1 1                                                       Z   
+175LU CL J$Intraband 575.1G to 23/2+ level.                                     
+175LU  G      575.1 1 100                                                   Z   
+175LU  L     2123.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2123         100                                                   M   
 175LU  L       2207 3                                                           
 175LUX L XREF=G                                                                 
+175LU  L 2286.0     7                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2172.2      41      7                                              L   
+175LU  G 2286        100                                                    L   
+175LU  L     2297.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2297        100                                                    M   
+175LU  L     2320.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2320         100                                                   M   
+175LU  L     2335.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2335         100                                                   M   
+175LU  L 2379.0     7                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2265.2      29      8                                              L   
+175LU  G 2379        100                                                    L   
+175LU  L     2386.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2386        100                                                        
+175LU  L     2394.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2394        100                                                    M   
+175LU  L     2410.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2410        100                                                    M   
+175LU  L     2419.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2419         100                                                   M   
+175LU  L 2442.0     7                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2328.2      94      21                                             L   
+175LU  G 2442        100                                                    L   
+175LU  L     2497.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2497         100                                                   M   
 175LU  L       2527 4                                                           
 175LUX L XREF=G                                                                 
+175LU  L     2548.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2548         100                                                   M   
+175LU  L     2707.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2707         100                                                   M   
+175LU  L     2713.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2713         100                                                   M   
+175LU  L     2742.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2742         100                                                   M   
+175LU  L     2760.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2760         100                                                   M   
+175LU  L     2833.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2833         100                                                   M   
+175LU  L     2843.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2843         100                                                   M   
+175LU  L     2865.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2865         100                                                   M   
+175LU  L     2890.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2890         100                                                   M   
+175LU  L     2897.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2897         100                                                   M   
+175LU  L     2952.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2952         100                                                   M   
+175LU  L     2998.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 2998         100                                                   M   
+175LU  L     3002.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3002         100                                                   M   
+175LU  L     3011.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3011         100                                                   M   
+175LU  L     3022.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3022         100                                                   M   
+175LU  L     3029.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3029         100                                                   M   
+175LU  L     3066.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3066         100                                                   M   
+175LU  L     3172.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3172         100                                                   M   
+175LU  L     3238.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3238         100                                                   M   
+175LU  L     3243.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3243         100                                                   M   
+175LU  L     3267.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3267         100                                                   M   
+175LU  L     3286.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3286         100                                                   M   
+175LU  L     3293.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3293         100                                                   M   
+175LU  L     3300.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3300         100                                                   M   
+175LU  L     3329.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3329         100                                                   M   
+175LU  L     3333.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3333         100                                                   M   
+175LU  L     3343.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3343         100                                                   M   
+175LU  L     3347.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3347         100                                                   M   
+175LU  L     3398.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3398         100                                                   M   
+175LU  L     3404.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3404         100                                                   M   
+175LU  L     3524.010                                                           
+175LUX L XREF=H                                                                 
+175LU  G 3524         100                                                   M   
                                                                                 
-175LU    175YB B- DECAY                1970RE08,1970BR38,1971GR4193NDS    199311
-175LU  H TYP=ERR$AUT=J. TULI$COM=CHANGED P-CARD JPI TO ADOPTED$                 
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU C  Includes: 1966Em03                                                     
-175YB  P 0.0           7/2-            4.185 D   1              468.8     14    
-175LU  N    0.064   8              1.00  1.0                                    
-175LU PN                                                                     3  
-175LU CN           From %B(GS)=86.5 17 and SUMOF TI(GS)=13.5% 17.               
-175LU CL E$From a least-squares fit to G-ray                                    
-175LU2CL energies of 1970Br38.                                                  
-175LU CG E$From 1970Br38, but adjusted by evaluators to the new calibration     
+175LU    175YB B- DECAY                1994MI04,1971GR41,1970BR3804NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  Includes: 1970Re08, 1966Em03                                           
+175LU CB IB$From G-ray transition intensity balance.                            
+175LU CG E$From 1970Br38, but adjusted by evaluator to the new calibration      
 175LU2CG standards of 1980De40.                                                 
-175LU CG RI$Weighted average from 1966Em03, 1970Br38, 1970Re08 and 1971Gr41.    
-175LU CB IB$From G-ray transition intensity balance, except where noted.        
-175LU CL E(A)$7/2[404]                                                          
-175LU CL E(B)$9/2[514]                                                          
-175LU CB IB(X)$Experimental value from a B- spectrum (1962Ba32).                
+175LU CG RI$Weighted average of IG from 1994Mi04, 1970Br38, 1970Re08, and       
+175LU2CG 1966Em03 (limitation of relative statistical weight method for         
+175LU3CG 1.79 12, IG of 137.658G).                                              
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+175LU CL E(A)      7/2(404) band                                                
+175LU CL E(B)      9/2(514) band                                                
+175YB  P 0.0         7/2-              4.185 D   1              470.1     13    
+175LU  N 0.1315    16          1.0                                              
+175LU CN NR$from RI(396 G)=13.15% 16, experimental value in 1994Mi04.           
+175LU PN                                                                     3  
 175LU  L        0.0  7/2+              STABLE                               A   
-175LU  B               86.5  17              6.35 1                             
-175LUS B EAV=   139.5 5                                                         
-175LU3 B FLAG=X$                                                                
-175LU  L    113.804 49/2+              99 PS     9                          A   
+175LU  B             72.9    5             6.426  5                             
+175LUS B EAV=139.9 5                                                            
+175LU  L    113.806 49/2+              99 PS     9                          A   
 175LU CL T$from 1965Ro17. Other values: 101 PS 7 (1960Bl10); 106 PS 11          
 175LUxCL (1965Ay04).                                                            
-175LU  B                3.3  1               7.37 2                             
-175LUS B EAV=   102.0 5                                                         
+175LU  B             6.7     4             7.07   3                             
+175LUS B EAV=102.4 5                                                            
 175LU CB IB$IB=2.63% 21 (1962Ba32).                                             
-175LU  G    113.805 4    29.4 5M1+E2     +0.464  5        2.51                  
-175LUS G KC=     1.92  $LC=    0.457   $MC=     0.106  $NC+=       0.0301       
+175LU  G    113.805 4    29.4 2M1+E2     +0.464  5       2.51                   
+175LUS G KC=1.92 1$LC=0.455 2$MC=0.106 1$NC+=0.0300 2                           
 175LU CG M$from EKC=1.98 5 (weighted average of 2.07 6 (1966As02), 1.94 20      
-175LU*CG (1969Ni01), 1.80 18 & 1.90 0.08 (1970Re08),                            
-175LU2CG and 1.82 15 (1974Co18)) and                                            
-175LU3CG K:L1:L2:L3 exp=674 4:100.0 3:41.5 8:31.0 4                             
-175LU3CG (1969Ni01).                                                            
-175LU CG MR$weighted average of +0.465 5 (1975Qu02) and 0.45 2 (1981Sk01).      
-175LU*CG MR=0.468 20 deduced by evaluators from least-squares fit of EKC and    
+175LU*CG (1969Ni01), 1.80 18 & 1.90 8 (1970Re08), and 1.82 15 (1974Co18)) and   
+175LU2CG K:L1:L2:L3 exp=674 4:100.0 3:41.5 8:31.0 4 (1969Ni01).                 
+175LU CG MR$Weighted average of +0.465 5 (1975Qu02) and 0.45 2 (1981Sk01).      
+175LU*CG MR=0.468 20 deduced by evaluator from least-squares fit of EKC and     
 175LU2CG K:L1:L2:L3 exp.                                                        
-175LU  L    251.463 611/2+                                                  A   
-175LU  G    137.658 6    1.6113M1+E2     +0.480  17       1.42                  
-175LUS G KC=     1.11  $LC=     0.238  $MC=   0.0552   $NC+=       0.0151       
+175LU  L    251.465 711/2+                                                  A   
+175LU  B              0.016  LT             8.6  GT                          1U 
+175LUS B EAV=68.9 5                                                             
+175LU  G    137.658 6    1.7912 M1+E2     +0.48   3      1.42  1                
+175LUS G KC=1.11 1$LC=0.238 3$MC=0.0552 7$NC+=0.0150 2                          
 175LU CG M$from EKC=1.19 8 (1966As02), K/L exp=4.3 5 (1960Be16).                
 175LU CG MR$weighted average 0.51 2 (1976Kr21) and 0.45 2 (1981Sk01).           
-175LU  G    251.47417    1.31 7E2                        0.133                  
-175LUS G KC=  0.0882   $LC=    0.0343  $MC=  0.00826   $NC+=      0.00247       
-175LU CG M$from EKC=0.088 deduced by evaluators from data in 1971Gr41.          
-175LU  L    396.327 79/2-              3.31 NS   10                         B   
+175LU  G    251.47417    1.3119 E2                      0.133                   
+175LUS G KC=0.088$LC=0.0343$MC=0.00825$NC+=0.00240                              
+175LU CG M$from EKC=0.088 deduced by evaluator from data in 1971Gr41.           
+175LU  L    396.328 79/2-              3.31 NS   10                         B   
 175LU CL T$from 1966Mc08. Other values: 3.25 NS 10 (1962Be46); 3.29 NS 16       
 175LUxCL (1965Ay01).                                                            
-175LU  B               10.2  1               4.72 3                             
-175LUS B EAV=    18.7 4                                                         
-175LU CB IB$IB=10.14% 42 (1962Ba32).                                            
-175LU  G    144.863 5    5.1317E1(+M2)   -0.014  23     0.134 10                
-175LUS G KC=    0.111 8$LC=   0.0179 16$MC=    0.0040 4$NC+=     0.00105 14     
+175LU  B             20.4    4             4.44   3                             
+175LUS B EAV=19.0 4                                                             
+175LU CB IB$IB=10.1% 4 (1962Ba32) does not agree with value from G-ray          
+175LU*CB transition intensity balance.                                          
+175LU  G    144.863 5    5.11 5E1(+M2)   -0.014  23     0.134 11                
+175LUS G KC=0.111 8$LC=0.0179 20$MC=0.0040 5$NC+=0.00105 14                     
 175LU CG M$from EKC=0.096 8, (weighted average of 0.084 6 (1966Ha04), 0.101 15 &
 175LU*CG 0.106 16 (1970Re08) and 0.114 8 (1971Gr41)) and                        
 175LU2CG K:L1:L2 exp=114 8: 122 11:28 6 (1971Gr41).                             
 175LU3CG Weak experimental evidence of nuclear penetration effects              
 175LU4CG (1966Ha04,1971Gr41).                                                   
 175LU CG MR$from 1972Kr18.                                                      
-175LU  G    282.52214    47.0 7E1(+M2)   0.06    6       0.027 9                
-175LUS G KC=    0.023 7$LC=   0.0035 12$MC=    0.0008 3$NC+=     0.00025 10     
+175LU  G    282.52214    46.6 3E1(+M2)   0.06    6      0.027  9                
+175LUS G KC=0.023 7$LC=0.0035 15$MC=0.0008 4$NC+=0.00024 10                     
 175LU CG M$from EKC=0.023 1 (weighted average of 0.022 1 (1966Ha04), 0.0248 24, 
 175LU*CG 0.0262 18 (1970Re08), 0.0212 12 (1971Gr41)) and                        
 175LU2CG K:L1:L2:L3 exp=100 2:15.0 4:3.60 24:1.66 17 (1971Gr41). Possible       
@@ -448,50 +719,50 @@
 175LU3CG penetration effects. (|l{-1}=-8.35 |l{-2}=170, see 1969Ha61,1976Mi07). 
 175LU CG MR$from 1972Kr18.                                                      
 175LU  G    396.32920   100.015E1+M2     +0.105  8      0.047  2                
-175LU CG M$EKC=0.038 2 (weighted average of 0.037 2 (1966Ha04), 0.0422 30,      
+175LU CG M$EKC=0.0380 20 (weighted average of 0.037 2 (1966Ha04), 0.0422 30,    
 175LU*CG 0.0445 32 (1970Re08), 0.0349 21 (1971Gr41)) and                        
 175LU2CG K:L1:L2:L3 exp=100:15.4 3:1.81 5:0.33 4 (1971Gr41). Nuclear            
 175LU3CG penetration effects |l{-1}=12.5 |l{-2}=53 (1969Ha61,1976Mi07).         
 175LU CG MR$from 1972Kr18.                                                      
                                                                                 
-175LU    175HF EC DECAY                1956HA68,1969JO16,1988SI2293NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175HF  P 0            5/2-             70 D       2             686.3     29    
+175LU    175HF EC DECAY                1988SI22,1969JO16,1956HA6804NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  1988Si22: Ge. Measured G, x rays.                                      
+175LU C  1969Jo16: GE(LI). Measured G, CE, XG coincidences, cex coincidences.   
+175LU2C  Source produce by 174HF(N,G).                                          
+175LU C  1956Ha68: crystal spectrometer. Measured G and CE. Source produced by  
+175LU2C  174HF(N,G).                                                            
+175LU C  Others: 1955Mi90, 1962Ba31, 1965Fu02, 1966Ha23, 1967Er01, 1968Ja11,    
+175LUxC  1969Ho18, 1976Pr03.                                                    
+175LU CG E$From 1956Ha68, except as noted.                                      
+175LU CG RI$From 1988Si22, except as noted.                                     
+175LU CG E(X)$From 1966Ha23.                                                    
+175LU CG E(Y)$From 1976Pr03.                                                    
+175LU CG RI(Q)$From 1969Jo16.                                                   
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+175LU CL E(A)$7/2(404) band                                                     
+175LU CL E(B)$5/2(402) band                                                     
+175LU CL E(C)$1/2(541) band                                                     
+175HF  P 0            5/2-             70 D       2             686.8     19    
 175LU  N 0.84       3           1.       1.0                                    
 175LU CN NR        From decay scheme assuming LE 7% EC feeding to GS, and using 
 175LU2CN TI(GS)=97%.                                                            
 175LU PN                                                                     3  
-175LU C  1956Ha68: crystal spectrometer. Measured G and CE. Source produced by  
-175LU2C  174HF(N,G).                                                            
-175LU C  1969Jo16: GE(LI). Measured G, CE, XG coincidences, cex coincidences.   
-175LU2C  Source produce by 174HF(N,G).                                          
-175LU C  1988Si22: Ge. Measured G, x rays.                                      
-175LU C  Others: 1955Mi90, 1962Ba31, 1965Fu02, 1966Ha23, 1967Er01, 1968Ja11,    
-175LUxC  1969Ho18, 1976Pr03.                                                    
-175LU CL E$From a least-squares fit of G-ray energies.                          
-175LU CL E(A)$7/2[404]                                                          
-175LU CL E(B)$5/2[402]                                                          
-175LU CL E(C)$1/2[541]                                                          
-175LU CG E$From 1956Ha68, unless otherwise specified.                           
-175LU CG RI$From 1988Si22, unless otherwise specified.                          
-175LU CG E(X)$From 1966Ha23.                                                    
-175LU CG E(Y)$From 1976Pr03.                                                    
-175LU CG RI(Q)$From 1969Jo16.                                                   
 175LU  L        0.0  7/2+              STABLE                               A   
 175LU  E                              7LE     8.7GE                            ?
 175LUS E CK=     0.809 8$CL=    0.1460 13$CM+=      0.0452 4                    
 175LU CE           Based on the experimental ratio XK/343G=0.79 10 (1968Ja11),  
-175LU2CE evaluators estimated an upper limit of 7% (with a 90% confidence level)
+175LU2CE evaluator estimated an upper limit of 7% (with a 90% confidence level) 
 175LU3CE for the GS EC feeding. A value of XK/343G=1.1 3, which disagrees with  
 175LU4CE the experimental ratio of 1968Ja11, can be deduced from the decay      
 175LU5CE scheme. An upper limit of 10% for the GS EC feeding was reported by    
 175LUxCE 1955Mi90.                                                              
 175LU  L    113.81  29/2+              90 PS     10                         A   
-175LU CL T$from 1963Li05. Other value: 95 PS 6 (1971Da17).                      
+175LU CL T$from 1963Li05.                                                       
 175LU  G    113.81  2   0.35  3M1+E2     +0.464   5       2.51               C  
 175LUS G KC=     1.92  $LC=    0.455   $MC=     0.106  $NC+=       0.0300       
-175LU CG           M and MR: from 175YB B- decay.                               
+175LU CG           ^Mult and MR: from 175YB B- decay.                           
 175LU  L     343.41 85/2+              0.281 NS  10                         B   
 175LU CL T$from 1991De24. Other value: 0.26 NS 2 (1969Ho18).                    
 175LU  E                             80 3    7.00 3                             
@@ -538,23 +809,585 @@
 175LUS G KC=   0.808   $LC=     0.125  $MC=    0.0278  $NC+=     0.00763        
 175LU CG M$from EKC=0.84 30 and K/L=5.7 22 (1969Jo16).                          
                                                                                 
-175LU    174YB(P,2NG)                  1974WI06,1974FO01         93NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
+175LU    174YB(3HE,D)                  1971ON02                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  174YB 96% enriched targets. E(3HE)=28 MEV.                             
+175LU*C  Magnetic spectrograph (FWHM=15-20 KEV). Measured deuteron spectra at   
+175LU2C  eight different angles between 10 DEG and 90 DEG. DWBA analysis of     
+175LU3C  angular distributions. Assignments of L values are based on DWBA       
+175LU4C  calculations and on a comparison between cross sections for the        
+175LU5C  (3HE,D) and (ALPHA,T) reactions. These cross sections show             
+175LU6C  a strong L-transfer                                                    
+175LU7C  dependence. Band assignments are given on the bases of the             
+175LU8C  the NILSSON model and on the energy systematics of NILSSON orbitals    
+175LU9C  in the neighboring 173LU and 175LU isotopes.                           
+175LU CL E$DE AP 2 KEV for strongly populated states.                           
+175LU CL J$From adopted levels. Given only for states where an L assignment has 
+175LU2CL been made.                                                             
+175LU CL S$S=DSIGMA(exp)/2DSIGMA(DWBA) normalized to the theoretical value      
+175LU2CL for the 5/2+,5/2[402] state in 173LU and 177LU.                        
+175LU CL E(A)$7/2(404) band                                                     
+175LU CL E(B)$1/2(541) band                                                     
+175LU CL E(C)$3/2(532) band                                                     
+175LU CL E(D)$1/2(530) band                                                     
+175LU  L 0           7/2+                              4        0.78        A   
+175LU  L 347         5/2+ & 1/2-,5/2-                  1,2,3                    
+175LU CL           Multiplet, JPI=5/2+ member of 5/2[402] and JPI=1/2- and 5/2- 
+175LU2CL members of 1/2[541].                                                   
+175LU CL S$0.71 for L=1, 1.2 for L=2 and 1.51 for L=3                           
+175LU2CL provided the entire cross section for this multiplet corresponds       
+175LU3CL to the respective L value.                                             
+175LU  L 417         (9/2)-                            5        1.14        B   
+175LU  L 518         3/2- & 11/2-                      1,5                      
+175LU CL           Multiplet, JPI=3/2- member of 1/2[541] and JPI=11/2-         
+175LU2CL member of 9/2[541].                                                    
+175LU CL S$0.17 for L=1, 2.6 for L=5,                                           
+175LU2CL provided the entire cross section for this multiplet corresponds       
+175LU3CL to the respective L value.                                             
+175LU  L 634                                                                    
+175LU  L 674                                                                    
+175LU  L 762                                                                    
+175LU  L 881       AP                                                           
+175LU  L 960       AP                                                           
+175LU  L 1001        (3/2-)                            (1)      0.02        C   
+175LU  L 1066        (5/2)-                            3        0.14        C   
+175LU  L 1168        (7/2)-                            3        0.006       C   
+175LU  L 1223                                                                   
+175LU  L 1273        (9/2)-                            5        0.42        C   
+175LU  L 1320        (3/2)-                            1        0.45        D   
+175LU  L 1349        (3/2+)                            (2)      0.32            
+175LU  L 1418        (7/2)-                            3        0.57        D   
+175LU  L 1516                                                                   
+175LU  L 1563                                                                   
+175LU  L 1611                                                                   
+175LU  L 1642        (11/2-)                           (5)      0.32        D   
+175LU  L 1769      AP                                                           
+175LU  L 1803      AP                                                           
+175LU  L 1902      AP                                                           
+175LU  L 1977                                                                   
+                                                                                
+175LU    174YB(A,T)                    1971ON02                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  174YB 96% enriched targets. E(ALPHA)=30 MEV.                           
+175LU*C  Magnetic spectrograph(FWHM=15-20 KEV). Measured triton                 
+175LU2C  spectra at two angles.                                                 
+175LU3C  Most L values are based on the ratios between (3HE,D) and (A,T)        
+175LU4C  cross sections. These ratios show a strong L-transfer dependence.      
+175LU5C  Band assignments are based on                                          
+175LU6C  the NILSSON model and on the energy systematics of NILSSON orbitals    
+175LU7C  in the neighboring 173LU and 175LU isotopes.                           
+175LU CL E$DE AP 2 KEV for strongly populated states.                           
+175LU CL J$From adopted levels. Given only for states where an L assignment has 
+175LU2CL been made.                                                             
+175LU CL S$S=DSIGMA(exp)/2DSIGMA(DWBA) normalized to the theoretical            
+175LU*CL value for the 5/2+,5/2[402] state in 173LU and 175LU.                  
+175LU CL E(A)$7/2(404) band                                                     
+175LU CL E(B)$1/2(541) band                                                     
+175LU CL E(C)$3/2(532) band                                                     
+175LU CL E(D)$1/2(530) band                                                     
+175LU  L 0           7/2+                              4        0.77        A   
+175LU  L 116         9/2+                              4        0.048       A   
+175LU CL L         based on exp ^S.                                             
+175LU  L 347         5/2+& 1/2-,5/2-                   1,2,3                    
+175LU CL           Multiplet, JPI=5/2+ member of 5/2[402] and JPI=1/2- and 5/2- 
+175LU2CL members of 1/2[541].                                                   
+175LU CL S$0.90 for L=1, 1.05 for L=2 and 0.86 for L=3                          
+175LU2CL provided the entire cross section for this multiplet corresponds to    
+175LU3CL the respective L value.                                                
+175LU  L 418         (9/2)                             5        1.06        B   
+175LU  L 529         3/2- & (11/2-)                     1,5                     
+175LU CL           Multiplet, JPI=3/2- member of 1/2[541] and JPI=11/2- member  
+175LU2CL of 9/2[514].                                                           
+175LU CL S$0.48 for L=1 and 0.86 for L=5                                        
+175LU2CL provided the entire cross section for this multiplet corresponds to    
+175LU3CL the respective L value.                                                
+175LU  L 635                                                                    
+175LU  L 679                                                                    
+175LU  L 761                                                                    
+175LU  L 866       AP                                                           
+175LU  L 891                                                                    
+175LU  L 1068        (5/2)-                            3        0.05        C   
+175LU  L 1180      AP(7/2)-                            3        0.01        C   
+175LU  L 1222                                                                   
+175LU  L 1270        (9/2)-                            5        0.35        C   
+175LU  L 1317        (3/2)-                            1        0.11        D   
+175LU  L 1346        (3/2+)                            (2)      0.19            
+175LU  L 1415        (7/2)-                            3        0.42        D   
+175LU  L 1437      AP                                                           
+175LU  L 1513                                                                   
+175LU  L 1566                                                                   
+175LU  L 1609                                                                   
+175LU  L 1638        (11/2-)                           (5)      0.08        D   
+175LU  L 1704        (9/2-)                            (5)      0.11        D   
+175LU  L 1752      AP                                                           
+175LU  L 1797                                                                   
+175LU  L 1899                                                                   
+                                                                                
+175LU    175LU(G,G')                   1997HE16,1962DE02         04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  1997He16: Target: 2277 mg ^Lu{-2}^O{-3} of natural isotopic abundance  
+175LU2C  (97.4% 175LU). Bremsstrahlung end-point beam energies were 2.6 & 4.1   
+175LU3C  MeV for nuclear resonance fluorescence.                                
+175LU C  1962De02: Moving source, centrifuge method. Lu{-2}O{-3} powder         
+175LU2C  scatterer. Scintillation detector.                                     
+175LU CG E$From 1997He16 using 4.1 MeV Bremsstrahlung end-point energy,         
+175LU2CG except as noted.                                                       
+175LU CG E(D)$From 1962De02.                                                    
+175LU CG           Experimental reduced transition probability ratios are       
+175LU2CG ^B(1431 keV,7/2- to 9/2+)/^B(1545 keV,7/2- to 7/2+)                    
+175LU3CG =0.28 4, Alaga rule gives 0.286,                                       
+175LU4CG and ^B(1498 keV, 9/2- to 9/2+)/^B(1611 keV, 9/2- to 7/2+)              
+175LU5CG = 2.8 6, Alaga rule gives 2.784.                                       
+175LU CG E(X)$Using 2.6 MeV Bremsstrahlung end-point energy.                    
+175LU CG E(Y)$Using 4.1 MeV Bremsstrahlung end-point energy.                    
+175LU CG E(Z)$Using 2.6 MeV and 4.1 MeV Bremsstrahlung end-point energies.      
+175LU CG RI$Deduced from given R{-exp} values using the relation R{-exp}=       
+175LU2CG (|G{-i}E{+3}{-|g0})/(|G{-0}E{+3}{-|gi}).                               
+175LU CL E(A)$7/2[404] band.                                                    
+175LU CL E(B)$^0{+-}~#7/2[404] Vibrational band.                                
+175LU CL E$From 1997He16, except as noted.                                      
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies      
+175LU2CL using DE=1 keV for all G-rays.                                         
+175LU CL E(C)$From 1962De02.                                                    
+175LU CL J$Assignment is based on Alaga rules, except as noted.                 
+175LU CL S         LABEL=g|G{-0}/E{+3}{-G}.                                     
+175LU CL S$Reduced ground state transition width (meV/MeV{+3}).                 
+175LU PN                                                                     5  
+175LU  L 0.0         7/2+                                                   A   
+175LU  L      113.6 59/2+                                                   A   
+175LU  G 113                                                                   S
+175LU  L      343.4105/2+              0.33 NS   3                          C   
+175LU CL T$from TAU(343G)=0.47 NS 4 (1962De02), using WIDTHG0**2/WIDTH and      
+175LU2CL adopted WIDTHG0/WIDTH=0.887 3.                                         
+175LU  G 343.4                                                              D   
+175LU CG MR$from G(THETA) (A2=-0.20 28) the following limits are obtained:      
+175LU2CG -0.3 LE MR LE 0.1 or -30 LE MR LE -2 (1962De02).                       
+175LU  L     1544.8 87/2-                                       4.0       2 B   
+175LU  G 1431        22      3                                                  
+175LU CG $Reduced transition probability B(E1;[J{-i},K{-i}])=1.04 16            
+175LU2CG 10{+-3}e{+2}fm{+2} (1997He16).                                         
+175LU  G 1545        100                                                        
+175LU CG $Reduced transition probability B(E1;[J{-i},K{-i}])=3.77 19            
+175LU2CG 10{+-3}e{+2}fm{+2} (1997He16).                                         
+175LU  L     1588.010                                           0.53      6     
+175LU  G 1588                                                               Z   
+175LU  L     1611.3 89/2-                                       1.09      25B   
+175LU  G 1498        45                                                         
+175LU CG $Reduced transition probability B(E1;[J{-i},K{-i}])=2.4 7              
+175LU2CG 10{+-3}e{+2}fm{+2} (1997He16).                                         
+175LU  G 1611        100     21                                                 
+175LU CG $Reduced transition probability B(E1;[J{-i},K{-i}])=0.83 19            
+175LU2CG 10{+-3}e{+2}fm{+2} (1997He16).                                         
+175LU  L     1689.010                                           0.29      5     
+175LU  G 1689                                                               X   
+175LU  L     1693.010                                           0.29      5     
+175LU  G 1693                                                               X   
+175LU  L     1715.010                                           0.21      5     
+175LU  G 1715                                                               X   
+175LU  L     1725.010                                           0.17      5     
+175LU  G 1725                                                               X   
+175LU  L     1816.010                                           0.15      5     
+175LU  G 1816                                                               X   
+175LU  L     1827.010                                           0.28      5     
+175LU  G 1827                                                               X   
+175LU  L     1874.010                                           0.69      5     
+175LU  G 1874                                                               Z   
+175LU  L     1931.010                                           0.14      3     
+175LU  G 1931                                                               X   
+175LU  L     1944.9 8                                           0.51      7     
+175LU  G 1831.2      26      10                                             X   
+175LU  G 1945        100                                                    X   
+175LU  L     1949.010                                           0.84      5     
+175LU  G 1949                                                               Z   
+175LU  L     1992.010                                           0.28      4     
+175LU  G 1992                                                               X   
+175LU  L     2011.9 8                                           0.36      7     
+175LU  G 1898.2      55      18                                             X   
+175LU  G 2012        100                                                    X   
+175LU  L     2089.010                                           0.42      4     
+175LU  G 2089                                                               Z   
+175LU  L     2123.010                                           0.28      4     
+175LU  G 2123                                                               Z   
+175LU  L     2285.9 8                                           0.81      8     
+175LU  G 2172.2      41      7                                              X   
+175LU  G 2286        100                                                    X   
+175LU  L     2297.010                                           0.25      4     
+175LU  G 2297                                                               X   
+175LU  L     2320.010                                           0.28      4     
+175LU  G 2320                                                               X   
+175LU  L     2335.010                                           1.10      6     
+175LU  G 2335                                                               Z   
+175LU  L     2378.9 8                                           0.79      8     
+175LU  G 2265.2      29      8                                              X   
+175LU  G 2379        100                                                    X   
+175LU  L     2386.010                                           0.10      3     
+175LU  G 2386                                                               X   
+175LU  L     2394.010                                           0.10      3     
+175LU  G 2394                                                               X   
+175LU  L     2410.010                                           0.78      6     
+175LU  G 2410                                                               Z   
+175LU  L     2419.010                                           0.66      5     
+175LU  G 2419                                                               Z   
+175LU  L     2441.9 8                                           0.52      10    
+175LU  G 2328.2      94      21                                             X   
+175LU  G 2442        100                                                    X   
+175LU  L     2497.010                                           0.32      5     
+175LU  G 2497                                                               X   
+175LU  L     2548.010                                           0.26      4     
+175LU  G 2548                                                               X   
+175LU  L     2707.010                                           2.0       1     
+175LU  G 2707                                                                   
+175LU  L     2713.010                                           0.38      9     
+175LU  G 2713                                                                   
+175LU  L     2742.010                                           1.12      8     
+175LU  G 2742                                                                   
+175LU  L     2760.010                                           0.56      8     
+175LU  G 2760                                                                   
+175LU  L     2833.010                                           0.66      7     
+175LU  G 2833                                                                   
+175LU  L     2843.010                                           0.54      7     
+175LU  G 2843                                                                   
+175LU CG E         This entry from authors' table, according to the numerical   
+175LU2CG order of the table it may be a typo for 2943G.                         
+175LU  L     2865.010                                           0.41      7     
+175LU  G 2865                                                                   
+175LU  L     2890.010                                           0.44      7     
+175LU  G 2890                                                                   
+175LU  L     2897.010                                           0.28      6     
+175LU  G 2897                                                                   
+175LU  L     2952.010                                           0.32      6     
+175LU  G 2952                                                                   
+175LU  L     2998.010                                           0.40      10    
+175LU  G 2998                                                                   
+175LU  L     3002.010                                           0.56      11    
+175LU  G 3002                                                                   
+175LU  L     3011.010                                           0.74      17    
+175LU  G 3011                                                                   
+175LU  L     3022.010                                           0.18      8     
+175LU  G 3022                                                                   
+175LU  L     3029.010                                           0.26      9     
+175LU  G 3029                                                                   
+175LU  L     3066.010                                           0.41      8     
+175LU  G 3066                                                                   
+175LU  L     3172.010                                           0.29      7     
+175LU  G 3172                                                                   
+175LU  L     3238.010                                           0.29      6     
+175LU  G 3238                                                                   
+175LU  L     3243.010                                           0.36      6     
+175LU  G 3243                                                                   
+175LU  L     3267.010                                           0.55      8     
+175LU  G 3267                                                                   
+175LU  L     3286.010                                           0.42      6     
+175LU  G 3286                                                                   
+175LU  L     3293.010                                           0.34      6     
+175LU  G 3293                                                                   
+175LU  L     3300.010                                           0.31      6     
+175LU  G 3300                                                                   
+175LU  L     3329.010                                           0.69      7     
+175LU  G 3329                                                                   
+175LU  L     3333.010                                           0.82      8     
+175LU  G 3333                                                                   
+175LU  L     3343.010                                           0.46      7     
+175LU  G 3343                                                                   
+175LU  L     3347.010                                           0.47      7     
+175LU  G 3347                                                                   
+175LU  L     3398.010                                           0.38      6     
+175LU  G 3398                                                                   
+175LU  L     3404.010                                           0.15      5     
+175LU  G 3404                                                                   
+175LU  L     3524.010                                           0.53      9     
+175LU  G 3524                                                                   
+                                                                                
+175LU    175LU(N,N'G)                  2004GA04                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  Target: {+nat}Lu{-2}O{-3} (with a natural abundance of 97.4% of 175LU).
+175LU2C  Projectile: <1 MeV - 800 MeV neutrons from spallation                  
+175LU3C  using 800 MeV protons on {+nat}W target (pulsed proton beam            
+175LU4C  of 1.8 US spacing for 625 US macropulses at a macropulse rate 80 Hz).  
+175LU5C  Detector: ^GEANIE spectrometer consisted of eleven planar and fifteen  
+175LU6C  25% HPGe coaxial detectors. All planer and 9 HPGe detectors            
+175LU7C  equipped with suppression shields. The planar detectors were placed at 
+175LU8C  the most forward and backward angles, and HPGe detectors around 90|+40 
+175LU9C  DEG with respect to the beam direction. Measured: EG, RI, prompt GG    
+175LUAC  coin, delayed GG coin, T .                                             
+175LU CG RI$Only for levels where new branching-ratio information could be      
+175LU2CG obtained (2004Ga04).                                                   
+175LU CL E$Deduced by evaluator from a least-squares fit to the G-ray energies  
+175LU2CL assuming DE=1 keV.                                                     
+175LU CL J$From adopted level and M1/E2 in-band transitions.                    
+175LU CL E(A)$7/2(404) band                                                     
+175LU CL E(B)$5/2(402) band                                                     
+175LU CL E(C)$3/2(411) band                                                     
+175LU CL E(D)$1/2(411) band                                                     
+175LU CL E(E)$1/2(541) band                                                     
+175LU CL E(F)$9/2(514) band                                                     
+175LU CL E(G)$7/2(523) band                                                     
+175LU PN                                                                     6  
+175LU CL           The 1391 keV three-quasiparticle state was excited and       
+175LU2CL measured T=984 US 13(stat) 30 (sys) from 797G single spectrum during   
+175LU3CL the out-of-beam period gated on the event times 3.375<t{-G}>6.575 after
+175LU4CL a macropulse subtraction from a spectrum gated on the event times      
+175LU5CL 0.175<t{-G}>3.375.                                                     
+175LU  L 0.0         7/2+                                                   A   
+175LU  L      113.8 79/2+                                                   A   
+175LU  G 113.8                                                                  
+175LU  L      251.5 711/2+                                                  A   
+175LU  G 137.7                                                                  
+175LU  G 251.5                                                                  
+175LU  L      343.3 75/2+                                                   B   
+175LU  G 343.3                                                                  
+175LU  L      353.3 85/2-                                                   E   
+175LU  G 353.3                                                                  
+175LU  L      370.7101/2-                                                   E   
+175LU  G 17                                                                    ?
+175LU  L      396.3 79/2-                                                   F   
+175LU  G 144.9                                                                  
+175LU  G 282.5                                                                  
+175LU  G 396.3                                                                  
+175LU  L      415.1119/2-                                                   E   
+175LU  G 62                                                                     
+175LU  L      432.7 77/2+                                                   B   
+175LU  G 89.3                                                                   
+175LU  G 432.7                                                                  
+175LU  L      514.5113/2-                                                   E   
+175LU  G 143.8        35      6                                                 
+175LU  G 161.2        100                                                       
+175LU  L      529.41011/2-                                                  F   
+175LU  G 133.0                                                                  
+175LU  L      546.6 99/2+                                                   B   
+175LU  G 113.9                                                                  
+175LU  G 203.4                                                                  
+175LU  L      562.61313/2-                                                  E   
+175LU  G 147.4                                                                  
+175LU  L      626.2111/2+                                                   D   
+175LU  G 255.6                                                                  
+175LU  L      632.5 83/2+                                                   D   
+175LU  G 261.8        23     3                                                  
+175LU  G 279.1        38     4                                                  
+175LU  G 289.2        100                                                       
+175LU  L      672.7117/2-                                                   E   
+175LU  G 257.8        94     11                                                 
+175LU  G 319.1        100                                                       
+175LU  L      684.21011/2+                                                  B   
+175LU  G 137.6                                                                  
+175LU  G 251.5                                                                  
+175LU  L      685.51113/2-                                                  F   
+175LU  G 156.1        100                                                       
+175LU  G 289.1         15    2                                                  
+175LU  L      757.0 95/2+                                                   D   
+175LU  G 124.6        100                                                       
+175LU  G 130.9         15    3                                                  
+175LU  G 413.7         13    2                                                  
+175LU CG E         In TABLE 1 (2004Ga04), G is presented as depopulating the    
+175LU2CG 7/2+ level at 773.0 keV. This seems to be a typo. In the decay scheme  
+175LU3CG 413.7G is shown depopulating the 5/2+ state at 757.1 keV.              
+175LU  L      773.0 87/2+                                                   D   
+175LU  G 140.5        100                                                       
+175LU  G 226.4         19    3                                                  
+175LU  G 340.4         46    6                                                  
+175LU  G 420.1         28    4                                                  
+175LU  L      798.31517/2-                                                  E   
+175LU  G 235.7                                                                  
+175LU  L      845.11113/2+                                                  B   
+175LU  G 160.9                                                                  
+175LUF G FL=684.2                                                               
+175LU  G 298.5                                                                  
+175LU  L      864.21215/2-                                                  F   
+175LU  G 178.8        100                                                       
+175LUF G FL=685.5                                                               
+175LU  G 334.8        33     4                                                  
+175LU  L      886.11211/2-                                                  E   
+175LU  G 213.5        17     3                                                  
+175LU  G 323.4        92     12                                                 
+175LU  G 471.1        100                                                       
+175LU  L      989.7109/2+                                                   D   
+175LU  G 216.6        100                                                       
+175LU  G 232.7         70    9                                                  
+175LU  L     1005.2137/2-                                                   G   
+175LU CL J$From a good rotational model fit for an I(I+1) sequence with K=7/2,  
+175LU2CL assuming the established levels at 9/2- to 13/2- from a rotational     
+175LU3CL band and the 1005.2 keV level as a bandhead.                           
+175LU  G 608.9                                                                  
+175LU  G 1005.3                                                                ?
+175LU  L     1018.91211/2+                                                  D   
+175LU  G 245.8                                                                  
+175LU  L     1028.21215/2+                                                  B   
+175LU  G 183.1                                                                  
+175LU  G 343.9                                                                  
+175LUF G FL=684.2                                                               
+175LU  L     1064.61317/2-                                                  F   
+175LU  G 200.4        100                                                       
+175LU  G 379.1         41    6                                                  
+175LUF G FL=685.5                                                               
+175LU  L     1112.3119/2-                                                   G   
+175LU  G 582.8        100                                                       
+175LU  G 716.1         27    5                                                  
+175LU  L     1121.71821/2-                                                  E   
+175LU  G 323.4                                                                  
+175LU  L     1149.9113/2+                                                   C   
+175LU  G 517.5        100                                                       
+175LU  G 523.7         93    14                                                 
+175LU  L     1167.41415/2-                                                  E   
+175LU  G 281.3                                                                  
+175LU  G 369.1                                                                  
+175LU  G 604.8                                                                  
+175LU  L     1218.4115/2+                                                   C   
+175LU  G 461.5        87     13                                                 
+175LU  G 585.9        100                                                       
+175LU  L 1233.2      (17/2+)                                                B  ?
+175LU  G 204.9                                                                 ?
+175LU  G 388.0                                                                 ?
+175LU  L     1242.41211/2-                                                  G   
+175LU  G 556.8        100                                                       
+175LUF G FL=685.5                                                               
+175LU  G 713.1         69    12                                                 
+175LU  L     1285.51419/2-                                                  F   
+175LU  G 220.9        100                                                       
+175LU  G 421.3        117    22                                                 
+175LU  L     1311.2137/2+                                                   C   
+175LU CL J$From the 538.2G decay pattern to the 7/2+ level at 773.0 of 1/2[411] 
+175LU2CL band and the good agreement with the level energies predicted based on 
+175LU3CL a rotational parameter 13.6 keV extracted from the 5/2+ to 3/2+ energy 
+175LU4CL difference.                                                            
+175LU  G 538.2                                                                  
+175LU  L     1316.81213/2+                                                  D   
+175LU  G 297.9        50     8                                                  
+175LU  G 327.2        100                                                       
+175LU  L     1363.11515/2+                                                  D   
+175LU  G 344.2                                                                  
+175LU  L     1394.61613/2-                                                  G   
+175LU  G 530.4                                                                  
+175LU  L     1434.1149/2+                                                   C   
+175LU CL J$From the 444.4G decay pattern to the 9/2+ level at 989.7 of 1/2[411] 
+175LU2CL band and the good agreement with the level energies predicted based on 
+175LU3CL a rotational parameter 13.6 keV extracted from the 5/2+ to 3/2+ energy 
+175LU4CL difference.                                                            
+175LU  G 444.4                                                                  
+175LU  L     1527.31721/2-                                                  F   
+175LU  G 241.8                                                                  
+175LU  L     1573.41511/2+                                                  C   
+175LU CL J$From the 554.5G decay pattern to the 11/2+ level at 1018.9 of        
+175LU2CL 1/2[411] band and the good agreement with the level energies predicted 
+175LU3CL energy based on a rotational parameter 13.6 keV extracted from the     
+175LU4CL 5/2+ to 3/2+ energy difference.                                        
+175LU  G 554.5                                                                  
+                                                                                
+175LU    175LU(238U,238U'G)            1998WH02                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  Target: Thick target of 175LU. Projectile: Pulsed beam of 1600 MeV 238U
+175LU2C  from the ^ATLAS accelerator, Argonne National Lab. Inelastic           
+175LU3C  scattering. Detector: ^Argonne-Notre Dame BGO array with               
+175LU4C  12 Compton-suppressed germanium detectors and a 50 element BGO inner   
+175LU5C  ball. Measured EG, G(t), GG delayed coin.                              
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies      
+175LU2CL using DE=1 keV for all G-rays.                                         
+175LU CL E(A)$7/2[404] band, known from previous studies (1974Fo01,1971Mi01).   
+175LU CL E(B)$K=19/2 band: Probable configuration =                             
+175LU2CL (|p 7/2[404])+(|n 7/2[514])+(|n 5/2[512]).                             
+175LU CL J$From adopted level, except as noted.                                 
+175LU  L 0.0         7/2+                                                   A   
+175LU  L      114.4 89/2+                                                   A   
+175LU  G 114                                                                    
+175LU  L      251.6 811/2+                                                  A   
+175LU  G 137                                                                    
+175LU  G 252                                                                    
+175LU  L      412.61013/2+                                                  A   
+175LU  G 161                                                                    
+175LU  G 298                                                                    
+175LU  L      595.51115/2+                                                  A   
+175LU  G 183                                                                    
+175LU  G 344                                                                    
+175LU  L      799.71217/2+                                                  A   
+175LU  G 204                                                                    
+175LU  G 387                                                                    
+175LU  L     1024.51219/2+                                                  A   
+175LU  G 225                                                                    
+175LU  G 429                                                                    
+175LU  L     1392.21219/2+                930 US 80                         B   
+175LU CL J$From systematics of reduced G-ray transition probabilities for       
+175LU2CL this isomer in other N=104 neighboring nuclei.                         
+175LU CL T$From 1998Wh02.                                                       
+175LU  G 368                                                                    
+175LU  G 592                                                                    
+175LU  G 797                                                                    
+                                                                                
+175LU    COULOMB EXCITATION            1981SK01,1978BR20,1959EL4204NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
+175LU C  All data are from 1981Sk01, except as noted.                           
+175LU C  Reactions:                                                             
+175LU C  (40CA,40CA') E=168 MEV, (P,P') E=2 MEV.                                
+175LU C  Measured level half-lives:                                             
+175LU*C  DOPPLER shift attenuation (DSAM) and recoil distance (RDM) methods     
+175LU2C  (1981Sk01).                                                            
+175LU C  (ALPHA,ALPHA') E=9.0 to 13.5 MEV. Measured DSIGMA(elast)/DSIGMA(inel). 
+175LU2C  (1978Br20).                                                            
+175LU C  (P,P') (D,D') E=4.5 MEV. (1959El42)                                    
+175LU C  Others: 1956Go47, 1956He78, 1956Hu49, 1958Ma36, 1960Be16, 1966Bo16,    
+175LUxC  1967Se09, 1970Ga19.                                                    
+175LU C  Values of BE2 and BM1 deduced for the GS band are in                   
+175LU2C  excellent agreement with those predicted by the                        
+175LU3C  rotational model with Q{-0}=7.42                                       
+175LU3C  and g{-K}-g{-R}=0.392.                                                 
+175LU CG M$From G(THETA) and multiple COULOMB excitation cross sections.        
+175LU CG MR$From G(THETA).                                                      
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+175LU CL J$From adopted levels.                                                 
+175LU CL T$Weighted average of DSAM and RDM values, except as noted.            
+175LU PN                                                                     5  
+175LU  L        0.0  7/2+              STABLE                                   
+175LU  L     113.80 89/2+              82 PS     3                              
+175LU2 L BE2=2.28 4                                                             
+175LU CL BE2$2.28 4, weighted average of 2.13 12 (1981Sk01), 2.283 46           
+175LU2CL (1978Br20) and 2.34 10 (1959El42).                                     
+175LU CL T$from BE2 and adopted G-ray properties. Other value: 95 PS 6 from     
+175LU2CL microwave method in 1971Da17.                                          
+175LU CL           BM1=0.103 12                                                 
+175LU  G      113.8 1   100.0 6M1+E2     0.45    2        2.52                  
+175LU  L     251.60 811/2+             32.4 PS   16                             
+175LU2 L BE2=0.586 14                                                           
+175LU CL BE2$0.586 14, weighted average of 0.58 4 (1981Sk01), 0.588 15          
+175LU2CL (1978Br20) and 0.57 8 (1959El42).                                      
+175LU CL T$weighted average of 29.1 PS 14 (from RDM) (1981Sk01) and 32.5 PS 10  
+175LU2CL (from BE2) and adopted properties.                                     
+175LU  G      137.8 1    74.5 5M1+E2     0.45    2        1.43                  
+175LU  G      251.6 1    57.4 5E2                        0.133                  
+175LU  L    412.49 1013/2+             12.7 PS   4                              
+175LU  G      160.9 1    42.1 4M1+E2     0.42    2      0.917                   
+175LU  G      298.7 1    82.8 7E2                      0.0782                   
+175LU  L    595.42 1115/2+             7.65 PS   13                             
+175LU  G      183.6 1    26.6 4M1+E2     0.40    4      0.633                   
+175LU  G      343.8 1    71.2 7E2                      0.0517                   
+175LU  L    800.09 1117/2+             4.05 PS   14                             
+175LU  G      204.7 1    10.7 3M1+E2     0.39    4      0.467                   
+175LU  G      387.6 1    45.5 6E2                       0.0368                  
+175LU  L   1024.55 1319/2+             2.25 PS   17                             
+175LU  G      224.5 1     4.1 3(M1+E2)                   0.29 10                
+175LU  G      429.1 1    23.8 5E2                       0.0278                  
+175LU  L   1268.81 1421/2+             1.52 PS   12                             
+175LU  G      244.3 1                                                           
+175LU  G      468.7 1    10.4 3E2                       0.0220                  
+175LU  L   1530.93 1423/2+             1.05 PS   9                              
+175LU  G      262.1 1                                                           
+175LU  G      506.4 1     3.6 3(E2)                     0.0182                  
+175LU  L   1810.91 17(25/2+)           0.72 PS   9                              
+175LU  G        280                                                            ?
+175LU  G      542.1 1                                                           
+175LU  L     2106.0 2(27/2+)                                                    
+175LU  G      575.1 1                                                           
+                                                                                
+175LU    176YB(P,2NG)                  1974WI06,1974FO01         04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
 175LU C  1974Wi06: E(P)=6.8-10 MEV. Measured GG coin and GG(T).                 
 175LU C  1974Fo01: E(P)=14-29 MEV. Measured GG coin, PG(T) and                  
 175LU2C  G(THETA). Deduced A2 and A4 coefficients.                              
-175LU C  Other: 1978Be38.                                                       
-175LU CL E$From a least-squares fit to G-ray energies.                          
-175LU CL E(A)$7/2[404]                                                          
-175LU CL E(B)$5/2[402]                                                          
-175LU CL E(C)$1/2[541]                                                          
-175LU CL E(D)$9/2[514]                                                          
-175LU CL E(E)$1/2[411]                                                          
-175LU CL E(F)$3/2[532]?                                                         
-175LU CL E(G)$3/2[411]?                                                         
-175LU CL E(H)$1/2[530]?                                                         
-175LU CL J(P)      Tentative spin, assumed from expected level energy.          
+175LU C  Others: 1978Be38, 1965Bj01.                                            
 175LU CG E$Values with uncertainties                                            
 175LU2CG are from 1974Wi06. Other values are from 1974Fo01.                     
 175LU CG RI$From 1974Fo01, at E(P)=16MEV. Measured at THETA=125 DEG.            
@@ -567,6 +1400,17 @@
 175LU CG RI(C)     RI(323.7G + 324.0G)=22.                                      
 175LU CG RI(D)     RI(343.46G + 343.7G)=548.                                    
 175LU CG RI(E)     RI(160.8G + 161.2G)=152.                                     
+175LU CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+175LU CL E(A)$7/2(404) band                                                     
+175LU CL E(B)$5/2(402) band                                                     
+175LU CL E(C)$1/2(541) band                                                     
+175LU CL E(D)$9/2(514) band                                                     
+175LU CL E(E)$1/2(411) band                                                     
+175LU CL E(F)$3/2(532)? band                                                    
+175LU CL E(G)$3/2(411)? band                                                    
+175LU CL E(H)$1/2(530)? band                                                    
+175LU CL J$From adopted level, except as noted.                                 
+175LU CL J(P)      Tentative spin, assumed from expected level energy.          
 175LU PN                                                                     5  
 175LU  G 181.8          13                                                      
 175LU  G 284.5          13                                                      
@@ -579,7 +1423,11 @@
 175LU  G      251.5 493                                                     &C  
 175LU  L     343.44 85/2+                                                   B   
 175LU  G     343.4610548     LT                                             DC  
-175LU  L     353.59 95/2-                                                   C   
+175LU  L     353.59 95/2-              1.3 US    1                          C   
+175LU CL J$By analogy to the 173YB isomer, which also supported by the large    
+175LU2CL partial cross section observed in 176YB(p,2n) reaction (1965Bj01).     
+175LU3CL 343G M1+E2 to 7/2+.                                                    
+175LU CL T$From 176YB(P,2NG) in 1965Bj01.                                       
 175LU  G     353.57101000                                                    C  
 175LU  L    370.89 13(1/2-)                                                 C   
 175LU  L    396.30 109/2-                                                   D   
@@ -649,8 +1497,10 @@
 175LU  L     845.1 11[13/2+]                                                B  ?
 175LU2 L FLAG=P$                                                                
 175LU  G      160.8  152     LT                                             EC  
+175LUF G FL=684.3                                                               
 175LU  L      863.3 6(15/2-)                                                D   
 175LU  G      178.5  38                                                      C  
+175LUF G FL=685.28                                                              
 175LU  G      333.3                                                             
 175LU3 G FLAG=Y$                                                                
 175LU  L      886.4 3(11/2-)                                                C   
@@ -667,6 +1517,7 @@
 175LU  G     246.151028                                                      C  
 175LU  L     1024.7 919/2+                                                  A   
 175LU  G      225.5  7                                                       C  
+175LUF G FL=799.2                                                               
 175LU  G      429.2  13                                                      C  
 175LU  L     1063.4 3(5/2)-                                                 F   
 175LU  G      548.6 4                                                        C  
@@ -674,20 +1525,24 @@
 175LU  L     1064.1 8(17/2-)                                                D   
 175LU  G      200.4  16                                                      C  
 175LU  G        379                                                             
+175LUF G FL=685.28                                                              
 175LU3 G FLAG=Y$                                                                
 175LU  L    1121.7 15[21/2-]                                                C  ?
 175LU2 L FLAG=P$                                                                
 175LU  G      323.7  22      LT                                             CC  
+175LUF G FL=798.0                                                               
 175LU  L     1150.8 3[3/2+]                                                 G   
 175LU  G      518.1 4                                                        C  
 175LU  G      524.0 4                                                        C  
 175LU  L    1167.1 15(15/2-)                                                C   
 175LU  G      369.1  10                                                      C  
+175LUF G FL=798.0                                                               
 175LU  L     1219.1 3[5/2+]                                                 G   
 175LU  G      461.6 4                                                        C  
 175LU  G      586.4 4                                                        C  
 175LU  L     1285.1 9(19/2-)                                                D   
 175LU  G      220.8  5                                                       C  
+175LUF G FL=1064.1                                                              
 175LU  G        422                                                             
 175LU3 G FLAG=Y$                                                                
 175LU  L     1315.5 3(3/2)-                                                 H  ?
@@ -699,205 +1554,13 @@
 175LU  G      961.9 4                                                       &   
 175LU  L    1363.4 10[15/2+]                                                E  ?
 175LU2 L FLAG=P$                                                                
-175LU  G      343.7  548     LT                                             DC  
+175LU  G      343.7  548     LT                                                 
                                                                                 
-175LU    174YB(3HE,D)                  1971ON02                  93NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU C  174YB 96% enriched targets. E(3HE)=28 MEV.                             
-175LU*C  Magnetic spectrograph (FWHM=15-20 KEV). Measured deuteron spectra at   
-175LU2C  eight different angles between 10 DEG and 90 DEG. DWBA analysis of     
-175LU3C  angular distributions. Assignments of L values are based on DWBA       
-175LU4C  calculations and on a comparison between cross sections for the        
-175LU5C  (3HE,D) and (ALPHA,T) reactions. These cross sections show             
-175LU6C  a strong L-transfer                                                    
-175LU7C  dependence. Band assignments are given on the bases of the             
-175LU8C  the NILSSON model and on the energy systematics of NILSSON orbitals    
-175LU9C  in the neighboring 173LU and 175LU isotopes.                           
-175LU CL E$DE AP 2 KEV for strongly populated states.                           
-175LU CL J$From adopted levels. Given only for states where an L assignment has 
-175LU2CL been made.                                                             
-175LU CL S$S=DSIGMA(exp)/2DSIGMA(DWBA) normalized to the theoretical value      
-175LU2CL for the 5/2+,5/2[402] state in 173LU and 177LU.                        
-175LU CL E(A)$7/2[404]                                                          
-175LU CL E(B)$1/2[541]                                                          
-175LU CL E(C)$3/2[532]                                                          
-175LU CL E(D)$1/2[530]                                                          
-175LU  L 0           7/2+                              4        0.78        A   
-175LU  L 347         5/2+& 1/2-& 5/2-                  1,2,3                    
-175LU CL           Multiplet, JPI=5/2+ member of 5/2[402] and JPI=1/2- and 5/2- 
-175LU2CL members of 1/2[541].                                                   
-175LU CL S$0.71 for L=1, 1.2 for L=2 and 1.51 for L=3                           
-175LU2CL provided the entire cross section for this multiplet corresponds       
-175LU3CL to the respective L value.                                             
-175LU  L 417         (9/2)-                            5        1.14        B   
-175LU  L 518         3/2- & 11/2-                      1,5                      
-175LU CL           Multiplet, JPI=3/2- member of 1/2[541] and JPI=11/2-         
-175LU2CL member of 9/2[541].                                                    
-175LU CL S$0.17 for L=1, 2.6 for L=5,                                           
-175LU2CL provided the entire cross section for this multiplet corresponds       
-175LU3CL to the respective L value.                                             
-175LU  L 634                                                                    
-175LU  L 674                                                                    
-175LU  L 762                                                                    
-175LU  L 881       AP                                                           
-175LU  L 960       AP                                                           
-175LU  L 1001        (3/2-)                            (1)      0.02        C   
-175LU  L 1066        (5/2)-                            3        0.14        C   
-175LU  L 1168        (7/2)-                            3        0.006       C   
-175LU  L 1223                                                                   
-175LU  L 1273        (9/2)-                            5        0.42        C   
-175LU  L 1320        (3/2)-                            1        0.45        D   
-175LU  L 1349        (3/2+)                            (2)      0.32            
-175LU  L 1418        (7/2)-                            3        0.57        D   
-175LU  L 1516                                                                   
-175LU  L 1563                                                                   
-175LU  L 1611                                                                   
-175LU  L 1642        (11/2-)                           (5)      0.32        D   
-175LU  L 1769      AP                                                           
-175LU  L 1803      AP                                                           
-175LU  L 1902      AP                                                           
-175LU  L 1977                                                                   
-                                                                                
-175LU    174YB(A,T)                    1971ON02                  93NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU C  174YB 96% enriched targets. E(ALPHA)=30 MEV.                           
-175LU*C  Magnetic spectrograph(FWHM=15-20 KEV). Measured triton                 
-175LU2C  spectra at two angles.                                                 
-175LU3C  Most L values are based on the ratios between (3HE,D) and (A,T)        
-175LU4C  cross sections. These ratios show a strong L-transfer dependence.      
-175LU5C  Band assignments are based on                                          
-175LU6C  the NILSSON model and on the energy systematics of NILSSON orbitals    
-175LU7C  in the neighboring 173LU and 175LU isotopes.                           
-175LU CL E$DE AP 2 KEV for strongly populated states.                           
-175LU CL J$From adopted levels. Given only for states where an L assignment has 
-175LU2CL been made.                                                             
-175LU CL S$S=DSIGMA(exp)/2DSIGMA(DWBA) normalized to the theoretical            
-175LU*CL value for the 5/2+,5/2[402] state in 173LU and 175LU.                  
-175LU CL E(A)$7/2[404]                                                          
-175LU CL E(B)$1/2[541]                                                          
-175LU CL E(C)$3/2[532]                                                          
-175LU CL E(D)$1/2[530]                                                          
-175LU  L 0           7/2+                              4        0.77        A   
-175LU  L 116         9/2+                              4        0.048       A   
-175LU CL L         based on exp ^S.                                             
-175LU  L 347         5/2+& 1/2-& 5/2-                  1,2,3                    
-175LU CL           Multiplet, JPI=5/2+ member of 5/2[402] and JPI=1/2- and 5/2- 
-175LU2CL members of 1/2[541].                                                   
-175LU CL S$0.90 for L=1, 1.05 for L=2 and 0.86 for L=3                          
-175LU2CL provided the entire cross section for this multiplet corresponds to    
-175LU3CL the respective L value.                                                
-175LU  L 418         (9/2)                             5        1.06        B   
-175LU  L 529         3/2- & (11/2-)                     1,5                     
-175LU CL           Multiplet, JPI=3/2- member of 1/2[541] and JPI=11/2- member  
-175LU2CL of 9/2[514].                                                           
-175LU CL S$0.48 for L=1 and 0.86 for L=5                                        
-175LU2CL provided the entire cross section for this multiplet corresponds to    
-175LU3CL the respective L value.                                                
-175LU  L 635                                                                    
-175LU  L 679                                                                    
-175LU  L 761                                                                    
-175LU  L 866       AP                                                           
-175LU  L 891                                                                    
-175LU  L 1068        (5/2)-                            3        0.05        C   
-175LU  L 1180      AP(7/2)-                            3        0.01        C   
-175LU  L 1222                                                                   
-175LU  L 1270        (9/2)-                            5        0.35        C   
-175LU  L 1317        (3/2)-                            1        0.11        D   
-175LU  L 1346        (3/2+)                            (2)      0.19            
-175LU  L 1415        (7/2)-                            3        0.42        D   
-175LU  L 1437      AP                                                           
-175LU  L 1513                                                                   
-175LU  L 1566                                                                   
-175LU  L 1609                                                                   
-175LU  L 1638        (11/2-)                           (5)      0.08        D   
-175LU  L 1704        (9/2-)                            (5)      0.11        D   
-175LU  L 1752      AP                                                           
-175LU  L 1797                                                                   
-175LU  L 1899                                                                   
-                                                                                
-175LU    175LU(G,G')                   1962DE02                  93NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU C  Moving source, centrifuge method. Lu{-2}O{-3} powder scatterer.        
-175LU2C  Scintillator detector.                                                 
-175LU  L 343.4       5/2+              0.33 NS   3                              
-175LU CL T$from TAU(343G)=0.47 NS 4, using WIDTHG0**2/WIDTH and                 
-175LU2CL adopted WIDTHG0/WIDTH=0.887 3.                                         
-175LU  G 343.4                                                                  
-175LU CG MR$from G(THETA) A2=-0.20 28 the following limits are obtained:        
-175LU2CG -0.3 LE MR LE 0.1 or -30 LE MR LE -2.                                  
-                                                                                
-175LU    COULOMB EXCITATION            1981SK01,1978BR20,1959EL4293NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
-175LU C  All data are from 1981Sk01, except as noted otherwise.                 
-175LU C  Reactions:                                                             
-175LU C  (40CA,40CA') E=168 MEV, (P,P') E=2 MEV.                                
-175LU C  Measured level half-lives:                                             
-175LU*C  DOPPLER shift attenuation (DSAM) and recoil distance (RDM) methods     
-175LU2C  (1981Sk01).                                                            
-175LU C  (ALPHA,ALPHA') E=9.0 to 13.5 MEV. Measured DSIGMA(elast)/DSIGMA(inel). 
-175LU2C  (1978Br20).                                                            
-175LU C  (P,P') (D,D') E=4.5 MEV. (1959El42)                                    
-175LU C  Others: 1956Go47, 1956He78, 1956Hu49, 1958Ma36, 1960Be16, 1966Bo16,    
-175LUxC  1967Se09, 1970Ga19.                                                    
-175LU C  Values of BE2 and BM1 deduced for the GS band are in                   
-175LU2C  excellent agreement with those predicted by the                        
-175LU3C  rotational model with Q{-0}=7.42                                       
-175LU3C  and g{-K}-g{-R}=0.392.                                                 
-175LU CL E$From a least-squares fit to G-ray energies.                          
-175LU CL J$From adopted levels.                                                 
-175LU CL T$Weighted average of DSAM and RDM values, unless otherwise            
-175LU2CL specified.                                                             
-175LU CG M$From G(THETA) and multiple COULOMB excitation cross sections.        
-175LU CG MR$From G(THETA).                                                      
-175LU PN                                                                     5  
-175LU  L        0.0  7/2+              STABLE                                   
-175LU  L     113.80 89/2+              77.8 PS   10                             
-175LU2 L BE2=2.28 4                                                             
-175LU CL BE2$weighted average of 2.13 12 (1981Sk01), 2.283 46 (1978Br20) and    
-175LU2CL 2.34 10 (1959El42).                                                    
-175LU CL T$from BE2.                                                            
-175LU CL           BM1=0.103 12                                                 
-175LU  G      113.8 1   100.0 6M1+E2     0.45    2        2.52                  
-175LU  L     251.60 811/2+             32.1 PS   21                             
-175LU2 L BE2=0.586 14                                                           
-175LU CL BE2$weighted average of 0.58 4 (1981Sk01), 0.588 15 (1978Br20) and     
-175LU2CL 0.57 8 (1959El42).                                                     
-175LU CL T$weighted average of 29.1 PS 14 (from RDM) and 33.6 PS 10 (from BE2). 
-175LU  G      137.8 1    74.5 5M1+E2     0.45    2        1.43                  
-175LU  G      251.6 1    57.4 5E2                        0.133                  
-175LU  L    412.49 1013/2+             12.7 PS   4                              
-175LU  G      160.9 1    42.1 4M1+E2     0.42    2      0.917                   
-175LU  G      298.7 1    82.8 7E2                      0.0782                   
-175LU  L    595.42 1115/2+             7.65 PS   13                             
-175LU  G      183.6 1    26.6 4M1+E2     0.40    4      0.633                   
-175LU  G      343.8 1    71.2 7E2                      0.0517                   
-175LU  L    800.09 1117/2+             4.05 PS   14                             
-175LU  G      204.7 1    10.7 3M1+E2     0.39    4      0.467                   
-175LU  G      387.6 1    45.5 6E2                       0.0368                  
-175LU  L   1024.55 1319/2+             2.25 PS   17                             
-175LU  G      224.5 1     4.1 3(M1+E2)                   0.29 10                
-175LU  G      429.1 1    23.8 5E2                       0.0278                  
-175LU  L   1268.81 1421/2+             1.52 PS   12                             
-175LU  G      244.3 1                                                           
-175LU  G      468.7 1    10.4 3E2                       0.0220                  
-175LU  L   1530.93 1423/2+             1.05 PS   9                              
-175LU  G      262.1 1                                                           
-175LU  G      506.4 1     3.6 3(E2)                     0.0182                  
-175LU  L   1810.91 17(25/2+)           0.72 PS   9                              
-175LU  G        280                                                            ?
-175LU  G      542.1 1                                                           
-175LU  L     2106.0 2(27/2+)                                                    
-175LU  G      575.1 1                                                           
-                                                                                
-175LU    176LU(D,T)                    1971MI01                  93NDS    199311
-175LU  H TYP=FUL$AUT=A. O. MACCHIAVELLI and E. BROWNE$CIT=NDS 69,903 (1993)$    
-175LU2 H CUT=1-MAY-1993$                                                        
+175LU    176LU(D,T)                    1971MI01                  04NDS    200410
+175LU  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 102, 719 (2004)$            
+175LU2 H CUT=1-Jun-2004$                                                        
 175LU C  Enriched 176LU targets. E(D)=12MEV. Triton spectra measured at         
-175LU2C  THETA=75DEG, 95DEG and 130DEG. Magnetic spectrograph.                  
+175LU2C  THETA=75 DEG, 95 DEG and 130 DEG. Magnetic spectrograph.               
 175LU3C  FWHM AP 17 KEV (estimated by evaluator).                               
 175LU CL J$From adopted levels for GS band, otherwise from cross sections       
 175LU2CL predicted by the NILSSON model.                                        
