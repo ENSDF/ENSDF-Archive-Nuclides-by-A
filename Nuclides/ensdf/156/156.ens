@@ -1,0 +1,549 @@
+156      COMMENTS                                                03NDS    200308
+156   C  TITL      NUCLEAR DATA SHEETS FOR A=156                                
+156   C  AUTH      C. W. REICH                                                  
+156   C  INST$IDAHO NATIONAL ENGINEERING AND ENVIRONMENTAL LABORATORY           
+156  #C                      IDAHO FALLS, IDAHO 83415                           
+156  #C                                                                         
+156  #C                       UNDER SUBCONTRACT WITH                            
+156  #C                                                                         
+156  #C                    NATIONAL NUCLEAR DATA CENTER                         
+156  #C                   BROOKHAVEN NATIONAL LABORATORY                        
+156  #C                       UPTON, NEW YORK 11973                             
+156   C  ABST      ALL THE KNOWN NUCLEAR-STRUCTURE INFORMATION ON THE A=156     
+156  2C   NUCLIDES FROM 156ND THROUGH 156TA HAS BEEN REVIEWED. THESE DATA       
+156  3C   ARE SUMMARIZED AND PRESENTED, TOGETHER WITH ADOPTED LEVEL SCHEMES     
+156  4C   AND PROPERTIES BASED ON AN EVALUATION OF THEM.                        
+156   C  CUT       DATA AVAILABLE PRIOR TO November, 2002 HAVE BEEN CONSIDERED. 
+156   C  CIT                                                                    
+156   C  ACKN      THE EVALUATOR WISHES TO ACKNOWLEDGE HELPFUL COMMENTS FROM    
+156  2C   AND DISCUSSIONS WITH ^Y. A. AKOVALI, ^G. AUDI,                        
+156  3C   ^D. ^G. BURKE, E. P. GRIGORIEV,                                       
+156  3C   I. N. IZOSIMOV, V. ^G. KALINNIKOV, J. KLORA, ^B. SINGH, ^N. STONE,    
+156  4C   ^A. M. SUKHOVOJ, ^T. von ^Egidy, ^D. F. WINCHELL AND J. L. WOOD.      
+156  5C   SPECIAL THANKS ARE DUE TO R. ^G. HELMER FOR VALUABLE ASSISTANCE IN    
+156  6C   ALL ASPECTS OF THIS EVALUATION AND FOR NUMEROUS HELPFUL DISCUSSIONS.  
+156   C  FUND      WORK SUPPORTED BY THE U. S. Department of Energy UNDER       
+156  2C   A SUBCONTRACT WITH THE National Nuclear Data Center AT THE            
+156  3C   Brookhaven National Laboratory.                                       
+156   C  COMM      IN THIS EVALUATION, THE FOLLOWING EXPRESSION WAS USED TO     
+156  2C   IN THE DETERMINATION OF THE ROTATIONAL-BAND PARAMETERS ^A AND ^B,     
+156  3C   WHERE IT WAS DEEMED APPROPRIATE TO QUOTE THEM:                        
+156   C                                                                         
+156  #C                                                                         
+156  #C            E(J)=^A[J(J+1)-K{+2}] + ^B[J(J+1)-K{+2}]{+2},                
+156  #C                                                                         
+156  #C   with THE FOLLOWING EXPRESSIONS ADDED AS NEEDED FOR K=1 AND K=2 BANDS: 
+156  #C                                                                         
+156  #C            +(-1){+(J+1)}^A{-2}J(J+1), FOR K=1   AND                     
+156  #C                                                                         
+156  #C            +(-1){+J}^A{-4}(J-1)J(J+1)(J+2), FOR K=2.                    
+156  #C                                                                         
+156   C            DURING THE COURSE OF THIS EVALUATION, SEVERAL ITEMS WERE     
+156  2C   IDENTIFIED WHICH MERIT FURTHER STUDY. SOME OF THESE ARE AS FOLLOWS:   
+156  #C        THE SOURCE OF THE EXPERIMENTAL g-FACTORS GIVEN IN THE THEORETICAL
+156  4C      STUDY OF THE EXCITED STATES IN 156ND IS NOT KNOWN TO THE EVALUATOR.
+156  #C        THE ASSIGNING OF A CONFIGURATION TO THE 156PM GS AND RELATING IT 
+156  6C      TO THE 26.7-S ACTIVITY PRESENT PROBLEMS.                           
+156  #C        FOR THE FIRST TIME, EXTENSIVE (D,P) AND (D,T) DATA ARE AVAILABLE 
+156  8C      FOR THE 156GD LEVELS. HOWEVER, FROM THESE DATA, IT IS NOT POSSIBLE 
+156  9C      TO EXTRACT SPECTROSCOPIC FACTORS AND L VALUES FOR THE TRANSFERRED  
+156  AC      NUCLEONS, WHICH LIMITS THE UTILITY OF THESE DATA.                  
+156  #C        THE |g BRANCHING OF THE 828.7-KEV, SECOND 2+, LEVEL IN 156DY     
+156  CC      REMAINS UNCLEAR. IN VIEW OF THE CURRENT DEBATE                     
+156  DC      REGARDING THE NATURE OF THE                                        
+156  DC      COLLECTIVE POSITIVE-PARITY STATES IN THE ISOTONIC NUCLIDE, 152SM,  
+156  EC      A CLARIFICATION OF THIS BRANCHING IS NEEDED. IN THIS REGARD, A     
+156  FC      REMEASUREMENT OF THE B(E2)|^ VALUE TO THIS LEVEL WOULD BE HELPFUL; 
+156  GC      SIMILARLY, THE DECAY OF THE 2+ LEVEL AT 890 KEV IN 156DY IS NOT    
+156  HC      THAT EXPECTED FOR THE BANDHEAD OF A GAMMA VIBRATION,               
+156  IC      SUGGESTING A MORE COMPLICATED STRUCTURE. TO ADDRESS THIS, IT IS    
+156  JC      DESIRABLE TO HAVE, AMONG OTHER ITEMS, MORE DEFINITIVE              
+156  KC      MULTIPOLARITIES FOR THE |g's DEEXCITING THIS LEVEL AND THE         
+156  LC      HIGHER-SPIN BAND MEMBERS.                                          
+156  #C        THE SITUATION REGARDING THE ISOMERIC LEVELS IN 156HO IS          
+156  NC      NOW GREATLY CLARIFIED, WITH JPI VALUES                             
+156  NC      OF 4-, 1- AND 9+, RESPECTIVELY, BEING                              
+156  OC      ASSIGNED TO THE GROUND STATE, THE FIRST EXCITED STATE AND ANOTHER  
+156  PC      EXCITED STATE WHOSE ENERGY IS NOT PRESENTLY ESTABLISHED. SOME OF   
+156  QC      THE DECAY PROPERTIES OF THIS LATTER LEVEL ARE NOT YET CLEAR,       
+156  RC      ALTHOUGH THEY ARE PRESENTLY UNDER INVESTIGATION.                   
+156   C  CIT$NDS 99, 753 (2003)                                                 
+                                                                                
+156      REFERENCES                                              03NDS    200308
+156    R 1949BU01 JOUR PHRVA 75 1276                                            
+156    R 1950WI13 JOUR PHRVA 79 815                                             
+156    R 1955HA52 JOUR PHRVA 99 1415                                            
+156    R 1957MI01 JOUR PHRVA 106 1232                                           
+156    R 1957MI67 JOUR PHRVA 108 989                                            
+156    R 1958GA27 JOUR PHRVA 111 1282                                           
+156    R 1958NA01 JOUR NUPHA 5 401                                              
+156    R 1959BE57 JOUR NUPHA 12 413                                             
+156    R 1959BI10 JOUR PHRVA 116 730                                            
+156    R 1959HA07 JOUR ZEPYA 155 609                                            
+156    R 1959HA08 JOUR NUPHA 12 389                                             
+156    R 1959HE44 JOUR PHRVA 113 1090                                           
+156    R 1959OF11 JOUR PHRVA 115 412                                            
+156    R 1960AL33 JOUR JINCA 15 222                                             
+156    R 1960EL07 JOUR NUPHA 19 523                                             
+156    R 1960GR24 JOUR DANKA 133 564                                            
+156    R 1960KN01 CONF Kingston(Nucl.Struct.) p.576                             
+156    R 1960MO14 JOUR NSENA 8 183                                              
+156    R 1960NA13 JOUR NUPHA 21 631                                             
+156    R 1960WA09 JOUR ZENAA 15 276                                             
+156    R 1961BA32 JOUR IANFA 25 194                                             
+156    R 1961BA38 CONF Manchester(Rutherford Jubilee Intern Conf) P283,Bauer    
+156    R 1961CL02 JOUR NUPHA 22 598                                             
+156    R 1961GO09 JOUR NUPHA 26 250                                             
+156    R 1961GR31 JOUR DANKA 141 59                                             
+156    R 1961HA23 JOUR PHRVA 123 1758                                           
+156    R 1961SC19 JOUR ZENAA 16 927                                             
+156    R 1961ST15 JOUR IANFA 25 813                                             
+156    R 1962AF01 JOUR ZETFA 43 1604                                            
+156    R 1962BA38 JOUR PHRVA 128 751                                            
+156    R 1962CA21 REPT ANL-6589                                                 
+156    R 1962EW01 JOUR NUPHA 29 153                                             
+156    R 1962GR33 JOUR IANFA 26 1119                                            
+156    R 1962JU09 JOUR NUIMA 15 1                                               
+156    R 1962LO01 JOUR NUPHA 30 452                                             
+156    R 1963BJ04 JOUR NUPHA 44 280                                             
+156    R 1963DA18 JOUR ZETFA 45 1858                                            
+156    R 1963FO02 JOUR NUPHA 40 24                                              
+156    R 1963GR04 JOUR PHRVA 129 1772                                           
+156    R 1963GU04 JOUR PHRVA 131 301                                            
+156    R 1963LI11 JOUR PHRVA 132 2582                                           
+156    R 1963MO14 JOUR NUPHA 46 210                                             
+156    R 1963TH02 JOUR NUPHA 41 380                                             
+156    R 1964AB03 JOUR IUZFA 8 42                                               
+156    R 1964AL25 JOUR IANFA 28 229                                             
+156    R 1964DA08 THESIS W R Daniels,Univ New Mexico,LA(MS)-3104                
+156    R 1964DE07 JOUR PHRVA 134 B1032                                          
+156    R 1964EW02 JOUR PHRVA 135 A358                                           
+156    R 1964EW04 JOUR CJPHA 42 2286                                            
+156    R 1964NO11 JOUR ZAPHA 17 452                                             
+156    R 1964PE17 JOUR PHRVA 136 B330                                           
+156    R 1964ST07 JOUR PHRVA 134 B68                                            
+156    R 1965CAZZ REPT USNRDL-TR-868                                            
+156    R 1965FI03 JOUR PHLTA 17 326                                             
+156    R 1965GR34 REPT IITRI-1193-53,Vol1,2                                     
+156    R 1965ME08 JOUR NUPHA 74 113                                             
+156    R 1965WI08 JOUR PHLTA 15 143                                             
+156    R 1965YO04 JOUR NUPHA 73 273                                             
+156    R 1965ZH02 JOUR YAFIA 2 956                                              
+156    R 1966AB02 JOUR JOPQA 27 5                                               
+156    R 1966BJ01 JOUR NUPHA 86 145                                             
+156    R 1966DA05 JOUR NUPHA 79 374                                             
+156    R 1966DA19 JOUR JINCA 28 2424                                            
+156    R 1966DZ08 JOUR IANFA 30 394                                             
+156    R 1966GRZX CONF Moscow P41                                               
+156    R 1966HA08 JOUR PHLTA 20 32                                              
+156    R 1966HA26 JOUR NUPHA 82 614                                             
+156    R 1966LA11 JOUR JOPQA 27 116                                             
+156    R 1966LO11 JOUR NUPHA 88 624                                             
+156    R 1966MC07 JOUR NUPHA 82 372                                             
+156    R 1966MO01 JOUR NUPHA 75 385                                             
+156    R 1966NE06 JOUR ZENAA 21 1328                                            
+156    R 1967AV03 JOUR YAFIA 5 16                                               
+156    R 1967BL05 JOUR NUPAB A91 576                                            
+156    R 1967BO32 JOUR IANFA 31 55                                              
+156    R 1967GE07 JOUR PHRVA 157 1043                                           
+156    R 1967HA38 JOUR IANFA 31 68                                              
+156    R 1967KE15 JOUR NUPAB A105 522                                           
+156    R 1967ST17 JOUR PHRVA 158 1118                                           
+156    R 1967SU01 JOUR NUPAB 90 449                                             
+156    R 1967VA23 JOUR NUPAB A102 369                                           
+156    R 1967WA18 JOUR PRLTA 19 1247                                            
+156    R 1967WO06 JOUR PHRVA 160 866                                            
+156    R 1968AL01 JOUR NUPAB A108 145                                           
+156    R 1968AN09 JOUR PYLBB 27B 502                                            
+156    R 1968EJ01 JOUR JUPSA 24 1189                                            
+156    R 1968GO38 JOUR IANFA 32 1719                                            
+156    R 1968GR08 JOUR NUPAB A110 385                                           
+156    R 1968GR32 JOUR NDSAA A5 1                                               
+156    R 1968HE23 JOUR ZEPYA 217 438                                            
+156    R 1968KU03 JOUR PHRVA 165 1352                                           
+156    R 1968PE05 JOUR PYLAA 27A 189                                            
+156    R 1968SPZZ REPT IN-1218 P123                                             
+156    R 1968TO16 CONF Asilomar(HyperfineStructure) P245                        
+156    R 1968WA08 JOUR ZEPYA 211 304                                            
+156    R 1968WE17 JOUR ZEPYA 216 459                                            
+156    R 1968WI16 JOUR PHRVA 174 1544                                           
+156    R 1969BAZS CONF Studsvik(Neutron Capture Gamma-Ray Spectrosc),P147       
+156    R 1969BE17 JOUR NUPAB A129 571                                           
+156    R 1969BH02 JOUR PHRVA 188 1919                                           
+156    R 1969BR18 JOUR NUPAB A135 561                                           
+156    R 1969DI02 JOUR PRLTA 22 546                                             
+156    R 1969GR32 JOUR YAFIA 10 929                                             
+156    R 1969GUZW REPT UCID-15439                                               
+156    R 1969NI11 JOUR PYLBB 30B 169                                            
+156    R 1969NO05 JOUR NUPAB A138 231                                           
+156    R 1969WIZX THESIS J B Wilhelmy, UCRL-18978                               
+156    R 1970AD09 JOUR PHSTB 2 96                                               
+156    R 1970AG02 JOUR IANFA 34 435                                             
+156    R 1970BE36 JOUR NUPAB A151 401                                           
+156    R 1970BE87 JOUR CJPHA 48 2542                                            
+156    R 1970BO29 JOUR PRVCA C2 1951                                            
+156    R 1970CHZH CONF Leysin Vol2 P883, CERN 70-30                             
+156    R 1970DA25 JOUR ZETFA 58 456                                             
+156    R 1970FU06 JOUR NUPAB A153 337                                           
+156    R 1970JO20 JOUR PRVCA C2 1451                                            
+156    R 1970MI09 JOUR NUPAB A150 161                                           
+156    R 1970MO39 REPT JINR P6-5201                                             
+156    R 1970NO01 JOUR NUPAB A142 577                                           
+156    R 1970PE10 JOUR PRVCA C2 587                                             
+156    R 1970RA37 JOUR NUIMA 87 7                                               
+156    R 1970RU09 JOUR NUPAB A158 546                                           
+156    R 1970SCZO REPT BMBW-FBK-70-30                                           
+156    R 1970TO11 JOUR JUPSA 29 9                                               
+156    R 1970TOZS CONF Leysin Vol1 P533, CERN-70-30                             
+156    R 1970WA26 JOUR ZEPYA 238 69                                             
+156    R 1970WI16 JOUR PRLTA 25 1122                                            
+156    R 1971BA28 JOUR JINCA 33 589                                             
+156    R 1971FL09 JOUR PRLTA 27 1235                                            
+156    R 1971FU12 JOUR JUPSA 31 632                                             
+156    R 1971ISZP REPT NP-19155 P41                                             
+156    R 1971KEZQ JOUR PHCAA 27 58,D Kessler,10/26/71                           
+156    R 1971MC01 JOUR ZEPYA 241 103                                            
+156    R 1971MC13 JOUR PRVCA C4 542                                             
+156    R 1971RU05 JOUR NUPAB A167 401                                           
+156    R 1971SU01 JOUR JUPSA 30 602                                             
+156    R 1971TO10 JOUR PRVCA C4 2223                                            
+156    R 1971TOZR REPT ORNL-4706,P15,Toth,10/12/71                              
+156    R 1972EL07 JOUR NUPAB A187 473                                           
+156    R 1972EM01 JOUR NSENA 48 319                                             
+156    R 1972HA17 JOUR PRVCA C5 899                                             
+156    R 1972HA29 JOUR PRVCA C5 1800                                            
+156    R 1972HO08 JOUR PRVCA C5 1015                                            
+156    R 1972ISZT REPT INSJ 1972 Ann Rept,P52                                   
+156    R 1972KL01 JOUR ZEPYA 253 1                                              
+156    R 1972KLZV REPT ORNL-4791,P8,A Kluk,10/6/72                              
+156    R 1972RU07 JOUR NUPAB A191 545                                           
+156    R 1972SI04 JOUR NUPAB A179 609                                           
+156    R 1972WA29 JOUR NUPAB A196 9                                             
+156    R 1972WAZA REPT AECL-4314,P8,12/15/72                                    
+156    R 1973BE43 JOUR ZEPYA 263 201                                            
+156    R 1973FL04 JOUR PRVCA C8 806                                             
+156    R 1973HAWB CONF Munich(Nucl Phys) Proc,Vol1,P294,Hamilton                
+156    R 1973LIZO CONF Munich(Nucl Phys),Vol1 P188                              
+156    R 1973MU14 REPT BNL-325, VOL.1 (1973)                                    
+156    R 1973RA10 JOUR PRVCA C7 1995                                            
+156    R 1973RY02 JOUR NUPAB A207 513                                           
+156    R 1973ST22 JOUR PRVCA C8 1448                                            
+156    R 1973TA30 JOUR ADNDA 12 101                                             
+156    R 1973TAZH REPT COO-1265-142 P111                                        
+156    R 1973TO02 JOUR PRVCA C7 2010                                            
+156    R 1974AN03 JOUR NUPAB A219 141                                           
+156    R 1974AR23 JOUR NUPAB A233 385                                           
+156    R 1974CLZX CONF Rochester(Phys,Chem of Fission),Vol2 P221                
+156    R 1974ELZW THESIS D Elmore,Univ Rochester                                
+156    R 1974GO14 JOUR PYLBB 49B 338                                            
+156    R 1974GU08 JOUR PRVCA C10 943                                            
+156    R 1974HAXZ REPT ORNL-4937 P134                                           
+156    R 1974HE28 JOUR ADNDA 14 613                                             
+156    R 1974KL09 JOUR PRVCA C10 1451                                           
+156    R 1974LI04 JOUR PYLBB 49B 161                                            
+156    R 1974SC03 JOUR ZENAA 29 17                                              
+156    R 1974SO02 JOUR PYLBB 49B 109                                            
+156    R 1975AG02 JOUR NUPAB A252 293                                           
+156    R 1975AL26 JOUR IANFA 39 1661                                            
+156    R 1975BI13 JOUR NUPAB A251 169                                           
+156    R 1975EB06 JOUR PYLBB 58B 428                                            
+156    R 1975EL06 JOUR ZEPYA A274 113                                           
+156    R 1975GR44 JOUR FECAA 4 971                                              
+156    R 1975IWZY REPT LBL-4000,P16                                             
+156    R 1975KH03 JOUR JPHGB G1 727                                             
+156    R 1975UL01 JOUR JPHGB G1 476                                             
+156    R 1975VIZP REPT 1974 Annual,Univ Notre Dame,P150                         
+156    R 1975WA15 JOUR IANFA 39 44                                              
+156    R 1976EL13 JOUR NUPAB A271 133                                           
+156    R 1976FL15 JOUR PRVCA C14 1224                                           
+156    R 1976GR03 JOUR PRVCA C13 2224                                           
+156    R 1976GR20 JOUR APOBB B7 507                                             
+156    R 1976IWZZ REPT INS 1975 Annual,P40,Iwata                                
+156    R 1976KO25 JOUR PYLBB 65B 116                                            
+156    R 1976SU05 JOUR PYLBB 62B 283                                            
+156    R 1976YA11 JOUR JUPSA 41 1843                                            
+156    R 1977CO22 JOUR PRVCA C16 2019                                           
+156    R 1977DE28 JOUR NUPAB A290 173                                           
+156    R 1977FI01 JOUR PRVCA C15 921                                            
+156    R 1977GU09 JOUR PRVCA C16 427                                            
+156    R 1977HA48 JOUR NUPAB A293 1                                             
+156    R 1977KE06 JOUR NUPAB A278 109                                           
+156    R 1977KO04 JOUR PRVCA C15 1947                                           
+156    R 1977PL05 JOUR ZPAAD A283 349                                           
+156    R 1977PLZX CONF Dresden (High-Spin States),ZfK-336,P72,Ploszajczak       
+156    R 1977RO08 JOUR PRVCA C15 1671                                           
+156    R 1977RO26 JOUR PRVCA C16 2208                                           
+156    R 1977RO27 JOUR PRVCA C16 2218                                           
+156    R 1977SI18 JOUR NUPAB A291 443                                           
+156    R 1977WO02 JOUR NUPAB A278 87                                            
+156    R 1978DE02 JOUR ZPAAD A284 267                                           
+156    R 1978KO15 JOUR PTPKA 59 435                                             
+156    R 1978PE01 JOUR ZPAAD A285 67                                            
+156    R 1978SC10 JOUR NUPAB A299 189                                           
+156    R 1979BO29 JOUR YAFIA 30 593                                             
+156    R 1979HO10 JOUR ZPAAD A291 53                                            
+156    R 1979REZU JOUR BAPSA 24 835,EC2,Rekstad                                 
+156    R 1979RI17 JOUR CZYPA B29 620                                            
+156    R 1979WA12 JOUR NUPAB A332 433                                           
+156    R 1979ZOZY REPT Texas A-M,Cyclotron Inst,1978 Prog,P33,Zolnowski         
+156    R 1980AFZZ REPT GSI-tr-80/3,Afanasev                                     
+156    R 1980BY02 JOUR JPQCA 10 98                                              
+156    R 1980DE34 JOUR PYLBB 96 39                                              
+156    R 1980DI15 JOUR NUPAB 345 72                                             
+156    R 1980IW04 JOUR JUPSA 49 2114                                            
+156    R 1980ZO02 JOUR PRVCA C21 2556                                           
+156    R 1981BU24 JOUR IANFA 45 2133                                            
+156    R 1981BUZJ CONF Samarkand,P117,Budzyak                                   
+156    R 1981BY02 JOUR PYLBB 102 235                                            
+156    R 1981CH07 JOUR JPHGB 7 837                                              
+156    R 1981EK03 JOUR ZPAAD 302 181                                            
+156    R 1981GA36 JOUR IANFA 45 2107                                            
+156    R 1981GAZR CONF Samarkand,P114,Ganbaatar                                 
+156    R 1981GO13 JOUR PYLBB 103 291                                            
+156    R 1981HA31 JOUR PHSTB 24 145                                             
+156    R 1981HO10 JOUR ZPAAD 299 281                                            
+156    R 1981HOZM CONF Helsingor Vol1 P190, CERN 81-09                          
+156    R 1981KO03 JOUR NUPAB 352 191                                            
+156    R 1981LI09 JOUR PRVCA 23 2078                                            
+156    R 1981MC06 JOUR PRVCA 23 1926                                            
+156    R 1981ME09 JOUR PHSTB 24 249                                             
+156    R 1981SU07 JOUR PHSTB 24 298                                             
+156    R 1982BA28 JOUR NUPAB 380 189                                            
+156    R 1982BE46 JOUR NUPAB 389 158                                            
+156    R 1982CL04 JOUR PRVCA 26 1636                                            
+156    R 1982HA13 JOUR PRVCA 25 1699                                            
+156    R 1982IS05 JOUR PRVCA 25 3184                                            
+156    R 1982LO05 JOUR PHSTB 25 459                                             
+156    R 1982LU03 JOUR NUPAB 379 125                                            
+156    R 1982RI08 JOUR PYLBB 118 287                                            
+156    R 1982RO07 JOUR PRVCA 26 97                                              
+156    R 1982TO14 JOUR PYLBB 117 11                                             
+156    R 1982TR01 JOUR NUPAB 378 141                                            
+156    R 1982VY06 JOUR IANFA 46 2066                                            
+156    R 1983BE03 JOUR JPHGB 9 213                                              
+156    R 1983BEZC CONF Moscow,P119,Berzin                                       
+156    R 1983HA24 JOUR NUPAB 406 339                                            
+156    R 1983HE20 JOUR PYLBB 132 15                                             
+156    R 1983JA03 JOUR NUPAB 394 39                                             
+156    R 1983LA08 JOUR PRVCA 27 1772                                            
+156    R 1983LI06 JOUR PHSTB 27 8                                               
+156    R 1983ML01 JOUR PRVCA 27 1182                                            
+156    R 1984AZZW CONF Zakopane(Selected Topics Nucl Structure) Proc,P417,Azgui 
+156    R 1984BE54 JOUR PYLBB 149 59                                             
+156    R 1984BO09 JOUR PYLBB 137 27                                             
+156    R 1984CO26 JOUR PRVCA 30 1953                                            
+156    R 1984EM02 JOUR NUPAB 419 187                                            
+156    R 1984GAZY JOUR BAPSA 29 718,GH3,Gamadia                                 
+156    R 1984GU22 JOUR NUPAB 430 485                                            
+156    R 1984HA39 JOUR PYLBB 144 341                                            
+156    R 1984HAZD CONF Darmstadt-Seeheim(Atomic Masses Fund Const) Proc,P244,Hab
+156    R 1984LA06 JOUR NUPAB 413 236                                            
+156    R 1984RE04 JOUR NUPAB 417 376                                            
+156    R 1984SOZU REPT JINR-E4-84-602,Soloviev                                  
+156    R 1985AL06 JOUR IANFA 49 24                                              
+156    R 1985AZ01 JOUR ZPAAD 320 699                                            
+156    R 1985AZZY THESIS F Azgui,Univ Louis Pasteur de Strasbourg,CRN/PN 85 31  
+156    R 1985BO31 JOUR PRLTA 55 1661                                            
+156    R 1985CA03 JOUR PRLTA 54 881                                             
+156    R 1985DU01 JOUR PRVCA 31 298                                             
+156    R 1985HOZL CONF Knoxville(Capt Gamma Ray Spec Related Topics) Proc,P410,H
+156    R 1985KO30 JOUR PRVCA 32 1612                                            
+156    R 1985RA31 JOUR NUPAB 447 251c                                           
+156    R 1985SO02 JOUR ZPAAD 320 645                                            
+156    R 1985ST06 JOUR PRLTA 54 1635                                            
+156    R 1985ST08 JOUR PRLTA 54 2584                                            
+156    R 1985TA02 JOUR NUPAB 435 294                                            
+156    R 1986AL01 JOUR PRVCA 33 406                                             
+156    R 1986AL33 JOUR YAFIA 44 1134                                            
+156    R 1986BE10 JOUR ADNDA 35 15                                              
+156    R 1986BEZG CONF Kharkov,P116,Belenky                                     
+156    R 1986BO25 JOUR NUPAB 458 205                                            
+156    R 1986DIZU REPT LBL-21863,Diamond                                        
+156    R 1986ELZW CONF Dubrovnik(Nucl Struct React Symmetries) Proc,Vol1,P330,El
+156    R 1986GRZX JOUR BAPSA 31 1213,BB10,Greenwood                             
+156    R 1986KNZY CONF Dubrovnik(Nucl Struct React Symmetries) Vol1,P362,Kneissl
+156    R 1986MA12 JOUR PRLTA 56 1547                                            
+156    R 1986NO12 JOUR ZPAAD 325 415                                            
+156    R 1986OK01 JOUR JUPSA 55 715                                             
+156    R 1986RU05 JOUR ZPAAD 324 119                                            
+156    R 1986WE04 JOUR ZPAAD 323 485                                            
+156    R 1987ALZU CONF Rosseau Lake(Nuclei Far from Stability) Contrib,C1,Alkhaz
+156    R 1987AN03 JOUR NIMBE 26 333                                             
+156    R 1987AP04 JOUR RRPQA 32 533                                             
+156    R 1987AU06 JOUR ADNDA 37 455                                             
+156    R 1987BAYQ REPT JINR-P6-87-219,Baratova                                  
+156    R 1987BO58 JOUR ZETFA 93 1545                                            
+156    R 1987CA31 JOUR APNYA 180 290                                            
+156    R 1987DE17 JOUR PRLTA 59 270                                             
+156    R 1987GR12 JOUR PRVCA 35 1965                                            
+156    R 1987HEZQ REPT GSI-87-1,P55,Hessberger                                  
+156    R 1987KUZX REPT GSI-87-1,P28,Kulessa                                     
+156    R 1987NEZW BOOK Progress in Atomic Spectroscopy,Part.D,P75,Plenum Press,N
+156    R 1987RA29 JOUR PRVCA 36 2111                                            
+156    R 1988AB07 JOUR NCIAA 99 339                                             
+156    R 1988AL13 JOUR PRVCA 37 1667                                            
+156    R 1988AL33 JOUR ZPAAD 331 277                                            
+156    R 1988AL40 JOUR PZETA 48 373                                             
+156    R 1988BA17 JOUR APNYA 182 344                                            
+156    R 1988DE36 JOUR NUPAB 486 235                                            
+156    R 1988FR16 JOUR ZPAAD 330 241                                            
+156    R 1988GRZY CONF Rosseau Lake(Nuclei Far from Stability) Proc,P782,Greenwo
+156    R 1988HE01 JOUR PRLTA 60 11                                              
+156    R 1988HOZQ CONF Argonne(High Spin Nucl Struct Nucl Shapes) Proc,P164,Holz
+156    R 1988KR15 JOUR ZDACE 10 103                                             
+156    R 1988MEZY CONF Rosseau Lake(Nuclei Far from Stability) Proc,P509,Meissne
+156    R 1988MO22 JOUR EULEE 6 493                                              
+156    R 1988NEZZ CONF Rosseau Lake(Nuclei Far from Stability) Proc,P126,Neugart
+156    R 1988NO05 JOUR NUPAB 484 1                                              
+156    R 1988RA30 JOUR PRLTA 61 2077                                            
+156    R 1988RA32 JOUR NUPAB 489 20                                             
+156    R 1988RI09 JOUR NUPAB 486 456                                            
+156    R 1988SH37 JOUR NUPAB 488 127c                                           
+156    R 1988SP03 JOUR PYLBB 211 247                                            
+156    R 1988VA20 JOUR NCIAA 99 1                                               
+156    R 1988WU01 JOUR PRVCA 38 1638                                            
+156    R 1989AL27 JOUR NUPAB 504 549                                            
+156    R 1989BE04 JOUR PHSTB 39 196                                             
+156    R 1989BLZX REPT GSI-89-1,P101,Blum                                       
+156    R 1989DE42 JOUR PRLTA 63 2797                                            
+156    R 1989EM01 JOUR PYLBB 217 33                                             
+156    R 1989FR03 JOUR PYLBB 218 439                                            
+156    R 1989GU07 JOUR PRVCA 39 1604                                            
+156    R 1989HO12 JOUR ZPAAD 333 107                                            
+156    R 1989HOZI REPT UCRL-101175,Hoff                                         
+156    R 1989HS02 JOUR PRVCA 40 1479                                            
+156    R 1989KHZU REPT ANL-89/11,P47,Ahmad                                      
+156    R 1989LO07 JOUR NUPAB 494 157                                            
+156    R 1989OKZX REPT NEANDC(J)-140/U,Okano                                    
+156    R 1989PI05 JOUR NUPAB 492 411                                            
+156    R 1989RA17 JOUR ADNDA 42 189                                             
+156    R 1989REZV REPT MPI Heidelberg,1988 Annual,P54,Reiter                    
+156    R 1989SP04 JOUR PRLTA 63 1463                                            
+156    R 1990AF03 JOUR IANFA 54 1838                                            
+156    R 1990AL34 JOUR ZPAAD 337 257                                            
+156    R 1990ALZK REPT LNPI 1988-1989 Annual,P54,Alkhazov                       
+156    R 1990CH18 JOUR JPGPE 16 583                                             
+156    R 1990CO26 JOUR PRVCA 42 2005                                            
+156    R 1990DU08 JOUR PRVCA 42 1911                                            
+156    R 1990FA09 JOUR NUPAB 515 237                                            
+156    R 1990HA22 JOUR PRVCA 42 280                                             
+156    R 1990HE11 JOUR PRVCA 41 2325                                            
+156    R 1990MO15 JOUR NUPAB 514 1                                              
+156    R 1990NA14 JOUR NUPAB 512 61                                             
+156    R 1990OT01 JOUR NUPAB 507 129c                                           
+156    R 1990SC10 JOUR ZPAAD 335 387                                            
+156    R 1990SE16 JOUR YAFIA 52 390                                             
+156    R 1990SO04 JOUR PHSTB 42 25                                              
+156    R 1990SP05 JOUR HYIND 59 91                                              
+156    R 1990VL01 JOUR YAFIA 52 364                                             
+156    R 1990WA25 JOUR JUPSA 59 2700                                            
+156    R 1990ZA08 JOUR PRVCA 42 1461                                            
+156    R 1990ZA13 JOUR PYLBB 252 4                                              
+156    R 1990ZI05 JOUR PRVCA 42 1945                                            
+156    R 1991BA06 JOUR NUPAB 523 261                                            
+156    R 1991BO05 JOUR PRVCA 43 R952                                            
+156    R 1991HO27 JOUR NIMBE 56/57 528                                          
+156    R 1991MA08 JOUR PHSTB 43 460                                             
+156    R 1991RA03 JOUR PRVCA 43 R949                                            
+156    R 1991RY01 JOUR ADNDA 47 205                                             
+156    R 1991ST01 JOUR ZPAAD 338 135                                            
+156    R 1991ZI01 JOUR ZPAAD 340 155                                            
+156    R 1992DE21 JOUR NUPAB 542 375                                            
+156    R 1992HA10 JOUR PRVCA 45 1609                                            
+156    R 1992JA03 JOUR PYLBB 277 233                                            
+156    R 1992KAZP CONF Alma-Ata,P80,Kalinnikov                                  
+156    R 1992NO04 JOUR PRVCA 46 2311                                            
+156    R 1992PA05 JOUR PRLTA 68 1287                                            
+156    R 1992PO14 JOUR BRSPE 56 666                                             
+156    R 1992RO22 JOUR HYIND 75 533                                             
+156    R 1993GRZU CONF Dubna,P85,Grigorev                                       
+156    R 1993IK01 JOUR NUPAB 557 573c                                           
+156    R 1993KL03 JOUR NUPAB 561 1                                              
+156    R 1993LI34 JOUR PRVCA 48 R2151                                           
+156    R 1993PO19 JOUR RADKA 35 1                                               
+156    R 1993SO20 JOUR BRSPE 57 1668                                            
+156    R 1993SU16 JOUR NUPAB 557 653c                                           
+156    R 1994KL03 JOUR PRVCA 49 1439                                            
+156    R 1994MA57 JOUR PLRAA 49 3351                                            
+156    R 1994NO15 JOUR IMPEE 3 967                                              
+156    R 1994PO26 JOUR BRSPE 58 744                                             
+156    R 1994SA08 JOUR JPGPE 20 315                                             
+156    R 1994SM07 JOUR PRLTA 73 2540                                            
+156    R 1994SO02 JOUR NUPAB 568 244                                            
+156    R 1994VO19 JOUR NUPAB 577 191c                                           
+156    R 1994YO02 JOUR NUPAB 567 17                                             
+156    R 1994YO03 JOUR NUPAB 570 403c                                           
+156    R 1995AU04 JOUR NUPAB 595 409                                            
+156    R 1995BH06 JOUR ZPAAD 353 119                                            
+156    R 1995FR22 JOUR ADNDA 60 177                                             
+156    R 1995GAZW CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P595,Gaden   
+156    R 1995GR19 JOUR NIMAE 356 385                                            
+156    R 1995GRZW CONF St Petersburg,P83,Grigorev                               
+156    R 1995GRZY CONF St Petersburg,P80,Grigorev                               
+156    R 1995GRZZ CONF St Petersburg,P79,Grigorev                               
+156    R 1995HI12 JOUR PRVCA 52 2236                                            
+156    R 1995KAZS CONF Arles(Exotic Nuclei Atomic Masses) Contrib,PD22,Kalinniko
+156    R 1995KOZQ CONF St Petersburg,P84,Kosyak                                 
+156    R 1995LI40 JOUR PRVCA 52 2514                                            
+156    R 1995RO39 JOUR RAACA 70/71 107                                          
+156    R 1995SU12 JOUR ZPAAD 352 115                                            
+156    R 1995ZH15 JOUR JPGPE 21 L57                                             
+156    R 1995ZH39 JOUR JPGPE 21 L75                                             
+156    R 1996BYZY CONF Moscow,P71,Bystrov                                       
+156    R 1996GO19 JOUR PRAMC 46 51                                              
+156    R 1996HA26 JOUR PRVCA 54 1999                                            
+156    R 1996HE01 JOUR NUPAB 596 30                                             
+156    R 1996KAZV CONF Sarov(Precision in Nucl Spectrosc) Proc,P86,Kabina       
+156    R 1996KO41 JOUR BRSPE 60 155                                             
+156    R 1996MA42 JOUR NUPAB 606 41                                             
+156    R 1996NO01 JOUR NUPAB 598 82                                             
+156    R 1996PA01 JOUR PRVCA 53 660                                             
+156    R 1996SO19 JOUR FECAA 27 1643                                            
+156    R 1996SU18 JOUR PYLBB 389 642                                            
+156    R 1996YUZY CONF Berkeley(Gammasphere Physics) Proc,P254,Yu               
+156    R 1997AU04 JOUR NUPAB 624 1                                              
+156    R 1997CA40 JOUR ZPAAD 358 261                                            
+156    R 1997DO20 JOUR NCIAA 110 949                                            
+156    R 1997HA64 JOUR PPNPD 38 273                                             
+156    R 1997MO25 JOUR ADNDA 66 131                                             
+156    R 1997PIZZ CONF Budapest(Capture Gamma-Ray Spectroscopy) Proc,Vol1,P55,Pi
+156    R 1997SEZS CONF Argonne(Nucl Struct at the Limits) Proc,P247,Seweryniak  
+156    R 1997SO26 JOUR IMPEE 6 437                                              
+156    R 1997ZH13 JOUR PRVCA 56 175                                             
+156    R 1998AK04 JOUR NDSBA 84 1                                               
+156    R 1998CU01 JOUR PRVCA 57 2170                                            
+156    R 1998GA12 JOUR ZAANE 1 391                                              
+156    R 1998JA07 JOUR RMPHA 70 843                                             
+156    R 1998KO49 JOUR PYLBB 437 35                                             
+156    R 1998LO07 JOUR PRVCA 57 2301                                            
+156    R 1999AS05 JOUR PRVCA 60 044307                                          
+156    R 1999CE12 JOUR PYLBB 471 1                                              
+156    R 1999GRZN CONF Dubna(ISINN-7),P332,Grigoriev                            
+156    R 1999HA04 JOUR PRVCA 59 1171                                            
+156    R 1999HAZT REPT JAERI-TV 1998 Annual,P15,Hayakawa                        
+156    R 1999KAZV CONF Dubna,P88,Kalinnikov                                     
+156    R 1999KO20 JOUR JPGPE 25 897                                             
+156    R 1999KOZM PC F Kondev,7/22/1999                                         
+156    R 2000APZZ CONF Santa Fe(Capture Gamma-Ray Spectroscopy) Proc,P51,Apraham
+156    R 2000BEZQ CONF Santa Fe(Capture Gamma-Ray Spectroscopy) Proc,P657,Becvar
+156    R 2000GRZY CONF St Petersburg,P155,Grigorev                              
+156    R 2000MA42 JOUR PRVCA 61 064312                                          
+156    R 2000MI18 JOUR PRVCA 61 064301                                          
+156    R 2000XU01 JOUR NUPAB 669 119                                            
+156    R 2001CI03 JOUR APOBB 32 933                                             
+156    R 2001DI17 JOUR PRVCA 64 034315                                          
+156    R 2001GA02 JOUR JPGPE 27 R1                                              
+156    R 2001RI19 JOUR APOBB 32 2613                                            
+156    R 2001SU06 JOUR NUPAB 686 29                                             
+156    R 2001ZH16 JOUR PRVCA 64 014313                                          
+156    R 2002CA46 JOUR PRVCA 66 044308                                          
+156    R 2002CA49 JOUR PRVCA 66 054310                                          
+156    R 2002GE10 JOUR CZYPA 52 705                                             
+156    R 2002HI09 JOUR CZYPA 52 513                                             
+156    R 2002IZ01 JOUR FECLA 111 36                                             
+156    R 2002IZZZ PC I Izosimov,11/4/2002                                       
+156    R 2002KAZL PC V Kalinnikov,8/6/2002                                      
+156    R 2002KAZO CONF Targoviste(Third Balkan Workshop),Contrib,P105,Kalinnikov
+156    R 2002KAZR CONF Moscow,P83,Kalinnikov                                    
+156    R 2002SO02 JOUR NDSBA 95 1                                               
+                                                                                
