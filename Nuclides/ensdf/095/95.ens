@@ -1,0 +1,340 @@
+ 95      COMMENTS                                                93NDS+95 199510
+ 95   C  TITL$INTERIM EVALUATION FOR A=95                                       
+ 95   c  AUTH$T. W. BURROWS                                                     
+ 95   c  INST$National Nuclear Data Center                                      
+ 95  #c       Brookhaven National Laboratory                                    
+ 95  #c       Upton, Ny  11973-5000                                             
+ 95   c  ABST$The 1994 Interim Evaluation for A=95 (literature cutoff date of   
+ 95  2c  April 5, 1994) based on the 1993 Nuclear Data Sheets Update for A=95   
+ 95  3c  (1993Bu08. Literature cutoff date of February 3, 1993) has been        
+ 95  4c  revised using experimental decay and reaction data received by October 
+ 95  4c  10, 1995.                                                              
+ 95  @c  The new data included in this revision are:                            
+ 95  @c  {+95}Kr: 1995Ke04 measured |m and J of g.s. (CFBLS)                    
+ 95  @c  {+95}Tc: 1995Hi06 measured the NMR's for {+94-96}Tc in Fe and          
+ 95  2c  {+95,96}Tc in Ni to resolve discrepancies in |b{-HF}; results          
+ 95  4c  supported the data of 1981Ha16 and allowed the derivation of a more    
+ 95  5c  accurate |m(g.s.). Typograhical error in |m(g.s.) from 1989Ra17 also   
+ 95  xc  corrected                                                              
+ 95  @c  {+95}Nb: 1994Po15 studied the two-neutron halo using the reaction      
+ 95  2c  {+93}Nb({+11}Li,{+9}Li) among others.                                  
+ 95  @c  {+95}Ag: 1994Sc35 measured T{-1/2}(g.s.) and |b-delayed proton         
+ 95  xc  spectrum.  Q(|e) and Q(|ep) were calculated and added by the           
+ 95  xc  evaluator.                                                             
+ 95  @c  Problems noted by the program FMTCHK 8.4 were also corrected in        
+ 95  2c  {+95}Zr Adopted Levels, Gammas; {+95}Mo Adopted Levels, Gammas;        
+ 95  3c  {+95}Nb |b{+-} Decay ({ 34.975 d}); {+95}Tc Adopted Levels, Gammas;    
+ 95  4c  and {+95}Mo(p,n),(p,n|g)                                               
+ 95  @c  Modified data sets were run through the program COMTRANS               
+ 95  @c  The new data included in the 1994 revision were:                       
+ 95  @c  "The 1993 Atomic Mass Evaluation" (1993Au05,1993Au07). All parameters  
+ 95  2c  dependent on the masses and reaction energies have been recalculated.  
+ 95  @c  Conversion coefficients for L=3,4 electromagnetic transitions were     
+ 95  2c  multiplied by { 0.975 {I10}}, { 0.975 {I5}}, respectively (Cf.         
+ 95  3c  1990Ne01). All parameters affected by this adjustment were             
+ 95  xc  recalculated.                                                          
+ 95  @c  {+95}Kr: |m(g.s.) (1992ArZY) - no details given.                       
+ 95  @c  {+95}Rb: new measurements of g.s. T{-1/2} and %|b{+-}n by 1993Ru01.    
+ 95  xc  These results were also incorporated into the {+95}Rb |b{+-}n decay    
+ 95  2c  dataset.                                                               
+ 95  @c  |D({+95}Rb)=-{ 65780 {I80}} (1992Be62,1992AlZX)                        
+ 95  @c  {+95}Sr: additional reference (1992PrZY) in "Others:".                 
+ 95  @c  {+95}Zr: |m and Q of g.s. measured (1992Be50).                         
+ 95  @c  {+95}Nb: Q measured (1992Be50).                                        
+ 95  @c  {+96}Rb: new measurements of g.s. T{-1/2} and %|b{+-}n by 1993Ru01.    
+ 95  xc  These results were incorporated into the {+96}Rb |b{+-}n decay         
+ 95  xc  dataset.                                                               
+ 95  @c  With the exception of the new half-live, branchings ratios, and        
+ 95  2c  moments noted above, there were no significant changes in the adopted  
+ 95  3c  values.                                                                
+ 95  @c  Minor format corrections were made in {+95}Sr Adopted Levels, Gammas,  
+ 95  2c  {+96}Rb |b{+-}n decay, {+95}Zr |b{+-} decay, {+95}Ru Adopted Levels,   
+ 95  3c  Gammas, and {+58}Ni({+40}Ca,n2p) data sets. A missing reference was    
+ 95  4c  restored to the Q documentation in {+95}Mo Adopted Levels, Gammas.     
+ 95   c  CUT$October 10, 1995; all references entered into the Nuclear Science  
+ 95  2c  References File and papers and private communications received by this 
+ 95  3c  date were considered.                                                  
+ 95   c  ACKN$The interim evaluations have been reviewed by M.R. Bhat (National 
+ 95  2c  Nuclear Data Center, Brookhaven National Laboratory).                  
+ 95  @c  Portions of this evaluation were done using a |b-test version of AEGIS 
+ 95  2c  (Automated Evaluation Graphical Interface System) written by R.R.      
+ 95  3c  Kinsey (National Nuclear Data Center, Brookhaven National Laboratory). 
+ 95  @c  The additional data provided by Prof. H.-L. Kratz on {+95}Rb |b{+-}    
+ 95  xc  decay and |b{+-}n decay is greatly appreciated.                        
+ 95   c  FUND$Research sponsored by the U.S. Department of Energy, under        
+ 95  +c  contract no. DE-AC02-76CH00016.                                        
+ 95   c  COMM$                                                                  
+ 95  @c  Abbreviations not defined in Nuclear Data Sheets Symbols and           
+ 95  2c  Abbreviations:                                                         
+ 95  #c  AB{ }Atomic beam magnetic resonance with magnetic state selection      
+ 95  xc  following nuclear reactions                                            
+ 95  #c  ABLS{ }LASER induced optical pumping of thermal atomic beam with       
+ 95  xc  magnetic state selection                                               
+ 95  #c  CFBLS Collinear fast beam LASER spectroscopy                           
+ 95  #c  DPAD{ }Differential perturbed angular distributions following nuclear  
+ 95  xc  reactions                                                              
+ 95  #c  HPGe{ }High-purity germanium detector                                  
+ 95  #c  ic{ }Ion chamber                                                       
+ 95  #c  IMPAC Ion implantation perturbed angular correlations                  
+ 95  #c  N/RD{ }Radiative detection of nuclear magnetic resonance               
+ 95  #c  spect Spectrometer                                                     
+ 95  @c  Conversion coefficients: calculated by evaluator based on adopted |g   
+ 95  2c  properties, except as noted.                                           
+ 95  @c  I|b{+-},I|b{++},I|e,I(|e+|b{++}): from intensity balancing at each     
+ 95  xc  level and theoretical |e/|b{++} ratios, except as noted.               
+ 95  @c  Neutron-induced reactions: only data relevant to nuclear structure     
+ 95  2c  have been included here. See the bibliography CINDA and its            
+ 95  3c  supplements and 1988McZT for neutron-induced reaction data.            
+ 95  @c  Principle means of production: see 1986BrZQ                            
+ 95  @c  Reduced transition probabilities: calculated by evaluator based on     
+ 95  2c  adopted level and |g properties.                                       
+ 95   C  CIT$NDS 68, 635 (1993)                                                 
+                                                                                
+ 95      REFERENCES                                                             
+ 95    R 1951AR29 Studier over Spectralliniers Struktur, Nordisk Bogtrykkeri, Co
+ 95    R 1951PR02 JOUR PHRVA 81 20                                              
+ 95    R 1956OW04 JOUR PHRVA 102 591                                            
+ 95    R 1958MC02 JOUR PHRVA 109 901                                            
+ 95    R 1958QU01 JOUR COREA 246 2119                                           
+ 95    R 1959LE25 JOUR COREA 249 410                                            
+ 95    R 1959UN01 JOUR PHRVA 115 1687                                           
+ 95    R 1961FR03 JOUR CJCHA 39 675                                             
+ 95    R 1961HO05 JOUR PHRVA 121 1464                                           
+ 95    R 1962CO06 JOUR PHRVA 125 1358                                           
+ 95    R 1962VI04 JOUR NUCIA 23 729                                             
+ 95    R 1963CO10 JOUR PHRVA 131 2184                                           
+ 95    R 1963LA06 Phys.Rev. 132, 324 (1963); Erratum Phys.Rev. 133, No.13, I6 (1
+ 95    R 1964HJ02 JOUR PHRVA 135 B920                                           
+ 95    R 1965CH26 JOUR YAFIA 2 961                                              
+ 95    R 1965CO18 JOUR ANFIA 15 383                                             
+ 95    R 1965ME08 JOUR NUPHA 74 113                                             
+ 95    R 1966AN02 JOUR NUPHA 77 298                                             
+ 95    R 1966CE04 JOUR ZEPYA 197 426                                            
+ 95    R 1966LA17 JOUR NUPHA 88 481                                             
+ 95    R 1966NO08 JOUR PHRVA 146 926                                            
+ 95    R 1967LA14 JOUR ZEPYA 205 1                                              
+ 95    R 1967ST24 JOUR NUPAB A104 67                                            
+ 95    R 1967VA03 JOUR PHRVA 154 1116                                           
+ 95    R 1968PI03 JOUR JOPQA 29 257                                             
+ 95    R 1968PR02 JOUR PHRVA 166 1156                                           
+ 95    R 1968RE04 JOUR NSENA 32 46                                              
+ 95    R 1969AG04 JOUR IANFA 33 1279                                            
+ 95    R 1969AM01 JOUR JINCA 31 577                                             
+ 95    R 1969BO27 JOUR PYLBB B30 335                                            
+ 95    R 1969BR29 JOUR PHRVA 187 1487                                           
+ 95    R 1969FO01 JOUR NUPAB A123 513                                           
+ 95    R 1969MO24 JOUR PHRVA 184 1205                                           
+ 95    R 1969OH05 JOUR PHRVA 178 1855                                           
+ 95    R 1969RA10 REPT AFCRL-69-0071                                            
+ 95    R 1969WA29 JOUR PHRVA 178 1894                                           
+ 95    R 1970BO22 JOUR NUPAB A157 481                                           
+ 95    R 1970BO28 JOUR PRVCA C2 1887                                            
+ 95    R 1970DI06 JOUR PRVCB C1 2132                                            
+ 95    R 1970JO20 JOUR PRVCA C2 1451                                            
+ 95    R 1970KI01 JOUR NUPAB A142 35                                            
+ 95    R 1970KR03 JOUR PRVCB C2 724                                             
+ 95    R 1970LI22 JOUR PRVCA C2 1822                                            
+ 95    R 1970ZA09 JOUR PRLTA 25 1503                                            
+ 95    R 1971BA01 JOUR NUPAB A160 225                                           
+ 95    R 1971BO33 JOUR NUPAB A173 383                                           
+ 95    R 1971DE11 JOUR ZENAA 26a 596                                            
+ 95    R 1971HE20 JOUR NUIMA 96 173                                             
+ 95    R 1971KI06 JOUR NUPAB A167 65                                            
+ 95    R 1971LE20 JOUR NUPAB A169 489                                           
+ 95    R 1971NI03 JOUR PRLTA 26 1267                                            
+ 95    R 1971RI12 JOUR PRVCA C4 1864                                            
+ 95    R 1971TR02 JOUR PYLBB 34B 277                                            
+ 95    R 1972AS07 JOUR PRVCA C5 1729                                            
+ 95    R 1972BIZS CONF Budapest,Contributions,P92,J Bird,10/11/72               
+ 95    R 1972BOZV PC P Bond, 4/72                                               
+ 95    R 1972ER08 JOUR RAACA 18 39                                              
+ 95    R 1972HEYG REPT ANCR-1088 P49                                            
+ 95    R 1972HO08 JOUR PRVCA C5 1015                                            
+ 95    R 1972ME03 JOUR NUPAB A181 566                                           
+ 95    R 1972SH28 JOUR NUPAB A197 211                                           
+ 95    R 1972ZI01 JOUR PRVCA C5 1031                                            
+ 95    R 1973BA57 JOUR IANFA 37 1080                                            
+ 95    R 1973BE34 JOUR NUPAB A209 525                                           
+ 95    R 1973BI04 JOUR PRVCA C7 1509                                            
+ 95    R 1973CA26 JOUR JOPQA 34 675                                             
+ 95    R 1973CH10 JOUR NUPAB A207 33                                            
+ 95    R 1973CL03 JOUR NUPAB A201 337                                           
+ 95    R 1973COTA JOUR JPCRB 2 663                                              
+ 95    R 1973FI14 JOUR NUPAB A217 197                                           
+ 95    R 1973FI15 JOUR PANUA 6 119                                              
+ 95    R 1973JO02 JOUR NUPAB A203 481                                           
+ 95    R 1973KO04 JOUR PRVCA C7 410                                             
+ 95    R 1973ME02 JOUR PRVCA C7 440                                             
+ 95    R 1973RA10 JOUR PRVCA C7 1995                                            
+ 95    R 1973TA09 JOUR INUCA 9 245                                              
+ 95    R 1973XE01 JOUR PRVCA C7 1193                                            
+ 95    R 1973ZI04 JOUR PRVCA C8 1866                                            
+ 95    R 1974AN04 JOUR NUPAB A220 438                                           
+ 95    R 1974AN05 JOUR IANFA 38 48                                              
+ 95    R 1974AN22 JOUR IANFA 38 1741                                            
+ 95    R 1974BI08 JOUR PRVCA C10 729                                            
+ 95    R 1974BO17 JOUR PRVCA C9 2001                                            
+ 95    R 1974CLZX CONF Rochester(Phys,Chem of Fission),Vol2 P221                
+ 95    R 1974CU04 JOUR NUPAB A229 429                                           
+ 95    R 1974GA18 JOUR PRVCA C9 2080                                            
+ 95    R 1974GR29 JOUR JINCA 36 2409                                            
+ 95    R 1974HE03 JOUR ZEPYA 266 397                                            
+ 95    R 1974KR02 JOUR ZEPYA 267 117                                            
+ 95    R 1974KR08 JOUR ZEPYA 268 333                                            
+ 95    R 1974RO15 JOUR NUPAB A222 621                                           
+ 95    R 1974SA19 JOUR PRVCA C10 2348                                           
+ 95    R 1974SC32 JOUR NUPAB A234 331                                           
+ 95    R 1974SU04 JOUR PRVCA C10 853                                            
+ 95    R 1975AN17 JOUR IANFA 39 1637                                            
+ 95    R 1975AS04 JOUR NUPAB A247 359                                           
+ 95    R 1975BA02 JOUR PRVCA C11 171                                            
+ 95    R 1975BA36 JOUR ZEPYA A273 283                                           
+ 95    R 1975CA12 JOUR RRALA 21 157                                             
+ 95    R 1975CH23 JOUR JPHGB G1 737                                             
+ 95    R 1975DE17 JOUR ANSEC 2 37                                               
+ 95    R 1975GU03 JOUR NUPAB A242 56                                            
+ 95    R 1975RE10 JOUR PRVCA C12 718                                            
+ 95    R 1975RU06 JOUR PYLBB 58B 283                                            
+ 95    R 1975SA09 JOUR PRVCA C12 1176                                           
+ 95    R 1975SC14 JOUR ZEPYA A272 99                                            
+ 95    R 1975SH02 JOUR NUPAB A237 382                                           
+ 95    R 1975WE03 JOUR CJPHA 53 101                                             
+ 95    R 1976AH01 JOUR JINCA 38 191                                             
+ 95    R 1976BAYM CONF Baku,P67,Barchuk                                         
+ 95    R 1976COYU THESIS DABBB 36B 5113,Cooney                                  
+ 95    R 1976FU06 JOUR JPCRB 5 835                                              
+ 95    R 1976HA51 JOUR ZPAAD A278 317                                           
+ 95    R 1976HO04 JOUR PRVCA C13 434                                            
+ 95    R 1976JO03 JOUR PHSTB 14 260                                             
+ 95    R 1976JU02 JOUR CJPHA 54 2024                                            
+ 95    R 1976KR01 JOUR PRVCA C13 831                                            
+ 95    R 1976LE30 JOUR IANFA 40 1253                                            
+ 95    R 1976MOZJ CONF Cargese,Corsica(Nuclei Far from Stability),Abstr A26     
+ 95    R 1976RU01 JOUR PRVCA C13 321                                            
+ 95    R 1976SEZN THESIS R Sellam,Univ Grenoble                                 
+ 95    R 1977BA33 JOUR IANFA 41 101                                             
+ 95    R 1977BI02 JOUR PRVCA C15 2006                                           
+ 95    R 1977GA17 JOUR NUPAB A288 201                                           
+ 95    R 1977KO31 JOUR HYIND 3 321                                              
+ 95    R 1977ME12 JOUR PRVCA C16 417                                            
+ 95    R 1977RE05 JOUR PRVCA C15 2108                                           
+ 95    R 1977RE06 JOUR PRVCA C15 2098                                           
+ 95    R 1977RI04 JOUR PRVCA C15 1271                                           
+ 95    R 1977RU05 JOUR ZPAAD A281 269                                           
+ 95    R 1977SC20 JOUR ZPAAD A282 353                                           
+ 95    R 1977WI10 JOUR HYIND 3 157                                              
+ 95    R 1977WI11 JOUR NUPAB A291 401                                           
+ 95    R 1978DU24 JOUR PYLAA 65 109                                             
+ 95    R 1978GA06 JOUR PRVCA C17 1308                                           
+ 95    R 1978HE21 JOUR NUIMA 155 189                                            
+ 95    R 1978KE02 JOUR PRLTA 40 171                                             
+ 95    R 1978KEZT CONF BNL(Neutron Capt |g-Ray Spectr),Contrib,No39,Kenny       
+ 95    R 1978LEZA BOOK Table of Isotopes, 7th Ed., John Wiley and Sons          
+ 95    R 1978MA05 JOUR CJPHA 56 117                                             
+ 95    R 1978RO22 JOUR ADNDA 21 92                                              
+ 95    R 1978WO09 JOUR PRVCA C17 2185                                           
+ 95    R 1979BO26 JOUR NUIMA 164 579                                            
+ 95    R 1979EK02 JOUR PHSTB 19 516                                             
+ 95    R 1979EN02 JOUR PRVCA C19 1948                                           
+ 95    R 1979GR01 JOUR NUIMA 159 465                                            
+ 95    R 1979MI08 JOUR NUPAB A320 353                                           
+ 95    R 1979PE01 JOUR ZPAAD A289 219                                           
+ 95    R 1979RI09 JOUR ZPAAD A290 311                                           
+ 95    R 1979ZY03 JOUR IAKFB 6 1                                                
+ 95    R 1980DE02 JOUR ZPAAD A294 35                                            
+ 95    R 1980HEZS JOUR DABBB 41 1813,Hennies                                    
+ 95    R 1980HO17 JOUR IJARA 31 153                                             
+ 95    R 1980LU04 JOUR ZPAAD A294 233                                           
+ 95    R 1980MI06 JOUR JUPSA 48 4                                               
+ 95    R 1980NO06 JOUR ZPAAD 298 191                                            
+ 95    R 1980REZQ REPT PNL-SA-8766,Reeder                                       
+ 95    R 1980RUZY REPT AECL-6692,Rutledge                                       
+ 95    R 1981EN05 JOUR NUPAB 367 29                                             
+ 95    R 1981GR20 JOUR IANFA 45 866                                             
+ 95    R 1981HA16 JOUR NUPAB 361 355                                            
+ 95    R 1981HA55 JOUR NUPAB 365 13                                             
+ 95    R 1981HAZY REPT ZAED-17-1,Hansen                                         
+ 95    R 1981HO07 JOUR NUPAB 359 9                                              
+ 95    R 1981MUZQ BOOK Neutron Cross Sections, Vol1,Part A, Academic Press      
+ 95    R 1981PFZZ CONF Helsingor Vol2 P423, CERN-81-09                          
+ 95    R 1981RE12 JOUR NUIMA 180 173                                            
+ 95    R 1981SEZW REPT JUL-Spez-99,P69,Selic                                    
+ 95    R 1981TH04 JOUR PRVCA 23 2720                                            
+ 95    R 1982AL01 JOUR NSENA 80 74                                              
+ 95    R 1982DAZY JOUR BAPSA 27 499,DYa14,Dautet                                
+ 95    R 1982HAZD REPT McMaster Univ,1982 Annual,P29,Habib                      
+ 95    R 1982KR11 JOUR ZPAAD 306 239                                            
+ 95    R 1982KU15 JOUR ZPAAD 308 21                                             
+ 95    R 1982NO06 JOUR ZPAAD 305 289                                            
+ 95    R 1982PA24 JOUR ZPAAD 308 345                                            
+ 95    R 1982PR01 JOUR NUIMA 192 447                                            
+ 95    R 1983FL06 JOUR PRVCA 28 575                                             
+ 95    R 1983GR33 JOUR HYIND 15/16 65                                           
+ 95    R 1983KR11 JOUR ZPAAD 312 43                                             
+ 95    R 1983LU03 JOUR NDSBA 38 1                                               
+ 95    R 1983MAZM REPT RCNP Osaka,1982 Ann,P19,Matoba                           
+ 95    R 1983NI09 JOUR JUPSA 52 3743                                            
+ 95    R 1983OG01 JOUR PRVCA 28 958                                             
+ 95    R 1983SE01 JOUR JPHGB 9 99                                               
+ 95    R 1984AL11 JOUR ZPAAD 317 107                                            
+ 95    R 1984BLZN CONF Darmstadt-Seeheim(Atomic Masses Fund Const) Proc,P134,Blo
+ 95    R 1985CH28 JOUR PRVCA 32 1238                                            
+ 95    R 1985GR15 JOUR NSENA 91 305                                             
+ 95    R 1985IAZZ THESIS R Iafigliola,McGill Univ                               
+ 95    R 1985OH08 JOUR NUPAB 445 29                                             
+ 95    R 1985WA02 JOUR NUPAB 432 1                                              
+ 95    R 1986BRZQ BOOK Table of Radioactive Isotopes, John Wiley and Sons       
+ 95    R 1986CLZW CONF Chicago(Nuclei Off the Line of Stability),P177,Clark     
+ 95    R 1986ED01 JOUR NUPAB 451 46                                             
+ 95    R 1986FR05 JOUR NCIAA 91 370                                             
+ 95    R 1986GOZV JOUR BAPSA 31 873,JI5,Govil                                   
+ 95    R 1986KA20 JOUR JUPSA 55 1102                                            
+ 95    R 1986OK03 JOUR IJARA 37 521                                             
+ 95    R 1986OK04 JOUR JPHGB 12 737                                             
+ 95    R 1986OK07 JOUR ANEND 13 467                                             
+ 95    R 1986REZU CONF Chicago(Nuclei Off the Line of Stability),P171,Reeder    
+ 95    R 1987BU11 JOUR ZPAAD 327 361                                            
+ 95    R 1987GAZF THESIS H Gabelmann,Univ Johannes-Gutenberg,Mainz              
+ 95    R 1987GUZX REPT JINR-P3-87-718,Gundorin                                  
+ 95    R 1988BUZA CONF Rosseau Lake(Nuclei Far from Stability) Proc,P197,Buching
+ 95    R 1988FIZV CONF Baku,P127,Filatenkov                                     
+ 95    R 1988GR34 JOUR PRLTA 61 1249                                            
+ 95    R 1988MA44 JOUR NUPAB 485 445                                            
+ 95    R 1988MCZT BOOK Neutron Cross Sections,Vol2,Academic Press,New York      
+ 95    R 1988MO19 JOUR ADNDA 39 213                                             
+ 95    R 1988SI07 JOUR NDSBA 54 99                                              
+ 95    R 1988WA12 JOUR ADNDA 39 1                                               
+ 95    R 1989BAZI REPT IPN 1988 Annual,P72,Bacri                                
+ 95    R 1989BRZI THESIS M C Brady,Texas A-M Univ,LA-11534-T                    
+ 95    R 1989GOZY JOUR BAPSA 34 1188,E8 11,Goulding                             
+ 95    R 1989PE11 JOUR NDSBA 58 93                                              
+ 95    R 1989RA17 JOUR ADNDA 42 189                                             
+ 95    R 1989WAZV REPT JUL-Spez-499,P27,Wadenpohl                               
+ 95    R 1990AL07 JOUR ZPAAD 335 265                                            
+ 95    R 1990BU12 JOUR PRVCA 41 2883                                            
+ 95    R 1990GO15 JOUR PRVCA 42 1367                                            
+ 95    R 1990ISZY REPT JAERI-TLV 1989 Annual,P168,Ishii                         
+ 95    R 1990NE01 JOUR NIMAE 286 601                                            
+ 95    R 1991BAZS REPT IAEA-TECDOC-619,Bambynek                                 
+ 95    R 1991DE24 JOUR PRVCA 44 2213                                            
+ 95    R 1991HI17 JOUR NUPAB 534 339                                            
+ 95    R 1991IS05 JOUR CJPHA 69 658                                             
+ 95    R 1992ALZX CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PA6,Al
+ 95    R 1992ARZY CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PB2,Ar
+ 95    R 1992BE50 JOUR HYIND 75 93                                              
+ 95    R 1992BE62 JOUR NIMBE 70 464                                             
+ 95    R 1992KRZZ PC K L Kratz                                                  
+ 95    R 1992PRZY CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PA8,Pr
+ 95    R 1992TU02 JOUR NDSBA 66 1                                               
+ 95    R 1993AU05 JOUR NUPAB 565 1                                              
+ 95    R 1993AU07 JOUR NUPAB 565 66                                             
+ 95    R 1993BU08 JOUR NDSBA 68 635                                             
+ 95    R 1993RU01 JOUR ADNDA 53 1                                               
+ 95    R 1994PO15 JOUR ZPAAD 349 273                                            
+ 95    R 1994SC35 JOUR ZPAAD 350 99                                             
+ 95    R 1995CZZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P553,Czajkows
+ 95    R 1995HI06 JOUR ZPAAD 350 311                                            
+ 95    R 1995KE04 JOUR NUPAB 586 219                                            
+ 95    R 1995SZZZ                                                *** MISSING ***
+ 95    R 1997AU04 JOUR NUPAB 624 1                                              
+                                                                                
