@@ -1,0 +1,252 @@
+111      COMMENTS                                                03NDS    200310
+111   C  TITL$NUCLEAR DATA SHEETS UPDATE FOR A=111                              
+111   C  AUTH$Jean Blachot                                                      
+111   c  INST$CEA/IN2P3                                                         
+111  #c       Service de Physique Nucleaire                                     
+111  #c       CEA, B.P. 12                                                      
+111  #c       F-91680 Bruyeres-le-Chatel, France                                
+111   C  ABST$This evaluation for A=111 updates one by J. Blachot, (1996Bl12),  
+111  2C  published in {INuclear Data Sheets 77, 299} (1996).                    
+111   C  CUT$All data available before APRIL 2003 have been considered.         
+111   C  COMM$Throughout this evaluation, rotational band parameters have been  
+111  2C  calculated from the standard energy equation:                          
+111  #c                                                                         
+111  #c  E(J,K)=E{-0}+A[J(J+1)+|d{-K,1/2}(-1){+J+1/2}a(J+1/2)]+BJ{+2}(J+1){+2}  
+111  #C                                                                         
+111  #C  The constant ^A is reported in keV and the constant ^B,                
+111  xC  in eV. When "A" alone is given, "B" is assumed to be 0.                
+111   c  ACKN$Many useful comments and suggestions by the editors are greatly   
+111  2c  appreciated. The author wishes to thank the compilers of the           
+111  3c  Experimental Unevaluated Nuclear Data List (XUNDL), an experimental    
+111  4c  file maintained by the NNDC. XUNDL may be accessed via the NNDC web    
+111  5c  site (www.nndc.bnl.gov). Thanks to G. Audi and O. Bersillon for many   
+111  6c  enlightening discussions. This work was done at the facilities of the  
+111  7c  ISN-Grenoble and DRFMC-Grenoble.                                       
+111   C  FUND$Research sponsored by Centre d'Etudes de Bruyeres le Chatel       
+111  +C  (^CEA) France.                                                         
+111   C  CIT$NDS 100, 179 (2003)                                                
+                                                                                
+111      REFERENCES                                              03NDS    200310
+111    R 1945WI11 JOUR PHRVA 67 92                                              
+111    R 1948HO37 JOUR AMAFA 36A 9                                              
+111    R 1949HE06 JOUR PHRVA 75 1469                                            
+111    R 1949HI10 JOUR PHRVA 76 358                                             
+111    R 1950JO53 JOUR PHRVA 79 896                                             
+111    R 1950ST60 JOUR PHRVA 79 193                                             
+111    R 1951MC11 JOUR PHRVA 81 734                                             
+111    R 1951MC61 JOUR PHRVA 83 686                                             
+111    R 1951SU73 JOUR PHRVA 83 864                                             
+111    R 1952MC34 JOUR PHRVA 87 202                                             
+111    R 1953KR48 JOUR PHRVA 92 522                                             
+111    R 1956ST64 JOUR PHRVA 103 116                                            
+111    R 1957DZ14 JOUR DANKA 113 537                                            
+111    R 1957KN38 PC J D Knight                                                 
+111    R 1957MA26 JOUR HPACA 30 611                                             
+111    R 1957SC22 JOUR PHRVA 105 1763                                           
+111    R 1957SI63 JOUR PHRVA 108 1459                                           
+111    R 1958MC02 JOUR PHRVA 109 901                                            
+111    R 1958RO62 JOUR PHRVA 112 481                                            
+111    R 1960BA49 JOUR CJCHA 38 2147                                            
+111    R 1960HA29 JOUR AFYSA 18 273                                             
+111    R 1960LU05 JOUR PHRVA 119 286                                            
+111    R 1960PR07 JOUR PHRVA 118 1313                                           
+111    R 1961FR08 JOUR HPACA 34 454                                             
+111    R 1961RA06 JOUR PHRVA 122 168                                            
+111    R 1962JO05 JOUR PHRVA 128 2292                                           
+111    R 1964AL27 JOUR IANFA 28 1667                                            
+111    R 1964RO17 JOUR PHRVA 136 B664                                           
+111    R 1964SA21 JOUR NUPHA 56 140                                             
+111    R 1964SP07 JOUR AFYSA 26 479                                             
+111    R 1965NA01 PC J.B.Natowitz 6/65                                          
+111    R 1966DE03 JOUR NUPHA 80 385                                             
+111    R 1966MA39 JOUR AFYSA 31 307                                             
+111    R 1966SP04 JOUR ZEPYA 192 439                                            
+111    R 1966SP05 JOUR NUPHA 81 548                                             
+111    R 1967BO41 JOUR YAFIA 6 893                                              
+111    R 1967BO43 JOUR YAFIA 6 1113                                             
+111    R 1967DA11 JOUR NCIBA 50 345                                             
+111    R 1967GO35 JOUR AABCA 39 89                                              
+111    R 1967KA01 JOUR NUPAB A90 23                                             
+111    R 1967KO07 JOUR NUPAB A98 209                                            
+111    R 1967LE06 JOUR NUPAB A98 273                                            
+111    R 1967LI15 JOUR YAFIA 6 688                                              
+111    R 1967MA44 JOUR AFYSA 36 431                                             
+111    R 1968BA53 JOUR YAFIA 7 1153                                             
+111    R 1968BO28 JOUR ATKOA 10 112                                             
+111    R 1968DA24 JOUR RAACA 10 1                                               
+111    R 1968GR10 JOUR NUPAB A114 321                                           
+111    R 1968LI08 JOUR NUPAB A118 379                                           
+111    R 1968MC04 JOUR NUPAB A109 529                                           
+111    R 1968ROZZ THESIS M R Roche, Univ Missouri                               
+111    R 1968SM08 JOUR ZEPYA 214 437                                            
+111    R 1969AB09 JOUR NUPAB A138 609                                           
+111    R 1969BE11 JOUR NUPAB A126 273                                           
+111    R 1969CO03 JOUR NUPAB A129 10                                            
+111    R 1969GA25 JOUR YAFIA 9 225                                              
+111    R 1969KI08 JOUR PHRVA 180 1175                                           
+111    R 1969RI05 JOUR CHDBA 268B 349                                           
+111    R 1969SC12 JOUR NUPAB A128 353                                           
+111    R 1969SH11 JOUR IANFA 33 38                                              
+111    R 1970AB02 JOUR NUPAB A144 321                                           
+111    R 1970CA01 JOUR NUPAB A141 97                                            
+111    R 1970HN04 PC D J Hnatowich                                              
+111    R 1970JO20 JOUR PRVCA C2 1451                                            
+111    R 1970MI08 JOUR PRVCA C1 1595                                            
+111    R 1970RA16 JOUR PRVCA C1 1498                                            
+111    R 1971KI14 JOUR NUIMA 95 429                                             
+111    R 1971LAZS JOUR BAPSA 16 643,KE6,Landrum                                 
+111    R 1971NA02 JOUR PRVCA C3 254                                             
+111    R 1971RI02 JOUR RAACA 15 3                                               
+111    R 1971RI03 JOUR CHDBA 272B 1022                                          
+111    R 1971SH21 JOUR IANFA 35 1651                                            
+111    R 1972BR38 JOUR NUPAB A193 236                                           
+111    R 1972BU41 JOUR IANFA 36 2499                                            
+111    R 1972CHYZ REPT LBL-666,P144,E Cheifetz,11/9/72                          
+111    R 1972EM01 JOUR NSENA 48 319                                             
+111    R 1972GU19 JOUR IUZFA No1 87                                             
+111    R 1972JA01 JOUR NUPAB A178 437                                           
+111    R 1972MEZD JOUR BAPSA 17 906,R Meyer,10/30/72                            
+111    R 1972SI28 JOUR NUPAB A193 449                                           
+111    R 1973BU31 JOUR PLRBA B8 5411                                            
+111    R 1973HA77 JOUR NDSAA A11 327                                            
+111    R 1973HO22 JOUR PRVCA C8 380                                             
+111    R 1973KA18 JOUR NUPAB A206 583                                           
+111    R 1973TA30 JOUR ADNDA 12 101                                             
+111    R 1974BR29 JOUR PRVCA C10 1414                                           
+111    R 1974BU15 JOUR IANFA 38 791                                             
+111    R 1974BUZU CONF Kharkov,P73,Burmistrov                                   
+111    R 1974CLZX CONF Rochester(Phys,Chem of Fission),Vol2 P221                
+111    R 1974DE34 JOUR RPHAA 9 895                                              
+111    R 1974GR29 JOUR JINCA 36 2409                                            
+111    R 1974HEYW REPT ANCR-1000-2                                              
+111    R 1974HO17 JOUR PHSTB 9 317                                              
+111    R 1974KI02 JOUR PRVCA C9 767                                             
+111    R 1974KR03 JOUR ZEPYA 266 51                                             
+111    R 1974MLZZ THESIS R L Mlekodaj,Florida State Univ,DABBB 34B 5124         
+111    R 1974RO18 JOUR PRVCA C9 2272                                            
+111    R 1974SHZQ CONF Kharkov P74                                              
+111    R 1975ANYZ CONF Leningrad,P383,Andreev                                   
+111    R 1975DI12 JOUR NUPAB A253 429                                           
+111    R 1975ERZS CONF Leningrad,P388,Erokhina                                  
+111    R 1975FE12 JOUR ZEPYA A275 359                                           
+111    R 1975KOYX CONF Dubna,P82,Kopytin                                        
+111    R 1975KOZA CONF Leningrad,P176,Kopytin                                   
+111    R 1975PUZZ JOUR BAPSA 20 73 HH8                                          
+111    R 1975SH29 JOUR IANFA 39 2038                                            
+111    R 1975ZVZZ CONF Leningrad,P387,Zvonov                                    
+111    R 1976BAYK CONF Baku,P78,Barchuk                                         
+111    R 1976BE34 JOUR IANFA 40 85                                              
+111    R 1976DI03 JOUR ZEPYA A276 133                                           
+111    R 1976FU06 JOUR JPCRB 5 835                                              
+111    R 1976GAZY JOUR BAPSA 21 95 JE5                                          
+111    R 1976KA25 JOUR ZPAAD A279 99                                            
+111    R 1976MA09 JOUR PHSTB 13 17                                              
+111    R 1976MAYL REPT CERN-76-13,P59                                           
+111    R 1976MEZD CONF Delhi(Gamma-Ray Trans.Prob.)  p216                       
+111    R 1976SHYW CONF Baku,P81,Shevelev                                        
+111    R 1976SV04 JOUR PHSTB 14 129                                             
+111    R 1976TH07 JOUR NUIMA 134 299                                            
+111    R 1976VA25 JOUR NUPAB A273 15                                            
+111    R 1976WI10 JOUR PRVCA C14 229                                            
+111    R 1977AN01 JOUR PRVCA C15 123                                            
+111    R 1977AN18 JOUR NUPAB A287 265                                           
+111    R 1977GL06 JOUR ZPAAD A283 415                                           
+111    R 1977HAYM CONF Tokyo (Nucl Structure),Proc,Vol1,P344,Hashimoto          
+111    R 1977KI11 JOUR PYLBB 70B 150                                            
+111    R 1977KR14 JOUR CZYPA B27 1099                                           
+111    R 1977NE10 JOUR PRVCA C16 1907                                           
+111    R 1977OHZP REPT INS 1976 Annual,P40,Ohya                                 
+111    R 1977OHZS CONF Tokyo (Nucl Structure),Proc,Vol1,P347,Ohya               
+111    R 1977RE12 JOUR CUSCA 46 95                                              
+111    R 1977SO10 JOUR NUPAB A288 504                                           
+111    R 1977ZA03 JOUR IANFA 41 104                                             
+111    R 1977ZA06 JOUR IANFA 41 1243                                            
+111    R 1978FR16 JOUR JINCA 40 945                                             
+111    R 1978HAZP CONF Tokyo (Nuclear Structure) Proc,P532,Hashimoto            
+111    R 1978HE10 JOUR NUPAB A299 60                                            
+111    R 1978HO06 JOUR PRVCA C17 2076                                           
+111    R 1978LA21 JOUR IJARA 29 269                                             
+111    R 1978RO19 JOUR PYLBB 78B 393                                            
+111    R 1978SH08 JOUR IANFA 42 211                                             
+111    R 1979HA12 JOUR NUPAB A318 145                                           
+111    R 1979OH02 JOUR NUPAB A325 408                                           
+111    R 1980HO17 JOUR IJARA 31 153                                             
+111    R 1980LE02 JOUR PRVCA C21 293                                            
+111    R 1980LE05 JOUR IANFA 44 202                                             
+111    R 1981BL05 JOUR NUPAB 356 74                                             
+111    R 1981BU17 JOUR IANFA 45 123                                             
+111    R 1981SC17 JOUR NUPAB 368 153                                            
+111    R 1981VA15 JOUR ZPAAD 301 137                                            
+111    R 1982GA17 JOUR NUPAB 381 40                                             
+111    R 1982HOZY JOUR DABBB 42 4845,Hoyle                                      
+111    R 1983ER01 JOUR PYLAA 93 357                                             
+111    R 1983HE02 JOUR NUPAB 394 525                                            
+111    R 1983WA26 JOUR IJARA 34 1191                                            
+111    R 1984KAZW REPT Univ Mainz,1983 Annual,P62,Kaffrell                      
+111    R 1984PR06 JOUR NUPAB 425 317                                            
+111    R 1985AZ03 JOUR NUPAB 444 373                                            
+111    R 1985SI01 JOUR PRVCA 31 79                                              
+111    R 1985ZIZY REPT ECN FYS/RASA-85/19,Zijp                                  
+111    R 1986BA72 JOUR IANFA 50 1898                                            
+111    R 1986RU08 JOUR PRLTA 57 2905                                            
+111    R 1986RU09 JOUR IJARA 37 1029                                            
+111    R 1987BAYW REPT IAE-4544/2,Baskova                                       
+111    R 1987EB02 JOUR NUPAB 464 9                                              
+111    R 1987NE01 JOUR ARISE 38 63                                              
+111    R 1987NE05 JOUR PRVCA 35 2294                                            
+111    R 1987ZE04 JOUR PRVCA 36 939                                             
+111    R 1988BR31 JOUR NUPAB 489 100                                            
+111    R 1988IA01 JOUR ZPAAD 329 381                                            
+111    R 1988NE04 JOUR PRVCA 38 533                                             
+111    R 1988PE13 JOUR PRVCA 38 931                                             
+111    R 1988TA01 JOUR PRVCA 37 571                                             
+111    R 1988WA03 JOUR PRVCA 37 613                                             
+111    R 1989BE22 JOUR PRVCA 40 77                                              
+111    R 1989RA17 JOUR ADNDA 42 189                                             
+111    R 1990RO13 JOUR ZPAAD 337 233                                            
+111    R 1990VE10 JOUR PRVCA 42 588                                             
+111    R 1990VI09 JOUR IANFA 54 552                                             
+111    R 1991HE21 JOUR ZPAAD 340 225                                            
+111    R 1991NEZX REPT KFK 4888,Nemeth                                          
+111    R 1991SHZX REPT JAERI-TLV 1990 Annual,P89,Shinohara                      
+111    R 1991VI08 JOUR IANFA 55 2161                                            
+111    R 1991VIZY CONF Minsk,P67,Vishnevsky                                     
+111    R 1991VO05 JOUR PRVCA 44 554                                             
+111    R 1992JA06 JOUR NIMAE 313 277                                            
+111    R 1992PEZX THESIS H Penttila,Univ Jyvaskyla                              
+111    R 1992RA08 JOUR NIMAE 312 289                                            
+111    R 1992RA09 JOUR YAFIA 55 310                                             
+111    R 1992UN01 JOUR NIMAE 312 349                                            
+111    R 1993AU05 JOUR NUPAB 565 1                                              
+111    R 1993MU19 JOUR PYLBB 318 592                                            
+111    R 1994BE24 JOUR PYLBB 331 19                                             
+111    R 1994JU05 JOUR NUPAB 577 727                                            
+111    R 1994KA32 JOUR ZPAAD 350 179                                            
+111    R 1994LA19 JOUR PRVCA 50 1819                                            
+111    R 1994PA11 JOUR PRVCA 49 3312                                            
+111    R 1994RE06 JOUR PRVCA 49 1885                                            
+111    R 1995AU04 JOUR NUPAB 595 409                                            
+111    R 1995CZZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P553,Czajkows
+111    R 1995GA02 JOUR ZPAAD 351 1                                              
+111    R 1995LA11 JOUR PRVCA 51 R2876                                           
+111    R 1996BL12 JOUR ZPAAD 354 233                                            
+111    R 1996ME09 JOUR PRLTA 77 458                                             
+111    R 1997AU04 JOUR NUPAB 624 1                                              
+111    R 1997LA06 JOUR PRVCA 55 1559                                            
+111    R 1997LO09 JOUR YAFIA 60,No 10,1745                                      
+111    R 1998HW02 JOUR JPGPE 24 L9                                              
+111    R 1998KU22 JOUR PRVCA 58 1966                                            
+111    R 1998LH02 JOUR ZAANE 1 285                                              
+111    R 1998PF01 JOUR ZAANE 2 17                                               
+111    R 1998SC28 JOUR ARISE 49 1353                                            
+111    R 1998SI17 JOUR NDSBA 84 487                                             
+111    R 1998VA03 JOUR PRVCA 57 1634                                            
+111    R 1999BEZQ REPT CEA-ISBN 2-7272-0200-8,Be                                
+111    R 1999BEZS REPT CEA-ISBN 2-7272-0211-3,Be                                
+111    R 1999HO25 JOUR ZAANE 6 43                                               
+111    R 2000PA38 JOUR PRVCA 61 064320                                          
+111    R 2000ST03 JOUR PRVCA 61 034308                                          
+111    R 2001SP02 JOUR NUPAB 682 387c                                           
+111    R 2002VE08 JOUR ZAANE 15 429                                             
+111    R 2003URZZ PREPRINT Urban                                                
+                                                                                
