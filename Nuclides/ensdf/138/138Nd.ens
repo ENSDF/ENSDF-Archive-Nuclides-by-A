@@ -1,5 +1,10 @@
 138ND    ADOPTED LEVELS, GAMMAS                                  03NDS    200305
+138ND  H TYP=UPD$AUT=B. SINGH$CUT=05-AUG-2005$COM=Updated for SDB Data$         
+138ND2 H DAT=15-AUG-2005$                                                       
+138ND  H TYP=FMT$AUT=J. TULI$COM=FIXED xref$DAT=19-Apr-2005$                    
 138ND  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 98, 515 (2003)$CUT=1-Dec-2002$       
+138ND D  UPDATED BY B. SINGH (MCMASTER) AUGUST 15, 2005 FOR SD BAND DATA FROM   
+138ND2D  2004LU07                                                               
 138ND  Q -7.00E+3  2510596   SY6123    SY280     SY    1995AU04                 
 138ND CQ             DSN=213, DSP=206, DQA=280                                  
 138ND CQ $Q-=-7105 19, SN=10508 19, SP=6130 18 (2000BE42).  See 138PM adopted   
@@ -8,6 +13,8 @@
 138ND C  Nuclear Structure: 2001JA20, 1999PR03                                  
 138ND C  Isotopic shifts, rms radius, moments: 1987Al25, 1988Al41, 1989Ku17     
 138ND CG E,RI,M$From 121SB(19F,4NG),94ZR(48CA,4NG), unless otherwise noted      
+138ND CG E(A),RI(A)$ FROM 94ZR(48CA,4NG):SD, INTENSITIES ARE RELATIVE           
+138ND2CG VALUES WITHIN THE SD BAND                                              
 138ND CG M(M)$From 138PM EC DECAY (3.24 M)                                      
 138ND CG M(N)$From 140CE(A,6NG),141PR(P,4NG)                                    
 138ND CL E$Following least-squares fit to E|g, assuming |DE|g=1 keV when unknown
@@ -25,9 +32,13 @@
 138ND2cL Population intensity=3% {I1}                                           
 138ND CL BAND(D)$ (TRIAXIAL) BAND #4.                                           
 138ND2cL Population intensity=1.0% {I5}                                         
+138ND CL BAND(K)$ Highly-deformed (SD) band (2004Lu07).                         
+138ND2cL Band possibly built on the second minimum of the nuclear potential     
+138ND3cL energy surface. Population intensity |?0.8%.                           
 138ND  XA138PM EC DECAY (3.24 M)                                                
 138ND  XC140CE(A,6NG), 141PR(P,4NG)                                             
-138ND  XD121SB(19F,4NG),94ZR(48CA,4NG)                                          
+138ND  XD123SB(19F,4NG),94ZR(48CA,4NG)                                          
+138ND  XE94ZR(48CA,4NG):SD                                                      
 138ND  L 0.0         0+                5.04 H    9                          H   
 138ND2 L %EC+%B+=100                                                            
 138ND CL T$from 1970Ho28. Others: 5.2 H 1 (1966Gr15), 5.7 H 3 (1971Ju01)        
@@ -460,6 +471,7 @@
 138NDX L XREF=D                                                                 
 138ND cL J$probably 18                                                          
 138ND  G       231    100                                                       
+138NDF G FL=X                                                                   
 138ND  L    336.0+X 9                                                           
 138NDX L XREF=D                                                                 
 138ND  G       336    100                                                       
@@ -498,6 +510,55 @@
 138ND  L     7154+X 3                                                       D   
 138NDX L XREF=D                                                                 
 138ND  G      1365    100                                                       
+138ND  L     Y        J AP (26,27,28)                                       K   
+138NDX L XREF=E                                                                 
+138ND DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+138ND  L 968.9+Y    4 J+2                                                   K   
+138NDX L XREF=E                                                                 
+138ND  G   968.9   4  0.22   7                                              A   
+138NDF G FL=Y                                                                   
+138ND  L 2005.3+Y   6 J+4                                                   K   
+138NDX L XREF=E                                                                 
+138ND  G  1036.4   4  0.25   6                                              A   
+138ND  L 3074.3+Y   6 J+6                                                   K   
+138NDX L XREF=E                                                                 
+138ND  G  1069.0   2  0.29   8                                              A   
+138ND  L 4201.6+Y   7 J+8                                                   K   
+138NDX L XREF=E                                                                 
+138ND  G  1127.2   3  0.50   9                                              A   
+138ND  L 5405.6+Y   7 J+10                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1204.0   2  0.86   10                                             A   
+138ND  L 6679.1+Y   8 J+12                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1273.5   2  1.12   12                                             A   
+138ND  L 8012.5+Y   8 J+14                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1333.4   2  1.00   7                                              A   
+138ND  L 9413.4+Y   8 J+16                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1400.9   2  0.97   9                                              A   
+138ND  L 10880.8+Y  8 J+18                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1467.4   2  0.97   8                                              A   
+138ND  L 12421.0+Y  9 J+20                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1540.2   2  0.63   4                                              A   
+138ND  L 14040.6+Y 10 J+22                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1619.6   4  0.56   4                                              A   
+138ND  L 15748.5+Y 10 J+24                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1707.9   4  0.37   6                                              A   
+138ND  L 17546.9+Y 12 J+26                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1798.3   6  0.29   5                                              A   
+138ND  L 19444.8+Y 19 J+28                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1897.9   15 0.10   3                                              A   
+138ND  L 21438.9+Y 23 J+30                                                  K   
+138NDX L XREF=E                                                                 
+138ND  G  1994.1   13 0.08   3                                              A   
                                                                                 
 138ND    138PM EC DECAY (3.24 M)       1981DE38                  03NDS    200305
 138ND  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 98, 515 (2003)$CUT=1-Dec-2002$       
@@ -644,9 +705,54 @@
 138ND  G 2369.3     60.7      3                                                 
 138ND  G 2962.9     60.9      3                                                 
                                                                                 
-138ND    121SB(19F,4NG),94ZR(48CA,4NG) 1994DE11,2000PE01         03NDS    200305
+138ND    94ZR(48CA,4NG):SD             2004LU07                                 
+138ND  H TYP=UPD$AUT=B. SINGH$CUT=05-AUG-2005$COM=Updated for SDB Data$         
+138ND2 H DAT=15-AUG-2005$                                                       
+138ND D  DATASET ADDED BY B. SINGH (MCMASTER) AUGUST 15, 2005 FOR SD BAND DATA  
+138ND2D  FROM 2004LU07                                                          
+138ND c  2004Lu07: E=195 MeV. Measured E|g, I|g, |g|g using GASP array of       
+138ND2c  40 Compton-suppressed Ge detectors and the 80-element BGO ball         
+138ND CL BAND(K)$ HIGHLY-DEFORMED BAND (SD) BAND (2004LU07).                    
+138ND2cL Band possibly built on the second minimum of the nuclear potential     
+138ND3cL energy surface. Population intensity |?0.8%.                           
+138ND PN                                                                     5  
+138ND  L     Y        J AP (26,27,28)                                       K   
+138ND DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+138ND  L 968.9+Y    4 J+2                                                   K   
+138ND  G   968.9   4  0.22   7                                                  
+138ND  L 2005.3+Y   6 J+4                                                   K   
+138ND  G  1036.4   4  0.25   6                                                  
+138ND  L 3074.3+Y   6 J+6                                                   K   
+138ND  G  1069.0   2  0.29   8                                                  
+138ND  L 4201.6+Y   7 J+8                                                   K   
+138ND  G  1127.2   3  0.50   9                                                  
+138ND  L 5405.6+Y   7 J+10                                                  K   
+138ND  G  1204.0   2  0.86   10                                                 
+138ND  L 6679.1+Y   8 J+12                                                  K   
+138ND  G  1273.5   2  1.12   12                                                 
+138ND  L 8012.5+Y   8 J+14                                                  K   
+138ND  G  1333.4   2  1.00   7                                                  
+138ND  L 9413.4+Y   8 J+16                                                  K   
+138ND  G  1400.9   2  0.97   9                                                  
+138ND  L 10880.8+Y  8 J+18                                                  K   
+138ND  G  1467.4   2  0.97   8                                                  
+138ND  L 12421.0+Y  9 J+20                                                  K   
+138ND  G  1540.2   2  0.63   4                                                  
+138ND  L 14040.6+Y 10 J+22                                                  K   
+138ND  G  1619.6   4  0.56   4                                                  
+138ND  L 15748.5+Y 10 J+24                                                  K   
+138ND  G  1707.9   4  0.37   6                                                  
+138ND  L 17546.9+Y 12 J+26                                                  K   
+138ND  G  1798.3   6  0.29   5                                                  
+138ND  L 19444.8+Y 19 J+28                                                  K   
+138ND  G  1897.9   15 0.10   3                                                  
+138ND  L 21438.9+Y 23 J+30                                                  K   
+138ND  G  1994.1   13 0.08   3                                                  
+                                                                                
+138ND    123SB(19F,4NG),94ZR(48CA,4NG) 1994DE11,2000PE01         03NDS    200305
+138ND  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 138ND  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 98, 515 (2003)$CUT=1-Dec-2002$       
-138ND C  1994DE11: 121SB(19F,4NG) E=75 MeV, measured G, GG using an array of    
+138ND C  1994DE11: 123SB(19F,4NG) E=75 MeV, measured G, GG using an array of    
 138ND2C  6 Compton-suppressed Ge detectors coupled to a 14-element multiplicity 
 138ND3C  filter                                                                 
 138ND C  2000PE01: 94ZR(48CA,4NG) E=195 MeV, measured G, GG  using the 8|p      
