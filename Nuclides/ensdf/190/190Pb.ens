@@ -1,5 +1,9 @@
 190PB    ADOPTED LEVELS, GAMMAS                                  03NDS    200306
+190PB  H TYP=UPD$AUT=BALRAJ SINGH$CUT=22-JUL-2005$COM=UPDATE FOR SD BAND DATA$  
+190PB2 H DAT=22-JUL-2005$                                                       
 190PB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 99, 275 (2003)$CUT=30-Apr-2003$       
+190PB D  UPDATED BY B. SINGH (MCMASTER) JULY 22, 2005 FOR SD BAND DATA          
+190PB2D  FROM 2005WI10                                                          
 190PB  Q -9.70E3   21 10586  SY 3106   SY 5698   5     1995AU04                 
 190PB CQ Q-$from mass excess(190PB)=-20440 100 (2000RA23) and                   
 190PB2CQ mass excess(190BI)=-10740 180 (2002NO01).                              
@@ -17,9 +21,10 @@
 190PB C  Mass measurement: 2000RA23                                             
 190PB C  THEORETICAL INTERPRETATION OF INTRUDER LEVELS: 2003FO02                
 190PB CG E$From 166ER(28SI,4NG)                                                 
-190PB CG M$From CE data in 166ER(28SI,4NG)                                      
+190PB CG M$From CE data in 166ER(28SI,4NG). FOR SD BAND TRANSITIONS,            
+190PB2CG MULT IS FROM DCO VALUES                                                
 190PB CL E$From least-squares fit to EG's, assuming |D(E|g)=0.5 KEV             
-190PB2CL for each G ray                                                         
+190PB2CL for each G ray, except when stated                                     
 190PB CL J$As proposed in 166ER(28SI,4NG) (1998DR06,2001DR05), which            
 190PB2CL are based on systematics, band structures and multipolarity            
 190PB3CL assignments from CE data                                               
@@ -29,6 +34,9 @@
 190PB CL BAND(D)$ |g sequence based on K|p=(16+)                                
 190PB CL BAND(E)$ |g sequence based on (5-)                                     
 190PB CL BAND(F)$ |g sequence based on (12+)                                    
+190PB CL BAND(G)$ |g sequence based on (7-)                                     
+190PB CL BAND(H)$ SD BAND (2005WI10).                                           
+190PB2CL POPULATION INTENSITY=0.5% OF THE REACTION CHANNEL.                     
 190PB  XA190BI EC DECAY (6.3 S+6.2 S)                                           
 190PB  XB194PO A DECAY (0.392 S)                                                
 190PB  XC154GD(40AR,4NG)                                                        
@@ -62,7 +70,9 @@
 190PB  G  455.3       100        E2                     0.0373                  
 190PB  L     1521.3 6(4+)                                                   B   
 190PBX L XREF=D                                                                 
+190PB  G  292                                                                   
 190PB  G     358.2    100                                                       
+190PB  G  748                                                                   
 190PB  L 1735.9    7 (6)+                                                   A   
 190PBX L XREF=ACD                                                               
 190PB CL J$E2 G to (4)+                                                         
@@ -73,6 +83,7 @@
 190PB  L     1937.2 7(6+)                                                   B   
 190PBX L XREF=D                                                                 
 190PB  G     415.8    100                                                       
+190PB  G     708                                                                
 190PB  L     2251.8 8(8)+                                                       
 190PBX L XREF=D                                                                 
 190PB CL J$E2 G to (6)+                                                         
@@ -90,6 +101,10 @@
 190PBX L XREF=D                                                                 
 190PB  G     525.9                                                              
 190PB  G     727.4                                                              
+190PB  L  2606     1  (7-)                                                  G   
+190PBX L XREF=D                                                                 
+190PB  G   700                                                                  
+190PB  G   870                                                                  
 190PB  L 2614.8    8  (10)+              150 NS                                 
 190PBX L XREF=CD                                                                
 190PB CL J$E2 G to (8)+                                                         
@@ -125,6 +140,10 @@
 190PBF G FL=2614.8                                                              
 190PB  G       549                                                              
 190PB  G       573                                                              
+190PB  L  2973     1  (9-)                                                  G   
+190PBX L XREF=D                                                                 
+190PB  G   367                                                                  
+190PB  G   566                                                                  
 190PB  L     3055.310(11-)                                                  E   
 190PBX L XREF=D                                                                 
 190PB  G     432.5                                                              
@@ -138,6 +157,10 @@
 190PB  L     3238.311(12-)                                                  E   
 190PBX L XREF=D                                                                 
 190PB  G     183.0                                                              
+190PB  L  3350     1  (11-)                                                 G   
+190PBX L XREF=D                                                                 
+190PB  G   377                                                                  
+190PB  G   728                                                                  
 190PB  L     3435.314(12+)                                                      
 190PBX L XREF=D                                                                 
 190PB  G       610                                                              
@@ -176,6 +199,35 @@
 190PB  L     5330.314(19+)                                                  D   
 190PBX L XREF=D                                                                 
 190PB  G     219.0                                                              
+190PB  L     Y           J AP (10+)                                         H   
+190PBX L XREF=D                                                                 
+190PB CL J$ THE INTERBAND SD BAND TRANSITIONS OF 310, 350, 389 AND 428          
+190PB2CL SEEN IN COINCIDENCE WITH A LARGE NUMBER OF LOW-LYING TRANSITIONS       
+190PB3CL FROM (9-) TO (12+) LEVELS. MOST OF THE DECAY OUT OF THE BAND IS        
+190PB4CL FROM THE TWO LOWEST STATES IN THE SD BAND                              
+190PB  L  309.7+Y  8     J+2                                                H   
+190PBX L XREF=D                                                                 
+190PB  G  309.7    8             Q                                              
+190PBF G FL=Y                                                                   
+190PB  L  660.0+Y  11    J+4                                                H   
+190PBX L XREF=D                                                                 
+190PB  G  350.3    7             Q                                              
+190PB  L 1048.8+Y  13    J+6                                                H   
+190PBX L XREF=D                                                                 
+190PB  G  388.8    8             Q                                              
+190PB  L 1476.7+Y  16    J+8                                                H   
+190PBX L XREF=D                                                                 
+190PB  G  427.9    8             Q                                              
+190PB  L 1942.7+Y  18    J+10                                               H   
+190PBX L XREF=D                                                                 
+190PB  G  466.0    9                                                            
+190PB  L 2446.7+Y  20    J+12                                               H   
+190PBX L XREF=D                                                                 
+190PB  G  504      1                                                            
+190PB CG E$ STRONGLY CONTAMINATED BY A LOW-LYING 504G IN 190PB                  
+190PB  L 2985.7+Y  23    J+14                                               H  ?
+190PBX L XREF=D                                                                 
+190PB  G  539      1                                                           ?
                                                                                 
 190PB    190BI EC DECAY (6.3 S+6.2 S)  1991VA04                  03NDS    200306
 190PB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 99, 275 (2003)$CUT=30-Apr-2003$       
@@ -281,13 +333,21 @@
 190PBF G FL=2612                                                                
 190PB CG E$from 1998DR06                                                        
                                                                                 
-190PB    166ER(28SI,4NG)               1998DR06,2001DR05         03NDS    200306
+190PB    166ER(28SI,4NG)               1998DR06,2001DR05,2005WI1003NDS    200306
+190PB  H TYP=UPD$AUT=BALRAJ SINGH$CUT=22-JUL-2005$COM=UPDATE FOR SD BAND DATA$  
+190PB2 H DAT=22-JUL-2005$                                                       
 190PB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 99, 275 (2003)$CUT=30-Apr-2003$       
-190PB c  E=140 MeV. Measured E|g, I|g, |g|g, lifetimes using the                
-190PB2c  CAESAR array of six escape-suppressed Ge detectors and two LEPS        
+190PB D  UPDATED BY B. SINGH (MCMASTER) JULY 22, 2005 FOR SD BAND DATA          
+190PB2D  FROM 2005WI10                                                          
+190PB c  2001Dr05, 1998Dr06: E=140 MeV. Measured E|g, I|g, |g|g, lifetimes using
+190PB2c  the CAESAR array of six escape-suppressed Ge detectors and two LEPS    
 190PB3c  detectors. Internal conversion coefficients were measured by 2001Dr05  
 190PB4c  using a superconducting-solenoidal spectrometer                        
-190PB CG E$From 1998DR06                                                        
+190PB C  2005WI10: E=143 MEV. MEASURED EG, IG, GGG USING ^GAMMASPHERE ARRAY OF  
+190PB2C  102 ^Ge DETECTORS. DEDUCED SD BAND                                     
+190PB CG E$From 1998DR06, FOR SD BAND VALUES ARE FROM 2005WI10                  
+190PB CG E(X)$ FROM LEVEL SCHEME FIGURE 4 OF 2005WI10. INTENSITY IS WEAK AS     
+190PB2CG APPARENT FROM THE THICKNESS OF THE ARROWS IN THE LEVEL SCHEME          
 190PB CG RI(D)$Branching ratio from 2001DR05                                    
 190PB CG RI(A)$Strong gamma ray.                                                
 190PB CG RI(B)$Medium intensity gamma ray.                                      
@@ -295,6 +355,7 @@
 190PB CG M$From ce data of 2001DR05                                             
 190PB CL E$From least-squares fit to EG's, assuming |D(E|g)=0.5 KEV             
 190PB2CL for each G ray                                                         
+190PB CL E(X)$ LEVEL FROM 2005WI10 ONLY                                         
 190PB CL T$From 1998DR06, unless otherwise stated                               
 190PB CL J$As proposed by 1998DR06                                              
 190PB CL BAND(A)$ GS band                                                       
@@ -303,6 +364,9 @@
 190PB CL BAND(D)$ |g sequence based on K|p=(16+)                                
 190PB CL BAND(E)$ |g sequence based on (5-)                                     
 190PB CL BAND(F)$ |g sequence based on (12+)                                    
+190PB CL BAND(G)$ |g sequence based on (7-)                                     
+190PB CL BAND(H)$ SD BAND (2005WI10).                                           
+190PB2CL POPULATION INTENSITY=0.5% OF THE REACTION CHANNEL.                     
 190PB PN                                                                     7  
 190PB  L         0   0+                                                     A   
 190PB  L      773.9 4 2+                                                    A   
@@ -315,7 +379,9 @@
 190PB  G     455.3             E2                                           A   
 190PB2 G EKC=0.0260 18$ ELC=0.0084 8                                            
 190PB  L     1521.3 6(4+)                                                   B   
+190PB  G     292                                                            X   
 190PB  G     358.2                                                          C   
+190PB  G     748                                                            X   
 190PB  L     1735.9 7(6)+                                                   A   
 190PB  G     506.8             E2                                           A   
 190PB2 G EKC=0.0186 12$ ELC=0.0068 6                                            
@@ -323,6 +389,7 @@
 190PB  G     676.5                                                          A   
 190PB  L     1937.2 7(6+)                                                   B   
 190PB  G     415.8                                                          C   
+190PB  G     708                                                            X   
 190PB  L     2251.8 8(8)+                                                       
 190PB  G     515.9             E2                                           A   
 190PB2 G EKC=0.0212 30$ ELC=0.0082 16                                           
@@ -336,6 +403,10 @@
 190PB  L     2463.2 7(8+)                                                   B   
 190PB  G     525.9                                                          C   
 190PB  G     727.4                                                          C   
+190PB  L  2606     1  (7-)                                                  G   
+190PBF L FLAG=X                                                                 
+190PB  G   700                                                              X   
+190PB  G   870                                                              X   
 190PB  L     2614.8 8(10)+             150 NS                                   
 190PB  G     338.6             E2                                           A   
 190PB2 G EKC=0.049 4$ ELC=0.0269 24                                             
@@ -362,6 +433,10 @@
 190PBF G FL=2614.8                                                              
 190PB  G       549                                                          C   
 190PB  G       573                                                          C   
+190PB  L  2973     1  (9-)                                                  G   
+190PBF L FLAG=X                                                                 
+190PB  G   367                                                              X   
+190PB  G   566                                                              X   
 190PB  L     3055.310(11-)                                                  E   
 190PB  G     432.5                                                          B   
 190PB  L     3180.2 9(12-)                                                  C   
@@ -371,6 +446,10 @@
 190PBF G FL=2614.8                                                              
 190PB  L     3238.311(12-)                                                  E   
 190PB  G     183.0                                                          C   
+190PB  L  3350     1  (11-)                                                 G   
+190PBF L FLAG=X                                                                 
+190PB  G   377                                                              X   
+190PB  G   728                                                              X   
 190PB  L     3435.314(12+)                                                      
 190PB  G       610                                                          C   
 190PB  L   3512.0+X10(14+)                                                  F   
@@ -397,4 +476,29 @@
 190PB  G     246.1                                                          C   
 190PB  L     5330.314(19+)                                                  D   
 190PB  G     219.0                                                          C   
+190PB  L     Y           J AP (10+)                                         H   
+190PB CL J$ THE INTERBAND SD BAND TRANSITIONS OF 310, 350, 389 AND 428          
+190PB2CL SEEN IN COINCIDENCE WITH A LARGE NUMBER OF LOW-LYING TRANSITIONS       
+190PB3CL FROM (9-) TO (12+) LEVELS. MOST OF THE DECAY OUT OF THE BAND IS        
+190PB4CL FROM THE TWO LOWEST STATES IN THE SD BAND                              
+190PB  L  309.7+Y  8     J+2                                                H   
+190PB  G  309.7    8             Q                                              
+190PBF G FL=Y                                                                   
+190PB CG M$ DCO=1.9 3                                                           
+190PB  L  660.0+Y  11    J+4                                                H   
+190PB  G  350.3    7             Q                                              
+190PB CG M$ DCO=1.6 3                                                           
+190PB  L 1048.8+Y  13    J+6                                                H   
+190PB  G  388.8    8             Q                                              
+190PB CG M$ DCO=1.3 1                                                           
+190PB  L 1476.7+Y  16    J+8                                                H   
+190PB  G  427.9    8             Q                                              
+190PB CG M$ DCO=1.3 2                                                           
+190PB  L 1942.7+Y  18    J+10                                               H   
+190PB  G  466.0    9                                                            
+190PB  L 2446.7+Y  20    J+12                                               H   
+190PB  G  504      1                                                            
+190PB CG E$ STRONGLY CONTAMINATED BY A LOW-LYING 504G IN 190PB                  
+190PB  L 2985.7+Y  23    J+14                                               H  ?
+190PB  G  539      1                                                           ?
                                                                                 
