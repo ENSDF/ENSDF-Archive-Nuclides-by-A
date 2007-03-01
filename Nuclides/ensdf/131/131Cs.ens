@@ -1,595 +1,1375 @@
-131CS    ADOPTED LEVELS, GAMMAS                                  94NDS    199412
-131CS  H TYP=FUL$CIT=NDS 72,487 (1994)$CUT=29-JUN-1994$                         
-131CS2 H AUT=YU. V. SERGEENKOV, YU. L. KHAZOV, T. W. BURROWS, M. R. BHAT$       
+131CS    ADOPTED LEVELS, GAMMAS                                  06NDS    200612
+131CS  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
+131CS2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
+131CS  Q -1376     5 9231    105467    5 -1502   6     2003AU03                 
+131CS c  Isotope shift is measured by 1975Ul02, 1978Hu08, 1981Th06              
+131CS c  Charge radii are measured by 1975Ul02, 1978Hu08, 1981Th06              
+131CS c  In the comments for each rotational band the mean-squared deviation |D 
+131CS2c  of the energy values calculated with use of Variable Moment of Inertia 
+131CS3c  model from the experimental ones is presented                          
+131CS cG E$Weighted average of all available data                               
+131CS cG M,MR$From |a(exp), |g|g(|q)                                            
+131CS cG RI$Relative photon branching from each level                           
+131CS cG E(A)$Transition connects levels with |DJ=0                             
+131CS cG E(C)$Stretched E2 transition in |DJ=2 cascade                          
+131CS cL E$From least-squares fit to E|g's, resulted normalized |h{+2}=0.9      
+131CS cL T$From |g|g(t), ce|g(t), x|g(t) in {+131}Ba |e decay when not stated   
+131CS cL J(e)      Stretched E2 |g cascade to bandhead                          
+131CS cL J(f)      From |g|g(|q), |g linear polarization measurements (|e       
+131CSFcL decay). |p: from transition multipolarities                            
+131CS cL J(m)      From predominantly L(p,t)=0, target J|p=7/2+                 
+131CS cL J(i)      From assignment to band                                      
+131CS cL J(k)      From decay pattern                                           
+131CS CL BAND(A)$Band based on configuration=|ph{-11/2}, |a=-1/2                
+131CS2cL ; signature partner of band B; (|D=30 keV)                             
+131CS CL BAND(B)$Band based on configuration=|ph{-11/2}, |a=+1/2                
+131CS2cL ; signature partner of band A; (|D=26 keV).                            
+131CS3cL Unified band A+B (K=11/2, |D=152 keV)                                  
+131CS CL BAND(C)$Band based on configuration=|pd{-5/2}; (|D=17 keV)             
+131CS CL BAND(D)$Band based on configuration=|pg{-7/2}; (|D=28 keV)             
+131CS cL BAND(E)$Band based on configuration=|pd{-5/2}/g{-7/2}~#|p(h{-11/2}){+2}
+131CS2cL , |DJ=2; (|D=10 keV)                                                   
+131CS cL BAND(F)$Band based on configuration=|pd{-5/2}/g{-7/2}~#|p(h{-11/2}){+2}
+131CS2cL ; (|D=26 keV)                                                          
+131CS CL BAND(G)$Band based on configuration=|pg{-7/2}~#|ng{-7/2}~#|nh{-11/2}   
+131CS2cL , |a=+1/2; signature partner of band H; (|D=53 keV).                   
+131CS2cL The 2222.9, J=17/2- level was stated by 2005Ku10                       
+131CS CL BAND(H)$Band based on configuration=|pg{-7/2}~#|ng{-7/2}~#|nh{-11/2}   
+131CS2cL , |a=-1/2; signature partner of band G; (|D=48 keV).                   
+131CS3cL Unified band G+H (K=15/2, |D=50 keV)                                   
+131CS CL BAND(I)$Band based on configuration=|pd{-5/2}/g{-7/2}~#|p(h{-11/2}){+2}
+131CS2cL configuration=|pg{-7/2}/d{-5/2}~#(|nh{-11/2}){+2}; (|D=101 keV).       
+131CS3cL Magnetic-dipole rotational band #1.                                    
+131CS CL BAND(J)$Band based on configuration=|ph{-11/2}~#(|nh{-11/2}){+2}       
+131CS2cL ; (|D=64 keV). Magnetic-dipole rotational band #2.                     
+131CS CL BAND(K)$ POSSIBLE ROTATIONAL LEVEL SEQUENCE ON THE 15/2- STATE.        
+131CS2cL The level sequence was reported by 1997FuZY and                        
+131CS3cL its rotational character                                               
+131CS4cL is supported by calculations (by evaluators) with use of Variable      
+131CS5cL Moment of Inertia model (the mean-squared deviation of calculated      
+131CS6CL level energy values from the experimental ones |D=9 keV)               
+131CS CL BAND(L)$ POSSIBLE ROTATIONAL LEVEL SEQUENCE ON THE 23/2+ STATE         
+131CS2CL ; (|D=9 keV). The level sequence was reported by 1997FuZY              
 131CS  XA131BA EC DECAY                                                         
-131CS  XB124SN(10B,3NG), 128TE(6LI,3NG)                                         
+131CS  XB124SN(10B,3NG), 124SN(11B,4NG)                                         
 131CS  XC133CS(P,T)                                                             
-131CS  Q -1370     7 9236    105471    6 -1500   7     1993AU05,1993AU07        
-131CS CL T         From 131BA EC decay                                          
-131CS CL BAND(A)   BAND BUILT ON THE D5/2 GS                                    
-131CS CL BAND(B)   BAND BUILT ON THE G7/2 STATE                                 
-131CS CL BAND(D)   BAND BUILT ON THE H11/2 STATE                                
-131CS CL J(E)      Stretched E2 G cascade to bandhead                           
-131CS CL J(F)      From GG(THETA), G linear polarization measurements. PI: from 
-131CS2CL transition multipolarities                                             
-131CS CL J(G)      From predominantly L(P,T)=0                                  
-131CS CL J(H)      From L(P,T)                                                  
-131CS CL J(I)      From assignment to band                                      
 131CS PN                                                                     6  
 131CS  L 0.0         5/2+              9.689 D   16                             
-131CSX L XREF=ABC                                                               
 131CS2 L %EC=100                                                                
-131CS CL J         atomic beam (1976Fu06); MU                                   
-131CS CL T         weighted av of 9.69 D 5 (1960La06), 9.70 D 3 (1972Em01),     
-131CS2CL 9.688 D 4 (1974Pl04), 9.66 D 5 (1975La16)                              
 131CS3 L MOMM1=+3.543 2 $ MOME2=-0.575 6 (1989RA17)                             
-131CS CL MOMM1     Atomic beam magnetic resonance                               
-131CS CL MOME2     Optical double resonance and pumping techniques              
-131CS CL MOMM1,MOME2$others: MOMM1=+2.23 1, MOME2=+0.49 2 from LASER            
-131CS2CL spectroscopy (1981Th06)                                                
-131CSF L FLAG=A                                                                 
-131CS  L   78.731   37/2+              9.4 NS    2                              
 131CSX L XREF=ABC                                                               
-131CS CL J         M1+E2 G to 5/2+, no G's from 1/2+; L(P,T)=0; shell model     
-131CSF L FLAG=B                                                                 
-131CS  G 78.733    3    100    M1+E2     0.060   11      1.82                   
-131CSS G KC=1.56$LC=0.212 2$MC=0.0431 5$NC+=0.0113 1                            
-131CSB G BM1W=0.00169 5$BE2W=0.64 24                                            
+131CS cL J         atomic beam (1976Fu06); |m; Q                                
+131CS cL T$from |g(t); weighted average of 9.69 d {I5} (1960La06), 9.70 d {I3}  
+131CSFcL (1972Em01), 9.688 d {I4} (1974Pl04), 9.66 d {I5} (1975La16)            
+131CS cL MOMM1     atomic beam magnetic resonance                               
+131CS cL MOME2     optical double resonance and pumping techniques              
+131CS cL MOMM1,MOME2$others: |m=+2.23 {I1}, Q=+0.49 {I2} from LASER             
+131CSFcL spectroscopy (1981Th06)                                                
+131CSF L FLAG=C                                                                 
+131CS  L 78.730     47/2+              9.4 NS    2                              
+131CSX L XREF=ABC                                                               
+131CSF L FLAG=Dm                                                                
+131CS  G 78.733    4    100    M1+E2     0.060   11      1.82                   
+131CSB G BM1W=0.00170 5$BE2W=0.64 24                                            
 131CS  L  123.804   31/2+              3.75 NS   5                              
 131CSX L XREF=A                                                                 
-131CSF L FLAG=F                                                                 
+131CSF L FLAG=f                                                                 
 131CS  G 123.805   3    100    E2                        0.89                   
-131CSS G KC=0.624$LC=0.206$MC=0.0440$NC+=0.0109                                 
-131CSB G BE2W=69.6 14                                                           
-131CS  L  133.615   45/2+              8.7 NS    6                              
+131CSB G BE2W=69.5 14                                                           
+131CS  L  133.615   45/2+              8.6 NS    3                              
+131CS2 L MOMM1=+1.86 8 (1989RA17)$ MOME2=0.022 2 (2000DE13)                     
+131CS cL $|m from DPAC; Q from TDPAC and PAC                                    
 131CSX L XREF=AC                                                                
-131CS2 L MOMM1=+1.86 8 (1989RA17)                                               
-131CS CL MOMM1     From DPAC                                                    
-131CSF L FLAG=F                                                                 
-131CS  G 54.889    5     4.8214E2(+M1)   4       GE    16.4   4                 
-131CSS G KC=6.19 6$LC=8.05 23$MC=1.75 5$NC+=0.432 4                             
-131CSB G BE2W=67 7                                                              
-131CS  G 133.609   7    100.014E0+M1+E2  +0.51   2       0.459 4                
-131CSS G KC= 0.3742 19$LC= 0.0670 14$MC= 0.0139  3$NC+=0.00356  7               
-131CSB G BM1W=0.00036 3$BE2W=3.47 23                                            
+131CSF L FLAG=f                                                                 
+131CS  G 54.889    5     4.8711E2(+M1)   4       GE    16.4   4                 
+131CSB G BM1W<2.1E-5$BE2W>62                                                    
+131CS  G 133.609   7    100.011   M1+E2  +0.51   2       0.459 4                
+131CS cG M$possible admixture E0, B(E0)/B(E2)=0.015 {I5} (1978Vo11)             
+131CSB G BM1W=0.000369 17$BE2W=3.5 3                                            
 131CS  L  216.086   43/2+              0.2 NS    LE                             
 131CSX L XREF=AC                                                                
-131CS CL J         M1+E2 G's to 1/2+, 5/2+                                      
-131CS  G 82.58     9    0.07124 M1,E2                     2.7 11                
-131CSS G KC=1.8 4$LC=0.7 6$MC=0.15 12$NC+=0.04 3                                
+131CS cL J$M1+E2 |g's to 1/2+, 5/2+                                             
+131CS  G 82.58     9    0.09  1 M1,E2                     2.7 11                
 131CSB G BM1W>4.1E-5$BE2W>3.9                                                   
-131CS  G 92.284    3     2.98 5M1+E2     0.19    5        1.19 3                
-131CSS G KC=1.00 1$LC=0.152 13$MC=0.031 3$NC+=0.0081 7                          
-131CSB G BM1W>0.0033$BE2W>4.5                                                   
-131CS  G 137.36    4    0.190 8 E2                       0.614                  
-131CSS G KC=0.446$LC=0.133$MC=0.0282$NC+=0.00701                                
-131CSB G BE2W>2.3                                                               
-131CS  G 216.078   8    100.012M1+E2     +0.07   3     0.107                    
-131CSS G KC=0.092$LC=0.0121 1$MC=0.00246 1$NC+=0.00064                          
-131CSB G BM1W>0.0092$BE2W>0.092                                                 
-131CS  L  373.241   53/2+              0.25 NS   LE                             
+131CS  G 92.284    3     2.95 5M1+E2     0.19    5        1.19 3                
+131CSB G BM1W=0.00339 10$BE2W=9 5                                               
+131CS  G 137.36    4    0.19  1 E2                       0.614                  
+131CSB G BE2W=2.36 3                                                            
+131CS  G 216.078   8    100.019M1+E2     +0.07   3     0.107                    
+131CSB G BM1W=0.00922 5$BE2W=0.6 6                                              
+131CS  L 274                                                                   ?
+131CSX L XREF=C                                                                 
+131CS  L 373.242    53/2+              0.25 NS   LE                             
 131CSX L XREF=AC                                                                
-131CS CL J         M1+E2 G's to 1/2+, 5/2+                                      
-131CS  G 157.151   9     1.25 4 M1,E2                    0.32  7                
-131CSS G KC=0.25 4$LC=0.052 24$MC=0.011 5$NC+=0.0028 13                         
+131CS cL J$M1+E2 |g's to 1/2+, 3/2+, 5/2+                                       
+131CS  G 157.151   9     1.24 5 M1,E2                    0.32  7                
 131CSB G BM1W>7.8E-5$BE2W>2.1                                                   
-131CS  G 239.629   8    17.1717M1+E2     -0.25   10     0.082 1                 
-131CSS G KC=0.0700 2$LC=0.0094 3$MC=0.00192 6$NC+=0.00050 1                     
-131CSB G BM1W>0.00068$BE2W>0.12                                                 
-131CS  G 249.432   8    20.0317M1+E2     +0.63     6    0.07493                 
-131CSS G KC=0.0631 1$LC=0.0094 2$MC=0.00192 4$NC+=0.00050 1                     
-131CSB G BM1W>0.00053$BE2W>2.0                                                  
-131CS  G 294.515   20   1.18024   E2                    0.0463                  
-131CSS G KC= 0.0378   $LC=0.00673   $MC=0.00140   $NC+=0.00036                  
-131CSB G BE2W>0.21                                                              
-131CS  G 373.246   11   100.014M1+E2     -0.9    3      0.02407                 
-131CSS G KC=0.0204 7$LC=0.00289 3$MC=0.00059 1$NC+=0.00015                      
-131CSB G BM1W>0.00045$BE2W>1.5                                                  
-131CS  L      496.2 3 9/2+                                                      
-131CSX L XREF=B                                                                 
-131CSF L FLAG=AE                                                                
-131CS  G 496.2     3 100       E2                                               
-131CSS G CC=0.0096$KC=0.00811$LC=0.00120$MC=0.00025                             
-131CS  L  585.041  10 3/2+                                                      
-131CSX L XREF=A                                                                 
-131CS CL J         LOGFT=8.3 from 1/2+ parent; G to 7/2+, M1,E2 G's to          
-131CS2CL 1/2+, 5/2+                                                             
-131CS  G 369.12    13     1.1 3                                                 
+131CS  G 239.629   8    17.3  4M1+E2     -0.25   10     0.082 1                 
+131CSB G BM1W=0.00071 4$BE2W=0.5 4                                              
+131CS  G 249.432   8    20.6  7M1+E2     +0.63     6    0.07493                 
+131CSB G BM1W=0.00057 4$BE2W=2.4 4                                              
+131CS  G 294.515   20   1.20  3   E2                    0.0463                  
+131CSB G BE2W=0.2122 3                                                          
+131CS  G 373.246   11 100.0  10M1+E2     -0.9    3      0.02407                 
+131CSB G BM1W=0.00064 20$BE2W=2.4 9                                             
+131CS  L 496.11     6 9/2+                                                      
+131CSX L XREF=AB                                                                
+131CSF L FLAG=Ce                                                                
+131CS  G 417.55    25 5.1     5 M1+E2                   0.017518                
+131CS  G 496.35    21100      5E2                                           C   
+131CS  L 585.043   10 3/2+,5/2+                                                 
+131CSX L XREF=AC                                                                
+131CS cL E$In (p,t), the level is doubtful                                      
+131CS cL J$M1,E2 |g's to 1/2+, 5/2+ and from 3/2+; E2 |g from 7/2+;             
+131CS2cL log| {Ift}=8.3 from 1/2+                                               
+131CS  G  89.04    13 0.31    4                                                 
+131CS  G 369.12    13     1.4 3                                                 
 131CS  G 451.418   15    3.41 8M1,E2                   0.0142 17                
-131CSS G KC=0.0121 16$LC=0.00167 7$MC=0.00034 1                                 
 131CS  G 461.258   24     4.7 8 M1,E2                  0.0134 16                
-131CSS G KC=0.0114 15$LC=0.00157 8$MC=0.00032 1                                 
 131CS  G 506.1     4     0.16 4                                                 
-131CS  G 585.041   15   100.012M1,E2                                            
-131CSS G CC=0.0073 11$KC=0.0062 10$LC=0.00083 9                                 
-131CS  L   596.44  21                                                           
+131CS  G 585.041   15   100.0 8M1,E2                                            
+131CS  L 596.35     5  (5/2+,7/2+)                                              
 131CSX L XREF=A                                                                 
-131CS  G 517.5     4     9.E1 3                                                 
-131CS  G 596.5     3    1.0E2 3                                                 
-131CS  L      615.4 3 11/2+                                                     
+131CS cL J$E2 |g from (7/2+), |g's to 5/2+ and 7/2+                             
+131CS  G 517.64    7 100     40                                                 
+131CS  G 596.48    13 74      8                                                 
+131CS  L 616.2      3 11/2+                                                     
 131CSX L XREF=BC                                                                
-131CSF L FLAG=BE                                                                
-131CS  G 536.7     3 100       E2                                               
-131CSS G CC=0.00783$KC=0.00657$LC=0.00095                                       
-131CS  L  620.128   61/2+              0.15 NS   LT                             
+131CSF L FLAG=De                                                                
+131CS  G 538.3     3 100       E2                                           C   
+131CS  L 620.128    61/2+              0.15 NS   LT                             
 131CSX L XREF=A                                                                 
-131CSF L FLAG=F                                                                 
-131CS  G 246.885   12   1.35 2 M1,E2                   0.079  4                 
-131CSS G KC=0.0654 9$LC=0.0106 22$MC=0.0022 5$NC+=0.00056 12                    
+131CS cL J$from |g|g(q) analysis; E2 |g to 5/2+, M1 |g to 1/2+, M1+E2 |g's to   
+131CS2cL 3/2+; log| {Ift}=6.6                                                   
+131CS  G 246.885   12   1.35 1 M1,E2                   0.079  4                 
 131CSB G BM1W>5.8E-5$BE2W>0.62                                                  
 131CS  G 404.046   11   2.80 2 M1+E2     +0.8    3      0.0195 7                
-131CSS G KC= 0.0166  7$LC=0.00230   $MC=0.00047   $NC+=0.00012                  
-131CSB G BM1W>2.4E-5$BE2W>0.046                                                 
-131CS  G 486.522   12    4.46 3E2                      0.0102                   
-131CSS G KC=0.0086$LC=0.00128$MC=0.00026                                        
-131CSB G BE2W>0.14                                                              
+131CSB G BM1W=3.4E-5 10$BE2W=0.09 4                                             
+131CS  G 486.522   12    4.47 3E2                      0.0102                   
+131CSB G BE2W=0.13835 5                                                         
 131CS  G 496.326   13   100    M1                      0.0125                   
-131CSS G KC=0.0108$LC=0.00137$MC=0.00028                                        
-131CSB G BM1W>0.0011                                                            
-131CS  G 620.111   17    3.07 3 E2                                              
-131CSS G CC=0.00535$KC=0.00451$LC=0.00063                                       
-131CSB G BE2W>0.028                                                             
-131CS  L   657.61  14 (7/2+)                                                    
+131CSB G BM1W=0.0010613 4                                                       
+131CS  G 620.111   17    3.07 2 E2                                              
+131CSB G BE2W=0.028248 4                                                        
+131CS  L 657.62     6 7/2+                                                      
 131CSX L XREF=AC                                                                
-131CSF L FLAG=G                                                                 
-131CS  G 533.7     4       4114                                                 
-131CS  G 657.6     3      10015                                                 
-131CS  L  696.492   93/2+                                                       
+131CS cL J$from M3 |g to 1/2+; predominantly L(p,t)=0                           
+131CS  G  72.43    10 100    15 [E2]                    5.94   9                
+131CS  G 533.67    15 15      4 M3                      0.0895                  
+131CS2 G EKC=0.06 2$                                                            
+131CS  G 657.64    10 37      3                                                 
+131CS  L    696.487 93/2+                                                       
 131CSX L XREF=AC                                                                
-131CS CL J         GG(THETA); M1,E2 G's to 1/2+, 5/2+                           
-131CS  G 480.407   13   100.0 9 M1+E2    +0.21   3     0.0134                   
-131CSS G KC=0.0115$LC=0.00148$MC=0.00030                                        
-131CS  G 562.87    13    1.1015                                                 
-131CS  G 572.686   15    47.7 5M1,E2                                            
-131CSS G CC=0.0077 12$KC=0.0065 11$LC=0.00087 9                                 
-131CS  G 696.490   20    44.313M1,E2                                            
-131CSS G CC=0.0048 8$KC=0.0041 7$LC=0.00053 7                                   
+131CS cL J$from |g|g(|q) in |e decay; M1,E2 |g's to 1/2+, 5/2+                  
+131CS  G 323.200   24    1.8914                                                 
+131CS  G 480.407   13   100.013 M1+E2    +0.21   3     0.0134                   
+131CS  G 562.87    13    1.1221                                                 
+131CS  G 572.686   15    47.7 9M1,E2                                            
+131CS  G 696.490   20    45.013M1,E2                                            
 131CS  L 750         (+)                                                        
 131CSX L XREF=C                                                                 
-131CSF L FLAG=H                                                                 
-131CS  L 764         (+)                                                        
-131CSX L XREF=C                                                                 
-131CSF L FLAG=H                                                                 
-131CS  L      775.3 5(11/2-)                                                    
-131CSX L XREF=B                                                                 
-131CS CL J         stretched (E1) G to 9/2+; systematics                        
-131CSF L FLAG=D                                                                 
-131CS  G 279.1     3 100        (E1)                   0.0132                   
-131CSS G KC=0.0114$LC=0.00144$MC=0.00029                                        
-131CS  L   919.57   4 (3/2+,5/2+)                                               
+131CS cL J$from L(p,t)=(2)                                                      
+131CS  L     764.1314 (3/2+,5/2)+                                               
 131CSX L XREF=AC                                                                
-131CS CL J         G's to 1/2+, 7/2+                                            
+131CS cL J$from L(p,t)=2; M1+E2 |g from 3/2+, |g to 5/2+                        
+131CS  G 630.23    17 100                                                       
+131CS  L 775.28     6 11/2-            10.46 NS  14                             
+131CSX L XREF=AB                                                                
+131CSF L MOMM1=6.3 9                                                            
+131CS cL J$stretched E1 |g to 9/2+; from g-factor, T{-1/2} values and           
+131CS2cL systematics                                                            
+131CS CL T,MOMM1$from 2000FuZM by ^TIPAC method                                 
+131CSF L FLAG=A                                                                 
+131CS  G 117.69    13 100    36                                                ?
+131CS cG E$questionable placement on the base of energy relations only;         
+131CS2cG mult.=D,E2 from RUL is inconsistent with |DJ|p=2, yes                  
+131CS  G 159.0     5                                                            
+131CS  G 279.17     2  56    27 E1                     0.0132                   
+131CSB G BE1W=7.88E-7 11                                                        
+131CS  L 919.58     4 (5/2+)                                                    
+131CSX L XREF=AC                                                                
+131CS cL J$|g's to 1/2+, 3/2+, 7/2+, 9/2+                                       
+131CS  G 423.69    25 22      3                                                 
 131CS  G 546.28    9       39 4                                                 
-131CS  G 703.44    8       72 5                                                 
+131CS  G 703.44    8       79 5                                                 
 131CS  G 785.92    9       26 8                                                 
 131CS  G 795.85    8      7.911                                                 
 131CS  G 840.9     4       2111                                                 
-131CS  G 919.60    9      100 6                                                 
-131CS  L 1044        (7/2+)                                                     
-131CSX L XREF=C                                                                 
-131CSF L FLAG=G                                                                 
+131CS  G 919.60    9      100 5                                                 
+131CS  L 1043.99    6 7/2+                                                      
+131CSX L XREF=AC                                                                
+131CS cL J$M2 |g to 11/2-,775 and E2 |g to 3/2+,216 levels                      
+131CS  G 268.71     2 100    26 M2                      0.281                   
+131CS  G 458.96    10 63      5 E2                      0.0120                  
+131CS  G 827.79    12 40      4                                                 
 131CS  L 1047.682   93/2+                                                       
 131CSX L XREF=A                                                                 
-131CS CL J         LOGFT=7.1 from 1/2+ parent; E2 G to 7/2+, GG(THETA)          
-131CS  G 128.09    14    1.06 7                                                 
-131CS  G 351.196   24    6.8925M1,E2                   0.282  17                
-131CSS G KC=0.0238 19$LC=0.00347 17$MC=0.00071 5$NC+=0.00018 1                  
-131CS  G 390.05    17    0.14 4                                                 
-131CS  G 427.570   17    7.21 7M1,E2                   0.0164 18                
-131CSS G KC=0.0140 17$LC=0.00195 5$MC=0.00040 1$NC+=0.00010                     
-131CS  G 462.68    5      3.5 7 M1,E2                   0.013316                
-131CSS G KC=0.0113 15$LC=0.00156 8$MC=0.00032 1                                 
-131CS  G 674.43    2     9.9611 M1,E2                                           
-131CSS G CC=0.0051 8$KC=0.0044 8$LC=0.00057 7                                   
-131CS  G 831.62    3    17.2115M1+E2     -0.31   +21-46                         
-131CSS G CC=0.00353 13$KC=0.0030 3$LC=0.00038 1                                 
-131CS  G 914.07    2     3.50 7M1,E2                                            
-131CSS G CC=0.0025 4$KC=0.0021 4$LC=0.00027 4                                   
-131CS  G 923.87    2     54.4 7M1,E2                                            
-131CSS G CC=0.0024 4$KC=0.0021 4$LC=0.00027 4                                   
-131CS  G 968.94    3     2.7615   E2                                            
-131CSS G CC=0.00185$KC=0.00158$LC=0.00021                                       
-131CS  G 1047.60   3    100.011M1,E2                                            
-131CSS G CC=0.0018 3$KC=0.00158 25$LC=0.00020 3                                 
-131CS  L     1147.3 5 13/2+                                                     
+131CS cL J$|g|g(|q) in |e decay; E2 |g to 7/2+, M1,E2 |g's to 1/2+:5/2+         
+131CS  G 128.09    14    1.07 7                                                 
+131CS  G 351.196   24    7.1 4 M1,E2                   0.282  17                
+131CS2 G EKC=0.024 3                                                            
+131CS  G 390.05    17    0.15 4                                                 
+131CS  G 427.570   17    7.29 7M1,E2                   0.0164 18                
+131CS2 G EKC=0.0156 16                                                          
+131CS  G 462.68    5      3.6 7 M1,E2                   0.013316                
+131CS2 G EKC=0.013 2                                                            
+131CS  G 674.43    2    10.11 7 M1,E2                                           
+131CS2 G EKC=0.0041 9                                                           
+131CS  G 831.62    3    17.4314M1+E2     -0.31   +21-46                         
+131CS2 G EKC=0.0032 4                                                           
+131CS  G 914.07    2     3.54 4M1,E2                                            
+131CS2 G EKC=0.0027 4                                                           
+131CS  G 923.87    2     55.4 7M1,E2                                            
+131CS2 G EKC=0.00197 22                                                         
+131CS  G 968.94    3     2.7911   E2                                            
+131CS2 G EKC=0.0018 3                                                           
+131CS  G 1047.60   3    100.025M1,E2                                            
+131CS  L 1147.32   19 13/2+                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=AE                                                                
-131CS  G 651.1     3 100       E2                                               
-131CSS G CC=0.00473$KC=0.00399$LC=0.00055                                       
-131CS  L  1170.68   3  (3/2)+                                                   
+131CSF L FLAG=Ce                                                                
+131CS  G 530.9      4 7.4    14                                                 
+131CS  G 651.25    21100      5E2                                           C   
+131CS  L 1170.67    3  3/2+                                                     
 131CSX L XREF=AC                                                                
-131CS CL J         LOGFT=7.8 from 1/2+ parent; L(P,T)=2; M1,E2 G to 3/2+        
+131CS cL J$log| {Ift}=7.9 from 1/2+; L(p,t)=2; M1,E2 |g's to 3/2+               
+131CS  G 406.11    21 23     10 M1+E2                   0.018918                
 131CS  G 474.2     3      2.6 7                                                 
 131CS  G 550.39    15     2.4 6                                                 
-131CS  G 797.45    6     39.911 M1,E2                                           
-131CSS G CC=0.0034 6$KC=0.0029 5$LC=0.00038 5                                   
-131CS  G 954.61    3     36.3 6M1,E2                                            
-131CSS G CC=0.0023 4$KC=0.0019 3$LC=0.00025 4                                   
+131CS  G 797.45    6     39.916 M1,E2                                           
+131CS  G 954.61    3     35.8 5M1,E2                                            
 131CS  G 1037.0    4     0.5216                                                 
 131CS  G 1046.4    3      100 8                                                 
 131CS  G 1170.53   11     1.8 3                                                 
-131CS  L 1258        (7/2+)                                                     
+131CS  L 1212                                                                  ?
 131CSX L XREF=C                                                                 
-131CSF L FLAG=G                                                                 
-131CS  L     1308.9 6(15/2-)                                                    
+131CS  L    1257.82 7 (7/2+)                                                    
+131CSX L XREF=AC                                                                
+131CSF L FLAG=m                                                                 
+131CS  G 599.94    11 24      3                                                 
+131CS  G 661.60     8 100    14 E2                                              
+131CS  G 884.58    20 34      4                                                 
+131CS  L 1288                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1309.06   18 15/2-                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=DE                                                                
-131CS  G 533.6     3 100       E2                                               
-131CSS G CC=0.00796$KC=0.00667$LC=0.00097                                       
+131CSF L FLAG=Ae                                                                
+131CS  G 533.70    21100       E2                                           C   
 131CS  L 1314        (7/2+)                                                     
 131CSX L XREF=C                                                                 
-131CSF L FLAG=G                                                                 
-131CS  L     1323.1 5 15/2+                                                     
+131CSF L FLAG=m                                                                 
+131CS  L 1324.1     3 15/2+                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=BE                                                                
-131CS  G 707.7     3 100       E2                                               
-131CSS G CC=0.00384$KC=0.00325$LC=0.00044                                       
-131CS  L  1342.03   7 1/2,3/2                                                   
+131CSF L FLAG=De                                                                
+131CS  G 707.90    21100       E2                                               
+131CS  L 1341.96    5 3/2                                                       
 131CSX L XREF=A                                                                 
-131CS CL J         LOGFT=6.0 from 1/2+ parent                                   
-131CS  G 745.5     4       5311                                                 
-131CS  G 757.0     2       18 6                                                 
-131CS  G 1125.97   16     10018                                                 
-131CS  G 1208.43   12      65 7                                                 
-131CS  G 1218.30   15      18 6                                                 
-131CS  G 1341.88   15      40 6                                                 
+131CS cL J$log| {Ift}=6.7 from 1/2+, |g to 1/2+ - 7/2+                          
+131CS  G 297.83    15 100    12                                                 
+131CS  G 745.57    6 34       4                                                 
+131CS  G 757.0     2 13       4                                                 
+131CS  G 1125.97   16 71     13                                              C  
+131CS  G 1208.43   12 46      5                                              C  
+131CS  G 1218.30   15 13      4                                              C  
+131CS  G 1341.88   15 28     4                                                  
 131CS  L 1355        (+)                                                        
 131CSX L XREF=C                                                                 
-131CSF L FLAG=H                                                                 
-131CS  L     1404.6 6(13/2-)                                                    
+131CS cL J$from L(p,t)=2                                                        
+131CS  L 1383                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1404.44   18 13/2-                                                     
 131CSX L XREF=B                                                                 
-131CS CL J         M1+E2 G to (11/2-)                                           
-131CS  G 629.3     3 100       M1+E2     -0.3    AP                             
-131CSS G CC AP 0.00687$KC AP 0.00588$LC AP 0.00075                              
+131CSF L FLAG=B                                                                 
+131CS cL J$M1+E2 |g to 11/2-, bandhead of unfavoured (|a=+1/2) |ph{-11/2} band  
+131CS  G 629.25    21100       M1+E2     -0.3    AP                             
+131CS  L 1458                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1498                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1558                                                                  ?
+131CSX L XREF=C                                                                 
 131CS  L 1587        (+)                                                        
 131CSX L XREF=C                                                                 
-131CSF L FLAG=H                                                                 
+131CS cL J$from L(p,t)=2                                                        
+131CS  L 1617                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1636.1     6 15/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=k                                                                 
+131CS cL J$M1 |g to 13/2+                                                       
+131CS  G 232.3     7  100      M1                                               
 131CS  L 1671        (7/2+)                                                     
 131CSX L XREF=C                                                                 
-131CSF L FLAG=G                                                                 
-131CS  L     1927.3 6 17/2+                                                     
+131CSF L FLAG=m                                                                 
+131CS  L 1708                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1744                                                                  ?
+131CSX L XREF=C                                                                 
+131CS  L 1927.77   23 17/2+                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=AE                                                                
-131CS  G 780.0     3 100       E2                                               
-131CSS G CC=0.00304$KC=0.00258$LC=0.00035                                       
-131CS  L     1948.5 6(15/2-)                                                    
+131CSF L FLAG=Ce                                                                
+131CS  G 603.8      514.9    16M1                                               
+131CS  G 780.45    21100      5E2                                           C   
+131CS  L 1948.39   18 15/2-                                                     
 131CSX L XREF=B                                                                 
-131CS CL J         M1+E2 G to (13/2-)                                           
-131CS  G 543.9     3 100       M1+E2     -0.2    AP    0.0099 AP                
-131CSS G KC AP 0.00085$LC AP 0.00108                                            
-131CS  L     1972.1 6(19/2-)                                                    
+131CSF L FLAG=Hi                                                                
+131CS cL J$M1+E2 |g to 13/2-                                                    
+131CS  G 543.95    2 100     10M1+E2     -0.2    AP                             
+131CS  G 639.5     7 26      5  (M1)                                        A   
+131CS  L 1972.69   22 19/2-                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=DE                                                                
-131CS  G 663.2     3 100       E2                                               
-131CSS G CC=0.00451$KC=0.00381$LC=0.00053                                       
-131CS  L     2153.111(19/2+)                                                    
+131CSF L FLAG=Ae                                                                
+131CS  G 663.40    21100       E2                                           C   
+131CS  L 2006.3     3 (15/2-)                                                   
 131CSX L XREF=B                                                                 
-131CSF L FLAG=BI                                                                
-131CS  G 830         100                                                        
-131CS  L     2732.3  (21/2+)                                                    
+131CSF L FLAG=Kk                                                                
+131CS cL J$|g's to 11/2-, 13/2-, 15/2-                                          
+131CS  G 602.0      5                                                           
+131CS  G 697.0      5                                                           
+131CS  G 1231.0     5                                                           
+131CS  L 2021.78   22 17/2-                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=AI                                                                
-131CS  G 805          100                                                       
-131CS  L     2815.1  (23/2-)                                                    
+131CSF L FLAG=Bi                                                                
+131CS cL J$M1 |g to 15/2-, (E2) |g to 13/2-                                     
+131CS  G 617.1      431       7(E2)                                         C   
+131CS  G 713.07    26100      9M1                                               
+131CS  L 2154.6     3 19/2+                                                     
 131CSX L XREF=B                                                                 
-131CSF L FLAG=DI                                                                
-131CS  G 843           100                                                      
-131CS  L     2872.4  (23/2)                                                     
+131CSF L FLAG=De                                                                
+131CS  G 226.6     7  2.4     5 (M1)                                            
+131CS  G 830.37    26100      5E2                                           C   
+131CS  L 2222.7     6 17/2-                                                     
 131CSX L XREF=B                                                                 
-131CS CL J         (D) G to (21/2+)                                             
-131CS  G 140.1     3 100        (D)                                             
-131CS  L     3039.4  (25/2)                                                     
+131CSF L FLAG=Gi                                                                
+131CS cL J$M1 |g to 15/2-                                                       
+131CS  G 274.5     7  100       M1                                              
+131CS  L 2343.48   23 19/2-                                                     
 131CSX L XREF=B                                                                 
-131CS CL J         (D) G to (23/2)                                              
-131CS  G 167          100      (D)                                              
+131CSF L FLAG=Hek                                                               
+131CS  G 120.9     7  10      2 (M1)                                            
+131CS  G 322.0      5                                                           
+131CS  G 370.9      424       4 (M1)                                        A   
+131CS  G 395.22    26100     10 E2                                          C   
+131CS  G 416.0      5                                                           
+131CS  G 708.0     7  34     6  (E2)                                            
+131CS  L 2553.5     5 17/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Iki                                                               
+131CS  G 626.1     7  100    18                                             A   
+131CS  G 1229.4     655       9 (M1)                                            
+131CS  L 2572.4     4(19/2-)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ki                                                                
+131CS  G 566.0      5                                                           
+131CS  G 600.0      5                                                           
+131CS  G 1263.0     5                                                           
+131CS  L 2659.85   22 21/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Bik                                                               
+131CS  G 638.07    2  25      5 (E2)                                        C   
+131CSF G FL=2021.78                                                             
+131CS  G 686.7      4100     11M1                                               
+131CS  L 2675.3     3 21/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Gki                                                               
+131CS  G 332.22    26100     19M1                                               
+131CS  G 653.0      5                                                           
+131CS  G 702.0      442       8(M1)                                             
+131CS  L 2685.4     5 19/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ii                                                                
+131CS  G 132.0      4100       M1                                               
+131CS  L 2733.5     3 21/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ce                                                                
+131CS  G 578.93    2614.1    29M1                                               
+131CS  G 805.59    26100      5E2                                           C   
+131CS  L 2779.4     4 21/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=k                                                                 
+131CS  G 851.8     3  100       (E2)                                            
+131CS  L 2815.98   25 23/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ae                                                                
+131CS  G 156.0     7  6.0    13 M1                                          @   
+131CS  G 843.29    26100      5E2                                           C   
+131CS  L 2834.0     3 21/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ii                                                                
+131CS cL J$E2 |g to 17/2+, M1 |g to 19/2+                                       
+131CS  G 148.7      4  31     6 M1                                              
+131CS  G 680.0      5                                                           
+131CS  G 906.15    26 100    11 E2                                              
+131CS  L 2874.1     3 23/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Le                                                                
+131CS cL J$M1 |g to 21/2+                                                       
+131CS  G 95.3      7  8.2    17 (M1)                                            
+131CSF G FL=2779.4                                                              
+131CS  G 140.50    21 100    10 M1                                              
+131CS  G 719.59    26 19     4  E2                                              
+131CS  L 3032.6     4 23/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=De                                                                
+131CS  G 299.0      5                                                           
+131CS  G 878.07    26100     11E2                                               
+131CS  L 3041.5     4 25/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ei                                                                
+131CS cL J$M1 |g to 23/2+                                                       
+131CS  G 167.07    26100       M1                                               
+131CS  L 3057.3     4 23/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ii                                                                
+131CS cL J$M1 |g to 21/2+                                                       
+131CS  G 223.71    26100      9M1                                               
+131CS  G 278.3     7 30      5  (M1)                                            
+131CSF G FL=2779.4                                                              
+131CS  G 902.2      441      8 (E2)                                             
+131CS  L 3063.4     4 (23/2-)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Hek                                                               
+131CS  G 388.2      4100     19 (M1)                                            
+131CS  G 720.1      470      15 (E2)                                        C   
+131CS  L 3162.8     3 25/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Fi                                                                
+131CS cL J$M1 to 23/2+                                                          
+131CS  G 288.78    26100     10M1                                               
+131CS  G 347.0      417       3(E1)                                             
+131CS  L 3278.7     4(23/2-)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Kik                                                               
+131CS  G 463.0      5                                                           
+131CS  G 706.0      5                                                           
+131CS  G 1306.0     5                                                           
+131CS  L 3413.6     4 25/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ieik                                                              
+131CS  G 356.71    26100     11M1                                               
+131CS  G 380.8     7  20      4 M1                                              
+131CS  G 579.0      5          E2                                               
+131CS  L 3424.6     4 (25/2-)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Gi                                                                
+131CS  G 361.1      466      14(M1)                                             
+131CS  G 749.15    26100     20(E2)                                         C   
+131CS  L 3464.4     3 25/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jik                                                               
+131CS  G 401.1     7 11.6    23 (M1)                                            
+131CS  G 648.44    26100     21 M1                                              
+131CS  G 804.71    2616.3    23                                             C   
+131CS  L 3520.9     4 25/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Bik                                                               
+131CS  G 704.8      730       6(M1)                                         @   
+131CS  G 861.0      5100      9(E2)                                         C   
+131CS  L 3591.8     6(25/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=ki                                                                
+131CS  G 550.0      5                                                           
+131CS  L 3620.0     4 27/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jek                                                               
+131CS  G 99.3      7  2.6    5  (M1)                                            
+131CS  G 156.0     7  5.8    11 M1                                          @   
+131CS  G 804.07    26 100     5 E2                                          C   
+131CS  L 3667.0     4 (27/2+)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Lki                                                               
+131CS  G 625.0      5                                                           
+131CS  G 793.0      5                                                           
+131CS  L 3722.2     4 27/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Iei                                                               
+131CS  G 308.85    26 100    10 M1                                              
+131CS  G 664.3     4   33    6  E2                                          C   
+131CS  L 3724.5     3 27/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ae                                                                
+131CS  G 203.4     4  52     11 M1                                              
+131CS  G 261.3     7  20     5  (M1)                                            
+131CS  G 908.37    26 100    11  E2                                         C   
+131CS  L 3856.0     4 (29/2+)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Fik                                                               
+131CS  G 189.0      5                                                           
+131CS  G 693.5     3  100    20 (E2)                                        C   
+131CS  G 814.4     4  68     14 (E2)                                            
+131CS  L 3867.6     4 (29/2+)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ek                                                                
+131CS  G 200.0      5                                                           
+131CS  G 704.8     4  29     6  (E2)                                        @   
+131CS  G 826.2     3  100    11 (E2)                                            
+131CS  L 3870.9     4 (27/2-)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Hie                                                               
+131CS  G 446.2     4  27     4  (M1)                                            
+131CS  G 807.7     4  100    20 (E2)                                            
+131CS  L 3971.4     8 (27/2+)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Di                                                                
+131CS  G 938.8     7  100       (E2)                                        C   
+131CS  L 4010.8     4 29/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jki                                                               
+131CS  G 286.15    26 48     5  M1                                              
+131CSF G FL=3724.5                                                              
+131CS  G 390.93    26 100    5  M1                                              
+131CS  L 4043.2     5(27/2-)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ki                                                                
+131CS  G 319.0      5                                                           
+131CSF G FL=3724.5                                                              
+131CS  G 1227.0     5                                                           
+131CS  L 4143.8     5 29/2+                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ieik                                                              
+131CS  G 421.71    26 100    10 M1                                              
+131CSF G FL=3722.2                                                              
+131CS  G 730.1     4  20     4  (E2)                                            
+131CS  L 4290.6     7(29/2-)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Gi                                                                
+131CS  G 420.0     47 22     4  (M1)                                            
+131CSF G FL=3870.9                                                              
+131CS  G 866.5     3  100    22 (E2)                                        C   
+131CS  L 4347.2     6(29/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=i                                                                 
+131CS  G 480.0      5                                                           
+131CS  G 755.0      5                                                           
+131CS  L 4386.3     4 31/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jei                                                               
+131CS  G 375.5     3  100    10 M1                                              
+131CS  G 766.29    26 28     6  E2                                          C   
+131CS  L 4623.0     7(31/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Li                                                                
+131CS  G 956.0      5                                                           
+131CS  L 4641.6     5 (31/2-)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Ai                                                                
+131CS  G 917.1      4 100       (E2)                                        C   
+131CSF G FL=3724.5                                                              
+131CS  L 4652.7     5 (31/2+)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Iki                                                               
+131CS  G 509.2      4 67     13(M1)                                             
+131CS  G 930.4      6100     20(E2)                                         C   
+131CSF G FL=3722.2                                                              
+131CS  L 4716.7     6(31/2-)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Hki                                                               
+131CS  G 426.0      5                                                       *   
+131CS  G 846.0      5                                                       C   
+131CS  L 4733.7     433/2+                                                      
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Fie                                                               
+131CS  G 865.63    2545       9  (E2)                                           
+131CS  G 877.85    26 100    20 E2                                          C   
+131CSF G FL=3856.0                                                              
+131CS  L 4856.2     5(33/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=E                                                                 
+131CS  G 988.6     3  100       (E2)                                            
+131CSF G FL=3867.6                                                              
+131CS  L 4904.2     5 33/2-                                                     
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jki                                                               
+131CS  G 517.8     3  100    21 M1                                              
+131CS  G 893.8     7  21     4  (E2)                                        C   
+131CS  L 5078.2     6(33/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Iei                                                               
+131CS  G 426.0      5          (M1)                                         *   
+131CS  G 934.0      5          E2                                           C   
+131CS  L 5264.2     5 (35/2-)                                                   
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Jik                                                               
+131CS  G 359.9     7  69     13 (M1)                                            
+131CS  G 877.9     3  100    21 (E2)                                        C   
+131CS  L 5735.1     6(37/2+)                                                    
+131CSX L XREF=B                                                                 
+131CSF L FLAG=Fik                                                               
+131CS  G 1001.4     4100        (E2)                                        C   
                                                                                 
-131CS    131BA EC DECAY                1976GE14,1990SU07         94NDS    199412
-131CS  H TYP=FUL$CIT=NDS 72,487 (1994)$CUT=29-JUN-1994$                         
-131CS2 H AUT=YU. V. SERGEENKOV, YU. L. KHAZOV, T. W. BURROWS, M. R. BHAT$       
-131CS CL           The decay scheme is based on the coincidence relations       
-131CS C  GG(THETA) measurements: 1965Hi06, 1967Se03, 1969Fe02, 1969Kh09,        
-131CS2C  1970Ha45, 1970Ma21, 1972St20, 1977Sa20, 1978Vo11, 1979Sh10, 1980Kr17,  
-131CSxC  1988Si02                                                               
-131CS CG           ICE measurements: 1963Ke11, 1964Ho17, 1972Dr02, 1975Mo12,    
-131CS2CG 1980VyZZ. EKC are from 1978Vo11 and 1980VyZZ                           
-131CS CL           T(excited states): measured by using GG(T), GCE(T),          
-131CS2CL ^Xce(T) methods                                                        
-131CS CG E         From 1976Ge14 as corrected by 1982KhZW, and 1990Su07         
-131CS CG RI        Averaged from 1976Ge14, 1980VyZZ, 1988Ch44, 1990Me15,        
-131CSxCG 1990Su07                                                               
-131CS CG MR        From GG(THETA) except as noted                               
-131CS CG           See 1978Vo11, 1975Mo12, 1970Ha45 for penetration parameters  
-131CS  N 0.468     2           1.0       1.0                                    
-131CS CN NR        From SUMOF TI=100 to GS                                      
-131CS PN                                                                     3  
-131BA  P 0.0         1/2+              11.50 D   6              1370      7     
+131CS    131BA EC DECAY                2003Sa62,1990SU07         06NDS    200612
+131CS  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
+131CS2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
+131CS c  1976Ge14:{+131}Ba |e decay [from Pr(p,X) E=600-800 MeV, chemical       
+131CS2c  extraction, separator; energy correction by 1982KhZW]; measured |g,    
+131CS3c  |g|g coin deduced {+131}Cs levels. Ge(Li) detectors.                   
+131CS c  1964Ho17: {+131}Ba |e decay; measured ce, xce-delay deduced {+131}Cs   
+131CS2c  levels, Ece, Ice, |d, T{-1/2}. Iron-free beta-ray spectrometer,        
+131CS3c  plastic scintillations                                                 
+131CS c  1969Fe02: {+131}Ba |e decay; measured |g|g(|q), |g|g(90|',pol),        
+131CS2c  |g|g(|q,t), |g|g(|q,H), ce|g(|q), xce-delay deduced {+131}Cs levels,   
+131CS3c  J|p, T{-1/2}, |d, g-factor. Ge(Li), Si(Li), NaI(Tl) detectors          
+131CS c  1980Kr17: {+131}Ba |e decay; measured |g|g(|q) deduced {+131}Cs        
+131CS2c  levels, J|p, |d. Ge(Li) detectors                                      
+131CS c  1980VyZZ: {+131}Ba |e decay; measured |g, ce deduced {+131}Cs E|g,     
+131CS2c  I|g, Ice, |a(exp)                                                      
+131CS c  1990Su07: {+131}Ba |e decay; measured |g, |g|g coin deduced {+131}Cs   
+131CS2c  levels, E|g, I|g                                                       
+131CS c  1995Ku32: {+131}Ba |e decay; measured |g, x|g coin deduced {+131}Cs    
+131CS2c  E|g, I|g, K capture probabilities                                      
+131CS c  2003Sa62: {+131}Ba |e decay; measured |g, ce deduced {+131}Cs levels,  
+131CS2c  J|p, E|g, I|g, Ice, |a(exp). HPGe detector, mini-orange electron       
+131CS3c  spectrometer                                                           
+131CS c  Others: 1963Ke11, 1965Hi06, 1967Se03, 1969Kh09, 1970Ha45, 1970Ma21,    
+131CS2c  1972St20, 1972Dr02, 1975Mo12, 1977Sa20, 1978Vo11, 1978Va04, 1979Sh10,  
+131CS3c  1988Sa14, 1988Si02, 1999De49, 2000De13                                 
+131CS cE TI        From net |g feeding of each level                            
+131CS cG E$Weighted average from 1976Ge14 (corrected by 1982KhZW), 1980VyZZ,    
+131CS2cG 1990Su07, 1995Ku32 and 2003Sa62 when it is possible besides as noted   
+131CS cG E,RI(B)$Reported by 2003Sa62 only                                      
+131CS cG E(C)$From 1990Su07                                                     
+131CS cG RI$Averaged from 1976Ge14, 1980VyZZ, 1988Ch44, 1990Me15, 1990Su07,     
+131CSxcG 1995Ku32 besides as noted                                              
+131CS cG EKC$from 1978Vo11 and 1980VyZZ besides as noted. The values of |a(exp) 
+131CS2cG are normalized by evaluators (using BrIcc program) to |a{-K}=0.619,    
+131CS3cG for 123.8 keV, E2 transition between the levels with J|p=1/2+ and      
+131CS4cG J|p=5/2+                                                               
+131CS cG M$From |a(exp) and |d                                                  
+131CS cG MR        From |g|g(|q), except as noted                               
+131CS cG $See 1978Vo11, 1975Mo12, 1970Ha45, 1999De49 for penetration parameters 
+131CS cL $The decay scheme is based on the coincidence relations and Ritz       
+131CS2cL combination principle                                                  
+131CS cL E$From least-squares fit to E|g's                                      
+131CS cL J$From multipolarities and |g(|q) measurements                         
+131CS cL $T{-1/2}(excited states) measured by |g|g(t), ce|g(t), xce(t)          
+131CS cL E(A)$The level is introduced by 2003Sa62 because of |g energy          
+131CS2cL relations and available data on reactions                              
+131BA  P 0.0         1/2+              11.50 D   6              1376      5     
+131CS  N 0.480     4           1.0       1.0                                    
+131CS cN NR        from |SI(|g+ce)=100 to g.s.                                  
+131CS PN                                                                     5  
 131CS  L 0.0         5/2+              9.689 D   16                             
-131CS  L   78.731   37/2+              9.4 NS    2                              
-131CS CL T         weighted av of 9.6 NS 3 (1964Ho17), 9.15 NS 30 (1969Fe02)    
-131CS  G 78.733    3  1.57   4 M1+E2     0.060   11      1.82                C  
-131CSS G KC= 1.56$LC=0.212 2$MC=0.0431 5$NC+=0.0113 1                           
-131CS CG M,MR      K:L1:L2:L3=67.8 14:7.54 19:0.71 6:0.24 5 (1975Mo12)          
-131CS  L  123.804   31/2+              3.75 NS   5                              
-131CS CL T         weighted av of 3.77 NS 5 (1960Bo24), 3.7 NS 1 (1964Ho17),    
-131CS2CL 3.8 NS 1 (1963Va35), 3.48 NS 7 (1969Fe02), 3.79 NS 8 (1969Kh09), 3.80  
-131CS3CL NS 1 (1972Gu03). Others: 4.15 NS 8 (1961Na06), 3.5 NS 3 (1963Ke11)     
-131CS  E                            1.9 5    8.5312                             
-131CSS E                 CK=     0.8491$CL=     0.1180$CM+=    0.03269          
-131CS  G 123.805   3  61.9   5 E2                        0.885               C  
-131CSS G KC=0.624$LC=0.206$MC=0.0440$NC+=0.0109                                 
-131CS3 G EKC=0.631 12                                                           
-131CS CG M         K:L1:L2:L3=1000:94.9 17:116 2:126 2 (1975Mo12)               
-131CS  L  133.615   45/2+              8.7 NS    6                              
-131CS CL T         weighted av of 9.3 NS 3 (1964Ho17), 9.13 NS 20 (1969Kh09),   
-131CS2CL 9.75 NS 30 (1969Fe02), 8.1 NS 1 (1972Gu03). Others: 13.5 NS 5          
-131CS3CL (1960Bo24), 12.7 NS 10 (1963Ke11)                                      
-131CS CL G         +0.79 5 (1969Fe02), +0.74 3 (1972AoZZ)                       
-131CS  G 54.889    5  0.219  6 E2(+M1)   4       GE    16.4   4              C  
-131CSS G KC=6.19 6$LC=8.05 23$MC=1.75 5$NC+=0.432 4                             
-131CS CG M         K:L1:L2:L3=34.0 7:3.14 16:19.8 4:26.3 5 (1975Mo12)           
-131CS CG MR        from 1975Mo12                                                
-131CS  G 133.609   7  4.54   6 E0+M1+E2  +0.51   2       0.459 4             C  
-131CS3 G EKC=0.352 8                                                            
-131CS CG M         K:L1:L2:L3=44.3 9:5.24 11:1.62 5:1.42 5 (1975Mo12)           
-131CS CG           Possible BE0/BE2=0.015 5 9 (1978Vo11)                        
-131CSS G KC= 0.3742 19$LC= 0.0670 14$MC= 0.0139  3$NC+=0.00356  7               
-131CS  L  216.086   43/2+              0.2 NS    LE                             
-131CS CL T         from 1969Fe02, 1969Kh09                                      
-131CS  E                           21.03    7.413 9                             
-131CSS E                 CK=     0.8488$CL=     0.1184$CM+=    0.03282          
-131CS  G 82.58     9 0.03    1  M1,E2                     2.7 11             C  
-131CS3 G EKC=2.4 8                                                              
-131CSS G KC=1.8 4$LC=0.7 6$MC=0.15 12$NC+=0.04 3                                
-131CS  G 92.284    3  1.25   2 M1+E2     0.19    5        1.19 3             C  
-131CS CG M,MR      K:L1:L2=33.9 7:4.26 17:0.67 14 (1975Mo12)                    
-131CSS G KC=1.00 1$LC=0.152 13$MC=0.031 3$NC+=0.0081 7                          
-131CS  G 137.36    4  0.080  3  E2                       0.614               C  
-131CSS G KC=0.446$LC=0.133$MC=0.0282$NC+=0.00701                                
-131CS3 G EKC=0.43 7                                                             
-131CS  G 216.078   8  42.0   5 M1+E2     +0.07   3     0.107  1              C  
-131CSS G KC=0.092$LC=0.0121 1$MC=0.00246 1$NC+=0.00064                          
-131CS3 G EKC=0.089 4                                                            
-131CS CG M         K:L1:L2:L3=99.0 15:12.2 4:0.72 15:0.11 6 (1975Mo12)          
-131CS  L  373.241   53/2+              0.25 NS   LE                             
-131CS CL T         from 1969Kh09                                                
-131CS  E                           19.5 3   7.31410                             
-131CSS E                 CK=     0.8476$CL=     0.1193$CM+=    0.03310          
-131CS  G 157.151   9  0.375  12 M1,E2                    0.32  7             C  
-131CSS G KC=0.25 4$LC=0.052 24$MC=0.011 5$NC+=0.0028 13                         
-131CS CG M         EL1C=0.037 4                                                 
-131CS  G 239.629   8  5.15   5 M1+E2     -0.25   10     0.082  1             C  
-131CSS G KC=0.0700 2$LC=0.0094 3$MC=0.00192 6$NC+=0.00050 1                     
-131CS3 G EKC=0.0701 15                                                          
-131CS CG M         K:L1:L2:L3=9.3 14:1.12 17:0.09 2:0.04 1 (1964Ho17)           
-131CS  G 249.432   8  6.01   5 M1+E2     +0.63     6    0.0749 3             C  
-131CSS G KC=0.0631 1$LC=0.0094 2$MC=0.00192 4$NC+=0.00050 1                     
-131CS3 G EKC=0.0352 13                                                          
-131CS CG M         K:L1:L2:L3=9.5 14:1.13 17:0.12 2:0.04 1 (1964Ho17)           
-131CS  G 294.515   20 0.354  7    E2                    0.0463               C  
-131CS3 G EKC=0.062 2                                                            
-131CSS G KC= 0.0378   $LC=0.00673   $MC=0.00140   $NC+=0.00036                  
-131CS  G 373.246   11 30.0   4 M1+E2     -0.9    3      0.0240 7             C  
-131CS CG M         K:L1:L2=14.8 22:1.9 3:0.25 4 (1964Ho17)                      
-131CS3 G EKC=0.0198 8                                                           
-131CSS G KC=0.0204 7$LC=0.00289 3$MC=0.00059 1$NC+=0.00015                      
-131CS  L  585.041  10 3/2+                                                      
-131CS  E                           1.27 2   8.28611                             
-131CSS E                 CK=     0.8453$CL=     0.1210$CM+=    0.03367          
-131CS  G 369.12    13 0.029  7                                               C  
-131CS  G 451.418   15 0.087  2 M1,E2                   0.0142 17             C  
-131CS3 G EKC=0.016 3                                                            
-131CSS G KC=0.0121 16$LC=0.00167 7$MC=0.00034 1                                 
-131CS  G 461.258   24 0.12   2  M1,E2                  0.0134 16             C  
-131CS3 G EKC=0.013 2                                                            
-131CSS G KC=0.0114 15$LC=0.00157 8$MC=0.00032 1                                 
+131CS cL T$from adopted levels, |g(t) measurements                              
+131CS  L 78.738     57/2+              9.4 NS    2                              
+131CS cL T$weighted average of 9.6 ns {I3} (1964Ho17), 9.15 ns {I30}            
+131CSxcL (1969Fe02)                                                             
+131CS  G 78.736    6  1.58   3 M1+E2     0.060   11    1.80                  C  
+131CS2 G K:L1:L2:L3=67.8 14:7.54 19:0.71 6:0.24 5 (1975Mo12)$                   
+131CSS G KC=1.533 22$LC=0.209 4$MC=0.0429 8$NC+=0.01037 18                      
+131CSS G NC=0.00906 16$OC=0.001253 20$PC=6.02E-5 9                              
+131CS cG MR$from 1975Mo12                                                       
+131CS  L 123.802    31/2+              3.75 NS   5                              
+131CS cL T$weighted average of 3.77 ns {I5} (1960Bo24), 3.7 ns {I1}             
+131CS2cL (1964Ho17), 3.8 ns {I1} (1963Va35), 3.48 ns {I7} (1969Fe02), 3.79 ns   
+131CS3cL {I8} (1969Kh09), 3.80 ns 1 (1972Gu03). Others: 4.15 ns {I8}            
+131CSxcL (1961Na06), 3.5 ns {I3} (1963Ke11)                                     
+131CS  E                          1.7  6   8.58  16             1.7       6     
+131CSS E CK=0.8491$CL=0.11794 3$CM+=0.032678 8                                  
+131CS  G 123.804   3  62.0   5 E2                      0.878                 C  
+131CS2 G K:L1:L2:L3=1000:94.9 17:116 2:126 2 (1975Mo12)$EKC=0.63 8 (1995Ku32)   
+131CSS G KC=0.619 9$LC=0.205 3$MC=0.0440 7$NC+=0.01006 14                       
+131CSS G NC=0.00896 13$OC=0.001074 15$PC=1.79E-5 3                              
+131CS  L 133.623    45/2+              8.6 NS    3                              
+131CS2 L G=+0.79 5 (1969FE02)$ G=+0.74 3 (1972AOZZ)$ MOME2=0.022 2 (2000DE13)   
+131CS cL T$weighted average of 9.3 ns {I3} (1964Ho17), 9.13 ns {I20}            
+131CS2cL (1969Kh09), 9.75 ns {I30} (1969Fe02), 8.1 ns {I1} (1972Gu03),          
+131CS3cL 9.06 ns {I16} (2000De13). Others: 13.5 ns {I5} (1960Bo24),             
+131CS4cL 12.7 ns {I10} (1963Ke11)                                               
+131CS CL MOME2$ FROM PAC MEASUREMENTS                                           
+131CS  G 54.887    5  0.221  5 E2(+M1)   4       GE    16.2   4              C  
+131CS2 G K:L1:L2:L3=34.0 7:3.14 16:19.8 4:26.3 5 (1975Mo12)$                    
+131CSS G KC=6.07 10$LC=8.0 3$MC=1.75 6$NC+=0.391 13                             
+131CSS G NC=0.351 11$OC=0.0398 13$PC=0.0001625 23                               
+131CS cG MR        from 1975Mo12                                                
+131CS  G 133.617   5  4.54   5 M1+E2     +0.51   2     0.454  8              C  
+131CS2 G EKC=0.345 8$EKC=0.47 6 (1995Ku32)$MR=0.52 3 (1969Fe02)                 
+131CS3 G K:L1:L2:L3=44.3 9:5.24 11:1.62 5:1.42 5 (1975Mo12)$                    
+131CSS G KC=0.370 6$LC=0.0664 17$MC=0.0139 4$NC+=0.00328 8                      
+131CSS G NC=0.00289 7$OC=0.000377 9$PC=1.356E-5 19                              
+131CS cG $Possible B(E0)/B(E2)=0.015 {I5} (1978Vo11)                            
+131CS  L 216.080    53/2+              0.2 NS    LE                             
+131CS cL T         from 1969Fe02, 1969Kh09                                      
+131CS  E                         21.7  5   7.404 11             21.7      5     
+131CSS E CK=0.8488$CL=0.11837 3$CM+=0.032815 8                                  
+131CS  G 82.442    150.040   4 M1,E2                   2.6    11             C  
+131CS2 G EKC=2.4 8$ K:L1:L2=33.9 7:4.26 17:0.67 14 (1975Mo12)$                  
+131CSS G KC=1.7 4$LC=0.7 6$MC=0.15 12$NC+=0.03 3                                
+131CSS G NC=0.031 24$OC=0.004 3$PC=5.5E-5 3                                     
+131CS cG MR$from 1975Mo12                                                       
+131CS  G 92.288    9  1.25   2 M1+E2     0.19    5     1.18   4              C  
+131CSS G KC=0.990 18$LC=0.151 13$MC=0.031 3$NC+=0.0075 6                        
+131CSS G NC=0.0065 6$OC=0.00088 6$PC=3.83E-5 6                                  
+131CS  G 137.323   22 0.080  3 E2                      0.610                 C  
+131CS2 G EKC=0.42 7                                                             
+131CSS G KC=0.443 7$LC=0.1320 19$MC=0.0283 4$NC+=0.00648 9                      
+131CSS G NC=0.00577 8$OC=0.000698 10$PC=1.311E-5 19                             
+131CS  G 216.088   14 42.4   8 M1+E2     +0.07   3     0.1062                C  
+131CS2 G EKC=0.087 4$ K:L1:L2:L3=99.0 15:12.2 4:0.72 15:0.11 6 (1975Mo12)$      
+131CSS G KC=0.0912 13$LC=0.01198 18$MC=0.00245 4$NC+=0.000594 9                 
+131CSS G NC=0.000518 8$OC=7.22E-5 11$PC=3.57E-6 5                               
+131CS  L 373.246    53/2+              0.25 NS   LE                             
+131CS cL T         from 1969Kh09                                                
+131CS  E                         20.2  3   7.305  9             20.2      3     
+131CSS E CK=0.8477$CL=0.11922 4$CM+=0.03309 1                                   
+131CS  G 157.160   10 0.372  15 M1,E2                    0.32  7             C  
+131CS2 G EL1C=0.036 4                                                           
+131CSS G KC=0.25 4$LC=0.052 24$MC=0.011 5$NC+=0.0026 12$                        
+131CSS G NC=0.0023 11$OC=0.00029 12$PC=8.61E-6 15$                              
+131CSS G L1C=0.0272 8$                                                          
+131CS  G 239.621   5  5.20   11M1+E2     -0.25   10    0.0810 13             C  
+131CS2 G EKC=0.0688 15$ K:L1:L2:L3=9.3 14:1.12 17:0.09 2:0.04 1 (1964Ho17)$     
+131CSS G KC=0.0693 10$LC=0.0093 3$MC=0.00191 7$NC+=0.000462 15                  
+131CSS G NC=0.000404 13$OC=5.59E-5 15$PC=2.68E-6 4                              
+131CS  G 249.435   11 6.17   21M1+E2     +0.63   6     0.0743                C  
+131CS2 G EKC=0.0345 13$ K:L1:L2:L3=9.5 14:1.13 17:0.12 2:0.04 1 (1964Ho17)$     
+131CSS G KC=0.0626 9$LC=0.00929 21$MC=0.00192 5$NC+=0.000459 11                 
+131CSS G NC=0.000402 9$OC=5.43E-5 11$PC=2.34E-6 4                               
+131CS  G 294.503   12 0.361  10E2                      0.0461                C  
+131CS2 G EKC=0.045 3                                                            
+131CSS G KC=0.0377 6$LC=0.00670 10$MC=0.001400 20$NC+=0.000329 5                
+131CSS G NC=0.000290 4$OC=3.76E-5 6$PC=1.278E-6 18                              
+131CS  G 373.256   12 30.0   3 M1+E2     -0.9    3     0.0238 7              C  
+131CS2 G EKC=0.0198 8$ K:L1:L2=14.8 22:1.9 3:0.25 4 (1964Ho17)$                 
+131CSS G KC=0.0202 7$LC=0.00287 5$MC=0.000591 12$NC+=0.0001418 24               
+131CSS G NC=0.0001241 22$OC=1.689E-5 24$PC=7.5E-7 4                             
+131CS  L     496.08 6 9/2+                                                  A   
+131CS  G 417.3     3  0.006   3M1+E2                   0.0174 17            B   
+131CS2 G EKC=0.015 10 (2003Sa62)                                                
+131CSS G KC=0.0148 17$LC=0.00208 4$MC=0.000428 7$NC+=0.0001026 22               
+131CSS G NC=8.98E-5 17$OC=1.23E-5 5$PC=5.5E-7 9                                 
+131CS  L 585.039    8 3/2+                                                      
+131CS  E                         1.24   2  8.156 19             1.24       2    
+131CSS E CK=0.8454$CL=0.12094 6$CM+=0.03365 2                                   
+131CS  G 89.04     13 0.008  1 [M3]                    130.0  21            B   
+131CSS G KC=77.6 12$LC=40.7 7$MC=9.40 16$NC+=2.23 4                             
+131CSS G NC=1.97 4$OC=0.249 4$PC=0.00743 12                                     
+131CS cG M$assumed by evaluators from decay pattern                             
+131CS  G 368.964   28 0.035  7                                               C  
+131CS  G 451.415   16 0.087  2 M1,E2                   0.0141 16             C  
+131CS2 G EKC=0.016 3                                                            
+131CSS G KC=0.0120 15$LC=0.00166 7$MC=0.000341 11$NC+=8.2E-5 4                  
+131CSS G NC=7.2E-5 3$OC=9.8E-6 6$PC=4.5E-7 8                                    
+131CS  G 461.250   16 0.12   2 M1,E2                   0.0133 16             C  
+131CS2 G EKC=0.013 2                                                            
+131CSS G KC=0.0113 15$LC=0.00157 7$MC=0.000321 13$NC+=7.7E-5 4                  
+131CSS G NC=6.8E-5 3$OC=9.3E-6 6$PC=4.2E-7 7                                    
 131CS  G 506.1     4  0.004  1                                               C  
-131CS  G 585.041   15 2.55   3 M1,E2                                         C  
-131CS3 G EKC=0.0065 7                                                           
-131CSS G CC=0.0073 11$KC=0.0062 10$LC=0.00083 9                                 
-131CS  L   596.44  21                                                           
-131CS  E                         0.00168    11.1722                             
-131CSS E                 CK=     0.8452$CL=     0.1211$CM+=    0.03371          
-131CS  G 517.5     4  0.003  1                                               C  
-131CS  G 596.5     3  0.0035 10                                                 
-131CS  L  620.128   61/2+              0.15 NS   LT                             
-131CS CL T         from GG(T) (1963Va35)                                        
-131CS  E                           52.93    6.62510                             
-131CSS E                 CK=     0.8448$CL=     0.1214$CM+=    0.03380          
-131CS  G 246.885   12 1.35   2 M1,E2                   0.079  4              C  
-131CS3 G EKC=0.0659 22                                                          
-131CSS G KC=0.0654 9$LC=0.0106 22$MC=0.0022 5$NC+=0.00056 12                    
-131CS  G 404.046   11 2.80   2 M1+E2     +0.8    3      0.0195 7             C  
-131CS3 G EKC=0.0158 18                                                          
-131CSS G KC= 0.0166  7$LC=0.00230   $MC=0.00047   $NC+=0.00012                  
-131CS  G 486.522   12 4.46   3 E2                      0.0102                C  
-131CSS G KC=0.0086$LC=0.00128$MC=0.00026                                        
-131CS3 G EKC=0.0096 7                                                           
-131CS  G 496.326   13 100      M1                      0.0125                C  
-131CSS G KC=0.0108$LC=0.00137$MC=0.00028                                        
-131CS3 G EKC=0.0102 8                                                           
-131CS  G 620.111   17 3.07   3  E2                                           C  
-131CS3 G EKC=0.0042 5                                                           
-131CSS G CC=0.00535$KC=0.00451$LC=0.00063                                       
-131CS  L   657.61  14                                                           
-131CS  E                         0.00309    10.8213                             
-131CSS E                 CK=     0.8442$CL=     0.1219$CM+=    0.03395          
-131CS  G 533.7     4  0.003  1                                                  
-131CS  G 657.6     3  0.0074 11                                                 
-131CS  L  696.492   93/2+                                                       
-131CS  E                           0.541    8.51813                             
-131CSS E                 CK=     0.8435$CL=     0.1224$CM+=    0.03412          
-131CS  G 480.407   13 0.700  6  M1+E2    +0.21   3     0.0134                C  
-131CS3 G EKC=0.0098 12                                                          
-131CSS G KC=0.0115$LC=0.00148$MC=0.00030                                        
-131CS  G 562.87    13 0.0077 10                                              C  
-131CS  G 572.686   15 0.334  3 M1,E2                                         C  
-131CSS G CC=0.0077 12$KC=0.0065 11$LC=0.00087 9                                 
-131CS3 G EKC=0.0059 9                                                           
-131CS  G 696.490   20 0.310  9 M1,E2                                         C  
-131CSS G CC=0.0048 8$KC=0.0041 7$LC=0.00053 7                                   
-131CS3 G EKC=0.0044 10                                                          
-131CS  L   919.57   4  (3/2+,5/2+)                                              
-131CS  E                         0.009717    9.89 8                             
-131CSS E                 CK=     0.8368$CL= 0.12742 25$CM+=  0.03576 9          
-131CS  G 546.28    9  0.0075 7                                               C  
-131CS  G 703.44    8  0.0137 8                                               C  
+131CS  G 585.031   11 2.55   2 M1,E2                   0.0072 11             C  
+131CS2 G EKC=0.0064 7                                                           
+131CSS G KC=0.0062 10$LC=0.00082 8$MC=0.000168 16$NC+=4.1E-5 4                  
+131CSS G NC=3.5E-5 4$OC=4.9E-6 6$PC=2.3E-7 5                                    
+131CS  L 596.37     5 5/2+                                                      
+131CS  G 517.64    7  0.005  2                                               C  
+131CS cG RI$average of 0.003 {I1} (1990Su07) and 0.007 {I2} (2003Sa62)          
+131CS  G 596.48    13 0.0037  4                                                 
+131CS  L 620.120    51/2+              0.15 NS   LT                             
+131CS cL T         from |g|g(t) (1963Va35)                                      
+131CS  E                         52.7  5   6.633  8             52.7      5     
+131CSS E CK=0.8449$CL=0.12132 6$CM+=0.03377 2                                   
+131CS  G 246.858   13 1.35   1 M1,E2                   0.078  4              C  
+131CS2 G EKC=0.0646 22                                                          
+131CSS G KC=0.0649 14$LC=0.0106 23$MC=0.0022 5$NC+=0.00052 11                   
+131CSS G NC=0.00046 10$OC=6.1E-5 11$PC=2.34E-6 17                               
+131CS  G 404.039   7  2.80   2 M1+E2     +0.8    3     0.0194 7              C  
+131CS2 G EKC=0.0155 18                                                          
+131CSS G KC=0.0165 7$LC=0.00228 4$MC=0.000469 7$NC+=0.0001128 16                
+131CSS G NC=9.86E-5 14$OC=1.351E-5 24$PC=6.2E-7 4                               
+131CS  G 486.507   12 4.47   3 E2                      0.01016               C  
+131CS2 G EKC=0.0094 7                                                           
+131CSS G KC=0.00856 12$LC=0.001274 18$MC=0.000263 4$NC+=6.27E-5 9               
+131CSS G NC=5.50E-5 8$OC=7.38E-6 11$PC=3.07E-7 5                                
+131CS cG $A{-2}=-0.52 {I2}, A{-4}=-0.62 {I9},|g(lin pol) P{-1}(90|')=+0.47      
+131CS2cG {I11} (1969Fe02)                                                       
+131CS  G 496.321   5  100      M1                      0.01234               C  
+131CS2 G EKC=0.0100 8 (2003Sa62)$                                               
+131CS cG E$weighted average of 496.321 {I12} (1980VyZZ), 496.326 {I13},         
+131CS2cG (1982KhZW), 496.30 {I1} (1990Su07), 496.326 {I5} (2003Sa62). Other:    
+131CS3cG 496.280 {I16} (1995Ku32)                                               
+131CSS G KC=0.01064 15$LC=0.001356 19$MC=0.000277 4$NC+=6.71E-5 10              
+131CSS G NC=5.85E-5 9$OC=8.18E-6 12$PC=4.11E-7 6                                
+131CS cG $A{-2}=-0.001 {I2}, A{-4}=+0.001 {I3}, |g(lin pol)                     
+131CS2cG P{-1}(90|')=+0.012 {I16} (1969Fe02)                                    
+131CS  G 620.094   7  3.07   2 E2                      0.00530                 ?
+131CS2 G EKC=0.0041 5                                                           
+131CSS G KC=0.00450 7$LC=0.000632 9$MC=0.0001299 19$NC+=3.11E-5 5               
+131CSS G NC=2.73E-5 4$OC=3.71E-6 6$PC=1.642E-7 23                               
+131CS cG E$poor fit, the level energy difference is equal to 620.119  {I5}      
+131CS  L 657.61     4  7/2+                                                     
+131CS  E                         0.047 23  9.64  22             0.047     23    
+131CSS E CK=0.84430 9$CL=0.12177 7$CM+=0.03392 2                                
+131CS  G  72.43    10 0.020  3 [E2]                    5.94   9             B   
+131CS cG M$transition between levels with J|p=7/2+ and J|p=3/2+                 
+131CS  G 533.68    17 0.0030 7 M3                      0.0895               C   
+131CS2 G EKC=0.06 2 (2003Sa62)$                                                 
+131CSS G KC=0.0743 11$LC=0.01206 17$MC=0.00253 4$NC+=0.000611 9                 
+131CSS G NC=0.000535 8$OC=7.32E-5 11$PC=3.35E-6 5                               
+131CS  G 657.64    10 0.0074  6[E2]                    0.00456              C   
+131CSS G KC=0.00389 6$LC=0.000539 8$MC=0.0001106 16$NC+=2.65E-5 4               
+131CSS G NC=2.32E-5 4$OC=3.17E-6 5$PC=1.421E-7 20                               
+131CS  L 696.471    83/2+                                                       
+131CS  E                         0.567 11  8.505 11             0.567     11    
+131CSS E CK=0.8436 1$CL=0.12230 8$CM+=0.03409 3                                 
+131CS  G 323.200   24 0.0133 10                                                 
+131CS cG E,RI$from 1995Ku32                                                     
+131CS  G 480.399   11 0.704  9 M1+E2     +0.21   3     0.01326               C  
+131CS2 G EKC=0.0096 12                                                          
+131CSS G KC=0.01142 17$LC=0.001466 21$MC=0.000299 5$NC+=7.25E-5 11              
+131CSS G NC=6.33E-5 9$OC=8.83E-6 13$PC=4.40E-7 7                                
+131CS  G 562.824   23 0.0079 15                                              C  
+131CS  G 572.697   25 0.336  6 M1,E2                   0.0076 11             C  
+131CS2 G EKC=0.0058 9                                                           
+131CSS G KC=0.0065 10$LC=0.00087 8$MC=0.000178 16$NC+=4.3E-5 4                  
+131CSS G NC=3.8E-5 4$OC=5.2E-6 6$PC=2.4E-7 5                                    
+131CS  G 696.467   14 0.317  9 M1,E2                   0.0047 8              C  
+131CS2 G EKC=0.0043 10                                                          
+131CSS G KC=0.0040 7$LC=0.00053 7$MC=0.000107 13$NC+=2.6E-5 4                   
+131CSS G NC=2.3E-5 3$OC=3.1E-6 5$PC=1.5E-7 3                                    
+131CS  L 764.12    14 (3/2+,5/2+)                                           A   
+131CS  G 630.23    17 0.0078  9                                             B   
+131CS  L 775.25     6 (11/2-)                                               A   
+131CS  E                         0.022 10  9.80  20                             
+131CSS E CK=0.8419 2$CL=0.1236 1$CM+=0.03451 3                                  
+131CS  G 117.69    13 0.045  16                                             B   
+131CS cG E$questionable placement on the base of energy relations only; |g from 
+131CS2cG J|p=11/2- to J|p=7/2+ have to be of mult.=M2 that is unlikely          
+131CS  G 279.17     2 0.025  12                                             B   
+131CS  L 919.59     4  (3/2+,5/2+)                                              
+131CS  E                         0.013 2   9.78   7             0.013     2     
+131CSS E CK=0.8371 3$CL=0.12721 18$CM+=0.03569 6                                
+131CS  G 423.69    25 0.0042  5                                             B   
+131CS  G 546.30    8  0.0075 7                                               C  
+131CS  G 703.47    7  0.015  1                                               C  
 131CS  G 785.92    9 0.0050  15                                                 
+131CS cG E,RI$from 1990Su07                                                     
 131CS  G 795.85    8 0.0015  2                                               C  
 131CS  G 840.9     4 0.004   2                                               C  
-131CS  G 919.60    9 0.019   1                                                  
-131CS  L 1047.682   93/2+                                                       
-131CS  E                           2.753    7.12422                             
-131CSS E                 CK=     0.8282$CL=   0.1339 6$CM+= 0.03789 18          
+131CS  G 919.65    9 0.019   1                                                  
+131CS  L    1043.97 6 7/2+                                                  A   
+131CS  E                         0.017 4   9.36  11             0.017     4     
+131CSS E CK=0.8291 5$CL=0.1332 4$CM+=0.03766 12                                 
+131CS  G 268.71    2  0.019  5 M2                      0.277                B   
+131CS2 G EKC=0.22 7 (2003Sa62)                                                  
+131CSS G KC=0.231 4$LC=0.0365 6$MC=0.00763 11$NC+=0.00185 3                     
+131CSS G NC=0.001613 23$OC=0.000222 4$PC=1.038E-5 15                            
+131CS  G 458.96    10 0.012   1E2                      0.01197              B   
+131CS2 G EKC=0.010 5 (2003Sa62)$                                                
+131CSS G KC=0.01006 14$LC=0.001523 22$MC=0.000315 5$NC+=7.49E-5 11              
+131CSS G NC=6.58E-5 10$OC=8.80E-6 13$PC=3.59E-7 5                               
+131CS  G 827.79    12 0.0077  8                                             B   
+131CS  L 1047.670   73/2+                                                       
+131CS  E                         1.47  2   7.414 16             1.47      2     
+131CSS E CK=0.8288 5$CL=0.1335 4$CM+=0.03774 12                                 
 131CS  G 128.09    14 0.030  2                                                  
-131CS  G 351.196   24 0.195  7 M1,E2                   0.0282 17             C  
-131CS3 G EKC=0.024 3                                                            
-131CSS G KC=0.0238 19$LC=0.00347 17$MC=0.00071 5$NC+=0.00018 1                  
-131CS  G 390.05    17 0.004  1                                                  
-131CS  G 427.570   17 0.204  2 M1,E2                   0.0164 18             C  
-131CS3 G EKC=0.0156 16                                                          
-131CSS G KC=0.0140 17$LC=0.00195 5$MC=0.00040 1$NC+=0.00010                     
-131CS  G 462.68    5 0.10    2 M1,E2                   0.0133 16             C  
-131CS3 G EKC=0.013 2                                                            
-131CSS G KC=0.0113 15$LC=0.00156 8$MC=0.00032 1                                 
-131CS  G 674.43    2  0.282  3  M1,E2                                        C  
-131CSS G CC=0.0051 8$KC=0.0044 8$LC=0.00057 7                                   
-131CS3 G EKC=0.0041 9                                                           
-131CS  G 831.62    3  0.487  4 M1+E2     -0.31   +21-46                      C  
-131CSS G CC=0.00353 13$KC=0.0030 3$LC=0.00038 1                                 
-131CS3 G EKC=0.0032 4                                                           
-131CS  G 914.07    2  0.099  2 M1,E2                                         C  
-131CSS G CC=0.0025 4$KC=0.0021 4$LC=0.00027 4                                   
-131CS3 G EKC=0.0027 4                                                           
-131CS  G 923.87    2  1.54   2 M1,E2                                         C  
-131CSS G CC=0.0024 4$KC=0.0021 4$LC=0.00027 4                                   
-131CS3 G EKC=0.00197 22                                                         
-131CS  G 968.94    3  0.078  4    E2                                         C  
-131CSS G CC=0.00185$KC=0.00158$LC=0.00021                                       
-131CS3 G EKC=0.0018 3                                                           
-131CS  G 1047.60   3  2.83   3 M1,E2                                            
-131CS3 G EKC=0.00145 16                                                         
-131CS3 G EKC=0.0018 9$L+=0.0003 1$                                              
-131CSS G CC=0.0018 3$KC=0.00158 25$LC=0.00020 3                                 
-131CS  L  1170.68   3 (3/2)+                                                    
-131CS  E                          0.1668     7.87 5                             
-131CSS E                 CK=  0.8069 23$CL=  0.1499 17$CM+=   0.0432 6          
-131CS  G 474.2     3  0.0050 13                                                 
-131CS  G 550.39    15 0.0046 11                                                 
-131CS  G 797.45    6 0.077   2  M1,E2                                        C  
-131CSS G CC=0.0034 6$KC=0.0029 5$LC=0.00038 5                                   
-131CS3 G EKC=0.0039 5                                                           
-131CS  G 954.61    3 0.070   1 M1,E2                                         C  
-131CSS G CC=0.0023 4$KC=0.0019 3$LC=0.00025 4                                   
-131CS3 G EKC=0.0013 4 (1990SU07)                                                
-131CS  G 1037.0    4 0.0010  3                                               C  
-131CS  G 1046.4    3 0.193   15                                              C  
-131CS  G 1170.53   11 0.0034 5                                                  
-131CS  L  1342.03   7 1/2,3/2                                                   
-131CS  E                         0.00787      6.6 4                             
-131CSS E                                CL=     0.72 4$CM+=     0.28 4          
-131CS  G 745.5     4 0.0030  6                                                  
+131CS  G 351.202   16 0.199  12M1,E2                   0.0280 16             C  
+131CS2 G EKC=0.024 3                                                            
+131CSS G KC=0.0237 18$LC=0.00345 18$MC=0.00071 5$NC+=0.000170 9                 
+131CSS G NC=0.000149 8$OC=2.02E-5 5$PC=8.7E-7 12                                
+131CS  G 390.06     4 0.0041 4                                                  
+131CS  G 427.564   13 0.204  2 M1,E2                   0.0163 17             C  
+131CS2 G EKC=0.0153 16                                                          
+131CSS G KC=0.0139 16$LC=0.00194 5$MC=0.000399 8$NC+=9.6E-5 3                   
+131CSS G NC=8.38E-5 20$OC=1.14E-5 6$PC=5.2E-7 9                                 
+131CS  G 462.68    5 0.10    2 M1,E2                   0.0132 15             C  
+131CS2 G EKC=0.013 2                                                            
+131CSS G KC=0.0112 15$LC=0.00155 7$MC=0.000319 13$NC+=7.7E-5 4                  
+131CSS G NC=6.7E-5 3$OC=9.2E-6 6$PC=4.2E-7 7                                    
+131CS  G 674.418   16 0.283  2 M1,E2                   0.0051 8              C  
+131CS2 G EKC=0.0040 9                                                           
+131CSS G KC=0.0043 7$LC=0.00057 7$MC=0.000116 14$NC+=2.8E-5 4                   
+131CSS G NC=2.5E-5 3$OC=3.4E-6 5$PC=1.6E-7 3                                    
+131CS  G 831.583   14 0.488  4 M1+E2     -0.31   +21-460.0035 3              C  
+131CS2 G EKC=0.0031 4                                                           
+131CSS G KC=0.00299 25$LC=0.00038 3$MC=7.7E-5 6$NC+=1.86E-5 13                  
+131CSS G NC=1.62E-5 12$OC=2.27E-6 17$PC=1.14E-7 11                              
+131CS  G 914.035   25 0.099  1 M1,E2                   0.0025 4              C  
+131CS2 G EKC=0.0026 4                                                           
+131CSS G KC=0.0021 4$LC=0.00027 4$MC=5.5E-5 8$NC+=1.34E-5 19                    
+131CSS G NC=1.17E-5 16$OC=1.63E-6 23$PC=8.0E-8 14                               
+131CS  G 923.866   19 1.55   2 M1,E2                   0.0024 4              C  
+131CS2 G EKC=0.00193 22                                                         
+131CSS G KC=0.0021 4$LC=0.00026 4$MC=5.4E-5 8$NC+=1.31E-5 18                    
+131CSS G NC=1.14E-5 16$OC=1.59E-6 23$PC=7.8E-8 14                               
+131CS  G 968.887   21 0.078  3 E2                      0.00184               C  
+131CS2 G EKC=0.0018 3                                                           
+131CSS G KC=0.001578 22$LC=0.000205 3$MC=4.19E-5 6$NC+=1.012E-5 15              
+131CSS G NC=8.84E-6 13$OC=1.222E-6 18$PC=5.84E-8 9                              
+131CS  G 1047.601  11 2.80   7 M1,E2                   0.0018 3                ?
+131CS2 G EKC=0.0019 3                                                           
+131CSS G KC=0.00157 24$LC=0.00020 3$MC=4.0E-5 6$NC+=9.8E-6 13                   
+131CSS G NC=8.5E-6 12$OC=1.19E-6 17$PC=5.9E-8 10                                
+131CS cG E$poor fit, the level energy difference is equal to 1047.665  {I7}     
+131CS  L 1170.637  24  3/2+                                                     
+131CS  E                         0.190 13  7.84   4             0.190     13    
+131CSS E CK=0.8087 15$CL=0.1486 11$CM+=0.0427 4                                 
+131CS  G 406.11    21 0.044  20M1+E2                   0.0187 17            B   
+131CS2 G EKC=0.017 14 (2003Sa62)                                                
+131CSS G KC=0.0159 17$LC=0.00225 4$MC=0.000463 7$NC+=0.0001110 18               
+131CSS G NC=9.72E-5 14$OC=1.32E-5 5$PC=5.9E-7 9                                 
+131CS  G 474.2     2  0.0050 13                                             C   
+131CS  G 550.46    14 0.0046 11                                                 
+131CS  G 797.38    6 0.075   3 M1,E2                   0.0034 6              C  
+131CS2 G EKC=0.0038 5                                                           
+131CSS G KC=0.0029 5$LC=0.00038 5$MC=7.7E-5 10$NC+=1.86E-5 25                   
+131CSS G NC=1.62E-5 22$OC=2.3E-6 4$PC=1.10E-7 20                                
+131CS  G 954.61    3 0.069   1 M1,E2                   0.0022 4              C  
+131CS2 G EKC=0.0013 4 (1990SU07)                                                
+131CSS G KC=0.0019 3$LC=0.00025 4$MC=5.0E-5 7$NC+=1.21E-5 17                    
+131CSS G NC=1.06E-5 15$OC=1.47E-6 21$PC=7.3E-8 13                               
+131CS  G 1037.0    4 0.0010  3                                              CC  
+131CS  G 1046.4    3 0.193   15                                             CC  
+131CS  G 1170.52    5 0.0034 5                                                  
+131CS cG RI$from 1990Su07, other: RI=0.060 {I2} (1995Ku32)                      
+131CS  L 1257.83    7 7/2+                                                  A   
+131CS  E                        0.0107 11  8.49   7             0.0107    11    
+131CSS E CK=0.757 7$CL=0.187 5$CM+=0.0557 17                                    
+131CS  G 599.94    11 0.0034  4                                             B   
+131CS  G 661.60     8 0.014   2 E2                                          B   
+131CS2 G EKC=0.0041 12 (2003Sa62)                                               
+131CSS G CC=0.00454$KC=0.00384 12$LC=0.00053 2                                  
+131CS  G 884.58    20 0.0048  5                                             B   
+131CS  L 1341.99    4 1/2,3/2                                                   
+131CS  E                        0.0117  8  6.66  17             0.0117     8    
+131CSS E CL=0.730 25$CM+=0.270 20                                               
+131CS  G 297.83    15 0.008   1                                             B   
+131CS  G 745.57    6 0.0027  3                                                  
 131CS  G 757.0     2 0.0010  3                                                  
-131CS  G 1125.97   16 0.0057 10                                              C  
-131CS  G 1208.43   12 0.0037 4                                               C  
-131CS  G 1218.30   15 0.0010 3                                               C  
-131CS  G 1341.88   15 0.0023 3                                                  
+131CS cG E,RI$from 1990Su07                                                     
+131CS  G 1125.97    9 0.0057 10                                              C  
+131CS  G 1208.47   11 0.0037 4                                               C  
+131CS  G 1218.30   15 0.0010 3                                              CC  
+131CS cG E,RI$from 1990Su07                                                     
+131CS  G 1341.98    8 0.0023 3                                                  
                                                                                 
-131CS    124SN(10B,3NG), 128TE(6LI,3NG)1979GA01                  94NDS    199412
-131CS  H TYP=FUL$CIT=NDS 72,487 (1994)$CUT=29-JUN-1994$                         
-131CS2 H AUT=YU. V. SERGEENKOV, YU. L. KHAZOV, T. W. BURROWS, M. R. BHAT$       
-131CS C  124SN(10B,3NG) E=37 MEV, 128TE(6LI,3NG) E=32 MEV                       
-131CS CL           The level scheme is based on GG-coincidence data             
-131CS CL BAND(B)   BAND BUILT ON THE D5/2 GS                                    
-131CS CL BAND(F)   BAND BUILT ON THE G7/2 STATE                                 
-131CS CL BAND(D)   BAND BUILT ON THE H11/2 STATE                                
-131CS CG RI        From (10B,3NG)                                               
-131CS CG M         From G(THETA). E2 is assumed for quadrupole transitions      
-131CS CG MR        From G(THETA)                                                
-131CS CG E(A)      G-ray is seen only in the 128TE(6LI,3NG)                     
+131CS    124SN(10B,3NG), 124SN(11B,4NG)1997FUZY,2005KU10         06NDS    200612
+131CS  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
+131CS2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
+131CS c  1979Ga01: {+124}Sn({+10}B,3n|g) E=37 MeV, {+128}Te({+6}Li,3n|g) E=32   
+131CS2c  MeV; measured |g, |g|g, |g(|q,t), deduced levels, A{-2}, A{-4}, J|p,   
+131CS3c  band assignments. In-beam and pulsed-beam measurements, Ge(Li)         
+131CS4c  detectors                                                              
+131CS c  1997FuZY, 2000FuZM: {+124}Sn({+11}B,4n|g) E=42 MeV; measured |g, |g|g, 
+131CS2c  |g(|q,H,t), DCO ratios, deduced spin levels, J|p, T{-1/2}, g-factor,   
+131CS3c  band structure. 10 Compton suppressed HPGe detectors                   
+131CS c  2005Ku10: {+124}Sn({+11}B,4n|g) E=57 MeV; measured |g, |g|g, DCO ratio 
+131CS2c  deduced levels, J|p, band structure. 12 Compton-suppressed Ge detectors
+131CS3c  and 14-element multiplicity BGO filter. TRC and TAC model calculations 
+131CS c  Evaluators used XUNDL file corresponding to 2005Ku10 data              
+131CS cG E$Weighted average from 1979Ga01, 1997FuZY, 2005Ku10 when values are   
+131CS2cG available. |DE|g=0.5 keV for 1979Ga01, 1997FuZY data (assumed by       
+131CS3cG evaluators) and for 2005Ku10 |DE(|g)=0.7 keV for I|g<3, |DE(|g)=0.3    
+131CS4cG keV for all other (based on footnote in table 1) when not stated other 
+131CS cG RI$From 2005Ku10, |DI|g assigned as follows: 5% for I|g>20; 10% for    
+131CS2cG I|g=5-20 and 20% for I|g<5, based on a general statement that the      
+131CS3cG uncertainty range is 5-20%                                             
+131CS cG E(Z)$From |g|g coin spectra in figure 2 of 2005Ku10; not assigned in   
+131CS2cG level scheme, also not listed in author's table 1                      
+131CS cG M,MR$From |g(|q), DCO ratio. E2 is assumed for quadrupole transitions  
+131CS2cG and M1 is assumed for dipole transitions within a band; when DCO ratio 
+131CS3cG is not measured, transition multipolarity is assumed on the basis of   
+131CS4cG band structure and is included in parentheses                          
+131CS cG MR(D)$E2 mixture is small (in 2005Ku10, |d=0 for |DJ=1 transitions in  
+131CS2cG coupled bands has been set and mult.=M1 assumed)                       
+131CS cG $DCO ratios from 2005Ku10; A{-2}, A{-4} values from 1979Ga01           
+131CS cG E(P)$Corresponding transition lies above (33/2+) level of              
+131CS2cG |pg{-7/2}/d{-5/2}~#(|nh{-11/2}){+2} band (2005Ku10)                    
+131CS cG E(B)$Reported by 1997FuZU only                                         
+131CS cG E(A)$Transition connects levels with |DJ=0                             
+131CS cG E(C)$Stretched E2 transition                                           
+131CS cL $The level scheme is based on intensity balance and |g|g coincidence   
+131CS2cL data. Band assignments are as in 1997FuZY and 2005Ku10. Coupled band   
+131CS3cL based on configuration=|pg{-7/2}~#|ng{-7/2}~#|nh{-11/2} was extended by
+131CS4cL 2005Ku10 with bandhead J=15/2- and J=17/2- levels as compared with     
+131CS5cL 1997FuZY                                                               
+131CS cL E$From least-squares fit to E|g's                                      
+131CS cL E(K)$The level and de-exciting |g's is established in 1997FuZY only    
+131CS cL E(L)$The level and de-exciting |g's is established in 2005Ku10 only    
+131CS cL J(X)$Spin-parity assignments based upon the |DJ=2 (assumed E2) nature  
+131CS2cL of the 906 and the |DJ=1 (assumed M1) nature of the 380 transitions    
+131CS cL J(Y)$Spin-parity assignments based upon the |DJ=1 (assumed M1) nature  
+131CS2cL of the 544, 332 and 232 transitions and the |DJ=2 (assumed E2) nature  
+131CS3cL of the 395 transition. Negative parity is also supported from          
+131CS4cL the decay of the bandhead to the negative-parity |ph{-11/2} band.      
+131CS CL BAND(A)$ BAND BASED ON CONF=|ph{-11/2}, |a=-1/2                        
+131CS CL BAND(a)$ BAND BASED ON CONF=|ph{-11/2}, |a=+1/2                        
+131CS CL BAND(B)$ BAND BASED ON CONF=|pd{-5/2}                                  
+131CS CL BAND(H)$ BAND BASED ON CONF=|pg{-7/2}                                  
+131CS CL BAND(D)$ BAND BASED ON CONF=|pd{-5/2}/g{-7/2}~#|p(h{-11/2}){+2}        
+131CS CL BAND(E)$ BAND BASED ON CONF=|pd{-5/2}/g{-7/2}~#|p(h{-11/2}){+2}        
+131CS CL BAND(G)$ BAND BASED ON CONF=|pg{-7/2}~#|ng{-7/2}~#|nh{-11/2}, |a=+1/2. 
+131CS2cL The 2222.9, J=17/2- level was stated by 2005Ku10                       
+131CS CL BAND(g)$ BAND BASED ON CONF=|pg{-7/2}~#|ng{-7/2}~#|nh{-11/2}, |a=-1/2  
+131CS CL BAND(C)$ BAND BASED ON CONF=|pg{-7/2}/d{-5/2}~#(|nh{-11/2}){+2}.       
+131CS2cL Magnetic-dipole rotational band #1.                                    
+131CS CL BAND(F)$ BAND BASED ON CONF=|ph{-11/2}~#(|nh{-11/2}){+2}.              
+131CS2cL Magnetic-dipole rotational band #2.                                    
+131CS CL BAND(M)$ POSSIBLE ROTATIONAL LEVEL SEQUENCE ON THE 15/2- STATE. THE    
+131CS2cL level sequence was reported by 1997FuZY and its rotational character   
+131CS3cL is supported by calculations (by evaluators) with use of Variable      
+131CS4cL Moment of Inertia model (the mean-squared deviation of calculated      
+131CS5CL level energy values from the experimental ones |D=9 keV)               
+131CS CL BAND(N)$ POSSIBLE ROTATIONAL LEVEL SEQUENCE ON THE 23/2+ STATE. THE    
+131CS2cL level sequence was reported by 1997FuZY                                
 131CS PN                                                                     5  
 131CS  G 115                                                                    
-131CS CG           Coincident with 707.7 and 830                                
+131CS cG $ Coincident with 537, reported by 1979Ga01 only                       
+131CS  G 427.4                                                              Z   
+131CS  G 430.3                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 450.1                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 472.6                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 482.5                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 485.4                                                              Z   
+131CS  G 516.3                                                              Z   
+131CS  G 519.8                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 559.6                                                                  
+131CSF G FLAG=PZ                                                                
+131CS  G 935.2                                                              Z   
+131CS  G 1014                                                               Z   
 131CS  L 0.0         5/2+              9.689 D   16                         B   
-131CS  L       78.7 3 7/2+                                                  F   
-131CS  G 78.7      3 100     GT M1+E2                                        C  
-131CS  L      496.2 3 9/2+                                                  B   
-131CS  G 496.2     3 100       E2                                            C  
-131CS CG           G(THETA): A2=+0.23 2, A4=-0.10 3                             
-131CS  L      615.4 5 11/2+                                                 F   
-131CS  G 536.7     3 55        E2                                            C  
-131CS CG           G(THETA): A2=+0.20 5, A4=-0.03 6                             
-131CS  L      775.3 5(11/2-)                                                D   
-131CS  G 279.1     3 68        (E1)                                          C  
-131CS CG           G(THETA): A2=-0.22 2, A4=-0.04 3                             
-131CS  L     1147.3 5 13/2+                                                 B   
-131CS  G 651.1     3 22        E2                                            C  
-131CS CG           G(THETA): A2=+0.30 3, A4=-0.15 3                             
-131CS  L     1308.9 6(15/2-)                                                D   
-131CS  G 533.6     3 41        E2                                            C  
-131CS CG           G(THETA): A2=+0.17 6, A4=-0.12 7                             
-131CS  L     1323.1 6 15/2+                                                 F   
-131CS  G 707.7     3 25        E2                                            C  
-131CS CG           G(THETA): A2=+0.31 7, A4=-0.11 9                             
-131CS  L     1404.6 6(13/2-)                                                    
-131CS  G 629.3     3 20        M1+E2     -0.3    AP                          C  
-131CS CG           G(THETA): A2=-0.56 3, A4=0.02 4                              
-131CS  L     1927.3 6 17/2+                                                 B   
-131CS  G 780.0     3 18        E2                                            C  
-131CS CG           G(THETA): A2=+0.24 5, A4=-0.03 7                             
-131CS  L     1948.5 6(15/2-)                                                    
-131CS  G 543.9     3 11        M1+E2     -0.2    AP                          C  
-131CS CG           G(THETA): A2=-0.44 4, A4=-0.11 8                             
-131CS  L     1972.1 6(19/2-)                                                D   
-131CS  G 663.2     3 17.2      E2                                            C  
-131CS CG           G(THETA): A2=+0.32 5, A4=-0.16 6                             
-131CS  L     2153.1  (19/2+)                                                F   
-131CS  G 830                                                                 C  
-131CS  L     2732.3  (21/2+)                                                B   
-131CS  G 805                                                                AC  
-131CS  L     2815.1  (23/2-)                                                D   
-131CS  G 843                                                                 C  
-131CS  L     2872.4  (23/2)                                                     
-131CS  G 140.1     3 10         (D)                                         AC  
-131CS CG           G(THETA): A2=-0.30 5, A4=0.05 7                              
-131CS  L     3039.4  (25/2)                                                     
-131CS  G 167                    (D)                                         AC  
+131CS  L 78.38     22 7/2+                                                  H   
+131CS  G 78.3       310.2    10 M1+E2                                           
+131CS cG M$from {+131}Ba |e decay                                               
+131CS  L 496.31    19 9/2+                                                  B   
+131CS  G 417.8     3  5.1    5  (M1)                                        C   
+131CS  G 496.35    21100     5 E2                                               
+131CS cG M$DCO=1.05 {I7}; A{-2}=+0.23 {I2}, A{-4}=-0.10 {I3}$                   
+131CS  L 616.6      3 11/2+                                                 H   
+131CS  G 538.3     3 39.4    20E2                                           C   
+131CS cG E$weighted average of 534.4 {I3} (2005Ku10) and 538.0 {I5} (1997FuZY). 
+131CS2cG Other: 536.7 {I5} (1979Ga01)                                           
+131CS cG M$DCO=1.02 {I8}; A{-2}=+0.20 {I5}, A{-4}=-0.03 {I6}$                   
+131CS  L 775.6      3 11/2-            10.46 NS  14                         A   
+131CS2 L G=1.14 17                                                              
+131CS cL $T{-1/2} and g-factor from 2000FuZM                                    
+131CS  G 159.0     5                                                            
+131CSF G FLAG=B                                                                 
+131CS  G 279.25    2367       3 E1                                              
+131CS cG M$DCO=0.61 {I4}; A{-2}=-0.22 {I2}, A{-4}=-0.04 {I3}                    
+131CS  L 1147.58   25 13/2+                                                 B   
+131CS  G 530.9      42.6     5  (M1)                                            
+131CS  G 651.25    21 35.3   18 E2                                          C   
+131CS cG M$DCO=0.88 {I7}; A{-2}=+0.30 {I3}, A{-4}=-0.15 {I3}                    
+131CS  L 1309.4     3 15/2-                                                 A   
+131CS  G 533.70    2156       3E2                                           C   
+131CS cG M$DCO=0.88 {I8}; A{-2}=+0.17 {I6}, A{-4}=-0.12 {I7}                    
+131CS  L 1324.5     3 15/2+                                                 H   
+131CS  G 707.90    2130.4    15 E2                                              
+131CS cG M$DCO=0.87 {I8}; A{-2}=+0.31 {I7}, A{-4}=-0.11 {I9}                    
+131CS  L 1404.7     3 13/2-                                                 a   
+131CS  G 629.25    2111.1    11M1+E2      -0.3   AP                             
+131CS cG M$DCO=0.40 {I6}; A{-2}=-0.56 {I3}, A{-4}=0.02 {I4}                     
+131CS cG MR$from (1979Ga01), mult.=M1 has been set by 2005Ku01                  
+131CS  L 1636.4     6 15/2-                                                     
+131CSF L FLAG=L                                                                 
+131CS  G 232.3     7  2.8    6  M1                                              
+131CS cG M$DCO=0.65 {I9}                                                        
+131CS  L 1928.1     3 17/2+                                                 B   
+131CS  G 603.8      55.5      6M1                                               
+131CS cG M$DCO=0.40 {I8}                                                        
+131CS  G 780.45    2136.9    18E2                                           C   
+131CS cG M$DCO=1.13 {I11}; A{-2}=+0.24 {I5}, A{-4}=-0.03 {I7}                   
+131CS  L 1948.6     4 15/2-                                                 g   
+131CS  G 543.95    217.3      7M1+E2      -0.2   AP                             
+131CS cG M$DCO=0.34 {I9}; A{-2}=-0.44 {I4}, A{-4}=-0.11 {I8}                    
+131CS cG MR$from (1979Ga01), mult.=M1 has been set by 2005Ku01                  
+131CS  G 639.5     7  1.9    4  (M1)                                        A   
+131CS  L 1973.0     4 19/2-                                                 A   
+131CS  G 663.40    21 42.6   21E2                                           C   
+131CS cG M$DCO=1.10 {I8}; A{-2}=+0.32 {I5}, A{-4}=-0.16 {I6}                    
+131CS  L 2006.6     4 (15/2-)                                                   
+131CSF L FLAG=KM                                                                
+131CS  G 602.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 697.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 1231.0     5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 2022.1     4 17/2-                                                 a   
+131CS  G 617.1      42.3      5(E2)                                             
+131CS  G 713.07    267.4      7M1                                           C   
+131CS cG M$DCO=0.44 {I8}                                                        
+131CS  L 2154.9     3 19/2+                                                 H   
+131CS  G 226.6     7  0.5    1  (M1)                                            
+131CS  G 830.37    2620.9    11E2                                           C   
+131CS cG M$DCO=0.89 {I12}                                                       
+131CS  L 2223.0     6 17/2-                                                 G   
+131CSF L FLAG=YL                                                                
+131CS  G 274.5     7  1.8    4  M1                                          D   
+131CS cG M$DCO=0.58 {I11}                                                       
+131CS  L 2343.8     4 19/2-                                                 g   
+131CS  G 120.9     7  0.5    1  (M1)                                            
+131CS  G 322.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 370.9      41.2      2 (M1)                                        A   
+131CS  G 395.22    265.0      5 E2                                          C   
+131CS cG M$DCO=1.04 {I12}                                                       
+131CS  G 416.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 708.0     7  1.7    3  (E2)                                            
+131CS  L 2553.8     5 17/2+                                                 C   
+131CS  G 626.1     7  2.2    4                                              A   
+131CS  G 1229.4     61.2      2 (M1)                                            
+131CS  L 2572.7     4(19/2-)                                                    
+131CSF L FLAG=KM                                                                
+131CS  G 566.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 600.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 1263.0     5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 2660.1     4 21/2-                                                 a   
+131CS  G 638.07    2 1.6      3 (E2)                                        C   
+131CS  G 686.7      46.5      7M1                                               
+131CS cG M$DCO=0.38 {I9}                                                        
+131CS  L 2675.6     4 21/2-                                                 G   
+131CS  G 332.22    263.6      7M1                                           D   
+131CS cG M$DCO=0.64 {I10}                                                       
+131CS  G 653.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 702.0      41.5      3(M1)                                             
+131CS  L 2685.7     5 19/2+                                                 C   
+131CS  G 132.0      41.9      4M1                                           D   
+131CS cG M$DCO=0.71 {I5}                                                        
+131CS  L 2733.8     4 21/2+                                                 B   
+131CS  G 578.93    263.9      8M1                                               
+131CS cG M$DCO=0.40 {I9}                                                        
+131CS  G 805.59    2627.7    14E2                                           C   
+131CS cG M$DCO=0.97 {I8}                                                        
+131CS  L 2779.7     4 21/2+                                                     
+131CSF L FLAG=L                                                                 
+131CS  G 851.8     3  6.5    7  (E2)                                            
+131CS  L 2816.3     4 23/2-                                                 A   
+131CS  G 156.0     7  1.9    4  M1                                          @   
+131CS cG M$DCO=0.38 {I10}                                                       
+131CS  G 843.29    2631.9    16E2                                           C   
+131CS cG M$DCO=0.84 {I12}                                                       
+131CS  L 2834.3     4 21/2+                                                 C   
+131CS  G 148.7      4 2.0    4  M1                                          D   
+131CS cG M$DCO=0.64 {I15}                                                       
+131CS  G 680.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 906.15    26 6.5    7  E2                                              
+131CS cG M$DCO=1.03 {I15}; =1.03 (1997FuZY)                                     
+131CS  L 2874.5     4 23/2+                                                 N   
+131CS  G 95.3      7  1.5    3  (M1)                                            
+131CSF G FL=2779.7                                                              
+131CS  G 140.50    21 18.2   18 M1                                              
+131CS cG M$DCO=0.69 {I7}; A{-2}=-0.30 {I5}, A{-4}=0.05 {I7}                     
+131CS  G 719.59    26 3.5    7  E2                                              
+131CS cG M$DCO=1.03 {I18}                                                       
+131CS  L 3032.9     4 23/2+                                                 H   
+131CS  G 299.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 878.07    267.5      8E2                                               
+131CS cG M$DCO=0.86 {I17}                                                       
+131CS  L 3041.8     4 25/2+                                                 D   
+131CS  G 167.07    2614.3    14M1                                               
+131CS cG M$DCO=0.54 {I5}                                                        
+131CS  L 3057.6     4 23/2+                                                 C   
+131CSF L FLAG=X                                                                 
+131CS  G 223.71    267.4      7M1                                           D   
+131CS cG M$DCO=0.59 {I7}                                                        
+131CS  G 278.3     7  2.2    4  (M1)                                            
+131CSF G FL=2779.7                                                              
+131CS  G 902.2      43.0      6(E2)                                             
+131CS  L 3063.7     4 23/2-                                                 g   
+131CS  G 388.2      42.7      5 (M1)                                            
+131CS  G 720.1      41.9      4 (E2)                                        C   
+131CS  L 3163.1     4 25/2+                                                 E   
+131CS  G 288.78    269.6     10M1                                               
+131CS cG M$DCO=0.49 {I11}                                                       
+131CS  G 347.0      41.6      3(E1)                                             
+131CS  L 3279.0     5(23/2-)                                                    
+131CSF L FLAG=KM                                                                
+131CS  G 463.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 706.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 1306.0     5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 3413.9     4 25/2+                                                 C   
+131CSF L FLAG=X                                                                 
+131CS  G 356.71    267.6      8M1                                           D   
+131CS cG M$DCO=0.50 {I7}                                                        
+131CS  G 380.8     7  1.5    3  M1                                              
+131CS cG M$DCO=0.39 {I19}                                                       
+131CS  G 579.0      5          E2                                               
+131CSF G FLAG=B                                                                 
+131CS  L 3424.8     4 (25/2-)                                               G   
+131CS  G 361.1      42.3      5(M1)                                             
+131CS  G 749.15    263.5      7(E2)                                         C   
+131CS  L 3464.7     4 25/2-                                                 F   
+131CSF L FLAG=K                                                                 
+131CS  G 401.1     7  0.5    1  (M1)                                            
+131CS  G 648.44    26 4.3    9  M1                                              
+131CS cG M$DCO=0.58 {I9}                                                        
+131CS  G 804.71    260.7      1                                             C   
+131CS  L 3521.2     5 25/2-                                                 a   
+131CS  G 704.8      71.6      3(M1)                                         @   
+131CS cG E$from 2005Ku10; E|g=705 in 1997FuZY                                   
+131CS  G 861.0      55.4      5(E2)                                         C   
+131CS  L 3592.2     6(25/2+)                                                    
+131CSF L FLAG=K                                                                 
+131CS  G 550.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 3620.3     4 27/2-                                                 F   
+131CS  G 99.3      7  0.5    1  (M1)                                            
+131CS  G 156.0     7  1.1    2  M1                                          @   
+131CSF G FLAG=D                                                                 
+131CS cG M$DCO=0.38 {I12}                                                       
+131CS  G 804.07    26 19.0   10 E2                                          C   
+131CS cG M$DCO=1.23 {I12}                                                       
+131CS  L 3667.4     5 (27/2+)                                               N   
+131CSF L FLAG=K                                                                 
+131CS  G 625.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 793.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 3722.5     5 27/2+                                                 C   
+131CSF L FLAG=X                                                                 
+131CS  G 308.85    26 6.7    7  M1                                          D   
+131CS cG M$DCO=0.53 {I7}                                                        
+131CS  G 664.3     4  2.2    4  E2                                          C   
+131CS  L 3724.8     4 27/2-                                                 A   
+131CS  G 203.4     4  3.4    7  M1                                              
+131CS cG M$DCO=0.64 {I10}                                                       
+131CS  G 261.3     7  1.3    3  (M1)                                            
+131CS  G 908.37    26 6.6    7  E2                                          C   
+131CS cG M$DCO=0.82 {I15}                                                       
+131CS  L 3856.2     4 (29/2+)                                               E   
+131CS  G 189.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 693.5     3  4.4    9  (E2)                                        C   
+131CS cG M$DCO=0.84 {I15}                                                       
+131CS  G 814.4     4  3.0    6  (E2)                                            
+131CS  L 3868.0     5 (29/2+)                                               D   
+131CS  G 200.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 704.8     7  1.9    4  (E2)                                        @   
+131CS cG E$from 2005Ku10; E|g=704 in 1997FuZY                                   
+131CS  G 826.2     3  6.5    7  (E2)                                            
+131CS  L 3871.2     5 (27/2-)                                               g   
+131CS  G 446.2     4  1.2    2  (M1)                                            
+131CS  G 807.7     4  4.5    9  (E2)                                            
+131CS  L 3971.8     8 (27/2+)                                               H   
+131CS  G 938.8     7  1.7    3  (E2)                                        C   
+131CS  L 4011.1     4 29/2-                                                 F   
+131CS  G 286.15    26 7.6    8  M1                                              
+131CS cG M$DCO=0.57 {I7}                                                        
+131CSF G FL=3724.8                                                              
+131CS  G 390.93    26 15.8   8  M1                                          D   
+131CS cG M$DCO=0.39 {I8}                                                        
+131CS  L 4043.5     5(27/2-)                                                    
+131CSF L FLAG=KM                                                                
+131CS  G 319.0      5                                                           
+131CSF G FL=3724.8$ FLAG=B                                                      
+131CS  G 1227.0     5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 4144.1     5 29/2+                                                 C   
+131CSF L FLAG=X                                                                 
+131CS  G 421.71    26 8.1    8  M1                                          D   
+131CS cG M$DCO=0.58 {I7}                                                        
+131CSF G FL=3722.5                                                              
+131CS  G 730.1     4  1.6    3  (E2)                                            
+131CS  L 4291.3     5(29/2-)                                                G   
+131CS  G 420.0     47 0.5    1  (M1)                                            
+131CSF G FL=3871.2                                                              
+131CS  G 866.5     3  2.3    5  (E2)                                        C   
+131CS  L 4347.6     6(29/2+)                                                    
+131CSF L FLAG=K                                                                 
+131CS  G 480.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  G 755.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 4386.6     5 31/2-                                                 F   
+131CS  G 375.5     3  14.2   14 M1                                          D   
+131CS cG M$DCO=0.42 {I5}                                                        
+131CS  G 766.29    26 4.0    8  E2                                          C   
+131CS cG M$DCO=0.88 {I16}                                                       
+131CS  L 4623.4     7(31/2+)                                                N   
+131CSF L FLAG=K                                                                 
+131CS  G 956.0      5                                                           
+131CSF G FLAG=B                                                                 
+131CS  L 4641.9     6 (31/2-)                                               A   
+131CS  G 917.1      4 1.3    3  (E2)                                        C   
+131CSF G FL=3724.8                                                              
+131CS  L 4653.0     6 (31/2+)                                               C   
+131CSF L FLAG=X                                                                 
+131CS  G 509.2      42.0      4(M1)                                             
+131CS  G 930.4      6 3.0     6(E2)                                         C   
+131CSF G FL=3722.5                                                              
+131CS  L 4717.3     6(31/2-)                                                g   
+131CSF L FLAG=K                                                                 
+131CS  G 426.0      5                                                       *   
+131CSF G FLAG=B                                                                 
+131CS  G 846.0      5                                                       C   
+131CS  L 4733.8     5 33/2+                                                 E   
+131CS  G 865.63    252.0      4  (E2)                                           
+131CS  G 877.85    26 4.4    9  E2                                          C   
+131CS cG M$DCO=0.83 {I17}                                                       
+131CSF G FL=3856.2                                                              
+131CS  L 4856.6     6(33/2+)                                                D   
+131CS  G 988.6     3  3.8    8  (E2)                                            
+131CS cG E$from 2005Ku10; E|g=985 in 1997FuZY                                   
+131CSF G FL=3868.0                                                              
+131CS  L 4904.5     5 33/2-                                                 F   
+131CS  G 517.8     3  3.4    7  M1                                          D   
+131CS cG M$DCO=0.53 {I9}                                                        
+131CS  G 893.8     7  0.70   14 (E2)                                        C   
+131CS  L 5078.5     6(33/2+)                                                C   
+131CSF L FLAG=K                                                                 
+131CS  G 426.0      5          (M1)                                         *   
+131CSF G FLAG=B                                                                 
+131CS  G 934.0      5          E2                                           C   
+131CSF G FLAG=B                                                                 
+131CS  L 5264.5     5 (35/2-)                                               F   
+131CS  G 359.9     7  2.7    5  (M1)                                            
+131CS  G 877.9     3  3.9    8  (E2)                                        C   
+131CS  L 5735.2     6(37/2+)                                                E   
+131CS  G 1001.4     44.7      9 (E2)                                        C   
                                                                                 
-131CS    133CS(P,T)                    1977PAZD                  94NDS    199412
-131CS  H TYP=FUL$CIT=NDS 72,487 (1994)$CUT=29-JUN-1994$                         
-131CS2 H AUT=YU. V. SERGEENKOV, YU. L. KHAZOV, T. W. BURROWS, M. R. BHAT$       
-131CS C  Target JPI=7/2+                                                        
-131CS C  E=21 MEV; measured SIGMA(THETA) from THETA=10 DEG-60 DEG. Details of   
-131CS2C  the experiment or analysis not given                                   
-131CS CL E         Values quoted to 0.1 KEV are from GAMMA-ray data             
-131CS2CL where available (1977PaZD)                                             
-131CS CL L         Dominant L-transfer                                          
-131CS  L 0                                                                      
-131CS  L 78.7                                          0                        
-131CS  L 133.6                                         2                        
-131CS  L 216.1                                         2                        
-131CS  L 274                                                                   ?
-131CS  L 373.2                                         2                        
-131CS  L 585.0                                                                 ?
-131CS  L 617                                           2                        
-131CS  L 661                                           0                        
-131CS  L 696.5                                         2                        
-131CS  L 750                                           (2)                      
-131CS  L 764                                           2                        
-131CS  L 919.5                                         2                        
-131CS  L 1044                                          0                        
-131CS  L 1170.7                                        2                        
-131CS  L 1212                                                                  ?
-131CS  L 1258                                          0                        
-131CS  L 1288                                                                  ?
-131CS  L 1314                                          0                        
-131CS  L 1355                                          2                        
-131CS  L 1383                                                                  ?
-131CS  L 1458                                                                  ?
-131CS  L 1498                                                                  ?
-131CS  L 1558                                                                  ?
-131CS  L 1587                                          2                        
-131CS  L 1617                                                                  ?
-131CS  L 1671                                          0                        
-131CS  L 1708                                                                  ?
-131CS  L 1744                                                                  ?
+131CS    133CS(P,T)                    1977PAZD                  06NDS    200612
+131CS  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
+131CS2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
+131CS c  Target J|p=7/2+                                                        
+131CS C  133CS(P,T) E=21 MeV; measured |s(|q) for |q=10|'-60|'. Details of      
+131CS2c  the experiment or analysis not given                                   
+131CS cL E         Values quoted to 0.1 keV are from |g-ray data                
+131CS2cL where available (1977PaZD)                                             
+131CS cL L         Dominant L-transfer                                          
+131CS CL S$LABEL=|Sd|s(|q)|*sin|q/d|W                                           
+131CS+CL (|mb/sr)                                                               
+131CS cL S$Sum in the range from 10|' to 60|'                                   
+131CS  L 0                                                      2         AP    
+131CS  L 78.7                                          0        2321            
+131CS  L 133.6                                         2        118             
+131CS  L 216.1                                         2        34              
+131CS  L 274                                                    2              ?
+131CS  L 373.2                                         2        21              
+131CS  L 585.0                                                  4              ?
+131CS  L 617                                           2        250             
+131CS  L 661                                           0        40              
+131CS  L 696.5                                         2        149             
+131CS  L 750                                           (2)      8               
+131CS  L 764                                           2        74              
+131CS  L 919.5                                         2        104             
+131CS  L 1044                                          0        41              
+131CS  L 1170.7                                        2        7               
+131CS  L 1212                                                   5              ?
+131CS  L 1258                                          0        11              
+131CS  L 1288                                                   17             ?
+131CS  L 1314                                          0        37              
+131CS  L 1355                                          2        29              
+131CS  L 1383                                                   15             ?
+131CS  L 1458                                                   16             ?
+131CS  L 1498                                                   7              ?
+131CS  L 1558                                                   61             ?
+131CS  L 1587                                          2        11              
+131CS  L 1617                                                   26             ?
+131CS  L 1671                                          0        23              
+131CS  L 1708                                                   6              ?
+131CS  L 1744                                                   24             ?
                                                                                 
