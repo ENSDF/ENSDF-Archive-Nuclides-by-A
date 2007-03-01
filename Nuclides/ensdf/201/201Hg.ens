@@ -1,714 +1,817 @@
-201HG    ADOPTED LEVELS, GAMMAS                                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG  Q -483      15 6230.2 6  7690   50              1993AU05                 
+201HG    ADOPTED LEVELS, GAMMAS                                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG  Q -481      15 6230.4 5  7680   50 334.3  10    2003AU03                 
 201HG  XA201AU B- DECAY                                                         
 201HG  XB201HG IT DECAY                                                         
 201HG  XC201TL EC DECAY                                                         
 201HG  XD200HG(D,P)                                                             
 201HG  XE201HG(G,G')                                                            
-201HG  XF201HG(D,D')                                                            
+201HG  XF201HG(D,D'),201HG(P,P')                                                
 201HG  XGCOULOMB EXCITATION                                                     
 201HG  XH202HG(D,T)                                                             
-201HG  XI203TL(MU,2NG)                                                          
-201HG CG E,RI$From 201TL EC decay when available. Others are from COULOMB       
-201HG2CG excitation                                                             
-201HG CG M$From CE measurements in 201TL EC decay unless stated otherwise       
-201HG CG MR$From L subshell ratios of 1960He05 and G(THETA) of 1975Ho08         
-201HG CL J$The choice of particular spin value from L transfer in (D,P) and     
-201HG2CL (D,T) is based on shell model consideration (1972Mo12)                 
-201HG CL BAND(A)   SINGLE NEUTRON-HOLE STATES P3/2, P1/2, F5/2, I13/2.          
-201HG2CL based on (D,T) results, there is considerable fragmentation of         
-201HG3CL strength to low-lying 1/2-, 3/2-, and 5/2- states                      
+201HG  XI203TL(MU,XG)                                                           
+201HG CL E$From a least-squares fit to EG, unless otherwise specified.          
+201HG CL E(a)$From 202HG(D,T)                                                   
+201HG CL E(b)$From 200HG(D,P)                                                   
+201HG CL E(c)$From 201HG(D,D'), 201HG(P,P')                                     
+201HG CL E(A)$CONF=(N,P3/2,-1)(PI{+-2},NU{+-4}){-0+}                            
+201HG CL E(B)$CONF=(N,P1/2,-1)(PI{+-2},NU{+-4}){-0+}                            
+201HG CL E(C)$Dominant CONF=(N,F5/2,-1)(PI{+-2},NU{+-4}){-0+}                   
+201HG CL E(D)$CONF=(N,I13/2,-1)(PI{+-2},NU{+-4}){-0+}                           
+201HG CG E,RI,M,MR$From 201TL EC decay, unless otherwise specified              
+201HG CG E(p),RI(p)$From COULOMB EXCITATION                                     
+201HG CG E(q),RI(q)$From 201AU B- DECAY                                         
+201HG CG E(r),RI(r),M(r)$From 201HG IT DECAY                                    
 201HG  L 0            3/2-             STABLE                               A   
-201HG2 L XREF=ABCD(*)EFGH(*)I$                                                  
-201HG CL J$atomic beam, MOMM1.                                                  
-201HG CL           Isotope shift studied by 1973BoVN, 1975Ge04. Hyperfine       
+201HG2 L XREF=ABCDEFGHI                                                         
+201HG CL J$Atomic beam; MOMM1; L(D,T)=1.                                        
+201HG2 L MOMM1=-0.5602257 14 (1973Re04)$ MOME2=+0.387 6 (2005Bi03)$             
+201HG CL MOMM1$Nuclear magnetic resonance using optically pumped ions technique;
+201HG2CL Other: 0.560226 3 (1961Ca21)                                           
+201HG CL MOME2$Muonic X-ray hyperfine structure technique. Others: 0.38 4       
+201HG2CL (1986Ul02), 0.39 5 or 0.27 4 (1979Ha08), 0.41 4                        
+201HG3CL (1965Mu15), 0.46 4 (1960Mc11) and 0.53 4 (1975Ed01)                    
+201HG CL $Magnetic octupole moment=-0.15 (1976Fu06)                             
+201HG CL $Isotope shift studied by 1973BoVN, 1975Ge04. Hyperfine                
 201HG2CL anomalies studied by 1973Re04.                                         
-201HG2 L MOMM1=-0.5602257 14 (1989RA17)$ MOME2=+0.385 40 (1989RA17)$            
-201HG CL           Magnetic octupole moment=-0.15 (1976Fu06)                    
-201HG  L      1.55615 1/2-                                                  A   
-201HG2 L XREF=ACD(*)EGH(*)I                                                     
-201HG CL J$GG(THETA) of 1975Ho08, 1983Sc38 in 201TL EC decay. M1+E2 to 3/2-     
-201HG  G 1.565     6  100       M1+E2     0.0105 15    4.7E+4 7                 
-201HG  L     26.26920 5/2-             630 PS    50                         A   
-201HG2 L XREF=ABCDGHI$                                                          
-201HG CL J$L(D,T)=3 and L(D,P)=3; G(THETA) in COUL. EX.                         
-201HG CL T$from CEG-coin in 201TL EC decay (1983Sc38)                           
-201HG  G 26.34     7  100    10 M1+E2     0.020  2       76.7  3                
-201HGS G LC=58.6 2$MC=13.7 1                                                    
-201HG CG MR$from CE data in 201TL EC decay MR LE 0.02. From T1/2 and BE2 LE     
-201HG2CG 0.07 in COUL. EX., MR GE 0.022.                                        
-201HGB G BM1W=0.0246 21$BE2W=5.2 12                                             
-201HG  L     32.13816 3/2-             0.1 NS    AP                             
-201HG2 L XREF=-(B)$                                                             
-201HG2 L MOME2=0.3 15 (1989RA17)$                                               
-201HG CL           The other value for MOME2 quoted by 1989Ra17 is 0.09 20      
-201HG CL T$from (G,G'), T1/2>0.1 NS; from 201TL EC, T1/2<0.2 NS;                
-201HG2CL from BE2=0.14 and MR=0.017, T1/2 AP 40 PS.                             
-201HG CL J$M1+E2 to GS, GG(THETA) in 201TL EC decay, excludes                   
-201HG2CL J=1/2. G(THETA) in COUL. EX.                                           
-201HG  G  5.87      3                                                           
-201HG CG $TI=202 55 relative to RI(32.19)=100                                   
-201HGS G MC=1.19E3                                                              
-201HGB G BM1W AP 0.0012                                                         
-201HG  G 30.60     3  98.1   19 M1+E2    +0.011  4       48.5  2                
-201HGS G LC=37.0 1$MC=8.6                                                       
-201HGB G BM1W=0.082248 8$BE2W=4 3                                               
-201HG  G 32.19     3  100.0  20 M1+E2    +0.017  4       41.9  2                
-201HGS G LC=32.0 1$MC=7.46 4                                                    
-201HGB G BM1W=0.072082 10$BE2W=7 4                                              
-201HG  L     167.45 3 1/2-             26 PS     22                             
-201HG2 L XREF=ACDF(163)GH$                                                      
-201HG CL T$from BE2 in COUL. EX. and MR from 201TL EC decay                     
-201HG CL J$from GG(THETA) of 1975Ho08, 1983Sc38, M1+E2 to GS                    
-201HG  G 135.34    4  25.68  18 M1+E2    -0.060  10      3.45                   
-201HGS G KC=2.82$LC=0.481 1$MC=0.112$NC+=0.0362 1                               
-201HGB G BM1W=0.021 19$BE2W=1.5 14                                              
-201HG  G 141.1     2  0.057  AP [E2]                     1.41                   
-201HGS G KC=0.379$LC=0.770$MC=0.200$NC+=0.0629                                  
-201HGB G BE2W AP 0.78                                                           
-201HG  G 165.88    7  1.55   5  M1(+E2)   0.4    LT      1.86 8                 
-201HGS G KC=1.41$LC=0.283$MC=0.0673$NC+=0.0215                                  
-201HGB G BM1W GT 6E-4 5$BE2W LT 2.4                                             
-201HG  G 167.43    7  100       M1+E2     0.08   +3-5    1.89  1                
-201HGS G KC=1.54 1$LC=0.262 1$MC=0.0610 3$NC+=0.0196 1                          
-201HGB G BM1W=0.04 3$BE2W=5 4                                                   
-201HG  L    384.60118 5/2-                                                      
-201HG2 L XREF=AFG$                                                              
-201HG CL J$G(THETA) in COUL. EX. M1+E2 to GS                                    
-201HG  G 352.42    5  100    2  M1+E2                    0.15  9                
-201HGS G KC=0.12 8$LC=0.026 8$MC=0.0061 16$NC+=0.0019 5                         
-201HG CG M,MR$G(THETA) in COUL EX. MR=+0.07 7 or -4.5 +12 -17                   
-201HG  G 358.36    4  54.4   9  M1+E2                    0.15  9                
-201HGS G KC=0.12 8$LC=0.024 8$MC=0.0058 15$NC+=0.0018 5                         
-201HG CG M,MR$G(THETA) in COUL. EX. -0.3 LE MR LE 3.9                           
-201HG  G 384.60    2  79.2   14 M1+E2                    0.12  7                
-201HGS G KC=0.10 7$LC=0.020 7$MC=0.0047 14$NC+=0.0015 5                         
-201HG CG M,MR$G(THETA)in COUL. EX. MR=-0.23 9 or -1.8 3                         
-201HG  L    414.52217 7/2-             21.3 PS   10                             
-201HG2 L XREF=DFGI$                                                             
-201HG CL J$E2 to 3/2- and COUL. EX.                                             
-201HG CL T$from BE2 in COUL. EX.                                                
-201HG  G 382.45    3  82.8   14 E2                      0.0540                  
-201HGS G KC=0.0357$LC=0.0137$MC=0.00343$NC+=0.00108                             
-201HG3 G BE2W=13.3 7                                                            
-201HG  G 388.26    3  89.6   13 E2+M1    +1.5    7       0.09  4                
-201HGS G KC=0.07 4$LC=0.017 4$MC=0.0041 8$NC+=0.0013 3                          
-201HG CG M,MR$G(THETA) in COULOMB excitation. MR=+1.5 +5 -7                     
-201HGB G BM1W=0.0017 11$BE2W=9 3                                                
-201HG  G 414.49    2  100    2  E2                      0.0436                  
-201HGS G KC=0.0297$LC=0.0105$MC=0.00260$NC+=0.00081                             
-201HG CG M$G(THETA) in COUL. EX.                                                
-201HGB G BE2W=10.7 6                                                            
-201HG  L     464.41 3 5/2-             2.6 PS    9                              
-201HG2 L XREF=ADFGH$                                                            
-201HG CL J$L(D,T)=3, M1+E2 to GS                                                
-201HG CL T$from BE2 in COUL. EX.                                                
-201HG  G 432.32    7  5.8    3  M1+E2    +1.4    6       0.07  3                
-201HGS G KC=0.057 24$LC=0.012 3$MC=0.0030 6$NC+=0.00095 20                      
-201HG CG M,MR$G(THETA) in COUL. EX.                                             
-201HGB G BM1W=0.0014 10$BE2W=5.3 25                                             
-201HG  G 438.13    4  100    3  M1(+E2)   0.0    1       0.09  5                
-201HGS G KC=0.07 5$LC=0.014 5$MC=0.0032 11$NC+=0.0010 4                         
-201HG CG M,MR$G(THETA) in COUL. EX.                                             
-201HGB G BM1W=(0.068 24)                                                        
-201HG  G 464.41    4  32     1  M1+E2    +1.4    +13-6   0.06  6                
-201HGS G KC=0.047 20$LC=0.010 6$MC=0.0024 13$NC+=0.00076 17                     
-201HG CG M,MR$G(THETA) in COUL. EX.                                             
-201HGB G BM1W=0.006 4$BE2W=15 10                                                
-201HG  L      543.3 3 (1/2-,3/2-,5/2-)                                          
-201HG2 L XREF=AI$                                                               
-201HG CL J$G's to 5/2-, 1/2- and/or 3/2-. PI from syst (1980Sc26)               
-201HG  G 517.0     3  69     7                                                  
-201HG  G 542.6     2   100                                                      
-201HG CG E,RI$from 201AU B- decay                                               
-201HG  L     547.3211  9/2-            20 NS     LT                             
-201HG2 L XREF=B$                                                                
-201HG CL T$from IT DECAY                                                        
-201HG CL J$E2 to 5/2- and M2+E3 from 13/2+                                      
-201HG  G 521.05    10 100       E2                      0.0246                  
-201HGS G KC=0.0179$LC=0.00504                                                   
-201HGB G BE2W>0.010                                                             
-201HG  L     553.04 4(1/2-,3/2,5/2-)   15 PS     LE                             
-201HG2 L XREF=ADG$                                                              
-201HG CL T$from BE2 in COUL. EX. (%E2 of 553G is not known).                    
-201HG CL J$from G's to 1/2-, 5/2-                                               
-201HG  G 385.61    8  43     AP                                                 
-201HG  G 520.89    6  66     17                                                 
-201HG  G 526.77    6  90     6                                                  
-201HG  G 553.04    6  100    6                                                  
-201HG  L      645.3 3 (5/2)-                                                    
-201HG2 L XREF=AH$                                                               
-201HG CL J$L=3, ^S in (D,T). LOGFT=6.5 from 3/2+ excludes J=7/2.                
-201HG  G 613.2     3  100    10                                                 
-201HG  G 645.4     3  50     LT                                                ?
-201HG  L      732.3 4 (3/2)-                                                    
-201HG2 L XREF=ADH$                                                              
-201HG CL J$L=1, ^S in (D,T).                                                    
-201HG  G 732.3     4  100                                                       
-201HG CG           It is not clear whether this G feeds the GS, the 1.56 level  
-201HG2CG or both.                                                               
-201HG  L     766.2215 13/2+            94 US     3                          AM  
-201HG2 L XREF=BH$                                                               
-201HG3 L %IT=100                                                                
-201HG CL T$from IT DECAY                                                        
-201HG CL J$syst of i13/2 isomers; angular distribution in (D,T).                
-201HG2CL S in (D,T)                                                             
-201HG  G 218.9     1  100       M2+E3                    3.2   9                
-201HGS G KC=1.7 14$LC=1.1 3$MC=0.29 10$NC+=0.09 3                               
-201HG CG M$from EKC in 201HG IT DECAY                                           
-201HGB G BM2W<0.0055$BE3W<65                                                    
-201HG  L 953       4                                                            
-201HG2 L XREF=H$                                                                
-201HG  L 1035      5  (3/2)-                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=1                                                             
-201HG  L 1075      4                                                            
-201HG2 L XREF=H$                                                                
-201HG  L     1188.3 4                                                           
-201HG2 L XREF=A$                                                                
-201HG  G 645.0     3  100                                                       
-201HG  L 1287      5  (7/2)-                                                    
-201HG2 L XREF=DH$                                                               
-201HG CL J$L(D,T)=1                                                             
-201HG  L 1336      5                                                            
-201HG2 L XREF=DF(1325)$                                                         
-201HG  L 1360      5                                                            
-201HG2 L XREF=D(1367)H$                                                         
-201HG  L 1505      6                                                            
-201HG2 L XREF=F$                                                                
-201HG  L 1583      6                                                            
-201HG2 L XREF=H$                                                                
-201HG  L 1591      7                                                            
-201HG2 L XREF=H$                                                                
-201HG  L 1693      7  (7/2)-                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=3                                                             
-201HG  L 1710      7  (7/2-)                                                    
-201HG2 L XREF=F(1707)H$                                                         
-201HG CL J$L(D,T)=(3)                                                           
-201HG  L 1737      7  (3/2)-                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=1                                                             
-201HG  L 1946      8  (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,3)                                                         
-201HG  L 1971      8  (3/2-)                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=(1)                                                           
-201HG  L 2037      8  (7/2-)                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=(3,5)                                                         
-201HG  L 2081      8  (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,3)                                                         
-201HG  L 2096      8  (7/2-)                                                    
-201HG2 L XREF=H$                                                                
-201HG CL J$L(D,T)=(3,5)                                                         
-201HG  L 2103      8  (9/2)+                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=4                                                             
-201HG  L 2478                                                                   
-201HG2 L XREF=H$                                                                
-201HG  L 2526                                                                   
-201HG2 L XREF=F$                                                                
-201HG  L 2628         (9/2)+                                                    
-201HG2 L XREF=DF$                                                               
-201HG CL J$L(D,P)=4                                                             
-201HG  L 2663                                                                  ?
-201HG2 L XREF=DH$                                                               
-201HG  L 2681                                                                   
-201HG2 L XREF=F$                                                                
-201HG  L 2795      11 (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-201HG  L 2863      11                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 2890      11                                                           
-201HG2 L XREF=DF$                                                               
-201HG  L 2911      12                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 2938      12                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 2976      12 (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-201HG  L 2995      12 (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-201HG  L 3115      12 (5/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,4)                                                         
-201HG  L 3172      13                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3196      13                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3233      13                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3252      13                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3270      13                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3294         (5/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,4)                                                         
-201HG  L 3539      14 (5/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,4)                                                         
-201HG  L 3579      14                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3712      15                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3735                                                                   
-201HG2 L XREF=F$                                                                
-201HG  L 3768      15                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3814      15 (9/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-201HG  L 3837      15 (5/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,6)                                                         
-201HG  L 3870      15                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3884      15                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3900      16                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 3921                                                                   
-201HG2 L XREF=D$                                                                
-201HG  L 3965                                                                   
-201HG2 L XREF=F$                                                                
-201HG  L 4007      16 (5/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,6)                                                         
-201HG CL E$complex peak                                                         
-201HG  L 4070      16                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4095      16                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4123      16                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4233      17                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4284      17 (3/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(2,4)                                                         
-201HG  L 4313      17                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4362      17 (7/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,0)                                                         
-201HG  L 4381      17                                                           
-201HG2 L XREF=D                                                                 
-201HG  L 4405      18                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4418                                                                  ?
-201HG2 L XREF=D$                                                                
-201HG  L 4467                                                                  ?
-201HG2 L XREF=D$                                                                
-201HG  L 4484      18                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4579      18                                                           
-201HG2 L XREF=D$                                                                
-201HG  L 4591      18 (7/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-201HG  L 4649      19 (7/2+)                                                    
-201HG2 L XREF=D$                                                                
-201HG CL J$L(D,P)=(4,2)                                                         
-                                                                                
-201HG    201AU B- DECAY                1972PA24                  94NDS    199407
-201HG  H TYP=FMT$AUT=J. TULI$COM=FIXED FATAL FORMAT ERRORS$DAT=30-JUL-1999$     
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  The decay scheme is based mainly on the I(GAMMA) of 1972Pa24 and some  
-201HG2C  of the GAMMA placements of 1980Bo05 from COULOMB excitation.           
-201HG C  I(XKA) AP 90, I(XLA) AP 85, I(XLB) AP 55 if I(542.6G)=100.             
-201HG C  G spectra GE(LI); B- scin; GG-coin GE(LI) scin; BG-coin GE(LI) scin,   
-201HG2C  X-RAYS SI(LI) (1972Pa24).                                              
-201AU  P 0            3/2+             26 M      1               1275     15    
-201HG  N 0.012     3  0.012  3  1.0      1.0                                    
-201HG CN           From SUMOF IB=94% to the five lowest levels (see B-          
-201HG2CN listing). The uncertainty is assigned by the evaluator.                
-201HG CB IB        1972Pa24 obtained 92% { B-} branching to the low-lying levels
-201HG2CB of 201HG up to the 167-KEV level, using 200AU B- decay as standard     
-201HG3CB for normalization. Evaluator, using the 1979Sc01 200AU B- decay        
-201HG4CB scheme, obtains a revised value of 94% { B- decay} to the GS, 1.58,    
-201HG5CB 26.3, 32.2, 167.5 levels. Analogy to the well-established 199aub-decay 
-201HG6CB suggests that AP 60% of the B- would be expected to feed the 5/2-level 
-201HG7CB at 26.3 KEV (with LOGFT AP 5.9), contrary to the result of             
-201HG8CB 1972Pa24 of a sum of 6% branches to the 5/2- and first excited         
-201HG9CB 3/2- states, resulting in a LOGFT>6.8 to the 5/2- state.               
-201HG  L 0.0          3/2-                                                      
-201HG  L 1.58         1/2-                                                      
-201HG  B 127E+1    10 86     AP              5.69AP                            ?
-201HGS B EAV=     437  6$                                                       
-201HG CB IB        from 94% IB to 5 lowest levels and AP 6% to the 26 and 32    
-201HG2CB levels                                                                 
-201HG CB LOGFT     for single B- branch                                         
-201HG CB E         other: AP 1500 (1952Bu80)                                    
-201HG  G 1.58                                                                  S
-201HG  L 26.3         5/2-                                                      
-201HG CL           This level is expected to be fed; however, it is not         
-201HG2CL included in the decay scheme proposed by 1972Pa24.                     
-201HG  G 26.3                  (M1)                     74                     S
-201HG  L 32.19        3/2-                                                      
-201HG  B              6      AP              6.81AP                             
-201HGS B EAV=     424  6$                                                       
-201HG CB IB        sum of B- to 26 and 32 levels from I(XL).                    
-201HG CB IB        derived by 1972Pa24 on the basis of XL; analogy with 199AU   
-201HG2CB B-, however, would suggest that the main B- branch feeds the 26-KEV    
-201HG3CB 5/2- level. 1972Pa24 do not report an uncertainty on I(XL).            
-201HG CB LOGFT     in 199AU B-, LOGFT to 5/2- is only 5.89                      
-201HG  G 30.60     3 6.4     AP  M1                       48.3   315      AP   S
-201HGS G               LC=   36.9   $MC=   8.60   $                             
-201HG CG TI        TI(30G+32G) AP 620 from XL (1972Pa24), TI(30G)/TI(32G)=1.04  
-201HG2CG 10 from 201TL EC decay (1960He05). However, XL may be partly due to    
-201HG3CG internal conversion of the unobserved 26.3-KEV GAMMA (deexciting 5/2-  
-201HG4CG level). Analogy to 199AU B- suggests that TI(26.3) AP 2* TI(30+32)     
-201HG CG RI        calc from TI and CC                                          
-201HG  G 32.19     3 7.2     AP M1                        41.6   305      AP   S
-201HGS G               LC=   31.8   $MC=   7.40   $                             
-201HG CG RI        calc from TI and CC                                          
-201HG  L 167.49        1/2-                                                     
-201HG  B              2.6    6               6.9911                             
-201HGS B EAV=     371  6$                                                       
-201HG  G 135.3     2  18     5  M1                        3.46                  
-201HGS G KC=   2.83   $LC=  0.479   $MC= 0.1116   $N+= 0.0361   $               
-201HG  G 141.1        2.0    7  [E2]                    1.4                    S
-201HG CG RI        from 201TL EC.                                               
-201HG  G 165.88    7  0.95   15 M1                       1.944                 S
-201HG CG RI        from 201TL EC decay                                          
-201HGS G KC=  1.593   $LC=  0.269   $MC= 0.0625   $N+=0.02009   $               
-201HG  G 167.44    10 53     5  M1                       1.894                  
-201HGS G KC=  1.552   $LC=  0.262   $MC= 0.0608   $N+=0.01956   $               
-201HG  L 384.6        5/2-                                                      
-201HG  G 352.3     2  19     4 (M1+E2)                  0.15  9                 
-201HG  G 358.4        10.3   20(M1+E2)                  0.15  9                S
-201HG CG RI        from COUL. EX. I(352G)/I(358G)=1.84                          
-201HGS G KC= 0.1569   $LC= 0.0260   $MC=0.00604   $N+=0.00193   $               
-201HG  G 385.1     2  15     2 (M1+E2)                  0.12  7             *   
-201HG CG RI        from COUL. EX. I(352G)/I(384.6G)=1.26                        
-201HG  L 464.4        5/2-                                                      
-201HG  B              0.29   8               7.4713                             
-201HGS B EAV=     258  6$                                                       
-201HG  G 438.2     3  17     4 (M1)                     0.14                    
-201HG  G 464.4        5.4    15                                                S
-201HG CG RI        from COUL. EX.                                               
-201HG  L 543         (1/2-,3/2-,5/2-)                                           
-201HG  B              1.6    4               6.5712                             
-201HGS B EAV=     230  6$                                                       
-201HG CB IB        if 517G deexcites 543 not 552.8 level                        
-201HG CB E         from (B-)(542G)-coin, E=655 100                              
-201HG  G 517.0     3  69     7                                                  
-201HG  G 542.6     2  100                                                    C  
-201HG CG E,RI$probably includes components to GS and 1.5 levels                 
-201HG  L 553.0       (3/2-,5/2-)                                                
-201HG  B              1.5    3               6.5810                             
-201HGS B EAV=     226  6$                                                       
-201HG  G 385.1     2  19     AP                                             *   
-201HG CG RI        from I(385G)=34 4 of 1972Pa24 and branching from 385 level   
-201HG2CG of 1980Bo05.                                                           
-201HG  G 521.0     4  29     5                                                  
-201HG CG RI        in 201AU B- decay RI(521)/RI(553)=0.66 17. Possibly in       
-201HG2CG COUL. EX. the 521 is a doublet deexciting both the 553 and the         
-201HG3CG 548 (9/2-) levels.                                                     
-201HG CG E         a 521.05 GAMMA is seen in 201HG IT DECAY. This is probably   
-201HG2CG a different transition. In the IT DECAY it deexcites a (9/2-) state,   
-201HG3CG which is not expected to be fed in the (3/2+) 201AU GS decay.          
-201HG  G 526.9     2  37     4                                                  
-201HG  G 552.8     3  44     5                                                  
-201HG  L 645.4        (5/2)-                                                    
-201HG  B              0.75   4               6.68 5                             
-201HGS B EAV=     193  6$                                                       
-201HG  G 613.2     3  64     6                                                  
-201HG  G 645                                                                *  ?
-201HG  L 732          (3/2)-                                                    
-201HG  B              0.27   6               6.9111                             
-201HGS B EAV=     163  6$                                                       
-201HG  G 732.3     4  23     4                                                  
-201HG  L 1188                                                                   
-201HG  B              0.41   LT               4.2GT                             
-201HGS B EAV=      23  4$                                                       
-201HG  G 645.0     4  35     4                                              *  ?
-201HG CG RI$placed by authors from 1188 level on the basis of 645G-543G         
-201HG2CG coincidences; however, based on Q- and LOGFT syst, only a small        
-201HG3CG fraction of the 645G line can deexcite the 188 level                   
-                                                                                
-201HG    201HG IT DECAY                1990LO17,1976UY01,1964BR2794NDS    199407
-201HG  H TYP=FMT$AUT=J. TULI$DAT=22-JUL-1999$COM=ADDED P RECORD$                
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG  P      766.918 13/2+            94 US     3                              
-201HG C  1990Lo17: 198PT(ALPHA,NG); E=18.1 MEV, measured G, G(T), EKC; HPGE     
-201HG C  1976Uy01: measured G, T                                                
-201HG C  1964Br27: measured G, T, E(X-RAY), ICC                                 
-201HG  N 1            1         1                                               
-201HG CL J         From adopted levels                                          
-201HG CG E         From 1990Lo17, uncertainties are not given                   
-201HG CG RI        From 1964Br27 scin                                           
-201HG C  I(XK)/I(521G)=100/134 (1964Br27)                                       
-201HG CL T         1976Uy01, 1961Kr01, 1964Br27                                 
-201HG C  Assignment: HG(G,N) 1976Uy01, 1962Eu01, 1964Br27                       
-201HG CG TI$From intensity balance                                              
-201HG  L 0            3/2-                                                      
-201HG  L       26.310 5/2-                                                      
-201HG CL E         from adopted levels                                          
-201HG  G 26.28                                                   100           S
-201HG CG E$from adopted G's                                                     
-201HG  L      547.515 9/2-             20 NS     LT                             
-201HG  G 521.2        98     AP E2                      0.0246               C  
-201HGS G KC=0.0179$LC=0.00504                                                   
-201HG CG M$from EKC=0.027 13, E(KC/LC)=3.4 9 (1990Lo17)                         
-201HG  L      766.918 13/2+            94 US     3                           M  
-201HG  G 219.4        19     AP M2+E3                    3.2   9             C  
-201HGS G KC=1.7 14$LC=1.1 3$MC=0.29 9$NC+=0.09 3                                
-201HG CG M$from EKC=4(2), EKC/ELC=3.2 6, ELC/EMC+=3.4 9 (1990Lo17).             
-                                                                                
-201HG    201TL EC DECAY                1975HO08,1983SC38         94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  Others: 1990Co07, 1990Ka08, 1989Pl04, 1987Dr06, 1987Fu08, 1979De42,    
-201HG2C  1978No06, 1976HiZN, 1975Ho08, 1960Gu05, 1960He05                       
-201TL  P 0            1/2+             72.912 H  17              482      15    
-201HG  N 0.1000    6  0.1000 6  1.0      1.0                                    
-201HG CN NR$from RI(167G)=10.00% 6 (1990Co07): others: 9.81 12 (1990Ka08),      
-201HG2CN 10.6 2 (1989Pl04), 10.6 4 (1979De42), 8.4 4 (1960He05)                 
-201HG CG MR$From L subshell ratios of 1960He05 and GG(THETA) of 1975Ho08.       
-201HG1C  XK/CEK(167G)=725 40 (1960He05). From KC(167)=1.55, XK/RI(167)=11.2.    
-201HG2C  XKA1/RI(167)=4.66 15 (1976HiZN), 4.46 12 (1979De42).                   
-201HG3C  AUGER spectrum studied by 1960He05.                                    
-201HG C  ECK/EC=0.70 4 to 167 level (1960Gu05).                                 
-201HG1C  GG(THETA): (135G)(30G) A2=0.159 26, (135G)(32G) A2=-0.193 28           
-201HG2C  (1975Ho08). Other GG(THETA): 1978No06 (these results are inconsistent  
-201HG3C  with 1975Ho08). 1983Sc38 confirm the results of 1975Ho08.              
-201HG1CG           Relative ICE from 1960He05, EKC from ICE and RI of 1975Ho08  
-201HG2CG and KC(167G)=1.55 (M1). MR from GG(THETA) of 1975Ho08 and ECC.         
-201HG CG RI$From 1990Co07 except where noted otherwise. Others: 1990Ka07,       
-201HG2CG 1989Pl04, 1979De42, 1975Ho08, 1976HiZN                                 
-201HG CG E$From 1960He05                                                        
-201HG CL J$From adopted levels                                                  
-201HG  L 0            3/2-                                                      
-201HG  L      1.565 6 1/2-                                                      
-201HG  E                          43   2   6.50   4                             
-201HGS E  CK=0.7628 22 $CL=0.1777 16 $CM+=0.0595 7                              
-201HG CE IE$sum of IE to GS and 1.58 level. LOGFT is for single branch          
-201HG  G 1.565     6            M1+E2    0.0105  15    4.7E+4 7  3.8E+2   22   S
-201HG CG E$from 1987Dr06                                                        
-201HG CG M$from conversion electron measurements (1987Dr06)                     
-201HG  L      26.34 7 5/2-             630 PS    50                             
-201HG CL T$from CEG-coin (1983Sc38)                                             
-201HG  E                          0.23 LT   8.5  GT                          1U?
-201HGS E  CK=0.665 8 $CL=0.247 6 $CM+=0.0887 24                                 
-201HG  G 26.34     7  0.086  9  M1(+E2)   0.02   LT      76.1  7 6.4      7     
-201HGS G L/T=0.7536 20$M/T=0.1755 17                                            
-201HG CG E$from 1983Sc38                                                        
-201HG CG RI$from ECC and I(CEM1 26G)/I(CEL1 32G)=0.0131 15 (1983Sc38)           
-201HG CG M$from M3/M1=0.015 7 of 1983Sc38 and GG(THETA) of 1975Ho05             
-201HG  L     32.17021 3/2-              0.2 NS   LT                             
-201HG CL T$from 1961Re12                                                        
-201HG  E                         13.3  15  6.94   6                             
-201HGS E  CK=0.758 3 $CL=0.1810 19 $CM+=0.0608 8                                
-201HG  G 5.84                                                    5.2      14   S
-201HG CG TI$from CEG-coin of 1983Sc38 and assuming IE(26 level)=0.12 12 based   
-201HG2CG on LOGF1UT GT 8.5. By analogy to 199TL EC decay one deduces 0.14%.     
-201HG3CG 1983Sc38 measured (141G)/I(135G)=0.11 2 in coincidence with 26.3 ceLINE
-201HG  G 30.60     3  2.53   5  M1+E2    +0.011  4       48.5  2                
-201HGS G LC=37.0 1$MC=8.6                                                       
-201HG CG M$L3/L1=0.0123 13 (1960He05, 1983Sc38)                                 
-201HG CG           L3/L1=0.011 2, EL1C=35.8 40; L1C=33.2, L3/L1=0.012 (theory)  
-201HG  G 32.19     3  2.58   5  M1+E2    +0.017  4       41.9  2                
-201HGS G LC=32.0 1$MC=7.46 4                                                    
-201HG CG M$from L3/L1=0.0155 20 (1960He05, 1983Sc38) and GG(THETA) (1975Ho05).  
-201HG CG           L3/L1=0.013 2, EL1C=35.3 40; L1C=28.6, L3/L1=0.012 (theory)  
-201HG  L     167.48 4 1/2-              2 NS     LT                             
-201HG CL T$1961Be29                                                             
-201HG  E                         43.6  17  6.05   6                             
-201HGS E  CK=0.723 7 $CL=0.206 5 $CM+=0.0707 19                                 
-201HG  G 135.34    4  25.65  18 M1+E2    -0.060  10      3.45                   
-201HGS G KC=2.82$LC=0.481 1$MC=0.112$NC+=0.0362 1                               
-201HG CG M$from GG(THETA) of 1975Ho05                                           
-201HG CG           L3/L1=0.009 4, EL1C=0.46 6; L3/L1=0.012, L1C=0.43 (theory)   
-201HG  G 141.1     2  0.063  20 [E2]                     1.41                   
-201HGS G KC=0.379$LC=0.770$MC=0.200$NC+=0.0629                                  
-201HG CG E$from 1983Sc38                                                        
-201HG CG RI        from CEG-coin of 1983Sc38 (see 5.84G).                       
-201HG  G 165.88    7  1.55   5  M1(+E2)  0.4     LT      1.86  8                
-201HGS G KC=1.50 10$LC=0.276 8$MC=0.065 2$NC+=0.0208 8                          
-201HG CG           L3/L1<0.14, EKC=1.60 20, L2/L1<0.17; KC=1.59 (M1 theory)     
-201HG  G 167.43    7  100       M1+E2    0.08    +3-5    1.89  1                
+201HG  L 1.5648    10 1/2-             60 NS     AP                         B   
+201HG2 L XREF=ACEGI                                                             
+201HG CL J$1.5648G M1+E2 to 3/2-; GG(THETA) in 201TL EC DECAY excludes          
+201HG2CL JPI=3/2- or 5/2-                                                       
+201HG CL T$From BE2UP=0.127 17, weighted average of 0.104 25 and 0.145 22       
+201HG2CL (1979Ha08). Since the uncertainties quoted in 1979Ha08 are only        
+201HG3CL statistical and COULOMB EXCITATION contributions to the 26 keV level   
+201HG4CL (JPI=5/2-) have not been taken into account, the value is considered   
+201HG5CL as approximate                                                         
+201HG CL $BE2UP=0.104 25 and 0.145 22 (1979Ha08)                                
+201HG  G 1.5648    10 100       M1+E2     0.0105 15    4.7E+4 7                 
+201HG CG CC$From 1987Dr06 in 201TL EC DECAY                                     
+201HGB G BM1W AP 0.0020$BE2W AP 34                                              
+201HG  L 26.272    25 5/2-              630 PS   50                         C   
+201HG2 L XREF=ABCDGHI                                                           
+201HG CL J$26.34G M1+E2 to 3/2-; L(D,T)=3; L(D,P)=3; JPI=5/2- from G(THETA)     
+201HG2CL in COULOMB EXCITATION                                                  
+201HG CL T$From CE-G coin in 201TL EC decay (1983Sc38)                          
+201HG CL $BE2UP LE 0.07 (1983Sc38) in COULOMB EXCITATION, 0.00 15 and 0.00 18   
+201HG2CL (1979Ha08)                                                             
+201HG  G 26.34     7  100       M1+E2     0.013  2       71.6  6                
+201HGB G BM1W=0.0263 23$BE2W=2.4 8                                              
+201HG  L 32.145    17 3/2-               60 PS   22                             
+201HG2 L XREF=ACDEFGHI                                                          
+201HG CL J$30.6G M1+E2 to 1/2-; 32.19G M1+E2 to 3/2-; GG(THETA) in 201TL EC     
+201HG2CL DECAY excludes JPI=1/2-                                                
+201HG CL T$From BE2UP=0.14 5 (1983Sc38) in COULOMB EXCITATION. Others:          
+201HG2CL LT 0.2 NS (1961Re12) and LE 2 NS (1961Be29) in                         
+201HG2CL 201TL EC DECAY, and GT 0.1 NS (1971Wa17) in 201HG(G,G')                
+201HG CL $BE2UP=0.14 5 (1983Sc38) in COULOMB EXCITATION, 0.13 15 and 0.10 4     
+201HG2CL (1979Ha08)                                                             
+201HG CL $MOME2=0.3 15 or 0.09 20 (1979Ha08)                                    
+201HG CL MOME2$Muonic X-ray hyperfine structure technique                       
+201HG  G 30.60     3  98.1   23 M1+E2     0.013  3       45.7  2                
+201HGB G BM1W=0.15 6$BE2W=10 6                                                  
+201HG  G 32.19     3  100.0  19 M1+E2     0.021  2       39.6  2                
+201HGB G BM1W=0.13 5$BE2W=20 9                                                  
+201HG  L 167.47     4 1/2-              21 PS     9                             
+201HG2 L XREF=ACD(169)F(163)GH(168)                                             
+201HG CL J$165.88G M1(+E2) to 1/2-; L(D,T)=1; GG(THETA) in 201TL EC DECAY       
+201HG2CL excludes JPI=3/2-                                                      
+201HG CL T$From BE2UP=0.016 3, weighted average of 0.017 4 (1983Sc38)           
+201HG2CL and 0.014 4 (1980Bo05) in COULOMB EXCITATION, and 0.17 12 (1979Ha08).  
+201HG3CL Other: LT 2 NS in 201TL EC DECAY (1961Be29)                            
+201HG CL $BE2UP=0.017 4 (1983Sc38) and 0.014 4 (1980Bo05) in COULOMB EXCITATION,
+201HG2CL and 0.017 12 (1979Ha08)                                                
+201HG  G 135.34    4  26.04  22 M1+E2    -0.07   4       3.45  1                
+201HG CG RI$34 9 in 201AU B- DECAY                                              
+201HGS G KC=2.82 2$LC=0.481 4$MC=0.112 1$NC+=0.0362 3                           
+201HGB G BM1W=0.026 12$BE2W=3 +4-3                                              
+201HG  G 141.1     2  2.8    5  [E2]                     1.41                   
+201HGS G KC=0.379 12$LC=0.770 23$MC=0.200 6$NC+=0.0629 19                       
+201HGB G BE2W=46 22                                                             
+201HG  G 165.88    7  1.55   5  M1                       1.94                   
+201HGS G KC=1.59 5$LC=0.269 8$MC=0.0625 19$NC+=0.0201 6                         
+201HGB G BM1W=0.0009 4                                                          
+201HG  G 167.43    7  100       M1+E2     0.08   3       1.89  1                
 201HGS G KC=1.54 1$LC=0.262 1$MC=0.0610 2$NC+=0.0196 1                          
-201HG CG           L3/L1=0.012 3                                                
+201HGB G BM1W=0.053 23$BE2W=4 4                                                 
+201HG  L 384.602   18 (5/2)-                                                    
+201HG2 L XREF=AF(382)G                                                          
+201HG CL J$352.42G M1+E2 to 3/2-; 358.36G M1+E2 to 5/2-; population in          
+201HG2CL COULOMB EXCITATION                                                     
+201HG CL $BE2UP=0.085 5 (1983Sc38) in COULOMB EXCITATION                        
+201HG  G 352.42    5  100.0  16 M1(+E2)                  0.15  9            p   
+201HG CG M$From G(THETA) in COULOMB EXCITATION                                  
+201HG CG MR$+0.07 7 or -4.5 +12 -17 from G(THETA) in COULOMB EXCITATION         
+201HGS G KC=0.12 8$LC=0.026 8$MC=0.0061 16$NC+=0.0019 5                         
+201HG  G 358.36    4  54.4   9  M1+E2                    0.15  9            p   
+201HG CG M,MR$From G(THETA) in COULOMB EXCITATION; -0.3 LE MR LE 3.9            
+201HGS G KC=0.12 8$LC=0.024 8$MC=0.0058 15$NC+=0.0018 5                         
+201HG  G 384.60    2  79.2   14 M1+E2                    0.12  7            p   
+201HG CG M$From G(THETA) in COULOMB EXCITATION                                  
+201HG CG MR$-0.23 9 or -1.8 3 from G(THETA) in COULOMB EXCITATION               
+201HGS G KC=0.10 7$LC=0.020 7$MC=0.0047 14$NC+=0.0015 5                         
+201HG  L 414.539   21 7/2-              21.0 PS   8                             
+201HG2 L XREF=D(417)F(412)GI                                                    
+201HG CL J$382.45G and 414.49G E2 to 3/2-                                       
+201HG CL T$From BE2UP in COULOMB EXCITATION                                     
+201HG CL $BE2UP=0.152 6 (1980Bo05) in COULOMB EXCITATION                        
+201HG  G 382.45    3  82.8   14 E2                      0.0540              p   
+201HG CG M$From G(THETA) in COULOMB EXCITATION                                  
+201HGS G KC=0.0357 11$LC=0.0137 5$MC=0.00343 11$NC+=0.00108 4                   
+201HGB G BE2W=13.5 6                                                            
+201HG  G 388.26    3  89.6   13 M1+E2    +1.5    +5-7    0.09  4            p   
+201HG CG M,MR$From G(THETA) in COULOMB EXCITATION                               
+201HGS G KC=0.07 4$LC=0.017 4$MC=0.0041 8$NC+=0.0013 3                          
+201HGB G BM1W=0.0017 8$BE2W=9.4 21                                              
+201HG  G 414.49    3  100    2  E2                      0.0436              p   
+201HG CG M$From G(THETA) in COULOMB EXCITATION                                  
+201HGS G KC=0.0297 9$LC=0.0105 4$MC=0.00260 8$NC+=0.00081 3                     
+201HGB G BE2W=10.9 5                                                            
+201HG  L 464.41     4 5/2-                                                      
+201HG2 L XREF=AD(466)F(465)GH                                                   
+201HG CL J$L(D,T)=3; 464.39G M1+E2 to 3/2-                                      
+201HG CL $BE2UP=0.209 5 (1980Bo05) in COULOMB EXCITATION                        
+201HG  G 432.32    7  5.8    3  M1+E2    +1.4    6       0.07  3            p   
+201HG CG M,MR$From G(THETA) in COULOMB EXCITATION                               
+201HGS G KC=0.057 24$LC=0.012 3$MC=0.0030 6$NC+=0.00095 20                      
+201HG  G 438.11    6  100    3  M1(+E2)   0.0    1       0.09  5            p   
+201HG CG M,MR$From G(THETA) in COULOMB EXCITATION                               
+201HGS G KC=0.07 5$LC=0.014 5$MC=0.0032 11$NC+=0.0010 4                         
+201HG  G 464.39    5  32     1  M1+E2    +1.4    +13-6  0.061 23            p   
+201HG CG M,MR$From G(THETA) in COULOMB EXCITATION                               
+201HGS G KC=0.047 20$LC=0.0101 24$MC=0.0024 6$NC+=0.00076 17                    
+201HG  L 542.81    17 (1/2-,3/2,5/2)                                            
+201HG2 L XREF=AI                                                                
+201HG CL J$517.0G to 5/2-; 542.6G to 3/2-; population in 201AU B- DECAY         
+201HG2CL (JPI=3/2+) argues against JPI=7/2-                                     
+201HG  G 517.0     3  69     7                                              q   
+201HG  G 542.6     2   100                                                  q   
+201HG  L 547.32    11  9/2-            20 NS     LT                             
+201HG2 L XREF=B                                                                 
+201HG CL J$521.0G E2 to 5/2-                                                    
+201HG CL T$Upper limit from 201HG IT DECAY (1964Br27)                           
+201HG  G 521.05    10 100       E2                      0.0246              r   
+201HGB G BE2W>0.010                                                             
+201HGS G KC=0.0179 6$LC=0.00504 16                                              
+201HG  L 553.00     6 1/2-,3/2-,5/2-                                            
+201HG2 L XREF=AD(550)G                                                          
+201HG CL J$385.1G to 1/2-, 526.8G to 5/2-; population in COULOMB EXCITATION     
+201HG2CL would argue against JPI=3/2+                                           
+201HG CL $BE2UP=0.035 2 (1980Bo05) in COULOMB EXCITATION                        
+201HG  G 385.1     2   37    AP                                             *   
+201HG2 G FLAG=q                                                                 
+201HG CG RI$Estimate from RI(385G)/RI(521G)=0.37 in 201AU B- DECAY              
+201HG  G 520.9     1  100    10                                             p   
+201HG  G 526.8     1   84    5                                              p   
+201HG  G 553.0     1   87    5                                              p   
+201HG  L      645.3 3 (5/2)-                                                    
+201HG2 L XREF=AH                                                                
+201HG CL J$L(D,T)=3. The feeding of this level in                               
+201HG2CL 201AU B- DECAY (JPI=3/2+) would argue against JPI=7/2-                 
+201HG  G 613.2     3  100    10                                             q   
+201HG  G 645.0     4  55     6                                              q  ?
+201HG  L      732.3 4  1/2-,3/2-                                                
+201HG2 L XREF=AD(735)H                                                          
+201HG CL J$L(D,T)=1                                                             
+201HG  G 732.3     4  100                                                   q   
+201HG  L 766.22    15 13/2+              94 US    2                         DM  
+201HG2 L XREF=BH$                                                               
+201HG CL T$Weighted average of 92 US 3 (1961Kr01), 100 US 6 (1962Eu01)          
+201HG2CL and 94 US 3 (1976Uy01) in 201HG IT DECAY                               
+201HG CL J$L(D,T) GT 4; 219.4G M2+E3 to 9/2-                                    
+201HG  G 218.9     1  100       M2(+E3)  0.3     AP      3.96 AP            r   
+201HG CG MR$From 201HG IT DECAY                                                 
+201HGS G KC AP 2.82$LC AP 0.85$MC AP 0.213$NC+ AP 0.0691                        
+201HG DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
+201HGB G BM2W AP 0.0035 $BE3W AP 3.7                                            
+201HG  L 953       4                                                        a   
+201HG2 L XREF=H                                                                 
+201HG  L 1035      4   1/2-,3/2-                                            a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=1                                                             
+201HG  L 1075      4                                                        a   
+201HG2 L XREF=H                                                                 
+201HG  L 1187.8     5                                                           
+201HG2 L XREF=A                                                                 
+201HG  G 645.0     4  100                                                   *  ?
+201HG2 G FLAG=q                                                                 
+201HG  L 1287      5  (7/2)-                                                a   
+201HG2 L XREF=D(1280)H                                                          
+201HG CL J$L(D,T)=3                                                             
+201HG  L 1336      5                                                        b   
+201HG2 L XREF=DF(1325)                                                          
+201HG  L 1360      5                                                        a   
+201HG2 L XREF=D(1367)H                                                          
+201HG  L 1505      6                                                        c   
+201HG2 L XREF=F                                                                 
+201HG  L 1583      6                                                        a   
+201HG2 L XREF=H                                                                 
+201HG  L 1591      7                                                        a   
+201HG2 L XREF=H                                                                 
+201HG  L 1693      7  (7/2)-                                                a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=3                                                             
+201HG  L 1710      7  (5/2-,7/2-)                                           a   
+201HG2 L XREF=F(1707)H                                                          
+201HG CL J$L(D,T)=(3)                                                           
+201HG  L 1737      7   1/2-,3/2-                                            a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=1                                                             
+201HG  L 1946      8  5/2-,7/2,9/2+                                         b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,3)                                                         
+201HG  L 1971      8  (1/2-,3/2-)                                           a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=(1)                                                           
+201HG  L 2037      8 -                                                      a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=(3,5); JPI=5/2- to 11/2-                                      
+201HG  L 2081      8  5/2-,7/2,9/2+                                         b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,3)                                                         
+201HG  L 2096      8 -                                                      a   
+201HG2 L XREF=H                                                                 
+201HG CL J$L(D,T)=(3,5); JPI=5/2- to 11/2-                                      
+201HG  L 2103      8  (9/2)+                                                b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=4                                                             
+201HG  L 2478                                                               a   
+201HG2 L XREF=H                                                                 
+201HG  L 2526                                                               c   
+201HG2 L XREF=F                                                                 
+201HG  L 2628         (9/2)+                                                b   
+201HG2 L XREF=DF                                                                
+201HG CL J$L(D,P)=4                                                             
+201HG  L 2663                                                               a  ?
+201HG2 L XREF=D(2660)H                                                          
+201HG  L 2681                                                               c   
+201HG2 L XREF=F                                                                 
+201HG  L 2795      11 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
+201HG  L 2863      11                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 2890      11                                                       b   
+201HG2 L XREF=DF                                                                
+201HG  L 2911      12                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 2938      12                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 2976      12 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
+201HG  L 2995      12 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
+201HG  L 3115      12 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,4)                                                         
+201HG  L 3172      13                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3196      13                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3233      13                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3252      13                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3270      13                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3294         (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,4)                                                         
+201HG  L 3539      14 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,4)                                                         
+201HG  L 3579      14                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3712      15                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3735                                                               c   
+201HG2 L XREF=F                                                                 
+201HG  L 3768      15                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3814      15 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
+201HG  L 3837      15 +                                                     b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,6). JPI= 3/2+, 5/2+ or 11/2+,13/2+                         
+201HG  L 3870      15                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3884      15                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3900      16                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 3921                                                               b   
+201HG2 L XREF=D                                                                 
+201HG  L 3965                                                               c   
+201HG2 L XREF=F                                                                 
+201HG  L 4007      16 +                                                     b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,6). JPI= 3/2+, 5/2+ or 11/2+,13/2+                         
+201HG CL E$Complex peak                                                         
+201HG  L 4070      16                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4095      16                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4123      16                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4233      17                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4284      17 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,4)                                                         
+201HG  L 4313      17 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(2,4)                                                         
+201HG  L 4362      17  +                                                    b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,0). JPI= 7/2+, 9/2+ or 1/2+                                
+201HG  L 4381      17                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4405      18                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4418                                                               b  ?
+201HG2 L XREF=D                                                                 
+201HG  L 4467                                                               b  ?
+201HG2 L XREF=D                                                                 
+201HG  L 4484      18                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4579      18                                                       b   
+201HG2 L XREF=D                                                                 
+201HG  L 4591      18 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
+201HG  L 4649      19 (5/2,7/2,9/2)+                                        b   
+201HG2 L XREF=D                                                                 
+201HG CL J$L(D,P)=(4,2)                                                         
                                                                                 
-201HG    200HG(D,P)                    1972MO12                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  E(D)=17 MEV, FWHM=10-14 KEV (1972Mo12).                                
-201HG CL E         DE=0.4% for well-resolved peaks.                             
-201HG CL J$Assignments are by 1972Mo12 and are based on L values and on         
-201HG2CL shell-model predictions                                                
-201HG CL S         DS AP 50%; ^S calc for other choices of J given by 1972Mo12. 
-201HG  L 0            3/2-                             (1)       0.37     AP    
-201HG CL S         probably includes strength to 1/2- 1.57 level                
-201HG  L 28           5/2-                              3        0.32           
-201HG  L 32           1/2-                              1        0.18           
-201HG  L 169          1/2-                             (1)       0.38           
+201HG    201AU B- DECAY                1972PA24                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  1972Pa24: Source produced by irradiating natural mercury targets of    
+201HG2C  10-100 g with 14.5 MEV neutrons; Detectors: GE(LI), SI(LI) and NAI(TL);
+201HG3C  Measured: G singles, GG coin, B-, EG, IG                               
+201AU  P 0            3/2+             26.0 M    8               1262     3     
+201HG  N 0.017     2            1.0      1.0                                    
+201HG CN NR$From IB(167.47 KEV level)=3.5% (1972Pa24) and TI deduced from the   
+201HG2CN decay scheme. Evaluator assigns 10% uncertainty to the                 
+201HG3CN IB(167.47 KEV level) value.                                            
+201HG CL E$From a least-squares fit to EG                                       
+201HG CL J$From adopted levels                                                  
+201HG CG E,RI$From 1972Pa24, unless otherwise specified. XKA AP 90, XLA AP 85   
+201HG2CG and XLB AP 55 (1972Pa24)                                               
+201HG CG TI$TI(30G)+TI(32G) is determined from the XL intensity, and then       
+201HG2CG TI(30G)/TI(32G) from 201TL EC decay is used to deduce TI(30G) and      
+201HG3CG TI(32G) separately                                                     
+201HG CG E(a),M,MR$From adopted gammas                                          
+201HG  L 0.0          3/2-                                                      
+201HG  L 1.5648    10 1/2-                                                      
+201HG  G 1.5648    10           M1+E2    0.0105  15    4.7E+4 7             a   
+201HG CG E,CC$From adopted gammas                                               
+201HG  L 26.31      6 5/2-                                                      
+201HG  G 26.34     7            M1+E2     0.013   2    71.6   6             a   
+201HG  L 32.179    21 3/2-                                                      
+201HG  G 30.60     3   6.9   AP M1+E2    0.013   3     45.7   2  320        a   
+201HG CG RI$From TI and CC                                                      
+201HG  G 32.19     3   7.4   AP M1+E2     0.021  2     39.6   2  300        a   
+201HG CG RI$From TI and CC                                                      
+201HG  L 167.47     6  1/2-                                                     
+201HG  G 135.3     2  13.8   13 M1+E2    -0.07   4       3.45  1                
+201HG CG RI$From RI(135G)/RI(167G) from adopted gammas and RI(167.44G)=53 5;    
+201HG2CG Other: 18 5 from 1972Pa24                                              
+201HGS G KC=2.82 2$LC=0.482 4$MC=0.112 1$NC+=0.0363 3                           
+201HG  G 141.1     2  1.5    3  [E2]                     1.41               a   
+201HG CG RI$From RI(141G)/RI(167G) from adopted gammas and RI(167.44G)=53 5;    
+201HGS G KC=0.379 12$LC=0.770 23$MC=0.200 6$NC+=0.0629 19                       
+201HG  G 165.88    7  0.78   7  M1                       1.94               a   
+201HG CG RI$From RI(166G)/RI(167G) from adopted gammas and RI(167.44G)=53 5;    
+201HG2CG Other: 0.7 from TI in 1972Pa24 and CC                                  
+201HGS G KC=1.59 5$LC=0.269 8$MC=0.0625 19$NC+=0.0201 6                         
+201HG  G 167.44    10 53     5  M1+E2    0.08     3      1.89  1                
+201HGS G KC=1.54 1$LC=0.262 1$MC=0.0610 2$NC+=0.0196 1                          
+201HG  L 384.67     7 (5/2)-                                                    
+201HG  G 352.3     2  19     4  M1(+E2)                 0.242  3                
+201HG CG RI$Probably a complex line                                             
+201HGS G KC=0.199 2$LC=0.0331 2$MC=0.00768 5$NC+=0.00245 2                      
+201HG  G 358.36    4  10.3   22 M1+E2                   0.223  8            a   
+201HG CG RI$From adopted gammas, normalized to RI(352.3G)                       
+201HGS G KC=0.183 7$LC=0.0309 7$MC=0.0072 1$NC+=0.00229 5                       
+201HG  G 384.60    2  15     3                                              *   
+201HG CG RI$From RI(385G)/RI(352G) in adopted gammas                            
+201HG  L 464.39     5 5/2-                                                      
+201HG  G 432.32    7  0.99   6  M1+E2    +1.4    6       0.07  3                
+201HG CG E,RI,M,MR$From adopted gammas                                          
+201HG  G 438.2     3  17     4  M1(+E2)   0.0    1       0.09  5                
+201HGS G KC=0.07 5$LC=0.014 5$MC=0.0032 11$NC+=0.0010 4                         
+201HG  G 464.39    5  5.4    13 M1+E2     +1.4   +13-6  0.061 23            a   
+201HGS G KC=0.047 20$LC=0.0101 24$MC=0.0024 6$NC+=0.00076 17                    
+201HG  L 542.82    17(1/2-,3/2,5/2)                                             
+201HG  G 517.0     3  69     7  [M1,E2]                  0.06  4                
+201HGS G KC=0.05 3$LC=0.009 4                                                   
+201HG  G 542.6     2  100       [M1]                    0.0773               C  
+201HG CG E,RI$Probably includes components to GS and 1.5648 keV levels          
+201HGS G KC=0.0634 19$LC=0.0105 4                                               
+201HG  L 552.90    13(1/2-,3/2,5/2-)                                            
+201HG  G 385.1     2   19    5                                              *   
+201HG CG RI$From RI(385G)/RI(521G) in adopted gammas                            
+201HG  G 521.0     4  51     5  [M1]                    0.086                   
+201HG CG RI$From adopted gammas, normalized to RI(553G)                         
+201HGS G KC=0.0705 22$LC=0.0116 4                                               
+201HG  G 526.9     2  43     5  [M1,E2]                  0.05  3                
+201HG CG RI$From adopted gammas, normalized to RI(553G)                         
+201HGS G KC=0.04 3$LC=0.008 4                                                   
+201HG  G 552.8     3  44     5  [M1]                    0.0736                  
+201HGS G KC=0.0604 19$LC=0.0100 3                                               
+201HG  L 645.4      3 (5/2)-                                                    
+201HG  G 613.2     3  64     6  [M1]                    0.0562                  
+201HGS G KC=0.0461 14$LC=0.00758 23                                             
+201HG  G 645.0     4  35     4  [M1]                    0.0493              *  ?
+201HGS G KC=0.0405 13$LC=0.00663 20                                             
+201HG  L 732.3      4  1/2-,3/2-                                                
+201HG  G 732.3     4  23     4  [M1]                    0.0355                  
+201HGS G KC=0.0292 9$LC=0.00476 15                                              
+201HG  L 1188                                                                   
+201HG  G 645.0     4  35     4                                              *  ?
+                                                                                
+201HG    201HG IT DECAY                1990LO17                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG  P      766.9 7 13/2+              94 US    2                             
+201HG  N 1            1         1                                               
+201HG C  1990Lo17: 198PT(ALPHA,NG); E(A)=18.1 MEV; Target: 1.55 MG/CM2 thick    
+201HG2C  enriched to 95.8% in 198PT; Detector: HPGE, electron spectrometer;     
+201HG3C  Measured: G singles, GG coin, G(T), EG, IG, CE; Deduced: EKC, level    
+201HG4C  scheme                                                                 
+201HG C  Others: 1976Uy01, 1964Br27, 1962Eu01, 1961Kr01                         
+201HG CL E$From a least-squares fit to EG                                       
+201HG CL J$From deduced transition multipolarities, unless otherwise specified  
+201HG CL J(a)$From adopted levels                                               
+201HG CG E$ From 1976Uy01, unless otherwise specified                           
+201HG CG RI$From ICC and by assuming TI=100 for each G.                         
+201HG2CG I(XK):I(219G):I(521G)=100:26:134 (1964Br27)                            
+201HG  L 0            3/2-                                                  a   
+201HG  L 26.34      7 5/2-                                                  a   
+201HG CL E$ From adopted levels                                                 
+201HG  G 26.34     7  1.38   11 M1+E2    0.013   2      71.6  6                 
+201HG CG E,M,MR$From adopted gammas                                             
+201HG  L 547.5      5 9/2-             20 NS     LT                             
+201HG CL T$ Upper limit from 1964Br27                                           
+201HG  G 521.05    10 97.60   7 E2                      0.0246                  
+201HG CG M$EKC=0.027 13, K/L=3.4 9 (1990Lo17)                                   
+201HGS G KC=0.0179 6$LC=0.00504 16                                              
+201HG  L 766.9      7 13/2+            94 US      2                          M  
+201HG CL T$Weighted average of 92 US 3 (1961Kr01), 100 US 6 (1962Eu01)          
+201HG2CL and 94 US 3 (1976Uy01).                                                
+201HG  G 218.9     1  20.4    8 M2(+E3)  0.3     AP      3.96 AP                
+201HG CG M$EKC=4 2, K/L=3.2 6, L/M+=3.4 9 (1990Lo17).                           
+201HG CG MR$From 90% 10 (M2) + 10% (10) (E3) in 1990Lo17                        
+201HGS G KC AP 2.82$LC AP 0.85$MC AP 0.213$NC+ AP 0.0691                        
+201HG DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
+                                                                                
+201HG    201TL EC DECAY                1975HO08,1983SC38         ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  Others: 1990Co07, 1990Ka08, 1989Pl04, 1991Dr09, 1987Dr06, 1987Fu08,    
+201HG2C  1983Fu22, 1979De42, 1978No06, 1977Na31, 1976HiZN, 1975Ho08, 1960Gu05,  
+201HG3C  1960He05                                                               
+201TL  P 0            1/2+             3.0421 D  17              481      15    
+201HG  N 0.1000    6  0.1000 6  1.0      1.0                                    
+201HG CN NR$From RI(167G)=10.00% 6 (1990Co07): Others RI(167G): 9.81% 12        
+201HG2CN (1990Ka08), 10.60% 15 (1989Pl04), 10.25% 10 (1983Fu22), 10.60% 12      
+201HG3CN (1979De42), 10.00% 17 (1976HiZN), 10.00% (1975Ho08) and 8.4% 4         
+201HG4CN (1960He05). The total energy realized in 201TL EC DECAY is calculated  
+201HG5cN using RADLST as                                                        
+201HG6CN 354 KEV 81. It is in a poor agreement with QP=481 KEV 15               
+201HG CL E$From a least-squares fit to EG.                                      
+201HG CL J$From the measured G-RAY transition multipolarities and GG(THETA)     
+201HG2CL in 1975Ho08. The work of 1983Sc38 and 1975Ho08 are consistent          
+201HG CG E$From 1960He05, unless otherwise specified                            
+201HG CG RI$From 1990Co07.                                                      
+201HG CE IE$From the decay scheme, unless otherwise specified                   
+201HG TG                                                                        
+201HG2TG           x-ray             EG                     IG                  
+201HG3TG                             keV             per 100 EC decays          
+201HG4TG           ------          -------           -----------------          
+201HG5TG           XKA1         70.8                26.8   4                    
+201HG6TG           XKA2         68.9                44.6   6                    
+201HG7TG           XKA                              71.5   7                    
+201HG8TG           XKB1P        80.2                15.3   4                    
+201HG9TG           XKB2P        80.5                 4.59  15                   
+201HGATG           XKB                              20.2   5                    
+201HGBTG                                                                        
+201HGCTG IG - Weighted average of values given in 1976HiZN, 1979De42 and        
+201HGDTG      1990Ka08.                                                         
+201HGETG                                                                        
+201HG  L 0            3/2-                                                      
+201HG CL J$From adopted levels.                                                 
+201HG  E                         20.9  LT   6.8  GT                             
+201HGS E CK=0.7629 22$CL=0.1776 16$CM+=0.0595 6                                 
+201HG CE IE$ From 2002Kh12                                                      
+201HG  L 1.5648    10 1/2-                                                      
+201HG  E                         26.3  LT   6.7  GT                             
+201HGS E CK=0.7627 22$CL=0.1778 16$CM+=0.0595 7                                 
+201HG CE IE$Others: 47 % 23 in 2002Kh12                                         
+201HG  G 1.5648    10           M1+E2    0.0105  15    4.7E+4 7                 
+201HG CG E$From 1997Ge09. Other: 1.565 KEV 6 (1987Dr06)                         
+201HG CG M$From N1/N2=0.94 31, N1/N3=0.60 20, N2/N3=0.64 5, N4/N3=0.042 18,     
+201HG2CG N5/N3=0.043 23, N4/N5=0.98 32, O1/O2=0.81 16, O2/N3=0.158 30,          
+201HG3CG O3/N3=0.20 4, O1/O3=0.64 12, O1/N3=0.128 30 and O2/O3=0.79 19          
+201HG2CG subshell ratios in 1997Ge09 and N1/N2=1.2 2, N1/N3=1.1 2,              
+201HG3CG N2/N3=0.92 15, N4/N3=0.03 2 and N5/N3=0.04 2 subshell ratios in        
+201HG4CG 1987Dr06.                                                              
+201HG CG MR$ From 1987Dr06; Other: 0.0145 +19-14 in 1997Ge09                    
+201HG CG CC$From 1987Dr06                                                       
+201HG  L      26.34 7 5/2-             630 PS    50                             
+201HG CL T$From CE-G coin in 1983Sc38.                                          
+201HG  E                          0.5  LT   8.2  GT                          1U?
+201HGS E CK=0.664 8$CL=0.247 6$CM+=0.0888 24                                    
+201HG CE IE$From syst.                                                          
+201HG  G 26.34     7  0.080  1  M1+E2     0.013   2    71.6   6                 
+201HG CG E$From 1983Sc38                                                        
+201HG CG RI$From I(CEM1)(26.34G)/I(CEL1)(32.19G)=0.0131 15 in 1983Sc38,         
+201HG2CG CC(M1)(26.34G)=11.43 19 and CC(L1)(32.19G)=27.3 4 and RI(32.19G)=2.58 5
+201HG3CG from the present evaluation                                            
+201HG CG M$From M1:M2:M3=100:12.0 20:1.5 7 and L1:L2:L3=100:10.5 11:1.36 21 in  
+201HG2CG 1983Sc38                                                               
+201HG CG MR$Weighted average of 0.012 1 and 0.017 2 using M3/M1 and             
+201HG2CG M2/M1 from 1983Sc38.                                                   
+201HG  L 32.169    20 3/2-              0.2 NS   LT                             
+201HG CL T$From 1961Re12. Other: LE 2 NS in 1961Be29                            
+201HG  E                         10.9   7  7.03   5                             
+201HGS E CK=0.758 3$CL=0.1811 19$CM+=0.0609 8                                   
+201HG  G 30.60     3  2.53   5  M1+E2    0.013   3     45.7    2                
+201HG CG RI$Others: 2.2 2 (1975Ho08), 3.10 13 (1976HiZN),                       
+201HG2CG 2.57 6 (1979De42), 2.60 8 (1983Fu22), 2.60 8 (1990Ka08)                
+201HG CG M$From L3:L1=0.0136 21, L2:L1=0.105 11 and L3:L2=0.130 24 in 1983Sc38; 
+201HG2CG L1:L2:L3:M1:M2:N:O1=50.9 40:5.0 6:56 8:14.2 15:1.5 5:4.0 5:0.70 15     
+201HG3CG in 1960He05; A2(135.5G-30.6G(THETA))=0.159 26 in 1975Ho08              
+201HG CG MR$Weighted averages of 0.013 4, 0.009 39 and 0.014 6 using L3/L1,     
+201HG2CG L2/L1 and L3/L2 from 1983Sc38. Others: LE 0.03 from GG(THETA) in       
+201HG3CG 1975Ho08; -0.0634 LE MR LE +0.0515 from GG(THETA) in 1978No06          
+201HG  G 32.19     3  2.58   5  M1+E2     0.021  2     39.6   2                 
+201HG CG RI$Others: 2.2 2 (1975Ho08), 2.85 12 (1976HiZN),                       
+201HG2CG 2.60 9 (1979De42), 2.60 7 (1983Fu22), 2.72 6 (1990Ka08)                
+201HG CG M$From L1:L2:L3=100:11.3 5:1.75 15 in 1983Sc38;                        
+201HG2CG L3:L1=0.0130 20, L2:L1=0.094 8, L3:L2=0.138 24, L:M=3.9 4, M1:M2=8.4 3 
+201HG3CG M:N=4.6 6 in 1960He05; A2(135.5G-32.2G(THETA))=-0.193 28 in 1975Ho08   
+201HG CG MR$Weighted averages of 0.0205 22, 0.027 6 and 0.020 3 using L3/L1,    
+201HG2CG L2/L1 and L3/L2 from 1983Sc38. Others: LE 0.03 from GG(THETA) in       
+201HG3CG 1975Ho08; -0.0361 LE MR LE +0.0506 from GG(THETA) in 1978No06          
+201HG  L 167.48     4 1/2-              2 NS     LT                             
+201HG CL T$From 1961Be29.                                                       
+201HG  E                         41.4  7   6.07   6                             
+201HGS E CK=0.723 7$CL=0.206 5$CM+=0.0709 19                                    
+201HG  G 135.34    4  25.65  18 M1+E2    -0.07   4       3.45  1                
+201HG CG RI$Others: 26.5 13 (1975Ho08), 26.5 10 (1976HiZN),                     
+201HG2CG 26.4 3 (1979De42), 26.5 4 (1983Fu22), 27.2 5 (1990Ka08)                
+201HG CG M$K/L=6.4 6, L3/L1=0.009 4, L2/L1=0.098 2, L3/L2=0.09 4, L/M=4.0 5,    
+201HG2CG and M/N=3.7 4 in 1960He05; GG(THETA) in 1975Ho08                       
+201HG CG MR$From GG(THETA) in 1975Ho08                                          
+201HGS G KC=2.82 2$LC=0.481 4$MC=0.112 1$NC+=0.0362 3                           
+201HG  G 141.1     2  2.8    5  [E2]                     1.41                   
+201HG CG E$From 1983Sc38                                                        
+201HG CG RI$From IG(141.1G)/IG(135.34G)=0.11 2 in 1983Sc38 and                  
+201HG2CG RI(135.34G)=26.04 22 from the present evaluation.                      
+201HGS G KC=0.379 12$LC=0.770 23$MC=0.200 6$NC+=0.0629 19                       
+201HG  G 165.88    7  1.55   5  M1                       1.94                   
+201HG CG RI$Others: 1.6 1 (1975Ho08), 1.80 20 (1976HiZN),                       
+201HG2CG 1.5 2 (1979De42), 1.46 20 (1983Fu22) and 1.45 2 (1990Ka08)             
+201HG CG M$K/L1=6.6 15, L3/L1 LE 0.14, L2/L1 LE 0.17 in 1960He05                
+201HGS G KC=1.59 5$LC=0.269 8$MC=0.0625 19$NC+=0.0201 6                         
+201HG  G 167.43    7  100.0     M1+E2    0.08     3      1.89  1                
+201HG CG RI$Others:  100 (1975Ho08), 100.0 17 (1976HiZN),                       
+201HG2CG 100.0 11 (1979De42), 100.0 10 (1983Fu22) and 100.0 12 (1990Ka08)       
+201HG CG M$K/L=6.2 5, L3/L1=0.012 3, L2/L1=0.110 15, L3/L2=0.11 3, L/M=4.1 5,   
+201HG2CG and M/N=3.6 5 in 1960He05                                              
+201HG CG MR$Weighted averages of 0.08 4, 0.10 9 and 0.07 5 using L3/L1,         
+201HG2CG L2/L1 and L3/L2 from 1960He05                                          
+201HGS G KC=1.54 1$LC=0.262 1$MC=0.0610 2$NC+=0.0196 1                          
+                                                                                
+201HG    200HG(D,P)                    1972MO12                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  Beam: E(D)=17 MEV; Target: 202HG, but isotopic purity is unknown;      
+201HG2C  Detectors: photographic emulsions, split-pole spectrograph,            
+201HG3C  FWHM=10-14 KEV.                                                        
+201HG CL E,L$ From 1972Mo12. DE=0.4% for well-resolved peaks.                   
+201HG CL J$ From the deduced L values and spectroscopic factors (1972Mo12),     
+201HG2CL unless otherwise specified.                                            
+201HG CL S$ DS AP +-50%. S=^N*(DS/DW){-expt}/(DS/DW){-DWBA}. ^N=(1/1.5)/(2J+1)  
+201HG CL E(a)$CONF=(N,P3/2,-1)(PI{+-2},NU{+-4}){-0+}                            
+201HG CL E(b)$ Dominant CONF=(N,F5/2,-1)(PI{+-2},NU{+-4}){-0+}                  
+201HG  L 0           (3/2-)                            (1)       0.37     APa   
+201HG CL S$Probably includes strength to the 1.57 KEV (JPI=1/2-) level, that    
+201HG2CL is unresolved in 1972Mo12                                              
+201HG  L 28           5/2-                              1+3      0.32       b   
+201HG CL J$From adopted levels; ^S for L=3                                      
+201HG  L 32           3/2-                              1+3      0.18           
+201HG CL J$From adopted levels; ^S for L=1                                      
+201HG  L 169         (1/2-)                            (1)       0.38           
 201HG  L 417                                                                    
-201HG  L 466          5/2-                             (3)       0.10           
+201HG  L 466         (5/2-)                            (3)       0.10           
 201HG  L 550                                                                    
 201HG  L 735                                                                    
 201HG  L 1280        (7/2-)                            (3,1)     0.11           
+201HG CL S$Value quoted for L=3. ^S=0.06 for L=1 (1972Mo12)                     
 201HG  L 1336                                                                   
 201HG  L 1367                                                                   
 201HG  L 1946        (9/2+)                            (4,3)     0.05           
+201HG CL S$Value quoted for L=4. ^S=0.07 for L=3 (1972Mo12)                     
 201HG  L 2081        (9/2+)                            (4,3)     0.08           
+201HG CL S$Value quoted for L=4. ^S=0.11 for L=3 (1972Mo12)                     
 201HG  L 2103         9/2+                              4        0.25           
 201HG  L 2628         9/2+                              4        0.06           
 201HG  L 2660                                                                  ?
 201HG  L 2795        (9/2+)                            (4,2)     0.10           
+201HG CL S$Value quoted for L=4. ^S=0.05 for L=2 (1972Mo12)                     
 201HG  L 2863                                                                   
 201HG  L 2890                                                                   
 201HG  L 2911                                                                   
 201HG  L 2938                                                                   
 201HG  L 2976        (9/2+)                            (4,2)     0.08           
+201HG CL S$Value quoted for L=4. ^S=0.04 for L=2 (1972Mo12)                     
 201HG  L 2995        (9/2+)                            (4,2)     0.06           
+201HG CL S$Value quoted for L=4. ^S=0.03 for L=2 (1972Mo12)                     
 201HG  L 3115        (5/2+)                            (2,4)     0.03           
+201HG CL S$Value quoted for L=2. ^S=0.06 for L=4 (1972Mo12)                     
 201HG  L 3172                                                                   
 201HG  L 3196                                                                   
 201HG  L 3233                                                                   
 201HG  L 3252                                                                   
 201HG  L 3270                                                                   
 201HG  L 3294        (5/2+)                            (2,4)     0.07           
+201HG CL S$Value quoted for L=2. ^S=0.14 for L=4 (1972Mo12)                     
 201HG  L 3539        (5/2+)                            (2,4)     0.05           
+201HG CL S$Value quoted for L=2. ^S=0.10 for L=4 (1972Mo12)                     
 201HG  L 3579                                                                   
 201HG  L 3712                                                                   
 201HG  L 3768                                                                   
 201HG  L 3814        (9/2+)                            (4,2)     0.05           
+201HG CL S$Value quoted for L=4. ^S=0.03 for L=2 (1972Mo12)                     
 201HG  L 3837        (5/2+)                            (2,6)     0.02           
+201HG CL S$Value quoted for L=2. ^S=0.40 for L=6 (1972Mo12)                     
 201HG  L 3870                                                                   
 201HG  L 3884                                                                   
 201HG  L 3900                                                                   
 201HG  L 3921                                                                   
 201HG  L 4007        (5/2+)                            (2,6)     0.02           
-201HG CL E         complex                                                      
+201HG CL E$Possibly a doublet                                                   
+201HG CL S$Value quoted for L=2. ^S=0.52 for L=6 (1972Mo12)                     
 201HG  L 4070                                                                   
 201HG  L 4095                                                                   
 201HG  L 4123                                                                   
 201HG  L 4233                                                                   
-201HG  L 4284        (3/2+)                            (2,4)     0.13           
-201HG  L 4313        (3/2+)                                      0.21           
-201HG  L 4362        (7/2+)                            (4,0)     0.08           
+201HG  L 4284        (5/2+)                            (2,4)     0.13           
+201HG CL S$Value quoted for L=2. ^S=0.23 for L=4 (1972Mo12)                     
+201HG  L 4313        (5/2+)                            (2,4)     0.21           
+201HG CL S$Value quoted for L=2. ^S=0.37 for L=4 (1972Mo12)                     
+201HG  L 4362        (9/2+)                            (4,0)     0.08           
+201HG CL S$Value quoted for L=4. ^S=0.08 for L=0 (1972Mo12)                     
 201HG  L 4381                                                                   
 201HG  L 4405                                                                   
 201HG  L 4418                                                                  ?
-201HG  L 4467                                                                   
+201HG  L 4467                                                                  ?
 201HG  L 4484                                                                   
 201HG  L 4579                                                                   
-201HG  L 4591        (7/2+)                            (4,2)     0.03           
-201HG  L 4649        (7/2+)                            (4,2)     0.04           
+201HG  L 4591        (9/2+)                            (4,2)     0.03           
+201HG CL S$Value quoted for L=4. ^S=0.02 for L=2 (1972Mo12)                     
+201HG  L 4649        (9/2+)                            (4,2)     0.04           
+201HG CL S$Value quoted for L=4. ^S=0.02 for L=2 (1972Mo12)                     
                                                                                 
-201HG    201HG(G,G')                   1971WA17                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG1C  MOSSBAUER transmission measurement with 32.2-KEV GAMMA from 201TL      
-201HG2C  source (1971Wa17).                                                     
+201HG    201HG(G,G')                   1971WA17                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  1971Wa17: MOSSBAUER transmission measurement with 32.2-KEV GAMMA       
+201HG2C  from 201TL EC DECAY source                                             
+201HG CL E,J$From adopted levels                                                
+201HG CG E$From adopted gammas                                                  
 201HG  L 0            3/2-                                                      
-201HG  L 1.57         1/2-                                                      
-201HG  L 32.2         3/2-              0.1 NS   GT                             
-201HG CL T         From line width;                                             
-201HG2CL however, COUL. EX. suggests T1/2 AP 40 PS                              
-201HG  G 30.6                                                                   
-201HG  G 32.2                                                                   
+201HG  L 1.5648    10 1/2-                                                      
+201HG  L 32.144    17 3/2-              0.1 NS   GT                             
+201HG CL T$From the line width in 1971Wa17                                      
+201HG  G 30.60     3                                                            
+201HG  G 32.19     3                                                            
                                                                                 
-201HG    201HG(D,D')                   1972MO12                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  E(D)=17 MEV, THETA=90 DEG; 201HG(P,P'), THETA=75 DEG,90 DEG,           
-201HG2C  FWHM=8-9 KEV (1972Mo12). The strongest excitation is of levels seen    
-201HG3C  also in COUL. EX.                                                      
-201HG  L 0                                                                      
-201HG  L 32        AP                                                           
-201HG  L 163                                                                    
-201HG  L 382                                                                    
-201HG  L 412                                                                    
-201HG  L 465                                                                    
+201HG    201HG(D,D'),201HG(P,P')       1972MO12                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  Beam: E(D)=17 MEV, THETA=90 DEG; 201HG(P,P'), THETA=75 DEG,90 DEG      
+201HG2C  Target: enriched 202HG, but isotopic purity is unknown;                
+201HG3C  Detectors: photographic emulsions, split-pole spectrograph,            
+201HG4C  FWHM=8-9 KEV.                                                          
+201HG CL E$ From 1972Mo12. DE=0.4% for well-resolved peaks.                     
+201HG CL J$ From adopted levels                                                 
+201HG  L 0            3/2-                                                      
+201HG  L 32        AP 3/2-                                                      
+201HG  L 163          1/2-                                                      
+201HG  L 382          (3/2,5/2)-                                                
+201HG  L 412          7/2-                                                      
+201HG  L 465          5/2-                                                      
 201HG  L 1325                                                                   
 201HG  L 1505                                                                   
-201HG  L 1707                                                                   
+201HG  L 1707         (7/2-)                                                    
 201HG  L 2526                                                                   
-201HG  L 2629                                                                   
+201HG  L 2629         (9/2+)                                                    
 201HG  L 2681                                                                   
 201HG  L 2891                                                                  ?
 201HG  L 3735                                                                   
 201HG  L 3965                                                                   
                                                                                 
-201HG    COULOMB EXCITATION            1980BO05,1983SC38         94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG1C  E(16O)=35 to 64 MEV, E(4HE)=15 MEV. 81% 201HG target. G(THETA) GE(LI). 
-201HG2C  (A,A') FWHM=30 KEV. BE2 values from GAMMA yield analyzed with          
-201HG3C  de Boer-Winther program normalized to BE2 in 200HG and from (A,A')     
-201HG4C  (1980Bo05).                                                            
-201HG1C  E(4HE)=16 MEV magnetic spectrograph FWHM=14 KEV. BE2 values for        
-201HG2C  levels up to 167 KEV measured; normalization based on BE2 values of    
-201HG3C  1980Bo05 for the 414 and 464 levels (1983Sc38).                        
-201HG CG RI        % photon branching from each level                           
-201HG CL J         From G(THETA) of 1980Bo05                                    
-201HG  L 0            3/2-                                                      
-201HG  L 1.6         (1/2-)                                                     
-201HG  G 1.57      2                                                           S
-201HG  L 26.3         5/2-                                                      
-201HG2 L BE2 LE 0.07 $                                                          
-201HG CL           From T1/2=630 PS (measured in 201TL EC) and MR<0.02,         
-201HG2CL BE2 GE 0.06                                                            
-201HG  G 26.34     7                                                           S
-201HG  L 32.2         3/2-                                                      
-201HG2 L BE2=0.14 5 $                                                           
-201HG CL           From BE2 and from MR=0.017 4 (in 201TL EC)                   
-201HG2CL T1/2=40 PS; however, in (G,G') a value of >100 PS was estimated.       
-201HG  G 30.60     2                                                            
-201HG  G 32.17     2                                                            
-201HG  L 167.43      (1/2-)                                                     
-201HG2 L BE2=0.017 4 (1983SC38)                                                 
-201HG  G 135.3                                                                 S
-201HG  G 167.43    5                                                            
-201HG  L 384.60       5/2-                                                      
-201HG2 L BE2=0.085 5 $                                                          
-201HG  G 352.42    5  42.8   7  M1+E2                                           
-201HG CG MR        +0.07 7 or -4.5+1.2-1.7                                      
-201HG  G 358.36    4  23.3   4  M1+E2                                           
-201HG CG MR        -0.3 LE MR LE 3.9                                            
-201HG  G 384.60    2  33.9   6                                                  
-201HG CG MR        -0.23 9 or -1.8 3                                            
-201HG  L 414.49       7/2-                                                      
+201HG    COULOMB EXCITATION            1980BO05,1983SC38         ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  1980Bo05: (16O,16O'), E(16O)=35 to 64 MEV; (A,A'), E(4HE)=15 MEV.      
+201HG2C  81% 201HG target; Detectors: GE(LI); Measured: G-RAY yield, G(THETA);  
+201HG3C  Deduced: BE2, MR                                                       
+201HG C  1983Sc38: (A,A'), E(4HE)=16 MEV magnetic spectrograph, FWHM=14 KEV.    
+201HG2C  BE2 values for levels up to 167 KEV measured; normalization based on   
+201HG3C  BE2 values from 1980Bo05 for the 414 and 464 levels                    
+201HG CL E$From a least-squares fit to EG.                                      
+201HG CL J$From G(THETA) and direct excitation in Coulomb excitation (1980Bo05),
+201HG2CL unless otherwise specified                                             
+201HG CL J(a)$From adopted levels                                               
+201HG CL $BE2 values are from 1980Bo05, unless otherwise specified.             
+201HG CG E,MR$From 1980Bo05, unless otherwise specified. MR values for          
+201HG2CG transitions depopulating the 464.4 KEV levels are deduced assuming     
+201HG3CG JPI(464.4 KEV level)=5/2-                                              
+201HG CG E(b)$From adopted gammas                                               
+201HG CG RI$Branching intensity from each level in % (1980Bo05)                 
+201HG  L 0            3/2-                                                  a   
+201HG  L 1.5648    10 1/2-                                                  a   
+201HG  G 1.5648    10                                                       b   
+201HG  L 26.277    25 5/2-                                                      
+201HG2 L BE2 LE 0.07 (1983Sc38)                                                 
+201HG  G 26.34     7                                                        b   
+201HG  L 32.149    18 3/2-                                                  a   
+201HG2 L BE2=0.14 5 (1983Sc38)                                                  
+201HG  G 30.60     3                                                        b   
+201HG  G 32.19     3                                                        b   
+201HG  L 167.43     5 1/2-                                                  a   
+201HG2 L BE2=0.014 4 $ BE2=0.017 4 (1983SC38)                                   
+201HG  G 167.43    5  100    AP                                                 
+201HG  L 384.603   18 5/2-,7/2-                                                 
+201HG2 L BE2=0.085 5                                                            
+201HG  G 352.42    5  42.8   7  M1(+E2)                  0.15  9                
+201HG CG M$A2=-0.047 24                                                         
+201HG CG MR$ +0.07 7 or alternative -4.5+1.2-1.7 (1980Bo05)                     
+201HGS G KC=0.12 8$LC=0.026 8$MC=0.0061 16$NC+=0.0019 5                         
+201HG  G 358.36    4  23.3   4  M1+E2                    0.15  9                
+201HG CG M$A2=+0.08 6                                                           
+201HG CG MR$-0.3 LE MR LE 3.9 (1980Bo05)                                        
+201HGS G KC=0.12 8$LC=0.024 8$MC=0.0058 15$NC+=0.0018 5                         
+201HG  G 384.60    2  33.9   6  M1+E2                    0.12  7                
+201HG CG RI$Possibly a doublet. See adopted levels for details.                 
+201HG CG M$A2=-0.144 22                                                         
+201HG CG MR$ -0.23 9 or alternative MR= -1.8 3 (1980Bo05)                       
+201HGS G KC=0.10 7$LC=0.020 7$MC=0.0047 14$NC+=0.0015 5                         
+201HG  L 414.542   21 7/2-                                                      
 201HG2 L BE2=0.152 6 $                                                          
-201HG  G 382.45    3  30.4   5  E2                                              
-201HG  G 388.26    3  32.9   5  M1+E2    +1.5    7                              
-201HG  G 414.49    3  36.7   7  E2                                              
-201HG  L 464.39       5/2-                                                      
+201HG  G 382.45    3  30.4   5  E2                      0.0540                  
+201HG CG M$A2=+0.202 26                                                         
+201HGS G KC=0.0357 11$LC=0.0137 5$MC=0.00343 11$NC+=0.00108 4                   
+201HG  G 388.26    3  32.9   5  M1+E2    +1.5    +5-7    0.09  4                
+201HG CG M$A2=+0.38 3                                                           
+201HGS G KC=0.07 4$LC=0.017 4$MC=0.0041 8$NC+=0.0013 3                          
+201HG  G 414.49    3  36.7   7  E2                      0.0436                  
+201HG CG M$A2=+0.187 24                                                         
+201HGS G KC=0.0297 9$LC=0.0105 4$MC=0.00260 8$NC+=0.00081 3                     
+201HG  L 464.41     4 5/2-                                                      
 201HG2 L BE2=0.209 5 $                                                          
-201HG  G 432.32    7  4.2    2  M1+E2    +1.4    6                              
-201HG  G 438.11    6  72.8   23 M1(+E2)   0.0    1                              
-201HG  G 464.39    5  23.0   7  M1+E2    +1.4    +13-6                          
-201HG  L 553.0                                                                  
+201HG  G 432.32    7  4.2    2  M1+E2    +1.4    6       0.07  3                
+201HG CG M$A2=+0.183 26                                                         
+201HGS G KC=0.057 24$LC=0.012 3$MC=0.0030 6$NC+=0.00095 20                      
+201HG  G 438.11    6  72.8   23 M1(+E2)   0.0    1       0.09  5                
+201HG CG M$A2=+0.077 21                                                         
+201HGS G KC=0.07 5$LC=0.014 5$MC=0.0032 11$NC+=0.0010 4                         
+201HG  G 464.39    5  23.0   7  M1+E2    +1.4    +13-6  0.061 23                
+201HG CG M$A2=+0.20 6                                                           
+201HGS G KC=0.047 20$LC=0.0101 24$MC=0.0024 6$NC+=0.00076 17                    
+201HG  L 553.04     6                                                           
 201HG2 L BE2=0.035 2 $                                                          
 201HG  G 520.9     1  37     4                                                  
-201HG CG RI        in 201AU B- decay RI(521)/RI(553)=0.66, possibly the 520.9 is
-201HG2CG a doublet deexciting also the 9/2- level at 547.3 (see IT DECAY).      
+201HG CG RI$From branching in B- decay one expects RI=23 5. Part of the         
+201HG2CG intensity of this transition may belong elsewhere.                     
 201HG  G 526.8     1  31     2                                                  
 201HG  G 553.0     1  32     2                                                  
                                                                                 
-201HG    202HG(D,T)                    1972MO12                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  E(D)=17 MEV, DE=0.4% for well-resolved peaks, FWHM=8-12 KEV (1972Mo12).
-201HG CL J         Assignments by 1972Mo12 are based on shell-model predictions.
-201HG CL S         DS AP +-50% (1972Mo12).                                      
-201HG  L 0            3/2-                              1        2.1      AP    
-201HG CL S         probably includes strength to 1.57 1/2- level                
-201HG  L 27           5/2-                              3        1.7            
-201HG  L 32          (3/2)-                             1        0.85           
-201HG CL J         from 201TL EC; ^S changed by evaluator from 0.87 of 1972Mo12.
+201HG    202HG(D,T)                    1972MO12                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  Beam: E(D)=17 MEV; Target: enriched 202HG, but isotopic purity is      
+201HG2C  unknown; Detectors: photographic emulsions, split-pole spectrograph,   
+201HG3C  FWHM=8-12 KEV.                                                         
+201HG CL E,L$ From 1972Mo12. DE=0.4% for well-resolved peaks.                   
+201HG CL J$ From the deduced L values and spectroscopic factors (1972Mo12),     
+201HG2CL unless otherwise specified.                                            
+201HG CL S$ DS AP +-50%. S=^N*(DS/DW){-expt}/(DS/DW){-DWBA}. ^N=1/3.33          
+201HG CL E(a)$CONF=(N,P3/2,-1)(PI{+-2},NU{+-4}){-0+}                            
+201HG CL E(b)$ Dominant CONF=(N,F5/2,-1)(PI{+-2},NU{+-4}){-0+}                  
+201HG CL E(d)$CONF=(N,I13/2,-1)(PI{+-2},NU{+-4}){-0+}                           
+201HG  L 0            3/2-                              1        2.1      APa   
+201HG CL S$Probably includes strength to the 1.57 KEV (JPI=1/2-) level, that    
+201HG2CL is unresolved in 1972Mo12.                                             
+201HG  L 27           5/2-                              1+3      1.7        b   
+201HG CL J$From adopted levels; ^S for L=3                                      
+201HG  L 32           3/2-                              1+3      0.85           
+201HG CL J$From adopted levels; ^S for L=1; ^S =0.87 in 1972Mo12.               
 201HG  L 168          1/2-                              1        1.6            
 201HG  L 464          5/2-                              3        1.2            
 201HG  L 645          5/2-                              3        1.4            
 201HG  L 732          3/2-                              1        0.92           
-201HG  L 766         (13/2+)                           >3        10       AP    
-201HG CL L         high L value                                                 
-201HG CL J         from 201HG IT DECAY                                          
+201HG  L 766          13/2+                            >4                   d   
+201HG CL J$From adopted levels; ^S=10.0 is expected for L=6 (1972Mo12)          
 201HG  L 953                                                                    
 201HG  L 1035         3/2-                              1        0.25           
 201HG  L 1075                                                                   
@@ -720,30 +823,32 @@
 201HG  L 1710        (7/2-)                            (3)       0.96           
 201HG  L 1737         3/2-                              1        0.23           
 201HG  L 1971        (3/2-)                            (1)       0.11           
-201HG  L 2037        (7/2-)                            (3,5)     0.28           
-201HG  L 2096        (7/2-)                            (3,5)     0.35           
+201HG  L 2037        (7/2-,11/2-)                      (3,5)     0.28           
+201HG CL S$Value quoted for L=3. ^S=2.8 for L=5 (1972Mo12)                      
+201HG  L 2096        (7/2-,11/2-)                      (3,5)     0.35           
+201HG CL S$Value quoted for L=3. ^S=4.1 for L=5 (1972Mo12)                      
 201HG  L 2478                                                                   
 201HG  L 2663                                                                  ?
                                                                                 
-201HG    203TL(MU,2NG)                 1972BA53                  94NDS    199407
-201HG  H TYP=FUL$AUT=SHAHEEN RAB$CIT=NDS 71,421 (1994)$CUT=1-Mar-1994$          
-201HG C  Natural TL target, delayed G's in muonic TL measured GE(LI) (1972Ba53) 
-201HG CG RI        Per 100 MU- stopped in natural TL. Assignment to 201HG was   
-201HG2CG made by evaluators based on adopted G's in 201HG and on syst of        
-201HG3CG (MU,XNG) reactions. For other isotopic assignments to the G's          
-201HG4CG listed by 1972Ba53, see 1978Sc16, 1979Sc18, 1979Sc01.                  
-201HG CL J         From adopted levels                                          
+201HG    203TL(MU,XG)                  1972BA53                  ENSDF    200611
+201HG  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=1-Dec-2005$                      
+201HG C  1972Ba53: Target: natural TL; Detectors: Ge(Li); Measured:             
+201HG2C  delayed G's in muonic TL, EG, IG                                       
+201HG CL E$From a least-squares fit to EG, unless otherwise specified           
+201HG CL E(a),J$From adopted levels                                             
+201HG CG E,RI$From 1972Ba53                                                     
+201HG2CG RI is per 100 MU- stopped in natural TL. Assignment to 201HG was       
+201HG3CG made by the evaluator based on adopted levels and gammas               
+201HG4CG properties and on syst of structures populated in neighboring          
+201HG5CG nuclei via (MU,XNG) reactions                                          
 201HG  L 0           3/2-                                                       
-201HG  L 1.6         1/2-                                                       
-201HG  L 26.3        5/2-                                                       
-201HG  L 32.1        3/2-                                                       
-201HG  L 384.6       5/2-                                                       
-201HG  G 351.86    19 1.7    LE                                                ?
-201HG CG           Also assigned to 202HG                                       
-201HG  L 414.5       7/2-                                                       
-201HG  G 388.17    23 0.5    AP                                                 
-201HG CG RI        0.76 19 is split between 201HG and 202HG                     
+201HG  L 1.5648    101/2-                                                   a   
+201HG  L 26.271    255/2-                                                   a   
+201HG  L 32.144    173/2-                                                   a   
+201HG  L 414.9      47/2-                                                       
+201HG  G 388.17    23 0.76   19                                                 
 201HG  G 414.86    36 0.68   22                                                 
-201HG  L 543         (1/2-,3/2-,5/2-)                                           
+201HG  L 542.8      3(1/2-,3/2,5/2)                                             
 201HG  G 542.76    31 0.78   22                                                 
+201HG2 G FL=0                                                                   
                                                                                 
