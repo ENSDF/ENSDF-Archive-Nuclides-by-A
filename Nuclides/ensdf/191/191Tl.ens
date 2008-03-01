@@ -1,844 +1,1021 @@
-191TL    ADOPTED LEVELS, GAMMAS                                  95NDS    199506
-191TL  H TYP=UPD$AUT=BALRAJ SINGH$CUT=14-Sep-1999$COM=UPDATE FOR SD BAND DATA$  
-191TL2 H DAT=18-OCT-1999$                                                       
-191TL  H TYP=FUL$AUT=E. BROWNE AND S. Y. CHU$CIT=NDS 74,611 (1995)$             
-191TL2 H CUT=1-APR-1994$                                                        
-191TL  Q -5882     SY9850    SY2068    SY4397    265   1993AU05                 
-191TL CQ $Measured Q-=5530 KEV (SY), SN=9500 KEV (SY), SP=1720 KEV (SY), and    
-191TL2CQ QA=4750 KEV (SY) (1993Au05) disagree with recommended adjusted values. 
-191TL D  SD BAND DATA FROM 1992PiZR (ALSO 1992YuZY) ADDED FEB 15, 93 BY B. SINGH
-191TL2D  UPDATED APRIL 5, 1994 TO INCLUDE 1994Pi01 (SAME DATA AS IN 1992PiZR)   
-191TL3D  UPDATED SEPT 9, 99 (BY B. SINGH, MCMASTER) TO INCLUDE SD BAND DATA     
-191TL4D  FROM 1998RE04 and 1999ReZV                                             
-191TL D  1999ReZV: Priv. comm. from W. Reviol, Sept 14, 1999; received          
-191TL2D  by B. Singh at McMaster                                                
+191TL    ADOPTED LEVELS, GAMMAS                                  07NDS    200710
+191TL  H TYP=ERR$AUT=J. TULI$DAT=18-DEC-2007$COM=FIXED TYPOS FROM PNPI RPT$     
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-2006$CIT=NDS 108, 2393 (2007)$ 
+191TL  Q -6040     40 10020  50 2200   18 4299   26    2003Au03                 
+191TL CQ           Q(|b{++})=4312 {I24} keV (2003Au03)                          
+191TL CG E         From (HI,xn|g) or (HI,xn|g):SD, except where noted.          
+191TL CG E(H)      E|g and I|g from {+191}Pb |e decay only                      
+191TL CG E(I)      From {+191}Pb |e decay dataset                               
+191TL CG E(J)      Transition in SD Band 1                                      
+191TL CG E(K)      Transition in SD Band 2                                      
+191TL CG RI        From {+191}Pb |e decay, except as noted.                     
+191TLxCG I|g for |g rays from SD bands are relative values within a SD band.    
+191TL CG RI(M)     From (HI,xn|g) dataset                                       
+191TL CG M         Assignments for transitions within SD bands suggested by     
+191TL2CG 1994Pi01, based on their DCO ratios and the assumption that |DJ=2      
+191TLxCG transitions are stretched E2.                                          
+191TL CL E         Level energies from least-squares adjustment to the adopted  
+191TLxCL |g-ray energies, except where noted.                                   
+191TL CL E(Y)      Level established only in {+191}Pb |e decay (1981Mi11).      
+191TL CL J         Adopted from (HI,xn|g) (1995Re18) for normal structures, and 
+191TLxCL from (HI,xn|g):SD, for superdeformed bands, except where noted         
+191TLxCL otherwise. Spin and parity assignments are based on band structure and 
+191TL2CL |g-ray decay patterns, and on the energy systematics of levels with    
+191TL3CL known spin and parity in other odd-^A Tl isotopes.                     
+191TL CL BAND(A)   9/2[505] |p=- rotational band.                               
+191TL2CL See comments for this band in (HI,xn|g) dataset.                       
+191TL CL BAND(B)   (13/2+) single-particle like structure (1995Re18)            
+191TL2CL See also comments for this structure in (HI,xn|g) dataset.             
+191TL CL BAND(C)   (17/2+) band fragment                                        
+191TL2CL See comments for this band in (HI,xn|g) dataset.                       
+191TL CL BAND(D)   |p=+ rotational band, possible conf 13/2[606] (1995Re18)     
+191TL2CL See comments for this structure in (HI,xn|g) dataset.                  
+191TL CL BAND(E)   (19/2-) band fragment                                        
+191TL2CL See comments for this structure in (HI,xn|g) dataset.                  
+191TL CL BAND(P)$SD-1 band |a=-1/2                                              
+191TLxCL (1994Pi01,1998Re04). Q{-0}=18.6 {I+10-8} eb (2000Re10). Other values:  
+191TLxCL 18 {I1} eb, from tentative average value for SD-1 and SD-2 bands       
+191TLxCL (1998Re04).                                                            
+191TLxCL SD-1 and SD-2 are interpreted as signature partners arising from the   
+191TLxCL |p5/2[642] orbital.                                                    
+191TLxCL Population of the SD bands is |?0.4% of the reaction channel.          
+191TL CL BAND(Q)$SD-2 band |a=+1/2                                              
+191TLxCL (1994Pi01,1998Re04). Q{-0}=17.7 {I+8-10} eb (2000Re10). Other values:  
+191TLxCL 18 {I1} eb, from tentative average value for SD-1 and SD-2 bands       
+191TLxCL (1998Re04).                                                            
+191TLxCL See comments for SD-1.                                                 
 191TL  XA191PB EC DECAY (2.18 M)                                                
-191TL  XB(HI,XNG)                                                               
+191TL  XB195BI A DECAY (183 S)                                                  
 191TL  XC195BI A DECAY (87 S)                                                   
-191TL  XD195BI A DECAY (183 S)                                                  
-191TL C  Measured isotope shifts (1985Bo46,1987Bi08).                           
-191TL CG E(X)      From 191PB EC decay.                                         
-191TL CG RI(S)$RI(712G)/RI(325G)=0.75 20 in (HI,XNG).                           
-191TL CG RI$RI for G rays from SD bands are relative values within a SD band.   
-191TL CG E(N),RI(C)$From (HI,XNG).                                              
-191TL CG E(W),RI(W)$From superdeformed bands in (HI,XNG)                        
-191TL CG E(A)$ From SD bands in (HI,XNG) (1998Re04)                             
-191TL CG E(O)      From 159TB(36S,4NG), 169TM(26MG,4NG).                        
-191TL CG M$From DCO ratios in (HI,XNG).                                         
-191TL CG M(Y)$ From DCO ratio and the assumption that DJ=2 transition           
-191TL2CG is stretched E2.                                                       
-191TL CL E(K)$The energy of the JPI=9/2- 191TL isomer is 299 KEV 7 (1985Co06).  
-191TL2CL It is not known whether the 5.22 MIN activity belongs to this isomer or
-191TL3CL to the ground state (JPI=1/2+). 1976GoZP assigned it to the 9/2- isomer
-191TL4CL on the basis of EC+B+ population to levels with spin (assigned from    
-191TL5CL 194PT(A,7NG) (1975Li16) and systematics) consistent with the decay.    
-191TL6CL Activity produced by HI reactions also indicates it belongs to         
-191TL7CL 191TL(JPI=9/2-) (1975UnZZ).                                            
-191TL CL E         From (HI,XNG), unless otherwise specified.                   
-191TL2CL DE for levels above the 5.22-min isomer at 299 KEV do not              
-191TL3CL include the uncertainty of 7 KEV on the energy of this isomer.         
-191TL CL J$Spin and parity assignments are based on band structure, G-ray       
-191TL2CL decay patterns, and on the energy systematics of levels with known     
-191TL3CL spin and parity in other ODD-A thallium isotopes.                      
-191TL4CL Spin and parity of levels populated in 159TB(36S,4NG), 169TM(26MG,4NG) 
-191TL5CL are those assigned by 1992LeZP.                                        
-191TL CL E(RVUZ)   From 191PB EC decay.                                         
-191TL CL BAND(V)   KPI=(3/2+) ROTATIONAL BAND.                                  
-191TL CL BAND(QR)  9/2(505) ROTATIONAL BAND.                                    
-191TL2CL See 1977Ta01 for corresponding bands in 193TL, 195TL, 197TL, and a     
-191TL3CL comparison with theory.                                                
-191TL CL BAND(U)   KPI=(7/2-) ROTATIONAL BAND.                                  
-191TL CL BAND(Z)   13/2(606) ROTATIONAL BAND.                                   
-191TL CL BAND(G)   ROTATIONAL BAND                                              
-191TL CL BAND(F)   ROTATIONAL BAND                                              
-191TL CL BAND(H)   ROTATIONAL BAND                                              
-191TL CL BAND(P)$ SD-1 BAND (1994Pi01,1998Re04), |a=-1/2.                       
-191TL2CL MOME2(intrinsic)=18 1 (tentative average value for SD-1 and SD-2       
-191TL3CL bands from 1998Re04).                                                  
-191TL4CL Band population AP 0.4% of the reaction channel.                       
-191TL5CL SD-1 and SD-2 are interpreted as signature partners arising from       
-191TL6CL |p5/2[642]) orbital.                                                   
-191TL CL BAND(p)$ SD-2 BAND (1994Pi01,1998Re04), |a=+1/2.                       
-191TL2CL MOME2(intrinsic)=18 1 (tentative average value for SD-1 and SD-2       
-191TL3CL bands from 1998Re04).                                                  
-191TL4CL Band population AP 0.4% of the reaction channel.                       
-191TL5CL SD-1 and SD-2 are interpreted as signature partners arising from       
-191TL6CL |p5/2[642]) orbital.                                                   
-191TL  L        0.0  (1/2+)                                                 K   
-191TLX L XREF=ACD                                                               
-191TL CL           Unobserved activity.                                         
-191TL CL J         populated in 195BI(JPI=(1/2+)) ALPHA decay (87 S).           
-191TL2CL JPI=1/2+ GS occurs in heavier ODD-A thallium isotopes.                 
-191TL3 L MOMM1=1.588 4                                                          
-191TL CL MOMM1     Collinear fast beam LASER spectroscopy (1992Me07).           
-191TL2CL Other: 1990Di09.                                                       
-191TL  L     299   7 9/2(-)            5.22 M    16                         QM  
-191TL2 L FLAG=K                                                                 
-191TL CL E         from 195BI A DECAY (183 S).                                  
-191TLX L XREF=ABCD                                                              
-191TL CL T         from 1974Va19. Other values: 5.42 MIN 30 (1988WoZZ), 5.8 MIN 
-191TL2CL 5 (1975UnZZ), 6 MIN 1 (1974ZgZY), 5.2 MIN 4 (1970FeZU). Others:        
-191TL3CL 1974GoYU, 1961An03, 1960Ch05.                                          
-191TL CL J         atomic beam (1984Be40). Energy systematics of this state in  
-191TL2CL A=183-193 odd-mass isotopes of thallium.                               
-191TL2 L %EC+%B+=100                                                            
-191TL CL           %EC=98.2+6-17, %B+=1.8+17-6 (1974Ma14).                      
-191TL2CL Other:%B+ LT 3 (1974Va19).                                             
-191TL3 L MOMM1=+3.9034 48$MOME2=-2.20 2                                         
-191TL CL MOMM1$collinear fast beam LASER spectroscopy (1987Bo44,1989Ra17). Other
-191TL2CL value: MOMM1=3.880 7, collinear fast beam LASER spectroscopy           
+191TL  XD(HI,XNG)                                                               
+191TL  XE(HI,XNG):SD                                                            
+191TL  L    0.0      (1/2+)                                                     
+191TLX L XREF=ABC                                                               
+191TL CL T         Unobserved activity.                                         
+191TL CL           %EC+%B+=?,%A=?                                               
+191TL CL J         populated in {+195}Bi(J|p=(1/2+)) unhindered |a decay (87 s).
+191TL2CL J|p=1/2+ g.s. occurs in heavier odd-^A Tl isotopes.                    
+191TL CL           MOMM1=1.588 4 |m{-^N}. Collinear fast beam laser spectroscopy
+191TL2CL (1992Me07).                                                            
+191TL CL           ^RMS charge radius: 5.414 {I7} fm (2004An14)                 
+191TL  L 341.20    20 (3/2+)                                                    
+191TLX L XREF=AC                                                                
+191TLx L FLAG=Y                                                                 
+191TL CL E         from {+191}Pb |e decay. Other: 341 {I7} keV from {+195}Bi    
+191TLxCL (87 s) |a decay.                                                       
+191TL CL J         from systematic trends for the 3/2+ state in {+185-201}Tl    
+191TLxCL odd-^A nuclei, which indicate an energy in the range of about          
+191TLxCL 330-350 keV for the 3/2+ level in {+191}Tl (see e.g. 1981Mi11).        
+191TL  G  341.2     2 100                                                       
+191TLx G FLAG=H                                                                 
+191TL  L  0.0+X       9/2(-)           5.22 M    16                         AM  
+191TL DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+191TLX L XREF=ABD                                                               
+191TL CL E         x=299 {I7} keV from |a-ray energy differences in {+195}Bi    
+191TLxCL (183 s) |a decay (1985Co06). Other:  297 {I7} keV, from                
+191TLxCL |b energy differences (2003Au02).                                      
+191TL CL T         from 1974Va19. Other values: 5.42 min {I30} (1988WoZZ),      
+191TL2CL 5.8 min {I5} (1975UnZZ), 6 min {I1} (1974ZgZY),                        
+191TL3CL 5.2 min {I4} (1970FeZU).                                               
+191TL CL J         atomic beam (1984Be40). Energy systematics of the 9/2- state 
+191TL2CL in A=183-193 odd-mass Tl isotopes.                                     
+191TL CL           %EC+%B+=100                                                  
+191TLxCL           %|e=98.2 {I+6-17}, %|b{++}=1.8 {I+17-6} (1974Ma14).          
+191TL2CL Other:%|b{++}<3 (1974Va19).                                            
+191TL CL           MOMM1=+3.903 5 |m{-^N}.                                      
+191TLxCL Collinear fast beam laser spectroscopy (1987Bo44,1989Ra17). Other      
+191TLxCL value: |m=3.880 {I7}, collinear fast beam laser spectroscopy           
 191TLxCL (1992Me07).                                                            
-191TL CL MOME2$collinear fast beam LASER spectroscopy (no sternheimer           
-191TL2CL correction) (1987Bo44,1989Ra17). Other value: MOME2=-2.23 2, collinear 
-191TL3CL fast beam LASER spectroscopy (1992Me07).                               
-191TL  L      341.2 2(3/2+)                                                 V   
+191TL CL           MOME2=-2.28 3 eb.                                            
+191TLxCL Collinear fast beam laser spectroscopy (no Sternheimer                 
+191TL2CL correction) (1987Bo44,1989Ra17). Other value: Q=-2.23 {I2}, collinear  
+191TL3CL fast beam laser spectroscopy (1992Me07).                               
+191TL CL           Isotope shift: |D <r{+2}> = -0.43 {I5} fm{+2}, relative to   
+191TLxCL {+205}Tl (1987Bo44)                                                    
+191TL  L 387.22+X  14 (11/2-)                                               A   
 191TLX L XREF=AD                                                                
-191TL CL J         341G to (1/2+).                                              
-191TL  G 341.2     2 100                                                        
-191TL  L      686.1 2(11/2-)                                                R   
-191TLX L XREF=AB                                                                
-191TL CL J         387G to 9/2(-).                                              
-191TL  G 387.1     2 100                                                        
-191TL  L      745.3 7(5/2+)                                                 V  ?
+191TL  G  387.1     2 100                                                       
+191TLx G FLAG=I                                                                 
+191TL CG E          387.4 {I4} in (HI,xn|g).                                    
+191TL  L 560.70+X  17 (7/2-)                                                    
 191TLX L XREF=A                                                                 
-191TL CL J         404G to (3/2+).                                              
-191TL  G 404.0       100                                                    X  ?
-191TL  L      859.6 2(7/2-)                                                 U   
+191TLx L FLAG=Y                                                                 
+191TL  G  560.6     2 100                                                       
+191TLx G FLAG=H                                                                 
+191TL  L 712.28+X  16 (13/2-)                                               A   
+191TLX L XREF=AD                                                                
+191TL  G  325.0     2  59     2                                                 
+191TLx G FLAG=I                                                                 
+191TL CG E          325.2 {I3} in (HI,xn|g).                                    
+191TLxCG            I|g(712)/I|g(325)=0.75 {I20} from (HI,xn|g).                
+191TL  G  712.2     2 100     7                                                 
+191TLx G FLAG=I                                                                 
+191TL CG E          712.6 {I7} in (HI,xn|g).                                    
+191TL  L 873.80+X  17 (9/2-)                                                    
 191TLX L XREF=A                                                                 
-191TL CL J         561G to 9/2(-).                                              
-191TL  G 560.6     2 100                                                        
-191TL  L    1011.2  2(13/2-)                                                R   
-191TLX L XREF=AB                                                                
-191TL CL J         325G to (11/2-), 712G to 9/2(-).                             
-191TL  G 325.0     2 59      2                                              X   
-191TL2 G FLAG=S                                                                 
-191TL  G 712.2     2 100     7                                              X   
-191TL2 G FLAG=S                                                                 
-191TL  L    1172.8  2(9/2-)                                                 U   
+191TLx L FLAG=Y                                                                 
+191TL  G  313.0     2  35     4                                                 
+191TLx G FLAG=H                                                                 
+191TL  G  873.9     2 100     4                                                 
+191TLx G FLAG=H                                                                 
+191TL  L 1000.60+X 21 (13/2+)                                               B   
+191TLX L XREF=AD                                                                
+191TL  G  288.1     3                                                           
+191TL  G  613.5     2 100                                                       
+191TLx G FLAG=I                                                                 
+191TL CG E          613.7 {I6} in (HI,xn|g).                                    
+191TL  L 1093.11+X 16 (13/2-)                                                   
 191TLX L XREF=A                                                                 
-191TL CL J         313G to (7/2-), 874G to 9/2(-).                              
-191TL  G 313.0     2 35      4                                              X   
-191TL  G 873.9     2 100     4                                              X   
-191TL  L     1216.6 7(7/2+)                                                 V  ?
-191TLX L XREF=A                                                                 
-191TL CL J         471G to (5/2+), 875G to (3/2+).                              
-191TL  G 471.3     2 67      34                                             X   
-191TL  G 875.5       100     7                                              X   
-191TL  L   1299.8   2(13/2+)                                                Z   
-191TLX L XREF=AB                                                                
-191TL CL J         613G to (11/2-).                                             
-191TL  G 288.1                                                              O   
-191TL  G 613.5     2 100                                                    X   
-191TL  L   1392.1   2(13/2-)                                                    
-191TLX L XREF=A                                                                 
-191TL CL J         706G to (11/2-), 1093G to 9/2(-).                            
-191TL  G 705.7     2 100     13                                             X   
-191TL  G 1093.3    2 94      13                                             X   
-191TL  L    1438.9   (15/2-)                                                   ?
-191TLX L XREF=B                                                                 
-191TL CL J         427G to (13/2-), 753G to (11/2-).                            
-191TL  G 427.3                                                              N  ?
-191TL  G 752.8                                                              N  ?
-191TL  L     1704.7  (15/2+)                                                   ?
-191TLX L XREF=A(1703)B                                                          
-191TL CL J         405G to (13/2+).                                             
-191TL  G 404.6       100                                                       ?
-191TL3 G FLAG=NC                                                                
-191TL  L     1760.2  (17/2-)                                                   ?
-191TLX L XREF=B                                                                 
-191TL CL J         321G to (15/2-), 749G to (13/2-).                            
-191TL  G 321.3                                                              N  ?
-191TL  G 748.8                                                              N  ?
-191TL  L 1929.3      (17/2-)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 490.4                                                                  
-191TL  G 918.5                                                                  
-191TL  L 2010.7      (17/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 306.0                                                                  
-191TL  G 571.6                                                                  
-191TL  G 710.9                                                                  
-191TL  L 2077.5      (17/2+)                                                H   
-191TLX L XREF=B                                                                 
-191TL  G 372.4                                                                  
-191TL  G 777.4                                                                  
-191TL  L 2183.7      (19/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 106.6                                                                  
-191TL  G 173.0                                                                  
-191TL  G 422.9                                                                  
-191TL  L     2231.8  (19/2-)                                                   ?
-191TLX L XREF=B                                                                 
-191TL CL J         472G to (17/2-), 793G to (15/2-).                            
-191TL  G 471.6                                                              N  ?
-191TL  G 792.8                                                              N  ?
-191TL  L 2321.0      (21/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 137.3                                                                  
-191TL  L 2329.2      (21/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 145.5                                                                  
-191TL  L 2387.1      (19/2-)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 457.8                                                                  
-191TL  G 948.3                                                                  
-191TL  L 2407.5      (19/2-)                                                F   
-191TLX L XREF=B                                                                 
-191TL  G 175.9                                                                  
-191TL  G 225.4                                                                 ?
-191TLF G FL=2183.7                                                              
-191TL  G 647.3                                                                  
-191TL  L 2431.9      (19/2+)                                                H   
-191TLX L XREF=B                                                                 
-191TL  G 248.2                                                                  
-191TL  G 354.4                                                                  
-191TL  L 2486.3      (21/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 165.5                                                                  
-191TL  G 303.4                                                                  
-191TL  L    2600.3   (21/2-)                                                   ?
-191TLX L XREF=B                                                                 
-191TL CL J         368G to (19/2-), 839G to (17/2-).                            
-191TL  G 193.0                                                              O   
-191TL  G 212.8                                                              O   
-191TL  G 368                                                                N  ?
-191TL  G 839                                                                N  ?
-191TL  L 2622.1      (21/2-)                                                F   
-191TLX L XREF=B                                                                 
-191TL  G 214.6                                                                  
-191TL  L 2642.0      (23/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 312.8                                                                  
-191TL  G 321.0                                                                  
-191TL  G 458.6                                                                  
-191TL  L 2676.1      (23/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 189.6                                                                  
-191TL  G 244.2                                                                  
-191TL  G 269.2                                                                 ?
-191TL  L 2738.5      (21/2+)                                                H   
-191TLX L XREF=B                                                                 
-191TL  G 252.0                                                                  
-191TL  G 306.6                                                                  
-191TL  L 2852.0      (23/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 251.5                                                                  
-191TL  L 2861.5      (23/2-)                                                F   
-191TLX L XREF=B                                                                 
-191TL  G 239.4                                                                  
-191TL  L 2882.7      (23/2+)                                                H   
-191TLX L XREF=B                                                                 
-191TL  G 144.2                                                                  
-191TL  G 282.8                                                                 ?
-191TL  L 2955.6      (25/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 279.5                                                                  
-191TL  L 2968.7      (25/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 326.7                                                                  
-191TL  G 639.6                                                                  
-191TL  L     3018    (23/2-)                                                   ?
-191TLX L XREF=B                                                                 
-191TL CL J         418G to (21/2-), 786G to (19/2-).                            
-191TL  G 418                                                                N  ?
-191TL  G 786                                                                N  ?
-191TL  L 3077.3      (25/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 225.3                                                                  
-191TL  G 476.8                                                                  
-191TL  L 3093.5      (25/2-)                                                F   
-191TLX L XREF=B                                                                 
-191TL  G 232.0                                                                  
-191TL  L 3131.1      (25/2+)                                                H   
-191TLX L XREF=B                                                                 
-191TL  G 248.4                                                                  
-191TL  L 3323.4      (27/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 192.5                                                                  
-191TL  G 367.8                                                                  
-191TL  L 3343.7      (27/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 375.0                                                                  
-191TL  G 702.0                                                                  
-191TL  L 3446.4      (27/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 369.1                                                                  
-191TL  G 594.6                                                                  
-191TL  L 3595.4      (29/2+)                                                    
-191TLX L XREF=B                                                                 
-191TL  G 272.0                                                                  
-191TL  L 3674.3      (29/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 330.6                                                                  
-191TL  G 706.2                                                                  
-191TL  L 3763.0      (29/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 316.6                                                                  
-191TL  G 685.8                                                                  
-191TL  L 3963.4      (31/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 289.1                                                                  
-191TL  G 620.0                                                                  
-191TL  L 4123.0      (33/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 159.6                                                                  
-191TL  G 449.0                                                                  
-191TL  L 4194.7      (31/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 431.7                                                                  
-191TL  G 748.6                                                                  
-191TL  L 4323.9      (35/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 200.9                                                                  
-191TL  L 4513.1      (37/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 189.2                                                                  
-191TL  G 390.4                                                                  
-191TL  L 4566.4      (33/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 371.7                                                                  
-191TL  G 803.2                                                                  
-191TL  L 4792.6      (39/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 279.5                                                                  
-191TL  L 5030.4      (35/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 464.0                                                                  
-191TL  G 836.5                                                                  
-191TL  L 5075.5      (41/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 282.5                                                                  
-191TL  G 564.1                                                                  
-191TLF G FL=4513.1                                                              
-191TL  L 5425.9      (37/2-)                                                Q   
-191TLX L XREF=B                                                                 
-191TL  G 395.5                                                                  
-191TL  G 859.9                                                                  
-191TL  L 5430.0      (43/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 354.5                                                                  
-191TL  L 5793.0      (45/2+)                                                G   
-191TLX L XREF=B                                                                 
-191TL  G 363.0                                                                  
-191TL  L   X           J AP (23/2+)                                         P   
-191TLX L XREF=B$                                                                
-191TL CL J$ from 1998Re04. See also 1992Ha35                                    
-191TL  L    131.4+X 6  J+1                                                  p   
-191TLX L XREF=B$                                                                
-191TL  G 132                                                                A   
-191TL  L    276.6+X 4  J+2                                                  P   
-191TLX L XREF=B$                                                                
-191TL  G 145                                                                A   
-191TL  G 276.5     4                                              0.39    4 W   
-191TL  L    427.5+X 6  J+3                                                  p   
-191TLX L XREF=B$                                                                
-191TL  G 150                                                                A   
-191TL  G 296.3     4                                              0.20    2 W   
-191TL  L    594.3+X 5  J+4                                                  P   
-191TLX L XREF=B$                                                                
-191TL  G 166                                                                A   
-191TL  G 317.7     3                                              0.56    6 W   
-191TL  L    764.7+X 6  J+5                                                  p   
-191TLX L XREF=B$                                                                
-191TL  G 170                                                                A   
-191TL  G 337.2     3                                              0.31    3 W   
-191TL  L    953.3+X 5  J+6                                                  P   
-191TLX L XREF=B$                                                                
-191TL  G 190                                                                A   
-191TL  G 359.0     2                                              0.82    8 W   
-191TL  L   1142.5+X 6  J+7                                                  p   
-191TLX L XREF=B$                                                                
-191TL  G 189                                                                A   
-191TL  G 377.8     2                                              0.41    4 W   
-191TL  L   1352.1+X 6  J+8                                                  P   
-191TLX L XREF=B$                                                                
-191TL  G 209                                                                A   
-191TL  G 398.8     2            (E2)                              0.95    9 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   1559.4+X 6  J+9                                                  p   
-191TLX L XREF=B$                                                                
-191TL  G  208                                                               A   
-191TL  G 416.9     2            (E2)                              0.90    9 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   1790.4+X 6  J+10                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 230                                                                A   
-191TL  G 438.3     2            (E2)                              1.00    10W   
-191TLF G FLAG=Y                                                                 
-191TL  L   2015.1+X 6  J+11                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 225                                                                A   
-191TL  G 455.7     2            (E2)                              1.00    10W   
-191TLF G FLAG=Y                                                                 
-191TL  L   2267.2+X 6  J+12                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 252                                                                A   
-191TL  G 476.8     2            (E2)                               0.97   10W   
-191TLF G FLAG=Y                                                                 
-191TL  L   2507.7+X 7  J+13                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G  240                                                               A   
-191TL  G 492.8     3            (E2)                                1.00  10W   
-191TLF G FLAG=Y                                                                 
-191TL  L   2781.8+X 7  J+14                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 275                                                                A   
-191TL  G 514.5     3                                                0.77  8 W   
-191TL  L   3037.3+X 7  J+15                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 529.6     3            (E2)                                0.70  7 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   3333.2+X 7  J+16                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 551.4     3            (E2)                                0.70  7 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   3603.4+X 8  J+17                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 566.1     3            (E2)                                0.52  5 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   3920.7+X 8  J+18                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 587.5     3            (E2)                                0.49  5 W   
-191TLF G FLAG=Y                                                                 
-191TL  L   4203.5+X 9  J+19                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 600.1     4                                                0.40  4 W   
-191TL  L   4542.5+X 9  J+20                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 621.8     3                                                0.31  3 W   
-191TL  L   4836.9+X10  J+21                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 633.4     4                                                0.29  3 W   
-191TL  L   5198.8+X 9  J+22                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 656.3     4                                                0.21  2 W   
-191TL  L   5502.8+X11  J+23                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 665.9     4                                                0.18  2 W   
-191TL  L   5888.6+X10  J+24                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 689.8     4                                                0.19  2 W   
-191TL  L   6200.3+X12  J+25                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 697.5     5                                                0.15  2 W   
-191TL  L   6609.6+X14  J+26                                                 P   
-191TLX L XREF=B$                                                                
-191TL  G 721       1                                                        A   
-191TL  L   6928.3+X16  J+27                                                 p   
-191TLX L XREF=B$                                                                
-191TL  G 728       1                                                        A   
+191TLx L FLAG=Y                                                                 
+191TL  G  705.7     2 100    13                                                 
+191TLx G FLAG=H                                                                 
+191TL  G 1093.3     2  94    13                                                 
+191TLx G FLAG=H                                                                 
+191TL  L 1139.8+X   3 (15/2-)                                               A   
+191TLX L XREF=D                                                                 
+191TL  G  427.3     4                                                           
+191TL  G  752.8     8                                                           
+191TL  L 1405.2+X   4(15/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  404.6     4  100                                                      
+191TL  L 1461.1+X   4 (17/2-)                                               A   
+191TLX L XREF=D                                                                 
+191TL  G  321.3     3                                                           
+191TL  G  748.8     8                                                           
+191TL  L 1630.4+X   5(17/2-)                                                    
+191TLX L XREF=D                                                                 
+191TL  G  490.4     5                                                           
+191TL  G  918.5     9                                                           
+191TL  L 1711.2+X   4(17/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  306.0     3                                                           
+191TL  G  571.6     6                                                           
+191TL  G  710.9     7                                                           
+191TL  L 1777.7+X   4(17/2+)                                                C   
+191TLX L XREF=D                                                                 
+191TL  G  372.4     4                                                           
+191TL  G  777.4     8                                                           
+191TL  L 1884.2+X   4(19/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  106.6     2                                                           
+191TL  G  173.0     2                                                           
+191TL  G  422.9     4                                                           
+191TL  L 1932.5+X   5(19/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  471.6     5                                                           
+191TL  G  792.8     8                                                           
+191TL  L 2021.6+X   4(21/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  137.3     2 100                                                       
+191TL  L 2029.7+X   4(21/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  145.5     2 100                                                       
+191TL  L 2088.3+X   5(19/2-)                                                    
+191TLX L XREF=D                                                                 
+191TL  G  457.8     5                                                           
+191TL  G  948.3    10                                                           
+191TL  L 2108.4+X   5(19/2-)                                                E   
+191TLX L XREF=D                                                                 
+191TL  G  175.9     2                                                           
+191TL  G  225.4     2                                                          ?
+191TLx G FL=1884.2+X                                                            
+191TL  G  647.3     7                                                           
+191TL  L 2132.4+X   4(19/2+)                                                C   
+191TLX L XREF=D                                                                 
+191TL  G  248.2     3                                                           
+191TL  G  354.4     4                                                           
+191TL  L 2187.2+X   4(21/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  165.5     2                                                           
+191TL  G  303.4     3                                                           
+191TL  L 2301.1+X   5(21/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  193.0     2                                                          ?
+191TL  G  212.8     2                                                           
+191TL  G  368.7     4                                                           
+191TL  G  839.8     8                                                           
+191TL  L 2323.0+X   5(21/2-)                                                E   
+191TLX L XREF=D                                                                 
+191TL  G  214.6     2 100                                                       
+191TL  L 2342.6+X   4(23/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  312.8     3                                                           
+191TL  G  321.0     3                                                           
+191TL  G  458.6     5                                                           
+191TL  L 2376.8+X   4(23/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  189.6     2                                                           
+191TL  G  244.2     3                                                           
+191TL  G  269.2     3                                                          ?
+191TL  L 2439.1+X   5(21/2+)                                                C   
+191TLX L XREF=D                                                                 
+191TL  G  252.0     3                                                           
+191TL  G  306.6     3                                                           
+191TL  L 2552.6+X   6(23/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  251.5     3 100                                                       
+191TL  L 2562.4+X   6(23/2-)                                                E   
+191TLX L XREF=D                                                                 
+191TL  G  239.4     3 100                                                       
+191TL  L 2583.3+X   5(23/2+)                                                C   
+191TLX L XREF=D                                                                 
+191TL  G  144.2     2                                                           
+191TL  G  282.8     3                                                          ?
+191TL  L 2656.3+X   5(25/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  279.5     3 100                                                   *   
+191TL  L 2669.3+X   5(25/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  326.7     3                                                           
+191TL  G  639.6     6                                                           
+191TL  L 2777.9+X   6(25/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  225.3     2                                                           
+191TL  G  476.8     5                                                           
+191TL  L 2794.4+X   7(25/2-)                                                E   
+191TLX L XREF=D                                                                 
+191TL  G  232.0     2 100                                                       
+191TL  L 2831.7+X   5(25/2+)                                                C   
+191TLX L XREF=D                                                                 
+191TL  G  248.4     3 100                                                       
+191TL  L 3024.1+X   5(27/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  192.5     2                                                           
+191TL  G  367.8     4                                                           
+191TL  L 3044.5+X   6(27/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  375.0     4                                                           
+191TL  G  702.0     7                                                           
+191TL  L 3147.1+X   7(27/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  369.1     4                                                           
+191TL  G  594.6     6                                                           
+191TL  L 3296.1+X   6(29/2+)                                                B   
+191TLX L XREF=D                                                                 
+191TL  G  272.0     3 100                                                       
+191TL  L 3375.2+X   6(29/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  330.6     3                                                           
+191TL  G  706.2     7                                                           
+191TL  L 3463.7+X   7(29/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  316.6     3                                                           
+191TL  G  685.8     7                                                           
+191TL  L 3664.4+X   7(31/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  289.1     3                                                           
+191TL  G  620.0     6                                                           
+191TL  L 3824.0+X   7(33/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  159.6     2                                                           
+191TL  G  449.0     5                                                           
+191TL  L 3895.4+X   8(31/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  431.7     4                                                           
+191TL  G  748.6     8                                                           
+191TL  L 4025.0+X   7(35/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  200.9     2 100                                                       
+191TL  L 4214.2+X   7(37/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  189.2     2                                                           
+191TL  G  390.4     4                                                           
+191TL  L 4267.2+X   8(33/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  371.7     4                                                           
+191TL  G  803.2     8                                                           
+191TL  L 4494.4+X  11(39/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  279.5    10 100                                                   *   
+191TL  L 4731.4+X   9(35/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  464.0     5                                                           
+191TL  G  836.5     8                                                           
+191TL  L 4777.6+X  11(41/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  282.5    10                                                           
+191TL  G  564.1    10                                                           
+191TL CG           See footnote for this transition in the (HI,xn|g) dataset    
+191TL  L 5127.0+X   9(37/2-)                                                A   
+191TLX L XREF=D                                                                 
+191TL  G  395.5     4                                                           
+191TL  G  859.9     9                                                           
+191TL  L 5132.1+X  12(43/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  354.5     4 100                                                       
+191TL  L 5495.1+X  12(45/2+)                                                D   
+191TLX L XREF=D                                                                 
+191TL  G  363.0     4 100                                                       
+191TL  L   0.0+Y     J                                                      P   
+191TL DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+191TLX L XREF=E                                                                 
+191TL CL J          J|?(23/2+), from 1998Re04, in (HI,xn|g):SD dataset. See     
+191TLxCL also 1992Ha35                                                          
+191TL  L  131.4+Y   6  J+1                                                  Q   
+191TLX L XREF=E                                                                 
+191TL  G  132                                                                   
+191TL  L  276.6+Y   4  J+2                                                  P   
+191TLX L XREF=E                                                                 
+191TL  G  145                                                                   
+191TL  G  276.5     4    39   4                                                 
+191TLx G FLAG=J                                                                 
+191TL  L  427.5+Y   6  J+3                                                  Q   
+191TLX L XREF=E                                                                 
+191TL  G  150                                                                   
+191TL  G  296.3     4    20   2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L  594.3+Y   5  J+4                                                  P   
+191TLX L XREF=E                                                                 
+191TL  G  166                                                                   
+191TL  G  317.7     3    56   6                                                 
+191TLx G FLAG=J                                                                 
+191TL  L  764.7+Y   6  J+5                                                  Q   
+191TLX L XREF=E                                                                 
+191TL  G  170                                                                   
+191TL  G  337.2     3    31   3                                                 
+191TLx G FLAG=K                                                                 
+191TL  L  953.3+Y   5  J+6                                                  P   
+191TLX L XREF=E                                                                 
+191TL  G  190                                                                   
+191TL  G  359.0     2    82   8                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 1142.5+Y   6  J+7                                                  Q   
+191TLX L XREF=E                                                                 
+191TL  G  189                                                                   
+191TL  G  377.8     2    41   4                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 1352.1+Y   6  J+8                                                  P   
+191TLX L XREF=E                                                                 
+191TL  G  209                                                                   
+191TL  G 398.8     2     95   9(E2)                    0.0498                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.0331 5$LC=0.01262 18$MC=0.00317 5$NC+=0.000948 14                 
+191TLS G NC=0.000795 12$OC=0.0001439 21$PC=8.70E-6 13                           
+191TL  L 1559.4+Y   6  J+9                                                  Q   
+191TLX L XREF=E                                                                 
+191TL  G  208                                                                   
+191TL  G 416.9     2     90   9(E2)                    0.0443                   
+191TLF G FLAG=K                                                                 
+191TLS G KC=0.0299 5$LC=0.01086 16$MC=0.00272 4$NC+=0.000814 12                 
+191TLS G NC=0.000683 10$OC=0.0001239 18$PC=7.67E-6 11                           
+191TL  L 1790.4+Y   6  J+10                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  230                                                                   
+191TL  G 438.3     2    100  10(E2)                    0.0390                   
+191TLF G FLAG=J                                                                 
+191TLS G KC=0.0268 4$LC=0.00921 13$MC=0.00230 4$NC+=0.000688 10                 
+191TLS G NC=0.000577 9$OC=0.0001050 15$PC=6.66E-6 10                            
+191TL  L 2015.1+Y   6  J+11                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  225                                                                   
+191TL  G 455.7     2    100  10(E2)                    0.0353                   
+191TLF G FLAG=K                                                                 
+191TLS G KC=0.0246 4$LC=0.00811 12$MC=0.00202 3$NC+=0.000605 9                  
+191TLS G NC=0.000507 8$OC=9.25E-5 13$PC=5.99E-6 9                               
+191TL  L 2267.2+Y   6  J+12                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  252                                                                   
+191TL  G 476.8     2     97  10(E2)                    0.0316                   
+191TLF G FLAG=J                                                                 
+191TLS G KC=0.0223 4$LC=0.00702 10$MC=0.001742 25$NC+=0.000523 8                
+191TLS G NC=0.000438 7$OC=8.01E-5 12$PC=5.30E-6 8                               
+191TL  L 2507.7+Y   7  J+13                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  240                                                                   
+191TL  G 492.8     3    100  10(E2)                    0.0291                   
+191TLF G FLAG=K                                                                 
+191TLS G KC=0.0207 3$LC=0.00634 9$MC=0.001567 23$NC+=0.000471 7                 
+191TLS G NC=0.000394 6$OC=7.22E-5 11$PC=4.85E-6 7                               
+191TL  L 2781.8+Y   7  J+14                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  275                                                                   
+191TL  G  514.5     3    77   8                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 3037.3+Y   7  J+15                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G 529.6     3     70   7(E2)                    0.0245                   
+191TLF G FLAG=K                                                                 
+191TLS G KC=0.0178 3$LC=0.00508 8$MC=0.001252 18$NC+=0.000377 6                 
+191TLS G NC=0.000315 5$OC=5.80E-5 9$PC=4.02E-6 6                                
+191TL  L 3333.2+Y   7  J+16                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G 551.4     3     70   7(E2)                    0.0223                   
+191TLF G FLAG=J                                                                 
+191TLS G KC=0.01635 23$LC=0.00451 7$MC=0.001107 16$NC+=0.000333 5               
+191TLS G NC=0.000278 4$OC=5.14E-5 8$PC=3.63E-6 6                                
+191TL  L 3603.5+Y   8  J+17                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G 566.1     3     52   5(E2)                    0.0210                   
+191TLF G FLAG=K                                                                 
+191TLS G KC=0.01548 22$LC=0.00417 6$MC=0.001023 15$NC+=0.000308 5               
+191TLS G NC=0.000257 4$OC=4.76E-5 7$PC=3.39E-6 5                                
+191TL  L 3920.7+Y   8  J+18                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G 587.5     3     49   5(E2)                    0.0193                   
+191TLF G FLAG=J                                                                 
+191TLS G KC=0.01434 21$LC=0.00375 6$MC=0.000917 13$NC+=0.000276 4               
+191TLS G NC=0.000231 4$OC=4.27E-5 6$PC=3.10E-6 5                                
+191TL  L 4203.6+Y   9  J+19                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  600.1     4    40   4                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 4542.5+Y   9  J+20                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  621.8     3    31   3                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 4837.0+Y  10  J+21                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  633.4     4    29   3                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 5198.8+Y   9  J+22                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  656.3     4    21   2                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 5502.9+Y  11  J+23                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  665.9     4    18   2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 5888.6+Y  10  J+24                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  689.8     4    19   2                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 6200.4+Y  12  J+25                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  697.5     5    15   2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 6609.6+Y  14  J+26                                                 P   
+191TLX L XREF=E                                                                 
+191TL  G  721.0    10                                                           
+191TLx G FLAG=J                                                                 
+191TL  L 6928.4+Y  16  J+27                                                 Q   
+191TLX L XREF=E                                                                 
+191TL  G  728.0    10                                                           
+191TLx G FLAG=K                                                                 
                                                                                 
-191TL    191PB EC DECAY (2.18 M)       1981MI11                  95NDS    199506
-191TL  H TYP=FUL$AUT=E. BROWNE AND S. Y. CHU$CIT=NDS 74,611 (1995)$             
-191TL2 H CUT=1-APR-1994$                                                        
-191TL C  Activity produced from 48TI (E=235 MEV) on targets of 150SM. Activity  
-191TL2C  assigned to 191PB on the basis of G rays observed in coincidence with  
-191TL3C  TL X-RAYS between known levels of 191TL. Mass-separated source.        
+191TL    191PB EC DECAY (2.18 M)       1981MI11                  07NDS    200710
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-2006$CIT=NDS 108, 2393 (2007)$ 
+191TL C                                                                         
+191TL c  Activity produced from {+48}Ti (E=235 MeV) on targets of {+150}Sm.     
+191TL2c  Activity assigned to {+191}Pb on the basis of |g rays observed in      
+191TL3c  coincidence with Tl X-rays between known levels of {+191}Tl.           
+191TLxc  Mass-separated source.                                                 
+191TL CG RI(F)     Not resolved in singles spectrum. I|g is from |g|g coin.     
 191TL CL J         From adopted levels.                                         
-191TL CL E         DE for levels above the 5.22-min isomer at 299 KEV do not    
-191TL2CL include DE=7 KEV from 195BI A DECAY (3.0 MIN).                         
+191TL CL E         E(lev) from least-squares adjustment to E|g. |DE for levels  
+191TLxCL above the 5.22-min isomer at 299 keV do not include |DE=7 keV from     
+191TLxCL {+195}Bi g.s. |a decay (183 s).                                        
 191TL CL E(A)      Possible member of 9/2[505] rotational band.                 
 191TL CL E(B)      Possible member of 13/2[606] rotational band.                
-191TL CL E(D)      Possible member of KPI=(7/2-) rotational band.               
-191TL CL E(E)      Possible member of KPI=(3/2+) rotational band.               
-191TL CG RI(F)     Not resolved in singles spectrum. RI is from GG coin.        
-191PB  P 0.0+X       (13/2+)           2.18 M    8              5882      SY    
+191TL CL E(D)      Possible member of K|p=(7/2-) rotational band.               
+191TLxCL This band not confirmed in later work.                                 
+191TL CL E(E)      Possible member of K|p=(3/2+) rotational band.               
+191TLxCL This band not confirmed in later work.                                 
+191PB  P 0.0+X        (13/2+)          2.18 M     8             6040      40    
+191PB CP             Q(|b{++}) from 2003Au03. X|?20 {I50} keV from mass         
+191PBxCP difference data (2003Au02). T from 1981Mi11.                           
 191TL  N                       1.0                                              
 191TL PN                                                                     5  
-191TL  G 414.8     2 8       1                                                  
-191TL  G 936.8     2 37      3                                                  
-191TL CG           G ray decays with T=1.4 MIN 1, possibly from                 
-191TL2CG 191PB EC decay (1.33 MIN).                                             
-191TL  L 0.0         (1/2+)                                                     
+191TL  G  414.8     2 8       1                                                 
+191TL  G  936.8     2 37      3                                                 
+191TL CG           |g ray decays with T=1.4 min {I1}, possibly from             
+191TLxCG {+191}Pb |e decay (1.33 min).                                          
+191TL  L 0.0          (1/2+)                                                    
 191TL CL T         unobserved activity.                                         
-191TL  L   299      79/2(-)            5.22 M    16                         AM  
+191TL  L   299      7  9/2(-)          5.22 M    16                         AM  
 191TL CL T         from 1974Va19.                                               
-191TL CL E         from 195BI A DECAY (3.0 MIN).                                
-191TL  L 341.2     2 (3/2+)                                                 E   
-191TL  G 341.2     2 20      1                                                  
-191TL  L   686.1   2 (11/2-)                                                A   
-191TL  G 387.1     2 100                                                        
-191TL  L 745.3     7 (5/2+)                                                 E  ?
-191TL  G 404.0       11      1                                              &  ?
+191TL CL E         from {+195}Bi (183 s) |a decay.                              
+191TL  L  341.20   20 (3/2+)                                                E   
+191TL  G  341.2     2 20      1                                                 
+191TL  L  686.25   15 (11/2-)                                               A   
+191TL  G  387.1     2 100                                                       
+191TL  L  745.4     4 (5/2+)                                                E  ?
+191TL  G  404.0       11      1                                             &  ?
 191TL CG           Doublet.                                                     
-191TL  L   859.6   2 (7/2-)                                                 D   
-191TL  G 560.6     2 27      2                                                  
-191TL  L  1011.2   2 (13/2-)                                                A   
-191TL  G 325.0     2 27      1                                                  
-191TL  G 712.2     2 46      3                                                  
-191TL  L  1172.8   2 (9/2-)                                                 D   
-191TL  G 313.0     2 8       1                                                  
-191TL  G 873.9     2 23      1                                              F   
+191TL  L  859.70   17 (7/2-)                                                D   
+191TL  G  560.6     2 27      2                                                 
+191TL  L 1011.23   16 (13/2-)                                               A   
+191TL  G  325.0     2 27      1                                                 
+191TL  G  712.2     2 46      3                                                 
+191TL  L 1172.80   17 (9/2-)                                                D   
+191TL  G  313.0     2 8       1                                                 
+191TL  G  873.9     2 23      1                                             F   
 191TL CG           Doublet.                                                     
-191TL  L 1216.6    7 (7/2+)                                                 E   
-191TL  G 471.3     2 2       1                                                  
-191TL  G 875.5       3.0     2                                              F   
+191TL  L 1216.7     3 (7/2+)                                                E   
+191TL  G  471.3     2 2       1                                                 
+191TL  G  875.5     2 3.0     2                                             F   
 191TL CG           Doublet.                                                     
-191TL  L  1299.8   2 (13/2+)                                                B   
-191TL  G 613.5     2 40      2                                                  
-191TL  L   1392.1  2 (13/2-)                                                    
-191TL  G 705.7     2 16      2                                                  
-191TL  G 1093.3    2 15      2                                                  
-191TL  L   1703      (15/2+)                                                B  ?
-191TL  G 404.0       11      1                                              &   
+191TL  L 1299.75   25 (13/2+)                                               B   
+191TL  G  613.5     2 40      2                                                 
+191TL  L 1392.13   16 (13/2-)                                                   
+191TL  G  705.7     2 16      2                                                 
+191TL  G 1093.3     2 15      2                                                 
+191TL  L 1703.8    11 (15/2+)                                               B  ?
+191TL  G  404.0       11      1                                             &   
 191TL CG           Doublet.                                                     
                                                                                 
-191TL    195BI A DECAY (183 S)         1985CO06,1974LE02         95NDS    199506
-191TL  H TYP=FUL$AUT=E. BROWNE AND S. Y. CHU$CIT=NDS 74,611 (1995)$             
-191TL2 H CUT=1-APR-1994$                                                        
-191TL C  Sources generally produced 181TA(20NE,6N) (1985Co06,1970Ta14,1974Le02, 
-191TL2C  1967Tr06), 185IR(16O,6N) (1985Co06,1974Le02), and RE(16O,XN)           
-191TLxC  (1985Co06).                                                            
-191TL C  1985Co06: A DECAY of mass-separated BI isotopes is studied to          
-191TL2C  characterize the shell-model intruder states. EA, IA and T1/2          
-191TL3C  measured.                                                              
-191TL C  1974Le02: EA, IA and T1/2 measured.                                    
-191TL CL           All data are from 1985Co06.                                  
-191TL CA           All data are from 1985Co06, except as noted.                 
+191TL    195BI A DECAY (183 S)         1985CO06,1974LE02         07NDS    200710
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-2006$CIT=NDS 108, 2393 (2007)$ 
+191TL c                                                                         
+191TL c  Sources: {+181}Ta({+20}Ne,6n)                                          
+191TL2c  (1985Co06,1970Ta14,1974Le02,1967Tr06), {+185}Ir({+16}O,6n)             
+191TLxc  (1985Co06,1974Le02), and Re({+16}O,xn) (1985Co06).                     
+191TL c                                                                         
+191TL c  1985Co06: |a decay of mass-separated Bi isotopes is studied to         
+191TL2c  characterize shell-model intruder states. E|a, I|a and T{-1/2}         
+191TL3c  measured.                                                              
+191TL c  1974Le02: E|a, I|a and T{-1/2} measured.                               
+191TL CA IA        Values from 1985Co06.                                        
+191TL CA HF        Calculated by evaluators using                               
+191TLxCA an estimated value of r{-0}({+191}Tl)=1.47 {I3}, obtained              
+191TLxCA as average of the r{-0} values for the neighboring even-even isotones, 
+191TLxCA r{-0}({+190}Hg)=1.432 {I23} and r{-0}({+192}Pb)=1.506 {I6}.            
+195BI  P 0.0         (9/2-)            183 S     4              5832      5     
+195BI CP           Q(|a) from 2003Au03. T from 2003Au02. Other: 187 {I5} s      
+195BIxCP (1985Co06).                                                            
+195BIxCP           Branching: 0.0001|>I|a|>0.0005 (1985Co06). Others: <0.00015  
+195BIxCP (1972Ga27), <0.0002 (1974Le02).                                        
 191TL  N                       0.0003  2                                        
-191TL CN BR$from 0.0001 GE IA GE 0.0005 (1985Co06). Others: LT 0.00015          
-191TL2CN (1972Ga27), LT 0.0002 (1974Le02).                                      
-195BI  P 0.0         (9/2-)            183 S     4              5833      5     
 191TL  L 0           (1/2+)                                                     
-191TL CL           CONF=PI s1/2 (1985Co06)                                      
-191TL  A 5713      5 9       1                                                  
-191TL CA IA        from IA(EA=5713 KEV)/IA(EA=5420 KEV)=(10 1)/100              
-191TL  L 299       7 9/2-                                                       
-191TL CL           CONF=PI h9/2 (1985Co06)                                      
-191TL  A 5420      5 91                                                         
-191TL CA E         others: 5430 KEV 10 (1974Le02), 5480 KEV 20                  
-191TL2CA (1970Ta14), 5420 KEV (1966Si11).                                       
+191TL CL           Configuration=|p s{-1/2} (1985Co06)                          
+191TL  A 5713      5 9       1  4.2E2  29                                       
+191TL CA E         from 1985Co06, 2003Wa32.                                     
+191TL CA IA        from I|a(E|a=5713 keV)/I|a(E|a=5420 keV)=(10 {I1}) %         
+191TLxCA (1985Co06)                                                             
+191TL CA           HF: ^A range of 300 |< HF |< 3000 is quoted in 1985Co06      
+191TL  L 299       7   9/2(-)                                                   
+191TL CL E         from |a-ray energy differences (1985Co06)                    
+191TL CL J         from 9/2- level systematics (1985Co06); HF of |a-transition  
+191TLxCL from (9/2-) state in {+195}Bi; configuration=|p(h{-9/2})               
+191TLxCL (1985Co06, and references therein).                                    
+191TL  A 5420      5 91      1   1.5   10                                       
+191TL CA E         from 1985Co06. E(|a)=5421 {I5} keV adopted by 2003Wa32.      
+191TLxCA Others: 5430 {I10} keV (1974Le02), 5480 {I20} keV (1970Ta14),          
+191TLxCA 5420 keV (1966Si11).                                                   
+191TL CA           HF: 1985Co06 estimate 1.1 |< HF |< 9.7, consistent with an   
+191TLxCA unhindered decay.                                                      
                                                                                 
-191TL    195BI A DECAY (87 S)          1985CO06,1974LE02         95NDS    199506
-191TL  H TYP=FUL$AUT=E. BROWNE AND S. Y. CHU$CIT=NDS 74,611 (1995)$             
-191TL2 H CUT=1-APR-1994$                                                        
-191TL C  Sources generally produced by 181TA(20Ne,6n)                           
-191TL2C  (1985Co06,1970Ta14,1974Le02), 203TL(3HE,11N) (1972Ga27,1974Le02),      
-191TL3C  159TB(40AR,4N) (1972Ga27), 185RE(16O,6N) (1974Le02,1985Co06), and      
-191TLxC  IR(14N,XN) (1985Co06).                                                 
-191TL C  1985Co06: EA, IA, and T1/2 measured; proton intruder states deduced.   
-191TL C  1974Le02: EA, IA, and T1/2 measured.                                   
+191TL    195BI A DECAY (87 S)          1985CO06,1974LE02         07NDS    200710
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-2006$CIT=NDS 108, 2393 (2007)$ 
+191TL c                                                                         
+191TL c  Sources: {+181}Ta({+20}Ne,6n)                                          
+191TL2c  (1985Co06,1970Ta14,1974Le02), {+203}Tl({+3}He,11n) (1972Ga27,1974Le02),
+191TL3c  {+159}Tb({+40}Ar,4n) (1972Ga27), {+185}Re({+16}O,6n)                   
+191TLxc  (1974Le02,1985Co06), and Ir({+14}N,xn) (1985Co06).                     
+191TL c                                                                         
+191TL c  1985Co06: E|a, I|a, and T{-1/2} measured; proton intruder states       
+191TLxc  deduced.                                                               
+191TL c  1974Le02: E|a, I|a, and T{-1/2} measured.                              
+191TL CA IA,E      Values from 1985Co06.                                        
+191TL CA HF        Calculated by evaluators using                               
+191TLxCA an estimated value of r{-0}({+191}Tl)=1.47 {I3}, obtained              
+191TLxCA as average of the r{-0} values for the neighboring even-even isotones, 
+191TLxCA r{-0}({+190}Hg)=1.432 {I23} and r{-0}({+192}Pb)=1.506 {I6}.            
+195BI  P 399       6 (1/2+)            87 S      1              5832      5     
+195BI CP           Q(|a) from 2003Au03. E(ex) from 2003Au02, other: 401 {I7} keV
+195BIxCP (1985Co06). T from 1985Co06.                                           
+195BI CP J$        Configuration=|p s{-1/2} (1985Co06)                          
 191TL  N                       0.33    17                                       
-191TL CN BR$from 0.16 GE IA GE 0.49 (1985Co06). Others: 0.04 (1974Le02),        
-191TL2CN 0.039 (1972Ga27).                                                      
-191TL CL           All data are from 1985Co06.                                  
-191TL CA           All data are from 1985Co06, except as noted.                 
-195BI  P 401       7 (1/2+)            87 S      1              5833      5     
-195BI CP           CONF=PI s1/2 (1985Co06)                                      
+191TL CN BR$Branching: 0.16|<I|a|<0.49 (1985Co06),                              
 191TL  L 0           (1/2+)                                                     
-191TL CL           CONF=PI s1/2 (1985Co06)                                      
-191TL  A 6106      5 99.84                                                      
-191TL CA E         others: 6110 KEV 10 (1974Le02,1972Ga27), 6100 KEV 5          
-191TL2CA (1967Tr06), 6150 KEV 20 (1970Ta14).                                    
-191TL  L 341       7 (3/2+)                                                     
-191TL  A 5772      5 0.16    2                                                  
-191TL CA IA        from IA(EA=5772 KEV)/IA(EA=6106 KEV)=(0.16 2)/100            
+191TL CL           Configuration=|p s{-1/2} (1985Co06)                          
+191TL  A 6106      5 99.84    2  0.95                                           
+191TL cA E         from 1985Co06. E(|a)=6104 {I3} keV adopted by 2003Wa32.      
+191TLxCA Others: 6110 {I10} keV (1974Le02,1972Ga27), 6100 {I5} keV (1967Tr06),  
+191TLxCA 6150 {I20} keV (1970Ta14).                                             
+191TL CA           A range of 1.0 |< HF |< 5.8 is estimated in 1985Co06, which  
+191TLxCA agrees with an unhindered transition, indicating the same              
+191TLxCA configuration for the initial and final states.                        
+191TL  L 341.2     2 (3/2+)                                                     
+191TL CL E,J       from adopted levels                                          
+191TL  A 5772      5 0.16    2    19   11                                       
+191TL CA IA        deduced from I|a(E|a=5772 keV)/I|a(E|a=6104 keV)=0.16 {I2}%  
+191TLxCA (1985Co06).                                                            
+191TL CA           HF: 1985Co06 quote an estimate of 16 |< HF |< 120 for this   
+191TLxCA |a ray.                                                                
                                                                                 
-191TL    (HI,XNG)                      1994PI01,1992LEZP,1974NE1695NDS    199506
-191TL  H TYP=UPD$AUT=BALRAJ SINGH$CUT=14-Sep-1999$COM=UPDATE FOR SD BAND DATA$  
-191TL2 H DAT=18-OCT-1999$                                                       
-191TL  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-191TL  H TYP=FUL$AUT=E. BROWNE AND S. Y. CHU$CIT=NDS 74,611 (1995)$             
-191TL2 H CUT=1-APR-1994$                                                        
-191TL D  SD BAND DATA FROM 1992PiZR (ALSO 1992YuZY) ADDED FEB 15, 93 BY B. SINGH
-191TL2D  UPDATED APRIL 5, 1994 TO INCLUDE 1994Pi01.                             
-191TL3D  UPDATED SEPT 9, 99 (BY B. SINGH, MCMASTER) TO INCLUDE SD BAND DATA     
-191TL4D  FROM 1998RE04 and 1998REAA                                             
-191TL D  1999ReZV: Priv. comm. from W. Reviol, Sept 14, 1999; received          
-191TL2D  by B. Singh at McMaster                                                
-191TL C  1976RiZS,1992LeZX                                                      
-191TL C  1992LeZP, 1992LeZX: 159TB(36S,4NG),E=165MeV,169TM(26MG,4NG),E=128MeV   
-191TL C  1994Pi01 (also 1992PiZR,1992YuZY): SD band reported from 159TB(36S,4NG)
-191TL2C  at 165 MEV. Measured G, GG.                                            
-191TL C  1998Re04 (also 1999ReZV): 174YB(23NA,6NG) E=132 MEV and                
-191TL2C  159TB(36S,4NG) E=165 MEV.                                              
-191TL3C  Gammasphere array of ^Ge detectors. Measured E|g, |g|g coin, lifetimes 
-191TL4C  by ^DSAM. Deduced interconnecting |g rays between two SD bands         
-191TL5C  and intrinsic quadrupole moments.                                      
-191TL D  1999ReZV: Priv. comm. from W. Reviol, Sept 14, 1999; received          
-191TL2D  by B. Singh at McMaster                                                
-191TL C  1974Ne16: 181TA(16O,6NG), E=109, 116, and 122 MEV.                     
-191TL2C  1976RiZS: 175LU(20NE,4NG).                                             
-191TL CG           Measured G rays, excitation functions, GG-coin (1976RiZS).   
-191TL CG E$From 1992LeZP, 1992LeZX, unless otherwise specified.                 
-191TL CG RI        From 1974Ne16 (THETA=90 DEG), unless otherwise specified.    
-191TL2CG For SD bands, EG's are from 1999ReZV for intraband transitions and     
-191TL3CG from 1998Re04 for interband transitions. E|g's for SD bands are        
-191TL4CG area also available from 1994Pi01                                      
-191TL CG TI$ Relative intensities within the SD band from 1999ReZV.             
-191TL2CG Intensity plot is also given by 1994Pi01.                              
-191TL CG E(W),RI(W)$From 1999ReZV (see also 1998Re04). Values are also          
-191TL2CG available from 1994Pi01                                                
-191TL CG E(A)$ From 1998Re04                                                    
-191TL CG M(Y)$ From DCO ratio and the assumption that DJ=2 transition is        
-191TL2CG stretched E2.                                                          
-191TL CL           1974Ne16 interpreted the 9/2[505] and 13/2[606] rotational   
-191TL2CL bands as originated from a nucleus with an oblate deformation.         
-191TL CL J         From adopted levels.                                         
-191TL CL E(F)      Observed in 175LU(20NE,4NG) also.                            
-191TL CL BAND(A,F)$ 9/2(505) ROTATIONAL BAND. SEE 1977Ta01                      
-191TL2CL For corresponding bands in 193TL, 195TL, 197TL and comparison          
-191TL3CL with theory.                                                           
-191TL CL BAND(B)$ ROTATIONAL BAND                                               
-191TL CL BAND(C)$ 13/2(606) ROTATIONAL BAND                                     
-191TL CL BAND(D)$ ROTATIONAL BAND                                               
-191TL CL BAND(E)$ ROTATIONAL BAND                                               
-191TL CL BAND(P)$ SD-1 BAND (1994Pi01,1998Re04), |a=-1/2.                       
-191TL2CL MOME2(intrinsic)=18 1 (tentative average value for SD-1 and SD-2       
-191TL3CL bands from 1998Re04).                                                  
-191TL4CL Band population AP 0.4% of the reaction channel.                       
-191TL5CL SD-1 and SD-2 are interpreted as signature partners arising from       
-191TL6CL |p5/2[642]) orbital.                                                   
-191TL CL BAND(p)$ SD-2 BAND (1994Pi01,1998Re04), |a=+1/2.                       
-191TL2CL MOME2(intrinsic)=18 1 (tentative average value for SD-1 and SD-2       
-191TL3CL bands from 1998Re04).                                                  
-191TL4CL Band population AP 0.4% of the reaction channel.                       
-191TL5CL SD-1 and SD-2 are interpreted as signature partners arising from       
-191TL6CL |p5/2[642]) orbital.                                                   
+191TL    (HI,XNG)                      1995RE18,1974NE16         07NDS    200710
+191TL  H TYP=ERR$AUT=J. TULI$DAT=18-DEC-2007$COM=FIXED TYPOS FROM PNPI RPT$     
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-2006$CIT=NDS 108, 2393 (2007)$ 
+191TL C  1974Ne16: {+181}Ta({+16}O,6n|g), E=109, 116, and 122 MeV;              
+191TLxC  {+182}W({+14}^N,5n|g), E=86, 93, 105 MeV. Excitation functions, measure
+191TLxC  E|g, I|g, |g intensity ratios at 0 and 90|'.                           
+191TL C  1995Re18: {+169}Tm({+26}Mg,4n|g), E(beam)=128 MeV: |g|g coincidences   
+191TLxC  observed with the ^Compact ^Ball of 20 Compton-suppressed Ge detectors.
+191TLxC  {+159}Tb({+36}^S,4n|g) E=165 MeV: coincidence data obtained            
+191TLxC  with an array of 12 Compton-suppressed Ge detectors, surrounding an    
+191TLxC  array of 50 BGO elements.                                              
+191TL CG E         E|g from 1995Re18. An uncertainty of |?0.1% has been assigned
+191TLxCG to the |g-ray energies, with a minimum of 0.2 keV, based on similar    
+191TLxCG work reported by the same authors (see 1999ReZV), except where noted.  
+191TL CG           The parameter R listed below is defined by                   
+191TLxCG R=I|g(0|')/I|g(90|') (1974Ne16). The R value provides indication for   
+191TLxCG the sign of the ^A{-2} parameter of the angular distribution of the    
+191TLxCG |g ray: R>1.0 indicates a positive ^A{-2}, R<1, indicates a negative   
+191TLxCG ^A{-2} (1974Ne16).                                                     
+191TL CG E(Z)      The energy of the 564.1-keV crossover transition disagrees by
+191TLxCG 2.1 keV with the sum of the cascade formed by the 279.5+282.5 keV      
+191TLxCG |g rays. It is not possible to resolve this discrepancy with the       
+191TLxCG available data. Therefore the error for all three transitions has      
+191TLxCG been increased arbitrarily to 1 keV.                                   
+191TL CG E(Y)      |g ray reported only by 1974Ne16.                            
+191TL CG RI        |g-ray intensities, relative to I(387)=100, from 1974Ne16    
+191TLxCG (|q=90|').                                                             
+191TL CG M         Suggested multipolarities assigned by evaluators based on    
+191TLxCG the observed anisotropies (R parameter) from 1974Ne16.                 
+191TL CL           Level and |g energies from 1995Re18.                         
+191TLxCL Band structures and J|p values suggested in 1995Re18,                  
+191TLxCL who have used their (unlisted) DCO ratios as                           
+191TLxCL supporting evidence for their proposed spin assignments.               
+191TLxCL 1974Ne16 interpreted the 9/2[505] and 13/2[606] rotational             
+191TLxCL bands as originated from a nucleus with an oblate deformation.         
+191TLxCL 1995Re18 added considerably to the known level structure, proposing    
+191TLxCL several band structures, and assigning tentative J|p values to         
+191TLxCL their levels. These are based mostly on the assumptions of a regular   
+191TLxCL sequence of the levels in the identified bands and band-like           
+191TLxCL structures, and that the connecting transitions are mostly of          
+191TLxCL stretched dipole and quadrupole character. Some complementary          
+191TLxCL ^TRS calculations lend additional support to the proposed J|p values.  
+191TL CL E         Level energies from least-squares adjustment to the |g-ray   
+191TLxCL energies.                                                              
+191TL CL BAND(A)   9/2[505] |p=- rotational band.                               
+191TLxCL Suggested in 1974Ne16. Considerably expanded in 1995Re18 (Structure 1),
+191TLxCL who interpret it as a high-K, strongly coupled band.                   
+191TLxCL See this reference for detailed discussion.                            
+191TLxCL See also 1977Ta01 for corresponding bands in {+193}Tl, {+195}Tl,       
+191TLxCL {+197}Tl and comparison with theory.                                   
+191TL CL BAND(B)   (13/2+) single-particle like structure (1995Re18)            
+191TLxDL Tentatively assumed in 1974Ne16 as based on a 13/2[606] configuration. 
+191TLxCL Proposed by 1995Re18 as a single-particle like structure (Structure 3),
+191TLxCL based on the 13/2+, 1000.8+X keV state.                                
+191TL CL BAND(C)   (17/2+) band fragment.                                       
+191TLxCL This band fragment is part of the larger Structure 3 in 1995Re18, based
+191TLxCL on the 1778.1+X keV (17/2+) state.                                     
+191TL CL BAND(D)   |p=+ rotational band, possible conf. 13/2[606] (1995Re18).   
+191TLxCL Described by 1995Re18 as a probably high-K, strongly coupled,          
+191TLxCL band-like structure (Structure 2), with a possible oblate 13/2[606]    
+191TLxCL configuration.                                                         
+191TL CL BAND(E)   (19/2-) band fragment                                        
+191TLxCL Described by 1995Re18 as a single-particle like structure              
+191TLxCL (Structure 3a).                                                        
 191TL  N                                                                        
 191TL PN                                                                     5  
-191TL  G 434.5       20      4                                                 ?
-191TL CG           1974Ne16 tentatively placed this G-ray between a possible    
-191TL2CG level at 1446.7 (15/2-), and the 1011.6 (13/2-) level.                 
-191TL  L 299        7        9/2(-)    5.22 M    16                         AM  
-191TL CL T         from 1974Va19.                                               
-191TL CL E         from 195BI A DECAY (3.0 MIN).                                
-191TL  L 686.4       (11/2-)                                                A   
-191TL  G 387.4        100                                                       
-191TL  L 1011.6      (13/2-)                                                A   
-191TL  G 325.2        32     3                                                  
-191TL  G 712.6        24     6                                                  
-191TL  L 1300.1      (13/2+)                                                C   
-191TL  G 288.1                                                                  
-191TL  G 613.7        40     5                                                  
-191TL  L 1438.9      (15/2-)                                                A   
-191TL  G 427.3                                                                  
-191TL CG           Observed also in 175LU(20NE,4NG).                            
-191TL  G 752.8                                                                  
-191TL  L 1704.7      (15/2+)                                                C   
-191TL  G 404.6        36     3                                                  
-191TL  L 1760.2      (17/2-)                                                F   
-191TL  G 321.3                                                                  
-191TL  G 748.8                                                                  
-191TL CG           Observed also in 175LU(20NE,4NG).                            
-191TL  L 1929.3      (17/2-)                                                    
-191TL  G 490.4                                                                  
-191TL  G 918.5                                                                  
-191TL  L 2010.7      (17/2+)                                                C   
-191TL  G 306.0                                                                  
-191TL  G 571.6                                                                  
-191TL  G 710.9                                                                  
-191TL  L 2077.5      (17/2+)                                                E   
-191TL  G 372.4                                                                  
-191TL  G 777.4                                                                  
-191TL  L 2183.7      (19/2+)                                                C   
-191TL  G 106.6                                                                  
-191TL  G 173.0                                                                  
-191TL  G 422.9                                                                  
-191TL  L 2231.8      (19/2-)                                                F   
-191TL  G 471.6                                                                  
-191TL  G 792.8                                                                  
-191TL  L 2321.0      (21/2+)                                                    
-191TL  G 137.3                                                                  
-191TL  L 2329.2      (21/2+)                                                B   
-191TL  G 145.5                                                                  
-191TL  L 2387.1      (19/2-)                                                    
-191TL  G 457.8                                                                  
-191TL  G 948.3                                                                  
-191TL  L 2407.5      (19/2-)                                                D   
-191TL  G 175.9                                                                  
-191TL  G 225.4                                                                 ?
-191TLF G FL=2183.7                                                              
-191TL  G 647.3                                                                  
-191TL  L 2431.9      (19/2+)                                                E   
-191TL  G 248.2                                                                  
-191TL  G 354.4                                                                  
-191TL  L 2486.3      (21/2+)                                                C   
-191TL  G 165.5                                                                  
-191TL  G 303.4                                                                  
-191TL  L 2600.3      (21/2-)                                                F   
-191TL  G 193.0                                                                 ?
-191TL  G 212.8                                                                  
-191TL  G 368.7                                                                  
-191TL  G 839.8                                                                  
-191TL  L 2622.1      (21/2-)                                                D   
-191TL  G 214.6                                                                  
-191TL  L 2642.0      (23/2+)                                                B   
-191TL  G 312.8                                                                  
-191TL  G 321.0                                                                  
-191TL  G 458.6                                                                  
-191TL  L 2676.1      (23/2+)                                                C   
-191TL  G 189.6                                                                  
-191TL  G 244.2                                                                  
-191TL  G 269.2                                                                 ?
-191TL  L 2738.5      (21/2+)                                                E   
-191TL  G 252.0                                                                  
-191TL  G 306.6                                                                  
-191TL  L 2852.0      (23/2-)                                                A   
-191TL  G 251.5                                                                  
-191TL  L 2861.5      (23/2-)                                                D   
-191TL  G 239.4                                                                  
-191TL  L 2882.7      (23/2+)                                                E   
-191TL  G 144.2                                                                  
-191TL  G 282.8                                                                 ?
-191TL  L 2955.6      (25/2+)                                                C   
-191TL  G 279.5                                                              *   
-191TL  L 2968.7      (25/2+)                                                B   
-191TL  G 326.7                                                                  
-191TL  G 639.6                                                                  
-191TL  L 3077.3      (25/2-)                                                A   
-191TL  G 225.3                                                                  
-191TL  G 476.8                                                                  
-191TL  L 3093.5      (25/2-)                                                D   
-191TL  G 232.0                                                                  
-191TL  L 3131.1      (25/2+)                                                E   
-191TL  G 248.4                                                                  
-191TL  L 3323.4      (27/2+)                                                C   
-191TL  G 192.5                                                                  
-191TL  G 367.8                                                                  
-191TL  L 3343.7      (27/2+)                                                B   
-191TL  G 375.0                                                                  
-191TL  G 702.0                                                                  
-191TL  L 3446.4      (27/2-)                                                A   
-191TL  G 369.1                                                                  
-191TL  G 594.6                                                                  
-191TL  L 3595.4      (29/2+)                                                C   
-191TL  G 272.0                                                                  
-191TL  L 3674.3      (29/2+)                                                B   
-191TL  G 330.6                                                                  
-191TL  G 706.2                                                                  
-191TL  L 3763.0      (29/2-)                                                A   
-191TL  G 316.6                                                                  
-191TL  G 685.8                                                                  
-191TL  L 3963.4      (31/2+)                                                B   
-191TL  G 289.1                                                                  
-191TL  G 620.0                                                                  
-191TL  L 4123.0      (33/2+)                                                B   
-191TL  G 159.6                                                                  
-191TL  G 449.0                                                                  
-191TL  L 4194.7      (31/2-)                                                A   
-191TL  G 431.7                                                                  
-191TL  G 748.6                                                                  
-191TL  L 4323.9      (35/2+)                                                B   
-191TL  G 200.9                                                                  
-191TL  L 4513.1      (37/2+)                                                B   
-191TL  G 189.2                                                                  
-191TL  G 390.4                                                                  
-191TL  L 4566.4      (33/2-)                                                A   
-191TL  G 371.7                                                                  
-191TL  G 803.2                                                                  
-191TL  L 4792.6      (39/2+)                                                B   
-191TL  G 279.5                                                              *   
-191TL  L 5030.4      (35/2-)                                                A   
-191TL  G 464.0                                                                  
-191TL  G 836.5                                                                  
-191TL  L 5075.5      (41/2+)                                                B   
-191TL  G 282.5                                                                  
-191TL  G 564.1                                                                  
-191TLF G FL=4513.1                                                              
-191TL  L 5425.9      (37/2-)                                                A   
-191TL  G 395.5                                                                  
-191TL  G 859.9                                                                  
-191TL  L 5430.0      (43/2+)                                                B   
-191TL  G 354.5                                                                  
-191TL  L 5793.0      (45/2+)                                                B   
-191TL  G 363.0                                                                  
-191TL  L   X           J AP (23/2+)                                         P   
-191TL CL J$ from 1998Re04. See also 1992Ha35                                    
-191TL  L    131.4+X 6  J+1                                                  p   
-191TL  G 132                                                                A   
-191TL  L    276.6+X 4  J+2                                                  P   
-191TL  G 145                                                                A   
-191TL  G 276.5     4                                              0.39    4 W   
-191TL  L    427.5+X 6  J+3                                                  p   
-191TL  G 150                                                                A   
-191TL  G 296.3     4                                              0.20    2 W   
-191TL  L    594.3+X 5  J+4                                                  P   
-191TL  G 166                                                                A   
-191TL  G 317.7     3                                              0.56    6 W   
-191TL CG E$ 317.9 3 (1994Pi01)                                                  
-191TL  L    764.7+X 6  J+5                                                  p   
-191TL  G 170                                                                A   
-191TL  G 337.2     3                                              0.31    3 W   
-191TL  L    953.3+X 5  J+6                                                  P   
-191TL  G 190                                                                A   
-191TL  G 359.0     2                                              0.82    8 W   
-191TL CG E$ 358.9 3 (1994Pi01)                                                  
-191TL  L   1142.5+X 6  J+7                                                  p   
-191TL  G 189                                                                A   
-191TL  G 377.8     2                                              0.41    4 W   
-191TL CG E$ 377.8 6 (1994Pi01)                                                  
-191TL  L   1352.1+X 6  J+8                                                  P   
-191TL  G 209                                                                A   
-191TL  G 398.8     2            (E2)                              0.95    9 W   
-191TL CG E$ 399.4 3 (1994Pi01)                                                  
-191TLF G FLAG=Y                                                                 
-191TL  L   1559.4+X 6  J+9                                                  p   
-191TL  G  208                                                               A   
-191TL  G 416.9     2            (E2)                              0.90    9 W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 417.2 3 (1994Pi01)                                                  
-191TL  L   1790.4+X 6  J+10                                                 P   
-191TL  G 230                                                                A   
-191TL  G 438.3     2            (E2)                              1.00    10W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 438.3 3 (1994Pi01)                                                  
-191TL  L   2015.1+X 6  J+11                                                 p   
-191TL  G 225                                                                A   
-191TL  G 455.7     2            (E2)                              1.00    10W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 455.5 3 (1994Pi01)                                                  
-191TL  L   2267.2+X 6  J+12                                                 P   
-191TL  G 252                                                                A   
-191TL  G 476.8     2            (E2)                               0.97   10W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 476.8 3 (1994Pi01)                                                  
-191TL  L   2507.7+X 7  J+13                                                 p   
-191TL  G  240                                                               A   
-191TL  G 492.8     3            (E2)                                1.00  10W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 493.5 3 (1994Pi01)                                                  
-191TL  L   2781.8+X 7  J+14                                                 P   
-191TL  G 275                                                                A   
-191TL  G 514.5     3                                                0.77  8 W   
-191TL CG E$ 514.9 3 (1994Pi01)                                                  
-191TL  L   3037.3+X 7  J+15                                                 p   
-191TL  G 529.6     3            (E2)                                0.70  7 W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 530.3 3 (1994Pi01)                                                  
-191TL  L   3333.2+X 7  J+16                                                 P   
-191TL  G 551.4     3            (E2)                                0.70  7 W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 551.0 3 (1994Pi01)                                                  
-191TL  L   3603.4+X 8  J+17                                                 p   
-191TL  G 566.1     3            (E2)                                0.52  5 W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 566.0 3 (1994Pi01)                                                  
-191TL  L   3920.7+X 8  J+18                                                 P   
-191TL  G 587.5     3            (E2)                                0.49  5 W   
-191TLF G FLAG=Y                                                                 
-191TL CG E$ 587.7 3 (1994Pi01)                                                  
-191TL  L   4203.5+X 9  J+19                                                 p   
-191TL  G 600.1     4                                                0.40  4 W   
-191TL CG E$ 599.5 3 (1994Pi01)                                                  
-191TL  L   4542.5+X 9  J+20                                                 P   
-191TL  G 621.8     3                                                0.31  3 W   
-191TL CG E$ 622.9 6 (1994Pi01)                                                  
-191TL  L   4836.9+X10  J+21                                                 p   
-191TL  G 633.4     4                                                0.29  3 W   
-191TL CG E$ 632.6 6 (1994Pi01)                                                  
-191TL  L   5198.8+X 9  J+22                                                 P   
-191TL  G 656.3     4                                                0.21  2 W   
-191TL CG E$ 655.7 6 (1994Pi01)                                                  
-191TL  L   5502.8+X11  J+23                                                 p   
-191TL  G 665.9     4                                                0.18  2 W   
-191TL CG E$ 666 (1994Pi01)                                                      
-191TL  L   5888.6+X10  J+24                                                 P   
-191TL  G 689.8     4                                                0.19  2 W   
-191TL  L   6200.3+X12  J+25                                                 p   
-191TL  G 697.5     5                                                0.15  2 W   
-191TL  L   6609.6+X14  J+26                                                 P   
-191TL  G 721       1                                                        A   
-191TL  L   6928.3+X16  J+27                                                 p   
-191TL  G 728       1                                                        A   
+191TL  G  313.0     5 13      2                                             Y   
+191TL  G  434.5     5 20      4                                             Y   
+191TL CG           R=0.1 {I+3-1}                                                
+191TL CG           1974Ne16 tentatively placed this |g-ray between a possible   
+191TLxCG (15/2-) level at 1148+x keV, and the (13/2-) 713+x keV level. The      
+191TLxCG former level was not confirmed by 1995Re18.                            
+191TL  G  730.0     7 15      5                                             Y   
+191TL  L  0.0+X     7  9/2(-)          5.22 M    16                         AM  
+191TL DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+191TL CL E         X=299 {I7} keV, from 1985Co06 (see 183 s {+195}Bi |a decay). 
+191TL CL J,T       From adopted values                                          
+191TL  L 387.4+X    4 (11/2-)                                               A   
+191TL  G  387.4     4  100                                                      
+191TL CG E         387.6 keV (1974Ne16).                                        
+191TLxCG           R=0.25 {I8}                                                  
+191TL  L 712.7+X    4(13/2-)                                                A   
+191TL  G  325.2     3  32     3                                                 
+191TL CG E         325.6 keV (1974Ne16).                                        
+191TLxCG           R=0.24 {I10}                                                 
+191TL  G  712.6     7  24     6                                                 
+191TL CG E         713.2 {I6} keV (1974Ne16).                                   
+191TLxCG           R=1.2 {I+9-4}                                                
+191TL  L 1000.8+X   5(13/2+)                                                B   
+191TL  G  288.1     3                                                           
+191TL  G  613.7     6  40     5                                                 
+191TL CG E         614.2 keV (1974Ne16).                                        
+191TLxCG           R=0.3 {I+5-2}                                                
+191TL  L 1140.1+X   5(15/2-)                                                A   
+191TL  G  427.3     4  16     4                                                 
+191TL CG E         427.8 keV (1974Ne16)                                         
+191TL  G  752.8     8                                                           
+191TL  L 1405.5+X   5(15/2+)                                                B   
+191TL  G  404.6     4  36     3                                                 
+191TL CG E         405.0 keV (1974Ne16).                                        
+191TLxCG           R=0.1 {I+3-1}                                                
+191TL  L 1461.4+X   5(17/2-)                                                A   
+191TL  G  321.3     3                                                           
+191TL  G  748.8     8  19     4                                                 
+191TL CG E         749.6 {I7} keV (1974Ne16).                                   
+191TLxCG           R=1.4 {I+8-4}                                                
+191TL  L 1630.7+X   6(17/2-)                                                    
+191TL  G  490.4     5                                                           
+191TL  G  918.5     9                                                           
+191TL  L 1711.5+X   5(17/2+)                                                B   
+191TL  G  306.0     3  24     3                                                 
+191TL CG E         306.4 keV (1974Ne16).                                        
+191TLxCG           R=0.3 {I+4-2}                                                
+191TL  G  571.6     6                                                           
+191TL  G  710.9     7                                                           
+191TL  L 1778.0+X   6(17/2+)                                                C   
+191TL  G  372.4     4                                                           
+191TL  G  777.4     8                                                           
+191TL  L 1884.5+X   5(19/2+)                                                B   
+191TL  G  106.6     2                                                           
+191TL  G  173.0     2                                                           
+191TL  G  422.9     4                                                           
+191TL  L 1932.9+X   6(19/2-)                                                A   
+191TL  G  471.6     5                                                           
+191TL  G  792.8     8                                                           
+191TL  L 2021.9+X   6(21/2+)                                                B   
+191TL  G  137.3     2                                                           
+191TL  L 2030.0+X   6(21/2+)                                                D   
+191TL  G  145.5     2                                                           
+191TL  L 2088.6+X   6(19/2-)                                                    
+191TL  G  457.8     5                                                           
+191TL  G  948.3    10                                                           
+191TL  L 2108.8+X   6(19/2-)                                                E   
+191TL  G  175.9     2                                                           
+191TL  G  225.4     2                                                          ?
+191TLx G FL=1884.5+X                                                            
+191TL  G  647.3     7                                                           
+191TL  L 2132.7+X   6(19/2+)                                                C   
+191TL  G  248.2     3                                                           
+191TL  G  354.4     4                                                           
+191TL  L 2187.5+X   6(21/2+)                                                B   
+191TL  G  165.5     2                                                           
+191TL  G  303.4     3                                                           
+191TL  L 2301.4+X   6(21/2-)                                                A   
+191TL  G  193.0     2                                                          ?
+191TL  G  212.8     2                                                           
+191TL  G  368.7     4                                                           
+191TL  G  839.8     8                                                           
+191TL  L 2323.4+X   7(21/2-)                                                E   
+191TL  G  214.6     2                                                           
+191TL  L 2342.9+X   6(23/2+)                                                D   
+191TL  G  312.8     3                                                           
+191TL  G  321.0     3                                                           
+191TL  G  458.6     5                                                           
+191TL  L 2377.0+X   6(23/2+)                                                B   
+191TL  G  189.6     2                                                           
+191TL  G  244.2     3                                                           
+191TL  G  269.2     3                                                          ?
+191TL  L 2439.4+X   6(21/2+)                                                C   
+191TL  G  252.0     3                                                           
+191TL  G  306.6     3                                                           
+191TL  L 2552.9+X   7(23/2-)                                                A   
+191TL  G  251.5     3                                                           
+191TL  L 2562.8+X   7(23/2-)                                                E   
+191TL  G  239.4     3                                                           
+191TL  L 2583.5+X   6(23/2+)                                                C   
+191TL  G  144.2     2                                                           
+191TL  G  282.8     3                                                          ?
+191TL  L 2656.5+X   6(25/2+)                                                B   
+191TL  G  279.5     3                                                       *   
+191TL  L 2669.6+X   6(25/2+)                                                D   
+191TL  G  326.7     3                                                           
+191TL  G  639.6     6                                                           
+191TL  L 2778.2+X   7(25/2-)                                                A   
+191TL  G  225.3     2                                                           
+191TL  G  476.8     5                                                           
+191TL  L 2794.8+X   8(25/2-)                                                E   
+191TL  G  232.0     2                                                           
+191TL  L 2831.9+X   7(25/2+)                                                C   
+191TL  G  248.4     3                                                           
+191TL  L 3024.4+X   7(27/2+)                                                B   
+191TL  G  192.5     2                                                           
+191TL  G  367.8     4                                                           
+191TL  L 3044.8+X   7(27/2+)                                                D   
+191TL  G  375.0     4                                                           
+191TL  G  702.0     7                                                           
+191TL  L 3147.4+X   8(27/2-)                                                A   
+191TL  G  369.1     4                                                           
+191TL  G  594.6     6                                                           
+191TL  L 3296.4+X   7(29/2+)                                                B   
+191TL  G  272.0     3                                                           
+191TL  L 3375.4+X   7(29/2+)                                                D   
+191TL  G  330.6     3                                                           
+191TL  G  706.2     7                                                           
+191TL  L 3464.0+X   8(29/2-)                                                A   
+191TL  G  316.6     3                                                           
+191TL  G  685.8     7                                                           
+191TL  L 3664.6+X   8(31/2+)                                                D   
+191TL  G  289.1     3                                                           
+191TL  G  620.0     6                                                           
+191TL  L 3824.3+X   8(33/2+)                                                D   
+191TL  G  159.6     2                                                           
+191TL  G  449.0     5                                                           
+191TL  L 3895.7+X   8(31/2-)                                                A   
+191TL  G  431.7     4                                                           
+191TL  G  748.6     8                                                           
+191TL  L 4025.2+X   8(35/2+)                                                D   
+191TL  G  200.9     2                                                           
+191TL  L 4214.5+X   8(37/2+)                                                D   
+191TL  G  189.2     2                                                           
+191TL  G  390.4     4                                                           
+191TL  L 4267.5+X   9(33/2-)                                                A   
+191TL  G  371.7     4                                                           
+191TL  G  803.2     8                                                           
+191TL  L 4494.7+X  12(39/2+)                                                D   
+191TL  G  279.5    10                                                       *   
+191TLx G FLAG=Z                                                                 
+191TL  L 4731.7+X  10(35/2-)                                                A   
+191TL  G  464.0     5                                                           
+191TL  G  836.5     8                                                           
+191TL  L 4777.9+X  12(41/2+)                                                D   
+191TL  G  282.5    10                                                       Z   
+191TL  G  564.1    10                                                       Z   
+191TL  L 5127.3+X  10(37/2-)                                                A   
+191TL  G  395.5     4                                                           
+191TL  G  859.9     9                                                           
+191TL  L 5132.4+X  12(43/2+)                                                D   
+191TL  G  354.5     4                                                           
+191TL  L 5495.4+X  13(45/2+)                                                D   
+191TL  G  363.0     4                                                           
+                                                                                
+191TL    (HI,XNG):SD                   1994PI01,1998RE04,1999ReZV07NDS    200710
+191TL  H TYP=FUL$AUT=V.R. Vanin et al.$CUT=1-Dec-06$CIT=NDS 108, 2393 (2007)$   
+191TL C  1994Pi01: {+159}Tb({+36}^S,4n|g) at 165 MeV: measured                  
+191TLxC  E|g, |g|g coincidences, DCO ratios; determined existence of SD         
+191TLxC  bands, |g intensity distribution for SD band transitions.              
+191TL C  1998Re04: {+174}Yb({+23}Na,6n|g) E=132 MeV, {+159}Tb({+36}^S,4n|g)     
+191TLxC  E=165 MeV. Measured E|g, |g|g coincidences, using ^Gammasphere Ge      
+191TLxC  detector array, observed interband transitions for SD bands.           
+191TLxC  Determined T by DSAM, and intrinsic quadrupole moments.                
+191TL C  Others: 1993Ca23, 1998CaZS, 1998Re20.                                  
+191TL CG RI        Quoted I|g values are relative values within each SD band,   
+191TLxCG from 1999ReZV. Intensity plots are also given by 1994Pi01.             
+191TL CG E         From 1999ReZV, except as noted.                              
+191TLxCG Alternative values are available from 1994Pi01 and quoted in the       
+191TLxCG comments column.                                                       
+191TL CG E(J)      Transition in SD Band 1                                      
+191TL CG E(K)      Transition in SD Band 2                                      
+191TL CG E(L)      Transitions connecting alternating levels in the two SD      
+191TLxCG bands (1998Re04).                                                      
+191TL CG M         Multipolarity assignments for transitions within SD bands    
+191TL2CG suggested by 1994Pi01, based on their DCO ratios and the assumption    
+191TLxCG that |DJ=2 transitions are stretched E2.                               
+191TL CL E         From least-squares adjustment to the |g ray energies.        
+191TL CL J(J)      J|?(23/2+) from 1998Re04. See also 1992Ha35                  
+191TL CL BAND(P)$SD-1 band |a=-1/2                                              
+191TLxCL (1994Pi01,1998Re04). Q{-0}=18.6 {I+10-8} eb (2000Re10). Other values:  
+191TLxCL 18 {I1} eb, from tentative average value for SD-1 and SD-2 bands       
+191TLxCL (1998Re04).                                                            
+191TLxCL Band population is |?0.4% of the reaction channel.                     
+191TLxCL SD-1 and SD-2 are interpreted as signature partners arising from the   
+191TLxCL |p5/2[642]) orbital.                                                   
+191TLxCL Comparing the extracted value of 0.145 {I13}                           
+191TLxCL eb{+-1} for (g{-K}-g{-R})K/Q{-0} with theoretical values provides      
+191TLxCL strong support for this interpretation (1998Re04).                     
+191TL CL BAND(Q)$SD-2 band |a=+1/2                                              
+191TL2CL (1994Pi01,1998Re04). Q{-0}=17.7 {I+8-10} eb (2000Re10). Other values:  
+191TLxCL 18 {I1} eb, from tentative average value for SD-1 and SD-2 bands       
+191TL4CL (1998Re04). Band population is |?0.4% of the reaction                  
+191TLxCL channel. SD-2 is interpreted as the signature partner of SD-1          
+191TLxCL arising from the                                                       
+191TL6CL |p5/2[642]) orbital. Comparison of the extracted value                 
+191TLxCL (g{-K}-g{-R})K/Q{-0}=0.125 {I15} eb {+-1} with theoretical estimates   
+191TLxCL (1998Re04) is also in agreement with the quoted orbital assignment     
+191TLxCL (see also note for SD 1).                                              
+191TL  N                                                                        
+191TL PN                                                                     5  
+191TL  L    0.0+Y      J                                                    P   
+191TL DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+191TLF L FLAG=J                                                                 
+191TL  L  131.4+Y   6 J+1                                                   Q   
+191TL  G   132                                                                  
+191TLx G FLAG=L                                                                 
+191TL  L  276.6+Y   4 J+2                                                   P   
+191TL  G  145                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  276.5     4  39     4                                                 
+191TLx G FLAG=J                                                                 
+191TL  L  427.5+Y   6 J+3                                                   Q   
+191TL  G  150                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  296.3     4  20     2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L  594.3+Y   5 J+4                                                   P   
+191TL  G  166                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  317.7     3  56     6                                                 
+191TL CG           E|g=317.9 {I3} (1994Pi01)                                    
+191TLx G FLAG=J                                                                 
+191TL  L  764.7+Y   6 J+5                                                   Q   
+191TL  G  170                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  337.2     3  31     3                                                 
+191TLx G FLAG=K                                                                 
+191TL  L  953.3+Y   5 J+6                                                   P   
+191TL  G  190                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  359.0     2  82     8                                                 
+191TLx G FLAG=J                                                                 
+191TL CG           E|g=358.9 {I3} (1994Pi01)                                    
+191TL  L 1142.5+Y   6 J+7                                                   Q   
+191TL  G  189                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  377.8     2  41     4                                                 
+191TLx G FLAG=K                                                                 
+191TL CG           E|g=377.8 {I6} (1994Pi01)                                    
+191TL  L 1352.1+Y   6 J+8                                                   P   
+191TL  G  209                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 398.8     2   95     9(E2)                    0.0498                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.0331 5$LC=0.01262 18$MC=0.00317 5$NC+=0.000948 14                 
+191TLS G NC=0.000795 12$OC=0.0001439 21$PC=8.70E-6 13                           
+191TL CG           E|g=399.4 {I3} (1994Pi01)                                    
+191TL  L 1559.4+Y   6 J+9                                                   Q   
+191TL  G  208                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 416.9     2   90     9(E2)                    0.0443                   
+191TLx G FLAG=K                                                                 
+191TLS G KC=0.0299 5$LC=0.01086 16$MC=0.00272 4$NC+=0.000814 12                 
+191TLS G NC=0.000683 10$OC=0.0001239 18$PC=7.67E-6 11                           
+191TL CG           E|g=417.2 {I3} (1994Pi01)                                    
+191TL  L 1790.4+Y   6 J+10                                                  P   
+191TL  G  230                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 438.3     2  100    10(E2)                    0.0390                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.0268 4$LC=0.00921 13$MC=0.00230 4$NC+=0.000688 10                 
+191TLS G NC=0.000577 9$OC=0.0001050 15$PC=6.66E-6 10                            
+191TL CG           E|g=438.3 {I3} (1994Pi01)                                    
+191TL  L 2015.1+Y   6 J+11                                                  Q   
+191TL  G  225                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 455.7     2  100    10(E2)                    0.0353                   
+191TLx G FLAG=K                                                                 
+191TLS G KC=0.0246 4$LC=0.00811 12$MC=0.00202 3$NC+=0.000605 9                  
+191TLS G NC=0.000507 8$OC=9.25E-5 13$PC=5.99E-6 9                               
+191TL CG           E|g=455.5 {I3} (1994Pi01)                                    
+191TL  L 2267.2+Y   6 J+12                                                  P   
+191TL  G  252                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 476.8     2   97    10(E2)                    0.0316                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.0223 4$LC=0.00702 10$MC=0.001742 25$NC+=0.000523 8                
+191TLS G NC=0.000438 7$OC=8.01E-5 12$PC=5.30E-6 8                               
+191TL CG           E|g=476.8 {I3} (1994Pi01)                                    
+191TL  L 2507.7+Y   7 J+13                                                  Q   
+191TL  G  240                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G 492.8     3  100    10(E2)                    0.0291                   
+191TLx G FLAG=K                                                                 
+191TLS G KC=0.0207 3$LC=0.00634 9$MC=0.001567 23$NC+=0.000471 7                 
+191TLS G NC=0.000394 6$OC=7.22E-5 11$PC=4.85E-6 7                               
+191TL CG           E|g=493.5 {I3} (1994Pi01)                                    
+191TL  L 2781.8+Y   7 J+14                                                  P   
+191TL  G  275                                                                   
+191TLx G FLAG=L                                                                 
+191TL  G  514.5     3  77     8                                                 
+191TLx G FLAG=J                                                                 
+191TL CG           E|g=514.9 {I3} (1994Pi01)                                    
+191TL  L 3037.3+Y   7 J+15                                                  Q   
+191TL  G 529.6     3   70     7(E2)                    0.0245                   
+191TLx G FLAG=K                                                                 
+191TLS G KC=0.0178 3$LC=0.00508 8$MC=0.001252 18$NC+=0.000377 6                 
+191TLS G NC=0.000315 5$OC=5.80E-5 9$PC=4.02E-6 6                                
+191TL CG           E|g=530.3 {I3} (1994Pi01)                                    
+191TL  L 3333.2+Y   7 J+16                                                  P   
+191TL  G 551.4     3   70     7(E2)                    0.0223                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.01635 23$LC=0.00451 7$MC=0.001107 16$NC+=0.000333 5               
+191TLS G NC=0.000278 4$OC=5.14E-5 8$PC=3.63E-6 6                                
+191TL CG           E|g=551.0 {I3} (1994Pi01)                                    
+191TL  L 3603.5+Y   8 J+17                                                  Q   
+191TL  G 566.1     3   52     5(E2)                    0.0210                   
+191TLx G FLAG=K                                                                 
+191TLS G KC=0.01548 22$LC=0.00417 6$MC=0.001023 15$NC+=0.000308 5               
+191TLS G NC=0.000257 4$OC=4.76E-5 7$PC=3.39E-6 5                                
+191TL CG           E|g=566.0 {I3} (1994Pi01)                                    
+191TL  L 3920.7+Y   8 J+18                                                  P   
+191TL  G 587.5     3   49     5(E2)                    0.0193                   
+191TLx G FLAG=J                                                                 
+191TLS G KC=0.01434 21$LC=0.00375 6$MC=0.000917 13$NC+=0.000276 4               
+191TLS G NC=0.000231 4$OC=4.27E-5 6$PC=3.10E-6 5                                
+191TL CG           E|g=587.7 {I3} (1994Pi01)                                    
+191TL  L 4203.6+Y   9 J+19                                                  Q   
+191TL  G  600.1     4  40     4                                                 
+191TLx G FLAG=K                                                                 
+191TL CG           E|g=599.5 {I3} (1994Pi01)                                    
+191TL  L 4542.5+Y   9 J+20                                                  P   
+191TL  G  621.8     3  31     3                                                 
+191TLx G FLAG=J                                                                 
+191TL CG           E|g=622.9 {I6} (1994Pi01)                                    
+191TL  L 4837.0+Y  10 J+21                                                  Q   
+191TL  G  633.4     4  29     3                                                 
+191TLx G FLAG=K                                                                 
+191TL CG           E|g=632.6 {I6} (1994Pi01)                                    
+191TL  L 5198.8+Y   9 J+22                                                  P   
+191TL  G  656.3     4  21     2                                                 
+191TLx G FLAG=J                                                                 
+191TL CG           E|g=655.7 {I6} (1994Pi01)                                    
+191TL  L 5502.9+Y  11 J+23                                                  Q   
+191TL  G  665.9     4  18     2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 5888.6+Y  10 J+24                                                  P   
+191TL  G  689.8     4  19     2                                                 
+191TLx G FLAG=J                                                                 
+191TL  L 6200.4+Y  12 J+25                                                  Q   
+191TL  G  697.5     5  15     2                                                 
+191TLx G FLAG=K                                                                 
+191TL  L 6609.6+Y  14 J+26                                                  P   
+191TL  G  721       1                                                           
+191TLx G FLAG=J                                                                 
+191TL  L 6928.4+Y  16 J+27                                                  Q   
+191TL  G  728       1                                                           
+191TLx G FLAG=K                                                                 
                                                                                 
