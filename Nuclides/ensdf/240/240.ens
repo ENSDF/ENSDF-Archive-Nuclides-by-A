@@ -1,74 +1,312 @@
-240      COMMENTS                                                04NDS    200412
-240    H TYP=FUL$AUT=F.E. CHUKREEV, BALRAJ SINGH$CIT=NDS 103, 325 (2004)$       
-240  2 H CUT=15-Oct-2004$                                                       
+240      COMMENTS                                                08NDS    200810
+240    H TYP=FUL$AUT=BALRAJ SINGH, E. BROWNE$CIT=NDS 109, 2439 (2008)$          
+240  2 H CUT=31-Jul-2008$                                                       
 240   C  TITL$NUCLEAR DATA SHEETS FOR A=240                                     
-240   C  AUTH$F.E. CHUKREEV                                                     
-240   C  INST$ Center for Nuclear Structure and Reaction Data                   
-240  #C        ^RRC "^Kurchatov ^Institute", ^Moscow, ^Russian ^Federation.     
-240   C  AUTH$BALRAJ SINGH                                                      
-240   C  INST$ Department of Physics and Astronomy, ^Mc^Master ^University      
-240  #C        ^Hamilton, ^Ontario, ^L8^S 4^M1, ^Canada.                        
+240   c  AUTH$BALRAJ SINGH                                                      
+240   c  INST$Department of Physics and Astronomy, McMaster University          
+240  #c       Hamilton, Ontario L8S 4M1, Canada                                 
+240   c  AUTH$E. BROWNE                                                         
+240   c  INST$Guest appointment at                                              
+240  #c       Lawrence Berkeley National Laboratory                             
+240  #c       under subcontract with National Nuclear Data Center,              
+240  #c       Brookhaven National Laboratory                                    
+240  #c       Upton, New York 11973-5000, USA                                   
 240   c  ABST$ Evaluated experimental data for radioactive decays and reactions 
 240  2c  for known nuclides (U, Np, Pu, Am, Cm, Bk, Cf) of A=240 are            
 240  3c  presented together with adopted values for level energies, |g-ray      
 240  4c  energies, relative branching ratios and other nuclear properties.      
-240   c  This work supersedes earlier evaluations of A=240:                     
-240  2c  full evaluations by E.N. Shurshikov, V.O. Sergeev and                  
-240  3c  Yu. F. Jaborov (1984Sh34) and by M.R. Schmorak (1977Sc13,1970Sc39);    
-240  4c  evaluation in update mode by E.N. Shurshikov and N.V. Timofeeva        
-240  5c  (1990Sh04); and an interim update in ENSDF by E.N. Shurshikov          
-240  6c  (October 1993).                                                        
-240   c  Main addition in this evaluation is extensive new data in the second   
-240  2c  potential well of {+240}Pu from (|a,2n|g) and (d,pF) studies.          
-240  3c  Fission isomers are known in {+240}Pu, {+240}Am and {+240}Cm. While    
-240  4c  several (SD) band structures in the second potential well are          
-240  5c  known in {+240}Pu, only the lifetimes of such isomers are known        
-240  6c  for the other two nuclides.                                            
-240   c  The data sets for {+244}Pu |a decay to {+240}U; {+244}Cm |a decay to   
+240  @c  This revision was primarily motivated by the need for re-evaluation    
+240  2c  of absolute gamma-ray intensities from the |e decay of {+240}Am to     
+240  3c  {+240}Pu. These quantities are essential for determining precise and   
+240  4c  accurate cross-sections for the {+241}Am(n,2n){+240}Am reaction using  
+240  5c  fast neutrons (see e.g. {IAmericium Workshop},                         
+240  6c  Santa Fe, New Mexico, September 2007, 2008To06, 2007Ta01, 2006Pe14) and
+240  7c  {+241}Am(|g,n) reaction (see e.g. 2006Ri08). For {+240}U, the          
+240  8c  |g-ray data have now become available.                                 
+240  @c  The data sets for {+244}Pu |a decay to {+240}U; {+244}Cm |a decay to   
 240  2c  {+240}Pu and {+244}Cf |a decay to {+240}Cm have been adapted from      
-240  3c  evaluations by Y.A. Akovali (1998Ak04).                                
-240   c  Most detailed data are available only for {+240}Pu. For other          
-240  2c  nuclides spectroscopic data are generally scarce in the literature;    
-240  3c  especially for the following radioactive decays:                       
-240  4c  The |e decays of {+240}Cf, {+240}Bk and {+240}Cm; multipolarities of   
-240  5c  |g transitions in {+240}Np from {+240}U |b{+-} decay; |g transitions   
-240  6c  from {+244}Cf |a decay and %|e branch of {+244}Cf decay; spins         
-240  7c  and parities of excited states in {+240}U and multipolarities of       
-240  8c  associated |g transitions in {+240}U.                                  
-240   C  COMM$The statistical analysis of G-ray data and deduced level schemes  
-240  2C  is carried out through computer codes available at (www.nndc.bnl.gov)  
-240  3C  ^NNDC, Brookhaven National Laboratory, ^U.S.A.                         
-240  4C  A general 3% uncertainty is assumed in quoted theoretical              
-240  6C  internal conversion coefficients taken mainly from 1968Ha53.           
-240   C  CIT$NDS 103, 325 (2004)                                                
-240   C  FUND$The work at ^Mc^Master was supported by the ^Natural ^Sciences    
-240  +C  and ^Engineering ^Research ^Council (^NSERC) of ^Canada, and by        
-240  +C  the Office of Science, Department of Energy of the United States.      
-240   c  CUT$All data received before October 15, 2004 have been included.      
+240  3c  evaluations by 1998Ak04 and 2003Ak04. For {+244}Cm decay, evaluation   
+240  4c  by 2006BeZL under the Decay Data Evaluation Project (DDEP)             
+240  5c  is also used. The |g-ray data (energies and intensities) for {+240}Cm  
+240  6c  decay are not considered (by the evaluators) as well established.      
+240  @c  Most detailed data are available only for {+240}Pu. Extensive data     
+240  2c  in the second potential well are available for this nuclide together   
+240  3c  with fission isomers and several superdeformed (SD) structures. For    
+240  4c  other nuclides spectroscopic data are rather sparse in the literature; 
+240  5c  especially for the following radioactive decays:                       
+240  6c  The |e decays of {+240}Cf, {+240}Bk and {+240}Cm; multipolarities of   
+240  7c  |g-ray transitions in {+240}Np from {+240}U |b{+-} decay; |g-ray       
+240  8c  transitions from {+244}Cf |a decay and %|e branch of {+244}Cf decay;   
+240  9c  spins and parities of excited states in {+240}U and multipolarities of 
+240  Ac  associated |g-ray transitions in {+240}U.                              
+240  @c  This work supersedes earlier full evaluations of A=240 published       
+240  2c  by 2004Ch64, 1984Sh34, 1977Sc13, 1970Sc39; and an evaluation           
+240  3c  published in update mode by 1990Sh04.                                  
+240   c  CUT$All data received before July 31, 2008 have been included.         
+240   c  ACKN$                                                                  
+240   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+240  2c  have been carried out through computer codes available at              
+240  3c  (www.nndc.bnl.gov) NNDC, Brookhaven National Laboratory, U.S.A.        
+240  4c  An overall uncertainty of 1.5% is assumed in quoted theoretical        
+240  6c  internal conversion coefficients deduced using the BrIcc code available
+240  7c  at www.nndc.bnl.gov.                                                   
+240   C  CIT$NDS 109, 2439 (2008)                                               
+240   c  FUND$Research supported by office of Nuclear physics, office of        
+240  2c  Science of the U.S. Department of Energy. The work at McMaster was     
+240  3c  also supported by the Natural Sciences and Engineering Research        
+240  4c  Council of Canada.                                                     
                                                                                 
-240      REFERENCES                                              04NDS    200412
+240      REFERENCES                                              08NDS    200810
+240    R 1948HY61 PC E K Hyde,quoted by 1964Hy02                                
+240    R 1949SE01 REPT NNES 14B 1554                                            
+240    R 1949SE02 NNES 14B, 1525 (1949)                                         
+240    R 1950ST61 JOUR PHRVA 79 530                                             
+240    R 1951IN03 JOUR PHRVA 83 1250                                            
+240    R 1951OR08 PC D A Orth,quoted by 1958St50                                
+240    R 1951WA54 THESIS J C Wallmann,Univ California,UCRL-1255                 
+240    R 1951WE21 JOUR PHRVA 83 1249                                            
+240    R 1952GH27 JOUR PHRVA 87 163                                             
+240    R 1952HI11 JOUR PHRVA 86 252                                             
+240    R 1952HI63 REPT UCRL-1796                                                
+240    R 1953KI72 REPT HW-27660,Kinderman                                       
+240    R 1953KN23 JOUR PHRVA 91 889                                             
+240    R 1954BA14 JOUR PPSOA 67 646                                             
+240    R 1954CH74 JOUR PHRVA 94 156                                             
+240    R 1954FA11 JOUR PHRVA 94 363                                             
+240    R 1954FR19 JOUR PHRVA 95 1501                                            
+240    R 1954ST33 JOUR PHRVA 94 974                                             
+240    R 1956BU64 JOUR CJCHA 34 253                                             
+240    R 1956BU92 JOUR PHRVA 103 634                                            
+240    R 1956CH43 JOUR PHRVA 102 747                                            
+240    R 1956CH77 REPT UCRL-3322                                                
+240    R 1956DI09 JOUR PHRVA 101 1064                                           
+240    R 1956GL80 JOUR PHRVA 104 434                                            
 240    R 1956HU96 REPT UCRL-3456                                                
 240    R 1956SM18 JOUR PHRVA 101 746                                            
-240    R 1960AS11 PC F Asaro,quoted by 64Hy02                                   
+240    R 1957SM77 JOUR PHRVA 105 1514                                           
+240    R 1958ST50 JOUR RMPHA 30 585                                             
+240    R 1958WH09 JOUR PHRVA 109 437                                            
+240    R 1959BU20 JOUR PHRVA 116 143                                            
+240    R 1959DO64 JOUR AENGA 6 74                                               
+240    R 1959MI90 JOUR ZETFA 37 859                                             
+240    R 1960AS11 PC F Asaro,quoted by 1964Hy02                                 
 240    R 1960BE25 JOUR KDVSA 32 NO.12                                           
+240    R 1960GL01 JOUR JINCA 13 181                                             
+240    R 1960LE03 JOUR PHRVA 118 263                                            
+240    R 1961CA01 JOUR JINCA 17 12                                              
+240    R 1962IV01 JOUR IANFA 26 976                                             
+240    R 1962WA13 JOUR PHRVA 126 264                                            
 240    R 1963BJ03 JOUR PHRVA 130 2000                                           
 240    R 1963DZ07 JOUR ZETFA 45 1360                                            
+240    R 1963MA50 JOUR AENGA 15 158                                             
+240    R 1963MA56 JOUR AENGA 15 249                                             
+240    R 1964AS11 PC F Asaro                                                    
 240    R 1964HY02 BOOK Nuclear Properties of the Heavy Elements, Vol.II, Prentic
+240    R 1964MA55 JOUR AENGA 16 148                                             
+240    R 1964NO01 JOUR BAPSA 9 9,AB6,Novakov                                    
+240    R 1965BR40 JOUR PHRVA 139 B354                                           
+240    R 1965FR11 JOUR BAPSA 10 540, KA13                                       
+240    R 1965ME02 JOUR JINCA 27 33                                              
 240    R 1966AH02 REPT UCRL-16888                                               
 240    R 1966BA07 JOUR YAFIA 4 1108                                             
+240    R 1966BI03 JOUR IANFA 30 217                                             
+240    R 1966BL16 CONF Antwerp(Study of Nucl Struct with Neutrons) Proc,P564,Blo
+240    R 1966FI07 JOUR NATUA 212 131                                            
+240    R 1966QA01 JOUR NUPHA 84 411                                             
+240    R 1967AR09 CONF Vienna(Standardization of Radionuclides) p.621           
+240    R 1967BA42 JOUR YAFIA 5 241                                              
+240    R 1967BJ03 JOUR NUPAB A95 513                                            
 240    R 1967FI04 JOUR PYLBB 24B 340                                            
+240    R 1967FI13 JOUR JNCEA 21 749                                             
+240    R 1967GA14 JOUR YAFIA 5 535                                              
 240    R 1967SI08 JOUR PYLBB 24B 333                                            
+240    R 1967WA27 JOUR PHYSA 37 273                                             
+240    R 1968BE26 JOUR JINCA 30 2007                                            
+240    R 1968BJ04 JOUR YAFIA 8 459                                              
+240    R 1968BR32 JOUR PHRVA 175 1525                                           
+240    R 1968DU06 JOUR PHRVA 173 1125                                           
+240    R 1968OE02 CONF Vienna(Thermodyn Nucl Mater Solution Syst) Proc,P55,Oetti
+240    R 1968PA16 JOUR PYLBB 28B 258                                            
 240    R 1969BE06 JOUR JINCA 31 599                                             
+240    R 1969BR11 JOUR PHRVA 185 1553                                           
+240    R 1969EL06 CONF Vienna(Phys Chem Fission)                                
+240    R 1969LA14 JOUR NUPAB A139 481                                           
+240    R 1969ME11 JOUR ZEPYA 226 1                                              
+240    R 1969PE07 JOUR PYLBB 29B 176                                            
+240    R 1969SCZZ CONF Nashville                                                
+240    R 1969VAZX CONF Vienna-Fission                                           
+240    R 1970BA11 JOUR JINCA 32 769                                             
+240    R 1970BU02 JOUR PYLBB 31B 523                                            
+240    R 1970CHZO REPT NCSAC-33 P24                                             
+240    R 1970CR09 JOUR PRVCA C2 2350                                            
+240    R 1970EL03 JOUR NUPAB A148 337                                           
+240    R 1970GA04 JOUR YAFIA 11 54                                              
+240    R 1970GO42 JOUR PRVCA C2 2406                                            
+240    R 1970JUZZ REPT NCSAC-33 P152                                            
+240    R 1970PO01 JOUR NUPAB A151 656                                           
+240    R 1970SC12 JOUR PRLTA 24 1507                                            
+240    R 1970SC39 JOUR NDSBA B4 661                                             
+240    R 1970SI19 JOUR PRVCA C2 1948                                            
 240    R 1970TO08 JOUR NUPAB A155 235                                           
+240    R 1970VI05 JOUR SCEFA 22 795                                             
+240    R 1971BA30 JOUR NUPAB A165 449                                           
+240    R 1971BB10 JOUR YAFIA 14 1101                                            
+240    R 1971BEYT REPT ORNL-4706,P38,Bemis                                      
+240    R 1971BR39 JOUR PRVCA C4 1444                                            
+240    R 1971FO17 JOUR PRLTA 27 1232                                            
 240    R 1971GR17 JOUR MTRGA 7 65                                               
+240    R 1971LEZO REPT UCRL-20426,P2, C M Lederer,9/14/71                       
+240    R 1972AH07 JOUR JINCA 34 3335                                            
+240    R 1972BR35 JOUR PRVCA C6 1090                                            
+240    R 1972CA19 JOUR PYLBB 40B 333                                            
+240    R 1972EL21 JOUR NDSBA B8 345                                             
+240    R 1972GA42 JOUR AENGA 33 829                                             
+240    R 1972HA80 JOUR JINCA 34 3597                                            
+240    R 1972KE29 JOUR JINCA 34 3603                                            
+240    R 1972KO04 JOUR NUIMA 98 179                                             
+240    R 1972MA15 JOUR PRVCA C5 1380                                            
+240    R 1972MAYQ CONF Budapest,Contributions,P86,P Matussek,10/11/72           
+240    R 1972OTZZ CONF Budapest,Contributions,P88,H Ottmar,10/11/72             
+240    R 1972POZS THESIS,J C Porst,5/24/72                                      
 240    R 1972SC01 JOUR NUPAB A178 410                                           
+240    R 1972SM01 JOUR NSENA 47 19                                              
+240    R 1972SP06 JOUR PYLBB 41B 43                                             
+240    R 1972WO07 JOUR PYLBB 38B 405                                            
+240    R 1973BA72 JOUR NUPAB A217 116                                           
+240    R 1973BE04 JOUR IJPYA 47 232                                             
+240    R 1973BE05 JOUR YAFIA 17 942                                             
+240    R 1973BE10 JOUR NUPAB A201 445                                           
+240    R 1973BE44 JOUR PRVCA C8 1466                                            
 240    R 1973ES02 JOUR PHFEA 8 357                                              
+240    R 1973FR01 JOUR PRLTA 30 102                                             
+240    R 1973LI01 JOUR NUPAB A199 504                                           
+240    R 1973NA03 JOUR PRVCA C7 1222                                            
+240    R 1973TA30 JOUR ADNDA 12 101                                             
+240    R 1974AH02 JOUR NUIMA 116 465                                            
+240    R 1974BA28 JOUR PRVCA C9 1924                                            
+240    R 1974GA41 JOUR FPYKA 22 199                                             
+240    R 1974MC15 JOUR PRVCA C10 1146                                           
+240    R 1974PO08 JOUR PRVCA C10 803                                            
+240    R 1975TH11 JOUR PRVCA C12 1227                                           
+240    R 1975WEZA CONF Petten(Neutron Capture |g-Ray Spect),Proc P749           
+240    R 1976BUZP CONF Dubna(Selected Topics in Nucl Structure)Vol1,P70         
+240    R 1976GL01 JOUR NUPAB A256 220                                           
+240    R 1976GO13 JOUR PYLBB 62B 280                                            
+240    R 1976GR19 JOUR PHSTB 14 263                                             
+240    R 1976SL01 JOUR PYLBB 60B 153                                            
+240    R 1977AN09 JOUR YAFIA 25 739                                             
+240    R 1977SC13 JOUR NDSBA 20 165                                             
+240    R 1978GO10 JOUR ZPAAD A287 171                                           
+240    R 1978JA11 JOUR PRVCA C18 969                                            
 240    R 1978LEZA BOOK Table of Isotopes, 7th Ed., John Wiley and Sons          
+240    R 1978UL01 JOUR NUIMA 148 369                                            
+240    R 1979BE46 JOUR PRLTA 43 1854                                            
+240    R 1979BE58 JOUR RAACA 26 15                                              
+240    R 1979BUZC REPT NEANDC(E)-202U,Vol III,P9,Budtz-Jorgensen                
+240    R 1979KU12 JOUR NUPAB A324 29                                            
 240    R 1979RY03 JOUR ADNDA 23 507                                             
-240    R 1984BUZJ PC P Burns,quoted by 86LOZT                                   
-240    R 1985WA02 JOUR NUPAB 432 1                                              
+240    R 1980GA07 JOUR YAFIA 31 306                                             
+240    R 1981BE48 JOUR HYIND 9 143                                              
+240    R 1981HS02 JOUR PRVCA 23 1217                                            
+240    R 1982PA23 JOUR PRVCA 26 2178                                            
+240    R 1982PO14 JOUR RADKA 24 490                                             
+240    R 1983GA05 JOUR JPHGB 9 309                                              
+240    R 1983HA31 JOUR NUPAB 407 127                                            
+240    R 1983HI09 JOUR NUPAB 404 401                                            
+240    R 1983TS02 JOUR PRVCA 28 747                                             
+240    R 1984AN25 JOUR AENGA 57 357                                             
+240    R 1984BE19 JOUR IJARA 35 163                                             
+240    R 1984BUZJ PC P Burns,quoted by 1986LOZT                                 
+240    R 1984GL03 JOUR IJARA 35 239                                             
+240    R 1984HI09 JOUR NUIMA 223 188                                            
+240    R 1984LU04 JOUR IJARA 35 173                                             
+240    R 1984RU04 JOUR IJARA 35 177                                             
+240    R 1984SH32 JOUR NUIMA 226 107                                            
+240    R 1984SH34 JOUR NDSBA 43 245                                             
+240    R 1984ST06 JOUR IJARA 35 171                                             
+240    R 1985BE58 JOUR HYIND 24 139                                             
+240    R 1985CH08 JOUR NUPAB 436 205                                            
+240    R 1985JO04 JOUR PYLBB 161 75                                             
+240    R 1986AG04 JOUR JRNCD 107 263                                            
+240    R 1986DE04 JOUR ZPAAD 323 101                                            
 240    R 1986LOZT REPT IAEA Tech Ser No 261,Lorenz                              
 240    R 1987GO21 JOUR NIMAE 255 222                                            
-240    R 1990AN33 JOUR RADKA 32 109                                             
+240    R 1987KO14 JOUR CJPHA 65 365                                             
+240    R 1988SEZY CONF Baku,P131,Selitsky                                       
+240    R 1989DY01 JOUR NSENA 102 423                                            
+240    R 1989HO24 JOUR PACHA 61 1483                                            
+240    R 1989RU07 JOUR NIMAE 281 547                                            
+240    R 1990DE41 JOUR NSENA 106 434                                            
 240    R 1990PE03 JOUR NIMAE 286 563                                            
+240    R 1990SH04 JOUR NDSBA 59 947                                             
+240    R 1991IV01 JOUR AENGA 70 396                                             
+240    R 1991JO07 JOUR PRVCA 44 R586                                            
+240    R 1991NOZZ REPT RIKEN-90,P25,Nomura                                      
+240    R 1991RY01 JOUR ADNDA 47 205                                             
+240    R 1991SH06 JOUR JRNCD 149 51                                             
+240    R 1992DE39 JOUR JNSTA 29 794                                             
+240    R 1992FR04 JOUR ARISE 43 211                                             
+240    R 1993DE49 JOUR JNSTA 30 845                                             
+240    R 1993PA29 JOUR NIMBE 82 151                                             
+240    R 1993WE10 JOUR NSENA 115 164                                            
+240    R 1994HO03 JOUR PRLTA 72 470                                             
+240    R 1994VOZZ CONF Kharkov,P158,Vorykhalov                                  
+240    R 1995HO08 JOUR PRVCA 51 2597                                            
+240    R 1995JO23 JOUR NIMAE 361 229                                            
+240    R 1995LA09 JOUR NUPAB 588 501                                            
+240    R 1996BU50 JOUR NIMAE 371 460                                            
+240    R 1996GA19 JOUR NIMAE 369 608                                            
+240    R 1996MA72 JOUR RAACA 72 39                                              
+240    R 1996SA24 JOUR NIMAE 369 593                                            
+240    R 1997ER09 JOUR BRSPE 61 531                                             
+240    R 1997KA59 JOUR JPGPE 23 1451                                            
+240    R 1997MO25 JOUR ADNDA 66 131                                             
+240    R 1998AK04 JOUR NDSBA 84 1                                               
+240    R 1998BA04 JOUR PRLTA 80 920                                             
+240    R 1998GA19 JOUR ARISE 49 1325                                            
+240    R 1998HA08 JOUR PRVCA 57 R1056                                           
+240    R 1998SE17 JOUR NUPAB 641 34                                             
+240    R 1998YA17 JOUR NIMAE 413 239                                            
+240    R 1999CL07 JOUR APOBB 30 1291                                            
+240    R 1999HU12 JOUR APOBB 30 1263                                            
+240    R 1999WI11 JOUR PRLTA 83 2143                                            
+240    R 2000BB15 JOUR HYIND 127 35                                             
+240    R 2000HO27 JOUR PACHA 72 1525                                            
+240    R 2000PA40 JOUR PYLBB 484 1                                              
+240    R 2000SH11 JOUR PRVCA 61 044612                                          
+240    R 2001BA65 JOUR NUPAB 690 215c                                           
+240    R 2001DI18 JOUR APHPF 13 185                                             
+240    R 2001GA05 JOUR PYLBB 497 181                                            
+240    R 2001HU12 JOUR PYLBB 505 27                                             
+240    R 2001KR05 JOUR APOBB 32 657                                             
+240    R 2001MO07 JOUR NUPAB 683 266                                            
+240    R 2001RA27 JOUR ADNDA 78 1                                               
+240    R 2001TH16 JOUR APHPF 13 93                                              
+240    R 2002ABZV THESIS K Abu Saleem, Illinois Institute of Technology         
+240    R 2002DA21 JOUR NIMAE 490 492                                            
+240    R 2002SH02 JOUR PRVCA 65 024612                                          
+240    R 2003AK04 JOUR NDSBA 99 197                                             
+240    R 2003AU02 JOUR NUPAB 729 3                                              
+240    R 2003AU03 JOUR NUPAB 729 337                                            
+240    R 2003NI01 JOUR PRVCA 67 014604                                          
+240    R 2004AN14 JOUR ADNDA 87 185                                             
+240    R 2004BE51 JOUR PRVCA 70 054304                                          
+240    R 2004CH64 JOUR NDSBA 103 325                                            
+240    R 2004NA01 JOUR JPGPE 30 107                                             
+240    R 2005IS07 JOUR PRVCA 72 021301                                          
+240    R 2005KI02 JOUR ADNDA 89 77                                              
+240    R 2006AG15 JOUR RAACA 94 397                                             
+240    R 2006BEZL REPT BIPM-5,Vol3,Be                                           
+240    R 2006CH34 JOUR PANUE 69 1188                                            
+240    R 2006MUZX BOOK Atlas of Neutron Resonances, 5ed., Elsevier              
+240    R 2006PE14 JOUR PRVCA 73 067601                                          
+240    R 2006RI08 JOUR NIMAE 562 710                                            
+240    R 2006SA35 JOUR JPGPE 32 2157                                            
+240    R 2007AH05 JOUR NIMAE 579 458                                            
+240    R 2007HI04 JOUR PRVCA 75 054603                                          
+240    R 2007IS11 JOUR PANUE 70 1457                                            
+240    R 2007TA01 JOUR NSENA 155 84                                             
+240    R 2007WAZV THESIS X Wang, Notre Dame, Indiana                            
+240    R 2008CH15 JOUR PRVCA 77 061305                                          
+240    R 2008TO06 JOUR PRVCA 77 054610                                          
                                                                                 
