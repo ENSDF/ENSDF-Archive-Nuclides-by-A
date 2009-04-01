@@ -1,53 +1,36 @@
- 30NA    COMMENTS                                                ENSDF    200804
- 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-MAR-2008$CIT=ENSDF$                    
- 30NA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
- 30NA2 H CUT=1-JAN-1999$                                                        
- 30NA C  TITL$NUCLEAR DATA SHEETS FOR A=187                                     
- 30NA C  AUTH$M. S. Basunia                                                     
- 30NA C  INST$Nuclear Science Division                                          
- 30NA#C       Lawrence BERKELEY Laboratory                                      
- 30NA#C       1 Cyclotron Road                                                  
- 30NA#C       BERKELEY, California 94720                                        
+ 30NA    COMMENTS                                                ENSDF    200810
+ 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-Sep-2008$CIT=ENSDF$                    
  30NA C  ABST$Evaluated spectroscopic data for 30NA are presented including new 
  30NA2C  literature since the last ^ENSDF evaluation in 1998.                   
- 30NA C  CUT$All data received prior to March 1, 2008, have been considered.    
- 30NA C  CIT$ENSDF                                                              
+ 30NA C  CUT$All data received prior to September 1, 2008, have been considered.
  30NA C  FUND$Research sponsored by ^Office of ^Basic ^Energy ^Sciences, ^US    
  30NA+C  Department of Energy, under contract ^DE-^AC02-^05CH11231.             
+ 30NA C  CIT$ENSDF                                                              
                                                                                 
- 30NA    ADOPTED LEVELS, GAMMAS                                  ENSDF    200804
- 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-MAR-2008$CIT=ENSDF$                    
+ 30NA    ADOPTED LEVELS, GAMMAS                                  ENSDF    200810
+ 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-Sep-2008$CIT=ENSDF$                    
  30NA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
  30NA2 H CUT=1-Jan-1999$                                                        
  30NA  Q 17270     30 2380   30 17.0E+33 -1234E+117    2003AU03                 
  30NA C                                                                         
- 30NA C  2006El03 and 2002Pr12: 1H(30NA,30NA'G); measured (p,p') cross sections 
- 30NA2C  in inverse kinematics; 2006El03: deduced matter deformation parameter= 
- 30NA3C  0.32 4 and neutron deformation parameter=0.30 5; 2002Pr12: deduced     
- 30NA4C  Coulomb deformation parameter=0.41 10 and matter deformation parameter=
- 30NA5C  0.46 11; also deduced intrinsic quadrupole moment=0.051 15 b.          
- 30NA C                                                                         
- 30NA C  Production cross sections |J0.1 |mb measured in fragmentation of       
- 30NA2C  9BE(40AR+X): E=90^A MeV and 94^A MeV (2007No13). In 2006Kh08, cross    
- 30NA3C  section=2363 mb 28 at magnetic rigidity (B|r)=2.753 Tm, E=46.97 MeV/^A 
- 30NA4C  and cross section=2402 mb 29 at B|r=2.575 Tm, E=41.00 MeV/^A for       
- 30NA5C  SI(30NA,X) and related reduced strong absorption radius                
+ 30NA C  Production cross sections |J 0.1 |mb measured in fragmentation of      
+ 30NA2C  9BE(40AR+X): E=90A MeV and 94A MeV (2007No13). In 2006Kh08, cross      
+ 30NA3C  section=2363 mb 28 at magnetic rigidity (B|r)=2.753 Tm, E=46.97 MeV/A  
+ 30NA4C  and cross section=2402 mb 29 at B|r=2.575 Tm, E=41.00 MeV/A for        
+ 30NA5C  Si(28NI,X) and related reduced strong absorption radius                
  30NA6C  <r{-0}{+2}>=1.222 fm{+2} 10 are measured. The later one is used to     
  30NA7C  study the isospin dependence of the reduced strong absorption radius.  
  30NA C                                                                         
  30NA C  Mass measurement: 2006Ga04, 2002T012, 2001Lu17.                        
- 30NA CG           In 2006FuZX, 338.7 keV 7 and 423.6 keV 8 G-ray transitions   
- 30NA2CG are listed without placement.                                          
- 30NA C                                                                         
- 30NA C  ^Recent ^Structure ^Calculations: 2006Ko02, 2004Ge02, 2004Kh16,        
- 30NA2C  2004La24, 2004Ot02, 2004Ut03, 2002Ut02, 2001Ga46.                      
- 30NA C                                                                         
- 30NA C  All data from {+30}Ne B- DECAY                                         
  30NA  XA30NE B- DECAY                                                          
+ 30NA  XB1H(30NA,30NA'G)                                                        
+ 30NA  XCCOULOMB EXCITATION                                                     
+ 30NA CG E         From 30NE B- DECAY, except otherwise noted                   
  30NA CL E         From a least-squares fit to the G-ray energies.              
  30NA CL J$Based on {+30}Ne B- DECAY feeding from 0+ GS, except otherwise noted.
  30NA PN                                                                     6  
  30NA  L 0           2+                48 MS     2                              
+ 30NA2 L XREF=ABC                                                               
  30NA2 L MOMM1=+2.069 2                                                         
  30NA CL J$spin measured by LASER spectroscopy (1978Hu12), parity from shell    
  30NA2CL model systematics.                                                     
@@ -55,20 +38,36 @@
  30NA CL MOMM1$From 2000Ke09. Other value: +2.083 10 (1978Hu12)                 
  30NA2 L %B-=100$%B-N=30 4$%B-2N=1.15 25 (1984Gu19)$%B-A=5.5E-5 2 (1983De23)    
  30NA  L 150.62    20  1+                                                       
- 30NA CL J$strongly populated in {+30}Ne B- decay: LOGFT 4.04                   
+ 30NA2 L XREF=A                                                                 
+ 30NA CL J$strongly populated by 30NE B- decay with LOGFT GT 4.04               
  30NA  G 150.6      2  100                                                      
+ 30NA  L 360       13                                                           
+ 30NA2 L XREF=B                                                                 
+ 30NA  G 360       13  100                                                      
+ 30NA CG E         360G from a neutron knock-out channel: 1H(31NA,30NA). In     
+ 30NA2CG 2006FuZX a 338.7 keV 7 is reported for 30NA.                           
+ 30NA  L 424       3   (3+)                                                     
+ 30NA2 L XREF=BC                                                                
+ 30NA CL J$from comparison of experimental and ^MCSM calculated level energies. 
+ 30NA  G 424       3   100                                                      
+ 30NA CG E         433 keV 16 (Coulomb Excitation - 2002Pr12) and 403 keV 18 in 
+ 30NA2CG 1H(30NA,30NA'G) (2006El03). In 2006FuZX, a G-ray transition of         
+ 30NA2CG 423.6 keV 8 is listed for 30NA.                                        
  30NA  L 516.1      5  (2+)                                                     
+ 30NA2 L XREF=A                                                                 
  30NA  G 365.5     5   100                                                      
  30NA  L 926.0      6  (1+)                                                     
+ 30NA2 L XREF=A                                                                 
  30NA  G 410.0     5   100   16                                                 
  30NA  G 775       1   22    8                                                  
  30NA  L 2113.6     6  (1+)                                                     
+ 30NA2 L XREF=A                                                                 
  30NA  G 1597      1   100   20                                                 
  30NA  G 1963      1   100   20                                                 
  30NA  G 2114      1   80    20                                                 
                                                                                 
- 30NA    30NE B- DECAY                 2007TR08,1999RE16         ENSDF    200804
- 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-MAR-2008$CIT=ENSDF$                    
+ 30NA    30NE B- DECAY                 2007TR08,1999RE16         ENSDF    200810
+ 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-Sep-2008$CIT=ENSDF$                    
  30NA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
  30NA2 H CUT=1-Jan-1999$                                                        
  30NA C  2007Tr08: {+30}Ne was produced by 140 MeV/nucleon 48CA beam on BE      
@@ -107,4 +106,51 @@
  30NA  G 1597      1   5     1                                                  
  30NA  G 1963      1   5     1                                                  
  30NA  G 2114      1   4     1                                                  
+                                                                                
+ 30NA    1H(30NA,30NA'G)               2006EL03                  ENSDF    200810
+ 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-Sep-2008$CIT=ENSDF$                    
+ 30NA C  2006El03: 30NA beam was obtained from a primary 40AR beam at           
+ 30NA2C  94 MeV/nucleon bombarding a 0.5 mm thick target of 181TA; ^RIPS        
+ 30NA3C  fragment separator was used; energy loss, Time-of-Flight, and magnetic 
+ 30NA4C  rigidity were used for particle identification; the secondary 30NA beam
+ 30NA5C  at 50 MeV/nucleon hit the liquid hydrogen target; G-rays were detected 
+ 30NA6C  by an array of 146 NaI(Tl) scintillators, deduced matter deformation   
+ 30NA7C  parameter=0.32 4 and neutron deformation parameter=0.30 5. Also        
+ 30NA8C  reported EG from the 1H(31NA,30NAG) reaction channel.                  
+ 30NA CL E         From EG                                                      
+ 30NA CL J         From adopted levels.                                         
+ 30NA  L  0           2+                                                        
+ 30NA  L 360       13                                                           
+ 30NA  G 360       13                                                           
+ 30NA CG E$360G from a neutron knock-out channel: 1H(31NA,30NA)                 
+ 30NA  L 403       18 (3+)                                                      
+ 30NA  G 403       18                                                           
+                                                                                
+ 30NA    COULOMB EXCITATION            2008ET01,2002PR12         ENSDF    200810
+ 30NA  H TYP=FUL$AUT=M. S. BASUNIA$CUT=1-Sep-2008$CIT=ENSDF$                    
+ 30NA C  2008ET01: 30NA beam of 80.1 MeV/nucleon was produced from a 48CA       
+ 30NA2C  primary beam, 140 MeV/nucleon, bombarding a thick 9BE target; particles
+ 30NA4C  identified by energy loss and Time-of-Flight; Coulomb excitation of the
+ 30NA3C  secondary 30NA beam by a 209BI target; Measured EG using ^SeGA array of
+ 30NA5C  18 HPGe detectors.                                                     
+ 30NA C  2002PR12: 30NA beam of 55.6 MeV/nucleon was produced from a 48CA       
+ 30NA2C  primary beam, 80 MeV/nucleon, bombarding a thick 9BE target; particles 
+ 30NA3C  identified by charge determination and Time-of-Flight; Coulomb         
+ 30NA4C  excitation of the secondary 30NA beam by a 197AU target; G-rays were   
+ 30NA5C  detected by an array of 38 NaI(Tl) detectors; deduced Coulomb          
+ 30NA6C  deformation parameter=0.41 10 and matter deformation parameter=0.46 11;
+ 30NA7C  also deduced an intrinsic quadrupole moment=0.051 15 b.                
+ 30NA CG E         from 2008ET01                                                
+ 30NA  L 0.0          2+                                                        
+ 30NA CL J         from adopted levels                                          
+ 30NA  L 424       3  (3+)                                                      
+ 30NA CL J$from comparison of experimental and ^MCSM calculated level energies. 
+ 30NA CL           BE2UP=0.0147 21 (2008Et01), deduced from measured Coulomb    
+ 30NA2CL excitation cross section using predicted value of B(M1)(2+ GS to 3+)   
+ 30NA3CL =0.268. Predicted value of B(E2)=0.0168 (2008Et01). BE2UP=0.0130 +90-65
+ 30NA4CL (2002PR12), extracted from coupled-channels calculations that took into
+ 30NA5CL account both electromagnetic and nuclear contributions to the          
+ 30NA6CL scattering reaction.                                                   
+ 30NA  G 424       3                                                            
+ 30NA CG E         433 keV 16 (2002PR12)                                        
                                                                                 
