@@ -1,30 +1,36 @@
-179      COMMENTS                                                94NDS    199412
-179    H TYP=FUL$AUT=C. BAGLIN$CIT=NDS 72, 617 (1994)$CUT=1-Sep-1994$           
-179   C  TITL$NUCLEAR DATA SHEETS UPDATE FOR A=179                              
-179   c  AUTH$C. BAGLIN                                                         
-179   c  INST$Nuclear Science Division                                          
-179  #c       Lawrence Berkeley Laboratory                                      
-179  #c       1 Cyclotron Road                                                  
-179  #c       Berkeley, CA 94720, USA                                           
-179   c  ABST$Nuclear structure data pertaining to all nuclei with mass number  
-179  2c  A=179 have been compiled and evaluated, and incorporated into the      
-179  3c  ENSDF data file. Only new or significantly revised source data sets    
-179  4c  are published here, together with all adopted level and adopted |g-ray 
-179  5c  information for all A=179 isobars. This publication for A=179 may be   
-179  7c  used in conjunction with the previous (full) publication (E. Browne,   
-179  8c  {INuclear Data Sheets} {i55}, 483 (1988), cutoff date September 1987); 
-179  9c  please note, however, that data sets which are not published here may, 
-179  Ac  nevertheless, appear in revised form in the current ENSDF file.        
-179   c  CUT$Data received by September 1994 have been evaluated.               
-179   c  ACKN$The evaluator is grateful to L. Riedinger, F. Meissner and G.     
-179  2c  Dracoulis for making their data available prior to publication. The    
-179  3c  advice and assistance received from M.J. Martin (Nuclear Data Project, 
-179  4c  Oak Ridge National Laboratory) and from personnel of the Isotopes      
-179  5c  Project (Lawrence Berkeley Laboratory) are also gratefully             
-179  6c  acknowledged.                                                          
-179   c  FUND$Research sponsored by Office of Basic Energy Sciences, U.S.       
-179  xc  Department of Energy, under contract DE-AC03-76SF00098, and            
-179  xc  subcontract no. 4581110.                                               
+179      COMMENTS                                                09NDS    200902
+179    H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
+179   C  TITL$NUCLEAR DATA SHEETS FOR A=179                                     
+179   C  AUTH$Coral M. BAGLIN                                                   
+179   C  INST$Nuclear Science Division                                          
+179  #C       Lawrence Berkeley Laboratory                                      
+179  #C       1 Cyclotron Road                                                  
+179  #C       Berkeley, ^CA 94720, USA                                          
+179   C  ABST$Nuclear structure data pertaining to all nuclei with mass number  
+179  2C  A=179 (YB, LU, Hf, TA, W, RE, OS, IR, PT, AU, HG, TL)                  
+179  3C  have been compiled and evaluated, and incorporated into the            
+179  3C  ENSDF database.  This evaluation for A=179, which considers data       
+179  7C  available by 15 November 2008, supersedes the previous complete        
+179  8C  publication (E. Browne, {INuclear Data Sheets} {B55}, 483 (1988),      
+179  9C  cutoff September 1987) AND THE UPDATE-MODE PUBLICATION                 
+179  AC  (C. Baglin, {INuclear Data Sheets} {B72}, 617 (1994), cutoff date      
+179  BC  September 1994), AS WELL AS THE SUBSEQUENT EVALUATIONS OF TA, IR AND TL
+179  CC  BY ^C. Baglin (LITERATURE CUTOFF DATES January 2000, October 1998 AND  
+179  DC  February 2001, RESPECTIVELY).  THE NEWLY EVALUATED LITERATURE          
+179  EC  PROVIDES NEW COULOMB EXCITATION DATA FOR Hf, TRANSFER REACTION DATA FOR
+179  FC  Hf AND Ta, NEW INFORMATION ON Au AND Hg FROM |a DECAY AND SIGNIFICANT  
+179  GC  (HI,XNG) REACTION DATA FOR Hf, Ta, Re, Au AND Hg.  AT THE TIME OF THE  
+179  HC  1994 EVALUATION, NO G-RAY INFORMATION WAS AVAILABLE FOR Au OR Hg; THAT 
+179  IC  SITUATION HAS NOW CHANGED DRAMATICALLY, ALTHOUGH ADDITIONAL WORK ON    
+179  JC  DETAILS OF THE LOW-LYING STRUCTURE OF Au COULD BE INSTRUCTIVE.         
+179   C  CUT$Data received by 15 November 2008 have been evaluated.             
+179   C  ACKN$The evaluator is grateful to ^D. Jenkins, ^F.^G. Kondev, ^W.      
+179  2C  Mueller and ^C. Wheldon for making data available                      
+179  3C  prior to publication.  The evaluator thanks the reviewer of            
+179  4C  this evaluation for constructive comments.                             
+179   c  FUND$This work was supported by the Director, Office of Science,       
+179  +c  Office of Nuclear Physics of the U.S. Department of Energy under       
+179  +c  contracts DE-AC03-76SF00098 and DE-AC02-05CH11231.                     
 179   c  COMM$Throughout this evaluation, uncertainties in absolute |g-ray      
 179  2c  intensities are calculated using the method of Browne (1986Br21), and  
 179  4c  rotational band parameters are calculated using the energy equation:   
@@ -32,14 +38,19 @@
 179   c  E(J,K)=E{-0}+A[J(J+1)-K{+2}]+B[J(J+1)-K{+2}]{+2}+[A{-2K}+B{-2K}(J(J+1) 
 179  2c  -K{+2})][|d{-K,1/2}(-1){+J+1/2}(J+1/2)]                                
 179  #c                                                                         
-179  #c  where E{-0} and A are given in keV, B and B{-2K} in ev, and the        
-179  xc  decoupling constant, a=A{-2K}/A, is dimensionless. When A alone is     
-179  3c  given, B may be assumed to be 0. Fits were made using the lowest       
-179  4c  possible number of the lowest energy levels in the band.               
-179   C  CIT$NDS 72, 617 (1994)                                                 
+179  #c  where E{-0} and A are given in keV, B and B{-2K} in eV, and the        
+179  3c  decoupling parameter, a=A{-2K}/A, is dimensionless. When A alone is    
+179  4c  given, B may be assumed to be 0. Fits were made using the lowest       
+179  5c  possible number of the lowest-energy levels in the band, unless noted  
+179  6c  to the contrary.                                                       
+179  #C  THEORETICAL CONVERSION COEFFICIENT DATA ARE FROM RELATIVISTIC          
+179  2C  Dirac-Fock CALCULATIONS USING THE FROZEN-ORBITAL APPROXIMATION         
+179  3C  (2008KI07); THEY WERE GENERATED BY THE CODE BrIcc v2.2a                
+179  4C  (13-Jul-2008).                                                         
+179   C  CIT$NDS 110, 265 (2009)                                                
                                                                                 
-179      REFERENCES                                                       200007
-179    R 1946FL01 JOUR ZEENA 1 190                                              
+179      REFERENCES                                              09NDS    200902
+179    R 1946FL01 JOUR ZENAA 1 190                                              
 179    R 1950BU07 JOUR NATUA 165 149                                            
 179    R 1950WI67 JOUR PHRVA 80 495                                             
 179    R 1951BU25 JOUR PPSOA 64A 395                                            
@@ -102,7 +113,7 @@
 179    R 1970AR15 JOUR IANFA 34 702                                             
 179    R 1970BO10 JOUR CHDAA B270 1627                                          
 179    R 1970HA18 JOUR NUPAB A148 249                                           
-179    R 1970HU04 JOUR PRVCB C1 1845                                            
+179    R 1970HU04 JOUR PRVCA C1 1845                                            
 179    R 1970HU15 JOUR PRVCA C2 1447                                            
 179    R 1970JO16 JOUR PRLTA 25 599                                             
 179    R 1970KAZV REPT BMBW-FB K 70-19 P78                                      
@@ -142,11 +153,11 @@
 179    R 1976BE23 JOUR NUPAB A262 273                                           
 179    R 1976BE47 JOUR PYLBB 64B 147                                            
 179    R 1976BE62 JOUR IANFA 40 2080                                            
-179    R 1976HE03 JOUR NDSBA 17 287                                             
 179    R 1976HI07 JOUR PRVCA C13 2512                                           
 179    R 1976KR21 JOUR ADNDA 18 137                                             
 179    R 1976ME23 JOUR ZPAAD A278 365                                           
 179    R 1976ROYE THESIS L G Robinson,Indiana Univ,LBL                          
+179    R 1977AN02 JOUR PRLTA 38 327                                             
 179    R 1977BU23 JOUR PYLAA 62A 307                                            
 179    R 1978BE15 JOUR PYLBB 74B 211                                            
 179    R 1979HA10 JOUR NUPAB A318 29                                            
@@ -164,6 +175,7 @@
 179    R 1983SC24 JOUR ZPAAD 312 21                                             
 179    R 1983TA14 JOUR PRLTA 51 1633                                            
 179    R 1984MA41 JOUR NUPAB 427 205                                            
+179    R 1984SCZQ REPT GSI-84-3,Schneider                                       
 179    R 1984TA04 JOUR PRVCA 29 1830                                            
 179    R 1984TA10 JOUR PRVCA 30 350                                             
 179    R 1985RI09 JOUR ZPAAD 322 43                                             
@@ -183,24 +195,93 @@
 179    R 1991DR02 JOUR PYLBB 257 21                                             
 179    R 1991RY01 JOUR ADNDA 47 205                                             
 179    R 1991WA26 JOUR PRLTA 67 433                                             
-179    R 1992BAZO REPT LNPI 1990-1991 Annual,P65,Barabash                       
 179    R 1992BO19 JOUR ZPAAD 341 245                                            
 179    R 1992BO39 JOUR HYIND 75 307                                             
 179    R 1992BOZO CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PE50,B
-179    R 1992BOZS CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PB6,Bo
 179    R 1992BU12 JOUR NUPAB 550 179                                            
 179    R 1992BU14 JOUR PRVCA 46 1642                                            
-179    R 1992FI02 JOUR NDSBA 65 589                                             
-179    R 1993AU05 JOUR NUPAB 565 1                                              
 179    R 1993BA45 JOUR NUPAB 563 129                                            
 179    R 1993BO14 JOUR ZPAAD 345 171                                            
-179    R 1993JIZW PREPRINT Jin,5/21/93                                          
 179    R 1993ME13 JOUR PRVCA 48 2089                                            
-179    R 1993WAZW PREPRINT ANU-P/1122,Walker                                    
+179    R 1994AN14 JOUR ZPAAD 348 177                                            
+179    R 1994BA27 JOUR PRVCA 49 2843                                            
+179    R 1994JI07 JOUR HYIND 84 365                                             
 179    R 1994MU18 JOUR PYLBB 332 265                                            
 179    R 1994WA05 JOUR NUPAB 568 397                                            
-179    R 1995AU04 JOUR NUPAB 595 409                                            
+179    R 1994ZI04 JOUR PLRAA 50 1112                                            
 179    R 1995BI01 JOUR PRVCA 51 125                                             
+179    R 1995JI15 JOUR PLRAA 52 157                                             
 179    R 1996JI04 JOUR PRVCA 53 2106                                            
+179    R 1996LU07 JOUR ZPAAD 355 377                                            
+179    R 1996PA01 JOUR PRVCA 53 660                                             
+179    R 1996WA02 JOUR PRVCA 53 611                                             
+179    R 1996ZH35 JOUR NIMBE 108 354                                            
+179    R 1997CA16 JOUR PRLTA 78 3650                                            
+179    R 1997KO13 JOUR NUPAB 617 91                                             
+179    R 1997MO25 JOUR ADNDA 66 131                                             
+179    R 1997NE04 JOUR ZPAAD 358 267                                            
+179    R 1997ZH36 JOUR HYIND 108 483                                            
 179    R 1998AK04 JOUR NDSBA 84 1                                               
+179    R 1998BYZZ CONF Gatlinburg(Nuclear Structure '98) Contrib,P12,Byrne      
+179    R 1998GE13 JOUR ZAANE 3 225                                              
+179    R 1998TO14 JOUR PRVCA 58 1310                                            
+179    R 1999BA45 JOUR ZAANE 5 49                                               
+179    R 1999BO14 JOUR YAFIA 62,No 5,892                                        
+179    R 1999LE11 JOUR PRLTA 82 2476                                            
+179    R 1999LE52 JOUR PRVCA 60 054310                                          
+179    R 1999MU05 JOUR PRVCA 59 2009                                            
+179    R 1999PO09 JOUR PRVCA 59 R2979                                           
+179    R 1999RO28 JOUR BRSPE 63 734                                             
+179    R 1999SA40 JOUR APOBB 30 1393                                            
+179    R 1999VA07 JOUR NIMAE 422 874                                            
+179    R 1999VY01 JOUR JPGPE 25 767                                             
+179    R 2000KO48 JOUR PRVCA 62 044305                                          
+179    R 2000LE40 JOUR HYIND 127 71                                             
+179    R 2000MU06 JOUR PRVCA 61 044315                                          
+179    R 2000PO16 JOUR PRVCA 62 034303                                          
+179    R 2000POZY CONF St Andrews(Fission and Properties Neutron-Rich Nuclei) Pr
+179    R 2000RO41 JOUR HYIND 129 119                                            
+179    R 2000SA58 JOUR HYIND 129 303                                            
+179    R 2000SC32 JOUR PHSTB T88 72                                             
+179    R 2000WO13 JOUR APHPF 12 157                                             
+179    R 2001BA04 JOUR PRLTA 86 604                                             
+179    R 2001BA86 JOUR APOBB 32 2655                                            
+179    R 2001DE25 JOUR JRNCD 248 103                                            
+179    R 2001HI06 JOUR PRVCA 63 065502                                          
+179    R 2001KO13 JOUR NUPAB 682 487c                                           
+179    R 2001MAZV REPT GSI 2001-1,P13,Mayet                                     
+179    R 2001NE06 JOUR APOBB 32 1061                                            
+179    R 2001PF03 JOUR APOBB 32 2507                                            
+179    R 2001SA44 JOUR YAFIA 64,No 6,1210                                       
+179    R 2002BA19 JOUR NDSBA 95 49                                              
+179    R 2002GA14 JOUR FECAA 33 158                                             
+179    R 2002JE09 JOUR PRVCA 66 011301                                          
+179    R 2002JEZY PC D G JENKINS,10/09/2002                                     
+179    R 2002KO09 JOUR PYLBB 528 221                                            
+179    R 2002KOZW PC F Kondev,4/2002                                            
+179    R 2002PF01 JOUR PRVCA 65 064604                                          
+179    R 2002PO15 JOUR PTPSA 146 467                                            
+179    R 2002RO17 JOUR PRVCA 65 054310                                          
+179    R 2002TH12 JOUR PRVCA 66 054309                                          
+179    R 2003AU03 JOUR NUPAB 729 337                                            
+179    R 2003CA14 JOUR PYLBB 560 155                                            
+179    R 2003CH76 JOUR NUPAB 722 563c                                           
+179    R 2003CHZS PREPRINT Choi,12/2003                                         
+179    R 2004AN14 JOUR ADNDA 87 185                                             
+179    R 2004CH12 JOUR PRVCA 69 034310                                          
+179    R 2004KO58 JOUR ZAANE 22 23                                              
+179    R 2004MU16 JOUR PRVCA 69 064315                                          
+179    R 2004RA28 JOUR PRVCA 70 064308                                          
+179    R 2004SO08 JOUR PRVCA 69 037302                                          
+179    R 2004SO20 JOUR CPLEE 21 1243                                            
+179    R 2005BU07 JOUR NUPAB 750 185                                            
+179    R 2005CA43 JOUR JPGPE 31 S1599                                           
+179    R 2005CAZY CONF Santa Fe (Nucl Data for Sci and Technol) Proc,Vol1,P894  
+179    R 2006AN11 JOUR PRVCA 73 044324                                          
+179    R 2006BU19 JOUR NUPAB 778 125                                            
+179    R 2006MUZX BOOK Atlas of Neutron Resonances, 5ed., Elsevier              
+179    R 2006SZ05 JOUR NIMAE 564 655                                            
+179    R 2007CHZX REPT IAEA-STI/PUB/1263,Choi                                   
+179    R 2007HA05 JOUR PRVCA 75 034308                                          
+179    R 2008KI07 JOUR NIMAE 589 202                                            
                                                                                 
