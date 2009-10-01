@@ -1,444 +1,653 @@
-187RE    ADOPTED LEVELS, GAMMAS                                  91NDS    199102
-187RE  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
-187RE CL BAND(A)$5/2[402]?                                                      
-187RE CL BAND(B)$9/2[514]                                                       
-187RE CL BAND(C)$1/2[400]+5/2[402],2+                                           
-187RE CL BAND(D)$1/2[411]                                                       
-187RE CL BAND(E)$5/2[532]+9/2[514],2+                                           
-187RE CL BAND(F)$7/2[404]                                                       
-187RE CL BAND(G)$3/2[402]                                                       
-187RE CL BAND(H)$3/2[411]+1/2[411],2+                                           
-187RE CL BAND(I)$5/2[402],2+                                                    
-187RE CL BAND(J)$11/2[505]                                                      
-187RE CL BAND(K)$1/2[541]                                                       
+187RE    ADOPTED LEVELS, GAMMAS                                  09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
+187RE  Q      2.469 4  7356.810  5995.113  1655.521    2003AU03                 
+187RE C                                                                         
+187RE C  RE(N,N') - 1968SM03: Target: 37% 185RE and 63% 187RE, E AP 0.25-1.5    
+187RE2C  MEV. The observed peaks were assigned to 185RE or 187RE from           
+187RE3C  comparison of measured energies with known levels in each isotope.     
+187RE C                                                                         
+187RE CG E,RI      From 187W B- DECAY, except otherwise noted.                  
+187RE CG E(Z),RI(Z)$From 187RE(82SE,82SE'G).                                    
+187RE CG M,MR$From 187W B- DECAY (CE ICE measurements), except otherwise noted. 
+187RE CL E         From a least-squares fit to the adopted G-ray energies,      
+187RE2CL except otherwise noted.                                                
+187RE CL J         From ^L value in (A,T),(3HE,D), analyzing powers in          
+187RE2CL (t,ALPHA),(pol t,ALPHA); rotational band structure, and G-ray          
+187RE3CL multipolarity.                                                         
+187RE CL T$For methods - please see the source dataset, if not noted.           
+187RE CL BAND(A)$5/2+[402]                                                      
+187RE CL BAND(B)$9/2-[514]                                                      
+187RE CL E(C)      BAND 1/2+[400]+5/2+[402],2+                                  
+187RE CL E(D)      BAND 1/2+[411]                                               
+187RE CL E(E)      BAND 5/2-[532]+9/2-[514],2+                                  
+187RE CL E(F)      BAND 7/2+[404]                                               
+187RE CL E(G)      BAND 3/2+[402]                                               
+187RE CL E(H)      BAND 3/2+[411]+1/2+[411],2+                                  
+187RE CL E(I)      BAND 5/2+[402],2+                                            
+187RE CL E(J)      BAND 11/2-[505]                                              
+187RE CL E(K)      BAND 1/2-[541]                                               
+187RE CL E(L)      Band ^I: possible vibrational character                      
+187RE CL E(M)      BAND ^II: possible vibrational character                     
 187RE  XA187W B- DECAY                                                          
-187RE  XB187RE(G,G')                                                            
-187RE  XCRE(N,N')                                                               
+187RE  XB186W(A,T),186W(3HE,D)                                                  
+187RE  XC187RE(G,G')                                                            
 187RE  XD187RE(D,D') E=12.1 MEV                                                 
-187RE  XE188OS(T,A),(POL T,A)                                                   
-187RE  XF186W(A,T),186W(3HE,D)                                                  
-187RE  XGCOULOMB EXCITATION                                                     
-187RE  Q      2.64  4  7363.018  5996.518  1650.326    1985WA02                 
-187RE  L        0.0   5/2+              4.35E10 Y 13                        A   
-187RE2 L %B-=100$%A LT 0.0001                                                   
+187RE  XE187RE(82SE,82SE'G)                                                     
+187RE  XFCOULOMB EXCITATION                                                     
+187RE  XG188OS(T,A),(POL T,A)                                                   
+187RE PN                                                                     6  
+187RE  L        0.0   5/2+             4.33E+10 Y 7                         A   
 187REX L XREF=ABCDEFG                                                           
+187RE2 L %B-=100$%A LT 0.0001                                                   
 187REM L MOMM1=+3.2197 3$MOME2=+2.07 2                                          
-187RE CL MOMM1$from 1989Ra17 (NMR).                                             
-187RE CL MOME2$from 1989Ra17, from pionic and muonic x rays. Other              
-187RE2CL values: 2.24 50, +2.20 90 (1978LeZA), optical spectroscopy.            
+187RE CL MOMM1$from 1951Al11 (NMR). Same value by 1989Ra17 and 2005St24.        
+187RE CL MOME2$from 1981Ko11 (from pionic and muonic x rays). Same value by     
+187RE2CL 1989Ra17 and 2005St24.                                                 
+187RE CL           AVRSQ{+1/2}(187RE)=7.69 32 fm (magnetic) (1998LO04);         
+187RE2CL AVRSQ{+1/2}(187RE)=5.339 13 fm (charge) (2004An14).                    
 187RE CL %A$no ALPHAS observed for 1.5<EA<3.7 MEV, emulsion (1954Po24).         
-187RE CL T$from 1986Li11. Measured growth of 187OS daughter. Other values:      
-187RE2CL 4.56E+10 Y 12 (1983Lu09,1980Lu10),                                     
-187RE3CL 4.3E+10 Y 5 (1963Hi08), 6.2E+10 Y 7 (1958He06)                         
-187RE3CL from measurements of daughter growth; 3.5E+10 Y 4 (1984Na04),          
-187RE4CL 6.6E+10 Y 13 (1965Br12), 3.E+10 Y (1962Wa15) from specific activity    
-187RE5CL measurements. Specific activity measurements are expected to yield     
-187RE6CL systematically higher values because of unobserved decay to bound      
-187RE7CL states in the daughter. Other references: 1948Na01, 1948Su01, 1954Su45,
-187RE8CL 1954Hi35, 1954He79, 1954Di18, 1955Di16, 1957WaZZ, 1957WoZZ, and        
-187RExCL 1958Na08.                                                              
 187RE CL J$spin from optical and microwave spectroscopy (1976Fu06).             
-187RE2CL Parity from LOGF1UT=11.3 to 1/2-.                                      
-187RE  L    134.243 6 7/2+               11.0 PS 7                          A   
+187RE2CL Parity from L=2 (3HE,D) and angular distribution and analyzing power   
+187RE3CL in (Pol t,ALPHA).                                                      
+187RE CL T$weighted average of 4.12E+10 Y 11 (2001Ga01), 4.35E+10 Y 13          
+187RE2CL (1986Li11) and 4.56E+10 Y 12 (1983Lu09, 1980Lu10) - measured growth    
+187RE3CL of 187OS daughter. Other values: 4.3E+10 Y 4{-stat} 3{-syst}           
+187RE4CL (1999Al20), 4.3E+10 Y 5 (1963Hi08), 6.2E+10 Y 7 (1958He06) from        
+187RE5CL measurements of daughter growth; 3.5E+10 Y 4 (1984Na04), 6.6E+10 Y 13  
+187RE6CL (1965Br12), 3.E+10 Y (1962Wa15) from specific activity measurements.   
+187RE7CL T=4.5E+10 Y 3, from neutral 187RE decay to singly ionized 187OS        
+187RE8CL (1993As02). Fully ionized 187RE half-life T=32.9 Y 20 (1996Bo37);      
+187RE9CL Others: 33 Y 2 (1997No07), 31.2 Y +30-25 (1997We08), and 33 Y 6        
+187REzCL (1996Ki23).                                                            
+187RE  L 134.244    4 7/2+               10.6 PS 7                          A   
 187REX L XREF=ABCDEFG                                                           
 187REM L MOMM1=+1.9 9                                                           
-187RE CL MOMM1$from 1989Ra17, method not reported.                              
-187RE CL J$M1+E2 to 5/2+, E1(+M2) from 9/2-                                     
-187RE CL T$from COULOMB excitation. Other values: 10.4 PS 14                    
-187RE2CL (1960Mo18,MOSSBAUER) and 10.0 PS +10-14 (1963Bl12)(P,G).               
-187RE  G    134.243 6   100     M1+E2     +0.175 6       2.27                   
-187REB G BM1W=0.246 17$BE2W=169 16                                              
-187RE  L    206.244 7 9/2-              555.3 NS 17                         B   
-187REX L XREF=ABCEF                                                             
+187RE CL MOMM1$from 1989Ra17 and 2005St24 (perturbed angular correlations)      
+187RE CL J         134.2G M1+E2 to 5/2+.                                        
+187RE CL T$Weighted average of 11.1 PS 10 (COULOMB excitation), 10.4 PS 14      
+187RE2CL (1960Mo08,MOSSBAUER), and 10.0 PS +10-14 (1963Bl12, (P,G); in the      
+187RE3CL weighted average 10.0 PS 12 was used).                                 
+187RE  G 134.247   7    100    M1+E2     +0.175  6     2.20                     
+187RES G KC=1.80 3$LC=0.306 5$MC=0.0704 10$NC+=0.0201 3                         
+187RES G NC=0.01706 25$OC=0.00284 4$PC=0.000196 3                               
+187REB G BM1W=0.260 18$BE2W=179 17                                              
+187RE  L 206.2473  10 9/2-              555.3 NS 17                         B   
+187REX L XREF=ABCEG                                                             
 187REM L MOMM1=+5.11 9$MOME2=3.04 5                                             
-187RE CL MOMM1,MOME2$from 1989Ra17, differential perturbed angular correlations.
-187RE CL J$M2+E3 to 5/2+, E1(+M2) to 7/2+                                       
-187RE CL T$from 187W B- decay                                                   
-187RE  G     72.001 4     100 2 E1(+M2)   -0.008 11     0.904 23                
-187REB G BE1W=5.09E-7 19$BM2W LT 0.11                                           
-187RE  G    206.244 7    1.28 4 M2+E3     -0.07  1      3.44                    
-187REB G BM2W=0.0297 16$BE3W=2.1 7                                              
-187RE  L     303.13 8 (9/2)+               5.1 PS 8                         A   
-187REX L XREF=ACDEFG                                                            
-187RE CL J$E2 to 5/2+, band assignment.                                         
-187RE CL T$from COULOMB excitation                                              
-187RE  G     168.88 8    100 20 M1+E2     +0.168 7      1.19                    
-187REB G BM1W=0.36 12$BE2W=150 50                                               
-187RE  G     303.13 8      19 3 E2                      0.0862                  
-187REB G BE2W=54 16                                                             
-187RE  L       390  3 (11/2-)                                               B   
-187REX L XREF=CEF                                                               
-187RE CL J$L=5 in (A,T),(3HE,D), band assignment                                
-187RE  L   511.766 19 1/2+                15 PS  3                          C   
-187REX L XREF=ABCDEFG                                                           
-187RE CL J$L=0 in (A,T),(3HE,D)                                                 
-187RE CL T$unweighted average of 17 PS 6 (G,G') and 13 PS 3 (COULOMB excitation)
-187RE  G   511.765 19   100     E2                      0.0209                  
-187REB G BE2W=17 4                                                              
-187RE  L     581.99 4 (5/2)+                                                I   
-187REX L XREF=A                                                                 
-187RE CL J$M1+E2 from 3/2+. If G to 9/2- is correctly placed, JPI=5/2+.         
-187RE  G      70.22 3     10 AP                                                 
-187RE  G     375.74 4      3 AP                                                ?
-187RE CG M$this GAMMA would require M2 multipolarity which is not expected to   
-187RE2CG to compete strongly with M1+E2 transitions.                            
-187RE  G     581.99 4    100 AP                                                 
-187RE  L   589.136 23 3/2+                 1.4 PS GT                        C   
+187RE CL MOMM1,MOME2$from 1989Ra17 and 2005St24 (differential perturbed angular 
+187RE2CL correlations)                                                          
+187RE CL J$206.2G M2+E3 to 5/2+ state and 72.0G E1(+M2) to 7/2+ state.          
+187RE CL T$from 187W B- decay ((479G)(72G)t)                                    
+187RE  G     72.002 4     100 2 E1(+M2)   -0.008 11     0.904 23                
+187REB G BE1W=(1.70E-7 5)$BM2W=(0.010 +27-10)                                   
+187RE  G 206.247   1  91.13  12M2+E3     -0.07   1     3.35                     
+187RES G KC=2.53 4$LC=0.622 9$MC=0.1503 22$NC+=0.0431 6                         
+187RES G NC=0.0367 6$OC=0.00605 9$PC=0.000395 6                                 
+187REB G BM2W=0.707 14$BE3W=50 15                                               
+187RE  L 303.36     7  9/2+                5.2 PS 18                        A   
 187REX L XREF=ABDEFG                                                            
-187RE CL J$M1 to 1/2+ and M1+E2 to 5/2+                                         
-187RE CL T$from (G,G')                                                          
-187RE  G    77.370 20     5.8 9 M1                       11.2                   
+187RE CL J$168.5G M1+E2 to 7/2+ and 303 E2 to 5/2+.                             
+187RE CL T$from COULOMB excitation (using B(E2)|^=0.57 3 and adopted 303G       
+187RE2CL properties).                                                           
+187RE  G 168.5     4     100   M1+E2     +0.168  7     1.155  18                
+187RES G KC=0.951 15$LC=0.1573 25$MC=0.0361 6$NC+=0.01032 17                    
+187RES G NC=0.00875 14$OC=0.001461 23$PC=0.0001034 17                           
+187REB G BM1W=0.36 13$BE2W=1.5E+2 6                                             
+187RE  G 303               19 3E2                      0.0855                   
+187RES G KC=0.0566 8$LC=0.0221 3$MC=0.00542 8$NC+=0.001497 21                   
+187RES G NC=0.001296 19$OC=0.000195 3$PC=5.28E-6 8                              
+187RE CG E,RI      From Coulomb excitation.                                     
+187REB G BE2W=54 21                                                             
+187RE  L 388.63     7  (11/2-)                                              B   
+187REX L XREF=BEG                                                               
+187RE CL J$L=5 in (A,T), (3HE,D), band assignment.                              
+187RE  G 182.3     1   100                                                  Z   
+187RE  L 508.53     7 (11/2+)                                               A   
+187REX L XREF=E                                                                 
+187RE  G 204.9     1   100   3                                              Z   
+187RE  G 374.7     1   38.6  12                                             Z   
+187RE2 G FL=134.244                                                             
+187RE  L 511.768    7 1/2+                13 PS  3                          C   
+187REX L XREF=ABCDFG                                                            
+187RE CL J         L=0 in (A,T),(3HE,D).                                        
+187RE CL T$Weighted average of 17 PS 6 (G,G') and 13 PS 3 (COULOMB excitation). 
+187RE  G 511.76    1    100    E2                      0.0206                   
+187RES G KC=0.01572 22$LC=0.00378 6$MC=0.000900 13$NC+=0.000252 4               
+187RES G NC=0.000216 3$OC=3.41E-5 5$PC=1.558E-6 22                              
+187REB G BE2W=19 5                                                              
+187RE  L 581.99     3 (5/2+)                                                I   
+187REX L XREF=AF                                                                
+187RE CL J         36.4G from 3/2+ state.                                       
+187RE  G      70.2         5 AP                                                 
+187RE  G   375.93  13      3 AP                                                ?
+187RE CG M$this GAMMA would require M2 multipolarity which is not expected to   
+187RE2CG compete strongly with M1+E2 transitions.                               
+187RE  G     582         100 AP                                                 
+187RE  L 589.143   16 3/2+                 1.4 PS GT                        C   
+187REX L XREF=ABCDFG                                                            
+187RE CL J$77.4G M1 to 1/2+ state, 454.9G E2 to 7/2+ state, and 589G M1(+E2)    
+187RE2CL to 5/2+ state.                                                         
+187RE CL T         from (G,G').                                                 
+187RE  G 77.37     5     5.8 13M1                      10.77                    
+187RES G KC=8.90 13$LC=1.450 21$MC=0.332 5$NC+=0.0949 14                        
+187RES G NC=0.0804 12$OC=0.01351 19$PC=0.000986 14                              
 187REB G BM1W<1.0                                                               
-187RE  G   454.893 23   24.2 16 E2                      0.0279                  
+187RE  G 454.92    2    24.1 11E2                      0.0278                   
+187RES G KC=0.0206 3$LC=0.00544 8$MC=0.001304 19$NC+=0.000364 5                 
+187RES G NC=0.000313 5$OC=4.88E-5 7$PC=2.03E-6 3                                
 187REB G BE2W<40                                                                
-187RE  G   589.135 23     100 3 M1(+E2)                 0.028 13                
+187RE  G 589.06    5      100 1M1(+E2)                 0.027  13                
 187REB G BM1W<0.02 $BE2W<23                                                     
-187RE  L   618.362 20 3/2+                9.7 PS 8                          D   
-187REX L XREF=ABEF                                                              
-187RE CL T$from (G,G')                                                          
-187RE CL J$M1+E2 to 1/2+ and 5/2+                                               
-187RE  G    29.226 19  0.096 13 [M1]                      34.2                  
+187RES G KC=0.022 11$LC=0.0038 14$MC=0.0009 3$NC+=0.00025 9                     
+187RES G NC=0.00021 8$OC=3.5E-5 13$PC=2.3E-6 12                                 
+187RE  L 603.47     9 (13/2-)                                               B   
+187REX L XREF=E                                                                 
+187RE  G 214.8     1  100    13                                             Z   
+187RE  G 397.5     2    9    4                                              Z   
+187RE  L 618.369    8 (3/2+)              9.7 PS 8                          D   
+187REX L XREF=ABCG                                                              
+187RE CL T$from (G,G'). Other: LT 50 PS (187W B- DECAY-1974Da31 B(CEK 107G)t)   
+187RE CL J$106.6G M1+E2 to 1/2+ state and 36.4G M1+E2 to (5/2+) state.          
+187RE  G    29.23  3   0.079 17                                                 
 187REB G BM1W=0.078 13                                                          
-187RE  G      36.38 3  0.117 13 M1+E2     0.104  6      22.4                    
-187REB G BM1W=0.049 8$BE2W=160 30                                               
-187RE  G   106.596 12  0.417 13 M1+E2      0.6   1      4.13                    
-187REB G BM1W=0.0051 7$BE2W=66 18                                               
-187RE  G   484.119 20  0.274 13[E2]                     0.0238                  
-187RE  G   618.361 20  100.0 22 M1+E2      -0.49 16     0.0321                  
-187REB G BM1W=0.0069 11$BE2W=1.8 10                                             
-187RE  L   625.513 19 (1/2)+              534 PS 20                         D   
-187REX L XREF=ABE                                                               
-187RE CL J$M1 to 1/2+. If G to 7/2+ is correct, JPI=3/2+; however, band         
-187RE2CL assignment is consistent with 1/2+.                                    
-187RE CL T$from 187W B- decay                                                   
-187RE  G     7.150 14    0.31 6 M1(+E2)   0.02   LT      599  71                
-187REB G BM1W=0.077 20$BE2W<450                                                 
-187RE  G    113.747 8   7.09 20 M1                        3.69                  
-187REB G BM1W=0.00062 9                                                         
-187RE  G   491.269 20                                    0.03  3                
-187RE  G   625.511 19  100.0 23 E2                      0.0130                  
-187REB G BE2W=0.054 8                                                           
-187RE  L    647.23 17 (5/2)+                                                C   
-187REX L XREF=ADFG                                                              
-187RE CL J$L=2 in (A,T),(3HE,D), band assignment                                
+187RE  G 36.38     3   0.118 13M1+E2     0.12    6     21.6   6                 
+187RES G LC=16.6 5$MC=3.89 12$NC+=1.10 4                                        
+187RES G NC=0.94 3$OC=0.152 4$PC=0.00894 13                                     
+187REB G BM1W=0.051 8$BE2W=2.2E+2 23                                            
+187RE  G 106.596   13  0.408  9M1+E2     0.9     2     4.01   10                
+187RES G KC=2.82 19$LC=0.91 9$MC=0.220 22$NC+=0.061 6                           
+187RES G NC=0.053 6$OC=0.0081 7$PC=0.000304 22                                  
+187REB G BM1W=0.0039 9$BE2W=1.1E+2 3                                            
+187RE  G   484.15  3   0.276 13                                                 
+187RE  G 618.37    1   100.0 4 M1+E2     -0.50   25    0.0310 24                
+187RES G KC=0.0257 20$LC=0.00409 25$MC=0.00093 6$NC+=0.000267 16                
+187RES G NC=0.000226 14$OC=3.79E-5 24$PC=2.72E-6 22                             
+187REB G BM1W=0.0071 16$BE2W=1.9 16                                             
+187RE  L 625.516    8 (1/2+)              540 PS 11                         D   
+187REX L XREF=ACG                                                               
+187RE CL J$113.7G M1 to 1/2+ state. If 491.2G to 7/2+ state is correct,         
+187RE2CL JPI=3/2+; however, band assignment is consistent with 1/2+.            
+187RE CL T         from 187W B- decay.                                          
+187RE  G 7.1       3     0.28 7M1(+E2)   0.03    LE    6.6E2  20                
+187RES G MC=5.2E2 15$NC+=1.5E2 4                                                
+187RES G NC=1.2E2 4$OC=20 6$PC=1.16 16                                          
+187REB G BM1W>0.044$BE2W<1.2E+3                                                 
+187RE  G 113.746   8    7.00 10M1                      3.57                     
+187RES G KC=2.96 5$LC=0.475 7$MC=0.1087 16$NC+=0.0311 5                         
+187RES G NC=0.0264 4$OC=0.00443 7$PC=0.000323 5                                 
+187REB G BM1W=0.00061 15                                                        
+187RE  G   491.2       2.3   7                           0.03  3                
+187RE  G 625.52    1   100.0 5 E2                      0.01284                  
+187RES G KC=0.01007 15$LC=0.00212 3$MC=0.000500 7$NC+=0.0001406 20              
+187RES G NC=0.0001204 17$OC=1.92E-5 3$PC=1.007E-6 15                            
+187REB G BE2W=0.054 13                                                          
+187RE  L 647.26    15  5/2+                                                 C   
+187REX L XREF=ABDF                                                              
+187RE CL J$L=2 in (A,T),(3HE,D), band assignment.                               
 187RE  G     65.25 18                                                           
-187RE  G    647.23 17    100 46                                                 
-187RE  L   685.775 18 5/2-                6.1 PS 3                          E   
-187REX L XREF=AB                                                                
-187RE CL J$E2 to 9/2-, LOGFT=6.43 from 3/2-.                                    
-187RE CL T$from (G,G'). Other value: 10 PS 3 from 187W B- decay.                
-187RE  G     103.79 4   0.037 1 [E1]                    0.352                   
+187RE CG RI        not available.                                               
+187RE  G    647.30 25    100 33                                                 
+187RE  L 685.795    6 5/2-                6.1 PS 3                          E   
+187REX L XREF=AC                                                                
+187RE CL J$479.5G E2 to 9/2- state, 551.5G E1(+M2) to 7/2+ state, and 685.8G    
+187RE2CL E1(+M2) to 5/2+ GS.                                                    
+187RE CL T$from (G,G'). Other values: 11.5 PS 21 (187W B- decay), weighted      
+187RE2CL average of 10 PS 3 from 1974Da31 B(CEK 686G) and 13 PS 3               
+187RE2CL (1967Be62); 5.9 PS (1973SaZD).                                         
+187RE  G     103.8      0.032 1                                                 
 187REB G BE1W=5.6E-6 6                                                          
-187RE  G   479.531 17   80.0 16 E2                      0.0244                  
-187REB G BE2W=22.9 13                                                           
-187RE  G   551.532 18    18.6 4 E1(+M2)   +0.001 5     0.00603                  
-187REB G BE1W=1.87E-5 11 $BM2W LT 0.003                                         
-187RE  G   685.774 18  100.0 22 E1(+M2)   -0.008 13    0.00386                  
-187REB G BE1W=5.2E-5 3 $BM2W LT 0.14                                            
+187RE  G 479.53    1    80.1 3 E2                      0.0243                   
+187RES G KC=0.0183 3$LC=0.00461 7$MC=0.001102 16$NC+=0.000308 5                 
+187RES G NC=0.000265 4$OC=4.14E-5 6$PC=1.80E-6 3                                
+187REB G BE2W=22.9 12                                                           
+187RE  G 551.55    1   18.48  7E1(+M2)   +0.001  5     0.00599                  
+187RES G KC=0.00503 7$LC=0.000747 11$MC=0.0001690 24$NC+=4.80E-5 7              
+187RES G NC=4.07E-5 6$OC=6.75E-6 10$PC=4.65E-7 7                                
+187REB G BE1W=(1.86E-5 10)$BM2W=(0.0003 +28-3)                                  
+187RE  G 685.81    1   100.0 27E1(+M2)   -0.008  13    0.00384                  
+187RES G KC=0.00323 5$LC=0.000472 8$MC=0.0001068 18$NC+=3.03E-5 5               
+187RES G NC=2.58E-5 5$OC=4.29E-6 7$PC=3.02E-7 5                                 
+187REB G BE1W=(5.2E-5 3)$BM2W=(0.03 +11-3)                                      
 187RE  L     718.73 4                                                          ?
 187REX L XREF=A                                                                 
-187RE  G      93.22 3      59 9                                                ?
-187RE  G     100.37 3     100 9                                                ?
-187RE  L       743  4 (13/2+)                                               A   
-187REX L XREF=D                                                                 
+187RE  G      93.22 4      56 9                                                ?
+187RE  G    100.38 24     100 9                                                ?
+187RE  L 744.84     9 (13/2+)                                               A   
+187REX L XREF=DE                                                                
 187RE CL J$band assignment                                                      
-187RE  L      767.8 4 (7/2+)                                                F  ?
-187REX L XREF=AE                                                                
-187RE CL J$assigned in (T,A) and associated with level placed by                
-187RE2CL evaluator in 187W B- decay.                                            
-187RE  G      767.8 4   100                                                    ?
-187RE  L     772.90 4 (3/2,5/2)+         0.17 PS 2                          G   
-187REX L XREF=ABDEF                                                             
-187RE CL J$M1+E2 to 5/2+, G to 1/2+                                             
+187RE  G 236.4     1   100   3                                              Z   
+187RE  G 441.3     1   61.4  21                                             Z   
+187RE  L      767.8 4 (7/2+)                                                F   
+187REX L XREF=AG                                                                
+187RE CL J$assignment in the (T,A) from angular distributions.                  
+187RE  G      767.4 8   100                                                    ?
+187RE  L 772.876   19 (3/2+)             0.17 PS 2                          G   
+187REX L XREF=ABCDG                                                             
+187RE CL J$772.9G M1+E2 to 5/2+ GS, 261G to 1/2+ state.                         
 187RE CL T$from (G,G'). Other value: 0.18 PS 3 (1964La02,MOSSBAUER).            
-187RE  G     147.38 4           [M1,E2]                 1.4   4                 
-187RE CG RI$assumed to be negligible                                            
-187RE  G     154.53 4  0.384 13 [M1,E2]                  1.2   4                
-187RE  G     261.13 4    0.26 7 [M1,E2]                 0.25  11                
-187RE  G     638.65 4    0.08 3                                                 
-187RE  G     772.89 4     100 2 M1+E2       0.3  +2-3  0.0197 23                
-187REB G BM1W=0.25 4$BE2W LT 34                                                 
-187RE  L   816.564 19 (5/2+)                                                D   
-187REX L XREF=AEF                                                               
-187RE CL J$G's to 1/2+,7/2+, band assignment                                    
-187RE  G      43.67 4      20 6                                                 
-187RE  G     191.05 3                                                           
-187RE  G     198.20 3      17 4                                                 
-187RE  G     682.32 2     69 69                                                 
-187RE  G   816.562 19     100 7                                                 
-187RE  L        817 3 (7/2+)                                                D  ?
+187RE  G     147.3                                                              
+187RE CG RI        not available.                                               
+187RE  G     154.4     0.331 13                                                 
+187RE  G     261        0.26  7                                                 
+187RE  G    638.65 13   0.08 LT                                                 
+187RE  G 772.87    2   100.0  4M1(+E2)   0.4     +5-4  0.0190 15                
+187RES G KC=0.0158 13$LC=0.00244 16$MC=0.00056 4$NC+=0.000159 11                
+187RES G NC=0.000135 9$OC=2.27E-5 16$PC=1.67E-6 14                              
+187REB G BM1W=(0.24 9)$BE2W=(3.E+1 +6-3)                                        
+187RE  L 792.61     8 (13/2)                                                M   
 187REX L XREF=E                                                                 
-187RE CL J$assigned in (T,A). Assigned to 1/2[411] band by the                  
-187RE2CL evaluator. Previous assignment of 827 level to 7/2+ member of the      
-187RE3CL 1/2[411] band is inconsistent with the adopted spin of that level.     
-187RE  L    826.79 11 (3/2+,5/2+)                                               
-187REX L XREF=AD                                                                
-187RE CL J$G's to 1/2+,7/2+                                                     
-187RE  G    141.02 11    100 33                                                 
-187RE  G    201.28 11                                                           
-187RE  G    208.43 11      10 4                                                 
-187RE  G    692.55 11     21 13                                                 
-187RE  G    826.79 11     3.5 5                                                 
-187RE  L    844.86 12 (9/2)+             77 FS   GT                         I   
-187REX L XREF=ADG                                                               
-187RE CL J$COULOMB excitation                                                   
-187RE CL T$from COULOMB excitation. Note that adopted branchings yield          
-187RE2CL 54 PS 33 in conflict with resultant BE2W values.                       
-187RE  G    262.87 12    100 25 [E2]                   0.133                    
+187RE  G 404.0     1   100   4                                              Z   
+187RE  G 586.3     1   18    4                                              Z   
+187RE  L 816.562   19 (5/2+)                                                D   
+187REX L XREF=ABG                                                               
+187RE CL J$682.3G to 7/2+ state, 191G to (1/2+), and band assignment.           
+187RE  G      43.66 5    15  4                                                  
+187RE  G     191.1                                                              
+187RE  G    198.34 12    13  4                                                  
+187RE  G    682.34 20    54  54                                                 
+187RE  G   816.56  2    100  17                                                 
+187RE  L        817 3 (7/2+)                                                D   
+187REX L XREF=G                                                                 
+187RE  L 826.84    12 (3/2+,5/2+)                                               
+187REX L XREF=A                                                                 
+187RE CL J$201.3G to (1/2+) state, 693G to 7/2+ state.                          
+187RE  G    141.22       100                                                    
+187RE  G    201.3                                                               
+187RE  G    208.29 16   13    4                                                 
+187RE  G    693.06 22   21   13                                                 
+187RE  G    826.65 25     3.5 5                                                 
+187RE  L 839.55     9 (15/2-)                                               B   
+187REX L XREF=E                                                                 
+187RE  G 236.1     1   100   6                                              Z   
+187RE  G 450.9     1    47   6                                              Z   
+187RE  L 842.00    10 (7/2-,9/2+)                                           L   
+187REX L XREF=E                                                                 
+187RE CL J$708G to 7/2+ state and 842G to 5/2+ state, both states are member of 
+187RE2CL 5/2+[402] band; 453G to 11/2- state.                                   
+187RE  G 453.4     1   17    11                                             Z   
+187RE  G 707.8     3  100    11                                             Z   
+187RE  G 842.1     3   56    11                                             Z   
+187RE  L 844.7      4 (9/2+)             54 FS   34                         I   
+187REX L XREF=ADF                                                               
+187RE CL J$from COULOMB excitation. A large BE2W=1.3E+5 value weakens the       
+187RE2CL tentative assignment of this level or the (5/2+) of 582 keV level.     
+187RE CL T$from COULOMB excitation. Note that adopted branching yields          
+187RE2CL a large BE2W=1.3E+5.                                                   
+187RE  G    262.7        100 25                                                 
 187RE CG RI$the branching intensity for this transition appears to be too large 
-187RE2CG with respect to the apparent tansition probability BE2W=1.1E+5         
+187RE2CG with respect to the apparent transition probability BE2W=1.3E+5        
 187RE3CG for this GAMMA derived from the adopted branchings and BE2(844)=0.080. 
-187RE  G    638.61 12                                                          ?
-187RE  G    844.85 12    2.3 13 [E2]                                            
-187RE  L     864.64 3 3/2+                 1.5 PS 5                         H   
-187REX L XREF=ABE                                                               
-187RE CL J$M1+E2 to 1/2+ and 5/2+.                                              
-187RE CL T$from (G,G')                                                          
-187RE  G     178.86 3    4.1 16 [E1]                    0.0863                  
+187RE  G    638.65 13 30     LT                                                ?
+187RE  G    844.7  5     2.3 13                                                 
+187RE  L 864.556   10 3/2+                 1.5 PS 5                         H   
+187REX L XREF=ACG                                                               
+187RE CL J$239G M1+E2 to (1/2+) state, 246G M1(+E2) to 5/2+ GS, 246.2G M1+E2 to 
+187RE2CL 3/2+ state.                                                            
+187RE CL T         from (G,G').                                                 
+187RE  G     178.8       3.2 16                                                 
 187REB G BE1W=0.0005 3                                                          
-187RE  G   239.127 23   25.5 11 M1+E2       -0.6 2        0.38 4                
-187REB G BM1W=0.10 4$BE2W=270 160                                               
-187RE  G   246.278 19   35.4 13 M1+E2      +0.6  2       0.35  3                
-187REB G BM1W=0.13 5$BE2W=320 190                                               
-187RE  G     275.50 3   0.62 18                                                 
-187RE  G   352.874 22   0.46 18                                                 
-187RE  G     730.40 3    4.8 LT                                                ?
-187RE  G     864.64 3  100.0 24 M1(+E2)    -0.05 9     0.0156                   
-187REB G BM1W=0.012 4 $BE2W LT 0.08                                             
-187RE  L   879.459 18 (5/2)+             0.27 PS 9                          G   
-187REX L XREF=ABDEFG                                                            
-187RE CL J$M1(+E2) to 7/2+, LOGFT=8.07 from 3/2-, band assignment               
-187RE CL T$from 187RE(G,G') (1967La15)                                          
-187RE  G     106.56 4                                                          ?
-187RE  G     576.33 8     2.2 4                                                 
-187RE  G   745.214 18  100.0 22 M1(+E2)     0.9  LT     0.020  6                
-187REB G BM1W=0.11 5 $BE2W<56                                                   
-187RE  G   879.456 18   47.6 14 E2                     0.00620                  
-187REB G BE2W=20 7                                                              
-187RE  L    933.62 14 5/2-,7/2+                                                ?
+187RE  G 239.13    8    24.3 8 M1+E2     -0.53   16    0.37   4                 
+187RES G KC=0.30 4$LC=0.0574 9$MC=0.01340 20$NC+=0.00379 6                      
+187RES G NC=0.00324 5$OC=0.000527 11$PC=3.2E-5 4                                
+187REB G BM1W=0.11 4$BE2W=2.2E+2 13                                             
+187RE  G 246.20    4    33.2 24M1+E2     +0.50   15    0.34   4                 
+187RES G KC=0.27 3$LC=0.0525 10$MC=0.01224 18$NC+=0.00347 6                     
+187RES G NC=0.00296 5$OC=0.000482 12$PC=2.9E-5 4                                
+187REB G BM1W=0.14 6$BE2W=2.3E+2 14                                             
+187RE  G    275.61 12   0.65 16                                                 
+187RE  G   352.86  17   0.46 18                                                 
+187RE  G     730.32      4.8 LT                                                ?
+187RE  G 864.55    1   100.0 6 M1(+E2)   -0.05   9     0.0150 3                 
+187RES G KC=0.01253 22$LC=0.00191 4$MC=0.000435 8$NC+=0.0001246 21              
+187RES G NC=0.0001055 18$OC=1.78E-5 3$PC=1.325E-6 23                            
+187REB G BM1W=(0.012 4)$BE2W=(0.016 +60-16)                                     
+187RE  L 879.465   19 (5/2+)             0.27 PS 9                          G   
+187REX L XREF=ABCDFG                                                            
+187RE CL J$745G M1(+E2) to 7/2+ state, LOGFT=7.89 from 3/2-, band assignment.   
+187RE CL T$from 187RE(G,G') (1967La15), 0.17 PS 5 in Coulomb excitation.        
+187RE  G   106.596 13  8.40  18                                                ?
+187RE  G   576.31   8  2.2    3                                                 
+187RE  G 745.21    2   100.0 8 M1(+E2)   0.4     5     0.020  4                 
+187RES G KC=0.017 4$LC=0.0026 5$MC=0.00059 11$NC+=0.00017 3                     
+187RES G NC=0.000144 25$OC=2.4E-5 5$PC=1.8E-6 4                                 
+187REB G BM1W=(0.11 6)$BE2W=(12 +28-12)                                         
+187RE  G 879.44    5    46.4 3 E2                      0.00614                  
+187RES G KC=0.00498 7$LC=0.000891 13$MC=0.000206 3$NC+=5.85E-5 9                
+187RES G NC=4.98E-5 7$OC=8.14E-6 12$PC=5.00E-7 7                                
+187REB G BE2W=18 6                                                              
+187RE  L    933.62 14 (5/2-,7/2+)                                               
 187REX L XREF=A                                                                 
-187RE CL J$G to 9/2-, LOGFT=8.72 from 3/2-                                      
-187RE  G      165.8 4     2.3 9                                                ?
-187RE  G    727.38 14    100 29                                                ?
-187RE  G    933.62 14     36 14                                                ?
+187RE CL J$727G to 9/2- state.                                                  
+187RE  G      165.7 4     2.3 8                                                ?
+187RE  G    727.22       100                                                   ?
+187RE  G    933.80        31                                                   ?
 187RE  L       948  3 (1/2+)                                                    
-187REX L XREF=E                                                                 
-187RE CL J$assigned in (T,A)                                                    
-187RE  L     960.18 5 (5/2+)                                                H   
+187REX L XREF=G                                                                 
+187RE CL J         assignment from (T,A).                                       
+187RE  L 960.17     5 (5/2+)                                                H   
 187REX L XREF=A                                                                 
-187RE CL J$proposed assignment from 187W B- decay. Suggested admixture with     
-187RE2CL 1/2[411] band from (T,A). Band assignment.                             
-187RE  G    115.32 12     100 5                                                 
-187RE  G     825.93 5     4.5 7                                                 
-187RE  G     960.17 5   25.3 16                                                 
-187RE  L      969.3 4 3/2+,5/2,7/2+                                            ?
+187RE CL J$from comparison with the calculated level energy assuming a GS band  
+187RE2CL member - proposed in 187W B- decay (1976Br09).                         
+187RE  G    115.5         100 6                                                 
+187RE  G    825.95 25     5.0 8                                                 
+187RE  G    960.17 5    28.2 17                                                 
+187RE  L      969.3 4 (3/2+,5/2,7/2+)                                          ?
 187REX L XREF=A                                                                 
-187RE CL J$G to 7/2+, populated with LOGFT=8.60 from 3/2-                       
-187RE  G      835.0 4      21 7                                                ?
-187RE  G      969.3 4    100 33                                                ?
+187RE CL J$835.5G to 7/2+ state.                                                
+187RE  G   835.55          21                                                  ?
+187RE CG RI        uncertainty not available.                                   
+187RE  G   968.78        100                                                   ?
+187RE CG RI        uncertainty not available.                                   
 187RE  L       979  3 (5/2+)                                                    
-187REX L XREF=E                                                                 
-187RE CL J$assignment from (T,A)                                                
-187RE  L   1000.93 12 5/2-,7/2+                                                ?
+187REX L XREF=G                                                                 
+187RE CL J         assignment from (T,A).                                       
+187RE  L   1000.93 12 (5/2-,7/2+)                                              ?
 187REX L XREF=A                                                                 
-187RE CL J$G to 9/2-, LOGFT=8.41 from 3/2-                                      
-187RE  G     40.76 12    8.1 22                                                ?
-187RE  G    794.69 12    100 33                                                ?
-187RE  G   1000.93 12      18 6                                                ?
+187RE CL J         794.8G to 9/2- state.                                        
+187RE  G     40.75 20    8.7 25                                                ?
+187RE  G    794.80       100                                                   ?
+187RE CG RI        uncertainty not available.                                   
+187RE  G   1000.82        19                                                   ?
+187RE CG RI        uncertainty not available.                                   
 187RE  L    1003.14 5                                                          ?
 187REX L XREF=A                                                                 
-187RE  G     123.68 5    100 17                                                ?
-187RE  G     138.50 5      17 4                                                ?
-187RE  L      1079  3 1/2,3/2                                                   
-187REX L XREF=F                                                                 
-187RE CL J$L=0,1 in (A,T),(3HE,D)                                               
-187RE  L      1126  3 3/2+,5/2+                                                 
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
-187RE  L      1163  3  3/2+,5/2+                                                
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
-187RE  L    1190.47 5 (5/2+)                                                    
-187REX L XREF=ADE                                                               
-187RE CL J$G to (9/2+), LOGFT=7.71 from 3/2-                                    
-187RE  G    345.62 12                                                           
-187RE  G     373.91 5      20 7                                                ?
-187RE  G     564.96 5    100 36                                                 
-187RE  G    1056.23 5     1.9 5                                                 
-187RE  G    1190.47 5   1.80 23                                                 
-187RE  L       1200 3 (9/2-)                                                K   
-187REX L XREF=DEF                                                               
-187RE CL J$L=(5) in (A,T),(3HE,D), band assignment                              
-187RE  L      1210  2 (11/2-)                                               J   
-187REX L XREF=EF                                                                
-187RE CL J$L=(5) in (A,T),(3HE,D), band assignment                              
-187RE  L   1220.91 18                                                           
-187REX L XREF=A                                                                 
-187RE  G    573.68 13    100 32                                                ?
-187RE  G   1086.66 18      16LT                                                ?
-187RE  G   1220.90 18     33 10                                                 
-187RE  L    1230.11 4 3/2+,5/2+                                                 
-187REX L XREF=A                                                                 
-187RE CL J$G's to 1/2+,7/2+                                                     
-187RE  G     611.74 4       6 3                                                 
-187RE  G     640.97 5    100 38 (M1+E2)                                         
-187RE  G    1095.86 4   0.24 LT                                                ?
-187RE  G    1230.10 4     3.7 4                                                 
-187RE  L      1233  3   (5/2)-                                              K   
-187REX L XREF=EF                                                                
-187RE CL J$L=3 in (A,T),(3HE,D) and band assignment                             
-187RE  L      1266  3                                                           
-187REX L XREF=F                                                                 
-187RE  L      1286  3                                                           
-187REX L XREF=F                                                                 
-187RE  L      1343  3                                                           
-187REX L XREF=F                                                                 
-187RE  L      1380  3                                                           
-187REX L XREF=F                                                                 
-187RE  L      1423  3                                                           
-187REX L XREF=F                                                                 
-187RE  L      1458  6                                                           
+187RE  G  123.66   12    56  13                                                ?
+187RE  G  138.50    5    100 38                                                ?
+187RE  L 1015.13   10 (15/2+)                                               A   
 187REX L XREF=E                                                                 
-187RE  L      1487  3 (5/2)+                                                    
-187REX L XREF=EF                                                                
-187RE CL J$L=2 in (A,T),(3HE,D). Assignment from (T,A).                         
+187RE  G 270.2     1   100   4                                              Z   
+187RE  G 506.7     1   82.2  22                                             Z   
+187RE  L 1034.11    9 (9/2-,11/2+)                                          L   
+187REX L XREF=E                                                                 
+187RE  G 192.3     2  100    50                                             Z   
+187RE  G 645.4     1  100    10                                             Z   
+187RE  G 731.2     2   35    10                                             Z   
+187RE  G 899.9     2   85    5                                                  
+187RE  L 1042.56    9 (15/2)                                                M   
+187REX L XREF=E                                                                 
+187RE  G 249.9     1  100    10                                             Z   
+187RE  G 439.1     1  57     5                                              Z   
+187RE  L      1079  3 1/2,3/2                                                   
+187REX L XREF=B                                                                 
+187RE CL J         L=(0,1) in (A,T),(3HE,D).                                    
+187RE  L 1106.75   10 (17/2-)                                               B   
+187REX L XREF=E                                                                 
+187RE  G 267.2     1   100   4                                              Z   
+187RE  G 503.3     1   50    4 (E2)                    0.0215               Z   
+187RE CG M         From (82SE,82SE'G)                                           
+187RES G KC=0.01633 23$LC=0.00397 6$MC=0.000948 14$NC+=0.000265 4               
+187RES G NC=0.000228 4$OC=3.58E-5 5$PC=1.616E-6 23                              
+187RE  L      1126  3 3/2+,5/2+                                                 
+187REX L XREF=B                                                                 
+187RE CL J$L= (2) in (A,T),(3HE,D)                                              
+187RE  L      1163  3  3/2+,5/2+                                                
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
+187RE  L 1190.45    5 (5/2+)                                                    
+187REX L XREF=ADG                                                               
+187RE CL J$345.7G to (9/2+) state, LOGFT=7.71 from 3/2-.                        
+187RE  G    345.7                                                               
+187RE  G    374.31 14    20   7                                                ?
+187RE  G    564.62 19    100 36                                                 
+187RE  G   1056.24  5     1.9 5                                                 
+187RE  G   1190.38 12   1.80 20                                                 
+187RE  L       1200 3 (9/2-)                                                K   
+187REX L XREF=BDG                                                               
+187RE CL E         From (T,A),(POL T,A).                                        
+187RE CL J$L=(5) in (A,T),(3HE,D), band assignment.                             
+187RE  L   1209.5  21 (11/2-)                                               J   
+187REX L XREF=BG                                                                
+187RE CL E         Weighted average of 1208 3 (T,A),(POL T,A) and               
+187RE2CL 1211 3 (A,T),(3HE,D).                                                  
+187RE CL J         L=(5) in (A,T),(3HE,D), band assignment.                     
+187RE  L 1220.80   25                                                           
+187REX L XREF=A                                                                 
+187RE  G    573.71 14    100 32                                                ?
+187RE  G   1086.6  18      16LT                                                ?
+187RE  G   1220.80 25     33 10                                                 
+187RE  L 1230.12    4 (3/2+,5/2+)                                               
+187REX L XREF=A                                                                 
+187RE CL J$Both 612.9G to 3/2+ state, 641G to 3/2+ state, and 1095.9G to 7/2+   
+187RE2CL state.                                                                 
+187RE  G    612.9   4    7    4                                                 
+187RE  G 641.1           100 36                                                 
+187RE  G    1095.9      0.27 LT                                                ?
+187RE  G    1230.10 4   4.4  5                                                  
+187RE  L    1232.5 21   (5/2-)                                              K   
+187REX L XREF=BG                                                                
+187RE CL E         Weighted average of 1232 3 (T,A),(POL T,A) and               
+187RE2CL 1233 3 (A,T),(3HE,D).                                                  
+187RE CL J$L=(3) in (A,T),(3HE,D) and band assignment.                          
+187RE  L 1257.21   12 (11/2-,13/2+)                                         L   
+187REX L XREF=E                                                                 
+187RE  G 223.5     2   100   8                                              Z   
+187RE  G 748.6     2   29    8                                              Z   
+187RE  G 868.5     2   50    4                                              Z   
+187RE  G 953.2     4   21    13                                             Z   
+187RE  L      1266  3                                                           
+187REX L XREF=B                                                                 
+187RE  L      1286  3                                                           
+187REX L XREF=B                                                                 
+187RE  L 1310.04   11 (17/2+)                                               A   
+187REX L XREF=E                                                                 
+187RE  G 294.9     1   100   8                                              Z   
+187RE  G 565.2     1   100   8                                              Z   
+187RE  L 1319.00   10 (17/2)                                                M   
+187REX L XREF=E                                                                 
+187RE CL J         From band assignment                                         
+187RE  G 276.4     1   100   7                                              Z   
+187RE  G 526.4     1   40    7                                              Z   
+187RE  L      1343  3                                                           
+187REX L XREF=B                                                                 
+187RE  L 1383.55   12 (19/2-)                                               B   
+187REX L XREF=B(1380)E                                                          
+187RE  G 276.8     1   100   12                                             Z   
+187RE  G 544.0     1   54.2  17                                             Z   
+187RE  L      1423  3                                                           
+187REX L XREF=B                                                                 
+187RE  L      1458  6                                                           
+187REX L XREF=G                                                                 
+187RE  L 1474.33   11 (19/2-)          3 NS      LT                             
+187REX L XREF=E                                                                 
+187RE CL J$367.6G and 634.8G feeding (17/2-) and (15/2-) states, respectively,  
+187RE2CL members of 9/2-[514] band; and (M1,E1) and from multipolarity          
+187RE3CL assumptions for 155G and 207G using intensity balance at this level. A 
+187RE4CL possible configuration for the KPI=19/2- state:                        
+187RE5CL |p{5/2+[402]}~#|n7-{3/2-[512] 11/2+[615]}                              
+187RE CL T         From (82SE,81SEG)                                            
+187RE  G 155.2     2   21    21(M1,E1)                 0.8    7             Z   
+187RES G KC=0.7 6$LC=0.11 9$MC=0.024 21$NC+=0.007 6                             
+187RES G NC=0.006 5$OC=0.0010 9$PC=7.E-5 7                                      
+187RE CG M$From the intensity balance at the 1474 keV level and intensity ratio 
+187RE2CG of 155G and 207G assuming multipolarities for 368G M1 and 635G E2 in   
+187RE3CG 187RE(82SE,82SE'G).                                                    
+187RE  G 367.6     1   100   5 (M1)                    0.1378               Z   
+187RES G KC=0.1146 16$LC=0.0180 3$MC=0.00410 6$NC+=0.001175 17                  
+187RES G NC=0.000995 14$OC=0.0001675 24$PC=1.233E-5 18                          
+187RE CG M         Assumed in 187RE(82SE,82SE'G) (2003Sh13).                    
+187REB G BM1W>9.4E-5                                                            
+187RE  G 634.8     1   5     4 (E2)                    0.01241              Z   
+187RES G KC=0.00976 14$LC=0.00204 3$MC=0.000480 7$NC+=0.0001350 19              
+187RES G NC=0.0001156 17$OC=1.85E-5 3$PC=9.76E-7 14                             
+187RE CG M         Assumed in 187RE(82SE,82SE'G) (2003Sh13).                    
+187REB G BE2W>0.00092                                                           
+187RE  L      1487  3 (5/2+)                                                    
+187REX L XREF=BG                                                                
+187RE CL E         Weighted average of 1484 6 (T,A),(POL T,A) and               
+187RE2CL 1488 3 (A,T),(3HE,D).                                                  
+187RE CL J$L=(2) in (A,T),(3HE,D). Assignment from (T,A).                       
 187RE  L      1506  3 3/2,5/2,7/2                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2,3 in (A,T),(3HE,D)                                               
+187REX L XREF=B                                                                 
+187RE CL J$L=(2,3) in (A,T),(3HE,D).                                            
+187RE  L 1510.94   17 (13/2-,15/2+)                                         L   
+187REX L XREF=E                                                                 
+187RE  G 253.8     2   100   6                                              Z   
+187RE  G 907.4     2   39    6                                              Z   
 187RE  L      1546  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
 187RE  L      1608  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
+187RE  L 1638.84   14 (19/2+)                                               A   
+187REX L XREF=E                                                                 
+187RE  G 328.8     1    100  6                                              Z   
+187RE  G 623.7     2    67   12                                             Z   
 187RE  L      1640 AP                                                           
 187REX L XREF=D                                                                 
 187RE  L      1650 AP                                                           
 187REX L XREF=D                                                                 
-187RE  L      1661  6 (1/2-,3/2+,5/2-)                                          
+187RE  L      1661  6 (3/2+)                                                    
+187REX L XREF=G                                                                 
+187RE CL J$(3/2+) is the most likely from (T,A), (pol T,A) (1977Hi06) -         
+187RE2CL (1/2,5/2)- are less likely assignments.                                
+187RE  L 1673.94   15 (21/2-)                                               B   
 187REX L XREF=E                                                                 
-187RE CL J$assignment from (T,A)                                                
+187RE  G 290.4     1  100                                                   Z   
+187RE  G 567                                                                Z   
+187RE CG RI        not reported.                                                
+187RE  L 1681.63   15 (19/2+)          114 NS    23                             
+187REX L XREF=E                                                                 
+187RE CL J         207G (E1) to (19/2-) state. Possible KPI=19/2+ configuration:
+187RE2CL |p(9/2-[514])~#|n5-(-1/2-[510] 11/2+[615]).                            
+187RE CL T         Determined from a time difference spectrum between the 329G  
+187RE2CL and the 215G, 207G, and 329G (82SE,81SEG).                             
+187RE  G 207.3     1    100    (E1)                    0.0589               Z   
+187RES G KC=0.0487 7$LC=0.00784 11$MC=0.00179 3$NC+=0.000502 7                  
+187RES G NC=0.000428 6$OC=6.92E-5 10$PC=4.13E-6 6                               
+187RE CG M$From the intensity balance at the 1474 keV level and intensity ratio 
+187RE2CG of 155G and 207G assuming multipolarities for 368G M1 and 635G E2.     
+187REB G BE1W=1.9E-7 4                                                          
 187RE  L      1683  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
 187RE  L      1713  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
 187RE  L      1736  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
 187RE  L      1789  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
 187RE  L      1790  6 (11/2-)                                                   
-187REX L XREF=E                                                                 
-187RE CL J$assignment in (T,A)                                                  
+187REX L XREF=G                                                                 
+187RE CL J$assignment in (T,A), 11/2- member of the 7/2-[523] band (1977Hi06).  
 187RE  L      1808  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
 187RE  L      1836  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
+187RE  L 1870.53   18                                                           
+187REX L XREF=E                                                                 
+187RE  G 188.9     1   100                                                  Z   
 187RE  L      1876  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
 187RE  L      1905  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
 187RE  L      1922  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
-187RE  L      1948  3 1/2+                                                      
-187REX L XREF=F                                                                 
-187RE CL J$L=0 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
+187RE  L      1948  3 (1/2+)                                                    
+187REX L XREF=B                                                                 
+187RE CL J         L=(0) in (A,T),(3HE,D).                                      
 187RE  L      1963  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
+187RE  L 1981.74   17 (21/2+)                                               A   
+187REX L XREF=E                                                                 
+187RE  G 342.9     1   100                                                  Z   
 187RE  L      1990  3 (3/2+,5/2+)                                               
-187REX L XREF=F                                                                 
-187RE CL J$L=2 in (A,T),(3HE,D)                                                 
+187REX L XREF=B                                                                 
+187RE CL J         L=(2) in (A,T),(3HE,D).                                      
 187RE  L      2109  3                                                           
-187REX L XREF=F                                                                 
+187REX L XREF=B                                                                 
+187RE  L 2199.63   21                                                           
+187REX L XREF=E                                                                 
+187RE  G 329.1     1    100                                                 Z   
                                                                                 
-187RE    187W B- DECAY                                           91NDS    199102
-187RE  H TYP=ERR$AUT=T. Burrows$COM=added SOME FL= $                            
-187RE  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187RE  H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
-187RE D  CORRECTED NUCID ON LAST H RECORD (TWB. 19990323)                       
-187RE D  ADDED "FL=" TO 864.55G (TWB. 19990323)                                 
+187RE    187W B- DECAY                 1979YA14,1976BR09,1966RE0109NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
+187RE C  Measurements: 1986Ha21, 1983Si18, 1979Ya14, 1976Br09, 1974HeYW,        
+187RE2C  1970He14, 1969GuZW, 1966Wi17, 1966Re01, 1965Se03, 1965Fu08,            
+187RE3C  1965Bi07, 1963Ha26, 1963Ma08, 1963Mi15, 1962Bi08, 1962St21, 1960Ar03,  
+187RE4C  1960Dz04, 1960Ga11, 1958Ve35, 1957Ma16, 1957Du49, 1953Co11, and        
+187RE5C  1952Mu45.                                                              
+187RE C                                                                         
 187RE C  The 187W B- decay scheme is a synthesis of several papers which are    
-187RE2C  not fully consistent. The evaluator has noted some of the              
-187RE3C  problems in the comments. The intense transitions agree well in        
-187RE4C  most references, but there is considerable disagreement about the      
-187RE5C  existence and placement of many weak transitions. This decay           
-187RE6C  scheme places as many transitions as possible, indicating most         
-187RE7C  uncertainties as questionable levels or transitions. Presumably,       
-187RE8C  numerous weak transitions were unobserved.                             
-187RE CG E,RI$Weighted average of 1966Re01 (cryst), 1974HeYW (GELI), 1976Br09   
-187RE2CG (GELI), 1979Ya14 (GELI), 1983Si18 (GELI), and 1986Ha21 (GELI).         
-187RE3CG Default uncertainty DE=1 KEV and DRI=20% assumed when not given.       
-187RE4CG Other measurements: 1952Mu45, 1953Co11,                                
-187RE5CG 1957Du49, 1957Ma16, 1958Ve35, 1960Ar03, 1960Dz04, 1960Ga11 (cryst),    
-187RE6CG 1962Bi08, 1962St21, 1963Ha26, 1963Ma08, 1963Mi15, 1965Bi07, 1965Fu08,  
-187RE7CG 1965Se03, 1966Wi17, 1969GuZW, and 1970He14.                            
-187RE CG M$From CE measurements of 1963Ha26, 1966Wi17, 1966Wi17,                
-187RE2CG 1970He14, 1971Br45, and 1979Ya14. ICE's of 1966Wi17 and 1971Br45 have  
-187RE3CG been renormalized to KC(480)=0.0183 (E2 theory) and compared           
-187RE4CG to the adopted GAMMA ray intensities.                                  
-187RE CG MR$From CE data, GG(THETA), G(THETA) polarized 187W, and 187RE         
-187RE2CG COULOMB excitation data.                                               
-187RE CB IB$From decay scheme except where indicated. Direct measurement from   
-187RE2CB BG coincidence measurements of 1970He14 agree well with these results  
-187RE3CB and are given in comments.                                             
-187RE CG E(B,F)$Tentative assignment to 187W decay by 1976Br09 on the basis     
+187RE2C  not fully consistent. The intense transitions agree well in            
+187RE4C  most references, but considerable disagreement exists for many weak    
+187RE5C  transitions in observation and placement in the decay scheme.          
+187RE C                                                                         
+187RE CB IB        From decay scheme except where indicated. Direct measurement 
+187RE2CB from BG coincidence measurements of 1970He14 agree well with these     
+187RE3CB results and are given in comments.                                     
+187RE CB IB(A)     From 1970He14, except otherwise noted.                       
+187RE CG E,RI      From 1976Br09, except otherwise noted.                       
+187RE CG E(Y)      From 1966Re01.                                               
+187RE CG E(X),RI(X)$From 1986Ha21.                                              
+187RE CG E(Z)      From 1986Ha21                                                
+187RE CG E(W)      Weighted average of 1966Re01 and 1976Br09.                   
+187RE CG E(V)      From 1983Si18.                                               
+187RE CG E(U)      Weighted average of 1983Si18 and 1976Br09.                   
+187RE CG E(T),RI(T)$From 1979Ya14.                                              
+187RE CG E(B,F)    Tentative assignment to 187W decay by 1976Br09 on the basis  
 187RE2CG of approximate half-life.                                              
-187RE CG E(C)$Observed only in coincidence                                      
-187RE CG E(F)$Placed in the decay scheme by the evaluator on the basis of       
+187RE CG E(C)      Observed only in coincidence.                                
+187RE CG E(F)      Placed in the decay scheme by the evaluator on the basis of  
 187RE2CG energy sums.                                                           
-187RE CG E(E)$Observed only by 1979Ya14 and not confirmed by 1986Ha21.          
-187RE CG TI(G)$From CEG data of 1965Bi07, the intensity of the 70.2G and 582G   
-187RE2CG deexciting the 582 level are about equal. The total intensity for      
+187RE CG E(E)      Observed only by 1979Ya14 and not confirmed by 1986Ha21.     
+187RE CG RI(S)     Weighted average of 1983Si18 and 1976Br09.                   
+187RE CG RI(R)     Weighted average of 1983Si18 and 1986Ha21.                   
+187RE CG RI(Q)     From 1986Ha21.                                               
+187RE CG RI(P)     From 1999Mb04.                                               
+187RE CG TI(G)     From CEG data of 1965Bi07, the intensity of the 70.2G and    
+187RE2CG 582G deexciting the 582 level are about equal. The total intensity for 
 187RE3CG these transitions has been calculated assuming an intensity balance    
 187RE4CG at the 582 level.                                                      
-187RE CB IB(A)$From 1970He14                                                    
-187RE CG           Experimental and theoretical AUGER-electron and              
-187RE2CG X-RAY intensities                                                      
-187RE CG           The AUGER-electron intensities                               
-187RE2CG from 1966Wi17 and the XKA1 intensity from                              
-187RE2CG 1960Ga11 are compared with the theoretical values from 1986BrZQ. The   
-187RE3CG AUGER-electron intensities should be multiplied by 0.106 3 for absolute
-187RE4CG intensity per 100 decays. This normalization is based on the decay     
-187RE5CG scheme (26.3 5 K-vacancies per 100 decays) and table 8 in 1986BrZQ.    
-187RE CG           The normalization factor 0.089 8 is obtained                 
-187RE2CG from the relative KL1L2+KL1L3+KL3L3 intensities of 1960Ga11.           
-187REDCG                                                                        
+187RE CG M         From CE measurements of 1963Ha26, 1966Wi17, 1970He14,        
+187RE2CG 1971Br45, and 1979Ya14. ICE's of 1966Wi17 and 1971Br45 have been       
+187RE3CG renormalized to KC(480)=0.0183 (E2 theory) and compared to the adopted 
+187RE4CG GAMMA ray intensities.                                                 
+187RE CG MR        From 1973Kr05, except otherwise noted.                       
+187RE CG           Experimental and theoretical AUGER-electron and X-RAY        
+187RE2CG intensities are given below. The AUGER-electron intensities from       
+187RE3CG 1966Wi17 and the XKA1 intensity from 1960Ga11 are compared with the    
+187RE4CG theoretical values from 1986BrZQ.                                      
 187RE TG                                                                        
-187REETG                                   Intensity                            
-187REFTG         energy   transition   experiment{+a}  theory                   
-187REGTG         ------   ----------   ----------------------                   
-187REHTG         46.37      KL1L1        1.0 1      1.00                        
-187REITG         46.91      KL1L2        1.50 15    1.51                        
-187REJTG         47.41      KL2L2        0.10 5     0.10                        
-187REKTG         48.35      KL1L3        0.9 1      1.00                        
-187RELTG         48.91      KL2L3        1.70 15    1.85                        
-187REMTG         50.32      KL3L3        0.8 1      0.88                        
-187RENTG         56.18   KL1M1+KL1M2     0.80 15    0.72                        
-187REOTG         56.65   KL1M3+KL2M1     0.69 15    0.48                        
-187REPTG         57.25      KL2M3        0.55 15    0.35                        
-187REQTG         57.76      KL2M4        0.39 20    0.02                        
-187RERTG         58.19   KL3LM1+KL3M2    0.75 20    0.49                        
-187RESTG         58.69      KL3M3        0.7 2      0.33                        
-187RETTG         60.57      KL3N         0.61 20    0.22                        
-187REUTG         66.1  KM2N2+KM2M3+KM3M3 0.30 15    0.08                        
+187REATG                        AUGER-electron{+a}                              
+187REBTG                                                                        
+187RECTG                                     Intensity                          
+187REDTG         energy   transition   experiment  theory                       
+187REETG         ------   ----------   -------------------                      
+187REFTG         46.37      KL1L1        1.0 1      1.00                        
+187REGTG         46.91      KL1L2        1.50 15    1.51                        
+187REHTG         47.41      KL2L2        0.10 5     0.10                        
+187REITG         48.35      KL1L3        0.9 1      1.00                        
+187REJTG         48.91      KL2L3        1.70 15    1.85                        
+187REKTG         50.32      KL3L3        0.8 1      0.88                        
+187RELTG         56.18   KL1M1+KL1M2     0.80 15    0.72                        
+187REMTG         56.65   KL1M3+KL2M1     0.69 15    0.48                        
+187RENTG         57.25      KL2M3        0.55 15    0.35                        
+187REOTG         57.76      KL2M4        0.39 20    0.02                        
+187REPTG         58.19   KL3LM1+KL3M2    0.75 20    0.49                        
+187REQTG         58.69      KL3M3        0.7 2      0.33                        
+187RERTG         60.57      KL3N         0.61 20    0.22                        
+187RESTG         66.1  KM2N2+KM2M3+KM3M3 0.30 15    0.08                        
+187RETTG                                                                        
+187REUTG                           X-RAY{+b}                                    
 187REVTG                                                                        
 187REWTG         59.72      XKA2      --        7.25 19                         
 187REXTG         61.14      XKA1    11.0 5     12.6 4                           
 187REYTG         69.21      XKB1      --        4.22 12                         
 187REZTG         71.47      XKB2      --        1.07 4                          
-187RE2TG                                                                        
-187RE3TG   ----------------------------------------------------                 
-187RE4TG  {+a}the X-RAY intensities should be multiplied by 1.0 for             
-187RE5TG absolute intensity per 100 decays.                                     
+187RE2TG         -----------------------------------------                      
+187RE3TG  {+a}multiply by 0.106 3 for absolute intensity per 100 decays.        
+187RE4TG  This normalization is based on the decay scheme (26.3 5 K-vacancies   
+187RE5TG  per 100 decays) and table 8 in 1986BrZQ. The normalization factor     
+187RE6TG  0.089 8 is obtained from the relative KL1L2+KL1L3+KL3L3 intensities of
+187RE7TG  1960Ga11.                                                             
+187RE8TG  {+b}multiply by 1.0 for absolute intensity per 100 decays.            
 187RE TG                                                                        
 187RE2TG               Summary of GG(THETA) results                             
 187RE3TG                                                                        
-187RE4TG Cascade(spin sequence)      A2        A4           |d*       Reference 
+187RE4TG Cascade(spin sequence)     A2        A4           |d*       Reference  
 187RE5TG ----------------------  ---------  ---------  ------------  ---------  
 187RE6TG       72-134            -0.23      +0.09 5                   1958Be22  
 187RE7TG 5/2(E1)7/2(M1+E2)5/2    +0.010 11                            1959Ka09  
@@ -469,62 +678,43 @@
 187REWTG                         -0.001 4   -0.004 6   +0.134 +37-38  1979Ya14  
 187REXTG -------------------------------------------------------------------    
 187REYTG  *Mixing ratio for the second transition except where indicated        
-187RE TG                                                                        
-187REZTG             G(THETA) from polarized W (1973Kr05)**                     
-187RE2TG                                                                        
-187RE3TG        EG   U2A2 **      A2    Multipolarity     MR                    
-187RE4TG       ---  --------- --------- ------------- ---------                 
-187RE5TG        72   0.193 13  0.319 21    E1+M2      -0.008 11                 
-187RE6TG       134   0.013 4   0.022 9     M1+E2      +0.160 6                  
-187RE7TG       206  -0.30 6   -0.50 10     M2+E3      -0.07 1                   
-187RE8TG       239   0.19 10  (1.00 5)     M1+E2     -(0.53 16)                 
-187RE9TG       246  -0.30 7  (-0.94 10)    M1+E2     +(0.50 15)                 
-187REATG       454  -0.3 4                 E2                                   
-187REBTG       552   0.102 5   0.136 7     E1+M2      +0.001 5                  
-187RECTG       589  -0.02 10               M1+E2                                
-187REDTG       618  -0.024 4 (-0.31 +6-15) M1+E2     -(0.50 25)                 
-187REETG       686  -0.314 10 -0.420 13    E1+M2      -0.008 13                 
-187REFTG       746   0.059 33              M1+E2                                
-187REGTG       773   0.043 5               M1+E2                                
-187REHTG       865   0.013 29  0.046 130   M1+E2      -0.05 9                   
-187REITG       880  -0.11 6                M1+E2                                
-187REJTG    -----------------------------------------------------               
-187REKTG    **Deorientation coefficient U2A2 corrects for unobserved            
-187RELTG      BETAS and gammas.  Values in parentheses have been                
-187REMTG      assumed in this analysis.                                         
-187RENTG                                                                        
-187RE  N    0.273   7   0.273 7     1.0    1.0                                  
-187RE CN NR$weighted average of NR=0.264 9 for IB=53.1 16 to the 686 level and  
-187RE2CN 0.291 10 for IB=25.1 24 to the ground state;                           
-187RE2CN and NR(479)=0.263 14, NR(686)=0.270 11 from BG coincidence             
-187RE3CN measurements (1970He14).                                               
-187W   P 0.0         3/2-               23.72 H  6                 1312.4 17    
-187RE  G      16.4516   0.023 2                                             B   
-187RE  G     492.8020    0.09 3                           0.03 3            B   
-187RES G KC=   0.030 24$LC=     0.005 4$MC=    0.0012 8$NC+=       0.0003 3     
-187RE  G     578.7211  0.003613                         0.022 19            B   
-187RES G KC=   0.020 16$LC=   0.0034 23                                         
+187RE CL E         From a least-squares adjustment to the G-ray energies.       
+187RE CL J         From adopted levels.                                         
+187W   P 0.0         3/2-               24.000 H 4                 1310.9 13    
+187RE  N    0.332  5    1.000       1.0    1.0                                  
+187RE CN NR$from SUMOF TI to GS=83.1 6; 1999Mb04 deduced the %G.S. feeding =    
+187RE2CN 16.9 6 from measured %IG of 134.2G, 551.5G, 618.4G, 625.5G, 685.8G, and
+187RE3CN 772.9G.                                                                
+187RE PN                                                                     3  
+187RE  G     16.45 16  0.028 17                                             B   
+187RE2 G FLAG=US                                                                
+187RE  G    578.72 11 0.0035 13                                             B   
 187RE  L        0.0   5/2+                                                      
-187RE  B     1312   2   29.8 10              7.83 2                             
-187RES B EAV=   457.0 7                                                         
+187RE  B     1312   2   16.9  9            8.081 24                             
+187RES B EAV=457.08 70                                                          
 187RE CB IB$other value: 25.1 24 from 1970He14.                                 
-187RE  L    134.243 6 7/2+                                                      
-187RE  B    1178    8    0.7  3              9.9325                         A1U 
-187RES B EAV=   401.7 6                                                         
-187RE CB IB$other value: 2.2 10 from the decay scheme.                          
-187RE  G    134.247 7    32.4 6 M1+E2    +0.175  6        2.27               C  
-187RES G KC=     1.86  $LC=     0.315  $MC=   0.0724   $NC+=       0.0222       
+187RE  L 134.247    6 7/2+                                                      
+187RE  B    1178    8    2.2 10             9.9   7                         A1U 
+187RES B EAV=401.69 65                                                          
+187RE CB IB$From decay scheme. 0.7 10 (1970He14).                               
+187RE  G 134.247   7     31.2 4M1+E2     +0.167  7     2.20                 YC  
+187RES G KC=1.81 3$LC=0.305 5$MC=0.0702 10$NC+=0.0200 3                         
+187RES G NC=0.01700 25$OC=0.00283 4$PC=0.000197 3                               
+187RE CG RI$The Limitation of Relative Statistical Weight (^LWM) of 31.09 12 and
+187RE2CG 30.71 10 (1999Mb04) and also 32.43 15 (1976Br09). Weighted average     
+187RE3CG 31.16 7.                                                               
+187RE CG MR$Weighted average of +0.175 6 (Coul Ex.) and +0.160 6 (1973Kr05).    
 187RE CG M$K:L1:L2:L3:M:N:O=1752 35:268 5:34.1 7:10:66 7:16 2:5 2,              
 187RE2CG EKC=1.84 4, ELC=0.27 4, EMC=0.075 15. Weighted average of values       
 187RE3CG from 1960Ga11, 1962Bi08, 1964No08, 1964Se11, 1966As02, 1966Wi17,       
 187RE4CG 1970He14, 1971Br45, and 1979Ya14. 20% uncertainty assumed when not     
 187RE5CG given by authors. Other measurements: 1953Co11, 1957Be56, 1957Du49,    
 187RE6CG 1957Mc34, 1958Ve35, 1959Kl90, 1962St21, 1963Ha26, and 1966As02.        
-187RE  L    206.244 7 9/2-             555.3 NS  17                             
-187RE CL T$from 1972Gu03 (479G)(72G)T. Other values: 526 NS 12 (1949Bu09),      
+187RE  L 206.252    7 9/2-             555.3 NS  17                             
+187RE CL T$from 1972Gu03 (479G)(72G)t. Other values: 526 NS 12 (1949Bu09),      
 187RE2CL 550 NS 50 (1949Mc29), 568 NS 12 (1964Ha51), 557 NS 12 (1963Ko19),      
 187RE3CL 570 NS 5 (1963Wa16), 505 NS 13 (1965Br26), and 550 NS 20 (1971Ni01).   
-187RE  G     72.002 4    40.8 8 E1(+M2)    -0.008 11    0.904 23                
+187RE  G     72.002 4    40.8 1 E1(+M2)    -0.008 11    0.960 15            Y   
 187RES G KC=   0.722 14$LC=    0.141 10$MC=   0.0322 25$NC+=      0.0093 11     
 187RE CG M$L1:L2:L3:M1:M2:M3:M4:M5:N1:N23:O1=100:42 2:47 3:25 4:12 2:15 1:3.5 9:
 187RE2CG 2.0 7:8.7 9:4.5 9:2.7 9, EKC=0.722 21, EL1C=0.080 16, EL2C=0.032 6,    
@@ -532,60 +722,79 @@
 187RE4CG 1962St21, 1963Ha26, 1964Se11, 1965Ba25, 1965Bi07, 1966Wi17, 1970He14,  
 187RE5CG 1971Br45, and 1979Ya14. 20% uncertainty has been assumed when not      
 187RExCG explicitly given.                                                      
-187RE  G    206.24218   0.52316 M2+E3       -0.07 1       3.44                  
-187RES G KC=     2.60  $LC=    0.640   $MC=     0.154  $NC+=      0.0472        
-187RE CG M$EKC=2.47 6 from 1979Ya14, other measurement 17 5 from 1971Br45.      
-187RE2CG K:L1:L23:M:N=2.0 2:0.48 18:<0.06:0.27 5:0.06 3 from 1966Wi17, 1962Bi08.
-187RE3CG Other measurements: 1953Co11, 1957Du49, and 1960Ga11.                  
-187RE  L     303.13 8 (9/2)+                                                    
-187RE  G      168.5 4   0.009 4M1+E2     +0.168   7       1.19                  
-187RES G KC=   0.979   $LC=     0.162  $MC=    0.0372  $NC+=       0.0113       
-187RE  G      303.1 1   0.002 1 E2                     0.0862                  S
-187RES G KC=  0.0569   $LC=    0.0223  $MC=  0.00545   $NC+=      0.00159       
-187RE CG E,RI$from adopted gammas                                               
-187RE  L   511.764 19 1/2+                                                      
-187RE  B               0.024 LT              10.2GT                             
-187RES B EAV=   256.8 6                                                         
-187RE CB IB$other value: <0.03 from 1970He14.                                   
-187RE  G     511.66 4    2.37 5 E2                      0.0209                  
-187RES G KC=   0.0158  $LC=  0.00381                                            
+187RE CG CC        from 1993Zh27. EKC=0.765 9 (1993Zh27).                       
+187RE  G 206.247   19  0.46  5 M2+E3     -0.07   1     3.35                 Y   
+187RES G KC=2.53 4$LC=0.622 9$MC=0.1503 22$NC+=0.0431 6                         
+187RES G NC=0.0367 6$OC=0.00605 9$PC=0.000395 6                                 
+187RE CG RI$using limitation of weighted average (^LWM) of 0.52 1 (1976Br09) and
+187RE2CG 0.419 8 (1999Mb04).                                                    
+187RE CG M$EKC=2.47 6 (1979Ya14); EKC=1.94 11 and ELC=0.462 24 (1993Mi29).      
+187RE2CG Other: 17 5 (1971Br45). K:L1:L23:M:N=2.0 2:0.48 18:<0.06:0.27 5:0.06 3 
+187RE3CG from 1966Wi17, 1962Bi08.                                               
+187RE CG MR        |<0.1 (1993Mi29).                                            
+187RE  L 303.13     8  9/2+                                                     
+187RE  G 168.5     4    0.009 3M1+E2     +0.168  7     1.155  18                
+187RES G KC=0.951 15$LC=0.1573 25$MC=0.0361 6$NC+=0.01032 17                    
+187RES G NC=0.00875 14$OC=0.001461 23$PC=0.0001034 17                           
+187RE CG MR        From adopted gammas.                                         
+187RE  G 303          0.0017 3 E2                      0.0855                  S
+187RES G KC=0.0566 8$LC=0.0221 3$MC=0.00542 8$NC+=0.001497 21                   
+187RES G NC=0.001296 19$OC=0.000195 3$PC=5.28E-6 8                              
+187RE CG E,RI      From adopted gammas.                                         
+187RE  L 511.768    7 1/2+                                                      
+187RE  G 511.76    1     2.43 4E2                      0.0206                   
+187RES G KC=0.01572 22$LC=0.00378 6$MC=0.000900 13$NC+=0.000252 4               
+187RES G NC=0.000216 3$OC=3.41E-5 5$PC=1.558E-6 22                              
+187RE CG RI$Using Limitation of weighted average of 2.364 25 (1976Br09) and     
+187RE2CG 2.460 15 (1999Mb04).                                                   
 187RE CG M$EKC=0.020 2, weighted average of values from 1966Wi17, 1970He14, and 
 187RE2CG 1971Br45. K:L=3.6 from 1962Bi08. Other measurement: 1979Ya14.          
-187RE  L     581.98 4 (5/2)+                                                    
-187RE  G       70.2 5            [E2]                     17.8        0.4 CA    
-187RES G                LC=      13.4  $MC=      3.39  $NC+=       0.996        
+187RE  L 581.99     3 (5/2+)                                                    
+187RE  G 70.2         0.02     [E2]                    17.50          0.4 CAX   
 187REF G FLAG=FG                                                                
+187RE CG RI        From calculated TI=0.4.                                      
+187RES G L/T=0.715 7$M/T=0.182 4$N+/T=0.0493 10                                 
+187RES G N/T=0.0431 9$O/T=0.00611 12$P/T=9.90E-6 19                             
 187RE CG E$this transition was inferred from CEG coincidence data of 1965Bi07.  
 187RE2CG The total intensity was reported equal to the 582 transition intensity.
-187RE  G     375.9313   0.013 3   [M2]                  0.466               F  ?
-187RES G KC=    0.368  $LC=   0.0746   $MC=    0.0176  $NC+=     0.00527        
+187RE  G 375.93    13   0.013 3[M2]                    0.454                F  ?
+187RES G KC=0.359 5$LC=0.0726 11$MC=0.01713 24$NC+=0.00491 7                    
+187RES G NC=0.00417 6$OC=0.000694 10$PC=4.78E-5 7                               
 187RE CG E$this transition was previously unplaced. 1965Bi07 reported a 448-KEV 
 187RE2CG transition deexciting the 582 level which was poorly resolved in       
 187RE3CG CEG (NAI) coincidence. No 448G transition has been observed.           
-187RE  G        582 1           [E2]                    0.0153     0.4    CAG   
-187RES G KC=   0.0118  $LC=   0.00261                                           
-187RE  L   589.135 23 3/2+                                                      
-187RE  G      77.37 4   0.026 4 M1                        11.2               C  
-187RES G KC=    9.28   $LC=      1.49  $MC=     0.342  $NC+=        0.104       
+187RE  G 582          0.394    [E2]                    0.01517     0.4    CAG   
+187RE2 G FLAG=X                                                                 
+187RE CG RI        From calculated TI=0.4.                                      
+187RES G K/T=0.01161 16$L/T=0.00256 4$M/T=0.000605 9$N+/T=0.0001698 24          
+187RES G N/T=0.0001455 21$O/T=2.31E-5 4$P/T=1.158E-6 17                         
+187RE  L 589.145   16 3/2+                                                      
+187RE  G 77.37     5    0.026 6M1                      10.77                 C  
+187RES G KC=8.90 13$LC=1.450 21$MC=0.332 5$NC+=0.0949 14                        
+187RES G NC=0.0804 12$OC=0.01351 19$PC=0.000986 14                              
 187RE CG M$EL1C=1.4 5 from 1971Br45                                             
-187RE  G     454.92 2   0.108 7 E2                      0.0279               C  
-187RES G KC=   0.0207  $LC=  0.00548   $MC=   0.00131  $NC+=    0.000387        
+187RE  G 454.92    2    0.109 5E2                      0.0278                C  
+187RES G KC=0.0206 3$LC=0.00544 8$MC=0.001304 19$NC+=0.000364 5                 
+187RES G NC=0.000313 5$OC=4.88E-5 7$PC=2.03E-6 3                                
+187RE CG RI$Weighted average of 0.108 7 (1976Br09) and 0.113 10 (1999Mb04).     
 187RE CG M$EKC AP 0.015 from 1971Br45                                           
-187RE  G     588.95 6   0.44613 M1(+E2)                 0.028 13             C  
-187RES G KC=   0.023 11$LC=   0.0039 17                                         
-187RE CG M$EKC=0.03 8                                                           
-187RE  L   618.361 20 3/2+               50 PS   LT                             
-187RE CL T$from 1974Da31 B(CEK 107G)T.                                          
-187RE  B      687   2     4.7 5              7.65 5                             
-187RES B EAV=   217.6 6                                                         
+187RE  G 589.06    5   0.452  5M1(+E2)                 0.036  22            WC  
+187RES G KC=0.030 19$LC=0.0048 23$MC=0.0011 5$NC+=0.00031 15                    
+187RES G NC=0.00027 12$OC=4.4E-5 22$PC=3.2E-6 21                                
+187RE CG RI$Weighted average of 0.446 9 (1976Br09) and 0.456 7 (1999Mb04).      
+187RE CG M$from EKC=0.03 8 (1979Ya14).                                          
+187RE  L 618.370    8 (3/2+)             50 PS   LT                             
+187RE CL T         from 1974Da31 B(CEK 107G)t.                                  
+187RE  B      687   2    5.4 10            7.59   8                             
+187RES B EAV=217.61 62                                                          
 187RE CB IB$other value: 5.2 5 from 1970He14.                                   
-187RE  G     29.23024   0.022 3 [M1]                      34.2                  
-187RES G                LC=      26.3  $MC=     5.99                            
-187RE  G      36.38 3   0.027 3 M1+E2    0.104   6        22.4                  
-187RES G                LC=      17.1  $MC=     3.99                            
-187RE CG M$L1:L2:L3:M=100:19 3:18 2:32 2, EL1C=12.1 3. Weighted average of      
-187RE2CG values from 1962Bi08, 1965Bi07, and 1966Wi17. Other measurement:       
-187RExCG 1971Br45.                                                              
+187RE  G 29.23     3   0.018  4[M1]                    32.8                 S   
+187RES G LC=25.4 4$MC=5.81 9$NC+=1.661 24                                       
+187RES G NC=1.408 21$OC=0.236 4$PC=0.01721 25                                   
+187RE  G 36.38     3   0.027 3 M1+E2     0.12    5     23     6             V   
+187RE2 G FLAG=R                                                                 
+187RES G LC=18 5$MC=4.2 11$NC+=1.2 3                                            
+187RES G NC=1.0 3$OC=0.16 4$PC=0.00891 16                                       
 187RE CG RI$from 1966Wi17 and adopted CC value. Other values: 0.066 4           
 187RE2CG (1983Si18), <0.08 (1976Br09); TI=0.2% (1965Bi07) corresponds to        
 187RE3CG RI=0.03. The adopted IG is consistent with the intensity balance       
@@ -593,334 +802,432 @@
 187RE2CG the 625 level by 1976Br09 and 1979Ya14 but it is too                   
 187RE3CG intense to feed the 589 level. The placement is consistent with        
 187RE4CG the CEG coincidence arguments of 1965Bi07 and confirmed by 1986Ha21.   
-187RE  G    106.59613   0.096 3 M1+E2     0.6    1       4.13                   
-187RES G KC=    2.91   $LC=      0.93  $MC=    0.224   $NC+=        0.068       
+187RE CG M$L1:L2:L3:M=100:19 3:18 2:32 2, EL1C=12.1 3. Weighted average of      
+187RE2CG values from 1962Bi08, 1965Bi07, and 1966Wi17. Other measurement:       
+187RExCG 1971Br45. Other measurement: 1971Br45.                                 
+187RE CG MR        Deduced by the evaluator from EL1C=12.1 3.                   
+187RE  G 106.596   13   0.093 2M1+E2     0.9     2     3.81   15            Y   
+187RES G KC=2.3 4$LC=1.14 16$MC=0.28 4$NC+=0.078 11                             
+187RES G NC=0.067 10$OC=0.0101 13$PC=0.00025 4                                  
 187RE CG M$K:L1:L2:L3:N=0.70 7:0.16 2:<0.03:<0.03:<0.04, from 1966Wi17.         
-187RE2CG EKC=2.3 4, ELC=0.47 12 from 1965Bi08, 1971Br45. Other measurement:     
-187RExCG 1962Bi08                                                               
-187RE  G     484.15 3   0.063 3 [E2]                    0.0238                  
-187RES G KC=   0.0179  $LC=  0.00451   $MC=   0.00108  $NC+=     0.000319       
-187RE  G     618.26 4    23.0 5 M1+E2    -0.49   16    0.0321 24                
-187RES G KC=  0.0265 21$LC=    0.0042 3                                         
-187RE CG M$EKC=0.027 2, ELC=0.0039 16. Weighted average of 1965Bi07, 1970He14,  
-187RE2CG 1971Br45, and 1979Ya14. Other measurements: 1953Co11, 1957Du49,        
-187RE3CG 1962Bi08, 1963Ha26, and 1966Wi17.                                      
-187RE  L   625.511 19 (1/2)+             534 PS  20                             
-187RE CL T$from 1973SaZD B(618G)T. Other values: 530 PS 50 (1966Pe03),          
-187RE2CL 520 PS 30 (1969An17), 550 PS 20 (1971Be82), and 548 PS 20 (1974Da31).  
-187RE  B      682   4     3.3 4              7.79 6                             
-187RES B EAV=   215.0 6                                                         
+187RE2CG EKC=2.3 4, ELC=0.47 12 from 1965Bi07, 1971Br45. Other measurement:     
+187RE3CG 1962Bi08.                                                              
+187RE CG MR        Deduced by the evaluator from EKC=2.3 4. ELC=0.47 12 gives   
+187RE2CG 0.27 14.                                                               
+187RE  G 484.15    3    0.063 3[E2]                    0.0237                   
+187RES G KC=0.01785 25$LC=0.00447 7$MC=0.001069 15$NC+=0.000299 5               
+187RES G NC=0.000257 4$OC=4.02E-5 6$PC=1.763E-6 25                              
+187RE  G 618.37    1    22.80 9M1+E2     -0.50   25    0.031  4             P   
+187RES G KC=0.026 3$LC=0.0041 4$MC=0.00093 9$NC+=0.000266 25                    
+187RES G NC=0.000225 21$OC=3.8E-5 4$PC=2.7E-6 4                                 
+187RE CG M$EKC=0.0282 8, weighted average of 0.0290 9 (1993Mi29), 0.0257 21     
+187RE2CG (1979Ya14), 0.027 3 (1971Br45), and 0.026 3 (1970He14). Other: 2.6     
+187RE3CG (1965Bi07). ELC=0.0039 16 (1979Ya14) and 0.00424 21 (1993Mi29).        
+187RE CG MR        0.37 6 (1993Mi29).                                           
+187RE  L 625.517    8 (1/2+)             540 PS  11                             
+187RE CL T$Weighted average of 534 PS 20 (1973SaZD B(618G)T ), 530 PS 50        
+187RE2CL (1966Pe03), 520 PS 30 (1969An17), 550 PS 20 (1971Be82),                
+187RE3CL and 548 PS 20 (1974Da31).                                              
+187RE  B      682   4    4.3 10            7.67  11                             
+187RES B EAV=215.02 62                                                          
 187RE CB IB$other value: 5.2 5 from 1970He14.                                   
-187RE  G        7.1 3  0.012522 M1(+E2)      0.02 LT    599   71                
-187RES G MC=461 55$NC+=138 16                                                   
-187RE CG RI$from TI(7G)/TI(625G)=1.87 24 (1970He14). Other value: RI=0.014 7    
-187RE2CG from 1983Si18.                                                         
-187RE CG CC$theoretical value from interpolation of 1978Ro21 calculation.       
-187RE CG M$M1:M2:M3=100:<20:<5 from 1966Wi17.                                   
-187RE  G    113.746 8   0.283 8 M1                        3.69                  
-187RES G KC=     3.05  $LC=    0.490   $MC=     0.112  $NC+=       0.0344       
+187RE  G 7.1       3  0.011  3 M1(+E2)   0.03    LE    6.6E2  20            V   
+187RES G MC=5.2E2 15$NC+=1.5E2 4                                                
+187RES G NC=1.2E2 4$OC=20 6$PC=1.16 16                                          
+187RE CG RI$deduced using TI(7G)/TI(625G)=1.87 24 (1970He14) and CC=660 20.     
+187RE2CG Other: RI=0.014 7 (1983Si18).                                          
+187RE CG M         M1:M2:M3=100:<20:<5 from 1966Wi17.                           
+187RE CG MR        from 1966Wi17.                                               
+187RE  G 113.746   8    0.277 4M1                      3.57                 Y   
+187RE2 G FLAG=S                                                                 
+187RES G KC=2.96 5$LC=0.475 7$MC=0.1087 16$NC+=0.0311 5                         
+187RES G NC=0.0264 4$OC=0.00443 7$PC=0.000323 5                                 
 187RE CG M$K:L1:L2:M1:N1=1.3 1:0.35 4:<0.04:0.07 2:<0.04 from 1966Wi17.         
 187RE2CG EKC=2.4 3, weighted average of 1965Bi07 and 1971Br45. Other            
 187RE3CG measurement: 1962Bi08.                                                 
-187RE  G      491.2 5           [E2]                    0.0230               C ?
-187RES G KC=   0.0173  $LC=  0.00431   $MC=   0.00103  $NC+=     0.000306       
-187RE  G    625.51910    3.99 9 E2                      0.0130               C  
-187RES G KC= 0.01012   $LC=   0.00214                                           
-187RE CG M$EKC=0.0102 14, weighted average of values from 1966Wi17, 1970He14,   
-187RE2CG 1971Br45, and 1979Ya14.                                                
-187RE  L    647.23 17 (5/2)+                                                    
-187RE  G       65.4 5           [M1,E2]                    14 11            C   
-187RES G                LC=        11 7$MC=      2.7 16$NC+=          0.8 6     
+187RE  G 491.2        0.09   3                                              XC ?
+187RE CG E         492.80 20 in 1986Ha21 not placed in the decay scheme.        
+187RE  G 625.52    1  3.958  18E2                      0.01284              PC  
+187RES G KC=0.01007 15$LC=0.00212 3$MC=0.000500 7$NC+=0.0001406 20              
+187RES G NC=0.0001204 17$OC=1.92E-5 3$PC=1.007E-6 15                            
+187RE CG M$EKC=0.0108 7, weighted average of values from 0.0109 8 (1993Mi29),   
+187RE2CG 0.011 11 (1979Ya14), 0.009 3 (1971Br45), and 0.011 2 (1970He14).       
+187RE  L 647.31    25  5/2+                                                     
+187RE  G       65.4             [M1,E2]                    14 11            C   
+187RE2 G FLAG=Z                                                                 
+187RES G LC=10 9$MC=2.6 21$NC+=0.7 6                                            
+187RES G NC=0.6 5$OC=0.09 7$PC=0.0009 7                                         
 187RE CG RI$this transition was reported by 1986Ha21 with RI=0.76 3. This       
 187RE2CG intensity is too large to be consistent with the decay scheme.         
 187RE3CG Presumably either a misprint or an unrecognized impurity is present.   
-187RE  G     647.3025  0.002813 [M1,E2]                 0.022 10                
-187RES G KC=    0.018 9$LC=   0.0031 13                                         
-187RE  L   685.775 18 5/2-              10 PS    3                              
-187RE CL T$from 1974Da31 B(CEK 686G). Other values: 13 PS 3 (1967Be62),         
-187RE2CL 5.9 PS (1973SaZD).                                                     
-187RE  B      622   2    54.9 8              6.43 1                             
-187RES B EAV=   193.4 6                                                         
+187RE  G    647.30 25 0.003  1  [M1,E2]                 0.022 10                
+187RES G KC=0.018 9$LC=0.0030 11$MC=0.00069 24$NC+=0.00020 7                    
+187RES G NC=0.00017 6$OC=2.8E-5 10$PC=1.9E-6 10                                 
+187RE  L 685.797    7 5/2-              11.5 PS  21                             
+187RE CL T$Weighted average of 10 PS 3 from 1974Da31 B(CEK 686G) and 13 PS 3    
+187RE2CL (1967Be62). Other value: 5.9 PS (1973SaZD).                            
+187RE  B      622   2    66.2 3            6.350  5                             
+187RES B EAV=193.42 61                                                          
 187RE CB IB$other value: 53.1 16 from 1970He14.                                 
-187RE  G      103.8 5   0.037 1 [E1]                     0.352                  
-187RES G KC=    0.287  $LC=   0.0504   $MC=    0.0115  $NC+=      0.00340       
-187RE  G    479.55022    80.016 E2                      0.0244               C  
-187RES G KC=   0.0183  $LC=  0.00464   $MC=   0.00111  $NC+=     0.000329       
+187RE  G 103.8          0.032 1[E1]                    0.348                X   
+187RE2 G FLAG=Q                                                                 
+187RES G KC=0.283 4$LC=0.0500 7$MC=0.01147 16$NC+=0.00318 5                     
+187RES G NC=0.00273 4$OC=0.000428 6$PC=2.18E-5 3                                
+187RE  G 479.53    1    80.1 3 E2                      0.0243                C  
+187RES G KC=0.0183 3$LC=0.00461 7$MC=0.001102 16$NC+=0.000308 5                 
+187RES G NC=0.000265 4$OC=4.14E-5 6$PC=1.80E-6 3                                
 187RE CG M$K:L1:L2:L3:M=5.9 2:0.85 8:0.43 6:0.27 4:0.35 2 from 1966Wi17.        
 187RE2CG EKC=0.0177 9, weighted average of values from 1970He14, 1971Br45, and  
 187RE3CG 1979Ya14. Other measurements: 1953Co11, 1957Du49, 1958Ve35, 1960Ga11,  
 187RE4CG 1962Bi08, and 1963Ha26.                                                
-187RE  G     551.52 4    18.6 4  E1(+M2)  +0.001 5     0.00603               C  
-187RES G KC= 0.00503   $LC= 0.000748                                            
-187RE CG M$EKC=0.0055 2 from weighted average of values in 1965Bi07, 1966Wi17,  
-187RE2CG 1970He14, 1971Br45, and 1979Ya14. Other measurement: 1958Ve35.         
-187RE  G     685.73 4   100.022 E1(+M2)   -0.008 13    0.00386               C  
-187RES G KC=  0.00323  $LC= 0.000472                                            
-187RE CG M$EKC=0.0033 2 from weighted average of values in 1966Wi17, 1970He14,  
-187RE2CG 1971Br45, and 1979Ya14. Other measurements: 1953Co11, 1958Ve35,        
-187RE3CG 1962Bi08, 1963Ha26, and 1965Ba25.                                      
+187RE  G 551.55    1    18.48 7E1(+M2)   +0.001  5     0.00599              PC  
+187RES G KC=0.00503 7$LC=0.000747 11$MC=0.0001690 24$NC+=4.80E-5 7              
+187RES G NC=4.07E-5 6$OC=6.75E-6 10$PC=4.65E-7 7                                
+187RE CG M$EKC=0.0048 2, from weighted average of 0.00484 21 (1993Mi29),        
+187RE2CG 0.0054 6 (1979Ya14), 0.0048 6 (1970He14), and 0.0040 1 (1971Br45).     
+187RE CG MR        |<0.019 (1993Mi29).                                          
+187RE  G 685.81    1  100.00 27E1(+M2)   -0.008  13    0.00384              PC  
+187RES G KC=0.00323 5$LC=0.000472 8$MC=0.0001068 18$NC+=3.03E-5 5               
+187RES G NC=2.58E-5 5$OC=4.29E-6 7$PC=3.02E-7 5                                 
+187RE CG M$EKC=0.0034 2, weighted average of 0.0034 2 (1993Mi29), 0.0032 4      
+187RE2CG (1979Ya14), 0.0036 7 (1971Br45), 0.0033 3 (1970He14), and              
+187RE3CG 0.0038 8 (1966Wi17). Other measurements: 1953Co11, 1958Ve35,           
+187RE4CG 1962Bi08, 1963Ha26, and 1965Ba25.                                      
+187RE CG MR        |<0.08 (1993Mi29).                                           
 187RE  L     718.73 4                                                          ?
-187RE  B               0.087 10              9.15 6                             
-187RES B EAV=   181.8 6                                                         
-187RE  G      93.22 3   0.019 3  [M1,E2]                   6.1 5            F  ?
-187RES G KC=     3.2 22$LC=      2.2 12$MC=       0.5 3$NC+=        0.16 10     
-187RE  G     100.3824   0.032 3  [M1,E2]                   4.7 6            F  ?
-187RES G KC=     2.6 18$LC=       1.6 9$MC=     0.39 21$NC+=         0.12 7     
+187RE  G 93.22     4    0.018 3[M1,E2]                 5.9    5             F  ?
+187RE2 G FLAG=S                                                                 
+187RE CG CC$for an [E1], CC=0.459 7                                             
+187RES G KC=3.1 22$LC=2.1 13$MC=0.5 4$NC+=0.15 10                               
+187RES G NC=0.13 8$OC=0.019 11$PC=0.00033 25                                    
+187RE  G 100.38    24   0.032 3[M1,E2]                 4.6    6             F  ?
+187RE2 G FLAG=US                                                                
+187RE CG CC$for an [E1], CC=0.379 6                                             
+187RES G KC=2.5 17$LC=1.6 9$MC=0.39 24$NC+=0.11 7                               
+187RES G NC=0.09 6$OC=0.014 8$PC=0.00027 20                                     
 187RE  L      767.8 4 (7/2+)                                                   ?
-187RE  G      767.4 8  0.005823 [M1,E2]                  0.015 6            F  ?
-187RES G KC=    0.012 6$LC=    0.0020 8                                         
-187RE  L     772.90 4 (3/2)+                                                    
-187RE  B      539   2    4.23 9              7.32 1                             
-187RES B EAV=   162.9 6                                                         
+187RE  G 767.4     8  0.0057 22[M1,E2]                 0.014  6             F  ?
+187RES G KC=0.012 6$LC=0.0019 7$MC=0.00044 16$NC+=0.00013 5                     
+187RES G NC=0.00011 4$OC=1.8E-5 7$PC=1.2E-6 6                                   
+187RE  L 772.876   19 (3/2+)                                                    
+187RE  B      539   2    5.10 4            7.243  6                             
+187RES B EAV=162.93 59                                                          
 187RE CB IB$other value: 4.2 4 from 1970He14.                                   
-187RE  G      147.3 5           [M1,E2]                    1.4 4            C   
-187RES G KC=      0.9 5$LC=     0.33 16$MC=      0.08 4$NC+=        0.024 8     
-187RE  G      154.4 5   0.058 2 [M1,E2]                    1.2 4                
-187RES G KC=      0.8 5$LC=     0.28 13$MC=      0.07 3$NC+=        0.020 6     
-187RE  G        261 1    0.04 1 [M1,E2]                  0.25 11                
-187RES G KC=    0.19 11$LC=    0.043 19$MC=     0.010 4$NC+=     0.00303 20     
-187RE  G     638.6513   0.012 4 [M1,E2]                 0.023 11            @C  
-187RES G KC=    0.019 9$LC=   0.0032 13                                         
-187RE  G     772.89 5    15.1 3 M1+E2        0.3 +2-3  0.0197 23                
-187RES G KC=  0.0163 20$LC=    0.0025 3                                         
-187RE CG M$EKC=0.0163 13 from weighted average of values from 1970He14,         
-187RE2CG 1971Br45, and 1979Ya14. K:L:M=1.2 6:0.20 3:0.05 1 from 1966Wi17. Other 
-187RE3CG measurements: 1958Ve35, 1962Bi08, and 1963Ha26.                        
-187RE  L   816.564 19(5/2+)                                                     
-187RE  B                0.040 9              9.2312                             
-187RES B EAV=   148.0 6                                                         
-187RE  G      43.66 5  0.007420  [M1]                     10.4                  
-187RES G                LC=     8.01   $MC=      1.83                           
-187RE  G      191.1 5            [M1,E2]                 0.61 24            C   
-187RES G KC=    0.45 25$LC=      0.13 6$MC=    0.030 13$NC+=      0.0090 13     
-187RE  G     198.3412  0.006316  [M1,E2]                 0.55 22                
-187RES G KC=    0.40 23$LC=      0.11 5$MC=    0.026 11$NC+=       0.0079 9     
-187RE  G     682.3420   0.02525 [M1,E2]                  0.020 9                
-187RES G KC=    0.016 8$LC=   0.0027 11                                         
-187RE  G     816.56 2  0.036125 [M1,E2]                  0.013 5                
-187RES G KC=    0.010 5$LC=    0.0017 7                                         
-187RE  L    826.79 11 (3/2+,5/2+)                                               
-187RE  B                0.010 3              9.8016                             
-187RES B EAV=   144.5 6                                                         
-187RE  G     141.2220   0.024 8 [E1]                     0.158                  
-187RES G KC=    0.130  $LC=    0.0219  $MC=  0.00498   $NC+=      0.00147       
-187RE  G      201.3 5           [M1,E2]                  0.53 21            C   
-187RES G KC=    0.39 22$LC=      0.10 5$MC=    0.025 11$NC+=       0.0075 8     
-187RE  G     208.2916  0.002510 [M1,E2]                  0.48 19                
-187RES G KC=    0.35 20$LC=      0.09 4$MC=    0.022 10$NC+=       0.0066 5     
-187RE  G     693.0622   0.005 3  [M1,E2]                 0.019 9                
-187RES G KC=    0.015 7$LC=   0.0026 11                                         
-187RE  G     826.6525 0.0008513 [M1,E2]                  0.012 5                
-187RES G KC=    0.010 4$LC=    0.0016 7                                         
-187RE  L    844.86 12 (9/2)+                                                    
-187RE  G      262.7 5    0.04 1 [E2]                     0.133                  
-187RES G KC=  0.0828   $LC=   0.0384   $MC=  0.00947   $NC+=      0.00276       
+187RE  G 147.3                 [M1,E2]                 1.3    4             C   
+187RE2 G FLAG=Z                                                                 
+187RES G KC=0.9 6$LC=0.33 10$MC=0.08 3$NC+=0.022 8                              
+187RES G NC=0.019 7$OC=0.0029 8$PC=9.E-5 7                                      
+187RE  G 154.4          0.050 2[M1,E2]                 1.1    4             X   
+187RES G KC=0.8 5$LC=0.27 8$MC=0.066 21$NC+=0.018 6                             
+187RES G NC=0.016 5$OC=0.0024 6$PC=8.E-5 6                                      
+187RE  G 261             0.04 1[M1,E2]                 0.24   11            X   
+187RES G KC=0.19 11$LC=0.042 4$MC=0.0100 5$NC+=0.00282 18                       
+187RES G NC=0.00242 12$OC=0.00038 5$PC=1.9E-5 12                                
+187RE  G 638.65    13   0.012 4[M1,E2]                 0.022  11            &C  
+187RES G KC=0.018 9$LC=0.0031 11$MC=0.00071 24$NC+=0.00020 7                    
+187RES G NC=0.00017 6$OC=2.9E-5 11$PC=1.9E-6 10                                 
+187RE  G 772.87     2  15.12  6M1+E2     0.41    +47-410.018  4             W   
+187RE2 G FLAG=P                                                                 
+187RES G KC=0.015 3$LC=0.0024 4$MC=0.00054 9$NC+=0.00015 3                      
+187RES G NC=0.000130 22$OC=2.2E-5 4$PC=1.6E-6 4                                 
+187RE CG M$EKC=0.0166 5, weighted average of 0.0167 5 (1993Mi29), 0.0155 19     
+187RE2CG (1979Ya14), 0.018 4 (1971Br45), and 0.015 3 (1970He14).                
+187RE3CG K:L:M=1.2 6:0.20 3:0.05 1 from 1966Wi17. Other measurements: 1958Ve35, 
+187RE4CG 1962Bi08, and 1963Ha26.                                                
+187RE CG MR        from 1979Ya14. Other: |<0.32 (1993Mi29).                     
+187RE  L 816.562   19(5/2+)                                                     
+187RE  B               0.051 12            9.12  11                             
+187RES B EAV=148.00 58                                                          
+187RE  G 43.66     5  0.007  2 [M1]                    10.04                U   
+187RE2 G FLAG=S                                                                 
+187RES G LC=7.76 12$MC=1.77 3$NC+=0.508 8                                       
+187RES G NC=0.430 7$OC=0.0722 11$PC=0.00526 8                                   
+187RE  G 191.1                 [E2]                    0.373                C   
+187RE2 G FLAG=Z                                                                 
+187RES G KC=0.191 3$LC=0.1381 20$MC=0.0346 5$NC+=0.00948 14                     
+187RES G NC=0.00826 12$OC=0.001205 17$PC=1.638E-5 23                            
+187RE  G 198.34    12 0.006  2 [M1,E2]                 0.54   21                
+187RES G KC=0.39 23$LC=0.108 11$MC=0.026 4$NC+=0.0073 9                         
+187RES G NC=0.0062 9$OC=0.00097 6$PC=4.E-5 3                                    
+187RE  G 682.34    20  0.025 25[M1,E2]                 0.019  9                 
+187RES G KC=0.016 8$LC=0.0026 10$MC=0.00060 21$NC+=0.00017 6                    
+187RES G NC=0.00014 5$OC=2.4E-5 9$PC=1.6E-6 8                                   
+187RE  G 816.56    2  0.046  8 [M1,E2]                 0.012  5                 
+187RES G KC=0.010 5$LC=0.0016 6$MC=0.00038 13$NC+=0.00011 4                     
+187RES G NC=9.E-5 4$OC=1.5E-5 6$PC=1.1E-6 5                                     
+187RE CG RI$Weighted average of 0.0361 25 (1976Br09) and 0.052 2 (1999Mb04).    
+187RE  L 826.84    12 (3/2+,5/2+)                                               
+187RE  B              0.0126 12            9.70   5                             
+187RES B EAV=144.52 58                                                          
+187RE  G 141.22         0.024  [E1]                    0.1572               T   
+187RES G KC=0.1292 18$LC=0.0217 3$MC=0.00496 7$NC+=0.001383 20                  
+187RES G NC=0.001185 17$OC=0.000188 3$PC=1.039E-5 15                            
+187RE  G 201.3                 [M1,E2]                 0.51   20            C   
+187RE2 G FLAG=Z                                                                 
+187RES G KC=0.38 22$LC=0.103 9$MC=0.025 4$NC+=0.0069 8                          
+187RES G NC=0.0059 8$OC=0.00092 5$PC=3.9E-5 25                                  
+187RE  G 208.29    16 0.003  1 [M1,E2]                 0.46   19                
+187RES G KC=0.34 20$LC=0.091 6$MC=0.0218 23$NC+=0.0061 6                        
+187RES G NC=0.0052 5$OC=0.00082 3$PC=3.6E-5 23                                  
+187RE  G 693.06    22   0.005 3[M1,E2]                 0.018  8                 
+187RES G KC=0.015 7$LC=0.0025 9$MC=0.00057 20$NC+=0.00016 6                     
+187RES G NC=0.00014 5$OC=2.3E-5 9$PC=1.6E-6 8                                   
+187RE  G    826.65 25 0.0008513 [M1,E2]                  0.012 5                
+187RES G KC=0.010 5$LC=0.0016 6$MC=0.00036 13$NC+=0.00010 4                     
+187RES G NC=9.E-5 3$OC=1.5E-5 6$PC=1.0E-6 5                                     
+187RE  L 844.7      4 (9/2+)                                                    
+187RE  G 262.7           0.04 1[E2]                    0.1321               X   
+187RES G KC=0.0821 12$LC=0.0380 6$MC=0.00939 14$NC+=0.00259 4                   
+187RES G NC=0.00224 4$OC=0.000334 5$PC=7.48E-6 11                               
 187RE CG RI$value is consistent with no BETA feeding to this level but          
 187RE2CG inconsistent with BE2 to this level in COULOMB excitation.             
-187RE  G     638.6513           [E1]                   0.00445              @  ?
-187RES G KC=  0.00372  $LC= 0.000547                                            
-187RE  G      844.7 5  0.0009 5 [E2]                   0.00674                  
-187RES G KC= 0.00542   $LC= 0.000988                                            
-187RE  L     864.64 3 3/2+                                                      
-187RE  B      450   4  0.644 14              7.87 2                             
-187RES B EAV=   131.9 6                                                         
+187RE  G 638.65    13   0.012 4[E1]                    0.00442              &  ?
+187RES G KC=0.00372 6$LC=0.000547 8$MC=0.0001236 18$NC+=3.51E-5 5               
+187RES G NC=2.98E-5 5$OC=4.96E-6 7$PC=3.46E-7 5                                 
+187RE  G 844.7     5   0.0009 5[E2]                    0.00667                  
+187RES G KC=0.00540 8$LC=0.000981 14$MC=0.000228 4$NC+=6.44E-5 9                
+187RES G NC=5.49E-5 8$OC=8.95E-6 13$PC=5.42E-7 8                                
+187RE  L 864.556   10 3/2+                                                      
+187RE  B      450   4  0.751 17            7.806 12                             
+187RES B EAV=131.89 57                                                          
 187RE CB IB$other value: 0.67 8 from 1970He14.                                  
-187RE  G      178.8 5    0.05 2 [E1]                   0.0863                   
-187RES G KC=  0.0712   $LC=    0.0116  $MC=   0.00265  $NC+=    0.000779        
-187RE  G    239.19324   0.31414 M1+E2    -0.6    2        0.38 4             C  
-187RES G KC=     0.31 3$LC=     0.059 6$MC=   0.0137 15$NC+=     0.00410 10     
+187RE  G 178.8           0.04 2[E1]                    0.0857               X   
+187RES G KC=0.0708 10$LC=0.01156 17$MC=0.00264 4$NC+=0.000739 11                
+187RES G NC=0.000631 9$OC=0.0001014 15$PC=5.88E-6 9                             
+187RE  G 239.13    8   0.30  1 M1+E2     -0.53   16    0.38   3             WC  
+187RES G KC=0.31 3$LC=0.0575 9$MC=0.01338 20$NC+=0.00380 6                      
+187RES G NC=0.00323 5$OC=0.000529 10$PC=3.3E-5 4                                
+187RE CG RI$Weighted average of 0.32 1 (1976Br09) and 0.0290 8 (1999Mb04).      
 187RE CG M$EKC=0.31 2 from weighted average of values in 1965Bi07, 1970He14,    
 187RE2CG 1971Br45, and 1979Ya14. K:L1=0.31 2:0.08 3 from 1966Wi17. Other        
 187RE3CG measurement: 1962Bi08.                                                 
-187RE  G    246.28021   0.43516 M1+E2    +0.6    2        0.35 3             C  
-187RES G KC=     0.28 3$LC=     0.054 6$MC=   0.0125 13$NC+=      0.00374 9     
-187RE CG M$EKC=0.28 3 from weighted average of values in 1965Bi07, 1970He14,    
+187RE  G 246.20    4   0.41  3 M1+E2     +0.50   15    0.359  25            WC  
+187RES G KC=0.290 24$LC=0.0528 9$MC=0.01225 18$NC+=0.00348 6                    
+187RES G NC=0.00296 5$OC=0.000486 10$PC=3.1E-5 3                                
+187RE CG RI$using limitation of weighted average (^LWM) of 0.44 1 (1976Br09)    
+187RE2CG and 0.379 8 (1999Mb04).                                                
+187RE CG M$from EKC=0.28 3, weighted average of values in 1965Bi07, 1970He14,   
 187RE2CG 1971Br45, and 1979Ya14. K:L1=0.24 4:0.08 3 from 1966Wi17.              
 187RE3CG Other measurement: 1962Bi08.                                           
-187RE  G     275.6112  0.007622 [M1,E2]                  0.21 10                
-187RES G KC=     0.16 9$LC=    0.036 16$MC=     0.009 4$NC+=     0.00253 25     
-187RE  G     352.8617  0.005722 [M1,E2]                   0.11 5                
-187RES G KC=     0.09 5$LC=     0.017 7$MC=   0.0039 17$NC+=     0.00116 25     
-187RE  G      730.310    0.06LT [E2]                   0.00918                 ?
-187RES G KC= 0.00729   $LC=   0.00142                                           
-187RE  G     864.55 1    1.23 3 M1(+E2)   -0.05  9      0.0156               C  
-187RES G KC=   0.0130  $LC=   0.00198                                           
+187RE  G    275.61 12 0.008  2  [M1,E2]                  0.21 10                
+187RES G KC=0.16 9$LC=0.035 4$MC=0.0084 7$NC+=0.00236 22                        
+187RES G NC=0.00202 17$OC=0.00032 5$PC=1.7E-5 11                                
+187RE  G 352.86    17 0.0057 22[M1,E2]                 0.10   5                 
+187RES G KC=0.08 5$LC=0.016 4$MC=0.0038 8$NC+=0.00109 23                        
+187RES G NC=0.00093 19$OC=0.00015 4$PC=9.E-6 5                                  
+187RE  G 730.32          0.06LT[E2]                    0.00909                 ?
+187RES G KC=0.00726 11$LC=0.001408 20$MC=0.000329 5$NC+=9.28E-5 13              
+187RES G NC=7.93E-5 12$OC=1.281E-5 18$PC=7.29E-7 11                             
+187RE  G 864.55    1   1.233  7M1(+E2)   -0.05   9     0.0150 3             PC  
 187REX G FL=0.0                                                                 
-187RE CG E$energy disagrees substantially from the fitted level energy          
+187RES G KC=0.01253 22$LC=0.00191 4$MC=0.000435 8$NC+=0.0001246 21              
+187RES G NC=0.0001055 18$OC=1.78E-5 3$PC=1.325E-6 23                            
 187RE CG M$EKC=0.15 3 from weighted average of values in 1966Wi17, 1970He14,    
 187RE2CG 1971Br45, and 1979Ya14.                                                
-187RE  L   879.459 18 (5/2)+                                                    
-187RE  B      433   4  0.369 21              8.07 3                             
-187RES B EAV=   126.9 6                                                         
+187RE  L 879.456   20 (5/2+)                                                    
+187RE  B      433   4  0.550 4             7.893  7                             
+187RES B EAV=126.95 57                                                          
 187RE CB IB$other value: 0.52 6 from 1970He14.                                  
-187RE  G      106.610           [E2]                      3.24                 ?
-187RES G KC=   0.766   $LC=      1.86  $MC=    0.471   $NC+=        0.141       
-187RE  G     576.31 8   0.024 4                         0.022 19                
-187RES G KC=   0.020 16$LC=   0.0035 23                                         
-187RE  G    745.21619   1.09024 M1(+E2)     0.9   LT     0.020 6             C  
-187RES G KC=    0.016 5$LC=    0.0026 8                                         
-187RE CG M$EKC=0.020 6 from 1970He14. Other measurement: 0.021 15 from 1979Ya14.
-187RE  G     879.45 5   0.51915 E2                     0.00620               C  
-187RES G KC= 0.00500   $LC= 0.000897                                            
+187RE  G 106.596   13 0.093  2 [E2]                    3.19                 &  ?
+187RE2 G FLAG=Y                                                                 
+187RES G KC=0.754 11$LC=1.84 3$MC=0.469 7$NC+=0.1273 18                         
+187RES G NC=0.1113 16$OC=0.01588 23$PC=6.66E-5 10                               
+187RE  G 576.31    8    0.024 3[E2]                    0.01552                  
+187RES G KC=0.01204 17$LC=0.00267 4$MC=0.000632 9$NC+=0.0001773 25              
+187RES G NC=0.0001520 22$OC=2.41E-5 4$PC=1.201E-6 17                            
+187RE  G 745.21    2   1.107 9 M1(+E2)   0.4     5     0.020  4             WC  
+187RES G KC=0.017 4$LC=0.0026 5$MC=0.00059 11$NC+=0.00017 3                     
+187RES G NC=0.000144 25$OC=2.4E-5 5$PC=1.8E-6 4                                 
+187RE CG RI$Weighted average of 1.109 13 (1976Br09) and 1.112 7 (1999Mb04).     
+187RE CG M$EKC=0.020 6 from 1970He14. Other: 0.021 15 from 1979Ya14.            
+187RE CG MR        Deduced by the evaluator from EKC=0.020 6 (1970He14).        
+187RE  G 879.44    5   0.514 3 E2                      0.00614              WC  
+187RES G KC=0.00498 7$LC=0.000891 13$MC=0.000206 3$NC+=5.85E-5 9                
+187RES G NC=4.98E-5 7$OC=8.14E-6 12$PC=5.00E-7 7                                
+187RE CG RI$Weighted average of 0.519 6 (1976Br09) and 0.512 4 (1999Mb04).      
 187RE CG M$EKC=0.11 3 from weighted average of values in 1966Wi17, 1970He14, and
 187RE2CG 1971Br45.                                                              
-187RE  L    933.62 14 5/2-,7/2+                                                ?
-187RE  B               0.053 12              8.7212                             
-187RES B EAV=   109.3 6                                                         
-187RE  G     165.6740  0.003213                                             F  ?
-187RE  G     727.2220    0.14 4 [E1,E2]                  0.006 3            E  ?
+187RE  L    933.62 14 (5/2-,7/2+)                                              ?
+187RE  G    165.7  4  0.003  1                                              F  ?
+187RE  G    727.22       0.13   [E1,E2]                  0.006 3            E  ?
+187RE2 G FLAG=T                                                                 
 187RES G KC=  0.0051 22$LC=    0.0009 4                                         
-187RE  G     933.8020    0.05 2                          0.006 5            E  ?
-187RES G KC=    0.006 5$LC=    0.0010 6                                         
-187RE  L     960.18 5 (5/2+)                                                    
-187RE  G      115.5 5   0.019 1 [E2]                      2.37                  
-187RES G KC=   0.656   $LC=      1.29  $MC=     0.325  $NC+=      0.0971        
-187RE  G     825.9525 0.0008513 [M1,E2]                  0.012 5                
-187RES G KC=    0.010 5$LC=    0.0016 7                                         
-187RE  G     960.17 5  0.0048 3 [M1,E2]                  0.009 3                
-187RES G KC=    0.007 3$LC=    0.0011 4                                         
-187RE  L      969.3 4 3/2+,5/2,7/2+                                            ?
-187RE  B               0.050 14              8.6015                             
-187RES B EAV=    97.9 6                                                         
-187RE  G     835.5520   0.03210 [M1,E2]                  0.012 5            E  ?
-187RES G KC=    0.010 4$LC=    0.0016 6                                         
-187RE  G     968.7820    0.15 5 [M1,E2]                  0.008 3            E  ?
-187RES G KC=    0.007 3$LC=    0.0011 4                                         
-187RE  L   1000.93 12 5/2-,7/2+                                                ?
-187RE  B               0.045 15              8.5118                             
-187RES B EAV=    87.9 5                                                         
-187RE  G      40.7520  0.007320 [E1,M1]                      7 6            F  ?
-187RES G                LC=         5 4$MC=      1.2 10                         
-187RE  G     794.8020    0.09 3 [E1,E2]                0.0053 24            E  ?
+187RE  G    933.80       0.04                                               E  ?
+187RE2 G FLAG=T                                                                 
+187RE  L 960.17     5 (5/2+)                                                    
+187RE  B      433   4 0.0205 12            9.03   3                             
+187RES B EAV=100.76 55                                                          
+187RE  G 115.5          0.017 1[E2]                    2.33                 X   
+187RE2 G FLAG=Q                                                                 
+187RES G KC=0.646 9$LC=1.274 18$MC=0.324 5$NC+=0.0880 13                        
+187RES G NC=0.0769 11$OC=0.01100 16$PC=5.52E-5 8                                
+187RE  G    825.95 25 0.0008513 [M1,E2]                  0.012 5                
+187RES G KC=0.010 5$LC=0.0016 6$MC=0.00037 13$NC+=0.00010 4                     
+187RES G NC=9.E-5 3$OC=1.5E-5 6$PC=1.0E-6 5                                     
+187RE  G 960.17    5   0.0048 3[M1,E2]                 0.008  4                 
+187RES G KC=0.007 3$LC=0.0011 4$MC=0.00025 9$NC+=7.2E-5 24                      
+187RES G NC=6.1E-5 21$OC=1.0E-5 4$PC=7.E-7 3                                    
+187RE  L      969.3 4 (3/2+,5/2,7/2+)                                          ?
+187RE  G    835.55      0.03    [M1,E2]                  0.012 5            E  ?
+187RE2 G FLAG=T                                                                 
+187RES G KC=0.010 4$LC=0.0015 6$MC=0.00035 12$NC+=0.00010 4                     
+187RES G NC=9.E-5 3$OC=1.4E-5 6$PC=1.0E-6 5                                     
+187RE  G 968.78          0.14  [M1,E2]                 0.008  4             E  ?
+187RE2 G FLAG=T                                                                 
+187RES G KC=0.007 3$LC=0.0011 4$MC=0.00025 9$NC+=7.0E-5 24                      
+187RES G NC=5.9E-5 20$OC=1.0E-5 4$PC=7.E-7 3                                    
+187RE  L   1000.93 12 (5/2-,7/2+)                                              ?
+187RE  G     40.75 20 0.007  2  [E1,M1]                      7 6            F  ?
+187RE2 G FLAG=US                                                                
+187RES G LC=5 5$MC=1.2 11$NC+=0.3 3                                             
+187RES G NC=0.28 25$OC=0.05 5$PC=0.003 4                                        
+187RE  G    794.80       0.08   [E1,E2]                0.0053 24            E  ?
+187RE2 G FLAG=T                                                                 
 187RES G KC=  0.0043 19$LC=    0.0007 3                                         
-187RE  G    1000.8220   0.016 5 [E1,M1]                  0.006 5            E  ?
-187RES G KC=    0.005 4$LC=    0.0008 5                                         
+187RE  G   1000.82      0.015   [E1,M1]                  0.006 5            E  ?
+187RE2 G FLAG=T                                                                 
+187RES G KC=0.005 4$LC=0.0008 6$MC=0.00018 13$NC+=5.E-5 4                       
+187RES G NC=4.E-5 3$OC=7.E-6 6$PC=5.E-7 4                                       
 187RE  L    1003.14 5                                                          ?
-187RE  B               0.097 20              8.1711                             
-187RES B EAV=    87.2 5                                                         
-187RE  G     123.6612   0.09216  [M1,E2]                   2.4 5            F  ?
-187RES G KC=      1.5 9$LC=       0.7 3$MC=      0.16 8$NC+=       0.049 22     
-187RE  G     138.50 5   0.016 4  [M1,E2]                   1.6 5            F  ?
-187RES G KC=      1.1 7$LC=     0.42 20$MC=      0.10 5$NC+=       0.031 11     
-187RE  L    1190.47 5 (5/2+)                                                    
-187RE  B                0.015 5              7.7119                             
-187RES B EAV=    32.1 5                                                         
-187RE  G      345.7 5           [E2]                   0.0588               C   
-187RES G KC=  0.0407   $LC=    0.0138  $MC=   0.00336  $NC+=    0.000978        
-187RE  G     374.3114   0.009 3 [M1,E2]                   0.09 4            F  ?
-187RES G KC=     0.07 4$LC=     0.014 6$MC=   0.0033 14$NC+=     0.00097 23     
-187RE  G     564.6219   0.04416 [E2]                    0.0165                  
-187RES G KC=   0.0127  $LC=   0.00285                                           
-187RE  G    1056.24 5 0.0008222 [M1,E2]                  0.007 3                
-187RES G KC=  0.0057 22$LC=    0.0009 3                                         
-187RE  G    1190.3812 0.0007910 [M1,E2]                0.0052 18                
-187RES G KC=  0.0043 15$LC=  0.00067 22                                         
-187RE  L   1220.91 18                                                           
-187RE  B             0.00078 18              8.6114                             
-187RES B EAV=    23.8 5                                                         
-187RE  G     573.7114  0.0019 6                         0.022 19            F  ?
-187RES G KC=   0.021 16$LC=   0.0035 24                                         
-187RE  G     1086.610  0.0003LT                          0.004 4               ?
-187RES G KC=    0.004 3$LC=    0.0007 4                                         
-187RE  G    1220.8025 0.0006319                          0.003 3                
-187RES G KC=  0.0033 22$LC=    0.0005 3                                         
-187RE  L    1230.11 4 3/2+,5/2+                                                 
-187RE  B               0.040 14              6.7621                             
-187RES B EAV=    21.3 5                                                         
-187RE  G      612.9 4   0.008 4 [M1,E2]                 0.026 12                
-187RES G KC=   0.021 10$LC=   0.0035 15                                         
-187RE  G      641.1 5    0.13 5 (M1+E2)                 0.023 11                
-187RES G KC=    0.019 9$LC=   0.0031 13                                         
-187RE CG M$EKC LT 0.36                                                          
-187RE  G     1095.910  0.0003LT [M1,E2]                0.0063 23               ?
-187RES G KC=  0.0052 20$LC=    0.0008 3                                         
-187RE  G    1230.10 4  0.0048 5                          0.003 3                
-187RES G KC=  0.0032 22$LC=    0.0005 3                                         
+187RE  G 123.66    12  0.009 2 [M1,E2]                 2.3    6             F  ?
+187RE2 G FLAG=US                                                                
+187RE CG CC$for an [E1], CC=0.222 4                                             
+187RES G KC=1.4 9$LC=0.7 3$MC=0.16 8$NC+=0.044 20                               
+187RES G NC=0.039 18$OC=0.0058 23$PC=0.00015 11                                 
+187RE  G     138.50 5   0.016 6  [M1,E2]                   1.6 5            F  ?
+187RE2 G FLAG=U                                                                 
+187RE CG CC$for an [E1], CC=0.165 2                                             
+187RES G KC=1.1 7$LC=0.42 15$MC=0.10 4$NC+=0.028 11                             
+187RES G NC=0.024 10$OC=0.0037 12$PC=0.00011 8                                  
+187RE  L 1190.46    5 (5/2+)                                                    
+187RE  B                0.015 6            7.71  18                             
+187RES B EAV=32.08 47                                                           
+187RE  G 345.7                 [E2]                    0.0583               C   
+187RE2 G FLAG=Z                                                                 
+187RES G KC=0.0404 6$LC=0.01367 20$MC=0.00333 5$NC+=0.000924 13                 
+187RES G NC=0.000798 12$OC=0.0001215 17$PC=3.85E-6 6                            
+187RE  G 374.31    14   0.009 3[M1,E2]                 0.09   5             F  ?
+187RES G KC=0.07 4$LC=0.014 4$MC=0.0032 7$NC+=0.00091 22                        
+187RES G NC=0.00078 18$OC=0.00013 4$PC=7.E-6 5                                  
+187RE  G 564.62    19  0.044 16[E2]                    0.01629                  
+187RES G KC=0.01260 18$LC=0.00283 4$MC=0.000670 10$NC+=0.000188 3               
+187RES G NC=0.0001613 23$OC=2.56E-5 4$PC=1.255E-6 18                            
+187RE  G 1056.24   5  0.0008222[M1,E2]                 0.0067 25                
+187RES G KC=0.0055 21$LC=0.0009 3$MC=0.00020 7$NC+=5.7E-5 19                    
+187RES G NC=4.8E-5 16$OC=8.E-6 3$PC=5.8E-7 23                                   
+187RE  G 1190.38   12 0.00079 9[M1,E2]                 0.0051 17                
+187RES G KC=0.0042 15$LC=0.00065 21$MC=0.00015 5$NC+=4.7E-5 14                  
+187RES G NC=3.6E-5 11$OC=6.0E-6 19$PC=4.4E-7 16$IPC=4.5E-6 9                    
+187RE  L 1220.8     3                                                           
+187RE  B             0.00021 7             9.18  15                             
+187RES B EAV=23.79 47                                                           
+187RE  G    573.71 14  0.0019 6                                             F  ?
+187RE  G    1086.6     0.0003LT                                                ?
+187RE  G   1220.80 25 0.0006319                                                 
+187RE  L 1230.12    4 (3/2+,5/2+)                                               
+187RE  B               0.041 14            6.75  15                             
+187RES B EAV=21.28 46                                                           
+187RE  G 612.9     4    0.008 4[M1,E2]                 0.025  12                
+187RES G KC=0.020 10$LC=0.0034 12$MC=0.0008 3$NC+=0.00023 8                     
+187RES G NC=0.00019 7$OC=3.2E-5 12$PC=2.1E-6 11                                 
+187RE  G 641.1           0.11 4[M1+E2]                 0.022  10            X   
+187RES G KC=0.018 9$LC=0.0031 11$MC=0.00070 24$NC+=0.00020 7                    
+187RES G NC=0.00017 6$OC=2.8E-5 11$PC=1.9E-6 10                                 
+187RE  G 1095.9        0.0003LT[M1,E2]                 0.0061 22               ?
+187RES G KC=0.0051 19$LC=0.0008 3$MC=0.00018 6$NC+=5.2E-5 17                    
+187RES G NC=4.4E-5 14$OC=7.4E-6 25$PC=5.3E-7 21                                 
+187RE  G    1230.10 4  0.0048 5                                                 
                                                                                 
-187RE    186W(A,T),186W(3HE,D)         1971LU01                  91NDS    199102
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
+187RE    186W(A,T),186W(3HE,D)         1971LU01                  09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
 187RE C  E(A)=30 MEV, FWHM=11 KEV; E(3HE)=28 MEV, FWHM=25 KEV                   
-187RE CL L$Deduced by 1971Lu01 from DSIGMA(A,T)/DSIGMA(3HE,D)                   
-187RE2CL reactions at THETA=45 DEG. For levels LE 818 KEV, angular distributions
-187RE3CL were obtained and compared with DWBA calculations.                     
-187RE CL S$LABEL=C2S                                                            
+187RE CL L$Deduced by 1971Lu01 from angular distributions in the (3HE,D)        
+187RE2CL reaction, except otherwise noted.                                      
+187RE CL L(E)$Only from DSIGMA(A,T)/DSIGMA(3HE,D) reactions at THETA=45 DEG.    
+187RE CL E$Average of values from (A,T) and (3HE,D), except otherwise noted.    
+187RE CL E(F)$Populated only in (A,T)                                           
+187RE CL E(B)$Doublet                                                           
+187RE CL S         LABEL=C2S                                                    
 187RE CL S$The first value is from (A,T), the second from (3HE,D).              
 187RE CL S(A)$Normalized to DWBA value                                          
-187RE CL E(B)$Doublet                                                           
 187RE CL S(C)$Value for lower L                                                 
 187RE CL S(D)$These levels are not resolved in (3HE,D). C2S is for a single     
 187RE2CL L=5 level assuming J=9/2.                                              
-187RE CL E$Average of values from (A,T) and (3HE,D)                             
 187RE  L 0          3                                  2        1.48,1.48   A   
-187RE  L 136        3                                           0.07            
-187RE  L 211        3                                           0.026           
-187RE  L 302        3                                           0.02            
+187RE  L 136        3                                           0.07        F   
+187RE  L 211        3                                           0.026       F   
+187RE  L 302        3                                           0.02        F   
 187RE  L 390        3                                  5        1.08,1.50       
-187RE  L 513        3                                   0       0.50,0.40       
+187RE  L 513        3                                  0        0.50,0.40       
 187RE  L 592        3                                  2        0.15,0.20       
 187RE  L 621        3                                  2        0.19,0.28   B   
 187RE  L 648        3                                  2        0.086,0.10      
-187RE  L 775        3                                  2,3      1.38,0.90   C   
-187RE  L 818        3                                  1,2                      
-187RE  L 882        3                                           0.08            
-187RE  L 1079       3                                  0,1      0.42,0.40   C   
-187RE  L 1126       3                                  2        0.18,0.18       
-187RE  L 1163       3                                  2        0.34,0.38       
+187RE  L 775        3                                  2        1.38,0.90   C   
+187RE CL L         2,3 from DSIGMA(A,T)/DSIGMA(3HE,D)                           
+187RE  L 818        3                                  2                        
+187RE CL L         1,2 from DSIGMA(A,T)/DSIGMA(3HE,D)                           
+187RE  L 882        3                                           0.08        F   
+187RE  L 1079       3                                  (0,1)    0.42,0.40   C   
+187RE2 L FLAG=E                                                                 
+187RE  L 1126       3                                  (2)      0.18,0.18   E   
+187RE  L 1163       3                                  (2)      0.34,0.38   E   
 187RE  L 1201       3                                  (5)      3.04,4.5    D   
-187RE  L 1208       3                                   (5)     1.76,4.5    D   
-187RE  L 1233       3                                  3        0.78,0.56       
+187RE2 L FLAG=E                                                                 
+187RE  L 1208       3                                  (5)      1.76,4.5    D   
+187RE2 L FLAG=EF                                                                
+187RE  L 1233       3                                  (3)      0.78,0.56   E   
 187RE  L 1266       3                                                           
 187RE  L 1286       3                                                           
 187RE  L 1343       3                                                           
 187RE  L 1380       3                                                           
 187RE  L 1423       3                                                           
-187RE  L 1488       3                                  2        0.32,0.32       
-187RE  L 1506       3                                  2,3                      
+187RE  L 1488       3                                  (2)      0.32,0.32   E   
+187RE  L 1506       3                                  (2,3)                E   
 187RE  L 1546       3                                                           
 187RE  L 1608       3                                                           
 187RE  L 1683       3                                                           
 187RE  L 1713       3                                                           
 187RE  L 1736       3                                                           
-187RE  L 1789       3                                  2        0.28,0.28       
+187RE  L 1789       3                                  (2)      0.28,0.28   E   
 187RE  L 1808       3                                                           
 187RE  L 1836       3                                                           
-187RE  L 1876       3                                  2        0.70,0.52       
-187RE  L 1905       3                                  2        0.72,0.64       
-187RE  L 1922       3                                  2        1.12,0.82       
-187RE  L 1948       3                                  0        0.38,0.32       
-187RE  L 1963       3                                  2        0.64,0.50       
-187RE  L 1990       3                                  2        0.32,0.28       
+187RE  L 1876       3                                  (2)      0.70,0.52   E   
+187RE  L 1905       3                                  (2)      0.72,0.64   E   
+187RE  L 1922       3                                  (2)      1.12,0.82   E   
+187RE  L 1948       3                                  (0)      0.38,0.32   E   
+187RE  L 1963       3                                  (2)      0.64,0.50   E   
+187RE  L 1990       3                                  (2)      0.32,0.28   E   
 187RE  L 2019       3                                                           
                                                                                 
-187RE    187RE(G,G')                   1967LA15                  91NDS    199102
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
+187RE    187RE(G,G')                   1967LA15                  09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
 187RE C  Other measurements: 1964La02, 1964Sh23, 1973KaYR.                      
-187RE CL T$Recalculated from the adopted branching intensity and                
-187RE2CL the G2*WIDTH(0)*WIDTH(G)/G1*WIDTH values assuming indicated spin.      
-187RE3CL Given by 1967La15.                                                     
 187RE CG           WIDTH(G), WIDTH(0), and WIDTH are the partial widths         
 187RE2CG for GAMMA transition observed, GAMMA to GS, and total level WIDTH;     
 187RE3CG G2 and G1 are the statistical factors of excited and GS, respectively. 
-187RE CL J$From adopted levels                                                  
+187RE CL E         From a least-squares adjustment from the G-ray energies,     
+187RE2CL assuming DE=1 keV for all G-rays.                                      
+187RE CL J         From adopted levels.                                         
+187RE CL T         Recalculated from the adopted branching intensity and        
+187RE2CL the G2*WIDTH(0)*WIDTH(G)/G1*WIDTH values assuming indicated spin given 
+187RE3CL by 1967La15.                                                           
 187RE  L 0.0          5/2+                                                      
-187RE  L 134          7/2+                                                      
-187RE  L 206         9/2-                                                       
-187RE  L 512          1/2+               17 PS   6                              
+187RE  L 134.0     15 7/2+                                                      
+187RE  L 206.0     159/2-                                                       
+187RE  L 512.0     10 1/2+               17 PS   6                              
 187RE  G 512                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=0.9E-5 EV 3.                   
-187RE  L 589          3/2+               1.4 PS  GT                             
+187RE  L 589.0     10 3/2+               1.4 PS  GT                             
 187RE  G 589                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH LT 8E-5 EV                     
-187RE  L 618          3/2+                9.7 PS 8                              
+187RE  L 618.0     10 3/2+                9.7 PS 8                              
 187RE CL T$other values: 9.1 PS 15 (1973KaYR), 11.5 PS 14 (1964La02).           
 187RE  G 618                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=2.5E-5 EV 2                    
-187RE  L 625          1/2+             1.5 PS    GT                             
+187RE  L 625.0     10 (1/2+)           1.5 PS    GT                             
 187RE  G 625                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH LT 1E-5 EV                     
-187RE  L 686          5/2-               6.1 PS  3                              
+187RE  L 686.0     10 5/2-               6.1 PS  3                              
 187RE CL T$for 686G. Other values: 6.0 PS 8 (480G), 6.0 PS 9 (552G),            
 187RE2CL 6.0 PS 5 (1964La02) and 4.3 PS 7 (1973KaYR).                           
 187RE  G 480                                                                    
@@ -929,44 +1236,192 @@
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=0.35E-5 EV 5                   
 187RE  G 686                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=1.84E-5 EV 10                  
-187RE  L 773         (3/2)+              0.17 PS 2                              
+187RE  L 773.0     10(3/2+,5/2+)         0.17 PS 2                              
 187RE CL T$other value: 0.17 PS 2 (1964La02).                                   
 187RE  G 773                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=170E-5 EV 12                   
-187RE  L 865          3/2+               1.5 PS  5                              
+187RE  L 865.0     10 3/2+               1.5 PS  5                              
 187RE  G 865                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=6E-5 EV 2                      
-187RE  L 880         (5/2)+              0.27 PS  9                             
+187RE  L 880.0     10(5/2+)              0.27 PS  9                             
 187RE  G 880                                                                    
 187RE CG           WIDTH(0)*WIDTH(G)*G2/G1*WIDTH=24E-5 EV 8                     
                                                                                 
-187RE    187RE(D,D') E=12.1 MEV        1967BI10                  91NDS    199102
-187RE  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
-187RE CL           Measured differential cross sections at                      
-187RE2CL 90 DEG, 125 DEG, and 150DEG.                                           
-187RE  L 0         4                                                            
-187RE  L 134.3                                                                  
-187RE CL E$from 187W B- decay                                                   
-187RE  L 303       4                                                            
-187RE  L 509       4                                                            
-187RE CL E$doublet                                                              
-187RE  L 589       4                                                            
-187RE  L 648       4                                                            
-187RE  L 743       4                                                            
-187RE  L 773       8                                                            
-187RE  L 840       8                                                            
-187RE  L 880       8                                                            
-187RE  L 1187      8                                                            
-187RE  L 1200      8                                                            
-187RE  L 1640      AP                                                           
-187RE  L 1650      AP                                                           
+187RE    187RE(D,D') E=12.1 MEV        1967BI10                  09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
+187RE CL E(A)      5/2+[402] band                                               
+187RE CL E(B)      ^K=1/2+ G-vibrational band                                   
+187RE CL E(C)      3/2+[402] band                                               
+187RE CL J         From (D,D') angular distribution cross sections and          
+187RE2CL rotational band structure.                                             
+187RE CL S         LABEL=d|s/d|W (|mb/sr)                                       
+187RE CL S         Differential cross sections for (D,D') at 125 DEG. Other     
+187RE2CL data at 90 DEG and 150 DEG are presented in the comment section.       
+187RE  L 0         4  5/2+                                      2.0E4       A   
+187RE CL           8.7E+4 (90 DEG) and 1.18E+4 (150 DEG) d|s/d|W (|mb/sr)       
+187RE  L 134.3        7/2+                                      1.0E3       A   
+187RE CL E         from 187W B- decay                                           
+187REB L BE2=1.47 7                                                             
+187RE CL           1.5E+3 (90 DEG) and 9.7E+3 (150 DEG) d|s/d|W (|mb/sr)        
+187RE  L 303       4  9/2+                                      4.2E2       A   
+187RE CL           5.9E+2 (90 DEG) and 4.4E+2 (150 DEG) d|s/d|W (|mb/sr)        
+187REB L BE2=0.52 7                                                             
+187RE  L 509       4  1/2+                                      82          A   
+187RE CL E         doublet (JPI=11/2+)                                          
+187REB L BE2=0.12 2                                                             
+187RE CL BE2$for the 511+589+647 composite level (1967Bi10)                     
+187RE CL           87 (90 DEG) and 102 (150 DEG) d|s/d|W (|mb/sr)               
+187RE  L 589       4  3/2+                                      30          B   
+187RE CL           68 (90 DEG) and 34 (150 DEG) d|s/d|W (|mb/sr)                
+187RE  L 648       4  5/2+                                      13          B   
+187RE CL           18 (90 DEG) and 18 (150 DEG) d|s/d|W (|mb/sr)                
+187RE  L 743       4  13/2+                                     17          A   
+187RE CL           8 (90 DEG) and 22 (150 DEG) d|s/d|W (|mb/sr)                 
+187RE  L 773       8  3/2+                                      3           C   
+187RE CL           3 (150 DEG) d|s/d|W (|mb/sr)                                 
+187RE  L 840       8  9/2+                                      70          B   
+187REB L BE2=0.080 12                                                           
+187RE CL           84 (90 DEG) and 68 (150 DEG) d|s/d|W (|mb/sr)                
+187RE  L 880       8  5/2                                       4               
+187RE CL           6 (150 DEG) d|s/d|W (|mb/sr)                                 
+187RE  L 1187      8                                            4               
+187RE CL           4 (150 DEG) d|s/d|W (|mb/sr)                                 
+187RE  L 1200      8                                            15              
+187RE CL           27 (90 DEG) and 16 (150 DEG) d|s/d|W (|mb/sr)                
+187RE  L 1640      AP                                           13              
+187RE CL           12 (150 DEG) d|s/d|W (|mb/sr)                                
+187RE  L 1650      AP                                           17              
+187RE CL           20 (150 DEG) d|s/d|W (|mb/sr)                                
                                                                                 
-187RE    COULOMB EXCITATION                                      91NDS    199102
-187RE  H TYP=ERR$AUT=J. TULI$COM=FIXED FORMAT ERRORS 1/97$                      
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
+187RE    187RE(82SE,82SE'G)            2003SH13                  09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
+187RE C  Target: Natural 187RE; Projectile: 82SE, E=500 MeV, the beam energy was
+187RE2C  about 15% higher than the Coulomb energy for the 82SE+187RE system;    
+187RE3C  Detector: ^GEMINI array consists of 12 Compton-suppressed HPGe         
+187RE4C  detectors; Measured: EG, IG, GG COIN, T.                               
+187RE CG TI        LABEL=^DCO                                                   
+187RE CG TI        ^DCO is deduced from R (ratio) = IG at 32 DEG (or 148 DEG)   
+187RE2CG gated on G at 90 DEG to IG at 90 DEG gated on G at 32 DEG (or 148 DEG).
+187RE3CG Gated on |DJ=2 (quadrupole) transition, except otherwise noted. For    
+187RE4CG ^R(^DCO)|?1.0, |DJ=2 (quadrupole) transition and for ^R(^DCO)|?0.5,    
+187RE5CG |DJ=1 (dipole) transition expected.                                    
+187RE CG TI(X)     Gated on |DJ=1 (dipole) transition.                          
+187RE CG M(Y)      From adopted gammas, consistent with the ^DCO ratio value.   
+187RE CG M(Z)      Assigned by evaluator based on ^DCO ratio.                   
+187RE CL E         Deduced by the evaluator, from a least-squares adjustment to 
+187RE3CL the G-rays.                                                            
+187RE CL J         From rotational structure                                    
+187RE CL E(A)      5/2+[402] Band                                               
+187RE CL E(B)      9/2-[514] Band                                               
+187RE CL E(C)      Band ^I: possible vibrational character                      
+187RE CL E(D)      Band ^II: possible vibrational character                     
+187RE PN                                                                     5  
+187RE  L 0.0          5/2+                                                  A   
+187RE  L 134.16     8 7/2+                                                  A   
+187RE  G 134.2     1  655    21 M1+E2                           0.44      1 Y   
+187RE  L 206.33     9 9/2-             555.3 NS  17                         B   
+187RE CL T         From adopted levels.                                         
+187RE  G 72                                                                     
+187RE  G 206.2     1                                                            
+187RE  L 303.91     8 9/2+                                                  A   
+187RE  G 169.8     1   1000  30 M1+E2                           0.54      1 Y   
+187RE  G 304.0     1   173   6  E2                              0.80      3 Y   
+187RE  L 388.75    10 11/2-                                                 B   
+187RE  G 182.3     1   7     1                                                  
+187RE  L 508.82     9 11/2+                                                 A   
+187RE  G 204.9     1   337   10                                                 
+187RE  G 374.7     1   130   4                                                  
+187RE  L 603.58    11 13/2-                                                 B   
+187RE  G 214.8     1    8    1                                                  
+187RE  G 397.5     2    0.7  3                                                  
+187RE  L 745.23    10 13/2+                                                 A   
+187RE  G 236.4     1   140   4                                                  
+187RE  G 441.3     1   86    3                                                  
+187RE  L 792.71    11 (13/2)                                                D   
+187RE  G 404.0     1   28    1                                                  
+187RE  G 586.3     1   5     1                                                  
+187RE  L 839.66    12 15/2-                                                 B   
+187RE  G 236.1     1   3.4   2                                  0.84      12    
+187RE  G 450.9     1   1.6   2                                                  
+187RE  L 842.10    12 (7/2-,9/2+)                                           C   
+187RE CL J$708G to 7/2+ state and 842G to 5/2+ state, both states are member of 
+187RE2CL 5/2+[402] band; 453G to 11/2- state.                                   
+187RE  G 453.4     1   1.5   1                                                  
+187RE  G 707.8     3   9     1                                                  
+187RE  G 842.1     3   5     1                                                  
+187RE  L 1015.49   11 15/2+                                                 A   
+187RE  G 270.2     1   45    2                                  0.96      3     
+187RE  G 506.7     1   37    1                                                  
+187RE  L 1034.26   11 (9/2-,11/2+)                                          C   
+187RE  G 192.3     2  2      1                                                  
+187RE  G 645.4     1  2.0    2                                                  
+187RE  G 731.2     2   0.7   2                                                  
+187RE2 G FL=303.91                                                              
+187RE  G 899.9     2   1.7   1                                                  
+187RE  L 1042.67   12 (15/2)                                                D   
+187RE  G 249.9     1  2.1    2                                                  
+187RE  G 439.1     1  1.2    1                                                  
+187RE  L 1106.86   12 17/2-                                                 B   
+187RE  G 267.2     1   2.4   1                                                  
+187RE  G 503.3     1   1.2   1   (Q)                            1.1       1 Z   
+187RE  L 1257.41   13 (11/2-,13/2+)                                         C   
+187RE  G 223.5     2   2.4   2                                                  
+187RE  G 748.6     2   0.7   2                                                  
+187RE  G 868.5     2   1.2   1                                                  
+187RE  G 953.2     4   0.7   3                                                  
+187RE  L 1310.41   12 17/2+                                                 A   
+187RE  G 294.9     1   13    1                                  0.95      2     
+187RE  G 565.2     1   13    1                                  1.1       1     
+187RE  L 1319.11   13 (17/2)                                                D   
+187RE CL J         Assigned to leading the K=(13/2) for the ^Band ^II, requiring
+187RE2CL at least 3~h spin transfer for the 586G.                               
+187RE  G 276.4     1   1.5   1                                                  
+187RE  G 526.4     1   0.6   1                                                  
+187RE  L 1383.66   14 19/2-                                                 B   
+187RE  G 276.8     1   0.59  7                                                  
+187RE  G 544.0     1   0.32  10                                                 
+187RE  L 1474.44   13 19/2-            3 NS      LT                             
+187RE CL J$367.6G and 634.8G feeding 17/2- and 15/2- states, respectively,      
+187RE2CL members of 9/2-[514] band; and from (M1,E1) multipolarity assumptions  
+187RE3CL for the 155G and 207G using intensity balance at this level. A         
+187RE4CL possible configuration for the KPI=19/2- state:                        
+187RE5CL |p(5/2+[402]) ~# |n(3/2-[512]11/2+[615]){-7-}                          
+187RE  G 91                                                                    S
+187RE  G 155.2     2   0.4   4  D                                               
+187RE CG M$From the intensity balance at the 1474 keV level and intensity ratio 
+187RE2CG of 155G and 207G assuming multipolarities for 368G M1 and 635G E2.     
+187RE  G 367.6     1   1.9   1 [M1]                             0.9       1 X   
+187RE CG M         Assumed in 2003Sh13.                                         
+187RE  G 634.8     1   0.10  7 [E2]                                             
+187RE CG M         Assumed in 2003Sh13.                                         
+187RE  L 1511.10   18 (13/2-,15/2+)                                         C   
+187RE  G 253.8     2   1.7   1                                                  
+187RE  G 907.4     2   0.66  10                                                 
+187RE  L 1639.20   15 19/2+                                                 A   
+187RE  G 328.8     1    1.8  1                                                  
+187RE  G 623.7     2    1.2  2                                                  
+187RE  L 1674.06   17 (21/2-)                                               B   
+187RE  G 290.4     1  0.49   5                                                  
+187RE  G 567                                                                   S
+187RE  L 1681.74   17 (19/2+)          114 NS    23                             
+187RE CL J         or (21/2+). 207G (E1) to 19/2- state. KPI=19/2+ is favored   
+187RE2CL from systematics by authors, a possible configuration: |p(9/2-[514]) ~#
+187RE3CL |n(-1/2-[510]11/2+[615]){-5-}. KPI=(21/2+) configuration:              
+187RE4CL |p(9/2-[514]) ~# |n(1/2-[510]11/2+[615]){-6-}                          
+187RE CL T         Determined from a time difference spectrum between the 329G  
+187RE2CL and the 215G, 207G, and 329G.                                          
+187RE  G 207.3     1    1.3  1 (E1)                                             
+187RE CG M$From the intensity balance at the 1474 keV level and intensity ratio 
+187RE2CG of 155G and 207G assuming multipolarities for 368G M1 and 635G E2.     
+187RE  L 1870.64   19                                                           
+187RE  G 188.9     1   0.62  7                                                  
+187RE  L 1982.11   18 (21/2+)                                               A   
+187RE  G 342.9     1   0.3   1                                                  
+187RE  L 2199.74   22                                                           
+187RE  G 329.1     1    0.7  1                                                  
+                                                                                
+187RE    COULOMB EXCITATION                                      09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
 187RE T                                                                         
 187RE2T  187RE(P,P')  E(P)=2.0 MEV           scin G  1957Wo32                   
 187RE3T               E(P)=3-4 MEV           scin G  1958Mc02                   
@@ -977,121 +1432,110 @@
 187RE C  p,134G(THETA): isotropic within 2% (1958Mc02)                          
 187RE C  p,(167G)(134G)(THETA): MR(134G)=+0.187 13, MR(167G)=+0.154 10          
 187RExC  (1966As02)                                                             
-187RE C  p,167G(THETA): A2=0.006 1, deduced MR(167G)=0.176 6 (1959De29);        
+187RE C  p,167G(THETA): A2=+0.006 1, deduced MR(167G)=0.176 6 (1959De29);       
 187RE3C  deduced MR(167G)=0.16 4 (1958Mc02).                                    
-187RE C  p,301G(THETA): A2=0.12 6, deduced 1/MR(301G)=0 (1959De29).             
+187RE C  p,301G(THETA): A2=+0.12 6, deduced 1/MR(301G)=0 (1959De29).            
 187RE C  GG: (167G)(134G) (1956Go47,1957Wo32,1958Mc02)                          
-187RE CG RI$From adopted levels normalized to 100 for the most intense GAMMA,   
-187RE2CG except where noted.                                                    
-187RE CL T(M)$BE2=0.12 2 for the 512+589+647 levels (1967Bi10).                 
-187RE CL J$From adopted levels.                                                 
-187RE CL T$From BE2 and adopted conversion coefficients and branching           
-187RE2CL intensities.                                                           
+187RE CG RI$Relative branching ratio from adopted levels, except where noted.   
+187RE CL E         From a least-squares adjustment using the G-rays, assuming   
+187RE2CL DE=1 keV for all G-rays.                                               
+187RE CL J,E(A)    From adopted levels.                                         
+187RE CL T         From BE2 and adopted G-ray properties.                       
+187RE CL T(M)      BE2=0.12 2 for the 512+589+647 levels (1967Bi10).            
+187RE PN                                                                     6  
 187RE  L 0.0          5/2+                                                      
-187RE  L 134          7/2+             11.0 PS   7                              
-187REB L BE2=1.45 9                                                             
+187RE  L 134.5      7 7/2+             11.1 PS   10                             
+187REB L BE2=1.45 8                                                             
 187RE CL BE2$weighted average of 1.14 23 (1957Wo32), 1.47 15 (1958Mc02),        
 187RE2CL 2.0 4 (1959De29), and 1.47 10 (1967Bi10). Other values: 0.6 3          
 187RE3CL (1955Mc44), 1.3 (1956Da40), and 1.8 (1956Hu49).                        
-187RE  G 134          100       M1+E2    +0.175  6      2.27                    
-187RE  L 303          (9/2)+           5.1 PS    8                              
+187RE  G 134          100       M1+E2    +0.175  6      2.20                    
+187RE  L 303.0      7 (9/2+)           5.2 PS    18                             
 187REB L BE2=0.57 3                                                             
 187RE CL BE2$weighted average of 0.63 4 (1957Wo32), 0.56 8 (1958Mc02), 0.56 25  
 187RE2CL (1959De29), 0.52 4 (1967Bi10), and 0.6 2 (1959De29). Other values:     
 187RE3CL 0.45 (1956Da40), 0.4 (1956Go47).                                       
-187RE  G 168          100       M1+E2     +0.168  7    1.19                     
-187RE  G 303          19     3                         0.0862                   
+187RE  G 168          100       M1+E2     +0.168  7    1.155                    
+187RE  G 303          19     3  E2                     0.0855                   
 187RE CG RI$weighted average branching intensity from IG(301)/IG(168)=0.17 5    
 187RE2CG (1958Mc02), 0.19 5 (1956Da40), and 0.22 5 (1956Go47). Other values:    
 187RE3CG 0.25 (1957Wo32) and 0.18 (1959De29).                                   
-187RE  L 512           1/2+            13 PS     3                          M   
+187RE  L 512.0     10  1/2+            13 PS     3                          M   
 187REB L BE2=0.04 1                                                             
 187RE CL BE2$from 1960Na13, uncertainty estimated by the evaluator.             
-187RE  G 512       15 100                              0.0209                   
-187RE  L 582          (5/2)+                                                    
-187RE  L 589          3/2+                                                  M   
-187RE  L 647          (5/2)+                                                M   
-187RE  L 844         (9/2)+                 77 FS GT                            
+187RE  G 512          100       E2                     0.0206                   
+187RE  L 582.0     15 (5/2+)                                                    
+187RE  L 589.143   16 3/2+                                                  A   
+187RE  L 647.26    15  5/2+                                                 A   
+187RE  L 845.0     10(9/2+)                54 FS 34                             
 187REB L BE2=0.080 12                                                           
 187RE CL BE2$from 1967Bi10                                                      
-187RE CL T$limit from assumption that both the 263G and 845G are E2 and that the
-187RE2CL 639G has negligible uncertainty. BE2W AP 1.1E+5 for the 263G indicates 
-187RE3CL either sustantial unoberserved feeding from this level or incorrect    
-187RE4CL branching intensities                                                  
+187RE CL T$Using BE2=0.080 12 and adopted 845G ray properties, and assumed      
+187RE2CL 639G has negligible intensity. BE2W AP 1.3E+5 for the 263G indicates   
+187RE3CL either substantial unobserved feeding from this level or incorrect     
+187RE4CL branching intensities.                                                 
 187RE  G 263                                                                    
 187RE  G 845                                                                    
-187RE  L 880         (5/2)+                                                     
+187RE  L 879.5      7(5/2+)               0.17 PS 5                             
 187REB L BE2=0.16 5                                                             
 187RE CL BE2$from 1960Na13 assuming branching=0.31, uncertainty estimated by the
 187RE2CL evaluator.                                                             
-187RE  G 576           2.2    4                         0.022 19                
-187RE  G 745           100    2                         0.020  6                
+187RE  G 576           2.2    4                                                 
+187RE  G 745           100    2                                                 
 187RE  G 880            48    2 E2                      0.0062                  
                                                                                 
-187RE    188OS(T,A),(POL T,A)          1977HI06,1976HI08         91NDS    199102
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
-187RE C  E(T)=15 MEV, FWHM=8-12 KEV (1976Hi08).                                 
-187RE C  E(pol T)=17 MEV, FWHM AP 20 KEV (1977Hi06).                            
-187RE2C  Triton beam with a polarization of 0.75 was used by 1977Hi06.          
-187RE C  Q(T,a)=12604 10 (1976Hi08)                                             
-187RE CL J$Assignments of 1977Hi06, 1976Hi08 based on angular                   
-187RE2CL distributions, analyzing powers, comparisons of experimental cross     
-187RE3CL sections with the theoretical values, and the previous assignments.    
+187RE    188OS(T,A),(POL T,A)          1977HI06,1976HI08         09NDS    200905
+187RE  H TYP=FUL$AUT=M. S. Basunia$CIT=NDS 110, 999 (2009)$CUT=1-Nov-2008$      
+187RE C  1976Hi08: E(T)=15 MEV, FWHM=8-12 KEV.                                  
+187RE C  1977Hi06: E(pol T)=17 MEV, FWHM AP 20 KEV, triton beam with a          
+187RE2C  polarization of 0.75 was used.                                         
+187RE C  Q(T,ALPHA)=12604 10 (1976Hi08)                                         
 187RE C  Data were taken at lab angles from 15 DEG to 50 DEG in 5 DEG steps     
 187RE2C  and at 60 DEG (1977Hi06).                                              
-187RE CL E$From 1976Hi08 except where noted                                     
-187RE CL S$LABEL=C2S                                                            
-187RE CL S$Value for assigned J value from 1977Hi06                             
-187RE CL E(A)$Doublet                                                           
-187RE  L 0          3 5/2+                                       0.56           
-187RE  L 133        3 7/2+                                       0.04           
-187RE  L 207        3 9/2-                                       0.03           
-187RE  L 303        3 9/2+                                       0.02           
-187RE  L 389        3 11/2-                                      1.28           
-187RE  L 514        3 1/2+                                       0.06           
-187RE  L 591        3 3/2+                                       0.06           
-187RE  L 621        3 3/2+                                                      
-187RE  L 625        6 1/2+                                                      
+187RE CL J$Assignments are based on angular distributions, analyzing powers,    
+187RE2CL comparisons of experimental cross sections with the theoretical        
+187RE3CL values, and the previous assignments (1977Hi06 and 1976Hi08).          
+187RE CL E         From 1976Hi08, except where noted.                           
+187RE CL S         LABEL=^NSF                                                   
+187RE CL S         ^Nuclear Structure ^Factor (^NSF) (1977Hi06)                 
+187RE CL E(A)       5/2+[402] Band                                              
+187RE CL E(B)       9/2-[514] Band                                              
+187RE CL E(C)       (1/2+[400]+5/2+[402],2+) Band                               
+187RE CL E(D)       1/2+[411] Band                                              
+187RE CL E(E)       7/2+[404] Band                                              
+187RE CL E(F)       (3/2+[402]) Band                                            
+187RE CL E(G)       (3/2+[411]+1/2+[411],2+) Band                               
+187RE CL E(H)       1/2-[541] Band                                              
+187RE CL E(I)       11/2-[505] Band                                             
+187RE CL E(J)       7/2-[523] Band                                              
+187RE  L 0            5/2+                                       0.56       A   
+187RE  L 133        3 7/2+                                       0.04       A   
+187RE  L 207        3 9/2-                                       0.03       B   
+187RE  L 303        3 9/2+                                       0.02       A   
+187RE  L 389        3 11/2-                                      1.28       B   
+187RE  L 514        3 1/2+                                       0.06       C   
+187RE  L 591        3 3/2+                                       0.06       C   
+187RE  L 621        3 3/2+                                                  D   
+187RE  L 625        6 1/2+                                                  D   
 187RE CL E$from 1977Hi06, uncertainty assigned by the evaluator. Unresolved     
 187RE2CL in 1976Hi08.                                                           
-187RE  L 771        3 7/2+                                                  A   
-187RE  L 771        3(3/2+)                                                 A   
-187RE  L 817        3 5/2+                                                  A   
-187RE  L 817        3 (7/2+)                                                A   
-187RE  L 864        3 3/2+                                                      
+187RE  L 771        3 7/2+                                                  E   
+187RE  L 771        3(3/2+)                                                 F   
+187RE  L 817        3 5/2+                                                  D   
+187RE  L 817        3 (7/2+)                                                D   
+187RE  L 864        3 3/2+                                                  G   
 187RE  L 878        3(5/2+)                                                     
 187RE  L 948        3 (1/2+)                                                    
-187RE  L 979        3 (5/2+)                                     0.06           
+187RE  L 979        3 (5/2+)                                     0.06       G   
 187RE  L 1189       3                                                           
-187RE  L 1200       3(9/2-)                                                     
-187RE  L 1211       3(11/2-)                                                    
-187RE  L 1232       3(5/2-)                                      0.04           
+187RE  L 1200       3(9/2-)                                                 H   
+187RE  L 1211       3(11/2-)                                                I   
+187RE  L 1232       3(5/2-)                                      0.04       H   
 187RE  L 1458       6                                                           
 187RE  L 1484       6(5/2+)                                      0.12           
 187RE  L 1661       6(1/2-,3/2+,5/2-)                            0.14           
 187RE CL J$3/2+ assignment is regarded by 1977Hi06 as the most likely JPI value 
 187RE2CL from analyzing power, angular distributions, and the moderate          
 187RE3CL cross section.                                                         
-187RE  L 1790       6 11/2-                                      1.14           
-                                                                                
-187RE    RE(N,N')                      1968SM03                  91NDS    199102
-187RE  H TYP=UPD$AUT=R. Firestone$CUT=1-Dec-1991$                               
-187W   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 62,159 (1991)$CUT=1-Sep-1990$       
-187RE C  E AP 0.25-1.5 MEV                                                      
-187RE C  The observed peaks were assigned to 185RE or 187RE from comparison     
-187RE2C  of measured energies with known levels in each isotope.                
-187RE CL E(C)      Includes level in 185RE.                                     
-187RE  L 0                                                                      
-187RE  L 132       10                                                       C   
-187RE  L 219       15                                                           
-187RE  L 313       15                                                       C   
-187RE  L 387       18                                                       C   
-187RE  L 518       20                                                           
-187RE  L 637       20                                                       C   
-187RE  L 767       25                                                       C   
-187RE  L 865       25                                                       C   
-187RE  L 963       25                                                       C   
-187RE  L 1060      25                                                       C   
-187RE  L 1135      25                                                       C   
+187RE  L 1790       6 11/2-                                      1.14       J   
                                                                                 
