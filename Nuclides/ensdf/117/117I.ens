@@ -1,680 +1,994 @@
-117I     ADOPTED LEVELS, GAMMAS                                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     ADOPTED LEVELS, GAMMAS                                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
+117I   Q -6.25E+3  3 1.101E+4102.45E+3 4 1.56E+3 3     2009AUZZ                 
+117I  C  From |b-strength function %(|b{++})={ 46 {i15}} (1972Br38)             
+117I  C  The level scheme with high J is from 1999PA13. Three bands proposed    
+117I aC  by 1999MO17 (15,16,17) but not given by 1999PA13 were not adopted.     
+117I  C  The following levels given by 1999MO17: 2625.6, 2821.8, 2882.2, 3095.7,
+117I 2C  3749.3, 3824.2, 3891.4, 4136.0, 4348.1, 5601.6, 5926.8, 6024.4, 6919.9,
+117I 3C  7070.1 were not adopted. The Gammas associated to these levels are     
+117I 3C  differently placed in 1999PA13.                                        
+117I  CG E,RI$From {+117}Xe |b{++} decay, 106CD(14N,2PN),                       
+117I 2CG 90ZR(31P,2N2P)                                                         
+117I  CG M$From DCO and polarization in 90ZR(31P,2N2P) and |a(K)exp for         
+117I 2CG |g only seen in {+117}Xe |b{++} decay                                  
+117I  CL E$From least-squares fit to E|g's.                                     
+117I  CL J$J|p's without comments are derived from band consideration and       
+117I aCL gammas multipolarities                                                 
+117I  CL T(T)$From 1993WA21                                                     
+117I  CL BAND(A)$Band 1, based on 1340, (13/2+)                                 
+117I  CL BAND(B)$Band 2, based on (19/2-)                                       
+117I  CL BAND(C)$Band 3, based on 353, (9/2+),                                  
+117I aCL configuration=|pg9/2, [404]9/2+                                        
+117I  CL BAND(D)$Band 4, based on 2263, (17/2+)                                 
+117I  CL BAND(E)$Band 5, based on 2695, (17/2+)                                 
+117I  CL BAND(F)$Band 6, based on 5107, (35/2+)                                 
+117I  CL BAND(G)$Band 7, based on 7182, (47/2+)                                 
+117I  CL BAND(H)$Band 8, based on 5/2+ ground-state band,                       
+117I aCL configuration=|pd5/2, [420]1/2+, |a=+1/2                               
+117I  CL BAND(I)$Band 9, based on 8456, (47/2+)                                 
+117I  CL BAND(J)$Band 10, based on 58, (7/2)+,                                  
+117I aCL configuration= |pg7/2, [422]3/2+, |a=+1/2                              
+117I  CL BAND(K)$Band 11, based on 6751, (43/2-),                               
+117I aCL configuration= |ph11/2, [550]1/2-                                      
+117I  CL BAND(L)$Band 12, based on 677, (11/2)-,                                
+117I aCL configuration=|ph11/2, [550]1/2-                                       
+117I  CL BAND(M)$Band 13, based on 5677, (39/2-)                                
+117I  CL BAND(N)$Band 14, based on 1174, (11/2)-                                
 117I   XA117XE B+ DECAY                                                         
 117I   XB106PD(16O,P4N)                                                         
 117I   XC106CD(14N,2PNG)                                                        
 117I   XD114SN(6LI,3NG)                                                         
-117I   XF90ZR(31P,2N2PG)                                                        
-117I   XG103RH(18O,4NG)                                                         
-117I  c  From |b-strength function %(|b{++})={ 46 {i15}} (1972Br38)             
+117I   XE90ZR(31P,2N2PG)                                                        
+117I   XF103RH(18O,4NG)                                                         
 117I  PN                                                                     6  
-117I   Q -6.44E3   1810.95E3 162.42E3  111552    74    1995AU04                 
-117I  C  The level scheme with high J is from 1999PA13. Three bands proposed    
-117I 2C  by 1999MO17 but not given by 1999PA13 were not adopted.                
-117I  cL E$From least-squares fit to E|g's.                                     
-117I  cL J$J|p's without comments are derived from band consideration           
-117I 2cL and gammas multipolarities                                             
-117I  CL T(T)$From 1993WA21                                                     
-117I  cG E,RI$From {+117}Xe |b{++} decay, {+106}Cd({+14}n,2pn),                 
-117I 2cG {+90}Zr({+31}P,2n2p)                                                   
-117I  cG M$From DCO and polarization in {+90}Zr({+31}P,2n2p) and |a(K)exp       
-117I 2cG  for |g only seen in {+117}Xe |b{++} decay                             
-117I  CL BAND(A)$ Band 1, based on 1340, (13/2+)                                
-117I  CL BAND(B)$ Band 2, based on  (19/2-)                                     
-117I  CL BAND(C)$ Band 3, based on 353, (9/2+),                                 
-117I 2cL configuration=|pg9/2, [404]9/2+                                        
-117I  CL BAND(D)$ Band 4, based on 2263, (17/2+)                                
-117I  CL BAND(E)$ Band 5, based on 2695, (17/2+)                                
-117I  CL BAND(F)$ Band 6, based on 5107, (35/2+)                                
-117I  CL BAND(G)$ Band 7, based on 7182, (47/2+)                                
-117I  CL BAND(H)$ Band 8, based on 5/2+ ground-state band,                      
-117I 2cL configuration=|pd5/2, [420]1/2+, |a=+1/2                               
-117I  CL BAND(I)$ Band 9, based on 8456, (47/2+)                                
-117I  CL BAND(J)$ Band 10, based on 58, (7/2)+,                                 
-117I 2cL configuration= |pg7/2, [422]3/2+, |a=+1/2                              
-117I  CL BAND(K)$ Band 11, based on 6751, (43/2-),                              
-117I 2cL configuration= |ph11/2, [550]1/2-                                      
-117I  CL BAND(L)$ Band 12, based on 677, (11/2)-,                               
-117I 2cL configuration=|ph11/2, [550]1/2-                                       
-117I  CL BAND(M)$ Band 13, based on 5677, (39/2-)                               
-117I  CL BAND(N)$ Band 14, based on 1174, (11/2)-                               
-117I   L 0           (5/2)+            2.22 M    4                          H   
-117I X L XREF=ABCDFG                                                            
-117I 2 L %EC+%B+=100 $ %B+ AP 77$ MOMM1=3.1 2 (2001STZZ)                        
-117I  cL MOMM1$static nuclear orientation, (1986Gr06,1987Gr15,1987St20)         
-117I 2cL compatible with the |p[402] 5/2 state with weak component              
-117I 3cL of the |p[413] 5/2                                                     
-117I  cL T         from 1985Le10. Others: { 2.2 min {i5}} (1974Ha10),           
-117I 2cL { 2.4 min {i1}} (1969Ha03), { 2.4 min {i3}} (1969Se05). Other: 1969La33
-117I  cL J$|p from log| {Ift}=4.8 to (3/2)+, predominately                      
-117I 2cL d5/2 orbital (1999Pa13)                                                
-117I   L      58.87 7(7/2)+                                                 J   
-117I X L XREF=ABCDFG                                                            
-117I  cL J         M1 |g to (5/2)+, M1 |g from (9/2)+, syst (1986Ma41)          
-117I   G 58.8      1 100       M1,E2                                            
-117I   L     116.71 8(1/2)+                                                     
+117I   L 0.0         (5/2)+            2.22 M    4                              
+117I X L XREF=ABCDEF$FLAG=H$%EC+%B+=100$%B+ AP 77$MOMM1=3.1 2 (2001STZZ)        
+117I  CL MOMM1$static nuclear orientation, (1986Gr06,1987Gr15,1987St20)         
+117I aCL compatible with the |p[402] 5/2 state with weak component of the       
+117I aCL |p[413] 5/2                                                            
+117I  CL T$from 1985Le10. Others: { 2.2 min {i5}} (1974Ha10), { 2.4 min {i1}}   
+117I aCL (1969Ha03), { 2.4 min {i3}} (1969Se05). Other: 1969La33                
+117I  CL J$|p from log| {Ift}=4.8 to (3/2)+, predominately d5/2 orbital         
+117I aCL (1999Pa13)                                                             
+117I   L 58.87     7 (7/2)+                                                     
+117I X L XREF=ABCDEF$FLAG=J                                                     
+117I  CL J$M1 |g to (5/2)+, M1 |g from (9/2)+, syst (1986Ma41)                  
+117I   G 58.8      1 100       M1,E2                   8      5                 
+117I S G KC=4.3 13$LC=2.7 23$MC=0.6 5$NC=0.11 10$OC=0.010 8$NC+=0.12 11         
+117I   L 116.71    8 (1/2)+                                                     
 117I X L XREF=A                                                                 
-117I  cL J         E2 |g to (5/2)+, M1 |g from (3/2)+                           
-117I   G 116.7     1 100       E2                        1.024                  
-117I   L     160.56 7(3/2)+                                                     
+117I  CL J$E2 |g to (5/2)+, M1 |g from (3/2)+                                   
+117I   G 116.7     1 100       E2                      1.016                    
+117I S G KC=0.730 11$LC=0.228 4$MC=0.0479 7$NC=0.00928 14$OC=0.000884 13$       
+117I S G NC+=0.01016 15                                                         
+117I   L 160.56    7 (3/2)+                                                     
 117I X L XREF=A                                                                 
-117I  cL J         M1 |g to (1/2)+ and to (5/2)+                                
-117I   G 43.7      2 7.8     9 M1                         8.35                  
-117I   G 101.6     2 5.3     19(E2)                                             
-117I   G 160.6     1 100     10M1                       0.2005                  
-117I   L     221.33 8(3/2)+                                                     
+117I  CL J$M1 |g to (1/2)+ and to (5/2)+                                        
+117I   G 43.7      2 7.8     9 M1                      8.19   16                
+117I S G KC=7.03 14$LC=0.933 19$MC=0.188 4$NC=0.0380 8$OC=0.00443 9$            
+117I S G NC+=0.0424 9                                                           
+117I   G 101.6     2 5.3     19(E2)                    1.66   3                 
+117I S G KC=1.137 18$LC=0.415 7$MC=0.0877 15$NC=0.0169 3$OC=0.00158 3$          
+117I S G NC+=0.0185 3                                                           
+117I   G 160.6     1 100     10M1                      0.199                    
+117I S G KC=0.1710 25$LC=0.0222 4$MC=0.00447 7$NC=0.000904 13$OC=0.0001059 15$  
+117I S G NC+=0.001010 15                                                        
+117I   L 221.33    8 (3/2)+                                                     
 117I X L XREF=A                                                                 
-117I  cL J         M1 |g to (5/2)+, and syst (1986Ma41)                         
-117I   G 104.6     2 4.4     6 M1                        0.666                  
-117I   G 221.3     1 100     8 M1                       0.0840                  
-117I   L     315.77 6(3/2,5/2)+                                                 
+117I  CL J$M1 |g to (5/2)+, and syst (1986Ma41)                                 
+117I   G 104.6     2 4.4     6 M1                      0.658                    
+117I S G KC=0.566 9$LC=0.0740 12$MC=0.01492 23$NC=0.00302 5$OC=0.000353 6$      
+117I S G NC+=0.00337 5                                                          
+117I   G 221.3     1 100     8 M1                      0.0833                   
+117I S G KC=0.0718 10$LC=0.00922 13$MC=0.00186 3$NC=0.000376 6$OC=4.41E-5 7$    
+117I S G NC+=0.000420 6                                                         
+117I   L 315.77    6 (3/2,5/2)+                                                 
 117I X L XREF=A                                                                 
-117I  cL J         M1 |g to (3/2)+, E2 |g to (1/2)+                             
-117I   G 94.4      1 85      6 M1                        0.891                  
-117I   G 155.2     1 79      9 M1                       0.2204                  
-117I   G 199.1     2 24      3 (E2)                                             
-117I   G 256.9     1 76      9 (M1),(E2)                                        
-117I   G 315.8     1 100     9 (M1),(E2)                                        
-117I   L     353.5911(9/2)+            12.1 NS   7                          C   
-117I X L XREF=ABCDFG                                                            
-117I  cL J$9/2+ bandhead level from the 1g9/2 state (1985Pi02), M1 |g to |p=+   
-117I  cL T$ from 1982Ga21. Other: 17.5 ns (1993Wa21)                            
-117I   G 294.7     1 100     8 M1+(E2)   0.05    5      0.04                    
-117I B G BM1W=6.0E-5 8$BE2W=0.001 +3-1                                          
-117I   G 353.6     2 14.7    15 [E2]                   0.024                    
+117I  CL J$M1 |g to (3/2)+, E2 |g to (1/2)+                                     
+117I   G 94.4      1 85      6 M1                      0.881                    
+117I S G KC=0.757 11$LC=0.0992 15$MC=0.0200 3$NC=0.00405 6$OC=0.000473 7$       
+117I S G NC+=0.00452 7                                                          
+117I   G 155.2     1 79      9 M1                      0.218                    
+117I S G KC=0.188 3$LC=0.0244 4$MC=0.00491 7$NC=0.000994 14$OC=0.0001165 17$    
+117I S G NC+=0.001111 16                                                        
+117I   G 199.1     2 24      3 (E2)                    0.1577                   
+117I S G KC=0.1258 18$LC=0.0255 4$MC=0.00528 8$NC=0.001036 15$OC=0.0001060 16$  
+117I S G NC+=0.001142 17                                                        
+117I   G 256.9     1 76      9 (M1),(E2)               0.061  6                 
+117I S G KC=0.051 4$LC=0.0079 18$MC=0.0016 4$NC=0.00032 8$OC=3.6E-5 6$          
+117I S G NC+=0.00036 8                                                          
+117I   G 315.8     1 100     9 (M1),(E2)               0.0334 9                 
+117I S G KC=0.0283 4$LC=0.0041 6$MC=0.00083 12$NC=0.000167 21$OC=1.87E-5 16$    
+117I S G NC+=0.000185 23                                                        
+117I   L 353.59    11(9/2)+            12.1 NS   7                              
+117I X L XREF=ABCDEF$FLAG=C                                                     
+117I  CL J$9/2+ bandhead level from the 1g9/2 state (1985Pi02), M1 |g to |p=+   
+117I  CL T$from 1982Ga21. Other: 17.5 ns (1993Wa21)                             
+117I   G 294.7     1 100     8 M1+(E2)   0.05    5     0.0391                   
+117I S G KC=0.0337 5$LC=0.00430 7$MC=0.000865 13$NC=0.000175 3$OC=2.06E-5 3$    
+117I S G NC+=0.000196 3                                                         
+117I B G BE2W=0.001 +3-1$BM1W=6.0E-5 8                                          
+117I   G 353.6     2 14.7    15[E2]                    0.0239                   
+117I S G KC=0.0200 3$LC=0.00313 5$MC=0.000639 9$NC=0.0001271 18$OC=1.386E-5 20$ 
+117I S G NC+=0.0001409 20                                                       
 117I B G BE2W=0.031 5                                                           
-117I   L     519.1414(7/2+)                                                     
+117I   L 519.14    14(7/2+)                                                     
 117I X L XREF=A                                                                 
-117I  cL J         from syst (1986Ma41)                                         
+117I  CL J$from syst (1986Ma41)                                                 
 117I   G 203.4     2 9.2     10                                                 
 117I   G 519.1     2 100     12                                                 
-117I   L     567.4222                                                           
+117I   L 567.42    22                                                           
 117I X L XREF=A                                                                 
 117I   G 450.7     2 100                                                        
-117I   L     573.7620(9/2+)                                                 H   
-117I X L XREF=FG                                                                
-117I   G 515.0     2  100       E2                                              
-117I   G 573.7     10 28.1      E2                                              
-117I   L     619.0020(9/2+)                                                     
-117I X L XREF=CDFG                                                              
-117I  cL J         from syst (1985Pi02,1982Ga21)                                
-117I   G 619.0     2 100           E2                                           
-117I   L      654.2 3(11/2)+                                                C   
-117I X L XREF=CDFG                                                              
-117I  cL J         M1 |g to (9/2)+                                              
-117I   G 300.6     3 100       M1+E2     0.14    5                              
-117I   G 595.2     10  25          E2                                           
-117I   L     660.4615 (+)                                                       
+117I   L 573.76    20(9/2+)                                                     
+117I X L XREF=EF$FLAG=H                                                         
+117I   G 515.0     2 100       E2                      0.0078811                
+117I S G KC=0.00670 10$LC=0.000948 14$MC=0.000192 3$NC=3.85E-5 6$OC=4.33E-6 6$  
+117I S G NC+=4.28E-5 6                                                          
+117I   G 573.7     1028.1      E2                      0.005889                 
+117I S G KC=0.00501 8$LC=0.000693 11$MC=0.0001401 21$NC=2.81E-5 5$OC=3.18E-6 5$ 
+117I S G NC+=3.13E-5 5                                                          
+117I   L 619.00    20(9/2+)                                                     
+117I X L XREF=CDEF                                                              
+117I  CL J$from syst (1985Pi02,1982Ga21)                                        
+117I   G 619.0     2 100       E2                      0.004817                 
+117I S G KC=0.00411 6$LC=0.000560 8$MC=0.0001130 16$NC=2.27E-5 4$OC=2.58E-6 4$  
+117I S G NC+=2.53E-5 4                                                          
+117I   L 654.2     3 (11/2)+                                                    
+117I X L XREF=CDEF$FLAG=C                                                       
+117I  CL J$M1 |g to (9/2)+                                                      
+117I   G 300.6     3 100       M1+E2     0.14    5     0.0372                   
+117I S G KC=0.0321 5$LC=0.00411 7$MC=0.000826 13$NC=0.000167 3$OC=1.96E-5 3$    
+117I S G NC+=0.000187 3                                                         
+117I   G 595.2     1025        E2                      0.005338                 
+117I S G KC=0.00455 7$LC=0.000624 10$MC=0.0001262 19$NC=2.53E-5 4$OC=2.88E-6 5$ 
+117I S G NC+=2.82E-5 5                                                          
+117I   L 660.46    15(+)                                                        
 117I X L XREF=A                                                                 
-117I  cL J$(M1) |g to (3/2)+                                                    
-117I   G 439.2     2 100     9  (M1,E2)                                         
+117I  CL J$(M1) |g to (3/2)+                                                    
+117I   G 439.2     2 100     9 (M1,E2)                 0.0133 9                 
+117I S G KC=0.0114 9$LC=0.001539 22$MC=0.000311 5$NC=6.25E-5 9$OC=7.16E-6 23$   
+117I S G NC+=6.97E-5 10                                                         
 117I   G 543.8     2 17.4    22                                                 
-117I   L     661.0914 (9/2+)                                                    
-117I X L XREF=AFG                                                               
-117I  cL J$stretched E2 to (5/2)+. M1,E2 to (7/2)+                              
-117I   G 602.0     2 42.5          M1,E2                                        
-117I   G 661.0     2 100           E2                                           
-117I   L      677.6 4(11/2)-                                                L   
-117I X L XREF=FG                                                                
-117I   G 17        1  100       E1                                              
+117I   L 661.09    14(9/2+)                                                     
+117I X L XREF=AEF                                                               
+117I  CL J$stretched E2 to (5/2)+. M1,E2 to (7/2)+                              
+117I   G 602.0     2 42.5      M1,E2                   0.0058 7                 
+117I S G KC=0.0050 7$LC=0.00065 5$MC=0.000131 10$NC=2.65E-5 21$OC=3.1E-6 3$     
+117I S G NC+=2.96E-5 24                                                         
+117I   G 661.0     2 100       E2                      0.004066                 
+117I S G KC=0.00348 5$LC=0.000468 7$MC=9.44E-5 14$NC=1.90E-5 3$OC=2.17E-6 3$    
+117I S G NC+=2.12E-5 3                                                          
+117I   L 677.6     4 (11/2)-                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 17        1 100       E1                      4.5    9                 
 117I X G FL=661.09                                                              
-117I   G 104.0     10 100       E1                                              
-117I   L     695.1017 (9/2+)                                                    
-117I X L XREF=FG                                                                
-117I   G 695.4     2 100        E2                                              
-117I   L     715.9221(11/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 657.0     2  100       E2                                              
-117I   L      971.7 3(13/2+)                                                C   
-117I X L XREF=FG                                                                
-117I   G 317.4     2 100        M1,E2                                           
-117I   G 617.5     10  25.9     E2                                              
-117I   L     1015.1 3(15/2-)                                                L   
-117I X L XREF=BCDFG                                                             
-117I  cL J         stretched E2 to (11/2-)                                      
-117I   G 337.5     3 100       E2                                               
-117I   L    1049.8723                                                           
+117I S G LC=3.6 7$MC=0.73 14$NC=0.14 3$OC=0.0128 22$NC+=0.15 3                  
+117I   G 104.0     10100       E1                      0.183  6                 
+117I S G KC=0.157 5$LC=0.0205 7$MC=0.00411 13$NC=0.00082 3$OC=9.1E-5 3$         
+117I S G NC+=0.00091 3                                                          
+117I   L 695.10    17(9/2+)                                                     
+117I X L XREF=EF                                                                
+117I   G 695.4     2 100       E2                      0.003585                 
+117I S G KC=0.00307 5$LC=0.000409 6$MC=8.25E-5 12$NC=1.659E-5 24$OC=1.90E-6 3$  
+117I S G NC+=1.85E-5 3                                                          
+117I   L 715.92    21(11/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 657.0     2 100       E2                      0.004136                 
+117I S G KC=0.00353 5$LC=0.000476 7$MC=9.60E-5 14$NC=1.93E-5 3$OC=2.20E-6 3$    
+117I S G NC+=2.15E-5 3                                                          
+117I   L 971.7     3 (13/2+)                                                    
+117I X L XREF=EF$FLAG=C                                                         
+117I   G 317.4     2 100       M1,E2                   0.0329 8                 
+117I S G KC=0.0279 4$LC=0.0040 5$MC=0.00082 11$NC=0.000164 21$OC=1.84E-5 15$    
+117I S G NC+=0.000183 22                                                        
+117I   G 617.5     1025.9      E2                      0.004847                 
+117I S G KC=0.00414 6$LC=0.000564 9$MC=0.0001138 17$NC=2.29E-5 4$OC=2.60E-6 4$  
+117I S G NC+=2.55E-5 4                                                          
+117I   L 1015.1    3 (15/2-)                                                    
+117I X L XREF=BCDEF$FLAG=L                                                      
+117I  CL J$stretched E2 to (11/2-)                                              
+117I   G 337.5     3 100       E2                      0.0276                   
+117I S G KC=0.0230 4$LC=0.00367 6$MC=0.000750 11$NC=0.0001489 22$               
+117I S G OC=1.617E-5 24$NC+=0.0001651 24                                        
+117I   L 1049.87   23                                                           
 117I X L XREF=A                                                                 
 117I   G 389.7     3 40      12                                                 
 117I   G 733.8     3 100     20                                                 
-117I   L    1084.2523                                                           
+117I   L 1084.25   23                                                           
 117I X L XREF=A                                                                 
 117I   G 565.1     2 41      7                                                  
 117I   G 1084.3    5 100     17                                                 
 117I   L 1130.0    4                                                            
 117I X L XREF=A                                                                 
 117I   G 776.4     3 100     13                                                 
-117I   L    1174.3018(11/2)-                                                N   
-117I X L XREF=FG                                                                
-117I   G 479.5     2 100       E1                                               
-117I   G 497.0     10 66.6      M1,E2                                           
-117I   G 512.9     2  73.3      E1                                              
-117I   L     1208.4 3(13/2+)                                                H   
-117I X L XREF=FG                                                                
-117I   G 634.7     2 100        E2                                              
-117I   L     1317.0 3(15/2+)                                                C   
-117I X L XREF=CDFG                                                              
-117I  cL J         M1 |g to (13/2)+                                             
-117I   G 345.2     2 100        M1,E2                                           
-117I   G 663.0     2 27.2       E2                                              
-117I   L     1341.3 7(13/2+)                                                A   
-117I X L XREF=FG                                                                
-117I   G 687.9     10 100        (M1)                                           
-117I   G 986.5     10  100       (E2)                                           
-117I   L     1450.0 3(15/2)+                                                J   
-117I X L XREF=FG                                                                
-117I   G 734.0     2 100         E2                                             
-117I   L     1485.2 3(19/2)-                                                L   
-117I X L XREF=FG                                                                
-117I  cL J         stretched E2 to (15/2-)                                      
-117I   G 470.1     2  100       E2                                              
-117I   L    1622.2924(15/2)-                                                N   
-117I X L XREF=FG                                                                
-117I   G 448.0     2  95.2      E2                                              
-117I   G 607.1     2  100       M1,E2                                           
-117I   L     1684.6 4(17/2)+                                                C   
-117I X L XREF=CDFG                                                              
-117I   G 367.7     2  100       M1,E2                                           
-117I   G 712.9     2  47.1       E2                                             
-117I   L     1720.9 8(15/2+)                                                A   
-117I X L XREF=FG                                                                
-117I   G 379.0     10  100      (M1,E2)                                         
+117I   L 1174.30   18(11/2)-                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 479.5     2 100       E1                      0.003095                 
+117I S G KC=0.00268 4$LC=0.000329 5$MC=6.57E-5 10$NC=1.326E-5 19$               
+117I S G OC=1.543E-6 22$NC+=1.480E-5 21                                         
+117I   G 497.0     1066.6      M1,E2                   0.0096 9                 
+117I S G KC=0.0082 8$LC=0.00109 4$MC=0.000220 7$NC=4.43E-5 17$OC=5.1E-6 3$      
+117I S G NC+=4.94E-5 20                                                         
+117I   G 512.9     2 73.3      E1                      0.002644                 
+117I S G KC=0.00229 4$LC=0.000280 4$MC=5.60E-5 8$NC=1.131E-5 16$OC=1.318E-6 19$ 
+117I S G NC+=1.262E-5 18                                                        
+117I   L 1208.4    3 (13/2+)                                                    
+117I X L XREF=EF$FLAG=H                                                         
+117I   G 634.7     2 100       E2                      0.004517                 
+117I S G KC=0.00386 6$LC=0.000523 8$MC=0.0001055 15$NC=2.12E-5 3$OC=2.42E-6 4$  
+117I S G NC+=2.36E-5 4                                                          
+117I   L 1317.0    3 (15/2+)                                                    
+117I X L XREF=CDEF$FLAG=C                                                       
+117I  CL J$M1 |g to (13/2)+                                                     
+117I   G 345.2     2 100       M1,E2                   0.0259                   
+117I S G KC=0.0220 6$LC=0.0031 3$MC=0.00063 7$NC=0.000127 12$OC=1.43E-5 8$      
+117I S G NC+=0.000141 12                                                        
+117I   G 663.0     2 27.2      E2                      0.004036                 
+117I S G KC=0.00345 5$LC=0.000464 7$MC=9.37E-5 14$NC=1.88E-5 3$OC=2.15E-6 3$    
+117I S G NC+=2.10E-5 3                                                          
+117I   L 1341.3    7 (13/2+)                                                    
+117I X L XREF=EF$FLAG=A                                                         
+117I   G 687.9     10100       (M1)                    0.004737                 
+117I S G KC=0.00410 6$LC=0.000508 8$MC=0.0001017 15$NC=2.06E-5 3$OC=2.44E-6 4$  
+117I S G NC+=2.31E-5 4                                                          
+117I   G 986.5     10100       (E2)                                             
+117I S G CC=0.001578 23$KC=0.001363 20$LC=0.0001731 25$MC=3.47E-5 5$            
+117I S G NC=7.01E-6 10$OC=8.15E-7 12$NC+=7.83E-6                                
+117I   L 1450.0    3 (15/2)+                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 734.0     2 100       E2                      0.003135                 
+117I S G KC=0.00269 4$LC=0.000355 5$MC=7.16E-5 10$NC=1.441E-5 21$               
+117I S G OC=1.655E-6 24$NC+=1.606E-5 23                                         
+117I   L 1485.2    3 (19/2)-                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I  CL J$stretched E2 to (15/2-)                                              
+117I   G 470.1     2 100       E2                      0.01020                  
+117I S G KC=0.00864 13$LC=0.001249 18$MC=0.000253 4$NC=5.07E-5 8$OC=5.66E-6 8$  
+117I S G NC+=5.63E-5 8                                                          
+117I   L 1622.29   24(15/2)-                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 448.0     2 95.2      E2                      0.01171                  
+117I S G KC=0.00991 14$LC=0.001450 21$MC=0.000294 5$NC=5.88E-5 9$OC=6.55E-6 10$ 
+117I S G NC+=6.54E-5 10                                                         
+117I   G 607.1     2 100       M1,E2                   0.0057 7                 
+117I S G KC=0.0049 6$LC=0.00064 5$MC=0.000129 10$NC=2.59E-5 21$OC=3.0E-6 3$     
+117I S G NC+=2.90E-5 23                                                         
+117I   L 1684.6    4 (17/2)+                                                    
+117I X L XREF=CDEF$FLAG=C                                                       
+117I   G 367.7     2 100       M1,E2                   0.0216 6                 
+117I S G KC=0.0184 8$LC=0.00258 17$MC=0.00052 4$NC=0.000105 7$OC=1.19E-5 4$     
+117I S G NC+=0.000117 7                                                         
+117I   G 712.9     2 47.1      E2                      0.003365                 
+117I S G KC=0.00289 4$LC=0.000383 6$MC=7.72E-5 11$NC=1.554E-5 22$               
+117I S G OC=1.782E-6 25$NC+=1.732E-5 25                                         
+117I   L 1720.9    8 (15/2+)                                                    
+117I X L XREF=EF$FLAG=A                                                         
+117I   G 379.0     10100       (M1,E2)                 0.0199 7                 
+117I S G KC=0.0169 8$LC=0.00236 13$MC=0.00048 3$NC=9.6E-5 6$OC=1.088E-5 25$     
+117I S G NC+=0.000107 6                                                         
 117I   L 1877.1    4                                                            
 117I X L XREF=A                                                                 
 117I   G 1523.6    5 100     10                                                 
 117I   G 1561.2    5 22      3                                                  
-117I   L     1934.0 3(17/2+)                                                H   
-117I X L XREF=FG                                                                
-117I   G 725.7     2  100       E2                                              
-117I   L     2076.3 4(19/2)+                                                C   
-117I X L XREF=CDFG                                                              
-117I   G 391.9     2  100       M1,E2                                           
-117I   G 759.2     2  47.6      E2                                              
-117I   L     2088.1 4(23/2-)                                                L   
-117I X L XREF=BCDFG                                                             
-117I  cL J         stretched E2 and syst (1985Pi02,1984Ke06,1982Ga21)           
-117I   G 603.0     2  100       E2                                              
-117I   L     2106.5 5(17/2+)                                                A   
-117I X L XREF=FG                                                                
-117I   G 385.6     10  100     (M1,E2)                                          
-117I   G 764       1  100                                                       
-117I   G 789       1  100                                                       
-117I   L     2107.4 3(19/2)-                                                N   
-117I X L XREF=FG                                                                
-117I   G 485.0     2 100       E2                                               
-117I   G 1092.4    2  28        E2                                              
-117I   L     2245.0 4(19/2)+                                                J   
-117I X L XREF=FG                                                                
-117I   G 795.0     2 100        E2                                              
-117I   L     2263.3 6(17/2)+                                                D   
-117I X L XREF=FG                                                                
-117I   G 946.0     6      100  M1,E2                                            
-117I   L     2314.1 4(21/2)+                                                B   
-117I X L XREF=FG                                                                
-117I   G 629.5     2 100        E2                                              
-117I   L     2486.7 4(21/2)+                                                C   
-117I X L XREF=CFG                                                               
-117I   G 410.4     2  100       M1,E2                                           
-117I   G 801.3     10 86.9      E2                                              
-117I   L     2496.6 5(19/2)+                                                D   
-117I X L XREF=FG                                                                
-117I   G 233.6     6       50                                                   
-117I   G 811.7     6      100                                                   
-117I   L     2521.4 8 (19/2+)                                               A   
-117I X L XREF=F                                                                 
-117I   G 415       1      100LT                                                 
-117I F G FL=2106.5                                                              
-117I   G 800       1      100LT                                                 
-117I   L     2588.1 7(21/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 274.0     6      100                                                   
-117I   L     2642.0 4(23/2-)                                                N   
-117I X L XREF=FG                                                                
-117I   G 535.5     3      100  E2                                               
-117I F G FL=2107.4                                                              
-117I   G 553       1       5.LT                                                 
-117I   G 1157      1       28                                                   
-117I   L     2695.1 7 (17/2+)                                               E   
-117I X L XREF=F                                                                 
-117I   G 1723      1      100                                                   
-117I   L     2702.4 4(21/2+)                                                H   
-117I X L XREF=FG                                                                
-117I   G 768.7     3      100  E2                                               
-117I   L     2753.0 5(21/2+)                                                D   
-117I X L XREF=FG                                                                
-117I   G 256.2     6      100  M1,E2                                            
-117I   G 489.3     6       32LT                                                 
-117I   G 677.4     6       35  M1,E2                                            
-117I   L     2819.6 4(27/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 731.6     3      100  E2                                               
-117I   L     2827.6 5 (19/2+)                                               E   
-117I X L XREF=F                                                                 
-117I   G 132.3     6      100LT                                                 
-117I   G 1142.7    6      100LT                                                 
-117I   L     2912.1 8(23/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 323.9     6      100  M1,E2                                            
-117I   G 598       1       6.                                                   
-117I   L     2913.8 7(23/2+)                                                C   
-117I X L XREF=FG                                                                
-117I   G 427       1       87  M1,E2                                            
-117I   G 837       1      100  E2                                               
-117I   L     2926.1 9 (21/2+)                                               A   
-117I X L XREF=FG                                                                
-117I   G 404.5     6      100LT                                                 
-117I   G 820       1      100LT                                                 
-117I F G FL=2106.5                                                              
-117I   L     2982.9 4 (21/2+)                                               E   
-117I X L XREF=FG                                                                
-117I   G 154.9     6      100LT                                                 
-117I   G 876.2     6      100LT                                                 
-117I F G FL=2107.4                                                              
-117I   G 1048.7    6      100LT                                                 
-117I   G 1497.1    6      100LT                                                 
-117I   L     3025.5 7 (23/2+)                                               D   
-117I X L XREF=F                                                                 
-117I   G 272.4     6      100                                                   
-117I   G 529       1       40LT                                                 
-117I   L     3060.6 4(23/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 815.5     3      100  E2                                               
-117I   L     3184.2 4(23/2+)                                                E   
-117I X L XREF=FG                                                                
-117I   G 200.9     6      100                                                   
-117I   G 356.6     6      100LT                                                 
-117I   L     3274.2 8(25/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 362.1     6      100  M1,E2                                            
+117I   L 1934.0    3 (17/2+)                                                    
+117I X L XREF=EF$FLAG=H                                                         
+117I   G 725.7     2 100       E2                      0.003225                 
+117I S G KC=0.00276 4$LC=0.000366 6$MC=7.37E-5 11$NC=1.484E-5 21$               
+117I S G OC=1.703E-6 24$NC+=1.654E-5 24                                         
+117I   L 2076.3    4 (19/2)+                                                    
+117I X L XREF=CDEF$FLAG=C                                                       
+117I   G 391.9     2 100       M1,E2                   0.0181 8                 
+117I S G KC=0.0154 9$LC=0.00214 10$MC=0.000432 22$NC=8.7E-5 4$OC=9.88E-6 15$    
+117I S G NC+=9.7E-5 4                                                           
+117I   G 759.2     2 47.6      E2                      0.002884                 
+117I S G KC=0.00248 4$LC=0.000326 5$MC=6.56E-5 10$NC=1.322E-5 19$               
+117I S G OC=1.520E-6 22$NC+=1.474E-5 21                                         
+117I   L 2088.1    4 (23/2-)                                                    
+117I X L XREF=BCDEF$FLAG=L                                                      
+117I  CL J$stretched E2 and syst (1985Pi02,1984Ke06,1982Ga21)                   
+117I   G 603.0     2 100       E2                      0.005158                 
+117I S G KC=0.00440 7$LC=0.000602 9$MC=0.0001216 17$NC=2.44E-5 4$OC=2.77E-6 4$  
+117I S G NC+=2.72E-5 4                                                          
+117I   L 2106.5    5 (17/2+)                                                    
+117I X L XREF=EF$FLAG=A                                                         
+117I   G 385.6     10100       (M1,E2)                 0.0189 8                 
+117I S G KC=0.0162 9$LC=0.00224 11$MC=0.00045 3$NC=9.1E-5 5$OC=1.035E-5 20$     
+117I S G NC+=0.000101 5                                                         
+117I   G 764       1 100                                                        
+117I   G 789       1 100                                                        
+117I   L 2107.4    3 (19/2)-                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 485.0     2 100       E2                      0.0093314                
+117I S G KC=0.00791 12$LC=0.001135 16$MC=0.000230 4$NC=4.61E-5 7$OC=5.16E-6 8$  
+117I S G NC+=5.12E-5 8                                                          
+117I   G 1092.4    2 28        E2                                               
+117I S G CC=0.001265 18$KC=0.001094 16$LC=0.0001375 20$MC=2.76E-5 4$            
+117I S G NC=5.57E-6 8$OC=6.50E-7 10$NC+=6.22E-6                                 
+117I   L 2245.0    4 (19/2)+                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 795.0     2 100       E2                      0.002584                 
+117I S G KC=0.00222 4$LC=0.000290 4$MC=5.84E-5 9$NC=1.177E-5 17$OC=1.356E-6 19$ 
+117I S G NC+=1.312E-5 19                                                        
+117I   L 2263.3    6 (17/2)+                                                    
+117I X L XREF=EF$FLAG=D                                                         
+117I   G 946.0     6 100       M1,E2                   0.0020 3                 
+117I S G KC=0.00172 23$LC=0.000215 25$MC=4.3E-5 5$NC=8.7E-6 10$OC=1.02E-6 13$   
+117I S G NC+=9.7E-6 12                                                          
+117I   L 2314.1    4 (21/2)+                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 629.5     2 100       E2                      0.004607                 
+117I S G KC=0.00394 6$LC=0.000535 8$MC=0.0001079 16$NC=2.17E-5 3$OC=2.47E-6 4$  
+117I S G NC+=2.42E-5 4                                                          
+117I   L 2486.7    4 (21/2)+                                                    
+117I X L XREF=CEF$FLAG=C                                                        
+117I   G 410.4     2 100       M1,E2                   0.0160 9                 
+117I S G KC=0.0136 9$LC=0.00187 6$MC=0.000378 13$NC=7.60E-5 21$OC=8.66E-6 15$   
+117I S G NC+=8.46E-5 21                                                         
+117I   G 801.3     1086.9      E2                      0.002544                 
+117I S G KC=0.00218 4$LC=0.000285 4$MC=5.73E-5 9$NC=1.154E-5 17$OC=1.330E-6 19$ 
+117I S G NC+=1.287E-5 19                                                        
+117I   L 2496.6    5 (19/2)+                                                    
+117I X L XREF=EF$FLAG=D                                                         
+117I   G 233.6     6 50                                                         
+117I   G 811.7     6 100                                                        
+117I   L 2521.4    8 (19/2+)                                                    
+117I X L XREF=E$FLAG=A                                                          
+117I   G 415       1 100     LT                                                 
+117I X G FL=2106.5                                                              
+117I   G 800       1 100     LT                                                 
+117I   L 2588.1    7 (21/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 274.0     6 100        M1,E2                                           
+117I   L 2642.0    4 (23/2-)                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 535.5     3 100       E2                      0.0070810                
+117I X G FL=2107.4                                                              
+117I S G KC=0.00603 9$LC=0.000845 12$MC=0.0001710 25$NC=3.43E-5 5$OC=3.87E-6 6$ 
+117I S G NC+=3.82E-5 6                                                          
+117I   G 553       1 5.      LT                                                 
+117I   G 1157      1 28                                                         
+117I   L 2695.1    7 (17/2+)                                                    
+117I X L XREF=E$FLAG=E                                                          
+117I   G 1723      1 100                                                        
+117I   L 2702.4    4 (21/2+)                                                    
+117I X L XREF=EF$FLAG=H                                                         
+117I   G 768.7     3 100       E2                      0.002804                 
+117I S G KC=0.00241 4$LC=0.000316 5$MC=6.36E-5 9$NC=1.281E-5 18$OC=1.474E-6 21$ 
+117I S G NC+=1.428E-5 20                                                        
+117I   L 2753.0    5 (21/2+)                                                    
+117I X L XREF=EF$FLAG=D                                                         
+117I   G 256.2     6 100       M1,E2                   0.062  6                 
+117I S G KC=0.052 4$LC=0.0080 18$MC=0.0016 4$NC=0.00033 8$OC=3.6E-5 6$          
+117I S G NC+=0.00036 8                                                          
+117I   G 489.3     6 32      LT                                                 
+117I   G 677.4     6 35        M1,E2                   0.0044 6                 
+117I S G KC=0.0038 5$LC=0.00048 5$MC=9.7E-5 9$NC=1.96E-5 19$OC=2.28E-6 25$      
+117I S G NC+=2.19E-5 21                                                         
+117I   L 2819.6    4 (27/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 731.6     3 100       E2                      0.003165                 
+117I S G KC=0.00271 4$LC=0.000358 5$MC=7.22E-5 11$NC=1.453E-5 21$               
+117I S G OC=1.669E-6 24$NC+=1.620E-5 23                                         
+117I   L 2827.6    5 (19/2+)                                                    
+117I X L XREF=E$FLAG=E                                                          
+117I   G 132.3     6 100     LT                                                 
+117I   G 1142.7    6 100     LT                                                 
+117I   L 2912.1    8 (23/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 323.9     6 100       M1,E2                   0.0310 7                 
+117I S G KC=0.0263 5$LC=0.0038 5$MC=0.00077 10$NC=0.000154 18$OC=1.73E-5 13$    
+117I S G NC+=0.000171 19                                                        
+117I   G 598       1 6.                                                         
+117I   L 2913.8    7 (23/2+)                                                    
+117I X L XREF=EF$FLAG=C                                                         
+117I   G 427       1 87        M1,E2                   0.0143 9                 
+117I S G KC=0.0122 9$LC=0.00167 4$MC=0.000337 8$NC=6.78E-5 13$OC=7.74E-6 20$    
+117I S G NC+=7.55E-5 13                                                         
+117I   G 837       1 100       E2                      0.002294                 
+117I S G KC=0.00197 3$LC=0.000256 4$MC=5.14E-5 8$NC=1.036E-5 15$OC=1.197E-6 18$ 
+117I S G NC+=1.156E-5 17                                                        
+117I   L 2926.1    9 (21/2+)                                                    
+117I X L XREF=EF$FLAG=A                                                         
+117I   G 404.5     6 100     LT                                                 
+117I   G 820       1 100     LT                                                 
+117I X G FL=2106.5                                                              
+117I   L 2982.9    4 (21/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 154.9     6 100     LT                                                 
+117I   G 876.2     6 100     LT                                                 
+117I X G FL=2107.4                                                              
+117I   G 1048.7    6 100     LT                                                 
+117I   G 1497.1    6 100     LT                                                 
+117I   L 3025.5    7 (23/2+)                                                    
+117I X L XREF=E$FLAG=D                                                          
+117I   G 272.4     6 100                                                        
+117I   G 529       1 40      LT                                                 
+117I   L 3060.6    4 (23/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 815.5     3 100       E2                      0.002434                 
+117I S G KC=0.00209 3$LC=0.000272 4$MC=5.48E-5 8$NC=1.104E-5 16$OC=1.275E-6 18$ 
+117I S G NC+=1.232E-5 18                                                        
+117I   L 3184.2    4 (23/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 200.9     6 100                                                        
+117I   G 356.6     6 100     LT                                                 
+117I   L 3274.2    8 (25/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 362.1     6 100       M1,E2                   0.0226 6                 
 117I X G FL=2912.1                                                              
-117I   G 686.1     6       26                                                   
-117I   L     3324.6 8(25/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 411       1       93  M1,E2                                            
-117I F G FL=2913.8                                                              
-117I   G 838       1      100  E2                                               
-117I   L     3339.4 6(25/2+)                                                D   
-117I X L XREF=FG                                                                
-117I   G 425       1      100  M1,E2                                            
+117I S G KC=0.0192 7$LC=0.00270 20$MC=0.00055 5$NC=0.000110 8$OC=1.24E-5 5$     
+117I S G NC+=0.000122 8                                                         
+117I   G 686.1     6 26                                                         
+117I   L 3324.6    8 (25/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 411       1 93        M1,E2                   0.0159 9                 
 117I X G FL=2913.8                                                              
-117I   G 586.6     6       11                                                   
-117I   G 852.6     6       31  E2                                               
-117I   L     3341.113 (23/2+)                                               A   
-117I X L XREF=F                                                                 
-117I   G 415       1      100                                                   
-117I   L     3355.1 5(27/2-)                                                N   
-117I X L XREF=F                                                                 
-117I   G 535.3     6       5.LT                                                 
-117I   G 713.1     3      100  E2                                               
-117I   G 1266.5    6       5.LT                                                 
-117I   L     3375.7 4(25/2+)                                                    
-117I X L XREF=FG                                                                
-117I   G 191.3     6       8.                                                   
-117I   G 315       1       39  M1,E2                                            
-117I   G 392.8     6       12  E2                                               
-117I   G 673.1     6      100  E2                                               
-117I   G 1288.3    6       94  E1                                               
-117I   L     3424.8 4(25/2+)                                                E   
-117I X L XREF=FG                                                                
-117I   G 240.3     6       40  M1,E2                                            
-117I   G 441.0     6       87                                                   
-117I   G 723.8     6      100                                                   
-117I   G 782.4     6       33LT                                                 
-117I   G 1337.1    6       33LT                                                 
-117I   L     3517.5 6(27/2+)                                                    
-117I X L XREF=F                                                                 
-117I   G 333       1       10LT                                                 
-117I   G 456.7     6      100  E2                                               
-117I   L     3649.5 5(27/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 588.8     3      100  E2                                               
-117I   L     3660.5 5(31/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 841.0     3      100  E2                                               
-117I   L     3666.4 9(27/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 392.3     6      100  M1,E2                                            
-117I   G 754.3     6       69                                                   
-117I F G FL=2912.1                                                              
-117I   L 3682         (27/2+)                                               D  ?
-117I X L XREF=F                                                                 
+117I S G KC=0.0136 9$LC=0.00186 6$MC=0.000376 13$NC=7.56E-5 21$OC=8.63E-6 16$   
+117I S G NC+=8.43E-5 21                                                         
+117I   G 838       1 100       E2                      0.002284                 
+117I S G KC=0.00197 3$LC=0.000255 4$MC=5.12E-5 8$NC=1.033E-5 15$OC=1.194E-6 17$ 
+117I S G NC+=1.152E-5 17                                                        
+117I   L 3339.4    6 (25/2+)                                                    
+117I X L XREF=EF$FLAG=D                                                         
+117I   G 425       1 100       M1,E2                   0.0145 9                 
+117I X G FL=2913.8                                                              
+117I S G KC=0.0124 9$LC=0.00169 4$MC=0.000342 9$NC=6.87E-5 14$OC=7.85E-6 20$    
+117I S G NC+=7.65E-5 14                                                         
+117I   G 586.6     6 11                                                         
+117I   G 852.6     6 31        E2                      0.002193                 
+117I S G KC=0.00189 3$LC=0.000244 4$MC=4.91E-5 7$NC=9.90E-6 14$OC=1.145E-6 17$  
+117I S G NC+=1.105E-5 16                                                        
+117I   L 3341.1    13(23/2+)                                                    
+117I X L XREF=E$FLAG=A                                                          
+117I   G 415       1 100                                                        
+117I   L 3355.1    5 (27/2-)                                                    
+117I X L XREF=E$FLAG=N                                                          
+117I   G 535.3     6 5.      LT                                                 
+117I   G 713.1     3 100       E2                      0.003365                 
+117I S G KC=0.00288 4$LC=0.000383 6$MC=7.72E-5 11$NC=1.553E-5 22$OC=1.78E-6 3$  
+117I S G NC+=1.731E-5 25                                                        
+117I   G 1266.5    6 5.      LT                                                 
+117I   L 3375.7    4 (25/2+)                                                    
+117I X L XREF=EF                                                                
+117I   G 191.3     6 8.                                                         
+117I   G 315       1 39        M1,E2                   0.0336 10                
+117I S G KC=0.0285 5$LC=0.0041 6$MC=0.00084 12$NC=0.000168 22$OC=1.88E-5 16$    
+117I S G NC+=0.000187 23                                                        
+117I   G 392.8     6 12        E2                      0.0173                   
+117I S G KC=0.01454 22$LC=0.00221 4$MC=0.000449 7$NC=8.96E-5 14$OC=9.86E-6 15$  
+117I S G NC+=9.94E-5 15                                                         
+117I   G 673.1     6 100       E2                      0.003886                 
+117I S G KC=0.00333 5$LC=0.000446 7$MC=8.99E-5 13$NC=1.81E-5 3$OC=2.07E-6 3$    
+117I S G NC+=2.02E-5 3                                                          
+117I   G 1288.3    6 94        E1                                               
+117I S G CC=0.000486 7$KC=0.000355 5$LC=4.23E-5 6$MC=8.44E-6 12$NC=1.709E-6 24$ 
+117I S G OC=2.01E-7 3$NC+=7.99E-5 12                                            
+117I   L 3424.8    4 (25/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 240.3     6 40        M1,E2                   0.075  9                 
+117I S G KC=0.063 6$LC=0.010 3$MC=0.0020 6$NC=0.00040 11$OC=4.4E-5 9$           
+117I S G NC+=0.00045 11                                                         
+117I   G 441.0     6 87                                                         
+117I   G 723.8     6 100                                                        
+117I   G 782.4     6 33      LT                                                 
+117I   G 1337.1    6 33      LT                                                 
+117I   L 3517.5    6 (27/2+)                                                    
+117I X L XREF=E                                                                 
+117I   G 333       1 10      LT                                                 
+117I   G 456.7     6 100       E2                      0.01108                  
+117I S G KC=0.00938 14$LC=0.001366 20$MC=0.000277 4$NC=5.54E-5 8$OC=6.17E-6 9$  
+117I S G NC+=6.16E-5 9                                                          
+117I   L 3649.5    5 (27/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 588.8     3 100       E2                      0.005488                 
+117I S G KC=0.00468 7$LC=0.000644 9$MC=0.0001301 19$NC=2.61E-5 4$OC=2.96E-6 5$  
+117I S G NC+=2.91E-5 4                                                          
+117I   L 3660.5    5 (31/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 841.0     3 100       E2                      0.002264                 
+117I S G KC=0.00195 3$LC=0.000253 4$MC=5.08E-5 8$NC=1.024E-5 15$OC=1.183E-6 17$ 
+117I S G NC+=1.142E-5 16                                                        
+117I   L 3666.4    9 (27/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 392.3     6 100       M1,E2                   0.0181 8                 
+117I S G KC=0.0154 9$LC=0.00213 10$MC=0.000431 22$NC=8.7E-5 4$OC=9.85E-6 16$    
+117I S G NC+=9.6E-5 4                                                           
+117I   G 754.3     6 69                                                         
+117I X G FL=2912.1                                                              
+117I   L 3682        (27/2+)                                                   ?
+117I X L XREF=E$FLAG=D                                                          
 117I   G 658       1                                                           ?
-117I   L     3685.5 5(27/2+)                                                E   
-117I X L XREF=F                                                                 
-117I   G 260.6     6       71  M1,E2                                            
-117I   G 309.6     6       45  M1,E2                                            
-117I   G 501.4     6      100  E2                                               
-117I   L     3711.2 8(27/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 386.6     3      100  M1,E2                                        &   
-117I   G 797       1       83  E2                                               
-117I F G FL=2913.8                                                              
-117I   L     3970.4 5(29/2+)                                                E   
-117I X L XREF=FG                                                                
-117I   G 285.0     6       31  M1,E2                                            
-117I F G FL=3685.5                                                              
-117I   G 545.9     6       8.                                                   
-117I   G 594.9     6      100  E2                                               
-117I   L 4044         (29/2+)                                               D  ?
-117I X L XREF=F                                                                 
-117I   G 707       1      100                                                  ?
-117I F G FL=3339.4                                                              
-117I   L     4054.7 5(31/2-)                                                N   
-117I X L XREF=FG                                                                
-117I   G 699.5     3      100  E2                                               
-117I   L     4082.3 9(29/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 416.2     6      100  M1,E2                                            
-117I   G 808       1       75  E2                                               
-117I   L     4098.2 9(29/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 386.6     6      100  M1,E2                                        &   
-117I   G 773.9     6       33                                                   
-117I   L     4286.4 5(31/2+)                                                E   
-117I X L XREF=F                                                                 
-117I   G 316.5     6       39  M1,E2                                            
-117I   G 600.9     6       33  E2                                               
-117I F G FL=3685.5                                                              
-117I   G 636.8     6      100  E2                                               
-117I   G 768.6     6       64  E2                                               
-117I   L     4331.6 6(31/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 682.1     3      100  E2                                               
-117I   L     4509.911(31/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 412       1      100  M1,E2                                            
-117I   G 799       1       71                                                   
-117I   L     4520.110(31/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 437.6     6      100  M1,E2                                            
-117I   G 853       1       82  E2                                               
-117I   L     4601.7 6(35/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 941.3     3      100  E2                                               
-117I   L     4683.4 6(33/2+)                                                E   
-117I X L XREF=FG                                                                
-117I   G 397.3     6       23  M1,E2                                            
-117I   G 712.9     6      100  E2                                               
-117I   L     4814.2 6(35/2-)                                                N   
-117I X L XREF=FG                                                                
-117I   G 759.1     6      100  E2                                               
-117I   L     4936.811(33/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 426       1       87  M1,E2                                            
-117I   G 838       1      100  E2                                               
-117I   L     4978.210(33/2-)                                                B   
-117I X L XREF=FG                                                                
-117I   G 457.9     6       95  M1,E2                                            
-117I   G 896.2     6      100  E2                                               
-117I   L     5063.8 7(35/2+)           50 NS                                T   
-117I X L XREF=FG                                                                
-117I   G 380.5     6       69  M1,E2                                            
-117I   G 777.2     6      100  E2                                               
-117I   L     5107.3 7(35/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 775.7     3      100  E2                                               
-117I   L     5397.511(35/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 460.3     6      100  M1,E2                                            
-117I   G 888.1     6       72                                                   
-117I   L     5452.911(35/2-)                                                B   
-117I X L XREF=F                                                                 
-117I   G 474.8     6       94                                                   
-117I   G 932.6     6      100  E2                                               
-117I   L     5493.412 (37/2+)                                               E   
-117I X L XREF=FG                                                                
-117I   G 810       1      100                                                   
-117I   L     5504.7 9(39/2+)                                                F   
-117I X L XREF=F                                                                 
-117I   G 440.9     6      100  E2                                               
-117I   L     5626.7 6(39/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 812.1     6       1.  E2                                               
-117I   G 1025.0    3      100  E2                                               
-117I   L     5667.3 6(39/2-)                                                M   
-117I X L XREF=FG                                                                
-117I   G 853.1     3       89  E2                                               
-117I   G 1065.7    3      100  E2                                               
-117I   L     5769.3 9 (39/2-)                                               N   
-117I X L XREF=F                                                                 
-117I   G 955.1     6      100                                                   
-117I   L     5877.912 (37/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 480.5     6      100                                                   
-117I   G 940.9     6       81  E2                                               
-117I   L     5939.811(37/2-)                                                B   
-117I X L XREF=F                                                                 
-117I   G 486.7     6       55                                                   
-117I   G 961.9     6      100  E2                                               
-117I   L     5986.8 7(39/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 879.5     3      100  E2                                               
-117I   L     6274.1 6(43/2-)                                                M   
-117I X L XREF=FG                                                                
-117I   G 607.0     3      100  E2                                               
-117I   G 647.3     6       6.  E2                                               
-117I   L     6293.611(43/2+)                                                F   
-117I X L XREF=F                                                                 
-117I   G 788.9     6      100  E2                                               
-117I   L     6393.412 (39/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 515       1      100                                                   
-117I   G 996.1     6       95                                                   
-117I   L     6451.812 (39/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 998.9     6      100                                                   
-117I   L     6635.4 6(43/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 968.0     6       8.  E2                                               
-117I   G 1008.5    3      100  E2                                               
-117I   L     6751.8 7(43/2-)                                                K   
-117I X L XREF=F                                                                 
-117I   G 1084.4    6       40                                                   
-117I   G 1125.4    6      100  E2                                               
-117I   L     6934.012 (41/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 540.5     6       75                                                   
-117I   G 1056.1    6      100                                                   
-117I   L     6964.8 8(43/2+)                                                J   
-117I X L XREF=FG                                                                
-117I   G 978.0     3      100  E2                                               
-117I   L     6971.113 (41/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1031.3    6      100                                                   
-117I   L     7182.212(47/2+)                                                G   
-117I X L XREF=F                                                                 
-117I   G 888.5     6      100  E2                                               
-117I   L     7243.312                                                           
-117I X L XREF=F                                                                 
-117I   G   1576                                                                 
-117I   L     7332.012(47/2+)                                                F   
-117I X L XREF=F                                                                 
-117I   G 1038.5    6      100  E2                                               
-117I   L     7348.6 7(47/2-)                                                M   
-117I X L XREF=FG                                                                
-117I   G 713       1       5.LT                                                 
-117I   G 1074.5    3      100  E2                                               
-117I   L     7506.214 (43/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 572       1       71LT                                                 
-117I   G 1113      1      100                                                   
-117I   L     7531.414 (43/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1079.6    6      100                                                   
-117I   L     7680.8 7(47/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 1045.3    3      100  E2                                               
-117I   G 1407.2    6       9.  E2                                               
-117I   L     7891.1 8(47/2-)                                                K   
-117I X L XREF=F                                                                 
-117I   G 1140      1      100  E2                                               
-117I   G 1255.5    6       48                                                   
-117I   L     8029.3 8(47/2+)                                                J   
-117I X L XREF=F                                                                 
-117I   G 1064.5    3      100  E2                                               
-117I F G FL=6964.8                                                              
-117I   L     8091.014 (45/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1119.8    6      100                                                   
-117I F G FL=6971.1                                                              
-117I   L     8100.114(45/2+)                                                C   
-117I X L XREF=F                                                                 
-117I   G 594       1       62LT                                                 
-117I   G 1166      1      100                                                   
-117I   L     8106.1 9(49/2)                                                     
-117I X L XREF=F                                                                 
-117I   G 757.5     6      100                                                   
-117I   L     8227.812(51/2+)                                                G   
-117I X L XREF=F                                                                 
-117I   G 896.3     6       50LT                                                 
-117I   G 1045.5    6      100  E2                                               
-117I   L     8324.913(51/2+)                                                F   
-117I X L XREF=F                                                                 
-117I   G 992.6     6      100  E2                                               
-117I   L     8344.612(51/2)                                                     
-117I X L XREF=F                                                                 
-117I   G 996       1      100                                                   
-117I   L     8362.9 8(51/2-)                                                M   
-117I X L XREF=FG                                                                
-117I   G 1014.3    3      100  E2                                               
-117I   L     8456.018 (47/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   L     8695.715 (47/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1164.2    6      100                                                   
-117I   L     8719.415 (47/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 1213.2    6      100                                                   
-117I   L     8755.213(53/2+)                                                F   
-117I X L XREF=F                                                                 
-117I   G 430.3     6      100  M1,E2                                        &   
-117I   L     8805.8 7(51/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 1125.0    3      100  E2                                               
-117I   G 1457      6       1.  E2                                               
-117I   L     8860.310(51/2-)                                                    
-117I X L XREF=F                                                                 
-117I   G 1179      1      100  E2                                               
-117I   L     9082.910 (51/2-)                                               K   
-117I X L XREF=F                                                                 
-117I   G 1191.8    6      100                                                   
-117I   L     9175.3 9(51/2+)                                                J   
-117I X L XREF=F                                                                 
-117I   G 1146.0    3      100  E2                                               
-117I   L     9185.513(55/2+)                                                G   
-117I X L XREF=F                                                                 
-117I   G 430.3     6       20  M1,E2                                        &   
-117I   G 860.2     6      100  E2                                               
-117I   G 958.0     6       58  E2                                               
-117I   L     9263.114                                                           
-117I X L XREF=F                                                                 
+117I   L 3685.5    5 (27/2+)                                                    
+117I X L XREF=E$FLAG=E                                                          
+117I   G 260.6     6 71        M1,E2                   0.059  5                 
+117I S G KC=0.049 3$LC=0.0076 17$MC=0.0015 4$NC=0.00031 7$OC=3.4E-5 6$          
+117I S G NC+=0.00034 8                                                          
+117I   G 309.6     6 45        M1,E2                   0.0354 11                
+117I S G KC=0.0299 5$LC=0.0044 6$MC=0.00089 13$NC=0.000177 24$OC=1.99E-5 18$    
+117I S G NC+=0.00020 3                                                          
+117I   G 501.4     6 100       E2                      0.0085013                
+117I S G KC=0.00721 11$LC=0.001027 15$MC=0.000208 3$NC=4.17E-5 6$OC=4.68E-6 7$  
+117I S G NC+=4.63E-5 7                                                          
+117I   L 3711.2    8 (27/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 386.6     3 100       M1,E2                   0.0188 8                 
+117I X G FLAG=&                                                                 
+117I S G KC=0.0160 9$LC=0.00222 11$MC=0.000450 25$NC=9.0E-5 5$OC=1.027E-5 18$   
+117I S G NC+=0.000101 5                                                         
+117I   G 797       1 83        E2                      0.002574                 
+117I X G FL=2913.8                                                              
+117I S G KC=0.00221 4$LC=0.000288 5$MC=5.80E-5 9$NC=1.169E-5 17$OC=1.348E-6 20$ 
+117I S G NC+=1.304E-5 19                                                        
+117I   L 3970.4    5 (29/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 285.0     6 31        M1,E2                   0.0451 25                
+117I X G FL=3685.5                                                              
+117I S G KC=0.0380 13$LC=0.0057 10$MC=0.00115 21$NC=0.00023 4$OC=2.6E-5 4$      
+117I S G NC+=0.00026 5                                                          
+117I   G 545.9     6 8.                                                         
+117I   G 594.9     6 100       E2                      0.005348                 
+117I S G KC=0.00456 7$LC=0.000625 9$MC=0.0001263 18$NC=2.54E-5 4$OC=2.88E-6 5$  
+117I S G NC+=2.82E-5 4                                                          
+117I   L 4044        (29/2+)                                                   ?
+117I X L XREF=E$FLAG=D                                                          
+117I   G 707       1 100                                                       ?
+117I X G FL=3339.4                                                              
+117I   L 4054.7    5 (31/2-)                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 699.5     3 100       E2                      0.003535                 
+117I S G KC=0.00302 5$LC=0.000403 6$MC=8.12E-5 12$NC=1.633E-5 23$OC=1.87E-6 3$  
+117I S G NC+=1.82E-5 3                                                          
+117I   L 4082.3    9 (29/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 416.2     6 100       M1,E2                   0.0154 9                 
+117I S G KC=0.0131 9$LC=0.00180 5$MC=0.000363 11$NC=7.29E-5 17$OC=8.32E-6 17$   
+117I S G NC+=8.13E-5 17                                                         
+117I   G 808       1 75        E2                      0.002494                 
+117I S G KC=0.00214 3$LC=0.000279 4$MC=5.61E-5 8$NC=1.130E-5 17$OC=1.304E-6 19$ 
+117I S G NC+=1.260E-5 18                                                        
+117I   L 4098.2    9 (29/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 386.6     6 100       M1,E2                   0.0188 8                 
+117I X G FLAG=&                                                                 
+117I S G KC=0.0160 9$LC=0.00222 11$MC=0.000450 25$NC=9.0E-5 5$OC=1.027E-5 18$   
+117I S G NC+=0.000101 5                                                         
+117I   G 773.9     6 33                                                         
+117I   L 4286.4    5 (31/2+)                                                    
+117I X L XREF=E$FLAG=E                                                          
+117I   G 316.5     6 39        M1,E2                   0.0332 9                 
+117I S G KC=0.0281 5$LC=0.0041 6$MC=0.00083 12$NC=0.000166 21$OC=1.86E-5 16$    
+117I S G NC+=0.000184 23                                                        
+117I   G 600.9     6 33        E2                      0.005208                 
+117I X G FL=3685.5                                                              
+117I S G KC=0.00444 7$LC=0.000608 9$MC=0.0001228 18$NC=2.47E-5 4$OC=2.80E-6 4$  
+117I S G NC+=2.75E-5 4                                                          
+117I   G 636.8     6 100       E2                      0.004477                 
+117I S G KC=0.00382 6$LC=0.000518 8$MC=0.0001045 15$NC=2.10E-5 3$OC=2.39E-6 4$  
+117I S G NC+=2.34E-5 4                                                          
+117I   G 768.6     6 64        E2                      0.002804                 
+117I S G KC=0.00241 4$LC=0.000316 5$MC=6.36E-5 9$NC=1.281E-5 19$OC=1.474E-6 21$ 
+117I S G NC+=1.428E-5 21                                                        
+117I   L 4331.6    6 (31/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 682.1     3 100       E2                      0.003756                 
+117I S G KC=0.00322 5$LC=0.000430 6$MC=8.68E-5 13$NC=1.746E-5 25$OC=2.00E-6 3$  
+117I S G NC+=1.95E-5 3                                                          
+117I   L 4509.9    11(31/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 412       1 100       M1,E2                   0.0158 9                 
+117I S G KC=0.0135 9$LC=0.00185 6$MC=0.000374 13$NC=7.51E-5 20$OC=8.57E-6 16$   
+117I S G NC+=8.37E-5 21                                                         
+117I   G 799       1 71                                                         
+117I   L 4520.1    10(31/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 437.6     6 100       M1,E2                   0.0134 9                 
+117I S G KC=0.0115 9$LC=0.001555 24$MC=0.000314 6$NC=6.32E-5 10$OC=7.23E-6 23$  
+117I S G NC+=7.04E-5 11                                                         
+117I   G 853       1 82        E2                      0.002194                 
+117I S G KC=0.00189 3$LC=0.000244 4$MC=4.91E-5 7$NC=9.89E-6 15$OC=1.144E-6 17$  
+117I S G NC+=1.104E-5 16                                                        
+117I   L 4601.7    6 (35/2-)                                                    
+117I X L XREF=BCEF$FLAG=L                                                       
+117I   G 941.3     3 100       E2                                               
+117I S G CC=0.001751 25$KC=0.001511 22$LC=0.000193 3$MC=3.88E-5 6$              
+117I S G NC=7.82E-6 11$OC=9.08E-7 13$NC+=8.73E-6 13                             
+117I   L 4683.4    6 (33/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 397.3     6 23        M1,E2                   0.0174 8                 
+117I S G KC=0.0149 9$LC=0.00205 8$MC=0.000415 19$NC=8.3E-5 3$OC=9.50E-6 14$     
+117I S G NC+=9.3E-5 4                                                           
+117I   G 712.9     6 100       E2                      0.003365                 
+117I S G KC=0.00289 4$LC=0.000383 6$MC=7.72E-5 11$NC=1.554E-5 22$OC=1.78E-6 3$  
+117I S G NC+=1.732E-5 25                                                        
+117I   L 4814.2    6 (35/2-)                                                    
+117I X L XREF=EF$FLAG=N                                                         
+117I   G 759.1     6 100       E2                      0.002894                 
+117I S G KC=0.00248 4$LC=0.000326 5$MC=6.56E-5 10$NC=1.322E-5 19$               
+117I S G OC=1.521E-6 22$NC+=1.474E-5 21                                         
+117I   L 4936.8    11(33/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 426       1 87        M1,E2                   0.0144 9                 
+117I S G KC=0.0123 9$LC=0.00168 4$MC=0.000339 8$NC=6.82E-5 13$OC=7.79E-6 20$    
+117I S G NC+=7.60E-5 14                                                         
+117I   G 838       1 100       E2                      0.002284                 
+117I S G KC=0.00197 3$LC=0.000255 4$MC=5.12E-5 8$NC=1.033E-5 15$OC=1.194E-6 17$ 
+117I S G NC+=1.152E-5 17                                                        
+117I   L 4978.2    10(33/2-)                                                    
+117I X L XREF=EF$FLAG=B                                                         
+117I   G 457.9     6 95        M1,E2                   0.0119 9                 
+117I S G KC=0.0102 9$LC=0.001368 24$MC=0.000276 5$NC=5.56E-5 11$OC=6.4E-6 3$    
+117I S G NC+=6.20E-5 13                                                         
+117I   G 896.2     6 100       E2                      0.001963                 
+117I S G KC=0.001686 24$LC=0.000217 3$MC=4.35E-5 7$NC=8.78E-6 13$               
+117I S G OC=1.018E-6 15$NC+=9.80E-6 14                                          
+117I   L 5063.8    7 (35/2+)           50 NS                                    
+117I X L XREF=EF$FLAG=T                                                         
+117I   G 380.5     6 69        M1,E2                   0.0197 7                 
+117I S G KC=0.0168 8$LC=0.00233 13$MC=0.00047 3$NC=9.5E-5 5$OC=1.076E-5 23$     
+117I S G NC+=0.000106 6                                                         
+117I   G 777.2     6 100       E2                      0.002734                 
+117I S G KC=0.00234 4$LC=0.000307 5$MC=6.18E-5 9$NC=1.245E-5 18$OC=1.434E-6 21$ 
+117I S G NC+=1.389E-5 20                                                        
+117I   L 5107.3    7 (35/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 775.7     3 100       E2                      0.002744                 
+117I S G KC=0.00235 4$LC=0.000309 5$MC=6.21E-5 9$NC=1.252E-5 18$OC=1.441E-6 21$ 
+117I S G NC+=1.396E-5 20                                                        
+117I   L 5397.5    11(35/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 460.3     6 100       M1,E2                   0.0117 9                 
+117I S G KC=0.0100 9$LC=0.001348 25$MC=0.000272 5$NC=5.48E-5 11$OC=6.3E-6 3$    
+117I S G NC+=6.11E-5 13                                                         
+117I   G 888.1     6 72                                                         
+117I   L 5452.9    11(35/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 474.8     6 94                                                         
+117I   G 932.6     6 100       E2                      0.001793                 
+117I S G KC=0.001542 22$LC=0.000197 3$MC=3.96E-5 6$NC=7.99E-6 12$OC=9.27E-7 13$ 
+117I S G NC+=8.92E-6 13                                                         
+117I   L 5493.4    12(37/2+)                                                    
+117I X L XREF=EF$FLAG=E                                                         
+117I   G 810       1 100                                                        
+117I   L 5504.7    9 (39/2+)                                                    
+117I X L XREF=E$FLAG=F                                                          
+117I   G 440.9     6 100       E2                      0.01227                  
+117I S G KC=0.01037 15$LC=0.001524 23$MC=0.000310 5$NC=6.18E-5 9$OC=6.87E-6 10$ 
+117I S G NC+=6.87E-5 10                                                         
+117I   L 5626.7    6 (39/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 812.1     6 1.        E2                      0.002464                 
+117I S G KC=0.00211 3$LC=0.000275 4$MC=5.54E-5 8$NC=1.116E-5 16$OC=1.288E-6 19$ 
+117I S G NC+=1.245E-5 18                                                        
+117I   G 1025.0    3 100       E2                                               
+117I S G CC=0.001451 21$KC=0.001254 18$LC=0.0001586 23$MC=3.18E-5 5$            
+117I S G NC=6.43E-6 9$OC=7.48E-7 11$NC+=7.17E-6                                 
+117I   L 5667.3    6 (39/2-)                                                    
+117I X L XREF=EF$FLAG=M                                                         
+117I   G 853.1     3 89        E2                      0.002193                 
+117I S G KC=0.00189 3$LC=0.000244 4$MC=4.90E-5 7$NC=9.89E-6 14$OC=1.143E-6 16$  
+117I S G NC+=1.103E-5 16                                                        
+117I   G 1065.7    3 100       E2                                               
+117I S G CC=0.001334 19$KC=0.001153 17$LC=0.0001453 21$MC=2.91E-5 4$            
+117I S G NC=5.89E-6 9$OC=6.86E-7 10$NC+=6.57E-6                                 
+117I   L 5769.3    9 (39/2-)                                                    
+117I X L XREF=E$FLAG=N                                                          
+117I   G 955.1     6 100                                                        
+117I   L 5877.9    12(37/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 480.5     6 100                                                        
+117I   G 940.9     6 81        E2                                               
+117I S G CC=0.001753 25$KC=0.001512 22$LC=0.000193 3$MC=3.88E-5 6$              
+117I S G NC=7.83E-6 11$OC=9.09E-7 13$NC+=8.74E-6 13                             
+117I   L 5939.8    11(37/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 486.7     6 55                                                         
+117I   G 961.9     6 100       E2                                               
+117I S G CC=0.001669 24$KC=0.001440 21$LC=0.000183 3$MC=3.68E-5 6$              
+117I S G NC=7.44E-6 11$OC=8.64E-7 13$NC+=8.30E-6 12                             
+117I   L 5986.8    7 (39/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 879.5     3 100       E2                      0.002043                 
+117I S G KC=0.001760 25$LC=0.000227 4$MC=4.55E-5 7$NC=9.19E-6 13$               
+117I S G OC=1.064E-6 15$NC+=1.025E-5 15                                         
+117I   L 6274.1    6 (43/2-)                                                    
+117I X L XREF=EF$FLAG=M                                                         
+117I   G 607.0     3 100       E2                      0.005068                 
+117I S G KC=0.00432 6$LC=0.000591 9$MC=0.0001194 17$NC=2.40E-5 4$OC=2.73E-6 4$  
+117I S G NC+=2.67E-5 4                                                          
+117I   G 647.3     6 6.        E2                      0.004296                 
+117I S G KC=0.00367 6$LC=0.000495 7$MC=0.0001000 15$NC=2.01E-5 3$OC=2.29E-6 4$  
+117I S G NC+=2.24E-5 4                                                          
+117I   L 6293.6    11(43/2+)                                                    
+117I X L XREF=E$FLAG=F                                                          
+117I   G 788.9     6 100       E2                      0.002634                 
+117I S G KC=0.00226 4$LC=0.000296 5$MC=5.95E-5 9$NC=1.200E-5 17$OC=1.382E-6 20$ 
+117I S G NC+=1.338E-5 19                                                        
+117I   L 6393.4    12(39/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 515       1 100                                                        
+117I   G 996.1     6 95                                                         
+117I   L 6451.8    12(39/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 998.9     6 100                                                        
+117I   L 6635.4    6 (43/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 968.0     6 8.        E2                                               
+117I S G CC=0.001646 24$KC=0.001420 20$LC=0.000181 3$MC=3.63E-5 6$              
+117I S G NC=7.33E-6 11$OC=8.51E-7 12$NC+=8.18E-6 12                             
+117I   G 1008.5    3 100       E2                                               
+117I S G CC=0.001504 21$KC=0.001299 19$LC=0.0001645 23$MC=3.30E-5 5$            
+117I S G NC=6.67E-6 10$OC=7.76E-7 11$NC+=7.44E-6                                
+117I   L 6751.8    7 (43/2-)                                                    
+117I X L XREF=E$FLAG=K                                                          
+117I   G 1084.4    6 40                                                         
+117I   G 1125.4    6 100       E2                                               
+117I S G CC=0.001189 17$KC=0.001028 15$LC=0.0001287 18$MC=2.58E-5 4$            
+117I S G NC=5.22E-6 8$OC=6.09E-7 9$NC+=6.87E-6                                  
+117I   L 6934.0    12(41/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 540.5     6 75                                                         
+117I   G 1056.1    6 100                                                        
+117I   L 6964.8    8 (43/2+)                                                    
+117I X L XREF=EF$FLAG=J                                                         
+117I   G 978.0     3 100       E2                                               
+117I S G CC=0.001609 23$KC=0.001389 20$LC=0.0001765 25$MC=3.54E-5 5$            
+117I S G NC=7.16E-6 10$OC=8.32E-7 12$NC+=7.99E-6                                
+117I   L 6971.1    13(41/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1031.3    6 100                                                        
+117I   L 7182.2    12(47/2+)                                                    
+117I X L XREF=E$FLAG=G                                                          
+117I   G 888.5     6 100       E2                      0.002003                 
+117I S G KC=0.001719 25$LC=0.000221 4$MC=4.44E-5 7$NC=8.97E-6 13$               
+117I S G OC=1.038E-6 15$NC+=1.000E-5 14                                         
+117I   L 7243.3    12                                                           
+117I X L XREF=E                                                                 
+117I   G 1576                                                                   
+117I   L 7332.0    12(47/2+)                                                    
+117I X L XREF=E$FLAG=F                                                          
+117I   G 1038.5    6 100       E2                                               
+117I S G CC=0.001411 20$KC=0.001219 18$LC=0.0001539 22$MC=3.09E-5 5$            
+117I S G NC=6.24E-6 9$OC=7.27E-7 11$NC+=6.97E-6                                 
+117I   L 7348.6    7 (47/2-)                                                    
+117I X L XREF=EF$FLAG=M                                                         
+117I   G 713       1 5.      LT                                                 
+117I   G 1074.5    3 100       E2                                               
+117I S G CC=0.001311 19$KC=0.001133 16$LC=0.0001426 20$MC=2.86E-5 4$            
+117I S G NC=5.78E-6 8$OC=6.74E-7 10$NC+=6.45E-6                                 
+117I   L 7506.2    14(43/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 572       1 71      LT                                                 
+117I   G 1113      1 100                                                        
+117I   L 7531.4    14(43/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1079.6    6 100                                                        
+117I   L 7680.8    7 (47/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 1045.3    3 100       E2                                               
+117I S G CC=0.001391 20$KC=0.001202 17$LC=0.0001517 22$MC=3.04E-5 5$            
+117I S G NC=6.15E-6 9$OC=7.16E-7 10$NC+=6.86E-6                                 
+117I   G 1407.2    6 9.        E2                                               
+117I S G CC=0.000802 12$KC=0.000652 10$LC=8.02E-5 12$MC=1.605E-5 23$            
+117I S G NC=3.25E-6 5$OC=3.81E-7 6$NC+=5.32E-5                                  
+117I   L 7891.1    8 (47/2-)                                                    
+117I X L XREF=E$FLAG=K                                                          
+117I   G 1140      1 100       E2                                               
+117I S G CC=0.001158 17$KC=0.001000 15$LC=0.0001252 18$MC=2.51E-5 4$            
+117I S G NC=5.07E-6 8$OC=5.92E-7 9$NC+=7.29E-6                                  
+117I   G 1255.5    6 48                                                         
+117I   L 8029.3    8 (47/2+)                                                    
+117I X L XREF=E$FLAG=J                                                          
+117I   G 1064.5    3 100       E2                                               
+117I X G FL=6964.8                                                              
+117I S G CC=0.001337 19$KC=0.001156 17$LC=0.0001456 21$MC=2.92E-5 4$            
+117I S G NC=5.90E-6 9$OC=6.88E-7 10$NC+=6.59E-6                                 
+117I   L 8091.0    14(45/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1119.8    6 100                                                        
+117I X G FL=6971.1                                                              
+117I   L 8100.1    14(45/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 594       1 62      LT                                                 
+117I   G 1166      1 100                                                        
+117I   L 8106.1    9 (49/2)                                                     
+117I X L XREF=E                                                                 
+117I   G 757.5     6 100                                                        
+117I   L 8227.8    12(51/2+)                                                    
+117I X L XREF=E$FLAG=G                                                          
+117I   G 896.3     6 50      LT                                                 
+117I   G 1045.5    6 100       E2                                               
+117I S G CC=0.001390 20$KC=0.001201 17$LC=0.0001516 22$MC=3.04E-5 5$            
+117I S G NC=6.14E-6 9$OC=7.16E-7 10$NC+=6.86E-6                                 
+117I   L 8324.9    13(51/2+)                                                    
+117I X L XREF=E$FLAG=F                                                          
+117I   G 992.6     6 100       E2                                               
+117I S G CC=0.001557 22$KC=0.001344 19$LC=0.0001706 24$MC=3.42E-5 5$            
+117I S G NC=6.92E-6 10$OC=8.04E-7 12$NC+=7.72E-6                                
+117I   L 8344.6    12(51/2)                                                     
+117I X L XREF=E                                                                 
+117I   G 996       1 100                                                        
+117I   L 8362.9    8 (51/2-)                                                    
+117I X L XREF=EF$FLAG=M                                                         
+117I   G 1014.3    3 100       E2                                               
+117I S G CC=0.001485 21$KC=0.001283 18$LC=0.0001624 23$MC=3.26E-5 5$            
+117I S G NC=6.58E-6 10$OC=7.66E-7 11$NC+=7.35E-6                                
+117I   L 8456.0    18(47/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   L 8695.7    15(47/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1164.2    6 100                                                        
+117I   L 8719.4    15(47/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 1213.2    6 100                                                        
+117I   L 8755.2    13(53/2+)                                                    
+117I X L XREF=E$FLAG=F                                                          
+117I   G 430.3     6 100       M1,E2                   0.0140 9                 
+117I X G FLAG=&                                                                 
+117I S G KC=0.0120 9$LC=0.00163 3$MC=0.000330 7$NC=6.63E-5 11$OC=7.58E-6 21$    
+117I S G NC+=7.39E-5 12                                                         
+117I   L 8805.8    7 (51/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 1125.0    3 100       E2                                               
+117I S G CC=0.001190 17$KC=0.001028 15$LC=0.0001288 18$MC=2.58E-5 4$            
+117I S G NC=5.22E-6 8$OC=6.09E-7 9$NC+=6.86E-6                                  
+117I   G 1457      6 1.        E2                                               
+117I S G CC=0.000767 12$KC=0.000609 10$LC=7.47E-5 13$MC=1.495E-5 25$            
+117I S G NC=3.03E-6 5$OC=3.55E-7 6$NC+=6.86E-5                                  
+117I   L 8860.3    10(51/2-)                                                    
+117I X L XREF=E                                                                 
+117I   G 1179      1 100       E2                                               
+117I S G CC=0.001082 16$KC=0.000933 14$LC=0.0001163 17$MC=2.33E-5 4$            
+117I S G NC=4.71E-6 7$OC=5.51E-7 8$NC+=9.63E-6                                  
+117I   L 9082.9    10(51/2-)                                                    
+117I X L XREF=E$FLAG=K                                                          
+117I   G 1191.8    6 100                                                        
+117I   L 9175.3    9 (51/2+)                                                    
+117I X L XREF=E$FLAG=J                                                          
+117I   G 1146.0    3 100       E2                                               
+117I S G CC=0.001145 16$KC=0.000989 14$LC=0.0001237 18$MC=2.48E-5 4$            
+117I S G NC=5.01E-6 7$OC=5.86E-7 9$NC+=7.53E-6                                  
+117I   L 9185.5    13(55/2+)                                                    
+117I X L XREF=E$FLAG=G                                                          
+117I   G 430.3     6 20        M1,E2                   0.0140 9                 
+117I X G FLAG=&                                                                 
+117I S G KC=0.0120 9$LC=0.00163 3$MC=0.000330 7$NC=6.63E-5 11$OC=7.58E-6 21$    
+117I S G NC+=7.39E-5 12                                                         
+117I   G 860.2     6 100       E2                      0.002153                 
+117I S G KC=0.00185 3$LC=0.000239 4$MC=4.81E-5 7$NC=9.69E-6 14$OC=1.121E-6 16$  
+117I S G NC+=1.081E-5 16                                                        
+117I   G 958.0     6 58        E2                                               
+117I S G CC=0.001684 24$KC=0.001453 21$LC=0.000185 3$MC=3.72E-5 6$              
+117I S G NC=7.51E-6 11$OC=8.72E-7 13$NC+=8.38E-6 12                             
+117I   L 9263.1    14                                                           
+117I X L XREF=E                                                                 
 117I   G 1157      1                                                            
-117I   L     9278.215 (49/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1187.2    6      100                                                   
-117I   L     9373.118 (49/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 1273      1      100                                                   
-117I   L     9384.210                                                       M   
-117I X L XREF=F                                                                 
-117I   G 1021.3    6      100                                                   
-117I   L     9444.015 (51/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 988       1      100                                                   
-117I   L     9935.816 (51/2-)                                               B   
-117I X L XREF=F                                                                 
-117I   G 1240.1    6      100                                                   
-117I   L    10038.8 8(55/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 1178      1       28  E2                                               
-117I   G 1233.1    3      100  E2                                               
-117I   L    10133.614(57/2+)                                                    
-117I X L XREF=F                                                                 
-117I   G 948.1     6      100  M1,E2                                            
-117I   L    10270.214(59/2+)                                                G   
-117I X L XREF=F                                                                 
-117I   G 1084.7    6      100  E2                                               
-117I   L    10300.012 (55/2-)                                               K   
-117I X L XREF=F                                                                 
-117I   G 1217.1    6      100                                                   
-117I   L    10404.310(55/2+)                                                J   
-117I X L XREF=F                                                                 
-117I   G 1228.6    6      100  E2                                               
-117I   L    10439.117                                                           
-117I X L XREF=F                                                                 
-117I   G 1176      1      100                                                   
-117I   L    10531.010 (55/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1087      1      100LT                                                 
-117I   G 1356.2    6      100LT                                                 
-117I   L    10753.120 (53/2+)                                               C   
-117I X L XREF=F                                                                 
-117I   G 1380      1      100                                                   
-117I   L    11185.616(61/2+)                                                G   
-117I X L XREF=F                                                                 
-117I   G 915.4     6      100  M1,E2                                            
-117I   L    11194.8 9(59/2-)                                                    
-117I X L XREF=F                                                                 
-117I   G 1155.9    3      100  E2                                               
-117I   L    11245.4 9(59/2-)                                                L   
-117I X L XREF=FG                                                                
-117I   G 1206.6    3      100  E2                                               
-117I   L    11597.313 (59/2-)                                               K   
-117I X L XREF=F                                                                 
-117I   G 1297.2    6      100                                                   
-117I   L    11706.111(59/2+)                                                I   
-117I X L XREF=F                                                                 
-117I   G 1175.5    6       30                                                   
-117I   G 1301.3    6      100  E2                                               
-117I   L    12326.510 (63/2-)                                               L   
-117I X L XREF=F                                                                 
-117I   G 1081.3    6      100                                                   
-117I   G 1131      1       4.                                                   
-117I   L    12971.212(63/2+)                                                I   
-117I X L XREF=F                                                                 
-117I   G 1265.1    6      100  E2                                               
-117I   L    13522.412 (67/2-)                                               L   
-117I X L XREF=F                                                                 
-117I   G 1195.9    6      100                                                   
-117I   L    14328.014 (67/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1356.8    6      100                                                   
-117I   L    15823.415 (71/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1495.4    6      100                                                   
-117I   L    17459.418 (75/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1636      1      100                                                   
-117I   L    19224.521 (79/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1765      1      100                                                   
-117I   L    21127.523 (83/2+)                                               I   
-117I X L XREF=F                                                                 
-117I   G 1903      1      100                                                   
+117I   L 9278.2    15(49/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1187.2    6 100                                                        
+117I   L 9373.1    18(49/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 1273      1 100                                                        
+117I   L 9384.2    10                                                           
+117I X L XREF=E$FLAG=M                                                          
+117I   G 1021.3    6 100                                                        
+117I   L 9444.0    15(51/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 988       1 100                                                        
+117I   L 9935.8    16(51/2-)                                                    
+117I X L XREF=E$FLAG=B                                                          
+117I   G 1240.1    6 100                                                        
+117I   L 10038.8   8 (55/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 1178      1 28        E2                                               
+117I S G CC=0.001084 16$KC=0.000934 14$LC=0.0001165 17$MC=2.34E-5 4$            
+117I S G NC=4.72E-6 7$OC=5.52E-7 8$NC+=9.55E-6                                  
+117I   G 1233.1    3 100       E2                                               
+117I S G CC=0.000993 14$KC=0.000850 12$LC=0.0001057 15$MC=2.12E-5 3$            
+117I S G NC=4.28E-6 6$OC=5.01E-7 7$NC+=1.581E-5                                 
+117I   L 10133.6   14(57/2+)                                                    
+117I X L XREF=E                                                                 
+117I   G 948.1     6 100       M1,E2                   0.0020 3                 
+117I S G KC=0.00171 23$LC=0.000214 25$MC=4.3E-5 5$NC=8.7E-6 10$OC=1.02E-6 13$   
+117I S G NC+=9.7E-6 12                                                          
+117I   L 10270.2   14(59/2+)                                                    
+117I X L XREF=E$FLAG=G                                                          
+117I   G 1084.7    6 100       E2                                               
+117I S G CC=0.001285 18$KC=0.001111 16$LC=0.0001396 20$MC=2.80E-5 4$            
+117I S G NC=5.66E-6 8$OC=6.60E-7 10$NC+=6.32E-6                                 
+117I   L 10300.0   12(55/2-)                                                    
+117I X L XREF=E$FLAG=K                                                          
+117I   G 1217.1    6 100                                                        
+117I   L 10404.3   10(55/2+)                                                    
+117I X L XREF=E$FLAG=J                                                          
+117I   G 1228.6    6 100       E2                                               
+117I S G CC=0.001000 14$KC=0.000857 12$LC=0.0001065 15$MC=2.13E-5 3$            
+117I S G NC=4.31E-6 6$OC=5.05E-7 7$NC+=1.520E-5                                 
+117I   L 10439.1   17                                                           
+117I X L XREF=E                                                                 
+117I   G 1176      1 100                                                        
+117I   L 10531.0   10(55/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1087      1 100     LT                                                 
+117I   G 1356.2    6 100     LT                                                 
+117I   L 10753.1   20(53/2+)                                                    
+117I X L XREF=E$FLAG=C                                                          
+117I   G 1380      1 100                                                        
+117I   L 11185.6   16(61/2+)                                                    
+117I X L XREF=EF$FLAG=G                                                         
+117I   G 915.4     6 100       M1,E2                   0.0021 3                 
+117I S G KC=0.00185 25$LC=0.00023 3$MC=4.7E-5 6$NC=9.4E-6 11$OC=1.10E-6 14$     
+117I S G NC+=1.05E-5 13                                                         
+117I   L 11194.8   9 (59/2-)                                                    
+117I X L XREF=E                                                                 
+117I   G 1155.9    3 100       E2                                               
+117I S G CC=0.001126 16$KC=0.000972 14$LC=0.0001214 17$MC=2.43E-5 4$            
+117I S G NC=4.92E-6 7$OC=5.75E-7 8$NC+=8.02E-6                                  
+117I   L 11245.4   9 (59/2-)                                                    
+117I X L XREF=EF$FLAG=L                                                         
+117I   G 1206.6    3 100       E2                                               
+117I S G CC=0.001034 15$KC=0.000889 13$LC=0.0001107 16$MC=2.22E-5 4$            
+117I S G NC=4.48E-6 7$OC=5.24E-7 8$NC+=1.243E-5                                 
+117I   L 11597.3   13(59/2-)                                                    
+117I X L XREF=E$FLAG=K                                                          
+117I   G 1297.2    6 100                                                        
+117I   L 11706.1   11(59/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1175.5    6 30                                                         
+117I   G 1301.3    6 100       E2                                               
+117I S G CC=0.000902 13$KC=0.000762 11$LC=9.43E-5 14$MC=1.89E-5 3$NC=3.82E-6 6$ 
+117I S G OC=4.48E-7 7$NC+=2.68E-5 4                                             
+117I   L 12326.5   10(63/2-)                                                    
+117I X L XREF=E$FLAG=L                                                          
+117I   G 1081.3    6 100                                                        
+117I   G 1131      1 4.                                                         
+117I   L 12971.2   12(63/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1265.1    6 100       E2                                               
+117I S G CC=0.000948 14$KC=0.000807 12$LC=0.0001001 14$MC=2.00E-5 3$            
+117I S G NC=4.05E-6 6$OC=4.75E-7 7$NC+=2.06E-5                                  
+117I   L 13522.4   12(67/2-)                                                    
+117I X L XREF=E$FLAG=L                                                          
+117I   G 1195.9    6 100                                                        
+117I   L 14328.0   14(67/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1356.8    6 100                                                        
+117I   L 15823.4   15(71/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1495.4    6 100                                                        
+117I   L 17459.4   18(75/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1636      1 100                                                        
+117I   L 19224.5   21(79/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1765      1 100                                                        
+117I   L 21127.5   23(83/2+)                                                    
+117I X L XREF=E$FLAG=I                                                          
+117I   G 1903      1 100                                                        
                                                                                 
-117I     117XE B+ DECAY                1986MA41                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
-117I  C  Activity: 600-MEV protons on lanthanum. 117XE obtained by              
-117I 2C  decay of 117CS mass separated sources (1986MA41)                       
+117I     117XE B+ DECAY                1986MA41                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
+117I  C  Activity: 600-MEV protons on lanthanum. 117XE obtained by decay of     
+117I aC  117CS mass separated sources (1986MA41)                                
 117I  C  Measured: G, GG (1986MA41,1985LE10), ce (1986MA41). The level scheme   
-117I 2C  is as proposed by 1986MA41. It includes all the levels observed by     
-117I 3C  1985LE10 for the 117XE decay from 86-MEV 16O on 104PD.                 
-117I 4C  Others: 1976KEZO, 1974HA10, 1969HA03. See 117XE adopted levels for     
-117I 5C  (BETA+)-delayed proton branching                                       
-117I  CL E(A)      Seen also by 1985LE10                                        
-117I  CL J         From adopted levels, suggested by analogy between the        
-117I 2CL 117,119,121I level schemes fed by corresponding XE BETA decays and     
-117I 3CL multipolarities 1986MA41                                               
+117I aC  is as proposed by 1986MA41. It includes all the levels observed by     
+117I aC  1985LE10 for the 117XE decay from 86-MEV 16O on 104PD. Others:         
+117I aC  1976KEZO, 1974HA10, 1969HA03. See 117XE adopted levels for             
+117I aC  (BETA+)-delayed proton branching                                       
+117I  D  CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
+117I  CL E(A)$Seen also by 1985LE10                                             
+117I  CL J$From adopted levels, suggested by analogy between the 117,119,121I   
+117I aCL level schemes fed by corresponding XE BETA decays and multipolarities  
+117I aCL 1986MA41                                                               
+117XE  P 0           5/2(+)            61 S      2              6.25E+3   3     
+117XE CP QP$Q GE 6.27 MEV 30 (1985LE10), GE 6.02 MEV 16 (1970BEZZ).             
 117I   N 0.01                  1.0                                              
-117I  CN NR        the absolute intensities are based on the 325.9              
-117I 2CN KEV GAMMA-ray (75%) of the 117I decay 1986MA41                         
+117I  CN NR$the absolute intensities are based on the 325.9 KEV GAMMA-ray       
+117I aCN (75%) of the 117I decay 1986MA41                                       
 117I  PN                                                                     3  
-117XE  P 0            5/2(+)           61 S      2              6.44E+3   18    
-117I  CP QP$Q GE 6.27 MEV 30 (1985LE10), GE 6.02 MEV 16 (1970BEZZ).             
-117I   G 28.5       1 3.70E3 40                                                 
-117I  CG E         XKA                                                          
-117I   G 32.3       1 760    80                                                 
-117I  CG E         XKB                                                          
+117I   G 28.5      1 3.70E3  40                                                 
+117I   G 32.3      1 760     80                                                 
 117I   G 300.2     3 24      6                                                  
 117I   G 460.0     3 15      5                                                  
 117I   G 639.0     2 310     20                                                 
@@ -690,59 +1004,84 @@
 117I   G 1432.8    5 33      5                                                  
 117I   G 1481.8    5 75      10                                                 
 117I   L 0           (5/2)+                                                     
-117I   L 58.8        (7/2)+                                                 A   
-117I   G 58.8      1 310     40M1+E2                      3.50                  
-117I S G KC=   3.00   $LC=  0.395   $MC= 0.0791   $NC+=0.01943                  
-117I 3 G ELC=0.9 2 $EMC=0.15 5                                                  
-117I   L 116.7       (1/2)+                                                 A   
-117I   G 116.7     1 540     50E2                        1.024                  
-117I S G KC=  0.735   $LC= 0.2293   $MC= 0.0479   $NC+=0.01111                  
-117I 3 G EKC=0.7 1 $ELC=0.19 4 $ EMC=0.04 1                                     
-117I   L 160.6       (3/2)+                                                 A   
-117I   G 43.7      2 25      3 M1                         8.35                  
-117I S G KC=   7.15   $LC=  0.943   $MC= 0.1889                                 
-117I 3 G ELC=2.0 12                                                             
-117I   G 101.6     2 17      6 (E2)                    1.71                     
-117I S G KC=  1.171   $LC=  0.429   $MC= 0.0900   $NC+=0.02077                  
-117I 3 G EKC=0.9 3                                                              
-117I   G 160.6     1 320     30M1                       0.2005                  
-117I S G KC= 0.1726   $LC=0.02232   $MC=0.00448   $NC+=0.00110                  
-117I 3 G EKC=0.15 3 $ELC=0.03 1                                                 
-117I   L 221.3       (3/2)+                                                 A   
-117I   G 104.6     2 44      6 M1                        0.666                  
-117I S G KC=  0.572   $LC= 0.0747   $MC=0.01496   $NC+=0.00368                  
-117I 3 G EKC=0.5 3                                                              
-117I   G 221.3     1 1000    80M1                       0.0840                  
-117I S G KC= 0.0723   $LC= 0.0093   $MC=0.00186   $NC+=0.00046                  
-117I 3 G EKC=0.06 2 $ELC=0.012 4                                                
-117I   L 315.8       (5/2)+                                                 A   
-117I   G 94.4      1 140     10M1                        0.891                  
-117I S G KC=  0.766   $LC= 0.0999   $MC=0.02006   $NC+=0.00493                  
-117I 3 G EKC=0.6 2 $ELC=0.14 5                                                  
-117I   G 155.2     1 130     15M1                       0.2204                  
-117I S G KC= 0.1897   $LC=0.02455   $MC=0.00493   $NC+=0.00121                  
-117I 3 G EKC=0.14 6                                                             
-117I   G 199.1     2 40      4 (E2)                      0.158                  
-117I S G KC= 0.1262   $LC= 0.0256   $MC=0.00527   $NC+=0.00124                  
-117I 3 G EKC=0.09 4                                                             
-117I   G 256.9     1 125     15(M1,E2)                                          
-117I 3 G EKC=0.05 2                                                             
-117I   G 315.8     1 165     15(M1,E2)                                          
-117I 3 G EKC=0.03 1                                                             
-117I   L 353.6       (9/2)+                                                 A   
-117I   G 294.7     1 530     40(M1,E2)                                          
-117I 3 G EKC=0.032 8 $ELC=0.008 4                                               
+117I   L 58.8        (7/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 58.8      1 310     40M1+E2                   8      5                 
+117I X G ELC=0.9 2$EMC=0.15 5                                                   
+117I S G KC=4.3 13$LC=2.7 23$MC=0.6 5$NC=0.11 10$OC=0.010 8$NC+=0.12 11         
+117I   L 116.7       (1/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 116.7     1 540     50E2                      1.016                    
+117I X G EKC=0.7 1$ELC=0.19 4$EMC=0.04 1                                        
+117I S G KC=0.730 11$LC=0.228 4$MC=0.0479 7$NC=0.00928 14$OC=0.000884 13$       
+117I S G NC+=0.01016 15                                                         
+117I   L 160.6       (3/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 43.7      2 25      3 M1                      8.19   16                
+117I X G ELC=2.0 12                                                             
+117I S G KC=7.03 14$LC=0.933 19$MC=0.188 4$NC=0.0380 8$OC=0.00443 9$            
+117I S G NC+=0.0424 9                                                           
+117I   G 101.6     2 17      6 (E2)                    1.66   3                 
+117I X G EKC=0.9 3                                                              
+117I S G KC=1.137 18$LC=0.415 7$MC=0.0877 15$NC=0.0169 3$OC=0.00158 3$          
+117I S G NC+=0.0185 3                                                           
+117I   G 160.6     1 320     30M1                      0.199                    
+117I X G EKC=0.15 3$ELC=0.03 1                                                  
+117I S G KC=0.1710 25$LC=0.0222 4$MC=0.00447 7$NC=0.000904 13$OC=0.0001059 15$  
+117I S G NC+=0.001010 15                                                        
+117I   L 221.3       (3/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 104.6     2 44      6 M1                      0.658                    
+117I X G EKC=0.5 3                                                              
+117I S G KC=0.566 9$LC=0.0740 12$MC=0.01492 23$NC=0.00302 5$OC=0.000353 6$      
+117I S G NC+=0.00337 5                                                          
+117I   G 221.3     1 1000    80M1                      0.0833                   
+117I X G EKC=0.06 2$ELC=0.012 4                                                 
+117I S G KC=0.0718 10$LC=0.00922 13$MC=0.00186 3$NC=0.000376 6$OC=4.41E-5 7$    
+117I S G NC+=0.000420 6                                                         
+117I   L 315.8       (5/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 94.4      1 140     10M1                      0.881                    
+117I X G EKC=0.6 2$ELC=0.14 5                                                   
+117I S G KC=0.757 11$LC=0.0992 15$MC=0.0200 3$NC=0.00405 6$OC=0.000473 7$       
+117I S G NC+=0.00452 7                                                          
+117I   G 155.2     1 130     15M1                      0.218                    
+117I X G EKC=0.14 6                                                             
+117I S G KC=0.188 3$LC=0.0244 4$MC=0.00491 7$NC=0.000994 14$OC=0.0001165 17$    
+117I S G NC+=0.001111 16                                                        
+117I   G 199.1     2 40      4 (E2)                    0.1577                   
+117I X G EKC=0.09 4                                                             
+117I S G KC=0.1258 18$LC=0.0255 4$MC=0.00528 8$NC=0.001036 15$OC=0.0001060 16$  
+117I S G NC+=0.001142 17                                                        
+117I   G 256.9     1 125     15(M1,E2)                 0.061  6                 
+117I X G EKC=0.05 2                                                             
+117I S G KC=0.051 4$LC=0.0079 18$MC=0.0016 4$NC=0.00032 8$OC=3.6E-5 6$          
+117I S G NC+=0.00036 8                                                          
+117I   G 315.8     1 165     15(M1,E2)                 0.0334 9                 
+117I X G EKC=0.03 1                                                             
+117I S G KC=0.0283 4$LC=0.0041 6$MC=0.00083 12$NC=0.000167 21$OC=1.87E-5 16$    
+117I S G NC+=0.000185 23                                                        
+117I   L 353.6       (9/2)+                                                     
+117I X L FLAG=A                                                                 
+117I   G 294.7     1 530     40(M1,E2)                 0.0408 19                
+117I X G EKC=0.032 8$ELC=0.008 4                                                
+117I S G KC=0.0345 9$LC=0.0051 8$MC=0.00104 18$NC=0.00021 4$OC=2.3E-5 3$        
+117I S G NC+=0.00023 4                                                          
 117I   G 353.6     2 78      8                                                  
-117I   L 519.1       (7/2+)                                                 A   
+117I   L 519.1       (7/2+)                                                     
+117I X L FLAG=A                                                                 
 117I   G 203.4     2 57      6                                                  
 117I   G 519.1     2 620     70                                                 
-117I 3 G EKC=0.005 3                                                            
-117I  CG M         could be M1                                                  
+117I X G EKC=0.005 3                                                            
+117I  CG M$could be M1                                                          
 117I   L 567.4                                                                  
 117I   G 450.7     2 70      10                                                 
-117I   L 660.5        +                                                     A   
-117I   G 439.2     2 230     20(M1,E2)                                          
-117I 3 G EKC=0.010 4                                                            
+117I   L 660.5       +                                                          
+117I X L FLAG=A                                                                 
+117I   G 439.2     2 230     20(M1,E2)                 0.0133 9                 
+117I X G EKC=0.010 4                                                            
+117I S G KC=0.0114 9$LC=0.001539 22$MC=0.000311 5$NC=6.25E-5 9$OC=7.16E-6 23$   
+117I S G NC+=6.97E-5 10                                                         
 117I   G 543.8     2 40      5                                                  
 117I   L 661.3                                                                  
 117I   G 661.3     2 280     20                                                 
@@ -754,12 +1093,13 @@
 117I   G 1084.3    5 73      12                                                 
 117I   L 1130.0                                                                 
 117I   G 776.4     3 80      10                                                 
-117I   L 1877.1                                                             A   
+117I   L 1877.1                                                                 
+117I X L FLAG=A                                                                 
 117I   G 1523.6    5 200     20                                                 
 117I   G 1561.2    5 44      6                                                  
                                                                                 
-117I     90ZR(31P,2N2PG)               1999PA13                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     90ZR(31P,2N2PG)               1999PA13                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
 117I  c  1999Pa13: {+90}Zr({+31}P,2p2n|g) E=150 MeV                             
 117I 2c  Measured: |g, |g|g, |g(|q), |g(lin pol), DCO ratios using detector     
 117I 3c  array EUROGAM II containing 54 Compton-suppressed Ge detectors,        
@@ -783,9 +1123,27 @@
 117I 2c  Measured: |g, |g|g, |g(|q), detector array EUROGAM II:                 
 117I 3c  54 Compton-suppressed Ge detectors, bismuth germanate sum energy       
 117I 4c  multiplicity filter                                                    
+117I  cG M$Based on |g|g(|q)(DCO) data and linear polarization.                 
+117I  cG E$Uncertainty of 0.3 keV for strong gamma rays and 0.6 keV             
+117I 2cG for others assigned (by evaluator) based on authors' statement         
+117I  cG RI$Authors estimate uncertainties as less than 5% for strong           
+117I 2cG (I|g>10) transitions and less than 10% for weaker transitions          
+117I  cG RI(A)$Combined intensity for triplet: 410.2, 411 and 412.              
+117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
+117I  cG RI(B)$Combined intensity for triplet: 425, 426 and 427.                
+117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
+117I  cG RI(C)$Combined intensity for triplet: 797, 799 and 801.                
+117I  cG RI(D)$Combined intensity for triplet: 837, 838 and 838.                
+117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
+117I  cG RI(E)$Combined intensity for 1178 and 1179 doublet.                    
+117I 2cG DCO ratios and polarization coefficients correspond to the doublet.    
+117I  CG $DCO Ratios are for dipole gate; DCO(Q), however, are for a quadrupole 
+117I 2CG gating transition. DCO(Q) AP 1.0 indicates an ^L=2,DJ=2 or ^L=1,DJ=0   
+117I 3CG transition. DCO(Q) AP 0.55 is expected for ^L=1,DJ=1 transition.       
+117I 4CG DCO(D) AP 1.5 is expected for an ^L=2,DJ=2 and 1.0 for ^L=1,DJ=1       
+117I 5CG transition.                                                            
 117I  cL E$From least-squares fit to E|g's.                                     
 117I  cL J$Based on |g|g(|q)(DCO) data and band assignments.                    
-117I  cG M$Based on |g|g(|q)(DCO) data and linear polarization.                 
 117I  CL BAND(A)$ Band 1, based on 1340, (13/2+)                                
 117I  CL BAND(B)$ Band 2, based on (19/2-)                                      
 117I  CL BAND(C)$ Band 3, based on 353, (9/2+)                                  
@@ -806,24 +1164,6 @@
 117I  CL BAND(M)$ Band 13, based on 5677, (39/2-)                               
 117I  CL BAND(N)$ Band 14, based on 1174, (11/2)-,                              
 117I 2cL configuration=(|ph11/2~#|g-mb core)                                    
-117I  cG E$Uncertainty of 0.3 keV for strong gamma rays and 0.6 keV             
-117I 2cG for others assigned (by evaluator) based on authors' statement         
-117I  cG RI$Authors estimate uncertainties as less than 5% for strong           
-117I 2cG (I|g>10) transitions and less than 10% for weaker transitions          
-117I  cG RI(A)$Combined intensity for triplet: 410.2, 411 and 412.              
-117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
-117I  cG RI(B)$Combined intensity for triplet: 425, 426 and 427.                
-117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
-117I  cG RI(C)$Combined intensity for triplet: 797, 799 and 801.                
-117I  cG RI(D)$Combined intensity for triplet: 837, 838 and 838.                
-117I 2cG DCO ratios and polarization coefficients correspond to the triplet.    
-117I  cG RI(E)$Combined intensity for 1178 and 1179 doublet.                    
-117I 2cG DCO ratios and polarization coefficients correspond to the doublet.    
-117I  CG $DCO Ratios are for dipole gate; DCO(Q), however, are for a quadrupole 
-117I 2CG gating transition. DCO(Q) AP 1.0 indicates an ^L=2,DJ=2 or ^L=1,DJ=0   
-117I 3CG transition. DCO(Q) AP 0.55 is expected for ^L=1,DJ=1 transition.       
-117I 4CG DCO(D) AP 1.5 is expected for an ^L=2,DJ=2 and 1.0 for ^L=1,DJ=1       
-117I 5CG transition.                                                            
 117I  PN                                                                     5  
 117I   G 1593      1  1      LT                                                 
 117I  cG E$placement from 10038, 55/2- to 8362, 51/2- as shown in               
@@ -1354,19 +1694,18 @@
 117I   L      21127 3 (83/2+)                                               I   
 117I   G 1903      1 4.1                                                        
                                                                                 
-117I     103RH(18O,4NG)                1999MO17                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     103RH(18O,4NG)                1999MO17                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
 117I  c  E=85 MeV.  Measured E|g, I|g, |g|g, |g|g(|q)(DCO) using seven          
 117I 2c  HPGe detectors with BGO anti-Compton shields.                          
-117I  cL E$From least-squares fit to E|g's                                      
-117I  cG E$|D(E|g)=0.2 for I|g>5, 0.4 for I|g<5 as specified by 1999Mo17        
-117I  cG RI$|D(I|g)=5% for I|g>10, 25% for I|g<10 (1999Mo17)                    
 117I  C  The work of 1999MO17 partly agrees with 1999PA13 for the bands         
 117I 2C  1,2,3,4,5,6,8,10,12,14 with lower                                      
 117I 2C  excitation energy. Bands 7,9,11,13 of                                  
 117I 3C  1999PA13 are not given by 1999MO17. Bands 15,16,17 of 1999MO17 are not 
 117I 4C  present in 1999PA13                                                    
-117I  PN                                                                     5  
+117I  cG E$|D(E|g)=0.2 for I|g>5, 0.4 for I|g<5 as specified by 1999Mo17        
+117I  cG RI$|D(I|g)=5% for I|g>10, 25% for I|g<10 (1999Mo17)                    
+117I  cL E$From least-squares fit to E|g's                                      
 117I  CL BAND(A)$#1 |DJ=1 band based on 1341, (13/2+)                           
 117I  CL BAND(B)$#2  STRONGLY-COUPLED BAND BASED ON 2312, 19/2-, |a=+/-1/2      
 117I  CL BAND(C)$#3  STRONGLY-COUPLED BAND BASED ON 352, 9/2+, |a=+/-1/2        
@@ -1390,6 +1729,7 @@
 117I 2cL Probably due to the coupling of |ph{-11/2} to |g bands in even Xe      
 117I 3cL nuclei.                                                                
 117I  CL BAND(Q)$#17 BAND BASED ON 519, 7/2+.                                   
+117I  PN                                                                     5  
 117I   L       0.0   5/2+                                                       
 117I   L      58.40137/2+                                                   J   
 117I   G      58.4  2     15                                                    
@@ -1681,8 +2021,10 @@
 117I   L    11249.11059/2-                                                  L   
 117I   G    1207.3  4      2                                                    
                                                                                 
-117I     106PD(16O,P4N)                1984KE06                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     106PD(16O,P4N)                1984KE06                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
+117I   H TYP=FUL$AUT=JEAN BLACHOT, GEORGES MARGUIER$CIT=NDS 66,451 (1992)$      
+117I 2 H CUT=1-DEC-1995$                                                        
 117I  C  E(16O)=50 MEV                                                          
 117I  C  Measured: G, GG, G(THETA), SIGMA(E)                                    
 117I  CL J         From previous data (1982GA21) and band systematic behaviors  
@@ -1704,17 +2046,19 @@
 117I   L 4581        (35/2-)                                                    
 117I   G 940                                                                    
                                                                                 
-117I     106CD(14N,2PNG)               1985PI02                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     106CD(14N,2PNG)               1985PI02                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
+117I   H TYP=FUL$AUT=JEAN BLACHOT, GEORGES MARGUIER$CIT=NDS 66,451 (1992)$      
+117I 2 H CUT=1-DEC-1995$                                                        
 117I  C  E(14N)=62 MEV                                                          
 117I  C  Also from 112SN(12C,AP2N), E=86 MEV                                    
 117I  C  Enriched targets                                                       
 117I  C  Measured G, GG, G(THETA), G(T), GE(LI) detectors                       
-117I  CL BAND(A)$11/2- band (1H11/2)                                            
-117I  CL BAND(B)$9/2+ band (1g9/2)                                              
+117I  CG M         From G(THETA) and (1985PI02,1982GA21)                        
 117I  CL J,M       From previous A2 and A4 measurements (1982GA21) and band     
 117I 2CL systematics                                                            
-117I  CG M         From G(THETA) and (1985PI02,1982GA21)                        
+117I  CL BAND(A)$11/2- band (1H11/2)                                            
+117I  CL BAND(B)$9/2+ band (1g9/2)                                              
 117I  PN                                                                     5  
 117I   L 0           5/2+                                                       
 117I   L 59          7/2+                                                       
@@ -1764,16 +2108,18 @@
 117I   L 4589+X      (35/2-)                                                A   
 117I   G 942         100                                                        
                                                                                 
-117I     114SN(6LI,3NG)                1982GA21                  02NDS    200205
-117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 95, 679 (2002)$CUT=1-Feb-2001$        
+117I     114SN(6LI,3NG)                1982GA21                  ENSDF    201101
+117I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=ENSDF$CUT=1-Mar-2009$                     
+117I   H TYP=FUL$AUT=JEAN BLACHOT, GEORGES MARGUIER$CIT=NDS 66,451 (1992)$      
+117I 2 H CUT=1-DEC-1995$                                                        
 117I  C  E(6LI) 23 to 36 MEV                                                    
 117I  C  Enriched target                                                        
 117I  C  Measured: G, GG, G(THETA), G(T), SIGMA(E), GE(LI) detectors. Earlier   
 117I 2C  measurements from the same group 1977FO03, 1977GO04, 1982SH20, 1978GAZV
+117I  CG M         From G(THETA)                                                
+117I  CL J         From adopted levels                                          
 117I  CL BAND(B)   PROPOSED 9/2+ BAND (1G9/2)                                   
 117I  CL BAND(A)   PROPOSED 11/2- BAND (1H11/2)                                 
-117I  CL J         From adopted levels                                          
-117I  CG M         From G(THETA)                                                
 117I  PN                                                                     5  
 117I   L 0           (5/2+)                                                     
 117I   L 58          (7/2+)                                                     
