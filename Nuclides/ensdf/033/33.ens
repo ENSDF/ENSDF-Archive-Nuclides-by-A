@@ -1,95 +1,447 @@
- 33      COMMENTS                                                98NP     200103
- 33    H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
- 33  2 H CUT=1-Jan-1999$                                                        
- 33   C  TITL$Evaluation for A=33                                               
- 33   c  AUTH$P. M. ENDT, R.B. FIRESTONE                                        
- 33   c  INST$Nuclear Science Division                                          
- 33  #c       Lawrence Berkeley National Laboratory                             
- 33  #c       1 Cyclotron Road                                                  
- 33  #c       Berkeley, California 94720                                        
- 33   c  CUT$January 1, 1999                                                    
- 33   c  ABST$This evaluation of A=33 has been mostly excerpted from 1998En04   
- 33  2c  ("Energy Levels of A=21-44 Nuclei (vii), P.M. Endt, Nucl. Phys.  A633, 
- 33  3c  1 (1998) and 1990En08"), ("Energy Levels of A=21-44 Nuclei (vii), P.M. 
- 33  2c  Endt,Nuclear Phys. A521, 1 (1990) and 1978En02"), ("Energy Levels of   
- 33  4c  A=21-44 Nuclei (vi), P.M. Endt and C. Van der Leun, Nucl. Phys.        
- 33  5c  A210,1 (1978)") by R.B. Firestone, LBNL Berkeley. Coverage includes    
- 33  6c  properties of adopted levels and |g rays, decay-scheme data (energies, 
- 33  7c  intensities and placement of radiations), and cross reference entries. 
- 33  8c  These latter associate levels seen in various reactions ( or decay     
- 33  9c  modes) with specific adopted levels. For more details it would be      
- 33  ac  necessary to consult 1998En04, 1990En08 following changes are made.    
- 33  dc  Mean-lives are converted to half-lives, and the sign convention for    
- 33  ec  the g-ray mixing ratios,|d, is reversed.  |g-rays are calculated from  
- 33  fc  the adopted excitation energies, corrected for recoil.                 
- 33   c  COMM$The compiler (RBF) thanks J. Zipkin for volunteering her services 
- 33  2c  to this project.                                                       
- 33   C  CIT$NP A633, 1 (1998)                                                  
+ 33      COMMENTS                                                11NDS    201105
+ 33    H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
+ 33  2 H CUT=31-Mar-2011$                                                       
+ 33   C  TITL$NUCLEAR DATA SHEETS FOR A=33                                      
+ 33   c  AUTH$JUN CHEN AND BALRAJ SINGH                                         
+ 33   c  INST$Department of Physics and Astronomy                               
+ 33  #c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
+ 33   c  ABST$The experimental data are evaluated for known nuclides of mass    
+ 33  2c  number A=33 (Ne,Na,Mg,Al,Si,P,S,Cl,Ar,K). Detailed evaluated level     
+ 33  3c  properties and related information are presented, including adopted    
+ 33  4c  values of level and |g-ray energies, decay data (energies, intensities 
+ 33  5c  and placement of radiations), and other spectroscopic data.            
+ 33  6c  This work supersedes earlier full evaluations of A=33 published by     
+ 33  7c  1990En08 (also 1998En04 update) and 1978En02.                          
+ 33  @c  Experimental studies for the identification of the {+33}Ne and {+33}K  
+ 33  2c  nuclides have not met with success as yet. Values of S(n) and S(p) from
+ 33  3c  systematics for {+33}Ne and {+33}K, respectively suggest that these    
+ 33  4c  nuclei are likely to be unstable to particle emission.                 
+ 33  5c  The radioactive decay schemes of {+33}Na and {+33}Al                   
+ 33  6c  seem incomplete in view of large Q values and known excitations much   
+ 33  7c  below than allowed by the Q values. The {+33}S and {+33}Cl nuclides    
+ 33  8c  remain as the most extensively studied from many different reactions   
+ 33  9c  and decays.                                                            
+ 33   c  CUT$Literature available up to March 31, 2011 has been included.       
+ 33   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+ 33  2c  is carried out through computer codes available at NNDC, BNL website:  
+ 33  3c  www.nndc.bnl.gov. The direct feedings to excited                       
+ 33  4c  states in |b{+-} and |e decays have generally been computed from       
+ 33  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
+ 33  6c  values are calculated using LOGFT code. All Q values have been adopted 
+ 33  7c  from 2009AuZZ. These values in general are very close to those in      
+ 33  8c  2003Au03. In cases where weighted averaging                            
+ 33  9c  procedures have been used and the number of independent measurements   
+ 33  Ac  is small (four or less), the assigned uncertainty is generally the     
+ 33  Bc  higher of the two values: the one given by the averaging procedure and 
+ 33  Cc  the lowest uncertainty quoted in a datum used in the procedure.        
+ 33   c  ACKN$We thank Maria Borge (IEM, CSIC, Madrid) for consultation         
+ 33  2c  and many useful comments on {+33}Ar(|b{++}p) decay dataset.            
+ 33  3c  All the previous evaluations of A=33 nuclides by Late Professor        
+ 33  4c  Peter Endt (1990En08 (also 1998En04 update), 1978En02, 1973EnVA,       
+ 33  5c  1967En05, 1962En05, 1957En01, 1954En19) provided an invaluable         
+ 33  6c  resource for the current work. We are grateful to Rick Firestone (LBNL)
+ 33  7c  for a detailed review of this work and for many useful comments.       
+ 33   c  FUND$Work supported by Office of Nuclear Physics, Office of Science,   
+ 33  2c  US Department of Energy, and by Natural Sciences and Engineering       
+ 33  3c  Research Council (NSERC) of Canada.                                    
+ 33   C  CIT$NDS 112, 1393 (2011)                                               
+ 33  #t  ---------------------------------------------------------------------  
+ 33  +t  ----------------                                                       
+ 33  #t                          Mirror States (T=1/2) of {+33}S and {+33}Cl    
+ 33  #t                                                                         
+ 33  #t  {   E({+33}S) }  J|p    {  E({+33}Cl)}   J|p                           
+ 33  +t  \         E({+33}S)    J|p             E({+33}Cl)   J|p                
+ 33  #t                                                                         
+ 33  #t     0      3/2+     0      3/2+                                         
+ 33  +t  \       { 3934.67   }3/2+           { 3971.24   }3/2+                  
+ 33  #t  {  840.939 } 1/2+   { 810.57  } 1/2+                                   
+ 33  +t  \       { 4055.35   }1/2+           { 4099.4   }(1/2+,3/2,5/2+)        
+ 33  #t  { 1967.15  } 5/2+   { 1986.3  } 5/2+                                   
+ 33  +t  \       { 4144.29  }(3/2+,5/2)      { 3979.30   }5/2-                  
+ 33  #t  { 2313.37  } 3/2+   { 2351.93 } 3/2+                                   
+ 33  +t  \       { 4210.82   }3/2-           { 4117.5    }3/2-                  
+ 33  #t  { 2867.639 } 5/2+   { 2839.0  } 5/2+                                   
+ 33  +t  \       { 4375.4    }1/2+           { 4438.99   }1/2+                  
+ 33  #t  { 2934.76  } 7/2-   { 2685.4  }(5/2,7/2)-                              
+ 33  +t  \  { 4423.74  }(1/2+,3/2)      { 4464.2    }3/2+                       
+ 33  #t  { 2969.51  } 7/2+   { 2975.4  } 7/2+                                   
+ 33  +t  \       { 4747.3   }(1/2,3/2,5/2+)  { 4746.2    }5/2+                  
+ 33  #t  { 3220.684 } 3/2-   { 2846.3  } 3/2-                                   
+ 33  +t  \       { 4917.86   }1/2-           { 4517      }1/2-                  
+ 33  #t  { 3831.6   } 5/2+   { 3816.3  } 5/2+                                   
+ 33  +t  \       { 4941.8   }(5/2,7/2)-      { 4775.4    }7/2-                  
+ 33  #t  ---------------------------------------------------------------------  
+ 33  +t  ----------------                                                       
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                                                                         
+ 33  #t                      Isospin Quadruplet States (T=3/2) in A=33          
+ 33  #t                                                                         
+ 33  #t  {    E({+33}P)  }   J|p       {  E({+33}S) }    J|p                    
+ 33  +t  \       E({+33}Cl)     J|p          E({+33}Ar)      J|p                
+ 33  #t                                                                         
+ 33  #t       0       1/2+      { 5479.79 }  1/2+                               
+ 33  +t  \      { 5548.5   }  1/2+            0       1/2+                      
+ 33  #t    { 1431.6   }  3/2+      { 6904    }  3/2+                            
+ 33  +t  \      { 6850     }  3/2+         { 1359     } (3/2+)                  
+ 33  #t    { 1847.6   }  5/2+      { 7338    }  5/2+                            
+ 33  +t  \      { 7390     }  5/2+         { 1798     } (5/2+)                  
+ 33  #t    { 2538.3   }  3/2+      { 8107    }                                  
+ 33  +t  \            { 8066     } (1/2,3/2)+    { 2439    }  (3/2+)            
+ 33  #t  {                                         }                            
+ 33  +t  \   { 8176    }  (1/2,3/2)+                                            
+ 33  #t    { 3275.3   }  3/2+                                                   
+ 33  +t  \{                                                 }                   
+ 33  +t  \  { 3154   }  (3/2+)                                                  
+ 33  #t    { 3490.3   }  5/2+      { 8782.34 }                                  
+ 33  +t  \                                    { 3361    }  (5/2+)               
+ 33  #t                         { 8796.94 }  5/2+                               
+ 33  +t  \                                                                      
+ 33  #t    { 4048     }  5/2+      { 9435.93 }  5/2+                            
+ 33  +t  \                              { 3819     } (5/2+)                     
+ 33  #t                                                                         
+ 33  #t  ---------------------------------------------------------------------  
+ 33  +t  ----------------                                                       
                                                                                 
- 33      REFERENCES                                                             
+ 33      REFERENCES                                              11NDS    201105
+ 33    R 1940HO01 JOUR PHRVA 57 937                                             
+ 33    R 1941WH02 JOUR PHRVA 59 63                                              
+ 33    R 1948SC20 JOUR RSINA 19 458                                             
+ 33    R 1948TO13 JOUR PHRVA 74 626                                             
+ 33    R 1949DA16 JOUR PHRVA 75 757                                             
+ 33    R 1950BA88 JOUR PHRVA 79 593                                             
+ 33    R 1951BO56 JOUR PHRVA 84 1059                                            
+ 33    R 1951DH01 JOUR PHRVA 83 845                                             
+ 33    R 1951ST19 JOUR PHRVA 81 747                                             
+ 33    R 1952ES07 JOUR PHRVA 85 532                                             
+ 33    R 1952JE12 JOUR PHRVA 85 112                                             
+ 33    R 1952KI32 JOUR PHRVA 85 1012                                            
+ 33    R 1953BU92 JOUR PHRVA 92 274                                             
+ 33    R 1953DE16 JOUR PHRVA 91 313                                             
+ 33    R 1953MI10 JOUR PPSOA 66A 95                                             
+ 33    R 1953WE51 JOUR PHRVA 89 923                                             
+ 33    R 1954BI40 JOUR PHRVA 94 1203                                            
+ 33    R 1954EN19 JOUR RMPHA 26 95                                              
+ 33    R 1954NI06 JOUR PHRVA 94 369                                             
+ 33    R 1954TY33 JOUR PHRVA 96 773                                             
+ 33    R 1956BR42 JOUR PHRVA 102 1109                                           
+ 33    R 1957EN01 JOUR RMPHA 29 683                                             
+ 33    R 1958BA52 REPT AECL-669,Bartholomew                                     
+ 33    R 1958CH39 Thesis, Stanford University (1958)                            
  33    R 1958EN51 JOUR PHRVA 110 89                                             
+ 33    R 1958GR01 BOOK Atlas of Thermal Neutron Capture Gamma Rays              
  33    R 1958MU05 JOUR PHYSA 24 577                                             
+ 33    R 1958OL16 JOUR PHRVA 112 1702                                           
+ 33    R 1958TE13 JOUR ZETFA 34 334                                             
+ 33    R 1958VA22 JOUR PHYSA 24 1095                                            
+ 33    R 1959GI47 JOUR PHRVA 114 571                                            
+ 33    R 1959MA21 JOUR PHRVA 115 401                                            
+ 33    R 1959SU55 JOUR PHYSA 25 659                                             
+ 33    R 1959VA09 Izvest.Akad.Nauk SSSR, Ser.Fiz. 23, 838 (1959); Columbia Tech.
+ 33    R 1960FI05 Acta Chem.Scand. 14, 2046 (1960)                              
  33    R 1960JA12 JOUR ZENAA 15 593                                             
+ 33    R 1960MA21 Proc.Phys.Soc.(London) 76, 56 (1960)                          
+ 33    R 1960MA32 JOUR RMPHA 32 567                                             
+ 33    R 1960MA48 CONF Hamilton(Intern Conf Nuclidic Masses) Proc,P276,Mazari   
+ 33    R 1960WA04 JOUR PHRVA 117 1297                                           
+ 33    R 1961AN09 JOUR IANFA 25 70                                              
+ 33    R 1961HI12 J.Phys.Soc.Japan 16, 1828 (1961)                              
+ 33    R 1961VE03 JOUR NUPHA 26 10                                              
+ 33    R 1962EN05 JOUR NUPHA 34 1                                               
+ 33    R 1962KO22 JOUR OPSPA 12 163                                             
+ 33    R 1962VA27 JOUR IANFA 26 1495                                            
+ 33    R 1964MA49 JOUR PHRVA 136 B695                                           
+ 33    R 1964RE08 JOUR PRLTA 13 767                                             
+ 33    R 1964VA12 JOUR NUPHA 53 540                                             
+ 33    R 1965BE20 JOUR PHLTA 18 323                                             
+ 33    R 1965HA08 JOUR CJPHA 43 418                                             
+ 33    R 1965KO10 JOUR NUPHA 68 449                                             
+ 33    R 1965VA07 JOUR NUPHA 72 1                                               
+ 33    R 1966BA54 JOUR PHRVA 149 791                                            
+ 33    R 1966BE15 JOUR PHRVA 146 761                                            
+ 33    R 1966EN04 JOUR NUPHA 88 12                                              
+ 33    R 1966GR26 JOUR PHNOA 2 No 1,7                                           
+ 33    R 1966HA22 JOUR NUPHA 81 113                                             
+ 33    R 1966OD01 JOUR NUPHA 82 574                                             
+ 33    R 1966PO12 JOUR PHRVA 152 995                                            
+ 33    R 1966SA07 JOUR NUPHA 84 629                                             
+ 33    R 1966SC09 JOUR PHRVA 147 829                                            
+ 33    R 1966VA10 JOUR NUPHA 80 321                                             
+ 33    R 1967BE36 JOUR PHRVA 158 1049                                           
+ 33    R 1967CU01 JOUR PYLBB 24 399                                             
+ 33    R 1967EN05 JOUR NUPAB A105 1                                             
+ 33    R 1967KA03 JOUR NUPAB A91 44                                             
+ 33    R 1967KE07 JOUR NUPAB A96 658                                            
+ 33    R 1967MO04 JOUR NUPAB A96 1                                              
+ 33    R 1967MU12 JOUR NUPAB A98 82                                             
  33    R 1968BE13 JOUR PHRVA 167 1043                                           
+ 33    R 1968BO18 JOUR NUPAB A113 659                                           
+ 33    R 1968CO25 JOUR PHRVA 175 1419                                           
+ 33    R 1968DU04 JOUR NUPAB A117 533                                           
+ 33    R 1968LI07 JOUR PHNOA 3 1                                                
+ 33    R 1968MO16 JOUR PHRVA 174 1333                                           
+ 33    R 1968RE04 JOUR NSENA 32 46                                              
+ 33    R 1969AN35 JOUR IANFA 33 1721                                            
+ 33    R 1969BO30 JOUR NUPAB A136 265                                           
+ 33    R 1969BR20 JOUR PYLBB 30B 342                                            
  33    R 1969BR28 JOUR NCLTA 2 600                                              
  33    R 1969CU01 JOUR PYLBB 28B 480                                            
  33    R 1969DA07 JOUR NUPAB A128 465                                           
+ 33    R 1969EG01 JOUR IANFA 33 1259                                            
+ 33    R 1969HA40 JOUR NUPAB A134 673                                           
+ 33    R 1969KA18 JOUR RPHAA 4 215                                              
+ 33    R 1969KE15 JOUR YAFIA 10 907                                             
+ 33    R 1969KO05 JOUR NUPAB A127 385                                           
  33    R 1969RA29 JOUR PHRVA 188 1806                                           
  33    R 1969VA28 JOUR NUPAB A138 601                                           
+ 33    R 1970AB15 JOUR NCIAA 70A 391                                            
+ 33    R 1970BA65 JOUR PRVCA C2 2283                                            
  33    R 1970BE01 JOUR NUPAB A140 173                                           
  33    R 1970BO36 JOUR APOBB B1 201                                             
+ 33    R 1970CE02 JOUR PRLTA 24 1128                                            
+ 33    R 1970CU01 JOUR NUPAB A142 609                                           
+ 33    R 1970CU05 JOUR PRVCA C2 942                                             
+ 33    R 1970CV01 JOUR NUPAB A158 251                                           
+ 33    R 1970HA48 JOUR PRVCA C2 1412                                            
+ 33    R 1970KA08 JOUR NUPAB A146 410                                           
  33    R 1970LE14 JOUR NUPAB A151 71                                            
+ 33    R 1970LU15 JOUR PHSTB 2 265                                              
  33    R 1970MO01 JOUR NUPAB A140 97                                            
+ 33    R 1970MO08 JOUR NUPAB A145 423                                           
  33    R 1970RA24 JOUR PRVCA C2 557                                             
  33    R 1970SC16 JOUR CJPHA 48 1578                                            
+ 33    R 1971AR32 JOUR NUPAB A176 284                                           
  33    R 1971BR23 JOUR NUIMA 91 341                                             
+ 33    R 1971EG01 JOUR IANFA 35 205                                             
+ 33    R 1971ESZR REPT UCRL 20480,J Esteri                                      
  33    R 1971GR04 JOUR NUPAB A162 593                                           
  33    R 1971HA05 JOUR PRVCA C3 700                                             
  33    R 1971KN04 JOUR PRVCA C4 818                                             
+ 33    R 1971MA58 JOUR NUPAB A177 205                                           
+ 33    R 1971MC23 JOUR ZEPYA 247 453                                            
  33    R 1971ME12 JOUR PRVCA C4 1778                                            
+ 33    R 1971NA23 JOUR NUPAB A176 553                                           
+ 33    R 1971SN01 JOUR PRVCA C4 398                                             
  33    R 1971VI02 JOUR NUPAB A162 82                                            
  33    R 1972BI19 JOUR NCIAA 12A 215                                            
+ 33    R 1972EG03 JOUR IANFA 36 2646                                            
  33    R 1972EL03 JOUR CJPHA 50 674                                             
+ 33    R 1972ES02 JOUR PRVCA C5 1270                                            
+ 33    R 1972ES04 JOUR IANFA 36 140                                             
  33    R 1972GO09 JOUR PRVCA C5 1252                                            
+ 33    R 1972GO32 JOUR PRVCA C6 825                                             
  33    R 1972HI06 JOUR NUPAB A192 329                                           
+ 33    R 1972KL04 JOUR PRLTA 29 1254                                            
  33    R 1972KO02 JOUR PRVCA C5 413                                             
+ 33    R 1972LA14 JOUR IJARA 23 219                                             
+ 33    R 1972LO19 JOUR YAFIA 16 231                                             
+ 33    R 1972TO04 JOUR NUPAB A181 273                                           
+ 33    R 1973AB05 JOUR NCIAA 13A 321                                            
+ 33    R 1973BU05 JOUR JPAGB A6 L15                                             
+ 33    R 1973BU10 JOUR NUIMA 108 497                                            
  33    R 1973CA20 JOUR JPAGB A6 685                                             
+ 33    R 1973ENVA JOUR NUPAB A214 1                                             
  33    R 1973GO33 JOUR PRVCA C8 1324                                            
+ 33    R 1973GO42 JOUR IANFA 37 1721                                            
+ 33    R 1973LU06 JOUR ZENAA 28 1370                                            
  33    R 1973OR04 JOUR IANFA 37 1059                                            
  33    R 1973PO02 JOUR PRVCA C7 1433                                            
+ 33    R 1973PO03 JOUR PRVCA C7 1479                                            
+ 33    R 1973SP06 JOUR NUPAB A215 260                                           
  33    R 1973TA04 JOUR JUPSA 34 848                                             
  33    R 1973WA10 JOUR PRVCA C7 1120                                            
  33    R 1973WA14 JOUR PRVCA C7 2418                                            
+ 33    R 1974AB06 JOUR NCLTA 11 481                                             
+ 33    R 1974AL04 JOUR PYLBB 49B 40                                             
+ 33    R 1974BO34 JOUR PYLBB 52B 421                                            
+ 33    R 1974DA07 JOUR YAFIA 19 3                                               
+ 33    R 1974FI02 JOUR NUPAB A220 183                                           
+ 33    R 1974HE09 JOUR PYLBB 50B 337                                            
+ 33    R 1974KE18 JOUR AUJPA 27 759                                             
  33    R 1974NA07 JOUR PRVCA C9 1848                                            
+ 33    R 1975BA01 JOUR PRVCA C11 54                                             
  33    R 1975BU15 JOUR JPHGB G1 543                                             
+ 33    R 1975HE25 JOUR NUPAB A255 221                                           
  33    R 1975IN03 JOUR NCIAA 26A 211                                            
+ 33    R 1975KE11 JOUR PHSTB 12 280                                             
  33    R 1975LI09 JOUR PRVCA C11 1570                                           
  33    R 1975MO02 JOUR PRVCA C11 654                                            
+ 33    R 1975NA10 JOUR PRLTA 35 609                                             
  33    R 1975NI01 JOUR JPHGB G1 430                                             
+ 33    R 1975PL03 JOUR IANFA 39 606                                             
+ 33    R 1975SA05 JOUR NUPAB A245 317                                           
+ 33    R 1975VAYG THESIS T W van der Mark,Groningen Univ                        
  33    R 1976AL01 JOUR NUPAB A257 490                                           
+ 33    R 1976BO18 JOUR NUPAB A263 93                                            
+ 33    R 1976IK03 JOUR NUPAB A274 1                                             
+ 33    R 1976NA18 JOUR PRLTA 37 1129                                            
+ 33    R 1976WE21 JOUR PRVCA C14 610                                            
  33    R 1977AZ01 JOUR PRVCA C15 1847                                           
+ 33    R 1977BA84 JOUR APAHA 43 259                                             
+ 33    R 1977HE12 JOUR NUPAB A284 307                                           
+ 33    R 1977PL03 JOUR IANFA 41 190                                             
  33    R 1977SC36 JOUR NUPAB A293 425                                           
+ 33    R 1977SO07 JOUR AUJPA 30 23                                              
+ 33    R 1978DE39 JOUR FZKSA 10 19                                              
+ 33    R 1978EN02 JOUR NUPAB A310 1                                             
+ 33    R 1978FL07 JOUR PRVCA C18 1566                                           
+ 33    R 1978GU10 JOUR JUPSA 44 353                                             
+ 33    R 1978OK02 JOUR ZPAAD A285 207                                           
+ 33    R 1979ES05 JOUR NUPAB A325 269                                           
+ 33    R 1979KO07 JOUR NUPAB A315 21                                            
+ 33    R 1979WE10 JOUR PRLTA 43 1859                                            
+ 33    R 1980AN36 JOUR YAFIA 32 617                                             
+ 33    R 1980HA04 JOUR PRVCA C21 545                                            
  33    R 1980WA28 JOUR HPACA 53 317                                             
  33    R 1980WI13 JOUR PRVCA 22 1696                                            
  33    R 1982JU02 JOUR NUPAB 386 287                                            
+ 33    R 1983BI11 JOUR NUPAB 408 173                                            
+ 33    R 1983KA32 JOUR PRVCA 28 2446                                            
+ 33    R 1983RA04 JOUR PRVCA 27 1188                                            
  33    R 1984GU19 JOUR NUPAB 426 37                                             
  33    R 1984LA03 JOUR NUPAB 414 151                                            
+ 33    R 1984MA49 JOUR ZPAAD 319, 287                                           
+ 33    R 1984PO09 JOUR RAACA 35 23                                              
  33    R 1984TH08 JOUR PRVCA 30 1442                                            
+ 33    R 1985AY01 JOUR PRLTA 55 1384                                            
+ 33    R 1985FI03 JOUR NUPAB 440 531                                            
+ 33    R 1985GU20 JOUR YTHLD 7 50                                               
+ 33    R 1985KE08 JOUR ZPAAD 322 121                                            
  33    R 1985RA15 JOUR PRVCA 32 18                                              
+ 33    R 1986DU07 JOUR ZPAAD 324 487                                            
+ 33    R 1986EL09 JOUR ZENAA 41 15                                              
+ 33    R 1986FI06 JOUR NUPAB 453 497                                            
+ 33    R 1986RO20 JOUR PYLBB 177 293                                            
+ 33    R 1986VI09 JOUR PRLTA 57 3253                                            
+ 33    R 1986WO07 JOUR PYLBB 182 297                                            
  33    R 1987BO21 JOUR PHSTB 36 218                                             
+ 33    R 1987DA03 JOUR JPHGB 13 375                                             
+ 33    R 1987GI05 JOUR PYLBB 192 39                                             
+ 33    R 1987RO03 JOUR NIMAE 253 256                                            
+ 33    R 1987VAZS JOUR DABBB 48,1726,Vaziri                                     
+ 33    R 1988EG03 JOUR PRVCA 38 2495                                            
  33    R 1988KH04 JOUR NUPAB 481 253                                            
+ 33    R 1988KI02 JOUR JPHGB 14 Supplement S215                                 
  33    R 1989BA50 JOUR PYLBB 228 458                                            
+ 33    R 1989KO53 JOUR IANFA 53 2125                                            
  33    R 1989RA17 JOUR ADNDA 42 189                                             
  33    R 1990EN08 JOUR NUPAB 521 1                                              
+ 33    R 1990PI05 JOUR NUPAB 510 301                                            
+ 33    R 1990SU19 JOUR PLRAA 42 1160                                            
+ 33    R 1991OR01 JOUR PYLBB 258 29                                             
+ 33    R 1991ZH24 JOUR PYLBB 260 285                                            
+ 33    R 1992IL01 JOUR NUPAB 539 97                                             
+ 33    R 1992KI03 JOUR NUPAB 536 109                                            
+ 33    R 1992KI23 JOUR PRVCA 46 2364                                            
+ 33    R 1992MA52 JOUR HYIND 74 223                                             
+ 33    R 1992MAZS CONF Bernkastel-Kues(Nuclei Far from Stability) Contrib,PB10,M
+ 33    R 1992SH23 JOUR HYIND 74 317                                             
+ 33    R 1992SH31 JOUR NIMBE 70 513                                             
+ 33    R 1992SHZL REPT RIKEN-91,P43,Shimomura                                   
  33    R 1992WI13 JOUR NUPAB 549 223                                            
  33    R 1993SC16 JOUR ZPAAD 345 265                                            
- 33    R 1995AU04 JOUR NUPAB 595 409                                            
- 33    R 1995AU05 JOUR ZPAAD 352 163                                            
+ 33    R 1994FO04 JOUR PRVCA 49 2413                                            
+ 33    R 1994PO05 JOUR NUPAB 571 221                                            
+ 33    R 1994VE04 JOUR NUPAB 571 1                                              
+ 33    R 1995FO16 JOUR APOBB 26 357                                             
  33    R 1995REZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P587,Reeder  
+ 33    R 1996HO24 JOUR NUPAB 611 47                                             
+ 33    R 1996KL04 JOUR NUPAB 607 1                                              
  33    R 1996POZZ PC F Pougheon                                                 
- 33    R 1997AU04 JOUR NUPAB 624 1                                              
- 33    R 1997STZR PREPRINT Stone,8/5/97                                         
+ 33    R 1997CO19 JOUR PRVCA 56 1866                                            
+ 33    R 1997HA11 JOUR NUPAB 616 29c                                            
+ 33    R 1997HE11 JOUR PRVCA 56 922                                             
+ 33    R 1997MO25 JOUR ADNDA 66 131                                             
+ 33    R 1997SA14 JOUR NUPAB 616 311c                                           
+ 33    R 1997TA22 JOUR PYLBB 409 64                                             
+ 33    R 1998CO30 JOUR PRVCA 58 2831                                            
  33    R 1998EN04 JOUR NUPAB 633 1                                              
+ 33    R 1998HE19 JOUR NIMBE 136-138 66                                         
  33    R 1998NOZW CONF Bellaire(Exotic Nuclei and Atomic Masses) Proc,P359,Notan
- 33    R 1999TH04 JOUR PYLBB 456 5                                              
+ 33    R 1998NOZZ REPT RIKEN-97,P74,Notani                                      
+ 33    R 1999AI02 JOUR PRVCA 60 034614                                          
+ 33    R 1999TH09 JOUR PYLBB 467 194                                            
+ 33    R 1999TR04 JOUR PYLBB 459 67                                             
+ 33    R 1999YOZW REPT RIKEN-98,P78,Yoneda                                      
+ 33    R 2000AB40 JOUR PRVCA 62 064312                                          
+ 33    R 2000BA85 JOUR CMPHC 260 327                                            
+ 33    R 2000EL08 JOUR NIMBE 168 305                                            
+ 33    R 2000GA61 JOUR HYIND 129 237                                            
+ 33    R 2000GE20 JOUR HYIND 129 271                                            
+ 33    R 2000PR09 JOUR PRVCA 62 051601                                          
+ 33    R 2001HE29 JOUR PRLTA 87 142501                                          
+ 33    R 2001HE37 JOUR HYIND 132 309                                            
+ 33    R 2001NU01 JOUR PRVCA 63 044316                                          
+ 33    R 2001NU02 JOUR PRVCA 64 054313                                          
+ 33    R 2001YO03 JOUR PYLBB 499 233                                            
+ 33    R 2002ASZY REPT JAERI-TV 2001 Annual,P23,Asai                            
+ 33    R 2002EN02 JOUR PRVCA 65 034318                                          
+ 33    R 2002FY01 JOUR NUPAB 701 394c                                           
+ 33    R 2002GL01 JOUR ZAANE 13 59                                              
+ 33    R 2002HE13 JOUR NUPAB 701 516c                                           
+ 33    R 2002LU09 JOUR JPGPE 28 L41                                             
+ 33    R 2002LU19 JOUR FECLA 115 86                                             
+ 33    R 2002MI44 JOUR ZAANE 15 157                                             
+ 33    R 2002MI48 JOUR PTPSA 146 16                                             
+ 33    R 2002MO29 JOUR PYLBB 544 274                                            
+ 33    R 2002MO35 JOUR ZAANE 15 99                                              
+ 33    R 2002NO11 JOUR PYLBB 542 49                                             
+ 33    R 2002NU02 JOUR NUPAB 701 410c                                           
+ 33    R 2002PR09 JOUR PRVCA 65 061304                                          
+ 33    R 2002PY01 JOUR PRLTA 88 122501                                          
+ 33    R 2002RA16 JOUR NIMAE 481 464                                            
+ 33    R 2003AU02 JOUR NUPAB 729 3                                              
+ 33    R 2003AU03 JOUR NUPAB 729 337                                            
+ 33    R 2003BL17 JOUR PRLTA 91 260801                                          
+ 33    R 2004AN14 JOUR ADNDA 87 185                                             
+ 33    R 2004CL02 JOUR PRLTA 92 172502                                          
+ 33    R 2004CO29 JOUR BJPHE 34 850                                             
+ 33    R 2004GA15 JOUR PRVCA 69 034311                                          
+ 33    R 2004GE02 JOUR NUPAB 730 80                                             
+ 33    R 2004MA98 JOUR NUPAB 746 493c                                           
+ 33    R 2004SI04 JOUR ARISE 60 465                                             
+ 33    R 2005AN15 JOUR CHPLB 411 111                                            
+ 33    R 2005GA54 JOUR ZAANE 25 s01 251                                         
+ 33    R 2005ST24 JOUR ADNDA 90 75                                              
+ 33    R 2006ANZW CONF Isle of Kos (FINUSTAR),Proc,P134                         
+ 33    R 2006EL03 JOUR PRVCA 73 044314                                          
+ 33    R 2006FUZX REPT CNS-REP-69,P19,Fukui                                     
+ 33    R 2006GA04 JOUR NUPAB 766 52                                             
+ 33    R 2006HI18 JOUR PYLBB 643 257                                            
+ 33    R 2006KH08 JOUR NUPAB 780 1                                              
+ 33    R 2006LU09 JOUR ZAANE 28 129                                             
+ 33    R 2006MUZX BOOK Atlas of Neutron Resonances, 5ed., Elsevier              
+ 33    R 2006RO34 JOUR PRVCA 74 034602                                          
+ 33    R 2006TE01 JOUR PRVCA 73 024303                                          
+ 33    R 2006TR10 JOUR PRVCA 74 054306                                          
+ 33    R 2007BA71 JOUR NATUA 449 1022                                           
+ 33    R 2007CHZX REPT IAEA-STI/PUB/1263,Choi                                   
+ 33    R 2007JU03 JOUR PYLBB 649 43                                             
+ 33    R 2007LIZN REPT JAEA-Review 2007-046,P25,Liu                             
+ 33    R 2007YO06 JOUR PRLTA 99 212501                                          
+ 33    R 2008LA07 JOUR NIMBE 266 2259                                           
+ 33    R 2008TR07 JOUR PRLTA 101 142504                                         
+ 33    R 2009AUZZ PC G Audi,4/9/2009                                            
+ 33    R 2009CH43 JOUR PRVCA 80 034326                                          
+ 33    R 2009KW02 JOUR PRVCA 80 051302                                          
+ 33    R 2009NA41 JOUR ZAANE 42 383                                             
+ 33    R 2010AD03 JOUR PRVCA 81 024311                                          
+ 33    R 2010DO05 JOUR PRVCA 81 041305                                          
+ 33    R 2010HA07 JOUR JPGPE 37 055102                                          
+ 33    R 2010KA05 JOUR PYLBB 685 253                                            
+ 33    R 2010LE03 JOUR PRLTA 104 112701                                         
+ 33    R 2010TR03 JOUR PRLTA 104 129202                                         
+ 33    R 2010WA20 JOUR PRVCA 81 064301                                          
+ 33    R 2010YO01 JOUR PRLTA 104 129201                                         
+ 33    R 2010YO08 JOUR HYIND 196 53                                             
+ 33    R 2011GAZZ PREPRINT arXiv:1103.2413v2 [nucl-ex]                          
+ 33    R 2011KA01 JOUR PRVCA 83 021302                                          
+ 33    R 2011LE01 JOUR PRVCA 83 014606                                          
                                                                                 
