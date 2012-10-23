@@ -1,14 +1,13 @@
-230RA    ADOPTED LEVELS, GAMMAS                                  ENSDF    200710
-230RA  H TYP=ERR$AUT=J. Tuli$DAT=15-Nov-2007$COM=fixed typos based on PNPI rpt  
-230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=ENSDF$CUT=1-Jun-2007$            
-230RA  Q 7.1E+2    30 6116   228590    403320    SY    2003AU03                 
+230RA    ADOPTED LEVELS, GAMMAS                                  12NDS    201209
+230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 113, 2113 (2012)$            
+230RA2 H CUT=1-May-2012$                                                        
+230RA  Q 7.1E+2    30 6110   188589    403352    19    2011AUZZ                 
+230RA D  Modified by E. Browne (May 31, 2007).                                  
+230RA D  Modified by E. Browne (May 23, 2012).                                  
 230RA T  Assignment: thorium(180-MEV d)     chem  (1952Je06);                   
 230RA2T            thorium(20-160 MEV n)  chem  (1978Gi07);                     
 230RA3T            parent of 230AC               (1978Gi07).                    
 230RA4T                                                                         
-230RA  XA230FR B- DECAY                                                         
-230RA  XB232TH(56FE,XG) E=362 MEV                                               
-230RA  XC232TH(136XE,XG)                                                        
 230RA C  Isotope shift (relative to 214RA)=-53634 15 MHz (1988Ah02).            
 230RA2C  The change in the nuclear mean square charge                           
 230RA3C  radius=1.67 17, was calculated in 1988Ah02 from the                    
@@ -18,22 +17,32 @@
 230RA3C  See 1975Iv03, 1982Du16, 1982Le19, 1983Ro14, 1984Na22, for theoretical  
 230RA4C  calculations of equilibrium deformations.                              
 230RA C  See 1975Iv03 and 1983Ro14 for theoretical quadrupole and hexadecapole  
-230RA2C  moments were.                                                          
+230RA2C  moments.                                                               
 230RA C  See 1991Eg01 for calculation of K=0- octupole-vibrational              
 230RA2C  level energy, and for B(E1) and B(E3) values.                          
 230RA3C  See 1988Ri07 for calculated values of B(E2; 2+ to 0+).                 
-230RA CL E$Excited state energies are from 230FR B- decay,otherwise specified.  
-230RA CL E(X)$From 232TH(56FE,X), E=362 MEV                                     
+230RA C  See 2010Ro08 and 2005Bo18 for calculation of octupole states           
+230RA2C  and transition strengths.                                              
+230RA C  Measured mass excess (|Dm=34518 keV {I12}) using a Penning trap mass   
+230RA2C  spectrometer (2008We02).                                               
+230RA C  Calculated excitation energy of first JPI=2+ state (2008Bi03).         
 230RA CG E         From 230FR B- decay (1987Ku04), unless otherwise specified.  
 230RA CG RI        Relative photon intensities deexciting each level,           
 230RA2CG normalized to 100 for the strongest G ray.                             
 230RA CG E(X)$From 232TH(56FE,X), E=362 MEV                                     
+230RA CL E$Excited state energies are from 230FR B- decay, unless otherwise     
+230RA2CL specified.                                                             
+230RA CL E(X)$From 232TH(56FE,X), E=362 MEV                                     
 230RA CL BAND(A)     K=0+ GS ROTATIONAL BAND.                                   
 230RA CL BAND(B)     K=0- OCTUPOLE-VIBRATIONAL BAND.                            
 230RA CL BAND(C)     K=2+ GAMMA-VIBRATIONAL BAND.                               
+230RA  XA230FR B- DECAY                                                         
+230RA  XB232TH(56FE,XG) E=362 MEV                                               
+230RA  XC232TH(136XE,XG)                                                        
 230RA  L 0.0          0+               93 M      2                          A   
 230RAX L XREF=ABC                                                               
 230RA2 L %B-=100                                                                
+230RA CL           No B-_fission (LT 3E-4%) (1990Me13,1993MeZW)                 
 230RA CL T         from 1978Gi07. Other measured values: 60 M (1952Je06),       
 230RA2CL 45.5 M 15 (tentative assignment to 230RA, 1975Ra03).                   
 230RA  L 57.4      1  2+                                                    A   
@@ -43,7 +52,7 @@
 230RA  G 57.4      1  100                                                       
 230RA  L 186.64    9 (4+)                                                   A   
 230RAX L XREF=ABC                                                               
-230RA CL J         G ray to the (2+) state; energy fit                          
+230RA CL J         G ray to the 2+ state; energy fit                            
 230RA2CL to the GS rotational band.                                             
 230RA  G 129.1     1  100                                                       
 230RA  L 379.15    13 (6+)                                                  A   
@@ -70,7 +79,7 @@
 230RA  G 734.9     1  89     7                                                  
 230RA  L 768.54    10 (3-)                                                  B   
 230RAX L XREF=A                                                                 
-230RA CL J         G rays to the (2+) and (4+) states;                          
+230RA CL J         G rays to the 2+ and (4+) states;                            
 230RA2CL level's energy spacing from the 1- octupole-vibrational state.         
 230RA  G 57.1      1  0.15   5                                              @   
 230RA2 G FL=710.93                                                              
@@ -78,8 +87,8 @@
 230RA  G 711.0     1  100    10                                             @   
 230RA  L 785.9     1 (3+)                                                   C   
 230RAX L XREF=AC                                                                
-230RA CL J         G rays to (2+) and (4+) states; energy                       
-230RA2CL difference from the 2+ BETA-vibrational state.                         
+230RA CL J         G rays to 2+ and (4+) states; energy                         
+230RA2CL difference from the 2+ GAMMA-vibrational state.                        
 230RA  G 599.3     1  26.2   19                                                 
 230RA  G 728.4     1  100    6                                                  
 230RA  L 849.88    12 (4+)                                                  C   
@@ -90,7 +99,7 @@
 230RA  G 792.4     2  62     5                                                  
 230RA  L 879.97    13  (5-)                                                 B   
 230RAX L XREF=AC                                                                
-230RA CL J         G ray to the 4+ state; no G ray to 2+, 0+;                   
+230RA CL J         G ray to the (4+) state; no G ray to 2+, 0+;                 
 230RA2CL energy fit to the band.                                                
 230RA  G 693.3        100                                                       
 230RA  L 893.12    13                                                           
@@ -105,7 +114,7 @@
 230RA  L 932.26    20  (5+)                                                 C   
 230RAX L XREF=A                                                                 
 230RA CL J         G rays to the (4+) and (6+) levels;                          
-230RA2CL energy fit to the BETA-vibrational band.                               
+230RA2CL energy fit to the GAMMA-vibrational band.                              
 230RA  G 553.2     2  30     3                                                  
 230RA  G 745.4     3  100    15                                                 
 230RA  L 1033.94   13  (2+)                                                     
@@ -119,7 +128,7 @@
 230RA  G 1033.8    5  37     6                                                  
 230RA  L 1144.57   13 (4+)                                                      
 230RAX L XREF=A                                                                 
-230RA CL J         G rays to the (2+) and (6+) states.                          
+230RA CL J         G rays to the 2+ and (6+) states.                            
 230RA  G 264.5     2  55     6                                                  
 230RA  G 375.8     2  89     9                                                  
 230RA  G 765.5     3  63     8                                                  
@@ -135,7 +144,7 @@
 230RA  G 1002.2    3  100    10                                                 
 230RA  L 1211.89   19                                                           
 230RAX L XREF=A                                                                 
-230RA  G 832.4     3  70     8                                                  
+230RA  G 832.4     3  51     5                                                  
 230RA  G 1025.4    2  100    10                                                 
 230RA  L 1252.2       (12+)                                                 A   
 230RAX L XREF=BC                                                                
@@ -155,13 +164,13 @@
 230RA  L 1522.40   20                                                           
 230RAX L XREF=A                                                                 
 230RA  G 333.1     2  40     4                                                  
-230RA  G 754.0     3  65     7                                                  
+230RA  G 754.0     3  65     16                                                 
 230RA  G 811.9     3  100    10                                                 
 230RA  G 1465.0    5  18     5                                                  
 230RA  L 1616.3       (14+)                                                 A   
 230RAX L XREF=BC                                                                
 230RA2 L FLAG=X                                                                 
-230RA  G 364.1                                                                  
+230RA  G 364.1        100                                                       
 230RA2 G FLAG=X                                                                 
 230RA  L 1897.30   12                                                           
 230RAX L XREF=A                                                                 
@@ -196,9 +205,10 @@
 230RA2 G FL=2006.3                                                              
 230RA2 G FLAG=X                                                                 
                                                                                 
-230RA    230FR B- DECAY                1987KU04                  ENSDF    200710
-230RA  H TYP=ERR$AUT=J. Tuli$DAT=18-DEC-2007$COM=typos observed by PNPI group$  
-230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=ENSDF$CUT=1-Jun-2007$            
+230RA    230FR B- DECAY                1987KU04                  12NDS    201209
+230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 113, 2113 (2012)$            
+230RA2 H CUT=1-May-2012$                                                        
+230RA D  Modified by E. Browne (May 31, 2007).                                  
 230RA C  The 230FR B- decay scheme is presented as given in                     
 230RA2C  1987Ku04 based on coincidence data and G-ray energy adjustments        
 230RA3C  between levels. Forty six G rays have not been placed in the decay     
@@ -219,13 +229,7 @@
 230RA6C  low-energy and highly converted G-ray transitions between rotational   
 230RA7C  band states could also affect the BETA feedings that the present       
 230RA8C  decay scheme yields.                                                   
-230FR  P 0.0                           19.1 S    5              4987      35    
-230RA  N 0.114     11          1.0       1.0                                    
-230RA PN                                                                     2  
-230RA CN NR$Deduced by evaluators assuming no B- feeding to the GS and          
-230RA2CN Sum of TI's of G rays to the GS = 100%. Because of the total intensity 
-230RA3CN of G rays unplaced in the decay scheme, NR may be affected by          
-230RA4CN a significant systematic error.                                        
+230RA C  No B- delayed fission from 230FR decay (LT 3E-4%) (1990Me13).          
 230RA T                                                                         
 230RA2T  Some examples of possible additional G-ray placements:                 
 230RA3T                                                                         
@@ -248,17 +252,21 @@
 230RA4T                   2041.5 5      3.1 3         0.0  (0+ GS)              
 230RA5T      2070.6       1883.9 5      3.8 6       186.5  (4+ state)           
 230RA6T                   2013.7 5      6.8 7        57.4  (2+ state)           
-230RA7T      2373.5*      1605.1 5      3.4 5       710.9  (1- state)           
+230RA7T      2373.5a      1605.1 5      3.4 5       710.9  (1- state)           
 230RA8T                   1662.6 5      4.2 6       768.4  (3- state)           
-230RA9T      1662.6*      1605.1 5      3.4 5        57.4  (2+ state)           
+230RA9T      1662.6a      1605.1 5      3.4 5        57.4  (2+ state)           
 230RA2T                   1662.6 5      4.2 6         0.0  (0+ GS)              
 230RA3T                                                                         
 230RA3T            # alternative placements for the 1049.2- and 1106.5-KEV G's  
-230RA4T            * alternative placements for the 1605.1- and 1662.6-KEV G's  
+230RA4T            a alternative placements for the 1605.1- and 1662.6-KEV G's  
 230RA5T                                                                         
-230RA C  No B- delayed fision (LT 3E-4%) (1993MeZW).                            
 230RA D  Delayed fission was searched by 1990Me13; an upper limit of 3E-6       
 230RA2D  for the delayed-fission probability was obtained.                      
+230RA CB IB        Deduced from G-ray intensity balance at each level.          
+230RA2CB Only statistical uncertainties are given. A possible systematic        
+230RA3CB error due to the total intensity of G rays unplaced in the decay       
+230RA4CB scheme may be significant.  Thus no uncertainties associated with      
+230RA5CB LOGFT values are given here.                                           
 230RA CG E         From 1986KuZL and 1987Ku04.                                  
 230RA CG RI        Relative photon intensities are from 1986KuZL. Transition    
 230RA2CG intensities are shown in 1987Ku04 on their decay scheme.               
@@ -269,16 +277,18 @@
 230RA3CG from a K=2 band to the K=0 band would be K forbidden). See             
 230RA4CG 1987Ku04 for comparison of experimental and theoretical                
 230RA5CG branching ratios.                                                      
-230RA CB IB        Deduced from G-ray intensity balance at each level.          
-230RA2CB Only statistical uncertainties are given. A possible systematic        
-230RA3CB error due to the total intensity of G rays unplaced in the decay       
-230RA4CB scheme may be significant.  Thus no uncertainties associated with      
-230RA5CB LOGFT values are given here.                                           
 230RA CL J         Assignments are those in 1987Ku04 from analogy to levels     
 230RA2CL in neighboring nuclei, and from G-ray transition decay pattern.        
 230RA CL BAND(A)     GS BAND.                                                   
 230RA CL BAND(B)     K=0 OCTUPOLE-VIBRATIONAL BAND.                             
 230RA CL BAND(C)     K=2 GAMMA-VIBRATIONAL BAND.                                
+230FR  P 0.0                           19.1 S    5              4983      32    
+230RA  N 0.114     11          1.0       1.0                                    
+230RA PN                                                                     2  
+230RA CN NR$Deduced by evaluators assuming no B- feeding to the GS and          
+230RA2CN Sum of TI's of G rays to the GS = 100%. Because of the total intensity 
+230RA3CN of G rays unplaced in the decay scheme, NR may be affected by          
+230RA4CN a significant systematic error.                                        
 230RA  G 336.2     2  2.1    2                                                  
 230RA  G 385.5     3  1.6    2                                                  
 230RA  G 619.8     3  3.7    4                                                  
@@ -408,9 +418,9 @@
 230RAS G NC=0.0001776 25$OC=3.96E-5 6$PC=6.56E-6 10$QC=3.68E-7 6                
 230RA  L 879.97    13  (5-)                                                 B   
 230RA  B                                                                       ?
-230RA CB           Intensity imbalance at the 879.8 level is 1.4% 3;            
-230RA2CB LOGF1UT=9.4 2 for IB=1.3% 3, if JPI(230FR)=3+. However, if             
-230RA3CB JPI(230FR)=3- and JPI(879.8 level)=5-, 1.4% BETA feeding               
+230RA CB           Intensity imbalance at the 880.0 level is 1.4% 3;            
+230RA2CB LOGF1UT=9.4 2 for IB=1.4% 3, if JPI(230FR)=3+. However, if             
+230RA3CB JPI(230FR)=3- and JPI(880.0 level)=5-, 1.4% BETA feeding               
 230RA4CB with corresponding LOGFT of 7.7 is not reasonable. Evaluators          
 230RA5CB have considered uncertain B- feeding to this level.                    
 230RA  G 500.8        1.2    LT                                                 
@@ -428,7 +438,7 @@
 230RA DB           LOGF1UT=9.1, if JPI(230FR)=3- and if JPI(932.1 level)=5+;    
 230RA2DB otherwise, LOGFT of 7.5 for a second-forbidden BETA transition         
 230RA3DB (3+ to 5+) is not reasonable.                                          
-230RA CB           LOGFT=7.5 for IB=2.2% is inconsistent with JPI=(3+ or 5+).   
+230RA CB           LOGFT=7.5 for IB=2.2% is inconsistent with JPI=(5+).         
 230RA2CB This value of IB may be due to an incomplete knowledge of              
 230RA3CB the decay scheme. For JPI=5+ systematics suggests LOGF1UT=9.1.         
 230RA  G 553.2     2  4.4    4 [E2]                    0.0306               M   
@@ -536,12 +546,13 @@
 230RA  G 1274.6    3  4.8    7                                                  
 230RA  G 1857.8    3  8.1    8                                                  
                                                                                 
-230RA    232TH(136XE,XG)               1999CO02                  ENSDF    200710
-230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=ENSDF$CUT=1-Jun-2007$            
+230RA    232TH(136XE,XG)               1999CO02                  12NDS    201209
+230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 113, 2113 (2012)$            
+230RA2 H CUT=1-May-2012$                                                        
 230RA d  Compiled (unevaluated) dataset from 1999Co02: Nucl Phys A645, 61 (1999)
 230RA d  Compiled by K. Singh and B. Singh  (McMaster) Feb 4, 1999              
 230RA c  E={ 833 MeV}. Measured E|g, I|g, |g|g|g using GAMMASPHERE array of     
-230RA2c  73 HP Ge detectors                                                     
+230RA2c  73 HPGe detectors                                                      
 230RA cG E(A)$From adopted gammas                                               
 230RA CL BAND(A)$ GS BAND                                                       
 230RA CL BAND(B)$ OCTUPOLE BAND                                                 
@@ -568,12 +579,13 @@
 230RA  L   2418.3  9 (18+)                                                  A  ?
 230RA  G    412.0  5                                                           ?
                                                                                 
-230RA    232TH(56FE,XG) E=362 MEV      2000BUZY                  ENSDF    200710
-230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=ENSDF$CUT=1-Jun-2007$            
+230RA    232TH(56FE,XG) E=362 MEV      2000BUZY                  12NDS    201209
+230RA  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 113, 2113 (2012)$            
+230RA2 H CUT=1-May-2012$                                                        
 230RA C  232TH(86KR,X), E=511 MEV, 232TH(136XE,X), E=830 MEV.                   
 230RA C  Measured EG, RI, GG COIN, GG(T) COIN, angular correlation              
 230RA2C  coefficients. Detector: ^GAMMASPHERE, a G-ray array of 73              
-230RA3C  hyperpure germanium detectors.                                         
+230RA3C  Compton-suppressed hyperpure germanium detectors.                      
 230RA CL BAND(A)   KPI=0+ GS ROTATIONAL BAND.                                   
 230RA  L 0.0            0+                                                  A   
 230RA  L 57.4           (2+)                                                A   
