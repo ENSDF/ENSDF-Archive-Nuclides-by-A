@@ -1,6 +1,8 @@
- 92NB    ADOPTED LEVELS, GAMMAS                                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
- 92NB  Q 357       4 7883    3  5846.8 18-4577    3    1995AU04                 
+ 92NB    ADOPTED LEVELS, GAMMAS                                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
+ 92NB  Q 354       4 7887     3 5846.6 18-4581    3    2011AUZZ,2003AU03        
+ 92NB CQ           Q-,^S(p),QA: FROM 2011AUZZ; THE VALUES ARE 357 4, 5846.9 18, 
+ 92NB2CQ -4574 3, RESPECTIVELY, FROM 2003AU03.                                  
  92NB C  {UOther Reactions}:                                                    
  92NB C  91ZR(7LI,6HE): 1993YO01: E(7LI)=210 MEV, magnetic                      
  92NB2C  spectrograph, FWHM|?500 KEV, 88.5% 91ZR target; observed resonances    
@@ -13,6 +15,13 @@
  92NB3C  SHIELDS FOR ALL PLANAR AND 9 COAXIAL DETECTORS; MEASURED 150G, 164G,   
  92NB4C  357G, 501G EXCITATION FUNCTIONS FOR EN AP 3-250 MEV.                   
  92NB C                                                                         
+ 92NB CG E,RI      FROM 92ZR(P,NG), Y(A,XNG), EXCEPT AS NOTED.                  
+ 92NB CG RI(A)     Branching from (7LI,3NG) (level scheme, fig. 1, 1977BR12).   
+ 92NB2CG Note that I(711G)/I(763G)=0.54 5 and 3.95 from (7LI,3NG) and           
+ 92NB3CG (3HE,P2NG), respectively. This may indicate that either the 763G       
+ 92NB4CG in (7LI,3NG) or the 711G in (3HE,P2NG) is complex.                     
+ 92NB CG E(B)      WEIGHTED AVERAGE FROM (P,NG) AND (7LI,3NG).                  
+ 92NB CG E(C),RI(C)$FROM (7LI,3NG).                                             
  92NB CL           The first six positive-parity levels are believed to be      
  92NB2CL members of the configuration=((|p 1g{-9/2})(|n 2d{-5/2})) multiplet.   
  92NB3CL The positive parity of these states is determined by L=4 in (3HE,D)    
@@ -27,14 +36,13 @@
  92NB2CL between levels from different experiments is not always                
  92NB3CL determined uniquely; the evaluator's best estimate is given here.      
  92NB CL           For theory see, e.g., 1975GL07, 1975MO01, 1976IT01, 1978MA10.
- 92NB CL E         DE=10 KEV has been assumed for E(level) from (3HE,D) but     
- 92NB2CL DE may, in fact, be as low as 5 KEV.                                   
+ 92NB CL E         FROM LEAST SQUARES FIT TO EG FOR LEVELS DEEXCITED BY GAMMAS, 
+ 92NB2CL HOLDING E(135 LEVEL) FIXED AT 135.5 4;                                 
+ 92NB3CL AVERAGE FROM CROSS-REFERENCED PARTICLE REACTIONS OTHERWISE; NOTE THAT  
+ 92NB4CL DE=10 KEV has been assumed for E(level) from (3HE,D) but               
+ 92NB5CL DE may, in fact, be as low as 5 KEV.                                   
  92NB CL T         Upper limit based on experimental timing resolution          
  92NB2CL from (7LI,3NG), except as noted.                                       
- 92NB CG RI(A)     Branching from (7LI,3NG) (fig. 1, 1977BR12). Note that       
- 92NB2CG I(711G)/I(763G)=0.54 5 and 3.95 from (7LI,3NG) and                     
- 92NB3CG (3HE,P2NG), respectively. This may indicate that either the 763G       
- 92NB4CG in (7LI,3NG) or the 711G in (3HE,P2NG) is a doublet.                   
  92NB CL J(B)      L=1 in (3HE,D) implying JPI=1- to 4- for either the 1415     
  92NB2CL level and/or the 1423 level.                                           
  92NB CL J(D)      L=0 in (P,D), (D,T), implying JPI=4+ or 5+ for one or more   
@@ -56,33 +64,51 @@
  92NB  XM94MO(D,A)                                                              
  92NB  XN91ZR(16O,15N)                                                          
  92NB  XO93NB(G,N)                                                              
+ 92NB  XP93NB(P,PN)                                                             
  92NB PN                                                                     6  
- 92NB  L        0.0   (7)+             3.47E+7 Y 24                             
- 92NB2 L %EC+%B+=100$%B- LT 0.05 $                                              
- 92NBX L XREF=ABDEFGHIJKLM                                                      
- 92NB CL           %B- from 1951PR20, 1953ST42; no B- decay observed.           
- 92NB CL J         L=2 in (P,D), (D,T), (3HE,A) on 9/2+ target; LOGFT=14.4 for  
- 92NB2CL EC decay to 4+ rules out DJ<2, is high for DJ=2 but consistent with    
- 92NB3CL DJ=3 for DPI=no (see 1998SI17); absence of ^IT decay from (2)+         
- 92NB4CL 135; J=7 favored in (3HE,T).                                           
+ 92NB  L        0.0   7+               3.47E+7 Y 24                             
+ 92NB2 L %EC+%B+=100                                                            
+ 92NB3 L MOMM1=+5.136 4 (2009CH25) $MOME2=-0.35 3 (2009CH25)                    
+ 92NBX L XREF=ABDEFGHIJKLMP                                                     
+ 92NB CL           %B-: no B- decay observed OR EXPECTED. THE ONLY ENERGETICALLY
+ 92NB2CL POSSIBLE TRANSITION IS A SEVENTH-FORBIDDEN BRANCH TO 0+ 92MO(GS).      
+ 92NB3CL SYSTEMATICS FOR LOGFT VALUES FOR SUCH A TRANSITION HAVE                
+ 92NB4CL NOT BEEN ESTABLISHED, BUT LOGFT MUST SIGNIFICANTLY EXCEED 22.5, THE    
+ 92NB5CL LOWEST VALUE KNOWN FOR A 4TH FORBIDDEN DECAY; THIS WOULD IMPLY         
+ 92NB6CL %IB<2|*10{+-6}, SO THIS DECAY MODE CAN be IGNORED.                     
+ 92NB CL MOMM1,MOME2$ FROM LASER SPECTROSCOPY USING OPTICAL PUMPING IN ION BEAM 
+ 92NB2CL COOLER BUNCHER (2009CH25).                                             
+ 92NB CL           DAVRSQ(91ZR,92ZR)=+0.127 fm{+2} 3 (2009CH25).                
+ 92NB CL J         J=7 FROM LASER SPECTROSCOPY (2009CH25); L=2 in (P,D), (D,T), 
+ 92NB2CL (3HE,A) on 9/2+ target. SUPPORTED BY LOGFT=14.4 for EC decay to        
+ 92NB2CL 4+ which is high for DJ LE 2 but typical for DJ=3, DPI=no transitions  
+ 92NB3CL (see 1998SI17); absence of ^IT decay from (2)+ 135; J=7 favored in     
+ 92NB4CL (3HE,T).                                                               
  92NB CL T         weighted average of: 3.6|*10{+7} y 3 (1978NE04) [if          
  92NB2CL |s=877 mb 42 for 93NB(N,2N)92NB(GS) at E(n)=14.8 MEV],                 
  92NB3CL 3.2|*10{+7} 6 (1977MA45), and 3.3|*10{+7} y 5 (1977MA45) [if           
  92NB4CL ^T{-1/2}(94NB)=2.03|*10{+4} y 16].                                     
  92NB  L      135.5 4 (2)+             10.15 D   2                           M1 
  92NBX L XREF=ABDEFGHIJKLMO                                                     
- 92NB2 L %EC+%B+=100$MOMM1=6.137 4                                              
- 92NB CL MOMM1$radiative detection of NMR (1989RA17) if J=2. Value relative to  
- 92NB2CL 93NB. CALCULATION: 1998JO17.                                           
+ 92NB2 L %EC+%B+=100                                                            
+ 92NBM L MOMM1=(+)6.137 4                                                       
+ 92NB CL           %EC+%B+: BOTH ^IT DECAY (DJ=5) AND B- DECAY TO (0+ 92MO GS)  
+ 92NB2CL ARE ENERGETICALLY POSSIBLE BUT HAVE NOT BEEN OBSERVED.  LOGFT VALUES   
+ 92NB3CL AS LOW AS 10.6 ARE KNOWN (1998SI17) FOR SECOND-FORBIDDEN DECAYS; THIS  
+ 92NB4CL IMPLIES %B-<0.005, COMPATIBLE WITH AN UPPER LIMIT OF 0.05% REPORTED    
+ 92NB5CL BY 1951PR20.                                                           
+ 92NB CL MOMM1     2011STZZ from 1981HA24, NMR ON                               
+ 92NB2CL ORIENTED NUCLEI; BASED ON g FACTOR=3.068 2, assuming                   
+ 92NB3CL J=2. Value is relative to 93NB. CALCULATION: 1998JO17.                 
  92NB CL J         L=2 in (P,D),(D,T) on 9/2+; LOGFT=6.17 for EC decay to 2+    
  92NB2CL level in 92ZR but >10.0 to 4+ level; ^D+Q 954G from (1)+ 1089.         
  92NB CL T         weighted average of 10.14 D 3 (1968RE04),                    
  92NB2CL 10.16 D 3 (1962BU16) and 10.15 D 3 (1959WE30). Other: 10.9 D 5         
  92NB3CL (1985HE18).                                                            
- 92NB  L      225.7 4 (2)-             5.9 US    2                              
+ 92NB  L      225.8 4 (2)-             5.9 US    2                              
  92NBX L XREF=ABDEFGHIMO                                                        
  92NB2 L MOMM1=-1.398 14                                                        
- 92NB CL MOMM1$perturbed angular distribution (1989RA17); from measured g-factor
+ 92NB CL MOMM1$perturbed angular distribution (1974LE05); from measured g-factor
  92NB2CL assuming J=2; no Knight shift correction applied.                      
  92NB CL J         PI=- from L=1 in (A,T),(3HE,D); E1 90G to (2)+;              
  92NB2CL DJ=1 164G from (3)- 390.                                               
@@ -90,9 +116,9 @@
  92NB2CL 6 US 1 (1969IV02), 7.0 US 11 (1968IV02), 4.3 US 5                      
  92NB3CL (1971CO06), 5.0 US 10 (1972KU03), (P,NG). The weighted average         
  92NB4CL of all data is 5.72 US 25.                                             
- 92NB  G     90.35 14   100     E1                      0.161                   
+ 92NB  G     90.37  9   100     E1                      0.1609                  
  92NBB G BE1W=6.57E-8 23                                                        
- 92NB CG E         average of 90.50 14 (P,NG), 90.2 2 (7LI,3NG) and             
+ 92NB CG E         UNWEIGHTED average of 90.50 14 (P,NG), 90.2 2 (7LI,3NG) and  
  92NB2CG 90.4 2 (1978BA18) (G,N).                                               
  92NB CG M         from EKC, |a(L+...)exp in (P,NG).                            
  92NB  L     285.7  4 (3)+             1.1 NS    +6-3                           
@@ -100,79 +126,82 @@
  92NB CL J         L=2 in (P,D),(D,T),(3HE,A) on 9/2+;                          
  92NB2CL DJ=1 M1(+E2) 150G to (2)+ 136.                                         
  92NB CL T         from DSA measurement (1974BRXM) in (A,XNG).                  
- 92NB  G    150.15 16   100     M1(+E2)  +0.070  14     0.0761 5                
- 92NBB G BM1W=0.005 3$BE2W=1.2 9                                                
- 92NB CG M         EKC in (P,NG); G(|q) in (P,NG), (A,NG).                      
- 92NB CG MR        from G(|q) in (A,NG), (P,NG).                                
- 92NB  L     357.4916 (5)+             1.91 NS   4                              
+ 92NB  G    150.13 16   100     M1(+E2)  +0.070  14    0.0751 12            B   
+ 92NBB G BM1W=0.0055 +15-30$BE2W=1.2 +6-9                                       
+ 92NB CG M         EKC in (P,NG); G(|q) in (P,NG), (A,XNG).                     
+ 92NB CG MR        from G(|q) in (A,XNG), (P,NG).                               
+ 92NB  L     357.4416 (5)+             1.91 NS   4                              
  92NBX L XREF=ABDEGHIJKLM                                                       
- 92NB CL J         L=2 in (P,D) on 9/2+; stretched E2 G to (7)+ G.S.            
+ 92NB CL J         L=2 in (P,D) on 9/2+; stretched E2 G to 7+ G.S.              
  92NB CL T         weighted average of 1.89 NS 6 (1971CO06) in (P,NG) and       
  92NB2CL 1.92 NS 5 (1988BEYU) in (A,XNG).                                       
- 92NB  G     357.4916   100     E2                     0.0129                   
- 92NBB G BE2W= 2.03 5 $                                                         
- 92NB CG M         from EKC and G(|q) in (P,NG); G(|q) in (A,NG).               
+ 92NB  G    357.43 17   100     E2                     0.01277              B   
+ 92NBB G BE2W=2.03 5                                                            
+ 92NB CG M         from EKC and G(|q) in (P,NG); G(|q) in (A,XNG).              
  92NB CG           MR(Q,O)=-0.012 21 from G(|q), <0.0003 from RUL.              
  92NB2CG EKC, |a(L+...)exp consistent with MR=0.                                
- 92NB  L      389.7 4 (3)-             10 NS     LE                             
+ 92NB  L      389.8 5 (3)-             10 NS     LE                             
  92NBX L XREF=ADEFGHM                                                           
  92NB CL J         L(3HE,D)=1 for 5/2+ target; DJ=1 E1+M2 254G to (2)+ 136.     
  92NB CL T         from (P,NG).                                                 
  92NB  G      104.3 4     1  LT                                                 
- 92NB  G     164.0214     100 1 M1+E2    +0.135  23     0.0618 9                
- 92NBB G BM1W>0.00044$BE2W>0.16                                                 
+ 92NB  G    164.00 14     100 1 M1+E2    +0.135  23    0.0609 13            B   
+ 92NBB G BM1W GE 0.00044$BE2W GE 0.21                                           
  92NB CG M,MR      from EKC, |a(L+...)exp and G(|q) in (P,NG), and G(|q)        
- 92NB2CG in (A,NG).                                                             
- 92NB  G     254.0816    3.1 10 E1+M2    +0.22   6     0.0122 23                
- 92NBB G BE1W>3.8E-8$BM2W>0.089                                                 
+ 92NB2CG in (A,XNG) AND (3HE,P2NG).                                             
+ 92NB  G    254.09 17    3.1 10 E1+M2    +0.20   7     0.0114 25            B   
+ 92NBB G BE1W GE 5.3E-8$BM2W GE 0.051                                           
  92NB CG M,MR      from EKC, |a(L+...)exp and G(|q) in (P,NG); G(|q) in         
- 92NB2CG (A,NG).                                                                
- 92NB  L     480.3  4 (4)+             0.62 NS   10                             
+ 92NB2CG (A,XNG).                                                               
+ 92NB  L     480.2814 (4)+             0.62 NS   10                             
  92NBX L XREF=AB(*490)DEFGHIJKLM                                                
  92NB CL J         DJ=1 M1 G rays to (3)+ and (5)+; L(D,T)=2 for 9/2+ target.   
  92NB CL T         from DSA measurement (1974BRXM) in (A,XNG).                  
- 92NB  G     122.8427      31 4 M1(+E2)  -0.044  25     0.129  1                
- 92NBB G BM1W=0.0044 9$BE2W=0.6 7                                               
- 92NB CG M,MR      from EKC, |a(L+...)exp, G(|q) in (P,NG); G(|q),              
- 92NB2CG GG(|q) in (A,NG), (3HE,P2NG).                                          
- 92NB  G     194.5711     100 4 M1                      0.0378                  
- 92NBB G BM1W=0.0034 6                                                          
+ 92NB  G   122.8    3 31      4 M1(+E2)  -0.044  25    0.1288 24                
+ 92NBB G BM1W=0.0043 9$BE2W=0.6 +7-6                                            
+ 92NB CG E         UNWEIGHTED AVERAGE OF 122.5 2 IN (7LI,3NG) AND 123.07 17     
+ 92NB2CG IN (P,NG).                                                             
+ 92NB CG RI        WEIGHTED AVERAGE OF 32 5 IN (P,NG) AND 30 5 IN (D,TG).       
+ 92NB CG M,MR      from EKC, |a(L+...)exp, G(|q) in (P,NG); G(|q) IN (3HE,P2NG),
+ 92NB2CG GG(|q) in (A,XNG).                                                     
+ 92NB  G    194.53 11     100 4 M1                     0.0372                   
+ 92NBB G BM1W=0.0035 6                                                          
+ 92NB CG RI        WEIGHTED AVERAGE FROM (P,NG) AND (D,TG).                     
  92NB CG M         from EKC, |a(L+...)exp, G(|q) in (P,NG); G(|q) in            
- 92NB2CG (A,NG); GG(|q) in (A,NG).                                              
- 92NB CG MR        +0.01 2 from G(|q), GG(|q) in (P,NG), (A,NG).                
- 92NB  L     501.2316 (6)+             0.35 NS   5                              
+ 92NB2CG (A,XNG); GG(|q) in (A,XNG).                                            
+ 92NB CG MR        +0.01 2 from G(|q), GG(|q) in (P,NG), (A,XNG).               
+ 92NB  L     501.2618 (6)+             0.35 NS   5                              
  92NBX L XREF=AB(*490)DEGHJKL                                                   
  92NB CL J         J=2 to 7 from L(D,T)=2 on 9/2+; DJ=1 501G to                 
  92NB2CL (7)+ GS                                                                
  92NB CL T         from DSA measurement (1974BRXM) in (A,XNG).                  
- 92NB  G     501.2416   100    (M1)                                             
+ 92NB  G    501.28 18   100    (M1)                                         B   
  92NBB G BM1W=0.00050 8$                                                        
- 92NB CG M         ^D(+Q) from G(|q) in (A,NG), (3HE,P2NG); adopted             
- 92NB2CG |D|p=no.                                                               
+ 92NB CG M         ^D(+Q) from G(|q) in (A,XNG); adopted DPI=no.                
  92NB CG           MR(^D,Q)=-0.02 +4-3 from G(|q).                              
- 92NB  L      975.0 4 (1+,2-)          10 NS     LE                             
+ 92NB  L      975.0 5 (1+,2-)          10 NS     LE                             
  92NBX L XREF=FG                                                                
- 92NB CL J         749G is polarized, so J NE 0 (1979BA54); 703G from (1)- 1678;
- 92NB2CL (1+,2-) from |s(E) in (P,NG). However, J=0                             
+ 92NB CL J         749G is polarized, so J |= 0 (1979BA54 in (P,NG)); 703G from 
+ 92NB2CL (1)- 1678; (1+,2-) from |s(E) in (P,NG). However, J=0                  
  92NB3CL suggested in (P,N).                                                    
- 92NB CL T         from GG coin in (P,NG), (A,NG).                              
- 92NB  G     749.2518   100                                                     
- 92NB  L     1089.4 4 (1)+             10 NS     LE                             
+ 92NB CL T         from GG coin in (P,NG), (A,XNG).                             
+ 92NB  G     749.3  2   100                                                     
+ 92NB  L     1089.4 5 (1)+             10 NS     LE                             
  92NBX L XREF=BDEFGIKLM                                                         
  92NB CL J         ^D(+Q) 864G to (2)- 225; DJ=2 804G to (3)+ 286;              
  92NB2CL L(3HE,D)=2 for 5/2+ target.                                            
- 92NB CL T         from GG coin in (P,NG), (A,NG).                              
- 92NB  G     803.8018      48 4 (E2)                                            
- 92NBB G BE2W>0.0018                                                            
- 92NB CG M         DJ=2 from G(|q), GG(|q) in (P,NG), (A,NG); adopted           
+ 92NB CL T         from GG coin in (P,NG), (A,XNG).                             
+ 92NB  G     803.8  2 37      4 (E2)                                            
+ 92NBB G BE2W GE 0.0014                                                         
+ 92NB CG M         DJ=2 from G(|q), GG(|q) in (P,NG), (A,XNG); adopted          
  92NB2CG DPI=no.                                                                
- 92NB  G     863.5218     100 4 (E1(+M2)) -0.3   3                              
- 92NBB G BE1W>2.1E-8                                                            
- 92NB CG M,MR      ^D(+Q) from G(|q) in (P,NG), (A,NG); adopted DPI=yes.        
- 92NB  G     953.8318      37 4 (M1+E2)                                         
- 92NBB G BM1W>2.5E-7$BE2W>0.00029                                               
- 92NB CG M         ^D+Q from G(|q) in (A,NG); adopted DPI=no.                   
- 92NB  L     1149.9 4 (1-,2-)                                                   
+ 92NB  G     863.5  2 100     4 (E1(+M2)) -0.3   3                              
+ 92NBB G BE1W GE 2.1E-8                                                         
+ 92NB CG M,MR      ^D(+Q) from G(|q) in (P,NG), (A,XNG); adopted DPI=yes.       
+ 92NB  G     953.8  2 48      4 (M1+E2)                                         
+ 92NBB G BM1W GE 2.5E-7$BE2W GE 0.00029                                         
+ 92NB CG M         ^D+Q from G(|q) in (A,XNG); adopted DPI=no.                  
+ 92NB  L     1150.0 5 (1-,2-)                                                   
  92NBX L XREF=FG                                                                
  92NB CL J         JPI=(1-,2,3) from ^D+Q 175G to (1+,2-) 975 and 760G to (3)-  
  92NB2CL 390; |s(E) in (P,NG) favors 1- but |s(E) in (P,N) favors 2-.           
@@ -180,80 +209,81 @@
  92NB CG M         from G(|q) in (P,NG).                                        
  92NB  G     760.1318    5.4 11                                                 
  92NB  G     924.0818  100.0 22                                                 
- 92NB  L     1310.7 7 (2-,3-)          10 NS     LE                             
+ 92NB  L     1310.8 7 (2-,3-)          10 NS     LE                             
  92NBX L XREF=AF(*1322)GHIM                                                     
- 92NB CL J         J=(1,2,3) from G(|q) in (P,NG), (A,NG); IAR enhancement for  
+ 92NB CL J         J=(1,2,3) from G(|q) in (P,NG), (A,XNG); IAR enhancement for 
  92NB2CL 1311+1324 doublet in (P,N) suggests 2-,3- for both states; |s(|q) in   
  92NB3CL (3HE,T) resembles that for (2)- 226 state.                             
- 92NB CL T         from GG coin in (P,NG), (A,NG).                              
+ 92NB CL T         from GG coin in (P,NG), (A,XNG).                             
  92NB  G      921.0 5     100                                                   
- 92NB  L     1323.8 4 (2,3)-                                                    
+ 92NB  L     1323.8 5 (2,3)-                                                    
  92NBX L XREF=DF(*1322)GL(*1338)                                                
  92NB CL J         L=1 in (3HE,D) on 5/2+ target; IAR enhancement for 1311+1324 
  92NB2CL doublet in (P,N) suggests 2-,3- for both states.                       
  92NB2CL 1098G to (2)- 225.                                                     
  92NB  G      933.8 5       5 3                                                 
  92NB  G    1098.0818     100 3                                                 
- 92NB  L     1345.6 4 (2+)             10 NS     LE                             
+ 92NB  L     1345.5 5 (2+)             10 NS     LE                             
  92NBX L XREF=DFGKL(*1338)                                                      
  92NB CL J         J=(2) from DJ=1 ^D 1060G to (3)+ 286 and (^D) 1210G to (2)+  
  92NB2CL 136; L=(4) in (D,T) on 9/2+ target; IAR enhancement in (P,N) suggests  
- 92NB3CL 1-,2+. However, G(|q) in (A,NG) not consistent with that in (P,NG).    
- 92NB CL T         from GG coin in (P,NG), (A,NG).                              
+ 92NB3CL 1-,2+. However, G(|q) in (A,XNG) not consistent with that in (P,NG).   
+ 92NB CL T         from GG coin in (P,NG), (A,XNG).                             
  92NB  G    1059.8818      41 3 D                                               
- 92NB CG M         from G(|q) in (A,NG).                                        
+ 92NB CG M         from G(|q) in (A,XNG).                                       
  92NB  G     1210.0 5     100 3 (D)                                             
+ 92NB CG M         from G(|q) in (P,NG).                                        
  92NB  L 1374      10 -                                                         
  92NBX L XREF=D                                                                 
  92NB CL J         1- to 4- from L(3HE,D)=1 on 5/2+ target.                     
  92NB  L 1374       7 +                                                         
  92NBX L XREF=K                                                                 
  92NB CL J         2+ to 7+ from L(D,T)=2 on 9/2+ target.                       
- 92NB  L 1406.2     4 (5+)                                                  D   
+ 92NB  L 1406.2     5 (5+)                                                  D   
  92NBX L XREF=E(*1400)F(*1420)GI(*1410)J(*1402)K(*1407)L(*1402)M(*1409)         
  92NB CL J         J=(5) from |s(E) in (P,NG); G to (3)+ 286.                   
  92NB  G 1120.5     2 100                                                       
- 92NB  L     1410.2 6 (5,6,7)                                               D   
+ 92NB  L     1410.3 6 (5,6,7)                                               D   
  92NBX L XREF=E(*1400)F(*1420)GHI(*1410)J(*1402)K(*1407)L(*1402)M(*1409)        
  92NB CL J         ^D 909G to (6)+ 501.                                         
  92NB  G      909.0 5   100    D                                                
  92NB CG M         from G(|q) in (P,NG) and (3HE,P2NG).                         
- 92NB  L     1415.0 4 (3,4)            10 NS     LE                         B   
+ 92NB  L     1415.0 3 (3,4)            10 NS     LE                         B   
  92NBX L XREF=D(*1416)E(*1400)F(*1420)GHI(*1410)J(*1402)K(*1407)L(*1402)M(*1409)
  92NB3 L FLAG=D                                                                 
  92NB CL J         ^D 934G to (4)+ 480; J=5 eliminated in G(|q), GG(|q) in      
- 92NB2CL (P,NG), (A,NG).                                                        
+ 92NB2CL (P,NG), (A,XNG).                                                       
  92NB CL T         from GG coin in (P,NG).                                      
  92NB  G      933.8 5    100 20 D                                               
  92NB CG M         from G(|q) in (3HE,P2NG).                                    
  92NB  G    1129.5526    100 20                                                 
- 92NB  L 1422.6     5 (4-)             10 NS     LE                         B   
+ 92NB  L 1422.7     5 (4-)             10 NS     LE                         B   
  92NBX L XREF=AD(*1416)F(*1420)GHM(*1409)                                       
  92NB CL J         ^D+Q DJ=1 1033G to (3)- 390; GG(|q) in (P,NG) eliminates J=2;
  92NB2CL MR(1033G) favors DPI=no.                                               
  92NB CL T         from GG coin in (P,NG).                                      
  92NB  G 1032.9     3   100    D+Q       +0.9    +3-2                           
  92NB CG M,MR      from G(|q), GG(|q) in (P,NG).                                
- 92NB  L     1467.9 4 (4+)                                                      
+ 92NB  L     1467.9 5 (4+)                                                      
  92NBX L XREF=D(*1474)GI(*1471)                                                 
  92NB CL J         1332G to (2)+ 136; JPI=(4+,5+) from |s(E) in (P,NG).         
  92NB  G     1332.4 2   100                                                     
- 92NB  L 1472.7    7 (4+)                                                       
+ 92NB  L 1472.8    7 (4+)                                                       
  92NBX L XREF=AD(*1474)GHI(*1471)K(1479)                                        
  92NB CL J         L(D,T)=(0) for 9/2+ target; 1083G to (3)- 390.               
  92NB CL E         differs from 1468 level because different G rays deexcite    
  92NB2CL it.                                                                    
  92NB  G 1083.0     5  100                                                      
- 92NB  L     1481.3 4 (1+)                                                      
+ 92NB  L     1481.3 5 (1+)                                                      
  92NBX L XREF=D(*1474)FGI(*1471)                                                
  92NB CL J         from |s(E) in (P,NG) and IAR enhancement in (P,N).           
  92NB  G    1255.6  2     20                                                    
  92NB  G   1345.75 24    100                                                    
  92NB  L      1524                                                          E  ?
  92NBX L XREF=L                                                                 
- 92NB  L     1553.8 4 (1-,2,3)         10 NS     LE                             
+ 92NB  L     1553.9 5 (1-,2,3)         10 NS     LE                             
  92NBX L XREF=DF(1556)GJ(*)M(*1556)                                             
- 92NB CL J         (2,3) from G(|q), GG(|q) in (P,NG), (A,NG); J=(1)            
+ 92NB CL J         (2,3) from G(|q), GG(|q) in (P,NG), (A,XNG); J=(1)           
  92NB2CL from |s(E) in (P,NG); G rays to (3)- and (2)-.                         
  92NB3CL 1556 doublet in (P,N) has a (1-) component.                            
  92NB CL T         from GG coin in (P,NG).                                      
@@ -271,7 +301,7 @@
  92NBX L XREF=E(*1630)F(*1647)GI(*1643)JKL(*1648)M(*1646)                       
  92NB CL J         L=0 in (D,T), (P,D) for 9/2+ target.                         
  92NB  G 1347       1   100                                                     
- 92NB  L     1642.0 4 (2)-                                                      
+ 92NB  L     1642.0 5 (2)-                                                      
  92NBX L XREF=D(1634)E(*1630)F(*1647)GI(*1643)M(*1646)                          
  92NB CL J         L=1 in (3HE,D) on 5/2+ target; G rays to (1)+ and (3)-       
  92NB2CL and (3)+. However, |s(E) in (P,NG) suggests J=1.                       
@@ -279,16 +309,16 @@
  92NB  G     1252.5 2     37                                                    
  92NB  G     1356.1 2    100                                                    
  92NB  G     1416.2 2     61                                                    
- 92NB  L    1650.2  3 (5)+                                                      
+ 92NB  L    1650.3  3 (5)+                                                      
  92NBX L XREF=E(*1630)F(*1647)GHI(*1643)KL(*1648)M(*1646)                       
  92NB CL J         L(D,T)=0 for 9/2+ target; J=(5,6) from |s(E) in (P,NG).      
  92NB  G     1149.0 2   100                                                     
- 92NB  L     1666.6 4 (1)-                                                      
+ 92NB  L     1666.6 5 (1)-                                                      
  92NBX L XREF=D(1658)FGL(*1676)                                                 
  92NB CL J         L=1 in (3HE,D) on 5/2+; J=(1) from |s(E) in (P,NG).          
  92NB  G     1276.6 2    100                                                    
  92NB  G     1441.0 2     47                                                    
- 92NB  L     1678.1 4 (1)-                                                      
+ 92NB  L     1678.1 5 (1)-                                                      
  92NBX L XREF=DFGL(*1676)                                                       
  92NB CL J         L(3HE,D)=1 for 5/2+ target; J=(1) from |s(E) in (P,NG).      
  92NB  G      702.9 2    8.7                                                    
@@ -301,13 +331,13 @@
  92NB CL E         differs from 1738.2 level in (P,NG) only if the latter has   
  92NB2CL PI=+.                                                                  
  92NB CL J         1- to 4- from L(3HE,D)=1 for 5/2+ target.                    
- 92NB  L 1738.1     4 (3+)                                                      
+ 92NB  L 1738.2     5 (3+)                                                      
  92NBX L XREF=FB(*1750)G                                                        
  92NB CL E         from (P,NG). Identical to 1730 level in (3HE,D) if PI=-.     
  92NB CL J         (3+) probable from IAR enhancement in (P,N);                 
  92NB2CL |s(E) in (P,NG) favors J=0,3.                                          
  92NB  G     1512.4 2   100                                                     
- 92NB  L     1768.1 4 (4)+                                                      
+ 92NB  L   1768.03 19 (4)+                                                      
  92NBX L XREF=B(*1750)DF(*1770)GIJKL                                            
  92NB CL J         L=2 in (D,T), (P,D) on 9/2+; G to (3)+;                      
  92NB2CL (4+) from (3HE,T); |s(E) in (P,NG) favors J=4.                         
@@ -338,10 +368,10 @@
  92NB CL J         1- to 4- from L(3HE,D)=1 for 5/2+ target.                    
  92NB  L 1945.3     4 (7-,8+)          6 NS      LE                             
  92NBX L XREF=AH                                                                
- 92NB CL J         G ray to (6)+ and possibly to (7)+; 142G from (9)- 2088      
+ 92NB CL J         G ray to (6)+ and possibly to 7+ GS; 142G from (9)- 2088     
  92NB2CL level.                                                                 
- 92NB  G     1444.510    100                                                    
- 92NB  G       1945      200 LE                                                ?
+ 92NB  G     1444.510    100                                                C   
+ 92NB  G       1945      200 LE                                             C  ?
  92NB  L 1972      10  LE 5+                                                    
  92NBX L XREF=D                                                                 
  92NB CL J         L(3HE,D)=2 for 5/2+ target.                                  
@@ -354,17 +384,17 @@
  92NB  L 2082       6 -                                                         
  92NBX L XREF=DJK                                                               
  92NB CL J         3- to 6- from L(D,T)=1 for 9/2+ target.                      
- 92NB  L     2087.5 3 (9)-             6 NS      LE                             
+ 92NB  L     2087.5 4 (9)-             6 NS      LE                             
  92NBX L XREF=AH                                                                
- 92NB CL J         M2+E3 2087G to (7)+ GS; weak 1586G to (6)+ but no G to       
+ 92NB CL J         M2+E3 2087G to 7+ GS; weak 1586G to (6)+ but no G to         
  92NB2CL J<6 levels.                                                            
- 92NB  G      142.2 2    3.1 10 [E2]                   0.324                    
- 92NBB G BE2W>1.5                                                               
+ 92NB  G      142.2 2    3.1 10 [E2]                   0.323                C   
+ 92NBB G BE2W GE 1.9                                                            
  92NB CG M         ^D,E2 from RUL.                                              
- 92NB  G     1586.410    1.3 4  [E3]                                            
- 92NBB G BE3W>0.14                                                              
- 92NB  G     2087.4 4  100.0 11  M2+E3   +11     2                              
- 92NBB G BM2W>2.4E-5$BE2W>1.6                                                   
+ 92NB  G     1586.410    1.3 4  [E3]                                        C   
+ 92NBB G BE3W GE 0.20                                                           
+ 92NB  G     2087.4 4  100.0 11  M2+E3   +11     2                          C   
+ 92NBB G BM2W GE 3.2E-5$BE3W GE 2.2                                             
  92NB CG M,MR      from G(|q) for prompt G in (7LI,3NG).                        
  92NB  L 2128       7 LE 5+                                                     
  92NBX L XREF=DKB(*2150)L(*2146)M(*2132)                                        
@@ -381,13 +411,13 @@
  92NB CL J         L=(2+4) in (D,T) on 9/2+ target.                             
  92NB  L     2203.3 4 (11-)              167 NS    4                            
  92NBX L XREF=AH                                                                
- 92NB2 L MOMM1=+9.68 33                                                         
+ 92NB2 L MOMM1=+9.7 3                                                           
  92NB CL J         stretched E2 116G to (9-); absence of G to J<9 in (7LI,3NG). 
  92NB CL T         from (7LI,3NG).                                              
- 92NB CL MOMM1$differential perturbed angular distribution (1989RA17); from     
- 92NB2CL g-factor in (7LI,3NG), if J=11.                                        
- 92NB  G      115.8 2   100     E2                       0.684                  
- 92NBB G BE2W=3.92 11                                                           
+ 92NB CL MOMM1$differential perturbed angular distribution (1989RA17 from       
+ 92NB2CL 1977BR12; ^TDPAD); from g-factor in (7LI,3NG), assuming J=11.          
+ 92NB  G      115.8 2   100     E2                       0.680              C   
+ 92NBB G BE2W=3.93 11                                                           
  92NBL G FL=2087.5                                                              
  92NB CG M         from G(|q) in (7LI,3NG) and RUL.                             
  92NB  L      2213 11  (+)                                                      
@@ -399,9 +429,9 @@
  92NB2CL transition to higher J; PI=- favored based on competition between      
  92NB3CL transitions from (11+) 2998 to this level and to the (9+) 2287 level   
  92NB4CL (1977BR12).                                                            
- 92NB  G      148.2 2   100     D                                               
+ 92NB  G      148.2 2   100     D                                           C   
  92NBL G FL=2087.5                                                              
- 92NB CG           BM1W>8.7E-4 if pure M1 transition.                           
+ 92NB CG           BM1W GE 8.7E-4 if pure M1 transition.                        
  92NB CG M         from G(|q) in (7LI,3NG).                                     
  92NB  L  2240     10 LE 5+                                                     
  92NBX L XREF=DL(2243)M(*2260)                                                  
@@ -417,11 +447,12 @@
  92NB CL J         3- to 6- from L(D,T)=1 on 9/2+ target.                       
  92NB  L     2287.1 5 (9+)             6 NS      LE                             
  92NBX L XREF=AHK(*2286)L(*2293)                                                
- 92NB CL J         stretched Q 2287G to (7)+; J{-f} LE J{-i} expected in        
+ 92NB CL J         stretched Q 2287G to 7+ GS; J{-f} LE J{-i} expected in       
  92NB2CL (7LI,3NG); absence of G to J<7 levels or to (7-) or (9)- levels.       
  92NB CL           L(P,D)=(2+4) at E=2292 12; this level could account          
  92NB2CL for L=4 component.                                                     
- 92NB  G     2287.210   100    (E2)                                             
+ 92NB  G     2287.210   100    (E2)                                         C   
+ 92NBB G BE2W GE 6.1E-5                                                         
  92NB CG M         member of stretched Q cascade to PI=+ GS in (7LI,3NG).       
  92NB  L 2292      12 (+)                                                       
  92NBX L XREF=B(*2280)JK(*2286)L(*2293)                                         
@@ -443,7 +474,7 @@
  92NB CL J         L=1 in (P,D) and (D,T) on 9/2+ target so J=3 to 6.           
  92NB  L 2403         (+)                                                   E   
  92NBX L XREF=LM(*2418)                                                         
- 92NB CL J         L=(2+4) in (3HE,A).                                          
+ 92NB CL J         L=(2+4) in (3HE,A) FOR 9/2+ TARGET.                          
  92NB  L 2407      12  -                                                        
  92NBX L XREF=KM(*2418)                                                         
  92NB CL J         L(D,T)=1 on 9/2+ so J=3 to 6.                                
@@ -463,7 +494,7 @@
  92NB2CL probable doublet containing same levels.                               
  92NB  L 2530      10 +                                                         
  92NBX L XREF=DL                                                                
- 92NB CL J         L(3HE,A)=4(+2).                                              
+ 92NB CL J         L(3HE,A)=4(+2) FOR 9/2+ TARGET.                              
  92NB  L 2563       8 +                                                         
  92NBX L XREF=DK                                                                
  92NB CL J         L(D,T)=4 on 9/2+.                                            
@@ -474,10 +505,10 @@
  92NB3CL (1988LA18).                                                            
  92NB  L 2594       7 (+)                                                       
  92NBX L XREF=DJKL(*2603)                                                       
- 92NB CL J         L(D,T)=(4).                                                  
+ 92NB CL J         L(D,T)=(4) FOR 9/2+ TARGET.                                  
  92NB  L 2610       8 LE 5+                                                     
  92NBX L XREF=DKL(*2603)                                                        
- 92NB CL J         L(3HE,D)=2 on 5/2+.                                          
+ 92NB CL J         L(3HE,D)=2 on 5/2+ target.                                   
  92NB  L 2656       8 (+)                                                       
  92NBX L XREF=DKM(*2679)                                                        
  92NB CL J         L(D,T)=(2).                                                  
@@ -529,14 +560,16 @@
  92NBX L XREF=AH                                                                
  92NB CL J         stretched (E2) 711G to (9+); stretched ^D G to (10)-.        
  92NB  G      711.1 2   54    3(E2)                                         A   
- 92NBB G BE2W>0.0072                                                            
- 92NB CG M         Q from G(|q) in (7LI,3NG); RUL favors E2 (since BM2W>0.48).  
+ 92NBB G BE2W GE 0.0072                                                         
+ 92NB CG E         FROM (7LI,3NG).                                              
+ 92NB CG M         Q from G(|q) in (7LI,3NG); RUL favors E2 (since BM2W GW 0.48)
  92NB  G      762.5 2  100    3 (E1)                                        A   
  92NBL G FL=2235.7                                                              
- 92NBB G BE1W>7.9E-8                                                            
+ 92NBB G BE1W GE 7.9E-8                                                         
+ 92NB CG E         FROM (7LI,3NG).                                              
  92NB CG M         stretched ^D from G(|q) in (7LI,3NG) and (3HE,P2NG);         
  92NB2CG DPI=(yes) from level scheme.                                           
- 92NB  G        795      6   LE                                                ?
+ 92NB  G        795      6   LE                                             C  ?
  92NBL G FL=2203.3                                                              
  92NB  L 3010      10                                                           
  92NBX L XREF=DJ(*3015)M(*2992)                                                 
@@ -592,8 +625,8 @@
  92NB  L     3325.9 5 (13+)            6 NS      LE                             
  92NBX L XREF=AH                                                                
  92NB CL J         stretched E2 G to (11+); (7LI,3NG) favors J{-i} GE J{-f}.    
- 92NB  G      327.7 2   100     E2                     0.0172                   
- 92NBB G BE2W>0.99                                                              
+ 92NB  G      327.7 2   100     E2                     0.01702              C   
+ 92NBB G BE2W GE 0.99                                                           
  92NB CG M         Q from G(|q) in (7LI,3NG), not M2 from RUL.                  
  92NB  L 3330      10 LE 5+                                                     
  92NBX L XREF=D                                                                 
@@ -663,7 +696,7 @@
  92NBX L XREF=AH                                                                
  92NB CL J         G to (13)+; J=(12,13) suggested in (7LI,3NG) based on        
  92NB2CL apparent non-yrast character of level (1977BR12).                      
- 92NB  G  471       1   100                                                     
+ 92NB  G  471       1   100                                                 C   
  92NBL G FL=3325.9                                                              
  92NB CG M         ^D,E2 from RUL.                                              
  92NB  L 3805       8  -                                                        
@@ -681,10 +714,10 @@
  92NBX L XREF=L                                                                 
  92NB  L 4079      12  -                                                        
  92NBX L XREF=J                                                                 
- 92NB CL J         L(P,D)=1 on 9/2+ target so J=3 to 6.                         
+ 92NB CL J         L(P,D)=1 for 9/2+ target so J=3 to 6.                        
  92NB  L 4135      12  +                                                        
  92NBX L XREF=J                                                                 
- 92NB CL J         L(P,D)=4.                                                    
+ 92NB CL J         L(P,D)=4 FOR 9/2+ TARGET.                                    
  92NB  L      4172                                                          E   
  92NBX L XREF=L                                                                 
  92NB  L      4285                                                          E   
@@ -717,75 +750,78 @@
  92NB2CL (3HE,T) microscopic DWBA favors 0+; L(P,N)=0.                          
  92NB  L 9956      10 (2+)             33 KEV    2                              
  92NBX L XREF=CDF                                                               
- 92NB CL J         if isobaric analog of 934 state in 92ZR; L=(2) in            
+ 92NB CL J         possible isobaric analog of 934 state in 92ZR; L=(2) in      
  92NB2CL (3HE,D) on 5/2+ target.                                                
+ 92NB CL           WIDTH CORRESPONDS TO ^T{-1/2}=1.40 x 10{+-20} S 8.           
  92NB  L    10.47E3 4 (4+)                                                      
  92NBX L XREF=CD                                                                
- 92NB CL J         if isobaric analog of 1495 level in 92ZR; L=(2) in           
+ 92NB CL J         possible isobaric analog of 1495 level in 92ZR; L=(2) in     
  92NB2CL (3HE,D) on 5/2+ target.                                                
  92NB  L    10.83E3 4 (2+)                                                      
  92NBX L XREF=D                                                                 
- 92NB CL J         if isobaric analog of 1847 state in 92ZR; L=(2) in           
+ 92NB CL J         possible isobaric analog of 1847 state in 92ZR; L=(2) in     
  92NB2CL (3HE,D) on 5/2+ target.                                                
  92NB  L   11.089E3   (2+)                                                      
  92NBX L XREF=C                                                                 
- 92NB CL J         if isobaric analog of 2067 level in 92ZR.                    
+ 92NB CL J         possible isobaric analog of 2067 level in 92ZR.              
  92NB  L    11.54E330 (5)-                                                      
  92NBX L XREF=J                                                                 
- 92NB CL J         if isobaric analog of 2486 level in 92ZR; L(P,D)=1 on 9/2+   
- 92NB2CL target so J=3 to 6.                                                    
+ 92NB CL J         possible isobaric analog of 2486 level in 92ZR; L(P,D)=1 on  
+ 92NB2CL 9/2+ target so J=3 to 6.                                               
  92NB  L    11.80E330 (4)-                                                      
  92NBX L XREF=J                                                                 
- 92NB CL J         if isobaric analog of 2744 level in 92ZR; L(P,D)=1 on 9/2+   
- 92NB2CL target so J=3 to 6.                                                    
+ 92NB CL J         possible isobaric analog of 2744 level in 92ZR; L(P,D)=1 on  
+ 92NB2CL 9/2+ target so J=3 to 6.                                               
                                                                                 
- 92NB    88SR(7LI,3NG)                 1977BR12                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    88SR(7LI,3NG)                 1977BR12                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  See also 1976BR24 (for singles G spectrum).                            
  92NB C  E(Li)=34 MEV; measured EG, IG, GG-coincidences, G(|q), G(|q,H,t),      
  92NB2C  pulsed-beam G timing (FWHM AP 8 NS) and G excitation functions.        
- 92NB CL J         For E(level)>501 KEV, J is deduced by authors on basis of    
- 92NB2CL G(|q), G branching, G(T), IG in cascades; otherwise J is from          
- 92NB3CL adopted levels.                                                        
- 92NB CL T         LE 6 NS for levels deexcited by prompt gammas, based on      
- 92NB2CL overall time resolution of 8 NS in pulsed beam measurements of         
- 92NB3CL 1977BR12.                                                              
  92NB CG           Quoted A2 and A4 values are from G(|q) data of               
  92NB2CG 1977BR12.                                                              
  92NB CG RI        Intensity relative to I(2087G)=100. Additional branching     
  92NB2CG ratio information derived from delayed IG(90|') corrected for the      
  92NB3CG expected G(|q) (shown in authors' fig. 1) are quoted under             
  92NB4CG comments.                                                              
- 92NB CG M         From G(|q). Authors identify 328G, 711G and 2287G as         
+ 92NB CG M,MR      From G(|q). Authors identify 328G, 711G and 2287G as         
  92NB2CG stretched L=2 cascade, 763G, 148G as stretched L=1 cascade, and 116G   
  92NB3CG as a stretched Q transition.                                           
  92NB CG E(A)      Doublet with G from neighboring nuclide.                     
+ 92NB CG RI(D)     Weak line.                                                   
+ 92NB CG RI(F)     I(711G):I(763G) disagrees with result from (3HE,2NG).        
+ 92NB2CG See Adopted Gammas.                                                    
+ 92NB CG RI(G)     IG(90|') (in intrinsic Ge detector) relative to              
+ 92NB2CG I(148.2G)+I(149.9G) observed with Ge(Li) detector.                     
+ 92NB CL E         FROM LEAST-SQUARES FIT TO EG.                                
+ 92NB CL J         For E(level)>501 KEV, J is deduced by authors on basis of    
+ 92NB2CL G(|q), G branching, G(T), IG in cascades; otherwise J is from          
+ 92NB3CL Adopted Levels.                                                        
+ 92NB CL T         LE 6 NS for levels deexcited by prompt gammas, based on      
+ 92NB2CL overall time resolution of 8 NS in pulsed beam measurements of         
+ 92NB3CL 1977BR12.                                                              
  92NB CL T(B)      From delayed measurement of 116G.                            
  92NB CL E(B)      A g-factor of 0.88 3 was determined from 116G(|q,H,t).       
- 92NB CG RI(D)     Weak line.                                                   
  92NB CL E(E)      Probably not an yrast level (1977BR12).                      
- 92NB CG RI(F)     I(711G):I(763G) disagrees with result from (3HE,2NG).        
- 92NB2CG See adopted gammas.                                                    
- 92NB CG RI(G)     IG(90 DEG) (in intrinsic Ge detector) relative to            
- 92NB2CG I(148.2G)+I(149.9G) observed with Ge(Li) detector.                     
  92NB PN                                                                     5  
- 92NB  L      0.0    (7)+                                                       
- 92NB  L    135.2  11(2)+                                                       
- 92NB  L    225.4  11(2)-                                                       
+ 92NB  L      0.0     7+                                                        
+ 92NB  L    135.2  11 (2)+                                                      
+ 92NB  L    225.4  11 (2)-                                                      
  92NB  G 90.2      2                                                        A   
- 92NB  L    285.1  11(3)+                                                       
+ 92NB  L    285.1  11 (3)+                                                      
  92NB  G 149.9     2 22                                                     G   
- 92NB  L    357.0  10(5)+                                                       
+ 92NB  L    357.0  10 (5)+                                                      
  92NB  G 357       1           (Q)                                          AC  
- 92NB  L    389.2  11(3)-                                                       
+ 92NB CG M         A2=+0.21 3, A4=-0.04 4 FOR DOUBLET WITH 91NB G.              
+ 92NB  L    389.2  11 (3)-                                                      
  92NB  G 163.8     2 20        D                                             C  
  92NB CG           A2=-0.17 3; A4=0.04 3.                                       
  92NB  G 254       1                                                        D   
- 92NB  L    479.5  11(4)+                                                       
+ 92NB  L    479.5  11 (4)+                                                      
  92NB  G 122.5     2                                                        AC  
  92NB  G 194.4     2                                                        AC  
- 92NB  L    501.0   3(6)+                                                       
- 92NB  G 501.0     3 41                                                      C  
+ 92NB  L    501.0   3 (6)+                                                      
+ 92NB  G 501.0     3 41         D                                            C  
  92NB CG           A2=-0.02 3, A4=-0.04 3.                                      
  92NB  L     1308                                                              ?
  92NB  G 919                                                                   ?
@@ -793,10 +829,10 @@
  92NB  G 1030                                                                  ?
  92NB  L     1471                                                              ?
  92NB  G 1082                                                                  ?
- 92NB  L   1945.2   4 (7-)             6 NS      LE                             
+ 92NB  L   1945.3   4 (7-)             6 NS      LE                             
  92NB  G 1444.5    105                                                       C  
  92NB  G 1945      1 10      LE                                             A  ?
- 92NB  L   2087.4   4 9-               6 NS      LE                             
+ 92NB  L   2087.5   4 9-               6 NS      LE                             
  92NB  G 142.2     2 3                                                      GC  
  92NB CG           IG=3.0% 10.                                                  
  92NB  G 1586.4    10                                                       D   
@@ -829,8 +865,8 @@
  92NB  L   3796.9  11 (12,13)                                               E   
  92NB  G 471       1                                                        AC  
                                                                                 
- 92NB    90ZR(A,D)                     1972ZI01,1988LA18         NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    90ZR(A,D)                     1972ZI01,1988LA18         12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  1972ZI01: E(|a)=50 MEV, FWHM=50 KEV; |q(c.m.)|?12|'-57|'.              
  92NB C  1988LA18: E(|a)=218 MEV; FWHM=100-220 KEV; |q(lab)=3|'-18|'; DWBA      
  92NB CL E         From 1972ZI01.                                               
@@ -859,25 +895,34 @@
  92NB  L 4450      30                                                       A   
  92NB  L 4830      30                                                           
  92NB  L 5620      30                                                       A   
- 92NB  L 6.0E3     1                                                            
+ 92NB  L 6.0E+3     1                                                           
                                                                                 
- 92NB    91ZR(P,N) IAR                 1971KI06,1970FI02         NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
- 92NB CL E         Calculated by evaluator using ^S(p)=5846.8 18 (1995AU04).    
- 92NB CL E(A)      From 1971KI06.                                               
- 92NB CL E(B)      From 1970FI02.                                               
- 92NB CL T$LABEL=WIDTH                                                          
+ 92NB    91ZR(P,N) IAR                 1971KI06,1970FI02         12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
+ 92NB C  1970FI02: MEASURED TOF n SPECTRA AT 13 ANGLES BETWEEN 0 DEG AND 145 DEG
+ 92NB2C  ON RESONANCES AT EP=4.7 MEV AND 5.3 MEV AND AT 5 ENERGIES ABOVE OR     
+ 92NB3C  BELOW THEM; DEDUCED n TRANSMISSION COEFFICIENTS.                       
+ 92NB C  1971KI06: EP=3.5-4.4 MEV, PULSED BEAM; >92% ENRICHED 91ZR TARGETS,     
+ 92NB2C  SELF-SUPPORTING OR THIN (DE AP 10 KEV AT 5 MEV) FILMS ON Pt; 4-16 m    
+ 92NB3C  NEUTRON FLIGHT PATHS; LONG COUNTER FOR n DETECTION; MEASURED EXCITATION
+ 92NB4C  FUNCTIONS AT 30 DEG USING LONG COUNTER; DEDUCED NEUTRON YIELDS TO      
+ 92NB5C  INDIVIDUAL LOW-LYING STATES FROM INTEGRATED n ANGULAR DISTRIBUTIONS    
+ 92NB6C  UTILIZING TOF; MEASURED ENERGY AND WIDTH FOR ANALOG OF LOWEST-ENERGY   
+ 92NB7C  2+ STATE IN 92ZR.                                                      
+ 92NB CL E         Calculated by evaluator using ^S(p)=5846.8 18 (2011AUZZ)     
+ 92NB2CL AND THE INDICATED RESONANCE ENERGY.                                    
+ 92NB CL T$LABEL=WIDTH FROM 1971KI06.                                           
  92NB CL J         If quoted states are isobaric analogs                        
  92NB2CL of 934, 1495 and 2067 states in 92ZR.                                  
- 92NB  L 9956      10 2+               33 KEV    2                          A   
- 92NB CL           E(lab)=4154 KEV 10.                                          
- 92NB  L 10.496E3      4+                                                   B   
- 92NB CL           E(lab)=4700 KEV.                                             
- 92NB  L 11.089E3      2+                                                   B   
- 92NB CL           E(lab)=5300 KEV.                                             
+ 92NB  L 9956      10 2+               33 KEV    2                              
+ 92NB CL           EP(lab)=4154 KEV 10 (1971KI06).                              
+ 92NB  L 10.496E3      4+                                                       
+ 92NB CL           EP(lab)=4700 KEV (1970FI02).                                 
+ 92NB  L 11.089E3      2+                                                       
+ 92NB CL           EP(lab)=5300 KEV (1970FI02).                                 
                                                                                 
- 92NB    91ZR(3HE,D)                   1985DE35,1973FI14         NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    91ZR(3HE,D)                   1985DE35,1973FI14         12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(91ZR)=5/2+.                                                        
  92NB C  Other: 1969CA20.                                                       
  92NB C  1985DE35: E(3HE)=25.5 MEV, FWHM=17 KEV, |q(lab)=6|'-30|', DWBA         
@@ -1010,8 +1055,8 @@
  92NB  L 10.83E3    4                                  (2)      3.9       16G   
  92NB2 L FLAG=A                                                                 
                                                                                 
- 92NB    91ZR(A,T)                     1972ZI01,1980HO05         NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    91ZR(A,T)                     1972ZI01,1980HO05         12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(91ZR)=5/2+                                                         
  92NB C  1972ZI01: EA=50 MEV, FWHM=65 KEV, |q(c.m.)|?16|'-57|'.                 
  92NB C  1980HO05: EA=35.4 MEV, FWHM=30-35 KEV, |q(lab)=6|'-60|'.               
@@ -1027,7 +1072,7 @@
  92NB3CL (absolute), |?10% (relative, within one multiplet).                    
  92NB CL E(B)      Not clearly separated from 360 level.                        
  92NB CL J         Assumed by 1980HO05 for extraction of C2S from               
- 92NB2CL (2J{-f}+1)C2S. Consistent with adopted J|p.                            
+ 92NB2CL (2J{-f}+1)C2S. Consistent with adopted JPI.                            
  92NB  L 0.0          7+                               4        1.02            
  92NB  L 140       20 2+                               4        0.82            
  92NB  L 230          2-                               1        0.60            
@@ -1050,21 +1095,26 @@
  92NB  L 4.93E3    10                                                           
  92NB  L 5.21E3    10                                                           
                                                                                 
- 92NB    91ZR(16O,15N)                 1973ZI04                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    91ZR(16O,15N)                 1973ZI04                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(91ZR)=5/2+.                                                        
  92NB C  E(16O)=104 MEV; |q(lab)=25|'.                                          
  92NB C  Authors report unresolved multiplets at E=400 200, 1800 200,           
  92NB2C  3600 200, 6300 200.                                                    
                                                                                 
- 92NB    92ZR(P,N)                     2000JO17,1996GR07,1977KE01NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    92ZR(P,N)                     2000JO17,1996GR07,1977KE0112NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
+ 92NB C  OTHERS: 1988AN11, 2001AU02.                                            
+ 92NB C  2001AU02: EP=79.2, 119.4 MEV; MEASURED SPECTRA AT |q(LAB) AP 0.1|',    
+ 92NB2C  4|', 8|', 12|', 19.5|' (FWHM=415-675 KEV); DEDUCED ^GDR ENERGY         
+ 92NB3C  (RELATIVE TO ^IAS) AND SPLITTING BETWEEN ^GDR AND GIANT SPIN-DIPOLE    
+ 92NB4C  RESONANCE.                                                             
  92NB C  2000JO17: EP=35 MEV; ^NE213 SCIN, TOF; >95% enriched 92ZR target;      
  92NB2C  MEASURED |s(|q) FOR GS ANALOG; MACROSCOPIC DWBA CALCULATIONS.          
  92NB C  1996GR07: EP=26.0 1 MEV; pulsed beam; >95% enriched 92ZR target;       
- 92NB2C  FWHM=125-200 KEV at EN AP 12.5 MEV; |q(lab)=3 DEG, 9 DEG, 15 DEG       
- 92NB3C  for 20 m flight path, and 27 DEG, 33 DEG, 46 DEG, 53 DEG for           
- 92NB4C  7.5 m flight path; measured EN, |s(|q) (|q(c.m.) AP 3 DEG to 30 DEG);  
+ 92NB2C  FWHM=125-200 KEV at EN AP 12.5 MEV; |q(lab)=3|', 9|', 15|'             
+ 92NB3C  for 20 m flight path, and 27|', 33|', 46|', 53|' for                   
+ 92NB4C  7.5 m flight path; measured EN, |s(|q) (|q(c.m.) AP 3|' to 30|');      
  92NB5C  quasiparticle model, shell model and random phase approximation        
  92NB6C  calculations.                                                          
  92NB C  1977KE01: E(p)=4.25-5.30 MEV; pulsed beam; FWHM=35 KEV for E(n)|?500   
@@ -1073,10 +1123,10 @@
  92NB4C  the final states both at the E(p)=5055 KEV d{-5/2} IAR in 93NB and     
  92NB5C  off-resonance.                                                         
  92NB C  1988AN11: EP=18.0 1 MEV and 25.0 1 MEV; pulsed beam; >95% enriched     
- 92NB2C  92ZR target; |q(lab)=3.5 DEG-159 DEG (16 angles); measured EN          
+ 92NB2C  92ZR target; |q(lab)=3.5|'-159|' (16 angles); measured EN              
  92NB3C  (time of flight, ^NE213 scintillators), |s(|q); identified analogs     
  92NB4C  of 92ZR(GS) and 92ZR(934 level) (EN=12.8 MEV and 11.9 MEV,             
- 92NB5C  respectively, at EP=25 MEV and |q(lab)=16.7 DEG).                      
+ 92NB5C  respectively, at EP=25 MEV and |q(lab)=16.7|').                        
  92NB CL E         From 1977KE01, except as noted. Of the states observed by    
  92NB2CL 1977KE01, the 0, 290 and 1090 levels are reported by 1996GR07 also.    
  92NB3CL Note that 1996GR07 report a cluster of additional unresolved levels    
@@ -1125,14 +1175,15 @@
  92NB  L 5920                                          (0)                  G   
  92NB  L 6280                                          (0)                  G   
  92NB  L 9030                                          0                    G   
- 92NB CL           Analog of 0+ 92ZR GS.  L=0 FROM DWBA ANALYSIS (2000JO17).    
+ 92NB CL           L=0 FROM DWBA ANALYSIS (2000JO17).  Analog of 0+ 92ZR G.S.   
  92NB  L 9956                                                                   
- 92NB CL E         from adopted levels; 1996GR07 and 1988AN11 identify level    
+ 92NB CL E         from Adopted Levels; 1996GR07 and 1988AN11 identify level    
  92NB2CL in spectrum of fig. 1 but do not specify its energy.                   
- 92NB CL           Analog of 2+ 92ZR(934).                                      
+ 92NB CL           POSSIBLE analog of 2+ 92ZR(934).                             
                                                                                 
- 92NB    92ZR(P,NG), Y(A,XNG)          1977DA01,1975KE12,1974KU01NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    92ZR(P,NG), Y(A,XNG)          1977DA01,1975KE12,1974KU0112NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
+ 92NB DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
  92NB C  Other measurements: 1988BEYU, 1979BA54, 1979MI08, 1975LE05, 1974BRXM,  
  92NB2C  1972KU03, 1971CO06.                                                    
  92NB C  1971CO06: E(p)=6.3 MEV. EG, n-G(T), GG(T).                             
@@ -1148,15 +1199,37 @@
  92NB C  1979MI08: E(p)=5.055, 5.270 MEV. EG (|DE=0.2-0.4 KEV), I(G,ce),        
  92NB2C  G yield on and off IAR.                                                
  92NB C  1988BEYU: EA=28-32 MEV. Pulsed beam-G(t).                              
+ 92NB CG           See 1977DA01 for additional |d values deduced for other      
+ 92NB2CG J(level) values consistent with authors' A2 and A4 data from           
+ 92NB3CG G(|q) AND/OR GG(|q).                                                   
+ 92NB CG E         Weighted average of data from 1979MI08 and 1974KU01 for      
+ 92NB2CG EG<400; from 1974KU01 for EG GE 400. Exceptions are noted.             
+ 92NB CG M         From conversion electron data of 1979MI08 and/or G(|q),      
+ 92NB2CG GG(|q) data of 1977DA01.                                               
+ 92NB CG MR        From G(|q) and/or GG(|q) data of 1977DA01.                   
+ 92NB CG RI        Intensity branchings with uncertainties are from 1977DA01;   
+ 92NB2CG others are intensity ratios at 90 DEG from 1974KU01, presumably        
+ 92NB3CG uncorrected for angular distribution effects. Note that 1974KU01       
+ 92NB4CG obtain different ratios                                                
+ 92NB5CG for I(123G):I(195G) (viz., 7:93) and I(1164G):I(1328G) (viz.,          
+ 92NB6CG 53:47).                                                                
+ 92NB CG E(F)      749G is polarized (1979BA54); this rules out J(975 level)=0. 
+ 92NB CG E(K),RI(K)$1977DA01 placed 1083G between 1310- and 226-KEV levels,     
+ 92NB2CG without the benefit of coin information, and energy fit is not good.   
+ 92NB3CG Evaluator has relocated this G ray between a 1473 level (not           
+ 92NB4CG previously reported in (P,NG) or (A,XNG)) and the 390 level, in        
+ 92NB5CG accord with 1083G placement in (3HE,P2NG) and with |?1082G-163G        
+ 92NB6CG coin reported in (7LI,3NG). 1977DA01 report I(921G):I(1083G)=65 2:35 2.
  92NB CL           The adopted level scheme is based on information from        
  92NB2CL G excitation functions (1977DA01,1974KU01,1975KE12), Hauser-Feshbach   
  92NB3CL analysis of |s(E) (1974KU01), G(|q) and GG(|q) data                    
  92NB4CL (1977DA01), conversion electron coefficients (1979MI08) and GG-coin    
  92NB5CL information (1977DA01,1975KE12). It is a combination of schemes from   
  92NB6CL 1977DA01, 1975KE12, 1979MI08 and 1974KU01, which are mutually          
- 92NB7CL consistent except for the 1974KU01 placement of 1129G, 1132G (placed   
+ 92NB7CL consistent, except for the 1974KU01 placement of 1129G, 1132G (placed  
  92NB8CL without the benefit of GG coin data and subsequently rejected by the   
  92NB9CL evaluator).                                                            
+ 92NB CL E         FROM LEAST-SQUARES FIT TO EG.                                
  92NB CL T         Upper limits are from 1977DA01, based on observation of level
  92NB2CL in GG coin; other values are from DSAM (1974BRXM), except as noted.    
  92NB CL T(H)      Weighted average of 4.3 US 5 (1971CO06), 5.0 US 10           
@@ -1166,7 +1239,7 @@
  92NB3CL G(|q), are given in comments.                                          
  92NB CL J(M)      From 1977DA01, based on G(|q), GG(|q) from their work        
  92NB2CL combined with L values from others' transfer reaction data, and        
- 92NB3CL assuming J|p(136 level)=2+.                                            
+ 92NB3CL assuming JPI(136 level)=2+.                                            
  92NB CL J(A)      From 1977DA01. 1974KU01 obtain JPI assignments for           
  92NB2CL 1324,1346,1423,1554 levels (4-, (3-,4-), (4+,5+), (1), respectively)   
  92NB3CL which differ from those of 1977DA01.                                   
@@ -1183,141 +1256,188 @@
  92NB2CL (1988BEYU).                                                            
  92NB CL J(G)      J|=0 because 749G is polarized (1979BA54).                   
  92NB CL J(N)      |p=- from IAR enhancement (1979MI08).                        
- 92NB CG           See 1977DA01 for A2, A4 data from G(|q) and GG(|q),          
- 92NB2CG and for additional |d values deduced for other J(level) values         
- 92NB3CG consistent with authors' A2 and A4 data.                               
- 92NB CG E         Weighted average of data from 1979MI08 and 1974KU01 for      
- 92NB2CG EG<400; from 1974KU01 for EG GE 400. Exceptions are noted.             
- 92NB CG M         From conversion electron data of 1979MI08 and/or G(|q),      
- 92NB2CG GG(|q) data of 1977DA01.                                               
- 92NB CG MR        From G(|q), GG(|q) data of 1977DA01.                         
- 92NB CG RI        Intensity branchings with uncertainties are from 1977DA01;   
- 92NB2CG others are intensity ratios at 90 DEG from 1974KU01, presumably        
- 92NB3CG uncorrected for angular distribution effects. Note that 1974KU01       
- 92NB4CG obtain different ratios                                                
- 92NB5CG for I(123G):I(195G) (viz., 7:93) and I(1164G):I(1328G) (viz.,          
- 92NB6CG 53:47).                                                                
- 92NB CG E(F)      749G is polarized (1979BA54); this rules out J(975 level)=0. 
- 92NB CG E(K),RI(K)$1977DA01 placed 1083G between 1310- and 226-KEV levels,     
- 92NB2CG without the benefit of coin information, and energy fit is not good.   
- 92NB3CG Evaluator has relocated this G ray between a 1473 level (not           
- 92NB4CG previously reported in (P,NG) or (A,NG)) and the 390 level, in         
- 92NB5CG accord with 1083G placement in (3HE,P2NG) and with |?1082G-163G        
- 92NB6CG coin reported in (7LI,3NG). 1977DA01 report I(921G):I(1083G)=65 2:35 2.
  92NB PN                                                                     7  
  92NB  L      0.0     (7)+                                                  M   
  92NB  L    135.5   3                                                           
  92NB  L    225.9   3 2-               4.4 US     5                         H   
- 92NB3 L FLAG=MN                                                                
+ 92NBF L FLAG=MN                                                                
  92NB CL           J=2,4 from |g(|q).                                           
- 92NB  G 90.50     14          E1                       0.160                   
- 92NBS G KC=0.141$LC=0.0162$MC=0.00282$NC+=0.00048                              
+ 92NB  G 90.50     14          E1                      0.1602                   
+ 92NBS G KC=0.1408 21$LC=0.01618 24$MC=0.00283 5$NC+=0.000425 7                 
+ 92NBS G NC=0.000405 6$OC=2.07E-5 3                                             
  92NB CG           EKC=0.142 10 and 0.145 13, |a(L+...)exp=0.0198 18            
  92NB2CG and 0.0180 16 give MR AP 0.                                            
- 92NB  L    285.9   3 3+               1.1 NS    +6-3                           
+ 92NB  L    285.8   3 3+               1.1 NS    +6-3                           
  92NB CL           J=3 from G(|q).                                              
  92NB CL T         after correction for cascade feeding (1974BRXM).             
- 92NB  G 150.25    14          M1(+E2)   +0.070  14    0.0761  5                
- 92NBS G KC=0.0659 4$LC=0.00768 6$NC+=0.00024                                   
+ 92NB  G 150.25    14          M1(+E2)   +0.070  14    0.0749 12                
+ 92NBS G KC=0.0657 10$LC=0.00768 13$MC=0.001357 22$NC+=0.000209 4               
+ 92NBS G NC=0.000198 4$OC=1.121E-5 17                                           
  92NB CG           EKC=0.064 6 (implying MR LE 0.16)                            
+ 92NB CG           A2=-0.33 2, A4=+0.01 2 (EP=3340); A2=-0.25 1, A4=+0.02 2     
+ 92NB2CG (EP=4000); A2=-0.16 1, A4=+0.02 1 (A,XNG).                             
  92NB  L   357.44  17 5+               1.91 NS   4                          E   
  92NB CL           J=3,5 from G(|q). J=3 rejected because it would imply        
  92NB2CL J(GS)|<5 (unlikely, given ^T{-1/2} and decay mode of g.s. and 136 (2)+ 
  92NB3CL level).                                                                
- 92NB  G 357.44    17          E2                      0.0129                   
- 92NBS G KC=0.0111$LC=0.00136                                                   
+ 92NB  G 357.44    17          E2                      0.01277                  
+ 92NBS G KC=0.01112 16$LC=0.001368 20$MC=0.000241 4$NC+=3.64E-5 6               
+ 92NBS G NC=3.46E-5 5$OC=1.771E-6 25                                            
+ 92NB CG           A2=+0.15 5, A4=-0.07 6 (EP=3340); A2=+0.17 1, A4=-0.04 2     
+ 92NB2CG (EP=4000); A2=+0.13 1, A4=0.00 1 (A,XNG).                              
  92NB CG M,MR      EKC=0.0119 11, |a(L+...)exp=0.0013 2 (implying               
  92NB2CG MR AP 0); MR(Q,O)=-0.012 21 from G(|q); <0.0003 from RUL.              
- 92NB  L    389.9   3 3-               10 NS     LE                         N   
+ 92NB  L    389.8   3 3-               10 NS     LE                         N   
  92NB CL           J=3 from G(|q).                                              
  92NB  G 104.3     4  1      LT                                                 
  92NB CG E         from 1979MI08.                                               
- 92NB  G 164.10    14 97     1 M1+E2     +0.135  23     0.061  8                
- 92NBS G KC=0.0534 8$LC=0.00627 12$NC+=0.00020                                  
+ 92NB  G 164.10    14 97     1 M1+E2     +0.135  23     0.060813                
+ 92NBS G KC=0.0533 11$LC=0.00627 15$MC=0.00111 3$NC+=0.000170 4                 
+ 92NBS G NC=0.000161 4$OC=9.04E-6 17                                            
  92NB CG           EKC=0.053 5, |a(L+...)exp=0.0070 6 require                   
  92NB2CG MR=0.11 +13-11 and LE 0.11, respectively.                              
- 92NB  G 254.09    17 3      1 E1+M2     +0.22   6     0.0122 23                
- 92NBS G KC=0.0106 20$LC=0.0012 3                                               
+ 92NB CG           A2=-0.38 2, A4=+0.03 2 (EP=3340); A2=-0.28 1, A4=-0.02 1     
+ 92NB2CG (EP=4000); A2=-0.19 1, A4=0.00 1 (A,XNG).                              
+ 92NB  G 254.09    17 3      1 E1+M2     +0.20   7     0.0114 25                
+ 92NBS G KC=0.0100 22$LC=0.0012 3$MC=0.00021 5$NC+=3.2E-5 8                     
+ 92NBS G NC=3.0E-5 8$OC=1.7E-6 4                                                
  92NB CG           EKC=0.0116 16, |a(L+...)exp=0.0023 8.                        
- 92NB CG MR        average of +0.06 9, 0.25 5 and 0.30 +17-9 from               
+ 92NB CG           A2=-0.16 27 A4=+0.05 8 (EP=4000);                            
+ 92NB2CG A2=-0.17 2, A4=0.00 2 (A,XNG).                                         
+ 92NB CG MR        UNWEIGHTED average of +0.06 9, 0.25 5 and 0.30 +17-9 from    
  92NB2CG G(|q), EKC, |a(L+...)exp, respectively.                                
  92NB  L   480.51  24 4+               0.62 NS   10                             
  92NB CL           J=4 from G(|q).                                              
- 92NB  G 123.07    17 24     4 M1(+E2)   -0.044  25    0.129   1                
- 92NBS G KC=0.113 1$LC=0.0132 2$MC=0.00233 3$NC+=0.00042 1                      
+ 92NB  G 123.07    17 24     4 M1(+E2)   -0.044  25    0.1281 22                
+ 92NBS G KC=0.1122 19$LC=0.0132 3$MC=0.00233 5$NC+=0.000359 7                   
+ 92NBS G NC=0.000339 7$OC=1.92E-5 3                                             
  92NB CG           EKC=0.109 11, |a(L+...)exp=0.016 5 require                   
  92NB2CG MR LE 0.15.                                                            
- 92NB  G 194.60    14 76     4 M1                       0.0378                  
- 92NBS G KC=0.0328$LC=0.00377$NC+=0.00012                                       
+ 92NB CG           A2=-0.11 5, A4=+0.06 6 (EP=4000); A2=-0.14 2, A4=-0.02 3     
+ 92NB2CG (EP=4500); A2=-0.12 1, A4=+0.03 1 (A,XNG).                             
+ 92NB CG           123G-358G(|q): A2=+0.02 3, A4=+0.04 3 AND A2=+0.17 4,        
+ 92NB2CG A4=+0.07 4 (A,XNG).                                                    
+ 92NB  G 194.60    14 76     4 M1                      0.0372                   
+ 92NBS G KC=0.0326 5$LC=0.00377 6$MC=0.000665 10$NC+=0.0001028 15               
+ 92NBS G NC=9.73E-5 14$OC=5.57E-6 8                                             
  92NB CG           EKC=0.0344 30, |a(L+...)exp=0.0039 4 [giving                 
  92NB2CG MR=0.2 +1-2, cf. MR=+0.009 +17-18 from GG(|q), G(|q)].                 
+ 92NB CG           A2=-0.26 2, A4=+0.01 2 (EP=4000); A2=-0.22 1, A4=0.00 2      
+ 92NB2CG (EP=4500); A2=-0.14 2, A4=+0.02 2 (A,XNG).                             
+ 92NB CG           195G-150G(|q): A2=-0.23 2, A4=+0.06 2 AND A2=-0.23 2,        
+ 92NB2CG A4=0.00 2 (A,XNG).                                                     
  92NB  L   501.40  20 (6)+             0.35 NS   5                          M   
  92NB CL           J=6,8 from G(|q) if J(GS)=7.                                 
  92NB  G 501.4     2           D(+Q)     -0.02   +4-3                           
- 92NB  L    975.2   4 (1+,2-)          10 NS     LE                         G   
+ 92NB CG           A2=-0.09 7, A4=-0.11 8 (EP=4500);                            
+ 92NB2CG A2=-0.18 1, A4=+0.03 2 (A,XNG).                                        
+ 92NB  L    975.1   4 (1+,2-)          10 NS     LE                         G   
  92NB  G 749.3     2                                                        F   
+ 92NB CG           A2=-0.03 2, A4=0.00 2 (EP=4000);                             
+ 92NB2CG A2=-0.01 1, A4=-0.01 1 (A,XNG).                                        
  92NB  L   1089.5   3 1                10 NS     LE                             
- 92NB CL           J=1 from G(|q).                                              
+ 92NB CL           J=1 from G(|q) (1977DA01).                                   
  92NB  G 803.8     2 20      2 (Q)                                              
- 92NB CG M         assumed to be pure.                                          
+ 92NB CG           A2=-0.01 2, A4=+0.01 2 (EP=4000); A2=-0.02 1, A4=0.00 2      
+ 92NB2CG (EP=4500); A2=+0.05 3, A4=-0.02 4 (A,XNG).                             
+ 92NB CG           804G-150G(|q): A2=+0.34 5, A4=-0.08 6 AND A2=+0.15 6,        
+ 92NB2CG A4=+0.02 7 (EP=4500).   INCORRECTLY IDENTIFIED AS 954G-150G(|q) IN     
+ 92NB3CG TABLE ^II OF 1977DA01.                                                 
+ 92NB CG M         assumed to be pure Q.                                        
  92NB  G 863.5     2 54      2 D(+Q)     -0.3    3                              
+ 92NB CG           A2=-0.04 1, A4=0.00 1 (EP=4000); A2=-0.03 1, A4=0.00 1       
+ 92NB2CG (EP=4500); A2=-0.04 1, A4=+0.01 1 (A,XNG).                             
  92NB CG MR        LE -3 or -0.34 +27-33. Since adopted DPI=yes, the first      
  92NB2CG solution is unlikely.                                                  
  92NB  G 953.8     2 26      2 D+Q                                              
+ 92NB CG           A2=-0.05 3, A4=-0.01 3 (EP=4000); A2=-0.09 1, A4=0.00 2      
+ 92NB2CG (EP=4500); A2=-0.12 2, A4=+0.02 2 (A,XNG).                             
  92NB CG MR        LE -0.8 or -0.7 +6-16.                                       
- 92NB  L   1150.2   4  1-                                                       
+ 92NB  L   1150.1   4  1-                                                       
  92NB  G 175.2     2 2       1 D+Q                                              
  92NB CG E         from 1974KU01.                                               
+ 92NB CG           A2=-0.14 3, A4=-0.05 3 (EP=4500).                            
  92NB  G 760.2     2 5       1                                                  
+ 92NB CG           A2=+0.01 3, A4=+0.01 4 (EP=4500);                            
+ 92NB2CG A2=+0.16 13, A4=+0.07 14 (A,XNG).                                      
  92NB  G 924.08    1893      2                                                  
- 92NB  L   1310.9   6                  10 NS     LE                         J   
+ 92NB CG           A2=-0.01 1, A4=-0.01 1 (EP=4500);                            
+ 92NB2CG A2=+0.01 1, A4=0.00 1 (A,XNG).                                         
+ 92NB  L   1310.8   6                  10 NS     LE                         J   
  92NB CL           J=1,2,3 from G(|q).                                          
  92NB  G 921.0     5 65      2                                                  
  92NB CG E         from 1977DA01; not reported by other authors.                
+ 92NB CG           A2=+0.06 6, A4=-0.06 6 (EP=4500);                            
+ 92NB2CG A2=+0.01 1, A4=-0.02 1 (A,XNG).                                        
+ 92NB CG           921G-164G(|q): A2=+0.20 11, A4=+0.12 13 (EP=4500);           
+ 92NB2CG A2=+0.14 11, A4=+0.11 12 (A,XNG).                                      
  92NB  L   1324.0   4 (1,2,3)-                                              A   
  92NB CL           J=1,2,3 from G(|q).                                          
  92NB  G 934.0     5 5       3                                                  
  92NB CG E         from 1977DA01.                                               
  92NB  G 1098.1    2 95      3                                                  
+ 92NB CG           A2=-0.02 2, A4=0.00 2 (EP=4500);                             
+ 92NB2CG A2=+0.03 1, A4=+0.01 1 (A,XNG).                                        
  92NB  L   1345.7   4 (2+)             10 NS     LE                         A   
  92NB CL           J=2 from G(|q) in (P,NG); no consistent solution             
  92NB2CL from (A,2NG).                                                          
  92NB  G 1059.9    2  29     2 D                                                
+ 92NB CG           A2=-0.21 2, A4=+0.01 2 (EP=4500);                            
+ 92NB2CG A2=-0.30 3, A4=+0.02 4 (A,XNG).                                        
+ 92NB CG           1060G-150G(|q): A2=-0.13 6, A4=-0.09 7 AND A2=-0.33 6,       
+ 92NB2CG A4=+0.09 6 (EP=4500).                                                  
  92NB  G 1210.0    5  71     2 (D)                                              
  92NB CG E         from 1977DA01; not reported by other authors.                
- 92NB  L   1406.4   4  5                                                    K   
+ 92NB CG           A2=-0.04 1, A4=-0.01 1 (EP=4500);                            
+ 92NB2CG A2=-0.04 1, A4=+0.01 2 (A,XNG).                                        
+ 92NB  L   1406.3   4  5                                                    K   
  92NB  G 1120.5    2                                                            
  92NB  L   1410.4   6  5+                                                   J   
- 92NB3 L FLAG=M                                                                 
+ 92NBF L FLAG=M                                                                 
  92NB CL           G(|q) allows J=5, but not J=4.                               
  92NB  G 909.0     5           D                                                
  92NB CG E         from 1977DA01; not reported by other authors.                
- 92NB  L   1415.6   4 4+               10 NS     LE                         A   
+ 92NB CG           A2=-0.22 6, A4=-0.08 7 (EP=4500).                            
+ 92NB  L   1415.3   4 4+               10 NS     LE                         A   
  92NB CL           J=3,4 from G(|q).                                            
  92NB  G 933.8     5 50      10                                                 
+ 92NB CG           934G-195G(|q): A2=+0.02 9, A4=-0.20 12 OR A2=-0.07 12,       
+ 92NB2CG A4=-0.17 14 (EP=4500); A2=-0.01 11, A4=+0.12 11 (A,XNG).               
  92NB  G 1129.7    2 50      10                                                 
- 92NB  L   1422.9   4  4-              10 NS     LE                         A   
+ 92NB CG           A2=+0.12 3, A4=-0.01 4 (EP=4500).                            
+ 92NB CG           1129G-150G(|q): A2=+0.13 12, A4=-0.03 15                     
+ 92NB2CG (EP=4500).                                                             
+ 92NB  L   1422.8   4  4-              10 NS     LE                         A   
  92NB CL           J=4 from G(|q).                                              
  92NB  G 1033.0    2           D+Q       +0.9    +3-2                           
+ 92NB CG           A2=-1.00 6, A4=+0.19 6 (EP=4500).                            
+ 92NB CG           1033G-164G(|q): A2=-1.2 3, A4=+0.2 3 (EP=4500).              
  92NB  L   1468.0   4  4+,5+                                                K   
  92NB  G 1332.4    2                                                            
- 92NB  L 1472.9     6                                                           
+ 92NB  L 1472.8     6                                                           
  92NB  G 1083.0    5                                                        K   
  92NB CG E         from 1977DA01; not reported by other authors.                
+ 92NB CG           A2=+0.04 6, A4=-0.14 7 (EP=4500).                            
  92NB  L   1481.5   4 1+                                                        
  92NB  G 1255.6    2 17                                                         
  92NB  G 1345.9    2 83                                                         
- 92NB  L   1554.1   4 (2,3)-           10 NS     LE                         A   
+ 92NB CG           A2=0.00 1, A4=-0.01 1 (EP=4500).                             
+ 92NB  L   1554.0   4 (2,3)-           10 NS     LE                         A   
  92NB CL           J=2,3 from G(|q).                                            
  92NB  G 1164.2    2 62      2                                                  
+ 92NB CG           A2=-0.08 2, A4=+0.02 2 (EP=4500);                            
+ 92NB2CG A2=+0.06 2, A4=-0.07 3 (A,XNG).                                        
+ 92NB CG           1164G-164G(|q): A2=+0.33 21 A4=-0.30 27                      
+ 92NB2CG (EP=4500); A2=-0.02 14, A4=-0.02 14 (A,XNG).                           
  92NB  G 1328.1    2 38      2                                                  
- 92NB  L   1565.9  11                                                       D   
+ 92NB CG           A2=-0.08 2, A4=+0.02 3 (EP=4500).                            
+ 92NB  L   1565.8  11                                                       D   
  92NB  G 1280      1                                                            
  92NB CG E         from 1975KE12; not reported by other authors.                
- 92NB  L   1632.9  11                                                       D   
+ 92NB  L   1632.8  11                                                       D   
  92NB  G 1347      1                                                            
  92NB CG E         from 1975KE12; not reported by other authors.                
- 92NB  L   1642.2   3 1                                                         
+ 92NB  L   1642.1   3 1                                                         
  92NB  G 552.6     2 25                                                         
  92NB  G 1252.5    2 14                                                         
  92NB  G 1356.1    2 38                                                         
@@ -1327,7 +1447,7 @@
  92NB  L   1666.7   4 1                                                         
  92NB  G 1276.6    2 68                                                         
  92NB  G 1441.0    2 32                                                         
- 92NB  L   1678.3   4 1                                                         
+ 92NB  L   1678.2   4 1                                                         
  92NB  G 702.9     2 8                                                          
  92NB  G 1452.5    2 92                                                         
  92NB  L   1738.3   4 0,3                                                       
@@ -1336,13 +1456,13 @@
  92NB  G 1287.6    2 65                                                         
  92NB  G 1482.5    2 35                                                         
                                                                                 
- 92NB    92ZR(3HE,P2NG)                1985RU08                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    92ZR(3HE,P2NG)                1985RU08                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  E(3HE)=33.8 MEV; Ge(Li), high purity Ge; |q(lab)=20|'-90|'             
  92NB C  Measured: EG, IG, GG coin (detailed information not                    
  92NB2C  given), G(|q).                                                         
- 92NB CG           Quoted A2 and A4 values are from G(|q) data of               
- 92NB2CG 1985RU08.                                                              
+ 92NB CG           A2 and A4 values from G(|q) data of                          
+ 92NB2CG 1985RU08 are given in comments.                                        
  92NB CG E         Uncertainty not stated by authors. Detector resolution       
  92NB2CG AP 1.0 KEV FWHM for EG=1 MEV. EG deviates from value established       
  92NB3CG in other reactions by LE 1 KEV, except for 1128G, 1146G and 330G       
@@ -1356,20 +1476,21 @@
  92NB4CG doublet in this reaction; however, I(934G)/I(1129G)=1.5 here, cf.      
  92NB5CG 1.0 3 in (P,NG), (A,XNG).                                              
  92NB CG RI(D)     I(711G)/I(763G) differs grossly from result in               
- 92NB2CG (7LI,3NG) reaction. See adopted gammas.                                
+ 92NB2CG (7LI,3NG) reaction. See Adopted Gammas.                                
  92NB CG E(E)      Evaluator assumes this G ray corresponds to 1149.0G          
  92NB2CG reported in (P,NG).                                                    
- 92NB CG E(F)      Placed by 1985RU08 between 1650 and 136 levels. Evaluator    
- 92NB2CG rejects this placement due to very poor energy fit.                    
+ 92NB CG E(F)      Placed by 1985RU08 between 1647 and 136 levels. Evaluator    
+ 92NB2CG rejects this placement due to very poor energy fit and absence of      
+ 92NB3CG such a branch in other reactions known to excite this level.           
  92NB PN                                                                     5  
  92NB  G 1507        5       LT                                             F   
  92NB  L 0                                                                      
  92NB  L 136                                                                    
  92NB  L 227                                                                    
- 92NB  G 91          97                                                         
+ 92NB  G 91          97        D                                                
  92NB CG           A2=+0.02 1, A4=+0.06 2.                                      
  92NB  L 286                                                                    
- 92NB  G 150         70        D                                            &   
+ 92NB  G 150         70                                                     &   
  92NB CG           A2=-0.11 1, A4=-0.02 2 for doublet.                          
  92NB  L 357                                                                    
  92NB  G 357         94                                                     A   
@@ -1378,9 +1499,9 @@
  92NB  G 164         64        D                                                
  92NB CG           A2=-0.26 3, A4=-0.04 4.                                      
  92NB  L 480                                                                    
- 92NB  G 123         31                                                         
+ 92NB  G 123         31        D                                                
  92NB CG           A2=-0.17 4, A4=-0.06 7.                                      
- 92NB  G 194         81        D                                                
+ 92NB  G 194         81                                                         
  92NB  L 501                                                                    
  92NB  G 501         91        D                                                
  92NB CG           A2=-0.27 3, A4=+0.12 5.                                      
@@ -1403,14 +1524,18 @@
  92NB  G 1444        5       LT                                                 
  92NB  L 2087                                                                   
  92NB  G 2087        100                                                        
- 92NB CG           A2=-0.10 3, A4=-0.06 4.                                      
+ 92NB CG           A2=-0.10 3, A4=-0.06 4; VERY DIFFERENT FROM G(|q) FROM       
+ 92NB2CG (7LI,3NG) WHICH LEADS TO THE ADOPTED Q+O ASSIGNMENT.                   
  92NB  L 2203                                                                   
  92NB  G 116         24                                                         
- 92NB CG           A2=-0.02 7, A4=+0.05 9.                                      
+ 92NB CG           A2=-0.02 7, A4=+0.05 9; VERY DIFFERENT FROM G(|q) FROM       
+ 92NB2CG (7LI,3NG) WHICH IMPLIES A Q TRANSITION.                                
  92NB  L 2237                                                                   
  92NB  G 150         70                                                     &   
+ 92NB CG           A2=-0.11 1, A4=-0.02 2 for doublet.                          
  92NB  L 2289                                                                   
  92NB  G 2289        115                                                    A   
+ 92NB CG E         FROM FIG. 5 OF 1985RU08; 2287 IN TABLE ^I.                   
  92NB  L 3000                                                                   
  92NB  G 711         83                                                     D   
  92NB  G 763         21        D                                            D   
@@ -1422,8 +1547,8 @@
  92NB  G 471         45                                                     A   
  92NB CG           A2=+0.78 7, A4=+0.42 10 for doublet.                         
                                                                                 
- 92NB    92ZR(3HE,T)                   1985RU08                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    92ZR(3HE,T)                   1985RU08                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  E(3HE)=33.8 MEV; FWHM AP 35 KEV; |q(c.m.)|?5|'-50|'.                   
  92NB CL J         Proposed by authors based on microscopic DWBA analysis of    
  92NB2CL |s(|q); reproduction of shape of |s(|q) by theory is good              
@@ -1462,24 +1587,40 @@
  92NB  L 3115      10(3+,4+)                                                    
  92NB  L 9010      20 0+                                                    F   
                                                                                 
- 92NB    93NB(G,N)                     1978BA18                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    93NB(G,N)                     1978BA18                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  Other: 1958DU80.                                                       
  92NB C  1978BA18: 40, 20 MEV bremsstrahlung endpoint energy; pulsed beam;      
  92NB2C  low energy photon detector; measured E(90G), IG, I(XK), beam-G         
  92NB3C  delayed coin.                                                          
- 92NB  L 135.5      4 (2)+             10.15 D   2                              
- 92NB CL E,J,T     from adopted levels.                                         
+ 92NB  L 135.5      4 (2)+             10.15 D   2                           M  
+ 92NB CL E,J,T     from Adopted Levels.                                         
  92NB  L 225.9      4 (2)-             5.9 US     2                             
  92NB CL E         90.4 KEV 2 G to 135.5 4 level.                               
- 92NB CL J         from adopted levels.                                         
+ 92NB CL J         from Adopted Levels.                                         
  92NB CL T         from 1978BA18. Other: 5.9 US 5 (1958DU80).                   
  92NB  G  90.4      2           E1                                              
  92NB CG E         from 1978BA18. Other: 88 5 (1958DU80).                       
  92NB CG M         from EKC=0.14 1 (1978BA18) based on I(90G)/I(XK)=10.3.       
                                                                                 
- 92NB    93NB(P,D)                     1984RU09,1968TA03         NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    93NB(P,PN)                    2009CH25                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
+ 92NB C  Optical pumping in an ion beam cooler buncher, laser spectroscopy      
+ 92NB2C  ^JYFL ^IGISOL facility                                                 
+ 92NB C  93NB beam was produced at E=33 MeV. A natural Nb foil                  
+ 92NB2C  provided stable ions as a spectroscopic reference. The reaction        
+ 92NB3C  products were mass analyzed in bunches while the central axis of the   
+ 92NB4C  ion beam cooler was illuminated by laser light. Measured magnetic      
+ 92NB6C  dipole moment, spectroscopic electric quadrupole moment and charge     
+ 92NB7C  radius from the hfs coefficients, using the known moments of 93NB      
+ 92NB8C  as a calibration.                                                      
+ 92NB  L 0            7+                                                        
+ 92NBM L MOMM1=+5.136 4 (2009CH25)$ MOME2=-0.35 3 (2009CH25)                    
+ 92NB CL           DAVRSQ({+91g}Nb,92NB)=+0.127 fm{+2} 3 (2009Ch25).            
+ 92NB CL J         FROM Adopted Levels.                                         
+                                                                                
+ 92NB    93NB(P,D)                     1984RU09,1968TA03         12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(93NB)=9/2+.                                                        
  92NB C  Other: 1964SW01.                                                       
  92NB C  1964SW01: E(p)=22 MEV, FWHM=30 KEV.                                    
@@ -1493,13 +1634,13 @@
  92NB CL E         From 1984RU09, unless noted otherwise. Authors report an     
  92NB2CL uncertainty of 8 to 12 KEV.                                            
  92NB CL S$LABEL=C2S                                                            
- 92NB CL S         C2S values are from DWBA analysis of 1984RU09 which          
+ 92NB CL S         C2S values are from DWBA analysis by 1984RU09 which          
  92NB2CL assumes 3s{-1/2}, 2d{-5/2}, 1g{-9/2} and either 2p{-3/2} or 2p{-1/2}   
  92NB3CL for L=0,2,4,1                                                          
  92NB4CL transfers, respectively, and includes finite range corrections and     
  92NB5CL bound state geometry different from that of relevant (d,t) analysis    
  92NB6CL (1971BH01), resulting in C2S values approximately half of those        
- 92NB7CL reported in 1971BH01. For L=1 transfers, 2p{-3/2} values are listed    
+ 92NB7CL reported by 1971BH01. For L=1 transfers, 2p{-3/2} values are listed    
  92NB8CL first, then 2p{-1/2}.                                                  
  92NB CL S(A)      1984RU09 obtain C2S(L=2)=0.014, C2S(L=4)=0.055 from          
  92NB2CL least-squares adjustment of the incoherent                             
@@ -1561,12 +1702,15 @@
  92NB  L 11.80E3   30(4)-                              1                    B   
  92NB3 L FLAG=E                                                                 
                                                                                 
- 92NB    93NB(D,T), (D,TG)             1971BH01                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    93NB(D,T), (D,TG)             1971BH01                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(93NB)=9/2+.                                                        
  92NB C  Other measurements: 1964SH04, 1964HA53.                                
  92NB C  1971BH01: E(d)=17,9 MEV; FWHM|?8 KEV; |q=7.5|'-52.5|';                 
  92NB2C  measured |s(E,|q), EG, t-G coin.                                       
+ 92NB CG RI        % photon branching from level.                               
+ 92NB CG E         Uncertainty not specified by authors.                        
+ 92NB CG RI(D)     From I(194G)/I(123G)=3.4 7.                                  
  92NB CL E         Authors' values.                                             
  92NB CL L         From DWBA analysis of |s(|q).                                
  92NB CL S$LABEL=C2S                                                            
@@ -1575,19 +1719,17 @@
  92NB3CL normalization factor=5. No finite                                      
  92NB4CL range corrections included [see comment on C2S values for              
  92NB5CL 93NB(P,D)].                                                            
- 92NB CL J         Deduced by authors on basis of G branching, assuming J|p=7+  
+ 92NB CL J         Deduced by authors on basis of G branching, assuming JPI=7+  
  92NB2CL for the GS                                                             
- 92NB CG RI        % photon branching from level.                               
- 92NB CG E         Uncertainty not specified by authors.                        
  92NB CL E(A)      Probable doublet with level spacing |>5 KEV.                 
  92NB CL E(C)      From (D,TG) data.                                            
  92NB CL L(B),S(B)$DWBA analysis performed only for pairs of levels in the      
  92NB2CL following cases: 2248 and 2255 levels (L=1, C2S=0.02), 2300 and 2311   
  92NB3CL levels (L=(1), C2S=0.02), 2502 and 2515 levels (L=1, C2S=0.02).        
- 92NB CG RI(D)     From I(194G)/I(123G)=3.4 7.                                  
  92NB CL E(F)      Weakly excited.                                              
  92NB PN                                                                     7  
- 92NB  L 0.0         [7+]                              2        0.74            
+ 92NB  L 0.0          7+                               2        0.74            
+ 92NB CL J         FROM Adopted Levels.                                         
  92NB  L 136.0     15 2+                               2        0.38        C   
  92NB  L 286.0     12 3+                               2        0.24        C   
  92NB  G 150         98      GT                                                 
@@ -1644,11 +1786,12 @@
  92NB  L 2951      15                                                           
  92NB  L 2963      15                                                           
                                                                                 
- 92NB    93NB(3HE,A)                   1977MO10                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    93NB(3HE,A)                   1977MO10                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  JPI(93NB)=9/2+.                                                        
  92NB C  E(3HE)=19.5 MEV, FWHM=30 KEV, |q=15|'-70|'.                            
  92NB2C  DWBA analysis of |s(|q).                                               
+ 92NB CL L         FROM DWBA ANALYSIS OF |s(|q).                                
  92NB CL S         Neutron pickup configuration is assumed to be                
  92NB2CL 2d{-5/2} for L=2 transitions and 1g{-9/2} for L=4 transitions.         
  92NB3CL Values are C2S normalized to yield same E|<501 multiplet strength as   
@@ -1656,7 +1799,7 @@
  92NB5CL comment on C2S under 93NB(P,D)].                                       
  92NB CL S$LABEL=C2S                                                            
  92NB CL E         Uncertainty not stated. |DE|<20 KEV assigned by evaluator    
- 92NB2CL in adopted levels when comparing data from different reactions or when 
+ 92NB2CL in Adopted Levels when comparing data from different reactions or when 
  92NB3CL level has been reported in this reaction alone. Reported E(level) lower
  92NB4CL than adopted value by 0 to 9 KEV for E(level) LE 1671, multiplets      
  92NB5CL excepted.                                                              
@@ -1707,8 +1850,8 @@
  92NB  L 4285                                                                   
  92NB  L 4355                                                                   
                                                                                 
- 92NB    94MO(D,A)                     1974SC32                  NDS00    200101
- 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 91, 423 (2000)$CUT=7-Nov-2000$     
+ 92NB    94MO(D,A)                     1974SC32                  12NDS    201210
+ 92NB  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92NB C  E(d)=12 MEV, FWHM=40 KEV, |q=25|'-140|'                                
  92NB C  DWBA analysis of low-lying states with one- and two-step               
  92NB2C  processes in zero-range approximation.                                 
@@ -1716,7 +1859,7 @@
  92NB2CL two-step process was essential for best description of shape of        
  92NB3CL |s(|q).                                                                
  92NB CL E         Uncertainty not stated. |DE|<20 KEV assigned by evaluator    
- 92NB2CL in adopted levels when comparing data from different reactions or when 
+ 92NB2CL in Adopted Levels when comparing data from different reactions or when 
  92NB3CL level reported in this reaction alone. Reported E(level) lower than    
  92NB4CL adopted value by 1 to 8 KEV for E(level) LE 1303.                      
  92NB  L 0                                             (6)                      
