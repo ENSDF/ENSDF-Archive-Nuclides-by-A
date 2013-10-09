@@ -1,9 +1,8 @@
-253MD    ADOPTED LEVELS                                          06NDS    200607
-253MD  H TYP=ERR$AUT=B. Singh$DAT=7-Sep-2011$COM=Changed JPI (GS)$              
-253MD  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253MD2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
-253MD  Q -3170     SY 7400   SY 2810   SY 7700   SY    2003AU03                 
-253MD CQ           Estimated DQ-=230, DSN=280, DSP=210, DQA=210 (2003Au03)      
+253MD    ADOPTED LEVELS                                          13NDS    201309
+253MD  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253MD2 H CUT=1-Mar-2012$                                                        
+253MD  Q -3185     SY 7407   SY 2932   SY 7573   8     2012WA38                 
+253MD CQ $2012Wa38: Estimated DQ-=32, DSN=134, DSP=32                           
 253MD C                                                                         
 253MD C  Calculations:                                                          
 253MD C  Ground state properties: 1997Mo25, 1995Mo29, 2004PA40                  
@@ -11,44 +10,79 @@
 253MD C  Half-lives for alpha and beta decay: 1997Mo25                          
 253MD C                                                                         
 253MD C  1994Cw02 have calculated the following single-particle level sequence: 
-253MD2C  GS 1/2[521], 0.29 MEV 7/2[514], 0.44 MEV 7/2[633], 0.51 MEV 9/2[624],  
-253MD3C  0.83 MEV 3/2[521]                                                      
+253MD2C  GS, 1/2[521]; 0.29 MEV, 7/2[514]; 0.44 MEV, 7/2[633];                  
+253MD3C  0.51 MEV, 9/2[624]; 0.83 MEV, 3/2[521].                                
 253MD  XA257LR A DECAY                                                          
+253MD  XB253NO EC DECAY                                                         
 253MD CL E(A)      From 257LR ALPHA decay                                       
 253MD  L 0             (7/2-)            6 M     +12-3                          
 253MD2 L %EC+%B+ LE 100$ %A GE 0                                                
-253MDX L XREF=A                                                                 
-253MD CL           %EC: for %EC=100 LOGFT AP 5.3                                
+253MDX L XREF=AB                                                                
+253MD CL J$CONF=7/2[514] (2011An13) based on EC decay to 253FM,                 
+253MD2CL LOGFT AP 5.3                                                           
 253MD CL %A        ALPHA decay of 253MD not observed following: ES(A,XN)        
 253MD2CL (1971Ho16); 243AM(13C,3N) ion chem (1992Ka08).                         
-253MD CL J$from 2005He27. CONF=7/2[514]                                         
-253MD CL T$6.4 +11.6-3.6, the disintegration constant determined from           
+253MD CL T$6.45 min {I+11.6-3.6}, the disintegration constant determined from   
 253MD2CL the growth of daughter, 253FM (1992Ka08)                               
-253MD  L   60      30                                                       A   
+253MD  L  60       30                                                       A   
 253MDX L XREF=A                                                                 
-253MD CL J$ favored ALPHA decay from 257LR. See 257LR adopted levels            
-253MD2CL for possible assignments.                                              
-253MD  L  125      30                                                       A   
-253MDX L XREF=A                                                                 
+253MD  L 1000      GE                                                           
+253MDX L XREF=B                                                                 
+253MD cL $ Strong |g rays are observed at 394.2 and 453.5 keV, in coin          
+253MD2cL with Md K x rays and conversion electrons between 40 to 400 keV.       
+253MD3cL The two |g rays are not in mutual coincidence (2011An13)               
                                                                                 
-253MD    257LR A DECAY                 1971ES01,1976BEYM         06NDS    200607
-253MD  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253MD2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
-257LR  P 0                             0.646 S   25              9010     SY    
+253MD    253NO EC DECAY                2011AN13                  13NDS    201309
+253MD  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253MD2 H CUT=1-Mar-2012$                                                        
+253MD c  {+253}No produced by {+207}Pb({+48}Ca,2n) E({+48}Ca)=218.4 MeV from    
+253MD2c  ECR-ion source of the UNILAC at GSI. Target={+207}Pb of thickness 418  
+253MD3c  |mg/cm{+2} enriched to 98.9% evaporated on a 40 |mg/cm{+2} carbon      
+253MD4c  backing. Evaporation residues (ERs) separated by velocity filter SHIP, 
+253MD5c  implantation events detected by position-sensitive 16-strip PIPS       
+253MD6c  detector in the focal plane of SHIP. |g-rays detected using a four     
+253MD7c  crystal Ge-clover detector, calibrated with {+133}Ba and {+152}Eu with 
+253MD8c  estimated accuracy of |+0.3 keV. Measured E|g, I|g, |g|g coin,         
+253MD9c  |g(ce) coin, (Md K x rays)|g coin, (x rays)(ce) coin                   
+253MD cG E(A)$ One possibility is that the two gamma rays decay from the        
+253MD2cG level, one to the ground state and the other to a low-lying 9/2-       
+253MD3cG member of K|p=7/2- g.s. band                                           
+253NO  P 0            (9/2-)            1.62 M   15             3186      32    
+253NO cP J,T$ From Adopted Levels for {+253}No                                  
+253NO cP QP$ From systematics (2011AuZZ)                                        
+253MD  N                       0.45    3                                        
+253MD CN BR$%EC+%B+=45 3 based on evaluation of |a decay of {+257}Rf to         
+253MD2cN {+253}No (2011An13)                                                    
+253MD  G 394.2                                                              A   
+253MD  G 453.5                                                              A   
+253MD  L 0            (7/2-)                                                    
+253MD cL $ Configuration=7/2[514] (2011An13) based on decay to {+253}Fm         
+253MD  L 1000      GE                                                          ?
+253MD cL $ Strong |g rays are observed at 394.2 and 453.5 keV, in coin          
+253MD2cL with Md K x rays and conversion electrons between 40 to 400 keV.       
+253MD3cL The two |g rays are not in mutual coincidence                          
+253MD  E                                                                        
+                                                                                
+253MD    257LR A DECAY                 1971ES01,1976BEYM         13NDS    201309
+253MD  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253MD2 H CUT=1-Mar-2012$                                                        
+253MD D  Modified by E. Browne (May 9, 2012).                                   
+257LR  P 0                             4 S       AP              9010     30    
+257LR CP T$From 2009Qi04, 1997He29.                                             
+257LR CP QP$From 2012Wa38, DQA=30 SY                                            
 253MD  N                        1.0                                             
 253MD C  2004Ga29: Measured EA. The results are in general agreement with       
 253MD2C  earlier measurements.                                                  
 253MD C  1971Es01: 257LR produced by heavy ion (11B,12C,13C,14N,15N,16O)        
 253MD2C  bombardment on 246CM, 249BK, 249CF and 250CF. Measured EA, IA.         
 253MD C  1976BeYM, 1976BeZY: produced by 249CF(15N,A3N). Measured EA, IA.       
-253MD CL E$  Calculated from QA=9010 30 (from systematics, 2003Au03)            
-253MD2CL and EA.                                                                
-253MD CA $ QA(257LR)=9010 SY with estimated DQA=30 (2003Au03)                   
-253MD CA E$  From 1976BeYM                                                      
+253MD CA $ QA(257LR)=9010 SY with estimated DQA=30 (2012Wa38)                   
+253MD CA E$  From 1971Es01                                                      
 253MD CA IA$ Weighted average of measurements by 1976BeYM and 1971Es01          
 253MD CA HF        R0(253MD)=1.466 7                                            
-253MD  L    60     30                                                           
-253MD  A 8861      12 82     2   1.54  10                                       
-253MD  L   125     30                                                           
-253MD  A 8796      13 18     2   4.5   6                                        
+253MD  L    0                                                                   
+253MD  A 8870      20 82     2   7     AP                                       
+253MD  L   60      30                                                           
+253MD CL E$  Deduced from (E|a0 - E|a1) X 257/253 = 60 30                       
+253MD  A 8810      20 18     2   19    AP                                       
                                                                                 
