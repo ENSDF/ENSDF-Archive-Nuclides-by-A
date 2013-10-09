@@ -1,9 +1,9 @@
-253NO    ADOPTED LEVELS, GAMMAS                                  06NDS    200607
-253NO  H TYP=MOD$AUT=B. Singh$DAT=7-Sep-2011$COM=added 31 US  isoer$            
-253NO  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253NO2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
-253NO  Q -4220     SY 6490   SY 3450   SY 8421   8     2003AU03                 
-253NO CQ           Estimated DQ-=250, DSN=100, DSP=220 (2003Au03)               
+253NO    ADOPTED LEVELS, GAMMAS                                  13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+253NO  Q -4217     SY 6584   12 3440   SY 8414   4     2012WA38                 
+253NO CQ           Estimated DQ-=202, DSP=131 (2012Wa38)                        
 253NO C                                                                         
 253NO C  Calculations, compilations:                                            
 253NO C  GS properties: 1997Mo25, 1995Mo29, 2005PA73                            
@@ -11,131 +11,520 @@
 253NO C  Single-particle NILSSON levels: 1994Cw02, 2005PA73                     
 253NO C                                                                         
 253NO C  1994Cw02 have calculated the following single-particle level sequence: 
-253NO2C  GS 9/2[734], 0.24 MEV 7/2[624], 0.41 MEV 5/2[622], 0.67 MEV 1/2[620],  
-253NO3C  0.80 MEV 3/2[622], 0.95 MEV 7/2[613], 1.00 MEV 11/2[725],              
-253NO4C  1.50 MEV 9/2[615]                                                      
+253NO2C  GS, 9/2[734]; 0.24 MEV, 7/2[624]; 0.41 MEV, 5/2[622]; 0.67 MEV,        
+253NO3C  1/2[620]; 0.80 MEV, 3/2[622]; 0.95 MEV, 7/2[613]; 1.00 MEV, 11/2[725]; 
+253NO4C  1.50 MEV, 9/2[615]                                                     
 253NO C  2005PA73 have calculated the following single-particle level sequence: 
-253NO2C  GS 9/2[734], 0.20 MEV 7/2[624], 0.32 MEV 5/2[622], 0.66 MEV 1/2[620],  
-253NO3C  0.71 MEV 1/2[501],                                                     
-253NO  XA257RF A DECAY (4.7 S)                                                  
-253NO  XB257RF A DECAY (3.9 S)                                                  
+253NO2C  GS, 9/2[734]; 0.20 MEV, 7/2[624]; 0.32 MEV, 5/2[622];                  
+253NO3C  0.66 MEV, 1/2[620]; 0.71 MEV, 1/2[501].                                
+253NO  XA257RF A DECAY (4.4 S)                                                  
+253NO  XB257RF A DECAY (4.1 S)                                                  
 253NO  XC207PB(48CA,2NG)                                                        
-253NO CL E$Uncertainty in DE does not include the uncertainty in x.             
+253NO  XD253NO IT DECAY (706 US)                                                
+253NO  XE253NO IT DECAY (627 US)                                                
 253NO CL J$ For additional possible JPI and band assignments by 1997He29        
-253NO2CL see the 257RF A DECAY (4.7 S)                                          
+253NO2CL see the 257RF A DECAY (4.4 S)                                          
 253NO3CL data set. These assignments have not been adopted here, because        
 253NO4CL the ALPHA decay HF are not in agreement with the proposed orbitals.    
-253NO CL BAND(D)$Band 9/2-[734]                                                 
-253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP -95 KEV                                
-253NO CL BAND(B)$Band 5/2+[622]                                                 
-253NO CL BAND(A)$Band 7/2+[624], |a=+1/2.                                       
-253NO2CL The 9/2 and 13/2 members of the band are also expected. The 9/2 band   
-253NO3CL head may decay via 353G while the 13/2+ level may decay by 355G .      
-253NO2cL Alternate band configurations=9/2[734], 5/2[622], and 1/2[620].        
-253NO3cL 7/2[624] is favored as its positive g{-K} value ensures detectable E2  
-253NO4cL transitions with small |a(exp)'s (in agreement with experimental       
-253NO5cL spectra of 2005Re14).                                                  
-253NO CL BAND(C)$Band 7/2+[624], |a=-1/2.                                       
-253NO2CL The 7/2 and 11/2 members of the band are also expected. The 7/2 band   
-253NO3CL head may decay to GS via 355G.                                         
-253NO4CL Alternate band configurations are 9/2[734],5/2[622], and 1/2[620] but  
-253NO3cL 7/2[624] is favored as its positive g{-K} value ensures detectable E2  
-253NO4cL transitions with small |a(exp)'s (in agreement with experimental       
-253NO5cL spectra of 2005Re14).                                                  
-253NO cL J$ For 7/2+[624] bands JPI deduced from rotational model fit of spins  
+253NO cL J$ For 7/2+[624] bands J|p deduced from rotational model fit of spins  
 253NO2CL and (kinetic and                                                       
 253NO2cL dynamic) moments of inertia (1999Re02)                                 
-253NO  L   0.0         (9/2-)          1.62 M    15                         D   
-253NO2 L %A LE 100$ %EC+%B+ GE 0                                                
-253NOX L XREF=B                                                                 
+253NO cL BAND(A)$ |n9/2[734], |a=+1/2                                           
+253NO cL BAND(a)$ |n9/2[734], |a=-1/2                                           
+253NO CL BAND(B)$ K|p=15/2- band,|a=-1/2.                                       
+253NO2CL Configuration=|p7/2[514]~#|p1/2[521]~#|n9/2[734];                      
+253NO3CL from the anology to neighboring {+254}No                               
+253NO CL BAND(b)$ K|p=15/2- band,|a=+1/2.                                       
+253NO2CL Configuration=|p7/2[514]~#|p1/2[521]~#|n9/2[734];                      
+253NO3CL from the anology to neighboring {+254}No                               
+253NO CL E$From least-squares fit to EG assuming |DE|g=1 KEV                    
+253NO cG E(X)$ Unresolved multiplet                                             
+253NO  L 0            (9/2-)           1.62 M    15                         A   
+253NOX L XREF=ABCDE                                                             
+253NO2 L %A=45 3$ %EC+%B+=55 3 (2011An13)                                       
+253NO CL %A$OTHER: %A=47 8, %EC+B+=53 8 (2009QI04)                              
 253NO CL %A$ only ALPHA decay observed.                                         
 253NO CL %EC$ from LOGFT AP 6, T(EC) AP 10 M                                    
 253NO CL J$ from analogy with ^N=151 nuclei (245PU,247CM,249CF,251FM).          
-253NO2CL Tentative CONF= 9/2[734] (2004HE23,2002HE24,2002Bu04,                  
-253NO3CL 2001Du02,2004HE28).                                                    
+253NO2CL Tentative CONF= 9/2[734] (2004HE23,2002HE24,2002Bu04,2001Du02,2004HE28)
 253NO CL T$ weighted average of 95 S 10 (1967Mi03) and 105 S 20                 
 253NO2CL (1967Gh01,1971GhZV).                                                   
-253NO  L  54       14 (11/2-)                                               D   
-253NOX L XREF=B                                                                 
-253NO CL J$ probably member of rotational band                                  
-253NO  L 167       3 5/2+              31.1 US   21                          M1 
-253NOX L XREF=C                                                                 
-253NO CL E$Level first reported by 1973BE33 in 257RF A decay.                   
-253NO cL T$ measured by 2007Lo11                                                
-253NO cL J$ Configuration=5/2[622]                                              
-253NO  G 167       3 100       M2                       51.6  8                 
-253NO cG E,RI$ from 2007Lo11                                                    
-253NO CG M$ from EKC/(ELC+EMC+EN+C)=1.3 2, ELC/(EMC+EN+C)=2.8 5 (2007Lo11)      
-253NO cG CC$ from BrIcc code.                                                   
-253NO  L  0.0+X                                                                 
+253NO  L 64.0      10 (11/2-)                                               a   
+253NOX L XREF=BCD                                                               
+253NO  G 64                                                                     
+253NO  L 132.8     16 (13/2-)                                               A  ?
+253NOX L XREF=CD                                                                
+253NO  G 70                                                                    ?
+253NO  G 132                                                                   ?
+253NO  L 167.5      55/2+              31.1 US   21                          M1 
+253NOX L XREF=ACDE                                                              
+253NO CL T$from 2007Lo11. Other value: 31.3 US 41 (2010St14).                   
+253NO CL J$CONF=(N,5/2[622]) (2007Lo11)                                         
+253NO  G 167.5     5 100.0     M2                      51.1   9                 
+253NOS G KC=28.5 5$LC=16.3 3$MC=4.55 9$NC+=1.74 4                               
+253NOS G NC=1.317 25$OC=0.353 7$PC=0.0660 13$QC=0.00322 6                       
+253NOB G BM2W=0.0036 3                                                          
+253NO  L 220.0     15 (15/2-)                                               a   
+253NOX L XREF=CD                                                                
+253NO  G 86                    M1                      20.1                    ?
+253NOS G LC=15.02 21$MC=3.73 6$NC+=1.391 20                                     
+253NOS G NC=1.051 15$OC=0.282 4$PC=0.0550 8$QC=0.00296 5                        
+253NO  G 156            1.0E2 3E2                      4.33                     
+253NOS G KC=0.1077 15$LC=3.02 5$MC=0.875 13$NC+=0.326 5                         
+253NOS G NC=0.251 4$OC=0.0648 9$PC=0.01048 15$QC=6.02E-5 9                      
+253NO  L 258.2     12                                                           
 253NOX L XREF=A                                                                 
-253NO CL E$ X=120 14. If the highest energy ALPHA groups of both 4.7 s          
-253NO2CL and 3.9 s isomers in 257RF go to the GS                                
-253NO  L 39+X      13                                                           
+253NO  G 90.7                                                                   
+253NO  L 317.5     16 (17/2-)                                               A   
+253NOX L XREF=CD                                                                
+253NO  G 98             1.0E2 3M1                      13.78                    
+253NOS G LC=10.28 15$MC=2.55 4$NC+=0.952 14                                     
+253NOS G NC=0.719 10$OC=0.193 3$PC=0.0376 6$QC=0.00202 3                        
+253NO  G 184               7317E2                      2.19                     
+253NOS G KC=0.1304 19$LC=1.473 21$MC=0.425 6$NC+=0.1585 23                      
+253NOS G NC=0.1219 17$OC=0.0315 5$PC=0.00513 8$QC=3.50E-5 5                     
+253NO  L 427.7     16 (19/2-)                                               a   
+253NOX L XREF=CD                                                                
+253NO  G 110            1.0E2 4M1                      9.86                     
+253NOS G LC=7.35 11$MC=1.83 3$NC+=0.681 10                                      
+253NOS G NC=0.514 8$OC=0.1382 20$PC=0.0269 4$QC=0.001446 21                     
+253NO  G 208              10018E2                      1.346                    
+253NOS G KC=0.1272 18$LC=0.874 13$MC=0.251 4$NC+=0.0937 14                      
+253NOS G NC=0.0720 10$OC=0.0186 3$PC=0.00306 5$QC=2.39E-5 4                     
+253NO  L 450.9     12 (1/2+)                                                    
 253NOX L XREF=A                                                                 
-253NO  L 125+X     14 (5/2+)                                                B   
+253NO  G 283.4                 E2                      0.438                    
+253NOS G KC=0.0946 14$LC=0.247 4$MC=0.0703 10$NC+=0.0262 4                      
+253NOS G NC=0.0201 3$OC=0.00522 8$PC=0.000874 13$QC=9.88E-6 14                  
+253NO  L 551.2     17 (21/2-)                                               A   
+253NOX L XREF=CD                                                                
+253NO  G 123.5                 M1                      7.06                     
+253NOS G LC=5.27 8$MC=1.308 19$NC+=0.487 7                                      
+253NOS G NC=0.368 6$OC=0.0989 14$PC=0.0193 3$QC=0.001034 15                     
+253NO  G 233.5            10011E2                      0.869                    
+253NOS G KC=0.1169 17$LC=0.540 8$MC=0.1546 22$NC+=0.0577 8                      
+253NOS G NC=0.0443 7$OC=0.01147 16$PC=0.00190 3$QC=1.697E-5 24                  
+253NO  L 670          (1/2+)                                                    
 253NOX L XREF=A                                                                 
-253NO  L 168+X     14 (7/2+)                                                B   
-253NOX L XREF=A                                                                 
-253NO  L 209+X     14 (9/2+)                                                B   
-253NOX L XREF=A                                                                 
-253NO  L 319+X     14                                                          ?
-253NOX L XREF=A                                                                 
-253NO  L 630+X     14 (1/2+)                                                    
-253NOX L XREF=A                                                                 
-253NO CL J$ favored ALPHA decay from (1/2+) 257RF                               
-253NO  L Y            (13/2+)                                               A   
+253NO cL $ 1/2[620] state                                                       
+253NO  L 686.7     18 (23/2-)                                               a   
+253NOX L XREF=CD                                                                
+253NO  G 135.5             2011M1                      5.41                     
+253NOS G LC=4.03 6$MC=1.002 14$NC+=0.373 6                                      
+253NOS G NC=0.282 4$OC=0.0757 11$PC=0.01474 21$QC=0.000791 11                   
+253NO  G 259              10020E2                      0.598                    
+253NOS G KC=0.1052 15$LC=0.354 5$MC=0.1010 15$NC+=0.0377 6                      
+253NOS G NC=0.0289 4$OC=0.00750 11$PC=0.001247 18$QC=1.264E-5 18                
+253NO  L 834.2     18 (25/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO cL E$unobserved intraband (E2) |g between 13/2 and                        
-253NO2cL 9/2 levels is expected to be heavily converted                         
-253NO  L Z            (15/2+)                                               C   
+253NO  G 147.5                 M1                      4.24                     
+253NOS G LC=3.16 5$MC=0.785 11$NC+=0.292 4                                      
+253NOS G NC=0.221 3$OC=0.0593 9$PC=0.01155 17$QC=0.000619 9                     
+253NO  G 283              10018E2                      0.440                    
+253NOS G KC=0.0947 14$LC=0.249 4$MC=0.0707 10$NC+=0.0264 4                      
+253NOS G NC=0.0202 3$OC=0.00525 8$PC=0.000878 13$QC=9.92E-6 14                  
+253NO  L 934.5     15 (15/2-)                                               B   
+253NOX L XREF=D                                                                 
+253NO  G 714.3     5 42      8 M1                      0.228                    
+253NOS G KC=0.1762 25$LC=0.0386 6$MC=0.00955 14$NC+=0.00355 5                   
+253NOS G NC=0.00268 4$OC=0.000721 11$PC=0.0001401 20$QC=7.44E-6 11              
+253NO  G 801.8     4 100     18M1                      0.1664                   
+253NOS G KC=0.1287 19$LC=0.0282 4$MC=0.00696 10$NC+=0.00259 4                   
+253NOS G NC=0.00196 3$OC=0.000525 8$PC=0.0001021 15$QC=5.42E-6 8                
+253NO  L 994.2     19 (27/2-)                                               a   
 253NOX L XREF=C                                                                 
-253NO cL E$unobserved intraband (E2) |g between 15/2 and                        
-253NO2cL 11/2 levels is expected to be heavily converted                        
-253NO  L Y+207        (17/2+)                                               A   
+253NO  G 160               20 6M1                      14.42                    
+253NOS G KC=11.06 16$LC=2.51 4$MC=0.622 9$NC+=0.232 4                           
+253NOS G NC=0.1751 25$OC=0.0470 7$PC=0.00915 13$QC=0.000490 7                   
+253NO  G 307.5          1.0E2 3E2                      0.335                    
+253NOS G KC=0.0851 12$LC=0.180 3$MC=0.0509 8$NC+=0.0190 3                       
+253NOS G NC=0.01457 21$OC=0.00379 6$PC=0.000637 9$QC=7.96E-6 12                 
+253NO  L 1022.6    16 (17/2-)                                               b   
+253NOX L XREF=D                                                                 
+253NO  G 87.7      5  100      M1(+E2)                 39     20                
+253NOS G LC=28 14$MC=8 5$NC+=2.9 16                                             
+253NOS G NC=2.2 13$OC=0.6 4$PC=0.10 5$QC=0.0017 12                              
+253NO  L 1122.0    16 (19/2-)                                               B   
+253NOX L XREF=D                                                                 
+253NO  G 98.6      6 100     24M1(+E2)                 24     11                
+253NOS G LC=17 7$MC=4.8 23$NC+=1.8 9                                            
+253NOS G NC=1.4 7$OC=0.35 17$PC=0.060 23$QC=0.0012 9                            
+253NO  G 188.6     8 56      18E2                      1.98   5                 
+253NOS G KC=0.1307 19$LC=1.32 3$MC=0.382 9$NC+=0.142 4                          
+253NOS G NC=0.110 3$OC=0.0283 7$PC=0.00462 11$QC=3.24E-5 7                      
+253NO  L 1165.2    19 (29/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO  G 207                                                                   ?
-253NO  L Z+234        (19/2+)                                               C   
+253NO  G 171               30 7M1                      11.97                    
+253NOS G KC=9.19 13$LC=2.07 3$MC=0.514 8$NC+=0.192 3                            
+253NOS G NC=0.1448 21$OC=0.0389 6$PC=0.00756 11$QC=0.000405 6                   
+253NO  G 331              10022E2                      0.265                    
+253NOS G KC=0.0769 11$LC=0.1358 19$MC=0.0383 6$NC+=0.01429 20                   
+253NOS G NC=0.01095 16$OC=0.00285 4$PC=0.000482 7$QC=6.59E-6 10                 
+253NO  L 1232.1    16 (21/2-)                                               b   
+253NOX L XREF=D                                                                 
+253NO  G 110.0     5 67      15M1(+E2)                 15     6                 
+253NOS G LC=11 4$MC=3.0 12$NC+=1.1 5                                            
+253NOS G NC=0.9 4$OC=0.23 9$PC=0.038 12$QC=0.0008 7                             
+253NO  G 209.5     3 100     25E2                      1.309                    
+253NOS G KC=0.1267 18$LC=0.848 13$MC=0.244 4$NC+=0.0909 14                      
+253NOS G NC=0.0699 11$OC=0.0181 3$PC=0.00297 5$QC=2.34E-5 4                     
+253NO  L 1346.7    20 (31/2-)                                               a   
 253NOX L XREF=C                                                                 
-253NO  G 234                                                                    
-253NO  L Y+466        (21/2+)                                               A   
+253NO  G 181.5             24 7M1                      10.11                    
+253NOS G KC=7.77 11$LC=1.748 25$MC=0.434 6$NC+=0.1617 23                        
+253NOS G NC=0.1221 17$OC=0.0328 5$PC=0.00638 9$QC=0.000341 5                    
+253NO  G 352.5            10014E2                      0.219                    
+253NOS G KC=0.0704 10$LC=0.1073 15$MC=0.0302 5$NC+=0.01125 16                   
+253NOS G NC=0.00862 12$OC=0.00224 4$PC=0.000382 6$QC=5.62E-6 8                  
+253NO  L 1352.0    18 (23/2-)                                               B   
+253NOX L XREF=D                                                                 
+253NO  G 120                                                                    
+253NO  G 230                                                                    
+253NO  L 1541.7    20 (33/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO  G 259                                                                    
-253NO  L Z+518        (23/2+)                                               C   
+253NO  G 195               18 6M1                      8.26                     
+253NOS G KC=6.35 9$LC=1.426 20$MC=0.354 5$NC+=0.1318 19                         
+253NOS G NC=0.0996 14$OC=0.0267 4$PC=0.00520 8$QC=0.000278 4                    
+253NO  G 376.5            10013E2                      0.181                    
+253NOS G KC=0.0639 9$LC=0.0843 12$MC=0.0236 4$NC+=0.00880 13                    
+253NOS G NC=0.00674 10$OC=0.001757 25$PC=0.000300 5$QC=4.78E-6 7                
+253NO  L 1744.7    21 (35/2-)                                               a   
 253NOX L XREF=C                                                                 
-253NO  G 284                                                                    
-253NO  L Y+775        (25/2+)                                               A   
+253NO  G 203               39 9M1                      7.38                     
+253NOS G KC=5.67 8$LC=1.272 18$MC=0.316 5$NC+=0.1176 17                         
+253NOS G NC=0.0888 13$OC=0.0239 4$PC=0.00464 7$QC=0.000248 4                    
+253NO  G 398            1.0E2 3E2                      0.1544                   
+253NOS G KC=0.0589 9$LC=0.0691 10$MC=0.0193 3$NC+=0.00719 10                    
+253NOS G NC=0.00550 8$OC=0.001435 20$PC=0.000246 4$QC=4.19E-6 6                 
+253NO  L 1962.7    21 (37/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO  G 309                                                                    
-253NO  L Z+852        (27/2+)                                               C   
+253NO  G 218                   M1                      6.03                     
+253NOS G KC=4.64 7$LC=1.040 15$MC=0.258 4$NC+=0.0961 14                         
+253NOS G NC=0.0726 11$OC=0.0195 3$PC=0.00379 6$QC=0.000202 3                    
+253NO  G 421              10016E2                      0.1324                   
+253NOS G KC=0.0541 8$LC=0.0567 8$MC=0.01575 22$NC+=0.00587 9                    
+253NOS G NC=0.00449 7$OC=0.001173 17$PC=0.000202 3$QC=3.67E-6 6                 
+253NO  L 2184.7    22 (39/2-)                                               a   
 253NOX L XREF=C                                                                 
-253NO  G 334                                                                    
-253NO  L Y+1130       (29/2+)                                               A   
+253NO  G 222               4217M1                      5.73                     
+253NOS G KC=4.41 7$LC=0.988 14$MC=0.245 4$NC+=0.0912 13                         
+253NOS G NC=0.0689 10$OC=0.0185 3$PC=0.00360 5$QC=0.000192 3                    
+253NO  G 440              10017E2                      0.1177                   
+253NOS G KC=0.0506 7$LC=0.0486 7$MC=0.01348 19$NC+=0.00503 7                    
+253NOS G NC=0.00384 6$OC=0.001004 14$PC=0.0001739 25$QC=3.31E-6 5               
+253NO  L 2423.7    23 (41/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO  G 355                                                                *   
-253NO  L Z+1229       (31/2+)                                               C   
+253NO  G 239                   M1                      4.66                 X  ?
+253NOS G KC=3.58 5$LC=0.802 12$MC=0.199 3$NC+=0.0741 11                         
+253NOS G NC=0.0560 8$OC=0.01503 21$PC=0.00292 4$QC=0.0001559 22                 
+253NO  G 461              10020E2                      0.1043                   
+253NOS G KC=0.0471 7$LC=0.0415 6$MC=0.01146 16$NC+=0.00427 6                    
+253NOS G NC=0.00327 5$OC=0.000854 12$PC=0.0001485 21$QC=2.98E-6 5               
+253NO  L 2665.7    23 (43/2-)                                               a   
 253NOX L XREF=C                                                                 
-253NO  G 377                                                                    
-253NO  L Y+1528       (33/2+)                                               A   
+253NO  G 242               4416M1                      4.50                     
+253NOS G KC=3.46 5$LC=0.774 11$MC=0.192 3$NC+=0.0715 10                         
+253NOS G NC=0.0540 8$OC=0.01451 21$PC=0.00282 4$QC=0.0001505 21                 
+253NO  G 481              10020E2                      0.0937                   
+253NOS G KC=0.0441 7$LC=0.0360 5$MC=0.00991 14$NC+=0.00369 6                    
+253NOS G NC=0.00282 4$OC=0.000739 11$PC=0.0001290 18$QC=2.70E-6 4               
+253NO  L 2925.7    25 (45/2-)                                               A   
 253NOX L XREF=C                                                                 
-253NO  G 398                                                                    
-253NO  L Z+1646       (35/2+)                                               C   
+253NO  G 260                   M1                      3.68                 X  ?
+253NOS G KC=2.83 4$LC=0.633 9$MC=0.1569 22$NC+=0.0584 9                         
+253NOS G NC=0.0441 7$OC=0.01185 17$PC=0.00230 4$QC=0.0001229 18                 
+253NO  G 502              10025E2                      0.0843                   
+253NOS G KC=0.0413 6$LC=0.0313 5$MC=0.00858 12$NC+=0.00320 5                    
+253NOS G NC=0.00244 4$OC=0.000640 9$PC=0.0001121 16$QC=2.46E-6 4                
+253NO  L 3183         (47/2-)                                               a  ?
 253NOX L XREF=C                                                                 
-253NO  G 417                                                                    
-253NO  L Y+1964       (37/2+)                                               A   
+253NO  G 259                   M1                      3.72                 X  ?
+253NOS G KC=2.86 4$LC=0.640 9$MC=0.1586 23$NC+=0.0591 9                         
+253NOS G NC=0.0446 7$OC=0.01198 17$PC=0.00233 4$QC=0.0001242 18                 
+253NO  G 519              10025E2                      0.0778                  ?
+253NOS G KC=0.0392 6$LC=0.0281 4$MC=0.00768 11$NC+=0.00286 4                    
+253NOS G NC=0.00219 3$OC=0.000573 8$PC=0.0001007 14$QC=2.28E-6 4                
+253NO  L 3465         (49/2-)                                               A  ?
 253NOX L XREF=C                                                                 
-253NO  G 436                                                                    
-253NO  L Z+2101       (39/2+)                                               C   
-253NOX L XREF=C                                                                 
-253NO  G 455                                                                    
+253NO  G 282                   M1                      2.93                 X  ?
+253NOS G KC=2.26 4$LC=0.504 7$MC=0.1249 18$NC+=0.0465 7                         
+253NOS G NC=0.0351 5$OC=0.00943 14$PC=0.00183 3$QC=9.77E-5 14                   
+253NO  G 541            1.0E2 4E2                      0.0705                  ?
+253NOS G KC=0.0367 6$LC=0.0246 4$MC=0.00671 10$NC+=0.00250 4                    
+253NOS G NC=0.00191 3$OC=0.000501 7$PC=8.82E-5 13$QC=2.09E-6 3                  
+253NO  L  0+X                  (19/2+)  706 US   24                          M2 
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NOX L XREF=CD                                                                
+253NO cL T$ from (ER)(|a) correlated events and mult-component fitting procedure
+253NO2cL of the decay curve (2011Lo06). This half-life either may be from       
+253NO3cL one isomer or a composite of two isomers,                              
+253NO6CL Other: 0.97 ms 21 (2007Lo11)                                           
+253NO cL J$ Possibly a high-K isomer with configuration=                        
+253NO2cL |p9/2[624]~#|p1/2[521]~#|n9/2[734]                                     
+253NO  L 1440+X                         627 US   5                           M3 
+253NOX L XREF=E                                                                 
+253NO CL T$From 2011An13. May be the same as the 0+X isomer.                    
+253NO  L  0+Y           (25/2+)        ?                                     M4?
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NOX L XREF=D                                                                 
+253NO cL J$ Possibly a high-K isomer with configuration=                        
+253NO2cL |p9/2[624]~#|p7/2[514]~#|n9/2[734]                                     
                                                                                 
-253NO    257RF A DECAY (4.7 S)         1997HE29                  06NDS    200607
-253NO  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253NO2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
-257RF  P 0.0          (1/2+)           4.7 S     3              9044      10    
-257RF CP QP        from EA (1997He29)                                           
-253NO  N                        0.88   2                                        
-253NO CN BR $ from 1997He29                                                     
+253NO    253NO IT DECAY (706 US)       2011LO06                  13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO C  From  207PB(48CA,2NG)                                                  
+253NO c  Beam: {+48}Ca with an average mid-target bombarding energy of          
+253NO2c  220 MeV. Target: 350|mg/cm{+2} and 680 |mg/cm{+2}, 96.2% enriched in   
+253NO3c  {+207}Pb, with 1.5|mg/cm{+2} Ti backing.                               
+253NO4c  The evaporation residues were separated by VASSILISSA separator and    
+253NO5c  implanted into the GABRIELA detection system at the focal plane of the 
+253NO6c  separator. GABRIELA consisted of four micro-channel plates to detect   
+253NO7c  the secondary electrons emitted due to the passage of separated        
+253NO8c  evaporation residues through thin mylar foil, 48|*48 strip             
+253NO9c  Double-sided silicon-strip detector to provide energy and time         
+253NO2c  information of the implanted evaporation residues, 32-strip silicon    
+253NO3c  detectors for the detection of internal conversion electrons and escape
+253NO4c  |a particles and a ring of six Compton suppressed EUROGAM Phase-I Ge   
+253NO5c  detectors placed around the focal plane and one unsuppressed Ge        
+253NO6c  detector, placed in a collinear geometry with respect to the beam line 
+253NO7c  to detect the |g-rays. Measured: E|g, I|g, x rays, ce, (x-ray)ce coin, 
+253NO8c  T{-1/2}. Deduced: {+253}No energy levels, mult, J|p                    
+253NO C  The x rays from the decay of 0.706 ms isomeric state: K{-|a2}=120.2 5  
+253NO2C  (I=19 4), K{-|a1}=127 5 (I=26 5), K{-|b1,|b3}=142.7 5 (I=13 3),        
+253NO3C  K{-|b2,|b4,|b5}=147.9 5 (I=4.7 14). Intensities were measured relative 
+253NO4c  to 100 for 801.8|g                                                     
+253NO c  Existence of a 0.7-ms isomer is confirmed through recoil-decay tagging 
+253NO2c  method, although, the energy of this isomer is not determined.         
+253NO  P  0+Z                           706 US   24                             
+253NO CL J$From 2011Lo06, unless otherwise stated                               
+253NO CL BAND(A)$ 9/2[734], GS BAND,|a+1/2                                      
+253NO CL BAND(a)$ 9/2[734], GS BAND,|a-1/2                                      
+253NO CL BAND(B)$ K|p=15/2- band,|a=-1/2.                                       
+253NO2CL Configuration=|p7/2[514]~#|p1/2[521]~#|n9/2[734];                      
+253NO3CL from the anology to neighboring {+254}No                               
+253NO CL BAND(b)$ K|p=15/2- band,|a=+1/2.                                       
+253NO2CL Configuration=|p7/2[514]~#|p1/2[521]~#|n9/2[734];                      
+253NO3CL from the anology to neighboring {+254}No                               
+253NO CL E$From least-squares fit to EG assuming |DE|g=1 KEV                    
+253NO CG E$From the decay of 706-|ms isomeric state (2011Lo06)                  
+253NO2CG (normalized to 100 for 801.8|g), unless otherwise stated               
+253NO CG E(X)$From figure 15 of 2011Lo06. |DE|g=1 keV by the evaluators.        
+253NO CG M$Deduced from rotational model equation taking into account measured  
+253NO2CG mult of several transitions in 2009He23, unless otherwise stated       
+253NO CG M(Y)$From 2009He23                                                     
+253NO PN                                                                     5  
+253NO  G 155       1 3.4     12                                                 
+253NO  G 254       1 3.7     13                                                 
+253NO  G 605.1     5 11      3                                                  
+253NO  G 613.8     5 8       2 M1                      0.344                    
+253NOS G KC=0.266 4$LC=0.0585 9$MC=0.01448 21$NC+=0.00538 8                     
+253NOS G NC=0.00407 6$OC=0.001092 16$PC=0.000212 3$QC=1.127E-5 16               
+253NO  G 704.2     5 10      3 M1                      0.237                    
+253NOS G KC=0.183 3$LC=0.0402 6$MC=0.00993 14$NC+=0.00369 6                     
+253NOS G NC=0.00279 4$OC=0.000749 11$PC=0.0001457 21$QC=7.73E-6 11              
+253NO  G 750       1 4.6     19                                                 
+253NO  G 779.3     4 11      3                                                  
+253NO  L 0.0          9/2-                                                  A   
+253NO cL $ Configuration=|n9/2[734]                                             
+253NO  L 64.0       8 (11/2-)                                               a   
+253NO  G 64                    M1                      47.7                 X   
+253NOS G LC=35.5 5$MC=8.85 13$NC+=3.30 5                                        
+253NOS G NC=2.49 4$OC=0.669 10$PC=0.1303 19$QC=0.00704 10                       
+253NO  L 139.0      8 (13/2-)                                               A   
+253NO  G 75                    M1                      30.0                 X   
+253NOS G LC=22.4 4$MC=5.56 8$NC+=2.07 3                                         
+253NOS G NC=1.566 22$OC=0.421 6$PC=0.0819 12$QC=0.00442 7                       
+253NO  G 139                   (E2)                    7.05                 X   
+253NOS G LC=5.05 7$MC=1.462 21$NC+=0.546 8                                      
+253NOS G NC=0.420 6$OC=0.1083 16$PC=0.01742 25$QC=8.97E-5 13                    
+253NO  L 167.0     105/2+              31.1 US   21                          M1 
+253NO cL J,T$from 2007Lo11                                                      
+253NO cL $ Configuration=|n5/2[622] (2007Lo11)                                  
+253NO  G 167                   M2                      51.6                     
+253NOS G KC=28.8 4$LC=16.45 23$MC=4.61 7$NC+=1.760 25                           
+253NOS G NC=1.333 19$OC=0.357 5$PC=0.0668 10$QC=0.00326 5                       
+253NO CG M$ from EKC/(ELC+EMC+ENC+)=1.3 2, ELC/(EMC+ENC+)=2.8 5 (2007Lo11)      
+253NOB G BM2W=0.0036 3                                                          
+253NO  L 226.1      9 (15/2-)                                               a   
+253NO  G 87                    (M1)                    19.5                 X   
+253NOF G FLAG=Y                                                                 
+253NOS G LC=14.52 21$MC=3.61 5$NC+=1.345 19                                     
+253NOS G NC=1.016 15$OC=0.273 4$PC=0.0532 8$QC=0.00286 4                        
+253NO  G 162                   (E2)                    3.69                 X   
+253NOS G KC=0.1170 17$LC=2.56 4$MC=0.740 11$NC+=0.276 4                         
+253NOS G NC=0.213 3$OC=0.0549 8$PC=0.00889 13$QC=5.31E-5 8                      
+253NO  L 324.5     10 (17/2-)                                               A   
+253NO  G 99                    (M1)                    13.38                Y   
+253NOS G LC=9.98 14$MC=2.48 4$NC+=0.924 13                                      
+253NOS G NC=0.698 10$OC=0.187 3$PC=0.0365 6$QC=0.00196 3                        
+253NO  G 185                   (E2)                    2.14                 Y   
+253NOF G FLAG=X                                                                 
+253NOS G KC=0.1306 19$LC=1.439 21$MC=0.415 6$NC+=0.1548 22                      
+253NOS G NC=0.1190 17$OC=0.0308 5$PC=0.00501 7$QC=3.44E-5 5                     
+253NO  L 434.3     11 (19/2-)                                               a   
+253NO  G 110                                                                X   
+253NO  G 208                   (E2)                    1.346                Y   
+253NOF G FLAG=X                                                                 
+253NOS G KC=0.1272 18$LC=0.874 13$MC=0.251 4$NC+=0.0937 14                      
+253NOS G NC=0.0720 10$OC=0.0186 3$PC=0.00306 5$QC=2.39E-5 4                     
+253NO  L 557.6     12 (21/2-)                                               A   
+253NO  G 123                                                                X   
+253NO  G 233                                                                X   
+253NO  L 692.9     13 (23/2-)                                               a   
+253NO  G 135                                                                X   
+253NO  G 259                                                                X   
+253NO  L 940.6      9 (15/2-)                                               B   
+253NO  G 714.3     5 42      8 M1                      0.228                    
+253NOS G KC=0.1762 25$LC=0.0386 6$MC=0.00955 14$NC+=0.00355 5                   
+253NOS G NC=0.00268 4$OC=0.000721 11$PC=0.0001401 20$QC=7.44E-6 11              
+253NO  G 801.8     4 100     18M1                      0.1664                   
+253NOS G KC=0.1287 19$LC=0.0282 4$MC=0.00696 10$NC+=0.00259 4                   
+253NOS G NC=0.00196 3$OC=0.000525 8$PC=0.0001021 15$QC=5.42E-6 8                
+253NO CG M$from K (x-ray)ce coincidences                                        
+253NO  L 1028.8    10 (17/2-)                                               b   
+253NO  G 87.7      5 5.9     18M1(+E2)                 39     20                
+253NOS G LC=28 14$MC=8 5$NC+=2.9 16                                             
+253NOS G NC=2.2 13$OC=0.6 4$PC=0.10 5$QC=0.0017 12                              
+253NO cG RI$ contribution from Pb x rays removed                                
+253NO  L 1128.1    10 (19/2-)                                               B   
+253NO  G 98.6      6 7.2     17M1(+E2)                 24     11                
+253NOS G LC=17 7$MC=4.8 23$NC+=1.8 9                                            
+253NOS G NC=1.4 7$OC=0.35 17$PC=0.060 23$QC=0.0012 9                            
+253NO  G 188.6     8 4.0     13E2                      1.98   5                 
+253NOS G KC=0.1307 19$LC=1.32 3$MC=0.382 9$NC+=0.142 4                          
+253NOS G NC=0.110 3$OC=0.0283 7$PC=0.00462 11$QC=3.24E-5 7                      
+253NO  L 1238.2    10 (21/2-)                                               b   
+253NO  G 110.0     5  8.0    18M1(+E2)                 15     6                 
+253NOS G LC=11 4$MC=3.0 12$NC+=1.1 5                                            
+253NOS G NC=0.9 4$OC=0.23 9$PC=0.038 12$QC=0.0008 7                             
+253NO  G 209.5     3 12      3 E2                      1.309                    
+253NOS G KC=0.1267 18$LC=0.848 13$MC=0.244 4$NC+=0.0909 14                      
+253NOS G NC=0.0699 11$OC=0.0181 3$PC=0.00297 5$QC=2.34E-5 4                     
+253NO  L 1358.2    12 (23/2-)                                               B   
+253NO  G 120                                                                X   
+253NO  G 230                                                                X   
+253NO  L  0+X                  (19/2+)  706 US   24                          M2 
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NO cL T$ from (ER)(|a) correlated events and mult-component fitting procedure
+253NO2cL of the decay curve (2011Lo06). This half-life may be correspond to     
+253NO3CL one isomer or a composit of two isomers,                               
+253NO4cL since half-life of 792 |ms {I43} is obtained from L-x rays and 209.5|g,
+253NO5cL whereas 641 |ms {I23} is obtained from other |g rays.                  
+253NO6cL 2011Lo06 measured T{-1/2}=0.706 ms {I24} from the                      
+253NO7cL time correlation between the implantation and the |a-decay of {+253}No 
+253NO8cL g.s. for the new isomeric level(s). Authors stated that this T{-1/2}   
+253NO9cL can be assigned either to J|p=(19/2+) at 0+x keV or J|p=(25/2+) at     
+253NOAcL 0+y keV isomeric states but more data are needed to establish the      
+253NOBcL complete level scheme, and to give a definite assignment               
+253NO cL $ Possibly a high-K isomer with configuration=                         
+253NO2cL |p9/2[624]~#|p1/2[521]~#|n9/2[734]                                     
+253NO cL E$ this isomer may correspond to either of the two states expected at  
+253NO2cL 19/2+ and 25/2+.                                                       
+253NO  L  0+Y                  (25/2+) ?                                     M4 
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NO cL $ Possibly a high-K isomer with configuration=                         
+253NO2cL |p9/2[624]~#|p7/2[514]~#|n9/2[734]                                     
+                                                                                
+253NO    253NO IT DECAY (627 US)       2011AN13                  13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO C  2011AN13: 207PB(48CA,2NG)                                              
+253NO2C  Beam={+48}Ca, E=218.4 MeV. Produced via ECR-ion source of the UNILAC   
+253NO2c  at GSI. Target={+207}Pb of thickness 418 |mg/cm{+2} enriched to 98.9%  
+253NO3c  evaporated on a 40 |mg/cm{+2} carbon backing. Evaporation residues     
+253NO4c  (ERs) separated by velocity filter SHIP, implantation events detected  
+253NO5c  by position-sensitive 16-strip PIPS detector in the focal plane of     
+253NO6c  SHIP. |g-rays detected using a four crystal Ge-clover detector,        
+253NO7c  calibrated with {+133}Ba and {+152}Eu with estimated accuracy of |+0.3 
+253NO8c  keV. Measured E|g, I|g, ER-|g coin, (ce)|g coin and |g|g coin.         
+253NO9c  Deduced levels and T{-1/2} of isomeric states.                         
+253NO c  Delayed |g rays reported in this study, although both delayed and      
+253NO2c  prompt coincidences were measured                                      
+253NO  P 1440+X                        627 US    5                              
+253NO cG E$ In the 100-keV range, energy uncertainty is reported as 0.3 keV     
+253NO2cG (2011An13)                                                             
+253NO cG E(A)$ Observed |g is close in energy with a known |g ray in g.s. band  
+253NO2cG reported in previous in-beam |g-ray studies, but the agreement is      
+253NO3cG not good, and the intensity patterns do not give a convincing evidence 
+253NO4cG that a band populated in the decay of a 627-|ms isomer feeds the g.s.  
+253NO5cG band members. Several scenarios for level scheme and Nilsson band      
+253NO6cG configuration have been considered by 2011An13 but none found          
+253NO7cG satisfactory. Thus no level scheme is proposed by the authors.         
+253NO PN                                                                     5  
+253NO  G  64.1     3  2.8    4                                              A   
+253NO  G  76.0     3  6.9    4                                              A   
+253NO  G  88.5     3  10.4   7                                              A   
+253NO cG $ In coin with L x rays, 76.0|g, 88.5|g, (209.2|g), 714.3|g, 802.1|g   
+253NO  G  99.0     3  8.4    6                                              A   
+253NO cG $ In coin with L x rays, 76.0|g, 88.5|g, (209.2|g), 714.3|g, 802.1|g   
+253NO  G 109.9     3  9.8    6                                              A   
+253NO cG $ In coin with L x rays, 76.0|g, 88.5|g, (209.2|g), 714.3|g, 802.1|g   
+253NO  G 155.1     3  3.1    3                                              A   
+253NO  G 188.3        9.0    6                                              A   
+253NO  G 209.2        25.6   12                                             A   
+253NO cG $ In coin with (L x rays), K x rays, 76.0|g, 88.5|g, 714.3|g, 802.1|g  
+253NO  G 255.1        4.7    4                                                  
+253NO  G 614.6        6.5    7                                                  
+253NO  G 703.6        1.2    3                                                  
+253NO  G 714.3        37.7   20                                                 
+253NO cG $ In coin with L x rays, 64.1|g, 76.0|g, 88.5|g, 209.2|g               
+253NO  G 780.1        7.5    8                                                  
+253NO  G 802.1        100                                                       
+253NO cG $ In coin with L x rays, 64.1|g, 76.0|g, 88.5|g, 99.0|g, 188.3|g,      
+253NO2cG 209.2|g                                                                
+253NO  G 845.3        3.0    5                                                  
+253NO  G 877.7        3.7    3                                                  
+253NO  L 0             9/2-                                                     
+253NO  L 167.5     5   5/2+            22.7 US   5                           M1 
+253NO cL T$ based on exponential fit to the background-subtracted decay curve   
+253NO2cL constructed from time differences between ER implantation and K x rays 
+253NO3cL (2011An13)                                                             
+253NO  G 167.5     5           M2                      51.1   9                 
+253NO2 G EKC=25.5 23 (2011AN13)                                                 
+253NOS G KC=28.5 5$LC=16.3 3$MC=4.55 9$NC+=1.74 4                               
+253NOS G NC=1.317 25$OC=0.353 7$PC=0.0660 13$QC=0.00322 6                       
+253NOB G BM2W=0.00497 16                                                        
+253NO  L 1440+X                        627 US    5                           M2 
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NO cL E$ lower limit established base on observed gamma ray transition       
+253NO2cL energies and intensities, however an unambiguous decay scheme could    
+253NO3cL not be established (2011An13)                                          
+253NO cL T$ from all observed events, however a value of  552 |ms {I15} is      
+253NO2cL obtained for K x-rays in coincidence with CE and 650 |ms {I15} by      
+253NO3cL only considering the highest |g transition peaks (802, 713, and        
+253NO4cL 209 keV) (2011An13)                                                    
+253NO  L  Y                                                                  M3?
+253NO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+253NO cL $ There may be another isomer to explain the observed transitions      
+253NO2cL and a different half-life of 552 |ms obtained from decay curve for     
+253NO3cL x rays                                                                 
+                                                                                
+253NO    257RF A DECAY (4.4 S)         2010ST14                  13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO C  2010St14: 257RF PRODUCED IN 261SG DECAY. 261SG produced in             
+253NO2C  208PB(54CR,N).                                                         
+253NO2C  Measured ALPHA, G, AG. G's measured by four-fold                       
+253NO3C  segmented clover detector.                                             
+253NO3C  ALPHA energy resolution (FWHM) AP 21 KEV. G energy resolution (FWHM)   
+253NO4C  1.3 - 4 KEV. Authors modified results presented in their earlier       
+253NO5C  work, 1997HE29                                                         
+253NO C  2009QI04: 257RF PRODUCED IN REACTION 208PB(50TI,N), E=233 MEV.         
+253NO2C  MEASURED ALPHA, G, CE, GCE                                             
+253NO c  1997He29: {+257}Rf produced through the {+208}Pb({+50}Ti,n) reaction.  
+253NO2c  {+50}Ti beam produced by an electron cyclotron resonance source and    
+253NO3c  accelerated to E=233 MeV by the ATLAS accelerator at Argonne National  
+253NO4c  Laboratory. The evaporation residues were separated from unreacted     
+253NO5c  beam particles by the Argonne Fragment Mass Analyzer. Particles and    
+253NO6c  their decay products were detected using a parallel grid avalanche     
+253NO7c  counter (PGAC) and a double-sided silicon strip detector (DSSD).       
+253NO8c  Time-of-flight measurements were taken between the PGAC and the DSSD.  
+253NO9c  Two high-purity germanium detectors and two low-energy photon          
+253NOAc  spectrometers were used to measure |g's. Measured |g spectra, |a       
+253NOBc  spectra, conversion electrons, fission-like events and half-lives.     
+253NOCc  Deduced isomer, Nilsson configurations.                                
+253NO c  The placements of the |a groups is by 2009Qi04.                        
 253NO C  1997He29: 208PB(50TI,n), E=4.52 - 4.81 MEV/^A. Measured ALPHA,         
 253NO2C  (ALPHA)(ALPHA). Earlier work reported in 1985He06.                     
 253NO C  1973Be33, 1974BeWM: 249CF(12C,4N), E=73 MEV. Measured ALPHA, G, X-RAYS,
@@ -143,60 +532,57 @@
 253NO C  Other: 1969Gh01                                                        
 253NO C  Observed ^No XK, thus identifying this as ALPHA decaying parent of ^No 
 253NO2C  (1973Be33)                                                             
-253NO C  The proposed decay scheme is from 1997He29.                            
-253NO CL $ AG coin studied; T=31 US 4 level at AP 300 KEV (1973Be33).           
-253NO2CL However, since the assignment of the ALPHA leading to the 319 level    
-253NO3CL to this decay is only tentative (1997He29), this T has not been        
-253NO4CL adopted.                                                               
-253NO CL J$ Single particle level assignments are those proposed by             
-253NO2CL 1997He29                                                               
-253NO CL BAND(A)$Band 9/2-[734]                                                 
-253NO2CL ^A AP 4.3 KEV (if B=0), ^E{-0} AP -68 KEV                              
-253NO CL BAND(B)$Band 5/2+[622]                                                 
-253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP 72 KEV                                 
-253NO CL BAND(C)$Band 7/2+[624]                                                 
-253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP 290 KEV                                
-253NO CL BAND(D)$Band 1/2+[620]                                                 
-253NO CA $ 117G in coin with 8615A (1973Be33). However, 1997He29 assign         
-253NO2CA the corresponding 8589A, only tentatively to this decay.               
+253NO C  LEVELS (JPI) (EA) REPORTED IN 1997HE29 BUT NOT IN 2010ST14:            
+253NO2C  39 (11/2-) (8864), 125 (5/2+) (8779), 209 (9/2+)(8697),                
+253NO3C  319 (8589?), 385 (7/2+) (8524), 439 (9/2+) (8471), 485 (11/2+) (8426)  
 253NO CA $ I(K X-RAYS)=0.16 4 per ALPHA decay (1973Be33)                        
-253NO CA E$ From 1997He29. DE ASSUMED 10 KEV (from ^FWHM=14 to 18 KEV),         
-253NO2CA where not given by the authors.                                        
-253NO CA IA$ Per 100 ALPHA decays (1997He29)                                    
-253NO CA HF        R0(253NO)=1.470                                              
-253NO CA E(E)      Seen in delayed coincidence with 253NO ALPHAS                
-253NO  L 0.0          (9/2-)                                                A   
-253NO  A  8903     10   6    1   111   21                                   E   
-253NO  L    39     14 (11/2-)                                               A   
-253NO  A  8864     8    3    1   171   59                                       
-253NO  L   125     14 (5/2+)                                                B   
-253NO  A  8779     10  44    3   6.4   7                                    E   
-253NO  L   168     14 (7/2+)                                                B   
-253NO  A  8738     10  15    2   14.0  22                                   E   
-253NO  L   209     14 (9/2+)                                                B   
-253NO  A  8697     10   8    1    20   3                                    E   
-253NO  L   319     14                                                          ?
-253NO  A  8589     10   2    1    36   19                                      ?
-253NO CA $ Assignment of this ALPHA to the decay of 257RF is tentative.         
-253NO  L   385     14 (7/2+)                                                C   
-253NO  A  8524     10   9    2   4.9   12                                       
-253NO CA E$ broad peak, probably a doublet                                      
-253NO  L   439     14 (9/2+)                                                C   
-253NO  A  8471     10   4    1   7.5   20                                   E   
-253NO  L   485     14 (11/2+)                                               C   
-253NO  A  8426     10   5    1   4.2   10                                   E   
-253NO  L   630     14 (1/2+)                                                D   
-253NO  A  8283     10   4    1   1.8   5                                    E   
+253NO CL E$From least-squares fit to EG assuming |DE|g=1 KEV                    
+257RF  P 0.0         (1/2+)            4.4 S     +6-5           9083      8     
+257RF CP T$From 257RF adopted levels                                            
+257RF CP QP$From 2012Wa38                                                       
+253NO  N                        0.793  14                                       
+253NO CN BR $from 2010St14. %A=79 2 (1997He29), %SF=2 1 (2009Qi04), %EC+%B+>0   
+253NO  L 0.0         (9/2-)                                                     
+253NO CL J         CONF= 9/2[734]                                               
+253NO  A 8950      15                                                           
+253NO  L 166.7     10 (5/2+)           24 US     2                              
+253NO CL J         CONF= 5/2[622]                                               
+253NO  A 8778      10                                                           
+253NO  G 166.7                 M2(+E3)                 49.7   24                
+253NOS G KC=15 15$LC=25 9$MC=8 3$NC+=2.9 11                                     
+253NOS G NC=2.2 9$OC=0.58 22$PC=0.10 3$QC=0.0020 13                             
+253NO  L 257.4     15(3/2+,5/2+,7/2+)                                           
+253NO  A 8686      15                                                           
+253NO  G 90.7                  (M1)                    17.25                    
+253NOS G LC=12.86 18$MC=3.20 5$NC+=1.191 17                                     
+253NOS G NC=0.900 13$OC=0.242 4$PC=0.0471 7$QC=0.00254 4                        
+253NO  L 450.1     15 (1/2+)                                                    
+253NO  A 8510      15                                                           
+253NO  G 283.4                 (E2)                    0.438                    
+253NOS G KC=0.0946 14$LC=0.247 4$MC=0.0703 10$NC+=0.0262 4                      
+253NOS G NC=0.0201 3$OC=0.00522 8$PC=0.000874 13$QC=9.88E-6 14                  
+253NO  L 510                                                                   ?
+253NO  A 8450      15                                                          ?
+253NO  L 670          (1/2+)                                                    
+253NO CL J         CONF= 1/2[620]                                               
+253NO  A 8283                  1.7     2                                        
+253NO CA E$from 2009QI04                                                        
                                                                                 
-253NO    257RF A DECAY (3.9 S)         1997HE29                  06NDS    200607
-253NO  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253NO2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
+253NO    257RF A DECAY (4.1 S)         1997HE29,2010ST14         13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO C  2010St14: 253RF PRODUCED IN 261SG DECAY.                               
+253NO2C  261SG produced in 208PB(54CR,N).                                       
+253NO3C  Measured ALPHA, G, AG. G's measured by                                 
+253NO4C  four-fold segmented clover detector.                                   
+253NO5C  ALPHA energy resolution (FWHM) AP 21 KEV.                              
+253NO6C  G energy resolution (FWHM) 1.3 - 4 KEV.                                
 253NO C  2002HEZS: Present ALPHA spectrum. Authors state that their preliminary 
 253NO2C  results confirm those of 1997HE29.                                     
-257RF  P  0.0+Y    14                  3.9 S     4              9044      10    
-257RF CP           E(level), ^T{-1/2}, QA are from 1997He29                     
+257RF  P  75       AP(11/2-)           4.1 S     4              9083      8     
+257RF CP           E(level), ^T{-1/2}, QA are from 257RF Adopted Levels         
 253NO  N                        0.88   2                                        
-253NO CL BAND(A)$Band 9/2+[734]                                                 
+253NO CL BAND(A)$Band 9/2-[734].                                                
 253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP -95 KEV                                
 253NO CA           Both ALPHAS are seen in delayed coincidence with daughter    
 253NO2CA (253NO) ALPHAS                                                         
@@ -207,80 +593,187 @@
 253NO  L    54     14 (11/2-)                                               A   
 253NO  A  8968     10   44   3    20   3                                        
                                                                                 
-253NO    207PB(48CA,2NG)               2005RE14                  06NDS    200607
-253NO  H TYP=FUL$AUT=ASHOK K. JAIN, SUKHJEET SINGH, JAGDISH K. TULI$            
-253NO2 H CIT=NDS 107, 2103 (2006)$CUT=31-Jan-2006$                              
-253NO c  E=219 MeV.  Measured E|g, I|g, |g|g, fragment-|g coin with             
+253NO    207PB(48CA,2NG)               2009HE23                  13NDS    201309
+253NO  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1041 (2013)$            
+253NO2 H CUT=1-Mar-2012$                                                        
+253NO c  2009He23: E=219 MeV;                                                   
+253NO2C  measured E|g, I|g, |g|g, ce, (recoil)ce coin and half-lives            
+253NO2c  using the JUROGAM gamma-ray spectrometer coupled to the RITU gas filled
+253NO3c  separator and GREAT focal-plane detection system at the accelerator    
+253NO4c  laboratory of the University of Jyvaskyla.                             
+253NO c  2007Lo11: E=242 MeV. Measured two isomers in {+253}No from             
+253NO2c  (evaporation residues)(|g and ce) coincidence measurements. The        
+253NO3c  {+48}Ca beam was provided by the U400 cyclotron of the FLNR, JINR,     
+253NO4c  Dubna facility. The evaporation residues were separated by VASSILISSA  
+253NO5c  separator and implanted into the GABRIELA detection system. The |g     
+253NO6c  were detected by seven Ge detectors. Measured E|g, I|g, x rays, ce     
+253NO7c  and half-lives of the isomers by timing correlations between the       
+253NO8c  evaporation residues and |g rays and conversion electrons.             
+253NO c  2005Re14: E=219 MeV.  Measured E|g, I|g, |g|g, fragment-|g coin with   
 253NO2c  Gammasphere and the fragment mass analyzer.                            
-253NO c  Level scheme of {+253}No proposed by 2005Re14 is taken as tentative    
-253NO2c  due to extremely low statistics of 0-2 counts in each |g-ray peak.     
-253NO3c  However, this is consistent with the rotational model                  
-253NO4c  simulations of the |g-ray spectrum.                                    
 253NO C  2003KHZY:   Measured G with                                            
 253NO2c  Gammasphere and the fragment mass analyzer.                            
-253NO cG $From number of detected {+253}No nuclei and |g rays, 2005Re14         
-253NO2cG estimate that |?20% of |g cascades flow through the 7/2[624] band.     
-253NO cG E(A)$From simulated spectrum using rotational model, this |g-ray       
-253NO2cG energy is in agreement with broad multiplet in experimental spectrum   
-253NO3cG about this energy.                                                     
-253NO cL E$ Level energies calculated from the rotational model in 2005Re14 are 
-253NO2cL given by E(J)=E{-0}+AI(J+1)+ B[J(J+1)]{+2}, where A=6.55 keV and       
-253NO3cL B=-0.35 eV.  The parameters were adjusted to obtain good agreement     
-253NO4cL between experimental and simulated spectra.  The model assumed         
-253NO5cL no signature splitting.                                                
-253NO cL J$ Deduced from rotational model fit of spins and (kinetic and         
-253NO2cL dynamic) moments of inertia (1999Re02); rounding to the nearest        
-253NO3cL half integer.                                                          
-253NO CL BAND(A)$Band 7/2+[624], |a=+1/2.                                       
-253NO2CL The 9/2 and 13/2 members of the band are also expected. The 9/2 band   
-253NO3CL head may decay via 353G while the 13/2+ level may decay by 355G .      
-253NO2cL Alternate band configurations are 9/2[734], 5/2[622], and 1/2[620];    
-253NO3cL however, 7/2[624] is favored as its positive g{-K} value ensures       
-253NO4cL detectable E2 transitions with small |a(exp)'s (in agreement with      
-253NO5cL experimental spectra of 2005Re14). 2003KHZY give the band head at 355  
-253NO6CL KEV compared with theoretical predictions                              
-253NO7CL of 222, 400, and 1200. 2003KHZY                                        
-253NO8CL plot kinematic and dynamic moment of inertia for tha band and compare  
-253NO9CL them with neighboring nuclei and with theoretical predications.        
-253NO CL BAND(a)$Band 7/2+[624], |a=-1/2.                                       
-253NO2CL The 7/2 and 11/2 members of the band are also expected. The 7/2 band   
-253NO3CL head may decay to GS via 355G.                                         
-253NO4CL Alternate band configurations are 9/2[734], 5/2[622], and 1/2[620] but 
-253NO3cL 7/2[624] is favored as its positive g{-K} value ensures detectable E2  
-253NO4cL transitions with small |a(exp)'s (in agreement with experimental       
-253NO5cL spectra of 2005Re14).                                                  
-253NO  G 353                                                                    
-253NO  G 355                                                                    
-253NO  L 0.0          (9/2-)                                                    
-253NO cL $Configuration=9/2[734]                                                
-253NO  L Y            (13/2+)                                               A   
-253NO cL E$unobserved intraband (E2) |g between 13/2 and                        
-253NO2cL 9/2 levels is expected to be heavily converted                         
-253NO  L Z            (15/2+)                                               a   
-253NO cL E$unobserved intraband (E2) |g between 15/2 and                        
-253NO2cL 11/2 levels is expected to be heavily converted                        
-253NO  L Y+207        (17/2+)                                               A   
-253NO  G 207                                                                   ?
-253NO  L Z+234        (19/2+)                                               a   
-253NO  G 234                                                                    
-253NO  L Y+466        (21/2+)                                               A   
-253NO  G 259                                                                    
-253NO  L Z+518        (23/2+)                                               a   
-253NO  G 284                                                                    
-253NO  L Y+775        (25/2+)                                               A   
-253NO  G 309                                                                    
-253NO  L Z+852        (27/2+)                                               a   
-253NO  G 334                                                                    
-253NO  L Y+1130       (29/2+)                                               A   
-253NO  G 355                                                                *   
-253NO  L Z+1229       (31/2+)                                               a   
-253NO  G 377                                                                    
-253NO  L Y+1528       (33/2+)                                               A   
-253NO  G 398                                                                    
-253NO  L Z+1646       (35/2+)                                               a   
-253NO  G 417                                                                    
-253NO  L Y+1964       (37/2+)                                               A   
-253NO  G 436                                                                    
-253NO  L Z+2101       (39/2+)                                               a   
-253NO  G 455                                                                    
+253NO cG E(X)$ Unresolved multiplet                                             
+253NO cL BAND(A)$ |n9/2[734], |a=+1/2                                           
+253NO cL BAND(a)$ |n9/2[734], |a=-1/2                                           
+253NO PN                                                                     5  
+253NO  L 0            (9/2-)           1.56 M    2                          A   
+253NO cL T$ measured by 2009He23 from recoil of 11,400 nuclei followed by       
+253NO2cL {+253}No |a decay                                                      
+253NO  L 62           (11/2-)                                               a  ?
+253NO  G 62                                                                    ?
+253NO  L 132          (13/2-)                                               A  ?
+253NO  G 70                                                                    ?
+253NO  G 132                                                                   ?
+253NO  L 167       3 5/2+              31.1 US   21                          M1 
+253NO cL E,J$ from 2007Lo11                                                     
+253NO CL T$ measured by 2007Lo11, 28 US 3 (2009HE23), 22.7 US 5 (2011AN13)      
+253NO cL $ Configuration=5/2[622]                                               
+253NO cL $ Population of the isomer in reaction=16% {I1}                        
+253NO  G 167       3 5       3 M2                      52     4                 
+253NOS G KC=28.8 17$LC=16.4 13$MC=4.6 4$NC+=1.76 14                             
+253NOS G NC=1.33 11$OC=0.36 3$PC=0.067 6$QC=0.00326 25                          
+253NO cG E,RI$ from 2007Lo11                                                    
+253NO CG M$ from EKC/(ELC+)=1.3 2, ELC/(EMC+)=2.8 5 (2007Lo11)                  
+253NO cG E$ form 2007Lo11                                                       
+253NO cG CC$ from BrIcc code.                                                   
+253NOB G BM2W=0.0036 5                                                          
+253NO  L  0+X                           0.97 MS  21                          M2 
+253NO CL T$ From 2007Lo11. Perhaps the same as 0.706 ms 24 isomer reported      
+253NO2CL in 2011LO06                                                            
+253NO2CL No spectroscopic information is available due to problems in           
+253NO2cL clean and efficient tagging on the decay of this isomer.               
+253NO cL $ Possibly a high-K isomer with configuration=                         
+253NO2cL K|p=25/2+, |p9/2[624]~#|p7/2[514]~#|n9/2[734] or K|p=23/2-,            
+253NO3cL |n9/2[734]~#|n7/2[624]~#|n7/2[613] or K|p=21/2-,                       
+253NO4cL |n9/2[734]~#|n5/2[622]~#|n7/2[613]                                     
+253NO  L 218          (15/2-)                                               a   
+253NO  G 86                    M1                      20.1                    ?
+253NOS G LC=15.02 21$MC=3.73 6$NC+=1.391 20                                     
+253NOS G NC=1.051 15$OC=0.282 4$PC=0.0550 8$QC=0.00296 5                        
+253NO cG RI$ under Pb K-x rays                                                  
+253NO  G 156          17     5 E2                      4.33                     
+253NOS G KC=0.1077 15$LC=3.02 5$MC=0.875 13$NC+=0.326 5                         
+253NOS G NC=0.251 4$OC=0.0648 9$PC=0.01048 15$QC=6.02E-5 9                      
+253NO  L 316          (17/2-)                                               A   
+253NO  G 98           30     8 M1                      13.78                    
+253NOS G LC=10.28 15$MC=2.55 4$NC+=0.952 14                                     
+253NOS G NC=0.719 10$OC=0.193 3$PC=0.0376 6$QC=0.00202 3                        
+253NO  G 184          22     5 E2                      2.19                     
+253NOS G KC=0.1304 19$LC=1.473 21$MC=0.425 6$NC+=0.1585 23                      
+253NOS G NC=0.1219 17$OC=0.0315 5$PC=0.00513 8$QC=3.50E-5 5                     
+253NO  L 426          (19/2-)                                               a   
+253NO  G 110          28     9 M1                      9.86                     
+253NOS G LC=7.35 11$MC=1.83 3$NC+=0.681 10                                      
+253NOS G NC=0.514 8$OC=0.1382 20$PC=0.0269 4$QC=0.001446 21                     
+253NO  G 208          28     5 E2                      1.346                    
+253NOS G KC=0.1272 18$LC=0.874 13$MC=0.251 4$NC+=0.0937 14                      
+253NOS G NC=0.0720 10$OC=0.0186 3$PC=0.00306 5$QC=2.39E-5 4                     
+253NO  L 550          (21/2-)                                               A   
+253NO  G 123.5                 M1                      7.06                     
+253NOS G LC=5.27 8$MC=1.308 19$NC+=0.487 7                                      
+253NOS G NC=0.368 6$OC=0.0989 14$PC=0.0193 3$QC=0.001034 15                     
+253NO cG RI$ under No K-x rays                                                  
+253NO  G 233.5        66     7 E2                      0.869                    
+253NOS G KC=0.1169 17$LC=0.540 8$MC=0.1546 22$NC+=0.0577 8                      
+253NOS G NC=0.0443 7$OC=0.01147 16$PC=0.00190 3$QC=1.697E-5 24                  
+253NO  L 685          (23/2-)                                               a   
+253NO  G 135.5        20     11M1                      5.41                     
+253NOS G LC=4.03 6$MC=1.002 14$NC+=0.373 6                                      
+253NOS G NC=0.282 4$OC=0.0757 11$PC=0.01474 21$QC=0.000791 11                   
+253NO  G 259          100    20E2                      0.598                    
+253NOS G KC=0.1052 15$LC=0.354 5$MC=0.1010 15$NC+=0.0377 6                      
+253NOS G NC=0.0289 4$OC=0.00750 11$PC=0.001247 18$QC=1.264E-5 18                
+253NO  L 833          (25/2-)                                               A   
+253NO  G 147.5                 M1                      4.24                     
+253NOS G LC=3.16 5$MC=0.785 11$NC+=0.292 4                                      
+253NOS G NC=0.221 3$OC=0.0593 9$PC=0.01155 17$QC=0.000619 9                     
+253NO cG RI$ under No K-x rays                                                  
+253NO  G 283          139    24E2                      0.440                    
+253NOS G KC=0.0947 14$LC=0.249 4$MC=0.0707 10$NC+=0.0264 4                      
+253NOS G NC=0.0202 3$OC=0.00525 8$PC=0.000878 13$QC=9.92E-6 14                  
+253NO  L 993          (27/2-)                                               a   
+253NO  G 160          18     5 M1                      14.42                    
+253NOS G KC=11.06 16$LC=2.51 4$MC=0.622 9$NC+=0.232 4                           
+253NOS G NC=0.1751 25$OC=0.0470 7$PC=0.00915 13$QC=0.000490 7                   
+253NO  G 307.5        89     27E2                      0.335                    
+253NOS G KC=0.0851 12$LC=0.180 3$MC=0.0509 8$NC+=0.0190 3                       
+253NOS G NC=0.01457 21$OC=0.00379 6$PC=0.000637 9$QC=7.96E-6 12                 
+253NO  L 1164         (29/2-)                                               A   
+253NO  G 171          23     5 M1                      11.97                    
+253NOS G KC=9.19 13$LC=2.07 3$MC=0.514 8$NC+=0.192 3                            
+253NOS G NC=0.1448 21$OC=0.0389 6$PC=0.00756 11$QC=0.000405 6                   
+253NO  G 331          77     17E2                      0.265                    
+253NOS G KC=0.0769 11$LC=0.1358 19$MC=0.0383 6$NC+=0.01429 20                   
+253NOS G NC=0.01095 16$OC=0.00285 4$PC=0.000482 7$QC=6.59E-6 10                 
+253NO  L 1345         (31/2-)                                               a   
+253NO  G 181.5        14     4 M1                      10.11                    
+253NOS G KC=7.77 11$LC=1.748 25$MC=0.434 6$NC+=0.1617 23                        
+253NOS G NC=0.1221 17$OC=0.0328 5$PC=0.00638 9$QC=0.000341 5                    
+253NO  G 352.5        58     8 E2                      0.219                    
+253NOS G KC=0.0704 10$LC=0.1073 15$MC=0.0302 5$NC+=0.01125 16                   
+253NOS G NC=0.00862 12$OC=0.00224 4$PC=0.000382 6$QC=5.62E-6 8                  
+253NO  L 1540         (33/2-)                                               A   
+253NO  G 195          12     4 M1                      8.26                     
+253NOS G KC=6.35 9$LC=1.426 20$MC=0.354 5$NC+=0.1318 19                         
+253NOS G NC=0.0996 14$OC=0.0267 4$PC=0.00520 8$QC=0.000278 4                    
+253NO  G 376.5        66     8 E2                      0.181                    
+253NOS G KC=0.0639 9$LC=0.0843 12$MC=0.0236 4$NC+=0.00880 13                    
+253NOS G NC=0.00674 10$OC=0.001757 25$PC=0.000300 5$QC=4.78E-6 7                
+253NO  L 1743         (35/2-)                                               a   
+253NO  G 203          22     5 M1                      7.38                     
+253NOS G KC=5.67 8$LC=1.272 18$MC=0.316 5$NC+=0.1176 17                         
+253NOS G NC=0.0888 13$OC=0.0239 4$PC=0.00464 7$QC=0.000248 4                    
+253NO  G 398          57     16E2                      0.1544                   
+253NOS G KC=0.0589 9$LC=0.0691 10$MC=0.0193 3$NC+=0.00719 10                    
+253NOS G NC=0.00550 8$OC=0.001435 20$PC=0.000246 4$QC=4.19E-6 6                 
+253NO  L 1961         (37/2-)                                               A   
+253NO  G 218                   M1                      6.03                     
+253NOS G KC=4.64 7$LC=1.040 15$MC=0.258 4$NC+=0.0961 14                         
+253NOS G NC=0.0726 11$OC=0.0195 3$PC=0.00379 6$QC=0.000202 3                    
+253NO  G 421          33     5 E2                      0.1324                   
+253NOS G KC=0.0541 8$LC=0.0567 8$MC=0.01575 22$NC+=0.00587 9                    
+253NOS G NC=0.00449 7$OC=0.001173 17$PC=0.000202 3$QC=3.67E-6 6                 
+253NO  L 2183         (39/2-)                                               a   
+253NO  G 222          10     4 M1                      5.73                     
+253NOS G KC=4.41 7$LC=0.988 14$MC=0.245 4$NC+=0.0912 13                         
+253NOS G NC=0.0689 10$OC=0.0185 3$PC=0.00360 5$QC=0.000192 3                    
+253NO  G 440          24     4 E2                      0.1177                   
+253NOS G KC=0.0506 7$LC=0.0486 7$MC=0.01348 19$NC+=0.00503 7                    
+253NOS G NC=0.00384 6$OC=0.001004 14$PC=0.0001739 25$QC=3.31E-6 5               
+253NO  L 2422         (41/2-)                                               A   
+253NO  G 239                   M1                      4.66                 X  ?
+253NOS G KC=3.58 5$LC=0.802 12$MC=0.199 3$NC+=0.0741 11                         
+253NOS G NC=0.0560 8$OC=0.01503 21$PC=0.00292 4$QC=0.0001559 22                 
+253NO  G 461          26     5 E2                      0.1043                   
+253NOS G KC=0.0471 7$LC=0.0415 6$MC=0.01146 16$NC+=0.00427 6                    
+253NOS G NC=0.00327 5$OC=0.000854 12$PC=0.0001485 21$QC=2.98E-6 5               
+253NO  L 2664         (43/2-)                                               a   
+253NO  G 242          11     4 M1                      4.50                     
+253NOS G KC=3.46 5$LC=0.774 11$MC=0.192 3$NC+=0.0715 10                         
+253NOS G NC=0.0540 8$OC=0.01451 21$PC=0.00282 4$QC=0.0001505 21                 
+253NO  G 481          25     5 E2                      0.0937                   
+253NOS G KC=0.0441 7$LC=0.0360 5$MC=0.00991 14$NC+=0.00369 6                    
+253NOS G NC=0.00282 4$OC=0.000739 11$PC=0.0001290 18$QC=2.70E-6 4               
+253NO  L 2924         (45/2-)                                               A   
+253NO  G 260                   M1                      3.68                 X  ?
+253NOS G KC=2.83 4$LC=0.633 9$MC=0.1569 22$NC+=0.0584 9                         
+253NOS G NC=0.0441 7$OC=0.01185 17$PC=0.00230 4$QC=0.0001229 18                 
+253NO  G 502          20     5 E2                      0.0843                   
+253NOS G KC=0.0413 6$LC=0.0313 5$MC=0.00858 12$NC+=0.00320 5                    
+253NOS G NC=0.00244 4$OC=0.000640 9$PC=0.0001121 16$QC=2.46E-6 4                
+253NO  L 3183         (47/2-)                                               a  ?
+253NO  G 259                   M1                      3.72                 X  ?
+253NOS G KC=2.86 4$LC=0.640 9$MC=0.1586 23$NC+=0.0591 9                         
+253NOS G NC=0.0446 7$OC=0.01198 17$PC=0.00233 4$QC=0.0001242 18                 
+253NO  G 519          20     5 E2                      0.0778                  ?
+253NOS G KC=0.0392 6$LC=0.0281 4$MC=0.00768 11$NC+=0.00286 4                    
+253NOS G NC=0.00219 3$OC=0.000573 8$PC=0.0001007 14$QC=2.28E-6 4                
+253NO  L 3465         (49/2-)                                               A  ?
+253NO  G 282                   M1                      2.93                 X  ?
+253NOS G KC=2.26 4$LC=0.504 7$MC=0.1249 18$NC+=0.0465 7                         
+253NOS G NC=0.0351 5$OC=0.00943 14$PC=0.00183 3$QC=9.77E-5 14                   
+253NO  G 541          12     4 E2                      0.0705                  ?
+253NOS G KC=0.0367 6$LC=0.0246 4$MC=0.00671 10$NC+=0.00250 4                    
+253NOS G NC=0.00191 3$OC=0.000501 7$PC=8.82E-5 13$QC=2.09E-6 3                  
                                                                                 
