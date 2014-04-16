@@ -1,4 +1,7 @@
 176HF    ADOPTED LEVELS, GAMMAS                                  06NDS    200602
+176HF  H TYP=ERR$AUT=M.S. BASUNIA$DAT=13-Dec-2013$COM=Assigned tentative        
+176HF2 H JPI=(0)- instead of 0- for 2912.26 keV level and removed 2912.3G       
+176HF3 H placement from this level.                                             
 176HF  H TYP=ERR$AUT=M.S. BASUNIA$DAT=24-Jan-2011$COM=corrected G-ray branching 
 176HF2 H from 2865.8 keV level; added 100G from 2293.8 keV (JPI=-11),           
 176HF3 H 385.1G from 2399 keV (JPI=-11), 164.3G and 369.9G from 2563.54 keV     
@@ -1058,7 +1061,7 @@
 176HF  G      981.0 3     71 27                                                 
 176HF  G     2817.0 4      65 9                                                 
 176HF  G     2905.7 4      31 5                                                 
-176HF  L 2912.26    6        0-                                             K   
+176HF  L 2912.26    6  (0)-                                                 K   
 176HFX L XREF=A                                                                 
 176HF cL J         1190|g M1 to 1- state.                                       
 176HF3 L FLAG=T                                                                 
@@ -1070,7 +1073,6 @@
 176HF  G 1268.78   10   29.3 23M1                                           O   
 176HF cG           Measured E2+M1 multipolarity. Level scheme requires M1.      
 176HF  G     2823.6 4   1.19 24                                                 
-176HF  G     2912.3 6    0.46 7                                                 
 176HF  L    2920.26 7        1-                                             K   
 176HFX L XREF=A                                                                 
 176HF cL J         2920|g E1 to 0+ state.                                       
@@ -1513,29 +1515,32 @@
 176HF  G    1204.7018     6.7 5(E2)                    0.00285                  
                                                                                 
 176HF    176TA EC DECAY                1971BE10                  06NDS    200602
+176HF  H TYP=ERR$AUT=M.S. BASUNIA$DAT=13-Dec-2013$COM=Removed 2912.3G from      
+176HF2 H 2912.3 keV level (0- to 0+ in 1971Be10) and presented as unplaced.     
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
-176HF C  Others: 1971BR32, 1969BO23, 1966ST01, 1960HA18.                        
-176HF C  Q+=3050+380-40 (1969BO23); Q+=3050+125-45 (1971BE10)                   
-176HF CE           %IB+=0.69 9 (1971BE10), based on RI(G+-)=26 4, measured with 
-176HF2CE a Ge detector (spectrum not shown by authors) and with the source      
-176HF3CE placed between 6-mm thick aluminum absorbers to annihilate all the B+  
-176HF4CE radiation. Other value: 0.38 4 (1969BO23).                             
-176HF CG RI(B)     Complex line.                                                
-176HF CG CC        Conversion coefficients for G-rays with mixed                
-176HF2CG multipolarities and no MR given are average values for the             
-176HF3CG individual multipolarities, unless otherwise specified.                
-176HF CG           GG(THETA): 1971BO26, 1972LO03.                               
-176HF CG RI        DRI AP 8%, unless otherwise specified.                       
-176HF CG M$From EKC and CEK/CEL, normalized to EKC(201.8G)=0.165 (E2, theory).  
-176HF CG RI(R)     From I(1621G)/I(1420G)=0.8 2 in (A,2NG).                     
-176HF CG MR        Estimated by evaluator from the deduced EKC.                 
-176HF CL J         From adopted levels.                                         
-176HF CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
+176HF c  Others: 1971Br32, 1969Bo23, 1966St01, 1960Ha18.                        
+176HF c  Q(|e)=3050+380-40 (1969Bo23); Q(|e)=3050+125-45 (1971Be10)             
+176HF cE           %I|b+=0.69 {I9} (1971Be10), based on I|g(|g{+|+})=26 {I4},   
+176HF2cE measured with a Ge detector (spectrum not shown by authors) and with   
+176HF3cE the source placed between 6-mm thick aluminum absorbers to annihilate  
+176HF4cE all the |b{++} radiation. Other value: 0.38 {I4} (1969Bo23).           
+176HF cG RI(B)     Complex line.                                                
+176HF cG CC        Conversion coefficients for |g-rays with mixed               
+176HF2cG multipolarities and no |d given are average values for the             
+176HF3cG individual multipolarities, unless otherwise specified.                
+176HF cG           |g|g(|q): 1971Bo26, 1972Lo03.                                
+176HF cG RI        |DI|g|?8%, unless otherwise specified.                       
+176HF cG M$From |a(K)exp and ce(K)/ce(L), normalized to |a(K)exp(201.8|g)=0.165 
+176HFxcG (E2, theory).                                                          
+176HF cG RI(R)     From I(1621|g)/I(1420|g)=0.8 {I2} in (|a,2n|g).              
+176HF cG MR        Estimated by evaluator from the deduced |a(K)exp.            
+176HF cL J         From adopted levels.                                         
+176HF cL E$Deduced by evaluator from a least-squares fit to |g-ray energies.    
 176TA  P 0.0         (1)-              8.09 H    5              3210      30    
 176HF  N   0.054   4 0.054   4 1.0       1.0                                    
-176HF CN NR        From decay scheme and SUMOF TI(GS)=98 2%. A possible 8%      
-176HF2CN fractional systematic uncertainty, due to unplaced G rays, may affect  
-176HF3CN the normalization factor.                                              
+176HF cN NR        From decay scheme and |SI(|g+ce)(g.s.)=98 {I2%}. A possible  
+176HF2cN 8% fractional systematic uncertainty, due to unplaced |g rays, may     
+176HF3cN affect the normalization factor.                                       
 176HF PN                                                                     3  
 176HF  G 110.1     2 0.36    5                                                  
 176HF  G 111.3     2 0.31    5                                                  
@@ -1691,6 +1696,9 @@
 176HF  G 2863.88   202.0                                                        
 176HF  G 2882.5    4 0.57    11                                                 
 176HF  G 2890.3    4 0.15    5                                                  
+176HF  G     2912.3 6    0.39 6                                                 
+176HF CG E$Placement is from 2912.3 (JPI=0-) to 0 (JPI=0+) in 1971Be10.         
+176HF2CG It is a forbidden transition and evaluator has removed the placement.  
 176HF  G 2940.7    3 0.34    4                                                  
 176HF  G 2952.4    2 0.69    8                                                  
 176HF  G 2971.6    3 0.21    3                                                  
@@ -1699,100 +1707,103 @@
 176HF  L        0.0          0+                                                 
 176HF  E               0.50  AP   1.9  AP   8.4  AP                   2.4 AP    
 176HFS E EAV=989 14$CK=0.654 6$CL=0.1052 10$CM+=0.0321 3                        
-176HF CE IB        from total %IB+=0.69 9, %IB+(88 level)=0.14 12, and          
-176HF2CE %IB+(1247 level)=0.10 4 (1971BE10).                                    
-176HF CE           I(EC+B+): from IB+ and EC/B+ (theory)=5.0.                   
+176HF cE IB        from total %I|b+=0.69 {I9}, %I|b+(88 level)=0.14 {I12}, and  
+176HF2cE %I|b+(1247 level)=0.10 {I4} (1971Be10).                                
+176HF cE           I(|e+|b{++}): from I|b{++} and |e/|b{++} (theory)=5.0.       
 176HF  L      88.35 3        2+        1.43 NS   4                              
-176HF CL T         from adopted levels.                                         
+176HF cL T         from adopted levels.                                         
 176HF  E               0.16  AP  0.71  AP   8.8  AP                  0.87 AP    
 176HFS E EAV=949 14$CK=0.671 6$CL=0.1079 10$CM+=0.0329 3                        
-176HF CE IB        from G+-G coin (1971BE10).                                   
-176HF CE           I(EC+B+): from IB+ and EC/B+ (theory)=5.0.                   
+176HF cE IB        from |g{+|+}|g coin (1971Be10).                              
+176HF cE           I(|e+|b{++}): from I|b{++} and |e/|b{++} (theory)=5.0.       
 176HF  G      88.35 4    220   E2                        5.86                   
-176HF CG           %IG=11.8 4                                                   
+176HF cG           %I|g=11.8 {I4}                                               
 176HFS G KC=1.21 4$LC=3.53 11$MC=0.88 3$NC+=0.250 8                             
 176HF  L     290.23 4        4+                                                 
 176HF  G     201.84 6    105   E2                       0.282                   
-176HF CG M         from CEK:CEL1:CEL2:CEL3 exp=48:6:13:10 (1960HA18).           
+176HF cG M         from ce(K):ce(L1):ce(L2):ce(L3) exp=48:6:13:10 (1960Ha18).   
 176HFS G KC=0.164 5$LC=0.089 3$MC=0.0218 7$NC+=0.00618 19                       
 176HF  L    1149.91 8        0+                                                 
 176HF  E              0.0081 14  0.35  5   8.74   7                 0.36   5    
 176HFS E EAV=479 14$CK=0.8052 18$CL=0.1320 4$CM+=0.04039 13                     
 176HF  G    1061.61 9    10.0  E2                                               
-176HF CG M         from EKC=0.0054.                                             
+176HF cG M         from |a(K)exp=0.0054.                                        
 176HFS G CC=0.00366$KC=0.00301 9$LC=0.00048 2                                   
 176HF  G     1149.8            E0                               0.09      2     
-176HF CG TI        CEK, from CE data of 1971BE10.                               
+176HF cG TI        ce(K), from ce data of 1971Be10.                             
 176HF  L    1226.63 5        2+        0.8 PS    1                              
-176HF CL T         from adopted levels.                                         
-176HF  E               0.01  0    0.7  1   8.42   7                   0.7  1    
+176HF cL T         from adopted levels.                                         
+176HF  E              0.010  2    0.69 10  8.42   7                   0.7  1    
 176HFS E EAV=446 14$CK=0.8092 15$CL=0.1329 4$CM+=0.04069 12                     
 176HF  G       76.7                                                            S
 176HF  G     936.42 8    10.4  E2                                               
-176HF CG M         from EKC=0.005.                                              
+176HF cG M         from |a(K)exp=0.005.                                         
 176HFS G CC=0.00472$KC=0.00386 12$LC=0.00064 2                                  
 176HF  G    1138.26 8    12.6  E0+E2                   0.037  AP                
-176HF CG           From EKC=0.028 and CEK/CEL exp|?4.                           
-176HF CG CC        experimental value.                                          
+176HF cG           From |a(K)exp=0.028 and ce(K)/ce(L) exp|?4.                  
+176HF cG CC        experimental value.                                          
 176HF  G    1226.8525     6.8 9                                                 
 176HF  L    1247.69 4        2-        4.66 NS   17                             
-176HF CL T         weighted average of 4.75 NS 25 (1969HO17)                    
-176HF2CL and 4.58 NS 23 (1972LO03). Other: 1971BR32.                            
+176HF cL T         weighted average of 4.75 ns {I25} (1969Ho17)                 
+176HF2cL and 4.58 ns {I23} (1972Lo03). Other: 1971Br32.                         
 176HF  E               0.18  4    11   2   7.21   8                 11    2     
 176HFS E EAV=436 14$CK=0.8101 14$CL=0.1331 4$CM+=0.04077 11                     
-176HF CE IB        from G+-G coin (1971BE10).                                   
+176HF cE IB        from |g{+|+}|g coin (1971Be10).                              
 176HF  G     957.40 8    10.6  M2+E3                    0.017  7                
-176HF CG MR        from EKC=0.0092.                                             
+176HF cG MR        from |a(K)exp=0.0092.                                        
 176HFS G KC=0.014 6$LC=0.0024 8                                                 
-176HF DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
+176HF DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
 176HF  G    1159.3010    458.  E1+M2+E3                 0.008  7                
-176HF CG M         from EKC=0.0029 and CEK/CEL exp=6.2. Matrix element ratios   
-176HF2CG <M2>/<E1> =0.359 49; <E3>/<E1> =0.529 66 were deduced by 1972LO03 from 
-176HF3CG EKC and CEK/CEL of 1971BE10. See also 1972LO03 for a reanalysis of     
-176HF4CG GG(THETA) data from 1971BO16.                                          
+176HF cG M         from |a(K)exp=0.0029 and ce(K)/ce(L) exp=6.2. Matrix element 
+176HF2cG ratios <M2>/<E1> =0.359 {I49}; <E3>/<E1> =0.529 {I66} were deduced by  
+176HF3cG 1972Lo03 from |a(K)exp and ce(K)/ce(L) of 1971Be10. See also 1972Lo03  
+176HF4cG for a reanalysis of |g|g(|q) data from 1971Bo16.                       
 176HFS G KC=0.006 6$LC=0.0010 9                                                 
 176HF  G    1247.6815     8.5 9M2                       0.0119                  
-176HF CG M$M2(+E3) from EKC=0.011 and CEK/CEL exp|?5. Level scheme requires M2. 
+176HF cG M$M2(+E3) from |a(K)exp=0.011 and ce(K)/ce(L) exp|?5. Level scheme     
+176HFxcG requires M2.                                                           
 176HFS G KC=0.0098 3$LC=0.00154 5                                               
 176HF  L    1293.14 8        0+                                                 
 176HF  E              0.0040 7   0.30  4   8.75   6                  0.30  4    
 176HFS E EAV=416 14$CK=0.8121 13$CL=0.1336 4$CM+=0.04093 11                     
 176HF  G    1204.8510     6.1                                                   
 176HF  G     1293.2            E0                               1.8       3     
-176HF CG TI        CEK+CEL, from CE data of 1971BE10.                           
+176HF cG TI        ce(K)+ce(L), from ce data of 1971Be10.                       
 176HF  L    1313.38 4        3-                                                 
 176HF  G       65.6                                                            S
 176HF  G    1023.1010    49.4  E1                                               
-176HF CG M         from EKC=0.0016.                                             
+176HF cG M         from |a(K)exp=0.0016.                                        
 176HFS G CC=0.00158$KC=0.00133 4$LC=0.00019 1                                   
 176HF  G    1224.9610    105   E1                                               
-176HF CG M         from EKC AP 9E-4.                                            
+176HF cG M         from |a(K)exp|?9|*10{+-4}.                                   
 176HFS G CC=0.00114$KC=0.00096 3$LC=0.00013                                     
 176HF  L    1341.31 4        2+        0.29 PS   3                              
-176HF CL T         from adopted levels.                                         
+176HF cL T         from adopted levels.                                         
 176HF  E              0.0018 4   0.16  3   9.00   9                   0.16 3    
 176HFS E EAV=395 14$CK=0.8138 11$CL=0.1341 3$CM+=0.04109 10                     
 176HF  G    1051.0311     2.0 3                                                 
 176HF  G    1252.9010    57.1  M1 + E2                                          
-176HF CG M         from EKC=0.0034 and CEK/CEL exp=7.6.                         
+176HF cG M         from |a(K)exp=0.0034 and ce(K)/ce(L) exp=7.6.                
 176HFS G CC=0.0038 12$KC=0.0032 10$LC=0.00047 14                                
 176HF  G    1341.3310    61.9  E2                                               
-176HF CG M$E2(+M1) from EKC=0.0026 and CEK/CEL exp=6.3. Level scheme requires E2
+176HF cG M$E2(+M1) from |a(K)exp=0.0026 and ce(K)/ce(L) exp=6.3. Level scheme   
+176HFxcG requires E2                                                            
 176HFS G CC=0.00231$KC=0.00192 6$LC=0.00029 1                                   
 176HF  L    1379.40 5        2+                                                 
 176HF  E               0.005 1    0.5  1   8.49   9                   0.5  1    
 176HFS E EAV=379 14$CK=0.8150 10$CL=0.1345 3$CM+=0.04121 10                     
 176HF  G    1089.0610     3.7                                                   
 176HF  G    1291.0110    24.6  (E2 + E0)               0.022                    
-176HF CG           From EKC=0.019 and CEK/CEL exp|?6.                           
-176HF CG CC        experimental value.                                          
+176HF cG           From |a(K)exp=0.019 and ce(K)/ce(L) exp|?6.                  
+176HF cG CC        experimental value.                                          
 176HF  G    1379.2915     1.0 3                                                ?
 176HF  L    1404.63 4        4-                                                 
 176HF  G      91.23 4     1.1  E2(+M1)                   5.26 11                
-176HF CG M         from CEK:CEL1:CEL2:CEL3 exp=GT 4:weak:5.5:5.5 (1960HA18).    
+176HF cG M         from ce(K):ce(L1):ce(L2):ce(L3) exp=>4:weak:5.5:5.5          
+176HFxcG (1960Ha18).                                                            
 176HFS G KC=2.8 17$LC=1.9 12$MC=0.5 3$NC+=0.13 9                                
 176HF  G     156.84 7     6.6  E2                       0.671                   
-176HF CG M$from EKC=0.37, deduced in 1971BE10 with CE data from 1960HA18.       
+176HF cG M$from |a(K)exp=0.37, deduced in 1971Be10 with ce data from 1960Ha18.  
 176HFS G KC=0.328 10$LC=0.261 8$MC=0.0641 20$NC+=0.0183 6                       
 176HF  G     1115.0 9     9.2                                               &   
 176HF  L    1412.96 7                                                          ?
@@ -1803,10 +1814,10 @@
 176HFS E EAV=364 14$CK=0.8105 3$CL=0.1437 4$CM+=0.04456 12                      
 176HF  G     198.0712    0.7015                                                 
 176HF  G     1155.5 2    12.015(E2 + M1)                                        
-176HF CG M         from EKC AP 0.003.                                           
+176HF cG M         from |a(K)exp|?0.003.                                        
 176HFS G CC=0.0046 15$KC=0.0038 13$LC=0.00057 17                                
 176HF  G    1357.5210    37.0  (M1)                                             
-176HF CG M         from EKC AP 0.003.                                           
+176HF cG M         from |a(K)exp|?0.003.                                        
 176HFS G CC=0.00409$KC=0.00342 11$LC=0.00050 2                                  
 176HF  L    1577.63 5       (3+)                                                
 176HF  E                         0.17   2  9.83   7                  0.17  2 1U 
@@ -1815,7 +1826,7 @@
 176HF  G     264.13 6     1.4                                                  ?
 176HF  G    1287.4012     1.7                                                   
 176HF  G    1489.3310    13.5  (E2)                                             
-176HF CG M         from EKC=0.0017.                                             
+176HF cG M         from |a(K)exp=0.0017.                                        
 176HFS G CC=0.00190$KC=0.00158 5$LC=0.00024 1                                   
 176HF  L    1591.31 5       (4+)                                               ?
 176HF  G    1301.1011     1.4                                                   
@@ -1823,9 +1834,9 @@
 176HF  E              0.0066 19   3.2  5   7.54   7                  3.2   5    
 176HFS E EAV=262 14$CK=0.8194 2$CL=0.13662 22$CM+=0.04193 8                     
 176HF  G    1555.0510    74.1  E1                                               
-176HF CG M         from EKC=7.8E-4 and CEK/CEL exp|>3.6.                        
+176HF cG M         from |a(K)exp=7.8|*10{+-4} and ce(K)/ce(L) exp|>3.6.         
 176HF  G    1643.4510    44.4  E1                                               
-176HF CG M         from EKC=6.5E-4.                                             
+176HF cG M         from |a(K)exp=6.5|*10{+-4}.                                  
 176HF  L    1672.36 4       (1)+                                                
 176HF  E              0.0081 25   4.9  8   7.34   8                   4.9  8    
 176HFS E EAV=249 14$CK=0.8195 2$CL=0.13683 22$CM+=0.04201 8                     
@@ -1833,15 +1844,15 @@
 176HF  G     424.4815    0.9210                                                 
 176HF  G     445.52 8     1.0                                               &   
 176HF  G    1584.0210    97.6  M1 + E2                                          
-176HF CG M         from EKC=0.0017.                                             
+176HF cG M         from |a(K)exp=0.0017.                                        
 176HF  G    1672.3212    22.0                                                   
 176HF  L    1704.62 6       (2+)                                                
 176HF  E              0.0025 8    2.0  3   7.71   7                 2.0    3    
 176HFS E EAV=235 14$CK=0.8196$CL=0.13706 22$CM+=0.04209 8                       
 176HF  G    1616.1810    23.8  (M1)                                             
-176HF CG M         from EKC=0.0024.                                             
+176HF cG M         from |a(K)exp=0.0024.                                        
 176HF  G    1704.7012    25.9  (E2)                                             
-176HF CG M         from EKC=0.0014 and CEK/CEK exp|>3.4.                        
+176HF cG M         from |a(K)exp=0.0014 and ce(K)/ce(K) exp|>3.4.               
 176HF  L    1710.24 5       (3-)                                                
 176HF  E              0.0004716  0.39  7   8.41   8                   0.39 7    
 176HFS E EAV=232 14$CK=0.8196$CL=0.13710 22$CM+=0.04210 8                       
@@ -1854,27 +1865,27 @@
 176HFS E EAV=227 14$CK=0.8196$CL=0.13718 22$CM+=0.04213 8                       
 176HF  G     428.8520    0.27 4                                                 
 176HF  G    1633.7410    54.3  E1                                               
-176HF CG M         from EKC=6.0E-4.                                             
+176HF cG M         from |a(K)exp=6.0|*10{+-4}.                                  
 176HF  G    1722.0413    60.6  E1                                               
-176HF CG M         from EKC=6.0E-4.                                             
+176HF cG M         from |a(K)exp=6.0|*10{+-4}.                                  
 176HF  L    1767.52 7       2-,3-                                               
 176HF  E                          0.7  1   8.12   7                 0.7   1     
 176HFS E CK=0.8195 1$CL=0.13750 22$CM+=0.04225 8                                
 176HF  G     362.7130    0.38 9                                                 
 176HF  G     388.0620    0.56 5                                                 
 176HF  G    1679.1811    22.3  E1                                               
-176HF CG M         from EKC=5.7E-4.                                             
+176HF cG M         from |a(K)exp=5.7|*10{+-4}.                                  
 176HF  L    1786.13 8                                                           
 176HF  E                          0.3   1  8.48  15                  0.3   1    
 176HFS E CK=0.8195 2$CL=0.13764 22$CM+=0.04229 8                                
 176HF  G    1495.8515     3.5                                                   
 176HF  G     1697.8 2    6.0 2                                                  
-176HF CG RI        Presented as 6. (2).                                         
+176HF cG RI        Presented as 6. (2).                                         
 176HF  L    1793.60 6                                                           
 176HF  G     216.00 7     2.2                                                   
 176HF  G     414.3415     1.4                                                   
-176HF CG RI        1971BE10 also placed this transition from an additional 1819 
-176HF2CG level based only on energy differences.                                
+176HF cG RI        1971Be10 also placed this transition from an additional 1819 
+176HF2cG level based only on energy differences.                                
 176HF  G     452.1810    0.45                                               &   
 176HF  G     1503.7        2.LE                                             B   
 176HF  G     1705.4AP       3LE                                             B  ?
@@ -1882,8 +1893,8 @@
 176HF  E                          0.8   1  8.03   6                   0.8  1    
 176HFS E CK=0.8193 2$CL=0.13787 23$CM+=0.04238 8                                
 176HF  G     175.50 7     7.8  M1                       0.833                   
-176HF CG M$M1(+E2) from EKC=0.51, deduced in 1971BE10 with CE data from         
-176HF2CG 1960HA18. Level scheme requires M1.                                    
+176HF cG M$M1(+E2) from |a(K)exp=0.51, deduced in 1971Be10 with ce data from    
+176HF2cG 1960Ha18. Level scheme requires M1.                                    
 176HFS G KC=0.694 21$LC=0.108 4$MC=0.0242 8$NC+=0.00715 22                      
 176HF  G     571.30 9     4.9                                                  ?
 176HF  L    1854.03 7                                                           
@@ -1896,10 +1907,10 @@
 176HF  E                          0.8  1   8.01   6                  0.8  1     
 176HFS E CK=0.8191 3$CL=0.13816 23$CM+=0.04248 9                                
 176HF  G     146.74 5     3.9  M1 (+E2)   0.74           1.19                   
-176HF CG M$from EKC=0.88, deduced in 1971BE10 with CE data from 1960HA18.       
+176HF cG M$from |a(K)exp=0.88, deduced in 1971Be10 with ce data from 1960Ha18.  
 176HFS G KC=0.88 3$LC=0.239 8$MC=0.0564 17$NC+=0.0164 5                         
 176HF  G     213.50 6     7.815M1 (+E2)   0.87           0.376              B   
-176HF CG M         from EKC=0.29.                                               
+176HF cG M         from |a(K)exp=0.29.                                          
 176HFS G KC=0.290 9$LC=0.0659 20$MC=0.0154 5$NC+=0.00445 14                     
 176HF  G     452.1810    0.45                                               &   
 176HF  G     609.25 9     1.4 2                                                 
@@ -1907,44 +1918,45 @@
 176HF  E               0.002 1     9   1   6.95   6                   9    1    
 176HFS E EAV=164 14$CK=0.8191 3$CL=0.13820 23$CM+=0.04250 9                     
 176HF  G     158.19 7     4.2  M1                        1.12                   
-176HF CG M$from EKC=0.86, deduced in 1971BE10 with CE data from 1960HA18.       
+176HF cG M$from |a(K)exp=0.86, deduced in 1971Be10 with ce data from 1960Ha18.  
 176HFS G KC=0.93 3$LC=0.144 5$MC=0.0325 10$NC+=0.0096 3                         
 176HF  G     190.36 7     7.6  M1+E2      0.72           0.554                  
-176HF CG M         from EKC=0.43 and CEK/CEL exp=7.2.                           
+176HF cG M         from |a(K)exp=0.43 and ce(K)/ce(L) exp=7.2.                  
 176HFS G KC=0.430 13$LC=0.095 3$MC=0.0222 7$NC+=0.00644 20                      
 176HF  G     483.28 9    0.50 6                                                 
 176HF  G      521.6 1     45.AP                                                 
 176HF  G     569.7711     2.1 3                                                 
 176HF  G     615.22 9     1.9 3                                                 
 176HF  G    1774.5615    28.9  M1 (+E2)                                         
-176HF CG M         from EKC=0.0019 and CEK/CEL exp=10.                          
+176HF cG M         from |a(K)exp=0.0019 and ce(K)/ce(L) exp=10.                 
 176HF  G    1862.7415    74.0  M1                                               
-176HF CG M$M1(+E2) from EKC=0.0016 and CEK/CEL exp=7.6. Level scheme requires M1
+176HF cG M$M1(+E2) from |a(K)exp=0.0016 and ce(K)/ce(L) exp=7.6. Level scheme   
+176HFxcG requires M1                                                            
 176HF  L    1912.02 5       (2)+                                                
 176HF  E                           8    1  6.97   6                   8    1    
 176HFS E CK=0.8187 3$CL=0.13858 25$CM+=0.04263 9                                
 176HF  G      125.4        4.LE                                                 
 176HFF G FL=1786.13                                                             
-176HF CG           Obscured by 175TA 125.9- and 126.6-KEV G rays. Assignment to 
-176HF2CG 176TA based on coincidence results.                                    
+176HF cG           Obscured by {+175}Ta 125.9- and 126.6-keV |g rays.           
+176HF2cG Assignment to {+176}Ta based on coincidence results.                   
 176HF  G      207.5       1.5LE                                                 
-176HF CG           Obscured by 175TA 207.4-KEV G ray, and 177TA 208.4-KEV G ray.
-176HF2CG Assignment to 176HF based on coincidence results.                      
+176HF cG           Obscured by {+175}Ta 207.4-keV |g ray, and {+177}Ta          
+176HF2cG 208.4-keV |g ray. Assignment to {+176}Hf based on coincidence results. 
 176HF  G     239.62 6    10.0  M1                       0.352                   
-176HF CG M         from EKC=0.25 and CEK/CEL exp|>5.7.                          
+176HF cG M         from |a(K)exp=0.25 and ce(K)/ce(L) exp|>5.7.                 
 176HFS G KC=0.293 9$LC=0.0452 14$MC=0.0102 3$NC+=0.00298 9                      
 176HF  G     466.16 7    20.6  M1                       0.0593                  
-176HF CG M         from EKC=0.047.                                              
+176HF cG M         from |a(K)exp=0.047.                                         
 176HFS G KC=0.0497 15$LC=0.00749 23$MC=0.00168 5$NC+=0.00049 2                  
 176HF  G     532.5411     4.5 7                                                 
 176HF  G     570.7610     8.5                                               &   
 176HF  G      598.6 2    0.46 8                                                 
 176HF  G     685.55 8     2.2  M1                       0.0221                  
-176HF CG M         from EKC=0.015.                                              
+176HF cG M         from |a(K)exp=0.015.                                         
 176HFS G KC=0.0184 6$LC=0.00275 9                                               
 176HF  G    1621.8710    4.0 20                                             @   
 176HF  G    1823.7015    83.4  M1                                               
-176HF CG M         from EKC=0.016.                                              
+176HF cG M         from |a(K)exp=0.016.                                         
 176HF  G     1911.6 3    0.24 5                                                 
 176HF  L    1924.57 6       (2,3)-                                              
 176HF  E                         0.12  2   8.79   8                 0.12  2     
@@ -1954,11 +1966,11 @@
 176HF  G      519.7 2      6.AP                                             B   
 176HF  G      583.5 2    0.24 4                                                 
 176HF  G     611.16 8    23.4  M1                       0.0296                  
-176HF CG M         from EKC=0.026 and CEK/CEL exp=6.8.                          
+176HF cG M         from |a(K)exp=0.026 and ce(K)/ce(L) exp=6.8.                 
 176HFS G KC=0.0247 8$LC=0.00370 12                                              
 176HF  G     677.09 8     5.9                                               &   
 176HF  G    1836.3416     4.0  (E1)                                             
-176HF CG M         from EKC LE 0.001.                                           
+176HF cG M         from |a(K)exp|<0.001.                                        
 176HF  L    1949.70 5                                                           
 176HF  G      131.015    0.40                                               &   
 176HF  G      636.6 1    0.95                                               &   
@@ -1970,22 +1982,22 @@
 176HF  E                           8    1  6.94   6                   8    1    
 176HFS E CK=0.8182 4$CL=0.1390 3$CM+=0.04277 10                                 
 176HF  G     236.19 7     1.5  M1 (+E2)   0.87         0.281                    
-176HF CG M         from EKC=0.22.                                               
+176HF cG M         from |a(K)exp=0.22.                                          
 176HFS G KC=0.219 7$LC=0.0471 15$MC=0.0110 4$NC+=0.00316 10                     
 176HF  G     380.4820     2.4  E1(+M2)                   0.18 18                
-176HF CG M         from EKC=0.018.                                              
+176HF cG M         from |a(K)exp=0.018.                                         
 176HFS G KC=0.15 14$LC=0.03 3$MC=0.007 7$NC+=0.0019 19                          
 176HF  G      512.3 2     7.4 7                                                 
 176HF  G      553.5 2    0.40 6                                                 
 176HF  G     579.0815     1.1                                                   
 176HF  G     616.79 8    18.6  E1                                               
-176HF CG M         from EKC=0.0044.                                             
+176HF cG M         from |a(K)exp=0.0044.                                        
 176HFS G CC=0.00423$KC=0.00355 11$LC=0.00051 2                                  
 176HF  G     644.86 8    18.4  M1                       0.0258                  
-176HF CG M         from EKC=0.021.                                              
+176HF cG M         from |a(K)exp=0.021.                                         
 176HFS G KC=0.0215 7$LC=0.00322 10                                              
 176HF  G     710.50 8    100.  M1                       0.0202                  
-176HF CG M         from EKC=0.018 and CEK/CEL exp=6.0.                          
+176HF cG M         from |a(K)exp=0.018 and ce(K)/ce(L) exp=6.0.                 
 176HFS G KC=0.0168 5$LC=0.00251 8                                               
 176HF  G    1869.7816     1.5                                                   
 176HF  L    2044.82 6       (1+)                                                
@@ -1993,16 +2005,16 @@
 176HFS E CK=0.8172 4$CL=0.1397 3$CM+=0.04306 11                                 
 176HF  G     401.4420    0.36 4                                                 
 176HF  G    1956.4815    15.9  (M1,E2)                                          
-176HF CG M         from EKC=0.0011.                                             
+176HF cG M         from |a(K)exp=0.0011.                                        
 176HF  G    2044.8715    25.0  (M1,E2)                                          
-176HF CG M         from EKC=9.4E-4.                                             
+176HF cG M         from |a(K)exp=9.4|*10{+-4}.                                  
 176HF  L    2066.28 9       (+)                                                 
 176HF  E                          0.9   2  7.80  10                 0.9    2    
 176HFS E CK=0.8169 5$CL=0.1400 4$CM+=0.04313 12                                 
 176HF  G     361.7620    0.62 9                                                 
 176HF  G     474.64 8     1.6                                               &   
 176HF  G    1977.8515    16.2  (M1,E2)                                          
-176HF CG M         from EKC=9.8E-4.                                             
+176HF cG M         from |a(K)exp=9.8|*10{+-4}.                                  
 176HF  G    2066.2816     1.3                                                   
 176HF  L    2265.28 5       (2)-                                                
 176HF  E                          1.1  2   7.54   9                 1.1   2     
@@ -2014,7 +2026,7 @@
 176HF  G     819.4910     4.8                                                   
 176HF  G      861.0      0.75                                               &   
 176HF  G     923.94 8    13.5  E1                                               
-176HF CG M         from EKC AP 0.0013.                                          
+176HF cG M         from |a(K)exp|?0.0013.                                       
 176HFS G CC=0.00190$KC=0.00161 5$LC=0.00022 1                                   
 176HF  G     951.8610     1.3 2                                                 
 176HF  G    1017.5811     2.2 3                                                 
@@ -2035,7 +2047,7 @@
 176HF  E                         0.36   6  7.98   8                 0.36   6    
 176HFS E CK=0.8126 8$CL=0.1431 6$CM+=0.04428 20                                 
 176HF  G     350.1820     1.5  M1 (+E2)   0.56           0.108                  
-176HF CG M         from EKC=0.089.                                              
+176HF cG M         from |a(K)exp=0.089.                                         
 176HFS G KC=0.089 3$LC=0.0148 5$MC=0.00336 10$NC+=0.00098 3                     
 176HF  G     358.7220     1.8                                                   
 176HF  G     383.6020    0.9710                                                 
@@ -2055,7 +2067,7 @@
 176HF  E                          2.0   3  7.10   8                 2.0    3    
 176HFS E CK=0.8093 10$CL=0.1455 8$CM+=0.0452 3                                  
 176HF  G     507.7915    26.7  M1                       0.0477                  
-176HF CG M         from EKC=0.038 and CEK/CEL exp=6.4.                          
+176HF cG M         from |a(K)exp=0.038 and ce(K)/ce(L) exp=6.4.                 
 176HFS G KC=0.0398 12$LC=0.00599 18                                             
 176HF  G     638.83 8     3.7                                                   
 176HF  G     1052.7 2    0.8012                                                 
@@ -2069,7 +2081,7 @@
 176HFS E CK=0.8080 12$CL=0.1465 9$CM+=0.0455 3                                  
 176HF  G      521.3 1      5.AP                                             B   
 176HF  G     546.5310     9.8  (M1)                     0.0395                  
-176HF CG M         from EKC AP 0.045.                                           
+176HF cG M         from |a(K)exp|?0.045.                                        
 176HFS G KC=0.0329 10$LC=0.00495 15                                             
 176HF  G     677.09 8     5.9                                               &   
 176HF  G      760.4 2    0.31 5                                                 
@@ -2079,8 +2091,8 @@
 176HF  G    1157.4110    62.9  M1                                               
 176HFS G CC=0.00602$KC=0.00504 16$LC=0.00074 2                                  
 176HF  G    1222.9510    37.0  E2+M1+E0                0.042  AP                
-176HF CG M         from EKC AP 0.036 and CEK/CEL exp|>6.                        
-176HF CG CC        experimental value.                                          
+176HF cG M         from |a(K)exp|?0.036 and ce(K)/ce(L) exp|>6.                 
+176HF cG CC        experimental value.                                          
 176HF  L    2482.87 6                                                          ?
 176HF  G     533.2316     1.2 4                                                 
 176HF  G     570.7610     8.5                                               &   
@@ -2123,7 +2135,7 @@
 176HF  G    1412.8411     2.1                                               &   
 176HF  G     1438.1 3    0.5512                                                 
 176HF  G    1476.1810     8.8  E2                                               
-176HF CG M         from EKC=0.0016.                                             
+176HF cG M         from |a(K)exp=0.0016.                                        
 176HFS G CC=0.00193$KC=0.00161 5$LC=0.00024 1                                   
 176HF  G    1504.2410     14. 2                                                 
 176HF  L    2878.32 7                                                           
@@ -2156,14 +2168,13 @@
 176HF  G      867.4 1    0.63 8                                                 
 176HF  G     962.7414     1.0                                               &   
 176HF  G    1190.2210    84.1  M1                                               
-176HF CG M         from EKC=0.0054 and CEK/CEL exp=6.6.                         
+176HF cG M         from |a(K)exp=0.0054 and ce(K)/ce(L) exp=6.6.                
 176HFS G CC=0.00562$KC=0.00471 15$LC=0.00069 2                                  
 176HF  G    1239.8612     2.1                                               &   
 176HF  G    1268.7810    24.6       M1                                          
-176HF CG M$E2+M1 from EKC=0.0025. Level scheme requires M1.                     
+176HF cG M$E2+M1 from |a(K)exp=0.0025. Level scheme requires M1.                
 176HFS G CC=0.00481$KC=0.00403 12$LC=0.00059 2                                  
 176HF  G    2823.6040     1.0 2                                                 
-176HF  G     2912.3 6    0.39 6                                                 
 176HF  L    2920.27 7        1-                                                 
 176HF  E                          7.5  9   5.55  13                 7.5   9     
 176HFS E CK=0.760 12$CL=0.182 9$CM+=0.059 3                                     
@@ -2171,9 +2182,9 @@
 176HF  G    1540.8211     6.5                                                   
 176HF  G     1693.7 2     9.6                                                   
 176HF  G    2832.0020    80.5  E1                                               
-176HF CG M         from EKC=8.8E-5 and CEK/CEL exp|>6.                          
+176HF cG M         from |a(K)exp=8.8|*10{+-5} and ce(K)/ce(L) exp|>6.           
 176HF  G    2920.4120    40.6  E1                                               
-176HF CG M         from EKC=7.1E-5.                                             
+176HF cG M         from |a(K)exp=7.1|*10{+-5}.                                  
 176HF  L    2921.01 8      1+,2+                                                
 176HF  E                          0.8   1  6.52  13                  0.8   1    
 176HFS E CK=0.759 12$CL=0.182 9$CM+=0.059 4                                     
@@ -2181,7 +2192,7 @@
 176HF  G     962.7414     1.0                                               &   
 176HF  G    1064.0312     1.6 2                                                 
 176HF  G     1579.9 2     5.2 5M1+E2                                            
-176HF CG M         from EKC=0.0018.                                             
+176HF cG M         from |a(K)exp=0.0018.                                        
 176HF  G    1673.4016     8.320                                                 
 176HF  L    2944.19 5        2-                                                 
 176HF  E                          7.3  9   5.47  15                 7.3   9     
@@ -2190,14 +2201,14 @@
 176HF  G     473.21 7     5.1                                                   
 176HF  G      636.6 1    0.95                                               &   
 176HF  G     678.85 8     3.8  M1                       0.0226                  
-176HF CG M         from EKC=0.019.                                              
+176HF cG M         from |a(K)exp=0.019.                                         
 176HFS G KC=0.0189 6$LC=0.00282 9                                               
 176HF  G     994.4612     1.0                                               &   
 176HF  G    1366.4911     4.0                                                   
 176HF  G    1630.8310    32.8  M1                                               
-176HF CG M         from EKC=0.0022.                                             
+176HF cG M         from |a(K)exp=0.0022.                                        
 176HF  G    1696.5513    85.8  M1                                               
-176HF CG M         from EKC=0.0022.                                             
+176HF cG M         from |a(K)exp=0.0022.                                        
 176HF  G     2856.1 5    0.22 9                                                 
 176HF  L    2969.02 6       (2-)                                                
 176HF  E                          1.3   2  6.11  17                   1.3  2    
@@ -2209,7 +2220,7 @@
 176HF  G    1258.7511     3.5 5                                                 
 176HF  G    1325.6713     1.5 2                                                 
 176HF  G     1721.3                                                         B   
-176HF CG RI        weak.                                                        
+176HF cG RI        weak.                                                        
                                                                                 
 176HF    130TE(48CA,2NG)               2001CH89                  06NDS    200602
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
