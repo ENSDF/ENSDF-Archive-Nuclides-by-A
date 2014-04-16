@@ -1,349 +1,803 @@
- 60FE    ADOPTED LEVELS, GAMMAS                                  03NDS    200311
- 60FE  H TYP=UPD$AUT=J. K. Tuli$DAT=2-May-2006$                                 
- 60FE2 H COM=revised 60Mn decay from 2006LI15$                                  
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE  Q 240       4 8820    4 13219   29-8543   10    1995AU04                 
- 60FE C  Nuclear structure calculation: 1985Bl11                                
- 60FE T                                                                         
- 60FE T                    Arguments for JPI assignments                        
- 60FE T  -----------------------------------------------------------------------
- 60FE T                         G(THETA)        G(THETA) in                     
- 60FE T   E(level)   L(T,P)#   in (T,PG)   (15N,2NPG)  L(A,2HE)# (64NI,XG) Adopt
- 60FE T                                                                         
- 60FE T       0         0                                         0+       0+   
- 60FE T     823         2         2                               2+       2+   
- 60FE T    1974         0                                                  0+   
- 60FE T    2114         4        2,4          (4+)                4+       4+   
- 60FE T    2299         2         2                               2+       2+   
- 60FE T    2358         0                                                  0+   
- 60FE T    2673         2       1,2,3                                      2+   
- 60FE T    2756         2                                                  2+   
- 60FE T    2792                                                    4+      4+@  
- 60FE T    3039         2       1,2,3                                      2+   
- 60FE T    3072         4        2,4                      4                4+   
- 60FE T    3293         3                                                  3-   
- 60FE T    3308                 1,2,3,4                                         
- 60FE T    3502         4                                                  4+   
- 60FE T    3516                               (5)         4,5      (5+)   (5)   
- 60FE T    3521                                                    (6+)   (6+)  
- 60FE T    3562        (3)                                                (3-)  
- 60FE T    3635         2                                                  2+   
- 60FE T    3698         0                                                  0+   
- 60FE T    3867         3                                                  3-   
- 60FE T    3929         2                                                  2+   
- 60FE T    3954                               (6)                         (6)   
- 60FE T                                                            (7+)   (7+)  
- 60FE T    4053         3                                                  3-   
- 60FE T    4176         2                                                  2+   
- 60FE T    4280         3                                                  3-   
- 60FE T    4350                                           7                7-   
- 60FE T    4359         5                                                  5-   
- 60FE T    4440         3                                                  3-   
- 60FE T    4503         4                                                  4+   
- 60FE T    4650         2                                                  2+   
- 60FE T    4755        (3)                                                (3-)  
- 60FE T    4958         4                                                  4+   
- 60FE T    5029         4                                                  4+   
- 60FE T    5103         2                                                  2+   
- 60FE T    5218         3                                                  3-   
- 60FE T    5310        (5)                                5,7             (5-)  
- 60FE T    5620        (7)                                7,5             (7-)  
- 60FE T    6620       (8,6)                               8+6            (8+,6+)
- 60FE T  -----------------------------------------------------------------------
- 60FE T      # JPI of 58FE(g.s.) is 0+.                                         
- 60FE T                                                                         
- 60FE T      @ From B- decay of 3+, 60MN (1.77 s) with LOGFT=4.56 5.            
- 60FE T                                                                         
- 60FE CG E(U)$FROM (64NI,XG).                                                   
- 60FE CG E(X)$From 48CA(15N,2NPG).                                              
- 60FE CG E(AD),RI(A)$From 58FE(T,PG). Energy from level separation, not         
- 60FE2CG included in energy fit.                                                
- 60FE CG E(Z),RI(Z)$From 60MN B-decay (1.77 S)                                  
- 60FE CG RI        Relative photon branching from each level.                   
- 60FE CL E$LEVELS CONNECTED BY G'S ARE FROM LEAST-SQUARES FIT TO EG, OTHERS ARE 
- 60FE2CL FROM (T,P), UNLESS STATED OTHERWISE                                    
- 60FE CL J         See separate table.                                          
- 60FE2CL           Level configurations given in comments are from reactions    
- 60FE3CL 58FE(T,P) and 58FE(A,2HE).                                             
- 60FE CL T         From 48CA(15N,2NPG),(18O,2NAG); recoil distance method for   
- 60FE2CL levels below 3.6 MeV and DSA method for levels above this energy,      
- 60FE3CL except the GS                                                          
- 60FE CL E(Y)      From 58FE(A,2HE).                                            
+ 60FE    ADOPTED LEVELS, GAMMAS                                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+ 60FE  Q 237       3 8820    4 13176   4 -8556   4     2012WA38                 
+ 60FE D  Modified by E. Browne (January 25, 2013)                               
+ 60FE C  Others:                                                                
+ 60FE C  Nuclear structure                                                      
+ 60FE C  2012Lo04, 2012Mu09, 2011Ba39, 2011Ut01, 2009Su20, 2007Al45, 2007Mo15,  
+ 60FE2C  2005Al47, 2005Ch12, 2005Pu04, 2004Ag02, 2004Mi54, 2004Pa04, 2002Ca48,  
+ 60FE3C  1985Bl11.                                                              
+ 60FE C  Nuclear reactions: 2011Su04, 2006Sc16, 2003Kn01.                       
+ 60FE C  Effect of strong magnetic field on 60CO EC decay: 2007Li49             
+ 60FE C  Compilations                                                           
+ 60FE C  B(E2) values: 2012Go17, 2012Pr08, 2011PrZZ.                            
+ 60FE C  Half-lives: 2011Ch65                                                   
+ 60FE C  Discovery of element iron: 2007Li49                                    
+ 60FE C                                                                         
+ 60FE t                                                                         
+ 60FE t                    Arguments for J|p assignments                        
+ 60FE t  -----------------------------------------------------------------------
+ 60FE t                         |g(|q)        |g(|q) in                         
+ 60FE t   E(level)   L(t,p)#   in (t,p|g)   ({+48}Ca,2n|g)  L(|a,{+2}He)# ({+64}
+ 60FE+t  Ni,X|g) Adopt                                                          
+ 60FE t                                                                         
+ 60FE t       0         0                                         0+       0+   
+ 60FE t     824         2         2                               2+       2+   
+ 60FE t    1974         0                                                  0+   
+ 60FE t    2115         4        2,4                              4+       4+   
+ 60FE t    2300         2         2                               2+       a    
+ 60FE t    2356         0                                                  0+   
+ 60FE t    2673         2       1,2,3                                      2+   
+ 60FE t    2756         2                                                  2+   
+ 60FE t    2793                                                    4+      4+   
+ 60FE t    3039         2       1,2,3                                      2+   
+ 60FE t    3072         4        2,4                      4                4+   
+ 60FE t    3293         3                                                  3-   
+ 60FE t    3308                 1,2,3,4                                         
+ 60FE t    3499         4                                                 (4+)  
+ 60FE t    3516                                           4,5      (5+)   (5+)  
+ 60FE t    3520                               (6+)                 (6+)   (6+)  
+ 60FE t    3520                               (4+)                 (4+)   (4+)  
+ 60FE t    3562        (3)                                                (3-)  
+ 60FE t    3582                               (6+)                        (6+)  
+ 60FE t    3635         2                                                  2+   
+ 60FE t    3698         0                                                  0+   
+ 60FE t    3867         3                                                  3-   
+ 60FE t    3904                               (6+)                        (6+)  
+ 60FE t    3929         2                                                  2+   
+ 60FE t    3932                                6+                          6+   
+ 60FE t    3958                               6(-)                        6(-)  
+ 60FE t    3959                               (7+)                 (7+)   (7+)  
+ 60FE t    4053         3                                                  3-   
+ 60FE t    4176         2                                                  2+   
+ 60FE t    4280         3                                                  3-   
+ 60FE t    4296                               7(-)                        7(-)  
+ 60FE t    4358                               7(-)        7               7(-)  
+ 60FE t    4359         5                                                  5-   
+ 60FE t    4440         3                                                  3-   
+ 60FE t    4451                                6+                          6+   
+ 60FE t    4503         4                                                  4+   
+ 60FE t    4650         2                                                  2+   
+ 60FE t    4755        (3)                                                (3-)  
+ 60FE t    4958         4                                                  4+   
+ 60FE t    5006                               8(-)                        8(-)  
+ 60FE t    5029         4                                                  4+   
+ 60FE t    5103         2                                                  2+   
+ 60FE t    5218         3                                                  3-   
+ 60FE t    5310        (5)                                5,7             (5-)  
+ 60FE t    5333                               8(+)                        8(+)  
+ 60FE t    5529                               9(-)                        9(-)  
+ 60FE t    5550                                8+                          8+   
+ 60FE t    5620        (7)                                7,5             (7-)  
+ 60FE t    5755                                9-                          9-   
+ 60FE t    6475                               10+                         10+   
+ 60FE t    6550                               10(-)                       10(-) 
+ 60FE t    6620       (8,6)                               8+6            (8+,6+)
+ 60FE t    6740                               (9,10)                     (9,10) 
+ 60FE t    7250                               11(-)                      11(-)  
+ 60FE t    7632                               11(-)                      11(-)  
+ 60FE t    7890                                11                         11    
+ 60FE t    8059                                12+                        12+   
+ 60FE t    8536                               12(-)                      12(-)  
+ 60FE t    9503                               (13-)                      (13-)  
+ 60FE t    9996                                14+                        14+   
+ 60FE t    10721                              (14-)                      (14-)  
+ 60FE t    11810                               15                         15    
+ 60FE t    12116                              (15-)                      (15-)  
+ 60FE t    12319                              (16+)                      (16+)  
+ 60FE t    12833                              (16-)                      (16-)  
+ 60FE t    14583                              (17-)                      (17-)  
+ 60FE t    14985                              (18+)                      (18+)  
+ 60FE t    17956                              (20+)                      (20+)  
+ 60FE t  -----------------------------------------------------------------------
+ 60FE t      # J|p of {+58}Fe(g.s.) is 0+.                                      
+ 60FE t      a J|p=2+ not consistent with log{Ift} in |b- decay.                
+ 60FE cG E(U)$From ({+64}Ni,X|g).                                               
+ 60FE cG E(X)$From {+48}Ca({+15}N,2np|g).                                       
+ 60FE cG E(AD),RI(A)$From {+58}Fe(t,p|g). Energy from level separation, not     
+ 60FE2cG included in energy fit.                                                
+ 60FE cG E(Z),RI(Z)$From {+60}Mn |b-decay (1.77 s)                              
+ 60FE CG E(W),RI(W)$From 14C(48CA,2NG) (2007De56).                              
+ 60FE cG RI        Relative photon branching from each level.                   
+ 60FE cL E$Levels connected by |g's are from least-squares fit to E|g, others   
+ 60FE2cL are from (t,p), unless stated otherwise                                
+ 60FE cL J         See separate table.                                          
+ 60FE2cL See {+58}Fe(t,p) and {+58}Fe(|a,{+2}He) references for                 
+ 60FE3CL level configurations used in DWBA calculations.                        
+ 60FE cL T         From {+48}Ca({+15}N,2np|g),({+18}O,2n|a|g); recoil distance  
+ 60FE2cL method for levels below 3.6 MeV and DSA method for levels above this   
+ 60FE3cL energy, except the g.s.                                                
+ 60FE cL E(Y)      From {+58}Fe(|a,{+2}He).                                     
+ 60FE CL E(V)$From 58FE(T,PG) (1977Wa10). Kept fixed in least-squares fit.      
  60FE CL BAND(A)$ Yrast band.                                                   
+ 60FE CL BAND(B)$Band based on JPI=5(-)                                         
+ 60FE CL BAND(b)$Band based on JPI=6(-)                                         
+ 60FE CL BAND(C)$Band based on JPI=(9,10)                                       
+ 60FE  XB60MN B- DECAY (1.77 S)                                                 
+ 60FE  XA60MN B- DECAY (0.28 S)                                                 
+ 60FE  XK14C(48CA,2NG)                                                          
  60FE  XD58FE(T,P)                                                              
  60FE  XE58FE(T,PG)                                                             
  60FE  XH64NI(D,6LI)                                                            
  60FE  XC48CA(15N,2NPG),(18O,2NAG)                                              
  60FE  XF58FE(A,2HE)                                                            
- 60FE  XB60MN B- DECAY (1.77 S)                                                 
  60FE  XI64NI(3HE,7BE)                                                          
  60FE  XG62NI(14C,16O)                                                          
- 60FE  XA60MN B- DECAY (0.28 S)                                                 
  60FE  XJ208PB(64NI,XG)                                                         
- 60FE  L 0.0         0+                1.5E+6 Y  3                          A   
- 60FEX L XREF=ABCDEFGHIJ                                                        
+ 60FE  XL64NI(238U,X)                                                           
+ 60FE  L 0.0         0+                2.62E+6 Y 4                          A   
+ 60FEX L XREF=ABCDEFGHIJKL                                                      
  60FE2 L %B-=100                                                                
- 60FE CL $Prominent CONF=(N,2P3/2,+2)                                           
- 60FE CL T         from G(T) measurement of the disintegration product          
- 60FE2CL 60CO(10.5 M) (1984Ku28)                                                
- 60FE  L 823.63    15 2+               8.0 PS    15                         A   
- 60FEX L XREF=ABCDEGHIJ                                                         
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  G 823.63    15 100                                                   X   
- 60FE  L 1973.8    5  0+                                                        
- 60FEX L XREF=ABDE                                                              
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  G 1150.2    4  100                                                   Z   
- 60FE  L    2114.5223 4+               0.83 PS   21                         A   
- 60FEX L XREF=BCDEHIJ                                                           
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
- 60FE  G 1290.88   18 100                                                   X   
- 60FE  L 2299.4    4  2+                                                        
+ 60FE CL T         From 2009Ru08. Specific activity measurement. Measured       
+ 60FE2CL activity of 60FE in the source, its isotopic composition, and the      
+ 60FE3CL number of iron atoms in the source.                                    
+ 60FE CL T         Other values: 1.49E+6 Y 27, specific activity measurement    
+ 60FE2CL and radioisotope concentration (1984Ku28). 3E+5 Y (1957Ro54).          
+ 60FE CL T         A larger sample material and a more accurate determination   
+ 60FE2CL of the number of atoms suggests the result in 2009Ru08                 
+ 60FE3CL is the most accurate                                                   
+ 60FE CL T         The half-life of 60FE plays a prominent role in various      
+ 60FE2CL astrophysical matters.                                                 
+ 60FE2cL                                                                        
+ 60FE  L 823.83    9  2+               7.9 PS    8                          A   
+ 60FE CL T$From 2010Lj01 in 64NI(238U,X). Other value: 8.0 PS 15 (1977Wa10).    
+ 60FEX L XREF=ABCDEGHIJKL                                                       
+ 60FE  G 823.8     1  100      [E2]                                             
+ 60FEB G BE2W=13.6 14                                                           
+ 60FES G CC=0.000319 5$KC=0.000287 4$LC=2.75E-5 4$MC=3.78E-6 6$NC+=1.740E-7 25  
+ 60FES G NC=1.740E-7 25                                                         
+ 60FE  L 1974.0     5 0+                                                        
+ 60FEX L XREF=ADE                                                               
+ 60FE  G 1150.2    4  100                                                       
+ 60FE  L 2114.60   12 4+               0.83 PS   21                         A   
+ 60FEX L XREF=BCDEHIJK                                                          
+ 60FE  G 1290.8    1  100      [E2]                                             
+ 60FEB G BE2W=14 4                                                              
+ 60FES G CC=0.0001356 19$KC=9.84E-5 14$LC=9.36E-6 14$MC=1.289E-6 18$NC+=2.65E-5 
+ 60FES G NC=5.98E-8 9$IPC=2.65E-5 4                                             
+ 60FE  L 2299.67   11                                                           
  60FEX L XREF=BDEJ                                                              
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  G 1475.3    7  83     8                                              Z   
- 60FE  G 2299.3    9  100    12                                             Z   
- 60FE  L 2358      3  0+                                                        
+ 60FE CL           JPI=2+ from 1476G M1 to 2+, and 2300G E2 to 0+. However,     
+ 60FE2CL LOGFT=5.0 to 2300-keV level is not consistent with B- DECAY from       
+ 60FE3CL 60MN(4+) to 60FE(2+).                                                  
+ 60FE  G 1475.8    1  80     4 (M1)                                         Z   
+ 60FES G CC=0.0001331 19$KC=6.70E-5 10$LC=6.35E-6 9$MC=8.74E-7 13$NC+=5.89E-5 9 
+ 60FES G NC=4.08E-8 6$IPC=5.88E-5 9                                             
+ 60FE  G 2299.7    2  100    7                                              Z   
+ 60FE CG M$(E2) from DJPI in 2010HO13 not consistent with B- DECAY              
+ 60FE  L 2356.2    10 0+                                                        
  60FEX L XREF=ADH                                                               
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  L     2672.7 92+                                                         
+ 60FE  G 1532.4       100                                                       
+ 60FE  L 2672.9     9 2+                                                    V   
  60FEX L XREF=DE                                                                
- 60FE CL           CONF=(N,2P3/2,+2)                                            
  60FE  G 1849         100                                                   A   
- 60FE  L     2755.7112+                                                         
+ 60FE  L 2755.9    10 2+                                                    V   
  60FEX L XREF=ED                                                                
- 60FE CL           CONF=(N,2P3/2,+2)                                            
  60FE  G 1932         100                                                   A   
- 60FE  L 2792.4    4 4+                                                         
+ 60FE  L 2792.68   11 3+,4+                                                     
  60FEX L XREF=BJ                                                                
- 60FE CL J$FROM 208PB(64NI,XG)                                                  
- 60FE  G 492.9     3  34.3   19                                             Z   
- 60FE  G 678.2     7  4.2    10                                             Z   
- 60FE  G 1968.8    5  100    5                                              Z   
- 60FE  L     3038.7112+                                                         
+ 60FE CL J$JPI=3+ from (M1) G rays to JPI=2+, 4+ levels in 60FE.                
+ 60FE2CL JPI=4+ from {+208}Pb({+64}Ni,X|g).                                     
+ 60FE  G 493.0     1  36.2   19 (M1)                                        Z   
+ 60FES G CC=0.000697 10$KC=0.000628 9$LC=6.02E-5 9$MC=8.29E-6 12$NC+=3.84E-7 6  
+ 60FES G NC=3.84E-7 6                                                           
+ 60FE  G 678.1     1  5.1    6  (M1)                                        Z   
+ 60FES G CC=0.000348 5$KC=0.000314 5$LC=3.00E-5 5$MC=4.13E-6 6$NC+=1.92E-7 3    
+ 60FES G NC=1.92E-7 3                                                           
+ 60FE  G 1968.8    1  100    5  (M1)                                        Z   
+ 60FES G CC=0.000285 4$KC=4.00E-5 6$LC=3.78E-6 6$MC=5.21E-7 8$NC+=0.000241 4    
+ 60FES G NC=2.43E-8 4$IPC=0.000241 4                                            
+ 60FE  L 3038.9    10 2+                                                    V   
  60FEX L XREF=DEH                                                               
- 60FE CL           CONF=(N,2P3/2,+2)                                            
  60FE  G 2215         100                                                   A   
- 60FE  L     3072.0 74+                                                         
+ 60FE  L 3072.01   234+                                                         
  60FEX L XREF=BDEFI                                                             
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
- 60FE  G 957          54     16                                             A   
- 60FE  G 2248.7    8  100    16                                             Z   
+ 60FE  G 279.6     7  11     7 M1                                           Z   
+ 60FES G CC=0.00260 4$KC=0.00234 4$LC=0.000226 4$MC=3.11E-5 5$NC+=1.431E-6 22   
+ 60FES G NC=1.431E-6 22                                                         
+ 60FE  G 957.5     3  48     7 M1                                           Z   
+ 60FES G CC=0.0001708 24$KC=0.0001540 22$LC=1.464E-5 21$MC=2.02E-6 3            
+ 60FES G NC=9.39E-8 14                                                          
+ 60FE  G 2248.0    3  100    22E2                                           Z   
+ 60FES G CC=0.000471 7$KC=3.35E-5 5$LC=3.17E-6 5$MC=4.36E-7 7$NC+=0.000434 6    
+ 60FES G NC=2.03E-8 3$IPC=0.000434 6                                            
+ 60FE  L 3193.51   24                                                           
+ 60FEX L XREF=B                                                                 
+ 60FE  G 401.0     10 7      7                                                 ?
+ 60FE  G 1078.9    2  100    14                                                 
  60FE  L 3293      4 3-                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  L     3307.7 9                                                           
+ 60FE  L 3307.9     9                                                       V   
  60FEX L XREF=EH                                                                
  60FE  G 635          100    20                                             A   
  60FE  G 2484         100    20                                             A   
- 60FE  L 3502      4 4+                                                         
- 60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
- 60FE  L 3516.1    3 (5)               49 PS     21                             
- 60FEX L XREF=CF(3520)J                                                         
- 60FE CL T         assignment to 3516 level is uncertain.                       
- 60FE  G 1401.56   19 100                                                   X   
- 60FE  L     3519.9 4(6+)                                                   A   
- 60FEX L XREF=J                                                                 
- 60FE  G    1405.4 3                                                        U   
+ 60FE  L 3352.9    6                                                            
+ 60FEX L XREF=B                                                                 
+ 60FE  G 1238.3    5  100                                                   Z   
+ 60FE  L 3486.02   24                                                           
+ 60FEX L XREF=B                                                                 
+ 60FE  G 1371.4    2  100                                                   Z   
+ 60FE  L 3498.6    10 (4+)                                                     ?
+ 60FEX L XREF=BD                                                                
+ 60FE  G 1384.0    10 100      M1                                           Z  ?
+ 60FES G CC=0.0001201 17$KC=7.55E-5 11$LC=7.15E-6 10$MC=9.86E-7 14$NC+=3.65E-5 6
+ 60FES G NC=4.60E-8 7$IPC=3.64E-5 6                                             
+ 60FE  L 3516.15   18(5-)              49 PS     21                         B   
+ 60FEX L XREF=CF(3520)JK                                                        
+ 60FE cL T         assignment to 3516 level is uncertain.                       
+ 60FE  G 1401.56   19 100      [E1]                                         X   
+ 60FEB G BE1W=0.32E-5 14                                                        
+ 60FES G CC=0.000233 4$KC=4.17E-5 6$LC=3.95E-6 6$MC=5.44E-7 8$NC+=0.000187 3    
+ 60FES G NC=2.53E-8 4$IPC=0.000187 3                                            
  60FE  L 3520      50(4+)                                                   Y   
  60FEX L XREF=F                                                                 
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
+ 60FE  L 3520.12   226+                                                     A   
+ 60FEX L XREF=JK                                                                
+ 60FE  G    1405.4 3 100                                                    U   
  60FE  L 3562      5 (3-)                                                       
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  L     3581.9 4(6+)                                                       
- 60FEX L XREF=J                                                                 
- 60FE  G 1467.4    3                                                        U   
+ 60FE  L 3582.21   18(6+)                                                       
+ 60FEX L XREF=JK                                                                
+ 60FE  G 1467.4    3  100                                                   U   
  60FE  L 3635      4 2+                                                         
  60FEX L XREF=DH                                                                
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  L     3647.7 9                                                           
+ 60FE  L 3647.9     9                                                       V   
  60FEX L XREF=E                                                                 
  60FE  G 2824         100                                                   D   
  60FE  L 3698      5 0+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  L     3713.711                                                           
+ 60FE  L 3713.9    10                                                       V   
  60FEX L XREF=E                                                                 
  60FE  G 2890         100                                                   D   
  60FE  L 3867      5 3-                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  L     3874.7 9                                                           
+ 60FE  L 3874.9     9                                                       V   
  60FEX L XREF=E                                                                 
  60FE  G 227                                                                D   
  60FE  G 3051                                                               D   
- 60FE  L     3929.7112+                                                         
+ 60FE  L 3904.5     3 (6+)                                                      
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1789.1    7  100                                                   W   
+ 60FE  L 3929.9    10 2+                                                        
  60FEX L XREF=DE                                                                
- 60FE CL           CONF=(N,2P3/2,+2)                                            
- 60FE  G 3106         100                                                   D   
- 60FE  L 3954.4    4 (6)               0.4 PS    GT                             
- 60FEX L XREF=C                                                                 
- 60FE  G 438.28    13 100                                                   X   
- 60FE  L     3959.0 4(7+)                                                       
+ 60FE  G 3106         100                                                       
+ 60FE  L 3931.87   18 6+                                                        
+ 60FEX L XREF=K                                                                 
+ 60FE  G 349.5     1  15.6   16                                             W   
+ 60FE  G 1817.4    2  100    5                                              W   
+ 60FE  L 3958.20   18 6(-)             0.4 PS    GT                         b   
+ 60FEX L XREF=CK                                                                
+ 60FE  G 375.9     1  27     1                                              W   
+ 60FE2 G FL=3582.21                                                             
+ 60FE  G 437.9      3 100    3                                              W   
+ 60FE2 G FL=3520.12                                                             
+ 60FE  G 441.9     1  47     2                                              W   
+ 60FE2 G FL=3516.15                                                             
+ 60FE  G 1843      5  1.3    7                                              W   
+ 60FE  L 3959.13   25(7+)                                                       
  60FEX L XREF=J                                                                 
  60FE  G 377.0     3                                                        U   
  60FE  G 439.0     3                                                        U   
+ 60FE2 G FL=3520.12                                                             
  60FE  G 442.9     3                                                        U   
  60FE  L 4053      8 3-                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
  60FE  L 4176      8 2+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=(N,2P3/2,+2)                                            
  60FE  L 4280      8 3-                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  L 4293.0    4                   0.4 PS    GT                             
- 60FEX L XREF=C                                                                 
- 60FE  G 338.61    12 100                                                   X   
- 60FE  L     4298.1 5                                                           
+ 60FE  L 4296.49   18 7(-)             0.4 PS    GT                             
+ 60FEX L XREF=CK                                                                
+ 60FE  G 338.2     1  100    4                                              W   
+ 60FE2 G FL=3958.20                                                             
+ 60FE  G 364.5     1  37     1                                              W   
+ 60FE2 G FL=3931.87                                                             
+ 60FE  G 714.4     1  53     2                                              W   
+ 60FE  G 780.6     10 99     4                                              W   
+ 60FE  L 4298.2     4                                                           
  60FEX L XREF=J                                                                 
- 60FE  G 339.1     3                                                        U   
- 60FE  L 4350      AP7-                                                     Y   
- 60FEX L XREF=F                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  L 4359.1    6 5-                                                         
+ 60FE  G 339.1     3  100                                                   U   
+ 60FE2 G FL=3959.13                                                             
+ 60FE  L 4358.30   18 7(-)                                                  B   
+ 60FEX L XREF=FK                                                                
+ 60FE  G 399.9     1  5.7    6                                              W   
+ 60FE2 G FL=3958.20                                                             
+ 60FE  G 426.4     4  1.1    6                                              W   
+ 60FE  G 453.7     2  2.9    6                                              W   
+ 60FE  G 842.3     1  100    4                                              W   
+ 60FE  L 4359.5     35-                                                         
  60FEX L XREF=CDJ                                                               
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
- 60FE  G 843.0     5 100                                                    X   
+ 60FE  G 843.3     2 100                                                    X   
  60FE  L 4440      103-                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
+ 60FE  L 4451.4     3 6+                                                        
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2336.9    20 100                                                   W   
  60FE  L 4503      104+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
  60FE  L 4650      102+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=(N,2p3/2,+2)                                            
  60FE  L 4755      9 (3-)                                                       
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
  60FE  L 4958      9 4+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
- 60FE  L 5002.9    4                   0.8 PS    +13-4                          
- 60FEX L XREF=C                                                                 
- 60FE  G 1048.57   12 100                                                   X   
+ 60FE  L 5006.08   19 8(-)             0.8 PS    +13-4                      b   
+ 60FEX L XREF=CK                                                                
+ 60FE  G 647.7     2  4.7    6                                              W   
+ 60FE2 G FL=4358.30                                                             
+ 60FE  G 1047.9    1  100    3 [E2]                                         W   
+ 60FE2 G FL=3958.20                                                             
+ 60FEB G BE2W=40.1                                                              
+ 60FES G CC=0.0001749 25$KC=0.0001577 22$LC=1.503E-5 21$MC=2.07E-6 3            
+ 60FES G NC=9.57E-8 14                                                          
  60FE  L 5029      104+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=((N,F5/2)(N,P3/2))                                      
  60FE  L 5103      102+                                                         
  60FEX L XREF=D                                                                 
- 60FE CL           CONF=(N,2p3/2,+2)                                            
  60FE  L 5218      163-                                                         
  60FEX L XREF=DH                                                                
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
  60FE  L 5310      AP(5-)                                                   Y   
  60FEX L XREF=F                                                                 
- 60FE CL           CONF=((N,F5/2)(N,D5/2))                                      
+ 60FE  L 5333.39   19 8+                                                    A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 882.0     2  22     1                                              W   
+ 60FE  G 1036.8    1  100    3                                              W   
+ 60FE  G 1751.6    2  58     2                                              W   
+ 60FE  G 1813.4    4  21     1                                              W   
+ 60FE2 G FL=3520.12                                                             
  60FE  L 5434      17                                                           
  60FEX L XREF=D                                                                 
- 60FE  L     5550.3 5                                                           
- 60FEX L XREF=J                                                                 
- 60FE  G 1968.3    3                                                        U   
+ 60FE  L 5528.75   20 9(-)                                                  B   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 522.8     2  4.6    7                                              W   
+ 60FE  G 1170.4    1  100    3                                              W   
+ 60FE2 G FL=4358.30                                                             
+ 60FE  G 1232.3    6  4.6    7                                              W   
+ 60FE  L 5549.6     5 8+                                                        
+ 60FEX L XREF=JK                                                                
+ 60FE  G 1967.4    4  100                                                   W   
  60FE  L 5596      18                                                           
  60FEX L XREF=D                                                                 
  60FE  L 5620      AP(7-)                                                   Y   
  60FEX L XREF=F                                                                 
- 60FE CL           CONF=((N,F5/2)(N,G9/2))                                      
+ 60FE  L 5754.62   19 9-                                                        
+ 60FEX L XREF=K                                                                 
+ 60FE  G 748.5     1  18     1                                              W   
+ 60FE  G 1458.1    1  100    3                                              W   
+ 60FE  L 6314.7     5                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 765.1     2  100                                                   W   
+ 60FE2 G A2=-0.34 10                                                            
+ 60FE  L 6475.27   21 10+                                                   A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 720.3     3  12.8   6                                              W   
+ 60FE  G 1141.9    1  100    3                                              W   
+ 60FE  L 6550.10   21 10(-)                                                 b   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1021.2    15 1.9    9                                              W   
+ 60FE  G 1544.0    1  100    3                                              W   
+ 60FE  L 6578.62   22                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 824.0     1  100                                                   W   
  60FE  L 6620      AP(8+,6+)                                                Y   
  60FEX L XREF=F                                                                 
- 60FE CL           CONF=(N,G9/2,+2)8+, CONF=((N,G9/2)(N,D5/2))6+                
+ 60FE CL J$CONF=(|n g{-9/2}){+2}8+ or ((|n g{-9/2})(|n d{-5/2}))6+              
+ 60FE  L 6740.1     4 (9,10)                                                C   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1734.0    5  100                                                   W   
+ 60FE  L 6944.4     5                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1415.6    4  100                                                   W   
+ 60FE  L 7003.4     6                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 688.7     3  100                                                   W   
+ 60FE  L 7243.13   24                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 664.5     1  100                                                   W   
+ 60FE  L 7250.07   23 11(-)                                                 B   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1721.3    1  100                                                   W   
+ 60FE  L 7631.9     4 11(-)                                                     
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1877.2    3  100                                                   W   
+ 60FE  L 7664.9     3                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 421.8     1  100                                                   W   
+ 60FE  L 7890.41   22 11                                                    C   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1150.3    3  45     5                                              W   
+ 60FE  G 1340.3    1  100    5                                              W   
+ 60FE  G 1415.1    10 75     5                                              W   
+ 60FE  L 8059.49   23 12+                                                   A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1584.2    1  100                                                   W   
+ 60FE  L 8536.5     3 12(-)                                                 b   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1986.4    2  100                                                   W   
+ 60FE  L 8920.2     5                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1255.3    4  100                                                   W   
+ 60FE  L 8974.4     7                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2030.0    5  100                                                   W   
+ 60FE  L 9503.2     4 (13-)                                                 B   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2253.1    3  100                                                   W   
+ 60FE  L 9559.43   25 13                                                    C   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1499.9    2  51     3                                              W   
+ 60FE  G 1669.0    2  100    3                                              W   
+ 60FE  L 9995.83   25 14+                                                   A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1936.3    1  100                                                   W   
+ 60FE  L 10670.4   13                                                           
+ 60FEX L XREF=K                                                                 
+ 60FE  G 1696.0    11 100                                                   W   
+ 60FE  L 10721.0    8 (14-)                                                 b   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2184.4    7  100                                                   W   
+ 60FE  L 11810.5    6 15                                                    C   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2251.0    5  100                                                   W   
+ 60FE  L 12116.2   11 (15-)                                                 B   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2612.9    10 100                                                   W   
+ 60FE  L 12319.0   16 (16+)                                                 A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2323.1    15 100                                                   W   
+ 60FE  L 12833.1   17 (16-)                                                 b   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2112.1    15 100                                                   W   
+ 60FE  L 14583.4   15 (17-)                                                 B   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2467.2    10 100                                                   W   
+ 60FE  L 14984.6   17 (18+)                                                 A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2665.6    7  100                                                   W   
+ 60FE  L 17956      4 (20+)                                                 A   
+ 60FEX L XREF=K                                                                 
+ 60FE  G 2971      3  100                                                   W   
                                                                                 
- 60FE    60MN B- DECAY (0.28 S)        2006LI15                  03NDS    200311
- 60FE  H TYP=UPD$AUT=J. K. Tuli$DAT=2-May-2006$COM=revised decay scheme$        
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  2006LI15 produced the 60CR source                                      
- 60FE3C  from projectile fragmentation of 86Kr at E=140 MeV/^A incident on Be   
- 60FE4C  and mass separation. Fully-stripped 60Cr fragments were implanted in   
- 60FE5C  double-sided Si microstrip detector which was part of beta counting    
- 60FE6C  system. Measured FRAGMENT-BG, BG(T)                                    
- 60FE C  1988BO06: 60MN from W(76GE,X), E=11.5 MEV/nucleon, mass separation,    
- 60FE2C  measured EG, IG, BG, GG, T1/2. 1988BO06 did                            
- 60FE3C  not observe decay in B- coin, which implied a 100% B- branch to        
- 60FE2C  60FE GS                                                                
- 60MN  P 0.0         1+                0.28 S    2              8.24E+3   10    
- 60FE  N             1.0       1.0       1.0                                    
+ 60FE    60MN B- DECAY (0.28 S)        2006LI15                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+ 60FE D  Slightly modified by E. Browne (Jan. 11, 2013).                        
+ 60FE c  2006Li15 produced the {+60}Cr source                                   
+ 60FE3c  from projectile fragmentation of {+86}Kr at E=140 MeV/A incident on Be 
+ 60FE4c  and mass separation. Fully-stripped {+60}Cr fragments were implanted in
+ 60FE5c  double-sided Si microstrip detector which was part of beta counting    
+ 60FE6c  system. Measured fragment-|b|g, |b|g(t)                                
+ 60FE c  1988Bo06: {+60}Mn from W({+76}Ge,X), E=11.5 MeV/nucleon, mass          
+ 60FE2c  separation, measured E|g, I|g, |b|g, |g|g, T{-1/2}. 1988Bo06 did       
+ 60FE3c  not observe decay in |b{+-}|g coin, which implied a 100% |b{+-} branch 
+ 60FE2c  to {+60}Fe g.s.                                                        
+ 60MN  P 0.0         1+                0.28 S    2              8444      4     
+ 60FE  N 1.0         1.0       1.0       1.0                                    
  60FE PN                                                                     3  
- 60FE  L 0.0         0+                1.5E+6 Y  3                              
- 60FE  B             88      2           4.46    4                              
+ 60FE  L 0.0         0+                2.62E+6 Y 4                              
+ 60FE CL T         From Adopted Levels, Gammas                                  
+ 60FE  B             88      2             4.5                                  
+ 60FES B EAV=3938.9 20                                                          
  60FE  L 823         2+                                                         
- 60FE  B             4.2     12          5.6     2                              
- 60FE  G 823.4                                                  12.2      8     
+ 60FE  B             4.2     12            5.6                                  
+ 60FES B EAV=3536.5 20                                                          
+ 60FE  G 823.4       12.2    8                                  12.2      8     
  60FE  L 1974        0+                                                         
- 60FE  B             5.0     6           5.15    7                              
- 60FE  G 1150.2                                                 5.0       6     
+ 60FE  B             5.0     6             5.2                                  
+ 60FES B EAV=2974.1 20                                                          
+ 60FE  G 1150.2      5.0     6                                  5.0       6     
  60FE  L 2356        0+                                                         
- 60FE  B             3.0     5           5.3     1                              
- 60FE  G 1532.4                                                 3.0       5     
+ 60FE  B             3.0     5             5.3                                  
+ 60FES B EAV=2787.5 20                                                          
+ 60FE  G 1532.4      3.0     5                                  3.0       5     
                                                                                 
- 60FE    60MN B- DECAY (51 S)          1988BO06                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  60MN from W(76GE,X), E=11.5 MEV/nucleon, mass separation, measured     
- 60FE2C  EG, IG, BG, GG, T1/2                                                   
- 60FE C  Decay not observed in B- coin, which implies a 100% B- branch to       
- 60FE2C  60FE GS                                                                
- 60MN  P 0.0         0+                51 S      6              8.24E+3   10    
- 60FE  N                       1.0       1.0                                    
+ 60FE    60MN B- DECAY (1.77 S)        2010HO13,1978NO03         13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  2010Ho13: {+60}Mn formed in {+238}U({+64}Ni,X) reaction at             
+ 60FE2c  E=430 MeV beam provided by ATLAS facility at Argonne. Target=          
+ 60FE3c  55 mg/cm{+2}. Measured E|g, I|g, |g|g, |g|g(|q) using                  
+ 60FE4c  GAMMASPHERE array of 100 Compton-suppressed HPGe detectors.            
+ 60FE5d  Comparisons with shell-model calculations using {Ipf} and {Ipfg} basis 
+ 60FE6d  space. Comparison with level structures of {+54}Fe, {+56}Fe , {+58}Fe  
+ 60FE7d  and {+64}Fe.                                                           
+ 60FE C  Others:                                                                
+ 60FE C  1988Bo06: {+60}Mn from W({+76}Ge,^X), E=11.5 MeV/nucleon,              
+ 60FE2C  mass separation, measured EG, RI, BG COIN, T.                          
+ 60FE C  1985Ru05: {+60}Mn from W({+82}Se,^X), E=11.5 MeV/nucleon,              
+ 60FE2C  mass separation, measured EG, RI, BG COIN, T.                          
+ 60FE C  1978No03: {+60}Mn from {+48}Ca({+18}O,|apn), E=56 MeV.                 
+ 60FE2C  Measured T, EG, RI, EB, GG COIN, BG COIN, Enriched target              
+ 60FE3C  (96.8%). Ge(Li) detectors, plastic scintillators. Discovery            
+ 60FE4C  of {+60}Mn.                                                            
+ 60FE CB IB$ Deduced by evaluators from G-ray transition intensity balance      
+ 60FE2CB at each level.                                                         
+ 60FE3cB These should be considered limits since the decay scheme               
+ 60FE4cB may not be complete                                                    
+ 60FE cB LOGFT$ Values deduced by evaluators.                                   
+ 60FE CG E,RI$From 2010Ho13, unless otherwise specified.                        
+ 60FE CG M$ M1 transitions are expected to be M1+E2.                            
+ 60FE CL E$ Deduced by evaluators from least-squares fit to G-ray energies.     
+ 60MN  P  271.21   24 4+                1.77 S    2              8444      4    
+ 60MN cP QP$From 2012Wa38.                                                      
+ 60MN cP E,J,T$From Adopted Levels for {+60}Mn.                                 
+ 60FE  N  0.851    9            0.885  8                                        
+ 60FE cN NR$Deduced by evaluators from I|g(823.8)+I|g(2299.7|g)=88.5% 8.        
+ 60FE cN BR$%|b{+-}=88.5 {I8} in {+60}Mn Adopted Levels                         
  60FE PN                                                                     3  
- 60FE  L 0.0         0+                1.5E+6 Y  3                              
- 60FE  B             100                 6.7                                    
- 60FES B EAV= 3840 50                                                           
+ 60FE  G 1150.2    4 1.6     4                                                  
+ 60FE CG E,RI$From 1985Ru05.                                                    
+ 60FE  L 0.0          0+               2.62E+6 Y 4                              
+ 60FE CL T         From Adopted Levels, Gammas.                                 
+ 60FE  L 823.83     9 2+                                                        
+ 60FE  G 823.8     1  100         E2                                            
+ 60FES G CC=0.000319 5$KC=0.000287 4$LC=2.75E-5 4$MC=3.78E-6 6$NC+=1.740E-7 25  
+ 60FES G NC=1.740E-7 25                                                         
+ 60FE  L 2114.60   12 4+                                                        
+ 60FE  B              2.4    11            6.4                                  
+ 60FES B EAV=3036.4 20                                                          
+ 60FE  G 1290.8    1  15.7   11   E2                                            
+ 60FES G CC=0.0001356 19$KC=9.84E-5 14$LC=9.36E-6 14$MC=1.289E-6 18$NC+=2.65E-5 
+ 60FES G NC=5.98E-8 9$IPC=2.65E-5 4                                             
+ 60FE CG RI$Weighted average of 16.4 8 (2010Ho13) and 13.9 13 (1978No03).       
+ 60FE cG $(1291|g)(824|g)(|q): A{-2}=+0.17 {I7}, A{-4}=+0.05 {I9}               
+ 60FE  L 2299.67   11                                                           
+ 60FE CL           JPI=2+ from 1476G M1 to 2+, and 2300G E2 to 0+. However,     
+ 60FE2CL LOGFT=6.0 to 2300-keV level is not consistent with B- DECAY from       
+ 60FE3CL 60MN(4+) to 60FE(2+).                                                  
+ 60FE  B              5.0    15            6.0                                  
+ 60FES B EAV=2946.0 20                                                          
+ 60FE  G 1475.8    1  14.0   7    M1                                            
+ 60FES G CC=0.0001331 19$KC=6.70E-5 10$LC=6.35E-6 9$MC=8.74E-7 13$NC+=5.89E-5 9 
+ 60FES G NC=4.08E-8 6$IPC=5.88E-5 9                                             
+ 60FE CG RI$Weighted average of 13.8 7 (2010Ho13) and 14.6 14 (1978No03).       
+ 60FE cG $(1476|g)(824|g)(|q): A{-2}=-0.18 {I7}, A{-4}=+0.4 {I1}                
+ 60FE  G 2299.7    2  17.5   12                                                 
+ 60FE CG RI$Weighted average of 17.4 12 (2010Ho13) and 17.6 20 (1978No03).      
+ 60FE CG M$E2 from DJPI not consistent with B- decay                            
+ 60FE  L 2792.68   11 3+,4+                                                     
+ 60FE  B              73     3             4.7                                  
+ 60FES B EAV=2705.2 20                                                          
+ 60FE  G 493.0     1  24.9   13   (M1)                                          
+ 60FES G CC=0.000697 10$KC=0.000628 9$LC=6.02E-5 9$MC=8.29E-6 12$NC+=3.84E-7 6  
+ 60FES G NC=3.84E-7 6                                                           
+ 60FE CG RI$Weighted average of 26.2 20 (2010Ho13) and 24.4 13 (1978No03).      
+ 60FE  G 678.1     1  3.5    4    (M1)                                          
+ 60FES G CC=0.000348 5$KC=0.000314 5$LC=3.00E-5 5$MC=4.13E-6 6$NC+=1.92E-7 3    
+ 60FES G NC=1.92E-7 3                                                           
+ 60FE CG RI$Weighted average of 3.6 4 (2010Ho13) and 3.0 7 (1978No03).          
+ 60FE  G 1968.8    1  69.0   34   (M1)                                          
+ 60FES G CC=0.000285 4$KC=4.00E-5 6$LC=3.78E-6 6$MC=5.21E-7 8$NC+=0.000241 4    
+ 60FES G NC=2.43E-8 4$IPC=0.000241 4                                            
+ 60FE CG RI$Weighted average of 67.2 34 (2010Ho13) and 71.1 36 (1978No03).      
+ 60FE cG $(1969|g)(824|g)(|q): A{-2}=-0.22 {I4}, A{-4}=-0.02 {I5}               
+ 60FE  L 3072.01   23  4+                                                       
+ 60FE  B              3.2    5             5.9                                  
+ 60FES B EAV=2568.9 20                                                          
+ 60FE  G 279.6     7  0.3    2    M1                                            
+ 60FES G CC=0.00260 4$KC=0.00234 4$LC=0.000226 4$MC=3.11E-5 5$NC+=1.431E-6 22   
+ 60FES G NC=1.431E-6 22                                                         
+ 60FE  G 957.5     3  1.3    2    M1                                            
+ 60FES G CC=0.0001708 24$KC=0.0001540 22$LC=1.464E-5 21$MC=2.02E-6 3            
+ 60FES G NC=9.39E-8 14                                                          
+ 60FE  G 2248.0    3  2.7    6    E2                                            
+ 60FES G CC=0.000471 7$KC=3.35E-5 5$LC=3.17E-6 5$MC=4.36E-7 7$NC+=0.000434 6    
+ 60FES G NC=2.03E-8 3$IPC=0.000434 6                                            
+ 60FE CG RI$Weighted average of 2.4 4 (2010Ho13) and 4.0 8 (1985Ru05).          
+ 60FE  L 3193.51   24                                                           
+ 60FE  B              2.2    3             6.1                                  
+ 60FES B EAV=2509.6 20                                                          
+ 60FE  G 401.0     10  0.2   2                                                 ?
+ 60FE  G 1078.9    2   2.9   4                                                  
+ 60FE  L 3352.9     6                                                           
+ 60FE  B              0.53   23            6.6                                  
+ 60FES B EAV=2431.9 20                                                          
+ 60FE  G 1238.3    5  0.7    3                                                  
+ 60FE  L 3486.02   24                                                           
+ 60FE  B              2.7    3             5.9                                  
+ 60FES B EAV=2367.0 20                                                          
+ 60FE  G 1371.4    2  3.6    4                                                  
+ 60FE  L 3498.6    10 4+                                                        
+ 60FE  B              0.4    4              6.1  GT                             
+ 60FES B EAV=2360.8 21                                                          
+ 60FE  G 1384.0    10  0.5   5   M1                                             
+ 60FES G CC=0.0001201 17$KC=7.55E-5 11$LC=7.15E-6 10$MC=9.86E-7 14$NC+=3.65E-5 6
+ 60FES G NC=4.60E-8 7$IPC=3.64E-5 6                                             
                                                                                 
- 60FE    60MN B- DECAY (1.77 S)        1988BO06,1985RU05,1978NO0303NDS    200311
- 60FE  H TYP=UPD$AUT=J. K. Tuli$DAT=2-May-2006$COM=revised P JPI from 2006LI15$ 
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  1988Bo06: 60MN from W(76GE,X), E=11.5 MEV/nucleon, mass separation,    
- 60FE2C  measured EG, IG, BG, GG, T1/2                                          
- 60FE C  1985Ru05: 60MN from W(82SE,X), E=11.5 MEV/nucleon, mass separation,    
- 60FE2C  measured EG, IG, BG, GG, T1/2                                          
- 60FE C  1978No03: 60MN From 48CA(18O,APN) at E=56 MeV. Measured T1/2, EG, IG,  
- 60FE2C  EB, GG, BG. Enriched target (96.8%). GELI detectors,                   
- 60FE3C  plastic scintillators                                                  
- 60FE CG E,RI      From 1978No03, except as noted otherwise                     
- 60FE CG E(A),RI(A)$From 1985Ru05                                               
- 60FE CL J,T       From adopted levels.                                         
- 60MN  P 271.9     1 4+                1.77 S    2              8.24E+3   10    
- 60FE  N 1.0                   0.85    8 1.                                     
- 60FE PN 0.85      2                     0.85                                   
- 60FE CN NR$assumed no B- branch to g.s. (3+ to 0+ transition).                 
- 60FE  L 0.0         0+                1.5E+6 Y  3                              
- 60FE  L 823.6     3 2+                                                         
- 60FE  B             3.8     LT             6.6  GT                            ?
- 60FES B EAV=3569 49                                                            
- 60FE  G 823.6     3 100                                                     C  
- 60FE  L 1973.8    5 0+                                                         
- 60FE  G 1150.2    4 1.6     4                                              A   
- 60FE  L 2113.9    6 4+                                                         
- 60FE  B             9.3     13            5.81   7                             
- 60FES B EAV=2939 49                                                            
- 60FE  G 1290.2    7 13.9    13                                              C  
- 60FE CG RI        from the 824-KEV coin spectrum                               
- 60FE  L 2299.3    5 2+                                                         
- 60FE  B             6.6     24            5.90  17                             
- 60FES B EAV=2848 49                                                            
- 60FE  G 1475.3    7 14.6    14                                              C  
- 60FE  G 2299.3    9 17.6    20                                              C  
- 60FE  L 2792.2    5 2+,3+,4+                                                   
- 60FE  B 5.71E+3   9 84      4             4.63   4                             
- 60FES B EAV=2608 49                                                            
- 60FE  G 492.9     3 24.4    13                                              C  
- 60FE  G 678.2     7 3.0     7                                               C  
- 60FE  G 1968.8    5 71.1    36                                              C  
- 60FE  L 3072.4    9 4+                                                         
- 60FE  G 2248.7    8 4.0     8                                              A   
+ 60FE    14C(48CA,2NG)                 2007DE56                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE d  Compiled (unevaluated) dataset from 2007De56:                          
+ 60FE2d  Phys Rev C 76, 054303 (2007)                                           
+ 60FE d  Compiled by S. Geraedts and B. Singh (McMaster): Nov 12, 2007          
+ 60FE c  E=2.75 MeV/nucleon beam in 11+ charge state provided by ATLAS          
+ 60FE2c  facility at Argonne. Measured E|g, I|g, |g|g coin, |g(|q) using        
+ 60FE3c  GAMMASPHERE array of 91 Compton-suppressed HPGe detectors.             
+ 60FE4c  Enriched {+14}C target.                                                
+ 60FE d  Detected charged ions with the Fragment                                
+ 60FE2d  Mass Analyzer. Comparisons with shell-model calculations using         
+ 60FE3d  GXPF1A interaction in full fp space. Total Routhian surface            
+ 60FE4d  calculations                                                           
+ 60FE cG E(X)$ The following pairs of |g rays form unresolved doublets,         
+ 60FE2cG the A{-2} and A{-4} values are for the composite lines:                
+ 60FE3cG 1401.7 and 1405.1; 1415.1 and 1415.6; and 2251.0 and 2253.1            
+ 60FE CL E$ Deduced by evaluators from least-squares fit to G-ray energies.     
+ 60FE dL $ Detailed comparisons with theory are given by 2007De56 in their      
+ 60FE2dL figure 7 and the text.                                                 
+ 60FE CL BAND(A)$ |g-ray cascade based on g.s. (JPI=0+)                         
+ 60FE CL BAND(B)$ Band based on JPI=5(-)                                        
+ 60FE CL BAND(b)$ Band based on JPI=6(-)                                        
+ 60FE CL BAND(C)$ Band based on J=(9,10)                                        
+ 60FE PN                                                                     5  
+ 60FE  L 0.0          0+                                                    A   
+ 60FE  L 823.6     1  2+                                                    A   
+ 60FE  G 823.6     1  100    5                                                  
+ 60FE2 G A2=+0.11 1 $ A4=-0.08 4                                                
+ 60FE  L 2114.3    2  4+                                                    A   
+ 60FE  G 1290.7    1  92     3                                                  
+ 60FE2 G A2=+0.23 1 $ A4=-0.08 2                                                
+ 60FE  L 3515.9    2  5(-)                                                  B   
+ 60FE  G 1401.7    1  44.0   15                                             X   
+ 60FE2 G A2=-0.10 15 $ A4=-0.05 2                                               
+ 60FE  L 3519.7    2  (6+)                                                      
+ 60FE  G 1405.1    1  16.1   8                                              X   
+ 60FE2 G A2=-0.10 15 $ A4=-0.05 2                                               
+ 60FE  L 3581.8    2  6+                                                    A   
+ 60FE  G 1467.4    1  23.1   8                                                  
+ 60FE2 G A2=+0.13 6 $ A4=-0.10 9                                                
+ 60FE  L 3904.2    4  (6+)                                                      
+ 60FE  G 1789.1    7  0.7    2                                                  
+ 60FE  L 3931.5    2  6+                                                        
+ 60FE  G 349.5     1  1.0    1                                                  
+ 60FE2 G A2=+0.37 8                                                             
+ 60FE  G 1817.4    2  6.4    3                                                  
+ 60FE2 G A2=+0.51 8                                                             
+ 60FE  L 3957.8    2  6(-)                                                  b   
+ 60FE  G 375.9     1  4.1    1                                                  
+ 60FE2 G A2=+0.28 3                                                             
+ 60FE  G 437.9     1  15.1   5                                                  
+ 60FE2 G A2=+0.23 3 $ A4=-0.08 4                                                
+ 60FE  G 441.9     1  7.1    2                                                  
+ 60FE2 G A2=+0.39 4 $ A4=+0.17 6                                                
+ 60FE  G 1843      5  0.2    1                                                  
+ 60FE  L 4296.1    2  7(-)                                                      
+ 60FE  G 338.2     1  8.6    3                                                  
+ 60FE2 G A2=-0.34 2                                                             
+ 60FE  G 364.5     1  3.2    1                                                  
+ 60FE2 G A2=-0.23 4                                                             
+ 60FE  G 714.4     1  4.6    2                                                  
+ 60FE2 G A2=-0.22 3                                                             
+ 60FE  G 780.6     10 8.5    3                                                  
+ 60FE2 G A2=+0.27 3 $ A4=-0.15 4                                                
+ 60FE  L 4358.0    2  7(-)                                                  B   
+ 60FE  G 399.9     1  1.0    1                                                  
+ 60FE2 G A2=+0.26 8                                                             
+ 60FE  G 426.4     4  0.2    1                                                  
+ 60FE2 G A2=-0.22 8                                                             
+ 60FE  G 453.7     2  0.5    1                                                  
+ 60FE  G 842.3     1  17.4   6                                                  
+ 60FE2 G A2=+0.34 2 $ A4=-0.09 3                                                
+ 60FE  L 4451.1    3  6+                                                        
+ 60FE  G 2336.9    20 2.9    2                                                  
+ 60FE2 G A2=+0.40 10                                                            
+ 60FE  L 5005.7    3  8(-)                                                  b   
+ 60FE  G 647.7     2  0.8    1                                                  
+ 60FE  G 1047.9    1  17.1   5                                                  
+ 60FE2 G A2=+0.31 2                                                             
+ 60FE  L 5333.0    3  8(+)                                                  A   
+ 60FE  G 882.0     2  2.0    1                                                  
+ 60FE2 G A2=+0.54 10                                                            
+ 60FE  G 1036.8    1  9.2    3                                                  
+ 60FE2 G A2=-0.38 3                                                             
+ 60FE  G 1751.6    2  5.3    2                                                  
+ 60FE2 G A2=+0.43 7                                                             
+ 60FE  G 1813.4    4  1.9    1                                                  
+ 60FE  L 5528.4    3  9(-)                                                  B   
+ 60FE  G 522.8     2  0.7    1                                                  
+ 60FE  G 1170.4    1  15.1   5                                                  
+ 60FE2 G A2=+0.43 3 $ A4=-0.13 4                                                
+ 60FE  G 1232.3    6  0.7    1                                                  
+ 60FE  L 5549.2    6  8+                                                        
+ 60FE  G 1967.4    4  2.2    2                                                  
+ 60FE2 G A2=+0.18 10                                                            
+ 60FE  L 5754.2    3  9(-)                                                      
+ 60FE  G 748.5     1  1.8    1                                                  
+ 60FE2 G A2=-0.23 7                                                             
+ 60FE  G 1458.1    1  10.1   3                                                  
+ 60FE2 G A2=+0.73 5 $ A4=-0.12 7                                                
+ 60FE  L 6314.3    6  9                                                         
+ 60FE  G 765.1     2  0.9    1                                                  
+ 60FE2 G A2=-0.34 10                                                            
+ 60FE  L 6474.9    3  10+                                                   A   
+ 60FE  G 720.3     3  2.3    1                                                  
+ 60FE2 G A2=-1.40 13                                                            
+ 60FE  G 1141.9    1  18.0   6                                                  
+ 60FE2 G A2=+0.37 2                                                             
+ 60FE  L 6549.7    3  10(-)                                                 b   
+ 60FE  G 1021.2    15 0.2    1                                                  
+ 60FE  G 1544.0    1  10.4   3                                                  
+ 60FE2 G A2=+0.39 4 $ A4=-0.09 5                                                
+ 60FE  L 6578.3    3                                                            
+ 60FE  G 824.0     1  4.6    2                                                  
+ 60FE  L 6739.7    5  (9,10)                                                C   
+ 60FE  G 1734.0    5  0.9    1                                                  
+ 60FE  L 6944.0    6  10                                                        
+ 60FE  G 1415.6    4  1.3    1                                              X   
+ 60FE2 G A2=-0.45 6                                                             
+ 60FE  L 7003.0    7  10                                                        
+ 60FE  G 688.7     3  0.4    1                                                  
+ 60FE2 G A2=-0.44 14                                                            
+ 60FE  L 7242.8    4                                                            
+ 60FE  G 664.5     1  1.2    1                                                  
+ 60FE  L 7249.8    3  11(-)                                                 B   
+ 60FE  G 1721.3    1  10.3   3                                                  
+ 60FE2 G A2=+0.38 5 $ A4=-0.09 5                                                
+ 60FE  L 7631.4    5  11(-)                                                     
+ 60FE  G 1877.2    3  2.6    1                                                  
+ 60FE2 G A2=+0.55 14 $ A4=-0.37 19                                              
+ 60FE  L 7664.6    4                                                            
+ 60FE  G 421.8     1  1.2    1                                                  
+ 60FE  L 7890.0    3  11                                                    C   
+ 60FE  G 1150.3    3  0.9    1                                                  
+ 60FE  G 1340.3    1  2.0    1                                                  
+ 60FE2 G A2=-0.37 8                                                             
+ 60FE  G 1415.1    10 1.5    1                                              X   
+ 60FE2 G A2=-0.45 6                                                             
+ 60FE  L 8059.1    3  12+                                                   A   
+ 60FE  G 1584.2    1  15.8   5                                                  
+ 60FE2 G A2=+0.37 3 $ A4=-0.17 3                                                
+ 60FE  L 8536.1    4  12(-)                                                 b   
+ 60FE  G 1986.4    2  3.2    1                                                  
+ 60FE2 G A2=+0.36 8                                                             
+ 60FE  L 8919.9    7                                                            
+ 60FE  G 1255.3    4  0.4    1                                                  
+ 60FE  L 8974.0    9                                                            
+ 60FE  G 2030.0    5  1.1    1                                                  
+ 60FE  L 9502.9    5  (13-)                                                 B   
+ 60FE  G 2253.1    3  3.3    2                                              X   
+ 60FE2 G A2=+0.35 5 $ A4=-0.17 7                                                
+ 60FE  L 9559.0    3  13                                                    C   
+ 60FE  G 1499.9    2  1.8    1                                                  
+ 60FE  G 1669.0    2  3.5    1                                                  
+ 60FE2 G A2=+0.46 6 $ A4=-0.15 8                                                
+ 60FE  L 9995.4    4  14+                                                   A   
+ 60FE  G 1936.3    1  10.2   3                                                  
+ 60FE2 G A2=+0.36 3 $ A4=-0.14 4                                                
+ 60FE  L 10670.0   18                                                           
+ 60FE  G 1696.0    11 0.4    1                                                  
+ 60FE  L 10720.4   10 (14-)                                                 b   
+ 60FE  G 2184.4    7  0.9    1                                                  
+ 60FE  L 11810.0   8  15                                                    C   
+ 60FE  G 2251.0    5  1.9    1                                              X   
+ 60FE2 G A2=+0.35 5 $ A4=-0.17 7                                                
+ 60FE  L 12115.8   15 (15-)                                                 B   
+ 60FE  G 2612.9    10 0.9    1                                                  
+ 60FE  L 12318.5   21 (16+)                                                 A   
+ 60FE  G 2323.1    15 3.8    2                                                  
+ 60FE2 G A2=+0.48 7 $ A4=-0.10 9                                                
+ 60FE  L 12832.6   23 (16-)                                                 b   
+ 60FE  G 2112.1    15 0.4    1                                                  
+ 60FE  L 14583.0   20 (17-)                                                 B   
+ 60FE  G 2467.2    10 0.2    1                                                  
+ 60FE  L 14984.1   23 (18+)                                                 A   
+ 60FE  G 2665.6    7  1.3    1                                                  
+ 60FE  L 17955     5  (20+)                                                 A   
+ 60FE  G 2971      3  0.3    1                                                  
                                                                                 
- 60FE    48CA(15N,2NPG),(18O,2NAG)     1977WA10                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E=25-55 MeV. Measured EP, EG, IG, GG, DSA, recoil distance.            
- 60FE2C  G(THETA). GELI. Enriched target (1977Wa10).                            
- 60FE CL J         From adopted levels, except as noted.                        
- 60FE CL J(A)      Assigned by 1977Wa10 from G(THETA) and direct feeding        
- 60FE2CL intensities                                                            
- 60FE CL T$From recoil-distance method below 3.6 MEV and DSA method above this  
- 60FE2CL energy.                                                                
+ 60FE    48CA(15N,2NPG),(18O,2NAG)     1977WA10                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+ 60FE c  E=25-55 MeV. Measured E(p), E|g, I|g, |g|g, DSA, recoil distance.      
+ 60FE2c  |g(|q). Ge(Li). Enriched target (1977Wa10).                            
+ 60FE cL J         From adopted levels, except as noted.                        
+ 60FE cL J(A)      Assigned by 1977Wa10 from |g(|q) and direct feeding          
+ 60FE2cL intensities                                                            
+ 60FE cL T$From recoil-distance method below { 3.6 MeV} and DSA method above    
+ 60FE2cL this energy.                                                           
  60FE PN                                                                     5  
  60FE  L 0.0         0+                                                         
  60FE  L 823.64    152+                8.0 PS    15                             
@@ -351,29 +805,30 @@
  60FE  L 2114.53   244+                0.83 PS   21                             
  60FE  G 1290.88   1889.2                                                       
  60FE  L 3516.1    3 (5)               49 PS     21                         A   
- 60FE CL T         May belong to higher energy level.                           
+ 60FE cL T         May belong to higher energy level.                           
  60FE  G 1401.56   1933.7                                                       
  60FE  L 3954.4    4 (6)               0.4 PS    GT                         A   
  60FE  G 438.28    1320.4                                                       
- 60FE  L 4293.0    4                   0.4 PS    GT                             
+ 60FE  L 4293.0    4 7(-)              0.4 PS    GT                             
  60FE  G 338.61    1210.1                                                       
- 60FE  L 4359.1    6                                                            
+ 60FE  L 4359.1    6 5-                                                         
  60FE  G 843.32    1723      LT                                                 
- 60FE  L 5003.0    4                   0.8 PS    +13-4                          
+ 60FE  L 5003.0    4 8(-)              0.8 PS    +13-4                          
  60FE  G 1048.57   1210.4                                                       
                                                                                 
- 60FE    58FE(T,P)                     1986WA03                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  1986Wa03: E=15 MEV, FWHM=26 KEV, SIGMA(EP, THETA), DWBA analysis       
- 60FE C  1978No05: E=17 MEV, FWHM AP 15 KEV, SIGMA(EP, THETA), DWBA analysis    
- 60FE C  Other: 1971Ca19                                                        
- 60FE CL E$FOR LEVELS BELOW 3 MEV,1978NO05 VALUES ARE ABOUT 10 KEV HIGHER       
- 60FE CL L         From comparison of SIGMA(THETA) with DWBA calculations.      
+ 60FE    58FE(T,P)                     1986WA03                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  1986Wa03: E=15 MeV, FWHM=26 keV, |s(E(p), |q), DWBA analysis           
+ 60FE c  1978No05: E=17 MeV, FWHM|?15 keV, |s(E(p), |q), DWBA analysis          
+ 60FE c  Other: 1971Ca19                                                        
+ 60FE cL E$For levels below 3 MeV, 1978No05 values are about 10 keV higher      
+ 60FE cL L         From comparison of |s(|q) with DWBA calculations.            
  60FE CL S$ LABEL=EPSILON                                                       
- 60FE CL S$The enhancement factor is defined as (DS/DW)(exp)/(DS/DW)(DWBA)/230  
- 60FE CL           See adopted levels for configurations used in DWBA           
- 60FE2CL calculations (1986Wa03).                                               
- 60FE3CL FOR GS CONF=(0.82(2P3/2){+2}+0.58(2P1/2){+2}+1.0(1F5/2){+2})           
+ 60FE cL S$The enhancement factor is defined as                                 
+ 60FExcL (d|s/d|W)(exp)/(d|s/d|W)(DWBA)/230                                     
+ 60FE cL           See 1986Wa03 for configurations used in DWBA                 
+ 60FE2cL calculations.                                                          
  60FE  L 0.0                                           0        1.05            
  60FE  L 824       4                                   2        0.13            
  60FE  L 1974      6                                   0        0.08            
@@ -406,15 +861,17 @@
  60FE  L 5434      17                                                           
  60FE  L 5596      18                                                           
                                                                                 
- 60FE    58FE(T,PG)                    1977WA10                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E(T)=3.0 MeV. Measured EP, EG, and PG(T,THETA). Protons detected       
- 60FE2C  BY SURFACE-BARRIER DETECTOR, GAMMAS BY GELI detector.                  
- 60FE3C  Enriched target (1977Wa10). A2, A4 GIVEN FOR EG BELOW 3.4 MEV          
- 60FE CG E         From level energy differences.                               
- 60FE CG RI        % Photon branching from each level is given.                 
- 60FE CL E         As given by 1977Wa10.                                        
- 60FE CL J         From adopted levels.                                         
+ 60FE    58FE(T,PG)                    1977WA10                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+ 60FE c  E(t)=3.0 MeV. Measured E(p), E|g, and p|g(t,|q). Protons detected      
+ 60FE2c  by surface-barrier detector, gammas by Ge(Li) detector.                
+ 60FE3c  Enriched target (1977Wa10). A{-2}, A{-4} given for E|g below { 3.4 MeV}
+ 60FE cG E         From level energy differences.                               
+ 60FE cG RI        % Photon branching from each level is given.                 
+ 60FE cL E         As given by 1977Wa10.                                        
+ 60FE cL J         From adopted levels.                                         
  60FE PN                                                                     7  
  60FE  L 0.0         0+                                                         
  60FE  L 824       1 2+                                                         
@@ -425,7 +882,8 @@
  60FE  G 1290        100                                                        
  60FE  L 2305      2 2+                                                         
  60FE  G 1481        40      10                                                 
- 60FE CG M$MR(^Q/^D)=+4.3 +38-15 or -0.27 +11-13 from PG correlation data.      
+ 60FE cG M$|d(Q/D)=+{ 4.3 {I+38-15}} or -{ 0.27 {I+11-13}} from p|g correlation 
+ 60FExcG data.                                                                  
  60FE  G 2305        60      10                                                 
  60FE  L 2673      2 2+                                                         
  60FE  G 1849        100                                                        
@@ -449,57 +907,62 @@
  60FE  L 3930        2+                                                         
  60FE  G 3106                                                                   
                                                                                 
- 60FE    58FE(A,2HE)                   1990FI07                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E=55.7 MEV. FWHM=200-300 KEV. SIGMA(THETA) from 17.5 DEG to            
- 60FE2C  40 DEG (lab). DWBA calculations for two-neutron configurations.        
- 60FE CL L$From comparison of SIGMA(THETA) with DWBA calculations.              
+ 60FE    58FE(A,2HE)                   1990FI07                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  E={ 55.7 MeV}. FWHM=200-{ 300 keV}. |s(|q) from 17.5 \|' to            
+ 60FE2c  40 \|' (lab). DWBA calculations for two-neutron configurations.        
+ 60FE cL L$From comparison of |s(|q) with DWBA calculations.                    
  60FE CL S$ LABEL=N                                                             
- 60FE CL S$The normalization factor N=(DS/DW)(expt)/(DS/DW)(DWBA)               
+ 60FE cL S$The normalization factor N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)           
  60FE  L 0.0                                           0        2.6E+2    10    
- 60FE CL           Configuration (p3/2){+2}0+                                   
+ 60FE cL           Configuration (p3/2){+2}0+                                   
  60FE  L 3080      50                                  4        60        20    
- 60FE CL           Configuration ((p3/2)(f5/2))4+                               
+ 60FE cL           Configuration ((p3/2)(f5/2))4+                               
  60FE  L 3520      50                                  4,5                      
- 60FE CL S         N=60 30 for L=4; N=40 20 for L=5.                            
- 60FE CL J         SIGMA(THETA) shows a large deviation at large angles in      
- 60FE2CL comparison to DWBA computations for both L=4 and L=5. The 4+ CONF      
- 60FE3CL results in a more reasonable normalization constant.                   
- 60FE CL           Configuration ((p3/2)(f5/2))4+, ((P1/2)(g9/2))5-             
+ 60FE cL S         N={ 60 {I30}} for L=4; N={ 40 {I20}} for L=5.                
+ 60FE cL J         |s(|q) shows a large deviation at large angles in            
+ 60FE2cL comparison to DWBA computations for both L=4 and L=5. The 4+           
+ 60FE3cL configuration results in a more reasonable normalization constant.     
+ 60FE cL           Configuration ((p3/2)(f5/2))4+, ((p1/2)(g9/2))5-             
  60FE  L 4350      50                                  7        70        10    
- 60FE CL           Configuration ((f5/2)(g9/2))7-                               
+ 60FE cL           Configuration ((f5/2)(g9/2))7-                               
  60FE  L 5310      50                                  5,7                      
- 60FE CL S         N=60 20 for L=5; N=30 15 for L=7.                            
- 60FE CL J         SIGMA(THETA) shows a large deviation at large angles in      
- 60FE2CL comparison to DWBA computations for both L=4 and L=7. The 5- CONF      
- 60FE3CL results in a reasonable normalization constant. Also from comparison   
- 60FE4CL to the spectrum of the 60NI(A,2HE) reaction.                           
- 60FE CL           CONF ((f5/2)(d5/2))5-, ((f5/2)(g9/2))7-                      
+ 60FE cL S         N={ 60 {I20}} for L=5; N={ 30 {I15}} for L=7.                
+ 60FE cL J         |s(|q) shows a large deviation at large angles in            
+ 60FE2cL comparison to DWBA computations for both L=5 and L=7. The 5-           
+ 60FE3cL configuration results in a reasonable normalization constant. Also     
+ 60FE4cL from comparison to the spectrum of the {+60}Ni(|a,{+2}He) reaction.    
+ 60FE cL           Configuration ((f5/2)(d5/2))5-, ((f5/2)(g9/2))7-             
  60FE  L 5620      50                                  7,5                      
- 60FE CL S         N=20 5 for L=7; N=40 10 for L=5.                             
- 60FE CL           Configuration ((f5/2)(g9/2))7-, ((f5/2)(d5/2))5-             
+ 60FE cL S         N={ 20 {I5}} for L=7; N={ 40 {I10}} for L=5.                 
+ 60FE cL           Configuration ((f5/2)(g9/2))7-, ((f5/2)(d5/2))5-             
  60FE  L 6620      50                                  8+6      70        20    
- 60FE CL           Unresolved doublet, can be fitted with a pure L=6 CONF.      
- 60FE CL           N=70 20 for CONF (g9/2){+2}8+ + ((g9/2)(d5/2))6+             
- 60FE CL           N=120 30 for CONF ((g9/2)(d5/2))6+                           
- 60FE CL           N=200 120 for CONF (g9/2){+2}8+                              
+ 60FE cL           Unresolved doublet, can be fitted with a pure L=6            
+ 60FExcL configuration.                                                         
+ 60FE cL           N={ 70 {I20}} for configuration (g9/2){+2}8+ +               
+ 60FExcL ((g9/2)(d5/2))6+                                                       
+ 60FE cL           N={ 120 {I30}} for configuration ((g9/2)(d5/2))6+            
+ 60FE cL           N={ 200 {I120}} for configuration (g9/2){+2}8+               
                                                                                 
- 60FE    62NI(14C,16O)                 1981BE40                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E(14C)=72 MeV. Measured E(16O), SIGMA(THETA). Enriched target,         
- 60FE2C  magnetic spectrograph, FWHM AP 250 keV (1981Be40).                     
- 60FE CL           Spectroscopic factors for transitions to g.s. and first      
- 60FE2CL excited states are shown to increase with neutron number (even-mass    
- 60FE3CL target isotopes).                                                      
+ 60FE    62NI(14C,16O)                 1981BE40                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  E({+14}C)=72 MeV. Measured E({+16}O), |s(|q). Enriched target,         
+ 60FE2c  magnetic spectrograph, FWHM|?{ 250 keV} (1981Be40).                    
+ 60FE cL           Spectroscopic factors for transitions to g.s. and first      
+ 60FE2cL excited states are shown to increase with neutron number (even-mass    
+ 60FE3cL target isotopes).                                                      
  60FE  L 0.0         0+                                                         
  60FE  L 840       402+                                                         
                                                                                 
- 60FE    64NI(D,6LI)                   1977HA47                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E(D)=55.0 MeV. Measured SIGMA(THETA), THETA=8 DEG-35 DEG.              
- 60FE2C  Enriched target. DE-E telescope, scintillator,                         
- 60FE3C  FWHM AP 100 keV. Data compared with DWBA calculations (1977Ha47).      
- 60FE4C                                                                         
+ 60FE    64NI(D,6LI)                   1977HA47                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  E(d)=55.0 MeV. Measured |s(|q), |q=8 \|'-35 \|'.                       
+ 60FE2c  Enriched target. |DE-E telescope, scintillator,                        
+ 60FE3c  FWHM|?100 keV. Data compared with DWBA calculations (1977Ha47).        
+ 60FE4c                                                                         
  60FE  L 0.0                                           0                        
  60FE  L 830       20                                  (2)                      
  60FE  L 2130      20                                                           
@@ -509,23 +972,43 @@
  60FE  L 3610      20                                                           
  60FE  L 5220      20                                  (3,4)                    
                                                                                 
- 60FE    64NI(3HE,7BE)                 1976ST11                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  E(3HE)=70.0 MeV. Measured E(7BE). Magnetic spectrograph (1976St11).    
+ 60FE    64NI(3HE,7BE)                 1976ST11                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE c  E({+3}He)=70.0 MeV. Measured E({+7}Be). Magnetic spectrograph          
+ 60FExc  (1976St11).                                                            
  60FE  L 0.0                                                                    
  60FE  L 835       10                                                           
  60FE  L 2110      20                                                           
  60FE  L 3080      10                                                           
                                                                                 
- 60FE    208PB(64NI,XG)                2000WI18                  03NDS    200311
- 60FE  H TYP=FUL$AUT=J. K. Tuli$CIT=NDS 100, 347 (2003)$CUT=15-Jan-2003$        
- 60FE C  2000WI18: E=360 MEV, DEEP INELASTIC MULTI-NUCLEON TRANSFER REACTION.   
- 60FE2C  Measured E|g, I|g and |g|g, using the                                  
- 60FE3C  Gammasphere array of 83 Compton-suppressed Ge detectors. NO DCO        
- 60FE4C  MEASUREMENTS.                                                          
- 60FE3C  OTHER (SAME AUTHORS): 1997BE77                                         
- 60FE CL E$From least-squares fit to E|g's, assuming                            
- 60FE2CL |D(E|g)=0.3 keV for each gamma ray                                     
+ 60FE    64NI(238U,X)                  2010LJ01                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE d  Compiled (unevaluated) dataset from 2010Lj01                           
+ 60FE d  Phys Rev C 81, 061301(R) (2010)                                        
+ 60FE d  Compiled by B. Karamy and B. Singh (McMaster), June 24, 2010           
+ 60FE c  E=6.5 MeV/nucleon; measured  lifetime using the recoil-distance Doppler
+ 60FE2c  shift (RDDS) method and a plunger device at the Grand Accelerateur     
+ 60FE3c  National d'Ions Lourds (GANIL). The magnetic rigidity of the           
+ 60FE4c  spectrometer was optimized for the transmission of {+64}Fe.            
+ 60FE cL E,J$ From Adopted Levels                                               
+ 60FE  L 0.0          0+                                                        
+ 60FE  L 823.83    9  2+               7.9 PS    8                              
+ 60FE cL T$ RDDS method (2010Lj01)                                              
+ 60FE  G 823.6                                                                  
+                                                                                
+ 60FE    208PB(64NI,XG)                2000WI18                  13NDS    201312
+ 60FE  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
+ 60FE2 H CUT=31-Dec-2012$                                                       
+ 60FE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
+ 60FE c  2000Wi18: E={ 360 MeV}, deep inelastic multi-nucleon transfer reaction.
+ 60FE2c  Measured E|g, I|g and |g|g, using the                                  
+ 60FE3c  Gammasphere array of 83 Compton-suppressed Ge detectors. No DCO        
+ 60FE4c  measurements.                                                          
+ 60FE3c  Other (same authors): 1997Be77                                         
+ 60FE cL E$From least-squares fit to |g-ray energies, assuming                  
+ 60FE2cL |D(E|g)={ 0.3 keV} for each |g ray                                     
  60FE CL BAND(A)$ Yrast band.                                                   
  60FE  L         0   0+                                                     A   
  60FE  L      824.1 32+                                                     A   
