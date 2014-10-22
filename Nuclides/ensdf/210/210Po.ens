@@ -1,20 +1,27 @@
-210PO    ADOPTED LEVELS, GAMMAS                                  03NDS    200307
-210PO  H TYP=FMT$AUT=J. Tuli$DAT=22-APR-2005$COM=Fixed Fmt/Typo$                
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO  Q -3981     8 7660.0  144984.3  8 5407.46 7     1995AU04                 
-210PO D  Updated August 19, 2002.  E. Browne                                    
-210PO C  Other reactions.                                                       
+210PO    ADOPTED LEVELS, GAMMAS                                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO  Q -3981     8 7658.4  144983.5  8 5407.45 7     2012WA38                 
+210PO C  Other reactions:                                                       
+210PO C  206PB(6HE,2N) and 208PB(4HE,2N): 2009Lu02, 2008Pe32, 2007Pe02,         
+210PO2C  2006Pe10, 2006Pe37.                                                    
 210PO C  208PB(9BE,3NG): 1999Da26.                                              
+210PO C  209BI(P,P') IAR: 1972Co05                                              
 210PO C  209BI(P,G): 1995Li33, 1994KaZQ, 1991Vy02, 1991Cv01.                    
 210PO C  209BI(D,N): 1994Go42, 1991Vy02.                                        
 210PO C  209BI(3HE,2P): 1991VyZZ.                                               
+210PO C  209BI(6LI,X): 2009Pe19, 2011Pe15                                       
 210PO C  209BI(20NE,19F): 1996Lh02                                              
 210PO C  Bremmstrahlung from 210PO A DECAY: 1999Tk04, 1999Ta02, 1999Oh02,       
 210PO2C  1999Dy01, 1998Pa15, 1997Ka59, 1997Ka36, 2000So20, 2001Ku27, 2001Gi12.  
 210PO C  210BI B- decay: B- spectrum shape factor (1996Gr01).                   
-210PO CG E(X),RI(X)$From 209BI(3HE,DG).                                         
 210PO CG E,RI,M,MR$From 209BI(T,2NG), unless otherwise specified.               
+210PO CG E(X),RI(X)$From 209BI(3HE,DG).                                         
+210PO CG E(U,V,W,Y),RI(V,Y),M(W,Y)$From (13C,A3NG)                              
 210PO CG M(A)      From CE data and G(THETA) in 208PB(A,2NG).                   
+210PO DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
+210PO CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
+210PO2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
 210PO CL E(O)      CONF=(P,1H9/2,2); L=5 (A,T), (3HE,D).                        
 210PO CL E(P)      CONF=((P,1H9/2) (P,2F7/2)); L=3 (A,T), (3HE,D).              
 210PO CL E(Q)      CONF=((P,1H9/2) (P,1I13/2)); L=6 (A,T), (3HE,D).             
@@ -23,8 +30,12 @@
 210PO CL E(T)      CONF=((P,1H9/2) (P,2F5/2)); L=3 (A,T).                       
 210PO CL E(U)      CONF=((P,1H9/2) (P,3P3/2)); L=1 (3HE,D).                     
 210PO CL E(X)      From 209BI(3HE,DG).                                          
-210PO CL E$From a least-squares fit to G-ray energies from 209BI(T,2NG), unless 
-210PO2CL otherwise specified.                                                   
+210PO CL E$From a least-squares fit to G-ray energies. IF |DE|g NOT GIVEN,      
+210PO2CL +-0.30 KEV ASSUMED FOR LEAST-SQUARES FITTING. Uncertainties of 2665.5G 
+210PO3CL from 4141 and 279.89G from 5057-keV level, were increased by 2|s and   
+210PO4CL 3|s during the least-squares fit. These G-rays differ from             
+210PO5CL least-squares fit values by more than 5|s and between 4 to 5|s,        
+210PO6CL respectively.                                                          
 210PO CL J$Spin and parity assignments are based on G-ray multipolarities,      
 210PO2CL decay patterns, excitation functions in 209BI(T,2NG); on G(THETA)      
 210PO3CL in 208PB(A,2NG), and GG(THETA) in 210AT EC decay. Assignments for      
@@ -37,151 +48,217 @@
 210POACL G-ray branching ratios in 210BI(T,2NG) (1988Ma32).                     
 210POBCL See 1978Ma38 for an energy calculation of high-spin (J GE 11) isomeric 
 210POCCL states. See 1976Kl07 for B(E2), B(E3), MOMM1 (experimental vs          
-210PODCL theoretical) of states up to JPI=11-. Other: 1972As04.                 
-210PO  XA209BI(T,2NG)                                                           
-210PO  XB208PB(A,2NG)                                                           
-210PO  XC210AT EC DECAY (8.1 H)                                                 
+210PODCL theoretical) of states up to JPI=11-. Other: 1972As04. Spin and parity 
+210POECL assignments for excited levels 5614.7 keV and above are from (13C,A3NG)
+210POFCL dataset, which are based on shell model calculations, G-ray feeding    
+210PO2CL and multipolarities.                                                   
 210PO  XD210BI B- DECAY (5.012 D)                                               
-210PO  XE209BI(3HE,D) E=30 MEV                                                  
-210PO  XF209BI(A,T) E=40 MEV                                                    
-210PO  XG210PO(D,D') E=17 MEV                                                   
+210PO  XC210AT EC DECAY (8.1 H)                                                 
 210PO  XH214RN A DECAY (0.27 US)                                                
-210PO  XI209BI(3HE,DG)                                                          
+210PO  XK214RN A DECAY (0.69 NS)                                                
 210PO  XJ214RN A DECAY (6.5 NS)                                                 
-210PO  XK214RN A DECAY (0.7 NS)                                                 
+210PO  XN204HG(13C,A3NG)                                                        
+210PO  XB208PB(A,2NG)                                                           
+210PO  XA209BI(T,2NG)                                                           
+210PO  XE209BI(3HE,D) E=30 MEV                                                  
+210PO  XI209BI(3HE,DG)                                                          
+210PO  XF209BI(A,T) E=40 MEV                                                    
 210PO  XM209BI(7LI,6HE) E=210 MEV                                               
+210PO  XG210PO(D,D') E=17 MEV                                                   
+210PO PN                                                                     6  
 210PO  L 0.0            0+             138.376 D 2                          O   
 210PO CL T         from 1964EiZZ, calorimeter. Other values: 138.37 D 3         
 210PO2CL (1953Cu46), 138.401 D 6 (1954Ei20). Others: 1931Cu01, 1949Be54,        
-210POxCL 1953Gi10.                                                              
+210PO3CL 1953Gi10. 2012Do08 measured 138.6 D 15, 105.2 D 44, and 138.4 D 23 for 
+210PO4CL room temperature, 293 ^K, and 4.2 ^K, respectively, from 210PO |a      
+210PO5CL decay. 2014Po01 measured 140.2 D 29, 139.2 D 29 at 4.2 ^K and 139.6 D  
+210PO6CL 29, 143.3 D 30 at 293 ^K.                                              
 210PO CL           Isotope shift (1991Ko32).                                    
 210POX L XREF=ABCDEFGHIJKM                                                      
 210PO2 L %A=100                                                                 
-210PO  L 1181.40   2    2+             5.9 PS    12                         O   
+210PO  L 1181.398  10   2+             5.9 PS    12                         O   
 210PO CL J         1181G E2 to 0+.                                              
 210POX L XREF=ABCEFGI                                                           
 210PO CL T$from B(E2)=0.021 4 in 210PO(D,D') (1973El06,1981Ha54).               
-210PO  G 1181.39   1  100      E2                      0.00541                  
+210PO  G 1181.39   1  100      E2                      0.00535                  
 210POB G BE2W=0.56 12                                                           
-210PO  L 1426.70   1    4+             1.53 NS   5                          O   
+210POS G KC=0.00428 6$LC=0.000812 12$MC=0.000193 3                              
+210POS G NC=4.97E-5 7$OC=1.025E-5 15$PC=1.270E-6 18$IPC=2.37E-6 4               
+210PO  L 1426.701  14   4+             1.56 NS   6                          O   
 210PO CL J         245G E2 to 2+; (245G)(1181G)(THETA).                         
 210POX L XREF=ABCEFGIM(1390)                                                    
-210PO CL T$weighted average of 1.53 NS 8 (1973Be30) and 1.53 NS 7 (1976Ha56),   
-210PO2CL GG(T) in 208PB(A,2NG). See 208PB(A,2NG) for other values.              
-210PO  G 245.31    1  100      E2                        0.240                  
-210POB G BE2W=4.53 15                                                           
-210PO  L 1473.34   2    6+             42.6 NS   10                         O   
+210PO CL T$Weighted average of 1.53 NS 7 (1976Ha56 - (|a,2NG), 1.53 NS 8        
+210PO2CL (1973Be30), and 1.60 NS 6 (1973Na21). Uncertainty - lowest expt.       
+210PO3CL value. Other: 1.8 NS 2 (1963Fu02). Later values via 210AT EC decay.    
+210PO  G 245.31    1  100      E2                      0.236                    
+210POS G KC=0.1057 15$LC=0.0971 14$MC=0.0255 4                                  
+210POS G NC=0.00653 10$OC=0.001265 18$PC=0.0001225 18                           
+210POB G BE2W=4.46 18                                                           
+210PO  L 1473.357  21   6+             42.6 NS   10                         O   
 210PO CL J         46.9G E2 to 4+.                                              
 210POX L XREF=ABCEFI                                                            
 210PO3 L MOMM1=5.48 5                                                           
 210PO CL MOMM1     Differential perturbed angular distribution of G rays        
-210PO2CL (1976Ha56,1989Ra17).                                                   
+210PO2CL (1976Ha56,2014StZZ).                                                   
 210PO CL T         from GG(T) in 208PB(A,2NG) (1976Ha56).                       
-210PO  G 46.85     5    100    E2                          264                  
-210PO3 G FL=1426.70                                                             
-210POB G BE2W=3.00 12                                                           
-210PO  L 1556.96   3    8+             98.9 NS   25                         O   
+210PO  G 46.85     5    100    E2                      259                      
+210PO3 G FL=1426.701                                                            
+210POS G LC=192 3$MC=51.1 8                                                     
+210POS G NC=13.05 20$OC=2.47 4$PC=0.217 4                                       
+210POB G BE2W=3.05 9                                                            
+210PO  L 1556.97    3   8+             98.9 NS   25                         O   
 210PO CL J         83.5G E2 to 6+. MOMM1 systematics in 202PO to 208PO supports 
 210PO2CL a CONF=(P,1H9/2,2)8+ (1976Ha56,1973Br14).                              
 210POX L XREF=ABCEFIJ                                                           
 210PO3 L MOMM1=+7.13 5$MOME2=-0.552 20                                          
 210PO CL MOMM1     Differential perturbed angular distribution of G rays        
-210PO2CL (1976Ha56,1989Ra17), adjusted by evaluator for adopted T. Other:       
-210POxCL 1973Ya06.                                                              
+210PO2CL (1976Ha56,2014StZZ). Other: 1973Ya06.                                  
 210PO CL MOME2     Differential perturbed angular distribution of G rays        
-210PO2CL (1991Be03). Other values: MOME2=0.57, differential perturbed angular   
-210PO3CL distribution of G rays (1987Ma65,1983Da01,1989Ra17).                   
+210PO2CL (1991Be03,2014StZZ). Other values: MOME2=0.57, differential perturbed  
+210PO3CL angular distribution of G rays (1987Ma65,1983Da01,1989Ra17).           
 210PO4CL MOME2=0.568 30, level mixing spectroscopy (1997Ne06).                  
 210PO CL T$weighted average of 101.0 NS 12, CE(T) in 209BI(T,2NG) (1988Ma32),   
 210PO2CL and 96.0 NS 14, G(T) in 208PB(A,2NG) (1976Ha56). See 208PB(A,2NG) for  
 210PO3CL other values.                                                          
-210PO  G 83.54     8   100     E2                         16.3                  
-210POB G BE2W=1.10 5                                                            
-210PO  L 2187.96   3    8+                                                  P   
+210PO  G 83.54     8   100     E2                      15.97                    
+210POS G LC=11.83 18$MC=3.16 5                                                  
+210POS G NC=0.809 12$OC=0.1535 23$PC=0.01364 20                                 
+210POB G BE2W=1.12 4                                                            
+210PO  L 2187.96    4   8+                                                  P   
 210PO CL J         631G M1+E2 to 8+, 661G E3 from 11-.                          
 210POX L XREF=ABCEFIM(2120)                                                     
-210PO  G 630.97    1  100      M1+E2        0.52  5    0.0612 17                
-210PO  L 2290.10   4    2+                                                  P   
+210PO  G 630.97    1  100      M1+E2     0.52    5     0.0583 19                
+210POS G KC=0.0473 16$LC=0.00839 23$MC=0.00198 6                                
+210POS G NC=0.000510 14$OC=0.000106 3$PC=1.36E-5 4                              
+210PO  L 2290.14    4   2+                                                  P   
 210PO CL J         2290G E2 to 0+.                                              
 210POX L XREF=ACEFGI                                                            
-210PO  G 1108.55   7  11.2   11M1+E2       0.61  31    0.0140 20                
-210PO  G 2290.22   5  100    2 E2                                               
-210PO  L 2326.00   2    6+                                                  P   
+210PO  G 1108.55   7  11.2   11M1+E2     0.61    31    0.0133 19                
+210POS G KC=0.0108 16$LC=0.00186 24$MC=0.00044 6                                
+210POS G NC=0.000112 15$OC=2.3E-5 3$PC=3.0E-6 4$IPC=3.3E-7 4                    
+210PO  G 2290.22   5  100    2 E2                      0.00198                  
+210POS G KC=0.001303 19$LC=0.000213 3$MC=4.97E-5 7                              
+210POS G NC=1.276E-5 18$OC=2.66E-6 4$PC=3.42E-7 5$IPC=0.000395 6                
+210PO  L 2326.018  23   6+                                                  P   
 210PO CL J         853G M1+E2 to 6+, 769G to 8+, 899G to 4+.                    
 210POX L XREF=ABCEFI                                                            
 210PO  G 769.20    6  3.7    3                                                  
-210PO  G 852.66    1  100    1 M1+E2     0.59    15    0.0272 22                
+210PO  G 852.66    1  100    1 M1+E2     0.59    15    0.0259 21                
+210POS G KC=0.0211 18$LC=0.0037 3$MC=0.00087 6                                  
+210POS G NC=0.000223 16$OC=4.7E-5 4$PC=6.0E-6 5                                 
 210PO  G 899.23    14 1.9    3                                                  
-210PO  L 2382.55   2    4+                                                  P   
+210PO  L 2382.543  17   4+                                                  P   
 210PO CL J         1201.5G E2 to 2+, 909G to 6+.                                
 210POX L XREF=ABCEFI                                                            
-210PO  G 92.1      2  0.05   2  (E2)                      10.3                  
+210PO  G 92.1      2  0.05   2 (E2)                    10.07  18                
+210POS G LC=7.46 13$MC=1.99 4                                                   
+210POS G NC=0.510 9$OC=0.0969 17$PC=0.00865 15                                  
 210PO CG E,RI,M    from 210AT EC decay.                                         
 210PO  G 909.00    8  5.9    4                                                  
-210PO  G 955.84    1  100.0  14M1+E2     0.47    17    0.0217 18                
-210PO  G 1201.46   13   6.8  9 E2                      0.00524                  
-210PO  L 2386.78   2    3-             0.3 PS    AP                             
+210PO  G 955.84    1  100.0  14M1+E2     0.47    17    0.0206 17                
+210POS G KC=0.0168 15$LC=0.00289 22$MC=0.00068 5                                
+210POS G NC=0.000175 13$OC=3.7E-5 3$PC=4.7E-6 4                                 
+210PO  G 1201.46   13   6.8  9 E2                      0.00518                  
+210POS G KC=0.00415 6$LC=0.000782 11$MC=0.000186 3                              
+210POS G NC=4.78E-5 7$OC=9.88E-6 14$PC=1.225E-6 18$IPC=3.80E-6 6                
+210PO  L 2386.784  19   3-             0.3 PS    AP                             
 210PO CL J         960G E1 to 4+, 1205G E1 to 2+.                               
 210POX L XREF=ACGI                                                              
 210PO CL T         from B(E3)=0.63 7 in 210PO(D,D') (1973El06) and adopted      
 210PO2CL RI(2386G)-branching.                                                   
-210PO  G 960.01    5    11.3 6 E1                      0.00294                  
-210PO  G 1205.38   2  100.0  15E1                      0.00196                  
-210PO  G 2386.8    3  1.0    3  [E3]                                            
+210PO  G 960.01    5    11.3 6 E1                      0.00292                  
+210POS G KC=0.00243 4$LC=0.000378 6$MC=8.78E-5 13                               
+210POS G NC=2.25E-5 4$OC=4.68E-6 7$PC=5.97E-7 9                                 
+210PO  G 1205.38   2  100.0  15E1                      0.00197                  
+210POS G KC=0.001627 23$LC=0.000250 4$MC=5.79E-5 9                              
+210POS G NC=1.485E-5 21$OC=3.10E-6 5$PC=3.97E-7 6$IPC=1.619E-5 23               
+210PO  G 2386.8    3  1.0    3 [E3]                    0.00309                  
+210POS G KC=0.00227 4$LC=0.000409 6$MC=9.68E-5 14                               
+210POS G NC=2.49E-5 4$OC=5.18E-6 8$PC=6.57E-7 10$IPC=0.000286 4                 
 210PO CG E,RI      from 210AT EC decay.                                         
-210PO  L 2393.76   6    1+                                                  P   
+210PO  L 2393.78    6   1+                                                  P   
 210PO CL J         2394G M1 to 0+.                                              
 210POX L XREF=AEFI                                                              
 210PO  G 1212.18   16    37  6                                                  
-210PO  G 2393.79   7  100    5 M1                                               
-210PO  L 2403.27   2    5+                                                  P   
+210PO  G 2393.79   7  100    5 M1                      0.00295                  
+210POS G KC=0.00181 3$LC=0.000300 5$MC=7.03E-5 10                               
+210POS G NC=1.81E-5 3$OC=3.79E-6 6$PC=4.93E-7 7$IPC=0.000740 11                 
+210PO  L 2403.282  21   5+                                                  P   
 210PO CL J         77.2G M1 to 6+, 976G M1+E2 to 4+.                            
 210POX L XREF=ABCEFI                                                            
-210PO  G 20.72         0.10  6   [M1]                      227                  
+210PO  G 20.72         0.10  6 [M1]                    214                      
+210POS G LC=163.2 23$MC=38.8 6                                                  
+210POS G NC=10.00 14$OC=2.09 3$PC=0.270 4                                       
 210PO CG RI        from TI and ALPHA(M1)=227.                                   
-210PO  G 77.2      2   6.7   18  M1                      4.69                   
+210PO  G 77.2      2   6.7   18M1                      4.47   8                 
+210POS G LC=3.41 6$MC=0.805 13                                                  
+210POS G NC=0.207 4$OC=0.0434 7$PC=0.00560 9                                    
 210PO CG RI        from TI and ALPHA(M1)=4.68.                                  
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 929.93    2  99.6   20M1+E2     0.72    11    0.0204 12                
-210PO  G 976.55    2  100    2 M1+E2     0.61    20    0.0192 20                
-210PO  L 2413.77   3    3+                                                  P   
+210PO  G 929.93    2  99.6   20M1+E2     0.72    11    0.0194 12                
+210POS G KC=0.0158 10$LC=0.00277 16$MC=0.00065 4                                
+210POS G NC=0.000168 9$OC=3.50E-5 20$PC=4.5E-6 3                                
+210PO  G 976.55    2  100    2 M1+E2     0.61    20    0.0182 19                
+210POS G KC=0.0148 16$LC=0.00257 24$MC=0.00061 6                                
+210POS G NC=0.000156 14$OC=3.3E-5 3$PC=4.2E-6 4                                 
+210PO  L 2413.834  25   3+                                                  P   
 210PO CL J         987G M1 to 4+, 1232G M1+E2 to 2+.                            
 210POX L XREF=AEFI                                                              
-210PO  G 123.77    10    8.4 13M1,E2                      4.7 17                
-210PO  G 987.12    10 15.8   22M1                       0.0228                  
-210PO  G 1232.36   3   100   4 M1+E2     1.15    16     0.0084 5                
-210PO  L 2438.35   3    7+                                                  P   
+210PO  G 123.77    10    8.4 13M1,E2                   4.5    16                
+210POS G KC=2.6 23$LC=1.4 6$MC=0.35 15                                          
+210POS G NC=0.09 4$OC=0.018 7$PC=0.0018 4                                       
+210PO  G 987.12    10 15.8   22M1                      0.0215                   
+210POS G KC=0.01761 25$LC=0.00298 5$MC=0.000699 10                              
+210POS G NC=0.000180 3$OC=3.77E-5 6$PC=4.89E-6 7                                
+210PO  G 1232.36   3   100   4 M1+E2     1.15    16    0.0081 6                 
+210POS G KC=0.0065 5$LC=0.00114 8$MC=0.000269 17                                
+210POS G NC=6.9E-5 5$OC=1.44E-5 9$PC=1.84E-6 12$IPC=9.3E-6 5                    
+210PO  L 2438.36    3   7+                                                  P   
 210PO CL J         881G M1+E2 to 8+, 965G M1+E2 to 6+.                          
 210POX L XREF=ABCEFI                                                            
-210PO  G 112.29    10  6.5   11   (M1)                   8.37                   
+210PO  G 112.29    10  6.5   11(M1)                    7.98                     
+210POS G KC=6.47 10$LC=1.151 17$MC=0.272 4                                      
+210POS G NC=0.0700 10$OC=0.01465 21$PC=0.00189 3                                
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 250.35    3     76  5     M1                   0.870                   
+210PO  G 250.35    3     76  5 M1                      0.832                    
+210POS G KC=0.676 10$LC=0.1186 17$MC=0.0280 4                                   
+210POS G NC=0.00720 10$OC=0.001506 21$PC=0.000195 3                             
 210PO CG M         A2=-0.32 6 in 208PB(A,2NG) and CE data in 209BI(T,2NG).      
-210PO  G 881.39    2   100   2  M1+E2    0.56    17    0.0255 23                
-210PO  G 965.01    3   66.5  2 M1+E2     1.0     2     0.0161 15                
-210PO  L 2608.56   7    0+                                                  R   
+210PO  G 881.39    2   100   2 M1+E2     0.56    17    0.0242 22                
+210POS G KC=0.0197 18$LC=0.0034 3$MC=0.00081 7                                  
+210POS G NC=0.000208 16$OC=4.3E-5 4$PC=5.6E-6 5                                 
+210PO  G 965.01    3   66.5  2 M1+E2     1.0     2     0.0153 17                
+210POS G KC=0.0124 14$LC=0.00222 21$MC=0.00052 5                                
+210POS G NC=0.000135 13$OC=2.8E-5 3$PC=3.6E-6 4                                 
+210PO  L 2608.58    6   0+                                                  R   
 210PO CL J         2608G E0 to 0+.                                              
 210POX L XREF=A                                                                 
 210PO  G 214.80    8  42     LT                                                 
 210PO  G 1427.2    1  100    49E2                      0.00380                  
+210POS G KC=0.00304 5$LC=0.000544 8$MC=0.0001286 18                             
+210POS G NC=3.30E-5 5$OC=6.85E-6 10$PC=8.60E-7 12$IPC=4.19E-5 6                 
 210PO  G 2608.56   10          E0                                               
 210PO  L 2658      10                                                           
 210POX L XREF=G                                                                 
-210PO  L 2845.96   7    (3)-                                                Q   
+210PO  L 2845.97    7   (3)-                                                Q   
 210PO CL J         459G M1 to 3-, 1664G E1+M2 to 2+.                            
-210POX L XREF=AM(2730)                                                          
-210PO  G 459.0     3    38   17M1                        0.167                  
-210PO  G 1664.57   7    100  9 E1+M2     0.25    5                              
-210PO  L 2849.16   3    11-            19.6 NS   4                          Q   
+210POX L XREF=A                                                                 
+210PO  G 459.0     3    38   17M1                      0.1600                   
+210POS G KC=0.1305 19$LC=0.0226 4$MC=0.00531 8                                  
+210POS G NC=0.001367 20$OC=0.000286 4$PC=3.70E-5 6                              
+210PO  G 1664.57   7    100  9 E1+M2     0.25    5     0.0021 3                 
+210POS G KC=0.00152 24$LC=0.00025 5$MC=5.8E-5 10                                
+210POS G NC=1.5E-5 3$OC=3.1E-6 6$PC=4.0E-7 7$IPC=0.000270 6                     
+210PO  L 2849.17    4   11-            19.6 NS   4                          Q   
 210PO CL J         1292G E3 to 8+. Analogy with 85-ns 202PO at AP 2.62 MEV      
 210PO2CL with MOMM1=11.9 4 (1976Ha56), and 8.3-ns 208PO at AP 2.71 MEV with     
 210PO3CL MOMM1=+12.3 4 (1978LeZA).                                              
 210POX L XREF=ABF                                                               
 210PO3 L MOMM1=+12.20 9$MOME2=-0.86 11                                          
 210PO CL MOMM1     Differential perturbed angular distribution of G rays        
-210PO2CL (1976Ha56,1976Re12,1989Ra17).                                          
+210PO2CL (1976Ha56,1976Re12,2014StZZ).                                          
 210PO CL MOME2     Differential perturbed angular distribution of G rays        
-210PO2CL (1991Be03).                                                            
+210PO2CL (1991Be03,2014StZZ).                                                   
 210PO3CL Other values: MOME2=0.82 12, adjusted by evaluator relative to         
 210PO4CL MOME2(1557)=-0.552, differential perturbed angular distribution of     
 210PO5CL G rays (1987Ma65,1989Ra17).                                            
@@ -190,229 +267,355 @@
 210PO8CL G rays (1983Da01,1989Ra17).                                            
 210PO CL T         from CE(T) in 209BI(T,2NG) (1988Ma32). See 208PB(A,2NG) for  
 210PO2CL other values.                                                          
-210PO  G 661.17    3  4.88   24E3                      0.0490                   
+210PO  G 661.17    3  4.88   24E3                      0.0484                   
 210POB G BE3W=19.7 11                                                           
-210PO  G 1292.20   1    100  1 E3                      0.00996                  
+210POS G KC=0.0299 5$LC=0.01378 20$MC=0.00355 5                                 
+210POS G NC=0.000915 13$OC=0.000183 3$PC=1.99E-5 3                              
+210PO  G 1292.20   1    100  1 E3                      0.00981                  
 210POB G BE3W=3.71 10                                                           
+210POS G KC=0.00749 11$LC=0.001751 25$MC=0.000427 6                             
+210POS G NC=0.0001101 16$OC=2.26E-5 4$PC=2.73E-6 4$IPC=5.15E-6 8                
 210PO  L 2872      1                                                            
 210POX L XREF=FG                                                                
-210PO  L 2910.05   2    5-                                                  S   
+210PO  L 2910.059  19   5-                                                  S   
 210PO CL J         1437G E1 to 6+, 1483G E1 to 4+.                              
 210POX L XREF=ABCFG                                                             
-210PO  G 506.8     2  1.50   4  E1                     0.01005                  
+210PO  G 506.8     2  1.50   4 E1                      0.00998                  
+210POS G KC=0.00822 12$LC=0.001349 19$MC=0.000315 5                             
+210POS G NC=8.06E-5 12$OC=1.664E-5 24$PC=2.07E-6 3                              
 210PO CG E,RI,M    from 210AT EC decay.                                         
-210PO  G 527.4     2    1.5  3    E1                   0.00926                  
+210PO  G 527.4     2    1.5  3 E1                      0.00920                  
+210POS G KC=0.00758 11$LC=0.001239 18$MC=0.000290 4                             
+210POS G NC=7.41E-5 11$OC=1.530E-5 22$PC=1.91E-6 3                              
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 1436.70   2  61.0   16E1                      0.00145                  
-210PO  G 1483.39   2  100    2 E1                      0.00137                  
-210PO  L 2999.48   3   (9)-                                                 Q   
+210PO  G 1436.70   2  61.0   16E1                      1.57E-3                  
+210POS G KC=0.001205 17$LC=0.000184 3$MC=4.25E-5 6                              
+210POS G NC=1.089E-5 16$OC=2.27E-6 4$PC=2.93E-7 4$IPC=0.0001258 18              
+210PO  G 1483.39   2  100    2 E1                      1.52E-3                  
+210POS G KC=0.001142 16$LC=0.0001737 25$MC=4.02E-5 6                            
+210POS G NC=1.030E-5 15$OC=2.15E-6 3$PC=2.77E-7 4$IPC=0.0001558 22              
+210PO  L 2999.48    4  (9)-                                                 Q   
 210PO CL J         811G E1 to 8+.                                               
 210POX L XREF=ABF                                                               
-210PO  G 811.51    1   100   2 E1                      0.00400                  
-210PO  G 1442.60   3  32.4   16E1+M2      0.18   3     0.0020220                
-210PO  L 3016.47   3    (7)-                                                Q   
+210PO  G 811.51    1   100   2 E1                      0.00398                  
+210POS G KC=0.00330 5$LC=0.000520 8$MC=0.0001208 17                             
+210POS G NC=3.09E-5 5$OC=6.43E-6 9$PC=8.15E-7 12                                
+210PO  G 1442.60   3  32.4   16E1+M2     0.18    3     0.0021120                
+210POS G KC=0.00164 16$LC=0.00026 3$MC=6.2E-5 7                                 
+210POS G NC=1.58E-5 18$OC=3.3E-6 4$PC=4.3E-7 5$IPC=0.0001263 21                 
+210PO  L 3016.49    3   (7)-                                                Q   
 210PO CL J         1543G E1 to 6+, 1460G to 8+.                                 
 210POX L XREF=ABCF                                                              
-210PO  G 578.01    5  19.7   17E1+M2     0.25    5       0.022 6                
+210PO  G 578.01    5  19.7   17E1+M2     0.25    5     0.021  6                 
+210POS G KC=0.017 5$LC=0.0033 9$MC=0.00079 22                                   
+210POS G NC=0.00020 6$OC=4.2E-5 12$PC=5.3E-6 16                                 
 210PO  G 690.6     2   35    7                                                  
 210PO  G 1460      1  55     LT                                                 
-210PO  G 1543.14   2  100.0  24E1                      0.00107                  
-210PO  L 3023.73   4    (2)-                                                Q   
+210PO  G 1543.14   2  100.0  24E1                      1.48E-3                  
+210POS G KC=0.001069 15$LC=0.0001624 23$MC=3.76E-5 6                            
+210POS G NC=9.63E-6 14$OC=2.01E-6 3$PC=2.59E-7 4$IPC=0.000196 3                 
+210PO  L 3023.74    5   (2)-                                                Q   
 210PO CL J         637G M1 to 3-.                                               
 210POX L XREF=AF                                                                
 210PO  G 609.94    10  30    6                                                  
-210PO  G 636.95    5   100   5 M1                      0.0708                   
-210PO  L 3026.42   2    5-                                                  Q   
+210PO  G 636.95    5   100   5 M1                      0.0672                   
+210POS G KC=0.0549 8$LC=0.00941 14$MC=0.00221 3                                 
+210POS G NC=0.000569 8$OC=0.0001192 17$PC=1.543E-5 22                           
+210PO  L 3026.437  21   5-                                                  Q   
 210PO CL J         622G E1 to 5+, 639G E2 to 3-, 1553G to 6+;                   
 210PO2CL (1600G)(245G) (THETA).                                                 
 210POX L XREF=ABCFG                                                             
-210PO  G 116.47    3    9.8  13M1                        7.53                   
-210PO  G 622.83    23    3.9 13   E1                   0.00663                  
+210PO  G 116.47    3    9.8  13M1                      7.19                     
+210POS G KC=5.83 9$LC=1.037 15$MC=0.245 4                                       
+210POS G NC=0.0630 9$OC=0.01318 19$PC=0.001703 24                               
+210PO  G 622.83    23    3.9 13E1                      0.00659                  
+210POS G KC=0.00545 8$LC=0.000877 13$MC=0.000205 3                              
+210POS G NC=5.23E-5 8$OC=1.084E-5 16$PC=1.360E-6 19                             
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 639.56    16     8  3     E2                   0.0185                  
+210PO  G 639.56    16     8  3 E2                      0.0183                   
+210POS G KC=0.01352 19$LC=0.00363 5$MC=0.000896 13                              
+210POS G NC=0.000230 4$OC=4.65E-5 7$PC=5.33E-6 8                                
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 643.8     2  3.40   15  E1                    0.00621                  
+210PO  G 643.8     2  3.40   15E1                      0.00618                  
+210POS G KC=0.00511 8$LC=0.000820 12$MC=0.000191 3                              
+210POS G NC=4.89E-5 7$OC=1.013E-5 15$PC=1.274E-6 18                             
 210PO CG E,RI,M    from 210AT EC decay.                                         
 210PO  G 1553.0    5  0.8    LE                                                 
-210PO  G 1599.70   2    100  3 E1                      1.0E-3                   
-210PO  L 3075.13   3   (4)-                                                 Q   
+210PO  G 1599.70   2    100  3 E1                      1.44E-3                  
+210POS G KC=0.001007 14$LC=0.0001527 22$MC=3.53E-5 5                            
+210POS G NC=9.05E-6 13$OC=1.89E-6 3$PC=2.44E-7 4$IPC=0.000235 4                 
+210PO  L 3075.08    3  (4)-                                                 Q   
 210PO CL J         1648G E1 to 4+.                                              
 210POX L XREF=ACF                                                               
 210PO  G 661.17    3     9   3                                                  
-210PO3 G FL=2413.77                                                             
+210PO3 G FL=2413.834                                                            
 210PO  G 688.2     1    53   8                                                  
 210PO  G 692.4     2    15   8                                                  
-210PO  G 1648.45   3   100   3 E1                                               
-210PO  L 3094.52   14   4+                                                  R   
+210PO  G 1648.45   3   100   3 E1                      1.42E-3                  
+210POS G KC=0.000958 14$LC=0.0001451 21$MC=3.36E-5 5                            
+210POS G NC=8.60E-6 12$OC=1.80E-6 3$PC=2.32E-7 4$IPC=0.000270 4                 
+210PO  L 3094.53   14   4+                                                  R   
 210PO CL J         691G M1+E2 to 5+, 1913G E2 to 2+.                            
 210POX L XREF=A                                                                 
-210PO  G 691.2     2    100  14M1+E2     0.67    31      0.044 8                
+210PO  G 691.2     2    100  14M1+E2     0.67    31    0.042  8                 
+210POS G KC=0.034 7$LC=0.0061 9$MC=0.00145 21                                   
+210POS G NC=0.00037 6$OC=7.8E-5 12$PC=9.9E-6 16                                 
 210PO  G 768.9     5    11   5                                                  
 210PO  G 1667.9    5    9    4                                                  
-210PO  G 1913.10   21   10.0 18E2                                               
-210PO  L 3111.64   2    4-                                                  S   
+210PO  G 1913.10   21   10.0 18E2                      0.00242                  
+210POS G KC=0.00180 3$LC=0.000302 5$MC=7.08E-5 10                               
+210POS G NC=1.82E-5 3$OC=3.79E-6 6$PC=4.83E-7 7$IPC=0.000222 4                  
+210PO  L 3111.646  24   4-                                                  S   
 210PO CL J         202G M1 to 5-, 725G M1+E2 to 3-.                             
 210POX L XREF=AC                                                                
-210PO  G 201.60    3    29   4 M1                         1.59                  
-210PO  G 724.86    2    100  11M1+E2     1.02    27      0.032 4                
+210PO  G 201.60    3    29   4 M1                      1.520                    
+210POS G KC=1.235 18$LC=0.217 3$MC=0.0513 8                                     
+210POS G NC=0.01320 19$OC=0.00276 4$PC=0.000357 5                               
+210PO  G 724.86    2    100  11M1+E2     1.02    27    0.031  5                 
+210POS G KC=0.025 5$LC=0.0046 7$MC=0.00109 15                                   
+210POS G NC=0.00028 4$OC=5.8E-5 8$PC=7.3E-6 11                                  
 210PO  G 728.4     4     8   3                                                  
-210PO  G 1684.6    4    13   4 E1                                               
-210PO  L 3125.13   3   (6)-                                                 Q   
+210PO  G 1684.6    4    13   4 E1                      1.40E-3                  
+210POS G KC=0.000924 13$LC=0.0001398 20$MC=3.23E-5 5                            
+210POS G NC=8.29E-6 12$OC=1.732E-6 25$PC=2.24E-7 4$IPC=0.000296 5               
+210PO  L 3125.15    3  (6)-                                                 Q   
 210PO CL J         722G E1 to 5+, 799G E1 to 6+.                                
 210POX L XREF=ACF                                                               
-210PO  G 721.84    3  100    9 E1                      0.00498                  
-210PO  G 799.19    4  55      4E1                      0.00411                  
-210PO  L 3138.00   4   (8)-                                                 Q   
+210PO  G 721.84    3  100    9 E1                      0.00496                  
+210POS G KC=0.00410 6$LC=0.000653 10$MC=0.0001520 22                            
+210POS G NC=3.89E-5 6$OC=8.07E-6 12$PC=1.019E-6 15                              
+210PO  G 799.19    4  55      4E1                      0.00409                  
+210POS G KC=0.00339 5$LC=0.000535 8$MC=0.0001245 18                             
+210POS G NC=3.19E-5 5$OC=6.62E-6 10$PC=8.39E-7 12                               
+210PO  L 3137.99    5  (8)-                                                 Q   
 210PO CL J         699G E1 to 7+, 950G E1+M2 to 8+.                             
 210POX L XREF=ABF                                                               
-210PO  G 699.51    25    83  14E1                      0.00529                  
-210PO  G 949.97    4   100   8 E1+M2      0.14    4     0.0041 7                
-210PO  G 1581.09   4   100   6 E1+M2     0.25    5      0.0017 3                
-210PO  L 3182.77   3    10-                                                 Q   
+210PO  G 699.51    25    83  14E1                      0.00526                  
+210POS G KC=0.00436 7$LC=0.000694 10$MC=0.0001617 23                            
+210POS G NC=4.14E-5 6$OC=8.58E-6 12$PC=1.083E-6 16                              
+210PO  G 949.97    4   100   8 E1+M2     0.14    4     0.0040 7                 
+210POS G KC=0.0033 6$LC=0.00055 11$MC=0.000129 25                               
+210POS G NC=3.3E-5 7$OC=6.9E-6 14$PC=8.8E-7 18                                  
+210PO  G 1581.09   4   100   6 E1+M2     0.25    5     0.0023 4                 
+210POS G KC=0.0017 3$LC=0.00028 5$MC=6.4E-5 12                                  
+210POS G NC=1.7E-5 3$OC=3.5E-6 7$PC=4.5E-7 8$IPC=0.000213 5                     
+210PO  L 3182.79    4   10-                                                 Q   
 210PO CL J         183G M1 to (9)-, 334G M1 to 11-.                             
 210POX L XREF=ABF                                                               
-210PO  G 183.31    3  19.8   25M1                         2.08                  
-210PO  G 333.61    2  100    2 M1                       0.396                   
-210PO  G 1625.91   6  14.9   14M2+E3     0.44    32                             
-210PO  L 3218.98   4   (6)+                                                 R   
+210PO  G 183.31    3  19.8   25M1                      1.98                     
+210POS G KC=1.612 23$LC=0.284 4$MC=0.0671 10                                    
+210POS G NC=0.01726 25$OC=0.00361 5$PC=0.000467 7                               
+210PO  G 333.61    2  100    2 M1                      0.378                    
+210POS G KC=0.308 5$LC=0.0537 8$MC=0.01265 18                                   
+210POS G NC=0.00326 5$OC=0.000681 10$PC=8.81E-5 13                              
+210PO  G 1625.91   6  14.9   14M2+E3     0.44    32    0.0128 17                
+210POS G KC=0.0103 14$LC=0.00186 22$MC=0.00044 5                                
+210POS G NC=0.000114 13$OC=2.4E-5 3$PC=3.1E-6 4$IPC=6.8E-5 4                    
+210PO  L 3218.98    5  (6)+                                                 R   
 210PO CL J         781G M1+E2 to 7+, 1746G M1+E2 to 6+.                         
 210POX L XREF=A                                                                 
-210PO  G 780.62    3    100  3 M1+E2     0.59    18      0.034 3                
+210PO  G 780.62    3    100  3 M1+E2     0.59    18    0.032  4                 
+210POS G KC=0.026 3$LC=0.0046 4$MC=0.00109 9                                    
+210POS G NC=0.000281 23$OC=5.9E-5 5$PC=7.5E-6 7                                 
 210PO  G 1030.6    5    8     3                                                 
-210PO  G 1745.98   29  69    32M1+E2        3                                   
-210PO  L 3428.58   2    5-                                                      
+210PO  G 1745.98   29  69    32M1+E2     3             0.00299                  
+210POS G KC=0.00232 4$LC=0.000393 6$MC=9.24E-5 13                               
+210POS G NC=2.37E-5 4$OC=4.95E-6 7$PC=6.31E-7 9$IPC=0.0001630 23                
+210PO  L 3428.59    3   5-                                                      
 210PO CL J         1955G E1 to 6+, 317G M1 to 4-.                               
 210POX L XREF=ACG                                                               
-210PO  G 316.99    9  20.6   15    M1                   0.455                   
+210PO  G 316.99    9  20.6   15M1                      0.435                    
+210POS G KC=0.354 5$LC=0.0618 9$MC=0.01455 21                                   
+210POS G NC=0.00375 6$OC=0.000784 11$PC=0.0001013 15                            
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 402.15    2  100.0  25M1                        0.239                  
-210PO  G 518.3     2    20   10    M1                    0.122                  
+210PO  G 402.15    2  100.0  25M1                      0.228                    
+210POS G KC=0.186 3$LC=0.0323 5$MC=0.00760 11                                   
+210POS G NC=0.00195 3$OC=0.000409 6$PC=5.29E-5 8                                
+210PO  G 518.3     2    20   10M1                      0.1158                   
+210POS G KC=0.0945 14$LC=0.01628 23$MC=0.00383 6                                
+210POS G NC=0.000986 14$OC=0.000206 3$PC=2.67E-5 4                              
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 1041.7    3     35  10(E2)                    0.00687                  
+210PO  G 1041.7    3     35  10(E2)                    0.00680                  
+210POS G KC=0.00539 8$LC=0.001073 15$MC=0.000257 4                              
+210POS G NC=6.60E-5 10$OC=1.359E-5 19$PC=1.663E-6 24                            
 210PO  G 1046.3    3  16.1   20                                                 
-210PO  G 1955.14   6    45   3 E1                                               
+210PO  G 1955.14   6    45   3 E1                      1.36E-3                  
+210POS G KC=0.000723 11$LC=0.0001088 16$MC=2.51E-5 4                            
+210POS G NC=6.45E-6 9$OC=1.348E-6 19$PC=1.746E-7 25$IPC=0.000492 7              
 210PO  G 2001.7    2  14     1                                                  
 210PO CG E,RI      from 210AT EC decay.                                         
-210PO  G 2246.6    5  3.3    5                                                  
-210PO CG E,RI      from 210AT EC decay.                                         
-210PO  L 3477.3    3                                                        X   
+210PO  L 3477.26   21                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 1289.3    2  100                                                   X   
-210PO  L 3525.34   3    6-                                                      
+210PO  L 3525.37    4   6-                                                      
 210PO CL J         615G M1 to 5-, 1087G (E1+M2) to 7+.                          
 210POX L XREF=AC                                                                
-210PO  G 499.06    7    28   5 M1                        0.134                  
-210PO  G 615.26    4    100  6 M1+E2     1.1     2      0.0775                  
-210PO  G 1087.02   6     60  7 (E1+M2)   0.29    6     0.0054 12                
-210PO  G 1122.0    2    86   20(E1+M2)    0.39   15      0.007 3                
-210PO  G 2052.1    3    17   4    (E1)                                          
-210PO  L 3637.5    2                                                        X   
+210PO  G 499.06    7    28   5 M1                      0.1281                   
+210POS G KC=0.1044 15$LC=0.0180 3$MC=0.00424 6                                  
+210POS G NC=0.001091 16$OC=0.000228 4$PC=2.96E-5 5                              
+210PO  G 615.26    4    100  6 M1+E2     1.1     2     0.044  6                 
+210POS G KC=0.035 5$LC=0.0069 7$MC=0.00165 15                                   
+210POS G NC=0.00042 4$OC=8.7E-5 8$PC=1.09E-5 12                                 
+210PO  G 1087.02   6     60  7 (E1+M2)   0.29    6     0.0053 12                
+210POS G KC=0.0043 10$LC=0.00075 19$MC=0.00018 5                                
+210POS G NC=4.5E-5 12$OC=9.5E-6 24$PC=1.2E-6 3                                  
+210PO  G 1122.0    2    86   20(E1+M2)   0.39    15    0.007  4                 
+210POS G KC=0.006 3$LC=0.0010 5$MC=0.00023 12                                   
+210POS G NC=6.E-5 3$OC=1.2E-5 7$PC=1.6E-6 9$IPC=1.42E-6 15                      
+210PO  G 2052.1    3    17   4 (E1)                    1.36E-3                  
+210POS G KC=0.000668 10$LC=0.0001004 14$MC=2.32E-5 4                            
+210POS G NC=5.95E-6 9$OC=1.244E-6 18$PC=1.612E-7 23$IPC=0.000561 8              
+210PO  L 3637.49   20                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 1250.7    2  100                                                   X   
-210PO  L 3685.39   4    7-                                                      
+210PO  L 3685.41    5   7-                                                      
 210PO CL J         1497G E1 to 8+, 2212G E1 to 6+.                              
 210POX L XREF=A                                                                 
 210PO  G 1359.55   7     46  5                                                  
-210PO  G 1497.41   5    100  5 E1                      0.00135                  
-210PO  G 2128.08   15    43  4 E1                                               
-210PO  G 2211.81   22    45  6 E1                                               
-210PO  L 3693.9    2                                                        X   
+210PO  G 1497.41   5    100  5 E1                      1.51E-3                  
+210POS G KC=0.001124 16$LC=0.0001710 24$MC=3.96E-5 6                            
+210POS G NC=1.014E-5 15$OC=2.12E-6 3$PC=2.73E-7 4$IPC=0.0001650 24              
+210PO  G 2128.08   15    43  4 E1                      1.37E-3                  
+210POS G KC=0.000630 9$LC=9.45E-5 14$MC=2.18E-5 3                               
+210POS G NC=5.60E-6 8$OC=1.171E-6 17$PC=1.519E-7 22$IPC=0.000614 9              
+210PO  G 2211.81   22    45  6 E1                      1.38E-3                  
+210POS G KC=0.000592 9$LC=8.87E-5 13$MC=2.05E-5 3                               
+210POS G NC=5.25E-6 8$OC=1.099E-6 16$PC=1.426E-7 20$IPC=0.000670 10             
+210PO  L 3693.89   20                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 1307.1    2  100                                                   X   
-210PO  L 3699.59   6     5-                                                     
+210PO  L 3699.61    6    5-                                                     
 210PO CL J         2273G E1 to 4+, 2227G E1+M2 to 6+.                           
 210POX L XREF=AC                                                                
-210PO  G 1312.39   20    19  4 E2                      0.00444                  
+210PO  G 1312.39   20    19  4 E2                      0.00441                  
+210POS G KC=0.00354 5$LC=0.000648 9$MC=0.0001537 22                             
+210POS G NC=3.95E-5 6$OC=8.17E-6 12$PC=1.020E-6 15$IPC=1.708E-5 25              
 210PO  G 1373.58   22   25   6                                                  
-210PO  G 1409.4    2    18   LT   (E3)                 0.00827                  
-210PO  G 2226.61   14    32  5 E1+M2       0.61   19                            
-210PO  G 2272.86   7    100  6 E1                                               
-210PO  L 3710.99   9   (5-)                                                     
+210PO  G 1409.4    2    18   LT(E3)                    0.00817                  
+210POS G KC=0.00631 9$LC=0.001399 20$MC=0.000340 5                              
+210POS G NC=8.75E-5 13$OC=1.80E-5 3$PC=2.19E-6 3$IPC=1.579E-5 23                
+210PO  G 2226.61   14    32  5 E1+M2     0.61    19    0.0028 7                 
+210POS G KC=0.0018 6$LC=0.00031 10$MC=7.2E-5 24                                 
+210POS G NC=1.9E-5 6$OC=3.9E-6 13$PC=5.1E-7 17$IPC=0.00058 5                    
+210PO  G 2272.86   7    100  6 E1                      1.39E-3                  
+210POS G KC=0.000566 8$LC=8.48E-5 12$MC=1.96E-5 3                               
+210POS G NC=5.02E-6 7$OC=1.051E-6 15$PC=1.364E-7 19$IPC=0.000711 10             
+210PO  L 3711.01    9  (5-)                                                     
 210PO CL J         2238G (E1) to 6+, 2284G to 4+.                               
 210POX L XREF=AC                                                                
 210PO  G 1307.26   15    59  13                                                 
-210PO  G 2238.17   23    95  13(E1)                                             
+210PO  G 2238.17   23    95  13(E1)                    1.38E-3                  
+210POS G KC=0.000580 9$LC=8.70E-5 13$MC=2.01E-5 3                               
+210POS G NC=5.15E-6 8$OC=1.078E-6 15$PC=1.399E-7 20$IPC=0.000688 10             
 210PO  G 2284.42   11   100  16                                                 
-210PO  L 3727.28   6    (6)-                                                    
+210PO  L 3727.34    6   (6)-                                                    
 210PO CL J         817G M1+E2 to 5-, 2254G E1 to 6+, 1289G to 7+.               
 210POX L XREF=AC                                                                
-210PO  G 201.8     2     9.0 18    M1                     1.58                  
+210PO  G 201.8     2     9.0 18M1                      1.516                    
+210POS G KC=1.231 18$LC=0.217 3$MC=0.0511 8                                     
+210POS G NC=0.01316 19$OC=0.00275 4$PC=0.000356 5                               
 210PO CG M         from 210AT EC decay.                                         
-210PO  G 298.38    10    19  3     M1                   0.537                   
+210PO  G 298.38    10    19  3 M1                      0.513                    
+210POS G KC=0.417 6$LC=0.0729 11$MC=0.01719 25                                  
+210POS G NC=0.00443 7$OC=0.000926 13$PC=0.0001197 17                            
 210PO CG M         from 210AT decay.                                            
-210PO  G 602.5     2  7.0    11  M1                    0.0819                   
+210PO  G 602.5     2  7.0    11M1                      0.0778                   
+210POS G KC=0.0635 9$LC=0.01090 16$MC=0.00256 4                                 
+210POS G NC=0.000660 10$OC=0.0001381 20$PC=1.79E-5 3                            
 210PO CG E,RI,M    from 210AT EC decay.                                         
-210PO  G 701.0     2  27     1   M1                    0.0551                   
+210PO  G 701.0     2  27     1 M1                      0.0523                   
+210POS G KC=0.0427 6$LC=0.00730 11$MC=0.001716 24                               
+210POS G NC=0.000442 7$OC=9.25E-5 13$PC=1.198E-5 17                             
 210PO CG E,RI,M    from 210AT EC decay.                                         
-210PO  G 817.23    10  100   10M1+E2       0.53  23      0.031 4                
+210PO  G 817.23    10  100   10M1+E2     0.53    23    0.030  4                 
+210POS G KC=0.024 3$LC=0.0042 5$MC=0.00100 11                                   
+210POS G NC=0.00026 3$OC=5.4E-5 6$PC=6.9E-6 8                                   
 210PO  G 1289.29   16    88  12                                                 
 210PO  G 1324.1    2  27     1                                                  
 210PO CG E,RI      from 210AT EC decay.                                         
-210PO  G 2254.28   12  70    10E1                                               
+210PO  G 2254.28   12  70    10E1                      1.38E-3                  
+210POS G KC=0.000574 8$LC=8.60E-5 12$MC=1.99E-5 3                               
+210POS G NC=5.09E-6 8$OC=1.065E-6 15$PC=1.382E-7 20$IPC=0.000699 10             
 210PO  L 3779.91   6 (4,5)-                                                     
 210PO CL J         870G M1+E2 to 5-, 2353G E1 to 4+.                            
 210POX L XREF=AC                                                                
-210PO  G 870.01    8   100   13 M1+E2      2     LE     0.023 11                
+210PO  G 870.01    8   100   13M1+E2     2       LE    0.022  8                 
+210POS G KC=0.018 7$LC=0.0031 10$MC=0.00074 23                                  
+210POS G NC=0.00019 6$OC=4.0E-5 13$PC=5.1E-6 18                                 
 210PO  G 2306.2    3  28     2                                                  
 210PO CG E,RI      from 210AT EC decay.                                         
-210PO  G 2353.02   9    94   8 E1                                               
-210PO  L 3780.19   5        7-                                                  
+210PO  G 2353.02   9    94   8 E1                      1.40E-3                  
+210POS G KC=0.000536 8$LC=8.02E-5 12$MC=1.85E-5 3                               
+210POS G NC=4.74E-6 7$OC=9.93E-7 14$PC=1.289E-7 18$IPC=0.000763 11              
+210PO  L 3780.20    5       7-                                                  
 210PO CL J         1592G E1+M2 to 8+, 1454G E1+M2 to 6+.                        
 210POX L XREF=A                                                                 
-210PO  G 1453.7    2     14  4 E1+M2      0.17   GT                             
-210PO  G 1592.25   3    100  4 E1+M2       0.20   5    0.0014623                
+210PO  G 1453.7    2     14  4 E1+M2     0.17    GT    0.010  9                 
+210POS G KC=0.008 7$LC=0.0015 13$MC=0.0004 3                                    
+210POS G NC=9.E-5 8$OC=1.9E-5 16$PC=2.5E-6 21$IPC=8.E-5 6                       
+210PO  G 1592.25   3    100  4 E1+M2     0.20    5     0.0020 3                 
+210POS G KC=0.00144 23$LC=0.00023 4$MC=5.4E-5 10                                
+210POS G NC=1.38E-5 25$OC=2.9E-6 6$PC=3.7E-7 7$IPC=0.000224 5                   
 210PO  L 3792      1   (2+)                                                 T   
 210POX L XREF=FG                                                                
-210PO  L 4025.78   5 (7,8,9-)                                                   
+210PO  L 4025.77    5(7,8,9-)                                                   
 210PO CL J         2469G (E1+M2) to 8+.                                         
 210POX L XREF=AG(*4040)                                                         
 210PO  G 1837.79   3   100   4                                                  
-210PO  G 2469.11   14    26  4 (E1+M2)      0.23  GT                            
+210PO  G 2469.11   14    26  4 (E1+M2)   0.23    GT    0.0035 19                
+210POS G KC=0.0024 17$LC=0.0004 3$MC=9.E-5 7                                    
+210POS G NC=2.4E-5 18$OC=5.E-6 4$PC=7.E-7 5$IPC=0.00062 20                      
 210PO  L 4029.1    3   (4+)                                                 T   
 210PO2 L FLAG=X                                                                 
 210POX L XREF=EFG(*4040)I                                                       
 210PO  G 2602.4    3  100                                                   X   
-210PO  L 4043.4    3                                                        X   
+210PO  L 4043.37   21                                                       X   
 210POX L XREF=G(*4040)I                                                         
 210PO  G 1855.4    2  100                                                   X   
-210PO  L 4105.1    3                                                        X   
+210PO  L 4105.07   21                                                       X   
 210POX L XREF=GIM(4100)                                                         
 210PO  G 1917.1    2  100                                                   X   
-210PO  L 4141.1    4  (6+)                                                  X   
+210PO  L 4141.08   13 (6+)                                                  X   
 210PO2 L FLAG=T                                                                 
 210POX L XREF=EFI                                                               
 210PO  G 1702.5    2  15     10                                             X   
 210PO  G 1953.6    2  30     10                                             X   
 210PO  G 2583.8    3  100    20                                             X   
 210PO  G 2665.5    4  30     10                                             X   
-210PO3 G FL=1473.34                                                             
-210PO  L 4145.41   6   (10)-                                                    
+210PO3 G FL=1473.357                                                            
+210PO  L 4145.32    4  (10)-                                                    
 210PO CL J         963G M1 to 10-, 1146G (M1) to (9)-.                          
 210POX L XREF=AG                                                                
-210PO  G 962.61    7    100  7 M1                       0.0243                  
-210PO  G 1146.47   20   11   5 (M1)                     0.0155                  
+210PO  G 962.61    7    100  7 M1                      0.0230                   
+210POS G KC=0.0188 3$LC=0.00318 5$MC=0.000746 11                                
+210POS G NC=0.000192 3$OC=4.02E-5 6$PC=5.22E-6 8                                
+210PO  G 1146.47   20   11   5 (M1)                    0.01463                  
+210POS G KC=0.01198 17$LC=0.00202 3$MC=0.000473 7                               
+210POS G NC=0.0001218 17$OC=2.55E-5 4$PC=3.31E-6 5$IPC=1.66E-6 3                
 210PO  L 4237      10                                                           
 210POX L XREF=G                                                                 
 210PO  L 4320      1   (3+)                                                 T   
 210POX L XREF=F                                                                 
-210PO  L 4324.11   3  (11)-                                                     
-210PO CL J         1475G M1 to 11-, weak 2767G to 8+.                           
+210PO  L 4324.12    4  (11-)                                                    
 210POX L XREF=AB                                                                
+210PO CL J         1475G M1 to 11-, weak 2767G to 8+.                           
 210PO  G 178.81    1    7.7  20                                                 
-210PO  G 1474.94   1  100.0  25M1                      0.00814                  
-210PO  G 2767.12   35   3.6  5                                                  
-210PO  L 4329.5    4                                                        X   
+210PO  G 1474.94   1  100.0  25M1                      0.00776                  
+210POS G KC=0.00628 9$LC=0.001051 15$MC=0.000246 4                              
+210POS G NC=6.33E-5 9$OC=1.328E-5 19$PC=1.725E-6 25$IPC=0.0001005 14            
+210PO  G 2767.1    4    3.6  5                                                  
+210PO  L 4329.5     3                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 2003.5    3  100                                                   X   
 210PO  L 4346      10                                                           
 210POX L XREF=G                                                                 
-210PO  L 4371.94   3   13-              54.4 NS  24                             
+210PO  L 4371.96    4  13-              54.4 NS  24                             
 210PO CL J         1523G E2 to 11-, RUL.                                        
 210PO2CL Main CONF=((208PB 5-) (P,1H9/2,2,8+))13-, where 5-, 208PB at 3198 KEV  
 210PO3CL is CONF=((N,2G9/2) (N,3P1/2,-1)). This configuration is consistent with
 210PO4CL experimental B(E2) values for deexciting transitions, and also with    
 210PO5CL measured MOMM1 (1985Be22,1976Ha56).                                    
-210POX L XREF=ABG(*4376)                                                        
+210POX L XREF=ABG(*4376)N                                                       
 210PO3 L MOMM1=6.4 2$MOME2=-0.90 7                                              
 210PO CL MOMM1     Differential perturbed angular distribution of G rays        
 210PO2CL (1985Be22,1989Ra17), adjusted by evaluator for adopted T.              
@@ -426,46 +629,53 @@
 210PO CL T$weighted average of 56.1 NS 14, CE(T) in 209BI(T,2NG) (1988Ma32), and
 210PO2CL 51 NS 2, G(T) in 208PB(A,2NG) (1985Be22). See 208PB(A,2NG) for other   
 210PO3CL values.                                                                
-210PO  G 47.8          0.70  5    [E2]                     239                  
+210PO  G 47.8          0.70  5 [E2]                    235                      
 210PO CG RI        from TI and ALPHA(E2)=238.                                   
-210POB G BE2W=1.47 22                                                           
-210PO  G 1522.79   2  100      E2                      0.00273                  
-210POB G BE2W=6.4E-6 5                                                          
+210POS G LC=174.4 25$MC=46.3 7                                                  
+210POS G NC=11.84 17$OC=2.24 4$PC=0.197 3                                       
+210PO  G 1522.79   2  100      E2                      0.00340                  
+210POS G KC=0.00271 4$LC=0.000476 7$MC=0.0001124 16                             
+210POS G NC=2.89E-5 4$OC=5.99E-6 9$PC=7.56E-7 11$IPC=6.94E-5 10                 
 210PO  L 4382      1   (5+)                                                 T   
 210POX L XREF=FG(*4376)                                                         
-210PO  L 4386.9    4                                                        X   
+210PO  L 4386.9     3                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 2059.9    5  40     15                                             X   
 210PO  G 2199.3    3  100    10                                             X   
-210PO  L 4469.6    3  (6+)                                                  X   
+210PO  L 4469.83   18 (6+)                                                  X   
 210PO2 L FLAG=T                                                                 
 210POX L XREF=EFI                                                               
 210PO  G 2143.5    3  10     8                                              X   
 210PO  G 2281.9    3  20     10                                             X   
 210PO  G 2913.1    3  100    15                                             X   
-210PO  L 4502.80   7   (12-)                                                    
+210PO  L 4502.63    9  (12-)                                                    
 210PO CL J         1653G (M1) to 11-.                                           
 210POX L XREF=A                                                                 
 210PO  G 178.8     2     74  26                                                 
 210PO  G 357.13    10    21  7                                                  
-210PO  G 1653.43   15   100  12(M1)                                             
-210PO  L 4542.1    3  (4+)                                                  X   
+210PO  G 1653.43   15   100  12(M1)                    0.00592                  
+210POS G KC=0.00469 7$LC=0.000782 11$MC=0.000183 3                              
+210POS G NC=4.72E-5 7$OC=9.88E-6 14$PC=1.284E-6 18$IPC=0.000206 3               
+210PO  L 4542.41   20 (4+)                                                  X   
 210POX L XREF=I                                                                 
 210PO  G 2139.2    3  60     20                                             X   
 210PO  G 2159.8    3  40     10                                             X   
 210PO  G 3115.6    6  100    30                                             X   
-210PO  L 4553.6    4  (7+)                                                  X   
+210PO  L 4554.0     4 (7+)                                                  X   
 210PO2 L FLAG=T                                                                 
 210POX L XREF=EFI                                                               
 210PO  G 2365.6    4  80     20                                             X   
 210PO  G 2997.9    6  100    20                                             X   
-210PO  L 4592.5    4  (3+)                                                  X   
+210PO  L 4592.6     4                                                       X   
 210PO2 L FLAG=U                                                                 
-210PO CL J$JPI=(3+) is doubtful since 4592G (M3) has to compete with            
-210PO2CL E1, M1, and E2 G-ray transitions that were not observed (1999Kl03).    
+210PO CL J$JPI=3+ is assigned in 1980Gr09 (d,p). 1999Kl03 notes it is doubtful  
+210PO2CL since 4592G (M3) has to compete with E1, M1, and E2 G-ray transitions  
+210PO3CL that were not observed.                                                
 210POX L XREF=EI                                                                
-210PO  G 4592.5    4  100      [M3]                                         X   
-210PO  L 4621.5    3  (3+)                                                  X   
+210PO  G 4592.5    4  100      [M3]                    0.00278              X   
+210POS G KC=0.001462 21$LC=0.000247 4$MC=5.80E-5 9                              
+210POS G NC=1.492E-5 21$OC=3.13E-6 5$PC=4.07E-7 6$IPC=0.001000 14               
+210PO  L 4621.59   16 (3+)                                                  X   
 210POX L XREF=I                                                                 
 210PO  G 2207.9    3  100    30                                             X   
 210PO  G 2227.7    3  30     10                                             X   
@@ -473,7 +683,7 @@
 210PO  G 2331.5    3  50     25                                             X   
 210PO  L 4624      1   (5+)                                                 U   
 210POX L XREF=E                                                                 
-210PO  L 4637.5    3                                                        X   
+210PO  L 4637.71   21                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 2234.7    4  60     30                                             X   
 210PO  G 2255.1    3  100    15                                             X   
@@ -482,23 +692,25 @@
 210PO2 L FLAG=U                                                                 
 210POX L XREF=EI                                                                
 210PO  G 2456.9    5  100                                                   X   
-210PO  L 4660.4    3                                                        X   
+210PO  L 4660.28   24                                                       X   
 210POX L XREF=I                                                                 
 210PO  G 2277.8    3  75     25                                             X   
 210PO  G 2334.1    4  100    40                                             X   
-210PO  L 4777.28   8    14-                                                     
+210PO  L 4776.89   11   14-                                                     
 210PO CL J         405G M1+E2 to 13-, 280G M2 from 16+.                         
 210PO2CL CONF=((208PB 6-) (P,1H9/2,2,8+))14-, where 6-, 208PB at 4206 KEV is    
 210PO3CL CONF=((N,1I11/2) (N,3P1/2,-1)).                                        
-210POX L XREF=AB                                                                
+210POX L XREF=ABN                                                               
 210PO  G 274.20    7    7.5  10                                                 
-210PO  G 405.5     5  100    10  M1+E2      1.1  3                          A   
+210PO  G 405.5     5  100    10M1+E2     1.1     3     0.13   3             A   
+210POS G KC=0.101 24$LC=0.022 3$MC=0.0054 6                                     
+210POS G NC=0.00140 15$OC=0.00029 4$PC=3.4E-5 5                                 
 210PO CG MR        from CE data in 208PB(A,2NG).                                
 210PO  L 4948.1    3                                                        X   
 210POX L XREF=I                                                                 
 210PO  G 2544.8    3  50     25                                             X   
 210PO  G 3474.9    5  100    50                                             X   
-210PO  L 4971.29   14 (11-,12-)                                                 
+210PO  L 4971.28   15 (11-,12-)                                                 
 210PO CL J         599G to 13-, 825G to (10)-.                                  
 210POX L XREF=A                                                                 
 210PO  G 599.51    16  100   31                                                 
@@ -513,49 +725,146 @@
 210PO  G 2810.2    5  100                                                   X   
 210PO  L 5041      1                                                            
 210POX L XREF=E                                                                 
-210PO  L 5057.61   4    16+            263 NS    5                              
+210PO  L 5057.65    5   16+            263 NS    5                              
 210PO CL J         686G E3 to 13-. Systematics of B(E3) values in the lead      
 210PO2CL region (1985Be22).                                                     
 210PO3CL Main CONF=((208PB 5-) (P,1H9/2) (P,1I13/2))16+.                        
-210POX L XREF=AB                                                                
+210POX L XREF=ABN                                                               
 210PO3 L MOMM1=9.84 8$MOME2=-1.297 20                                           
 210PO CL MOMM1     Differential perturbed angular distribution of G rays        
-210PO2CL (1985Be22,1989Ra17).                                                   
+210PO2CL (1985Be22,2014StZZ).                                                   
 210PO CL MOME2     Differential perturbed angular distribution of G rays        
-210PO2CL (1991Be03).  Other value: MOME2=-1.29 8, adjusted by evaluator         
+210PO2CL (1991Be03,2014StZZ).  Other value: MOME2=-1.29 8, adjusted by evaluator
 210PO3CL relative to MOME2(1557)=-0.552, differential perturbed angular         
 210PO4CL distribution of G rays (1986MaZP,1989Ra17).                            
 210PO CL T         weighted average of 265 NS 10, G(T) (1985Be22), and 262 NS 6,
 210PO2CL CE(T) (1985Ka07) in 208PB(A,2NG).                                      
-210PO  G 279.89    10  9.0   8     M2                     2.42              A   
-210PO3 G FL=4777.28                                                             
-210POB G BM2W=0.129 13                                                          
-210PO  G 685.69    2   100   3     E3                  0.0445               A   
-210POB G BE3W=18.3 9                                                            
+210PO  G 279.89    10  9.0   8 M2                      2.33                 A   
+210PO3 G FL=4776.89                                                             
+210POS G KC=1.727 25$LC=0.453 7$MC=0.1128 16                                    
+210POS G NC=0.0293 5$OC=0.00609 9$PC=0.000762 11                                
+210POB G BM2W=0.130 13                                                          
+210PO  G 685.69    2   100   3 E3                      0.0438               A   
+210POS G KC=0.0277 4$LC=0.01210 17$MC=0.00311 5                                 
+210POS G NC=0.000801 12$OC=0.0001601 23$PC=1.755E-5 25                          
+210POB G BE3W=18.4 9                                                            
 210PO  L 5186      1                                                            
 210POX L XREF=E                                                                 
 210PO  L 5270      1                                                            
 210POX L XREF=E                                                                 
+210PO  L 5614.69   21 (17+)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$556.9G D+Q to 16+                                                    
+210PO  G 556.9        100       D+Q                                         W   
+210PO  L 6070.26   25 (17+)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$1012.6G D+Q to 16+                                                   
+210PO  G 1012.6       100       D+Q                                         W   
+210PO  L 6085.31   21 (18+)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$1027.7G Q to 16+                                                     
+210PO  G 470.7        100    10                                             V   
+210PO  G 1027.7       74     10 Q                                           Y   
+210PO  L 6342.83   22  (19-)                                                    
+210POX L XREF=N                                                                 
+210PO CL J$Assignment assumes 1285.3G to be of E3 multipolarity ((19-) to 16+). 
+210PO2CL Absence of lifetime for this level supports the expected multipolarity.
+210PO  G 257.6        100    14                                             V   
+210PO  G 1285.3       76     19                                             V   
+210PO  L 6384.63   25 (18-)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$769.8G D to (17+)                                                    
+210PO  G 42.0                                                        48   5    S
+210PO  G 769.8        100       D                                           W   
+210PO  L 6422.08   25 (18)                                                      
+210POX L XREF=N                                                                 
+210PO  G 351.8        100    15                                             V   
+210PO  G 807.3        20     10                                             V   
+210PO  L 6713.5     3 (19+)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$328.9G D to (18-), 628.2G D+Q to (18+)                               
+210PO  G 291.3        54     5                                              V   
+210PO  G 328.9        100    9    D                                         Y   
+210PO2 G A2=-0.32 17                                                            
+210PO  G 628.2        77     9    D+Q                                       Y   
+210PO  L 6983.9     4 (20-)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$270.4G D to (19+)                                                    
+210PO  G 270.4        100         D                                         W   
+210PO  L 6995.0     4 (20-)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$281.6G D to (19+)                                                    
+210PO  G 281.6        100         D                                         W   
+210PO  L 7719.6     5 (21-)                                                     
+210POX L XREF=N                                                                 
+210PO  G 724.6        100                                                   U   
+210PO  L 7989.4     5 (21)                                                      
+210POX L XREF=N                                                                 
+210PO CL J$1005.5G (D) to (20-)                                                 
+210PO  G 1005.5       100         (D)                                       W   
+210PO  L 8074.3     4 (23+)            9.0 NS    14                             
+210POX L XREF=N                                                                 
+210PO cL T$ from |g|g(t) (({+13}C,|a3n|g)-2008Dr03)                             
+210PO cL $Possible configuration=|p(h{-9/2}i{-13/2})                            
+210PO2cL ~#|n[(p{-1/2}{+-2}g{-9/2}j{-15/2}) or (i{-13/2}{+-1}j{-15/2})]         
+210PO  G 1079.3       100    12  [E3]                                       V   
+210POB G BE3W=26 6                                                              
+210PO  G 1090.3       17     5   [E3]                                       V   
+210POB G BE3W=4.1 15                                                            
+210PO  L 8831.1     5 (24+)                                                     
+210POX L XREF=N                                                                 
+210PO CL J$756.8G D+Q to (23+)                                                  
+210PO  G 756.8        100         D+Q                                       W   
+210PO  L 8893.6     6 (23)                                                      
+210POX L XREF=N                                                                 
+210PO  G 904.3        100                                                   W  ?
+210PO  L 9199.3     6 (25)                                                      
+210POX L XREF=N                                                                 
+210PO  G 305.7        100    22                                             V  ?
+210PO  G 368.0        33     11                                             V  ?
+210PO CG RI$value is uncertain                                                  
+210PO  L 9420.8     6 (25)                                                      
+210POX L XREF=N                                                                 
+210PO  G 589.7        100                                                   U   
+210PO  L 9464.8     6 (25)                                                      
+210POX L XREF=N                                                                 
+210PO  G 633.7        100                                                   U   
+210PO  L 9535.1     6 (26)                                                      
+210POX L XREF=N                                                                 
+210PO  G 704          100                                                   U   
+210PO  L 9567.4     7 (26)                                                      
+210POX L XREF=N                                                                 
+210PO  G 368.1        100                                                   U  ?
+210PO  L 9581.8     6 (26)                                                      
+210POX L XREF=N                                                                 
+210PO  G 750.7        100                                                   U   
+210PO  L 9590.1     6 (26)                                                      
+210POX L XREF=N                                                                 
+210PO  G 759          100                                                   U   
+210PO  L 10084.1    7 (27)                                                      
+210POX L XREF=N                                                                 
+210PO  G 502.3        100                                                   U   
                                                                                 
-210PO    210BI B- DECAY (5.012 D)                                03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  MODIFIED BY E. BROWNE (MARCH 1991).                                    
-210PO CB           XLA/XLB/XLG exp=2.41 19/2.37 19/0.44 4; XL/Xb- exp=5.1E-4 5, 
-210PO2CB from L-shell autoionization in B- decay (1977Sc01). Other: 1954Bo01.   
-210PO CB           1971Be01 measured internal bremsstrahlung (IBS) at           
-210PO2CB 7 angles (THETA=15 DEG to 120 DEG)                                     
-210PO3CB via (B)-(IBS) coin. Others: 1966Mu08, 1969Fl02, 1983El09.              
-210BI  P 0.0         1-                5.012 D   5              1162.1    8     
+210PO    210BI B- DECAY (5.012 D)      1971BE01                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C            1971Be01: Measured internal bremsstrahlung (IBS) at          
+210PO2C  7 angles (THETA=15 DEG to 120 DEG) via (B)-(IBS) coin. Others:         
+210PO3C  1966Mu08, 1969Fl02, 1983El09.                                          
+210PO C            1977Sc07: XLA/XLB/XLG exp=2.41 19/2.37 19/0.44 4; XL/Xb-     
+210PO2C  exp=5.1E-4 5, from L-shell autoionization in B- decay. Other: 1954Bo01.
+210BI  P 0.0         1-                5.012 D   5              1162.2    8     
 210PO  N                       1.0       1.0                                    
 210PO  L 0.0         0+                138.376 D 2                              
+210PO CL J,T$From Adopted Levels                                                
 210PO  B 1161.5    15 100                8.0                                    
 210POS B EAV=   389.0  4$                                                       
-210PO CB E         from 1967Hs01; F-K, shape factor analyses; s, semi detector. 
+210PO CB E         from 1967Hs01; F-K, shape factor analyses; semi detector.    
 210PO2CB Other values: 1155 5 (1954Pl30), 1160.5 5 (1962Da03); 1162.1 8         
 210PO3CB (1995AU04).                                                            
 210PO4CB see also 1939Fl02, 1940Ne04, 1949La06, 1953Ba80, 1955Li02, 1969Fl02.   
-210PO CB           Measured longitudinal pol (-V/C)=0.718 24 for EB=900 KEV     
-210PO2CB (1977Po08); pol(-V/C)=0.70 7, 0.70 5, 0.71 5 for EB=150-, 220- and     
+210PO CB           Measured longitudinal pol (-v/c)=0.718 24 for EB=900 KEV     
+210PO2CB (1977Po08); pol(-v/c)=0.70 7, 0.70 5, 0.71 5 for EB=150-, 220- and     
 210PO3CB 300 KEV, respectively (1980Ri07).                                      
 210PO4CB Others: 1958Ge34, 1958Bu09, 1959Al01, 1959We31, 1961Ul01, 1964Sc11,    
 210POxCB 1965Cu04.                                                              
@@ -565,13 +874,13 @@
 210PO CB           BETA transition proceeds from CONF=((P,1H9/2) (N,2G9/2))     
 210PO2CB to CONF=(P,1H9/2,2) predominantly                                      
                                                                                 
-210PO    210AT EC DECAY (8.1 H)        1972JA12                  03NDS    200307
-210PO  H TYP=FMT$AUT=J. Tuli$DAT=22-APR-2005$COM=Fixed Fmt/Typo$                
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  MODIFIED BY E. BROWNE (MARCH 1991).                                    
-210PO D  Updated Q-value.  E. Browne (August 2002).                             
+210PO    210AT EC DECAY (8.1 H)        1972JA12                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C  1972Ja12: Measured EG and RI by Ge(Li) detector and conversion         
+210PO2C  electron by Si(Li) detector.                                           
 210PO CE IE        Deduced by evaluator from TI balance at each level.          
-210PO CG M,MR      From adopted gammas.                                         
+210PO CG M,MR      From Adopted Gammas.                                         
 210PO2CG Measured values of EKC, K/L, and L-subshell ratios are consistent with 
 210PO3CG adopted multipolarities.                                               
 210PO CG           EKC=CEK/IG normalized to KC(1181G,E2)=0.0043 (theory).       
@@ -582,11 +891,14 @@
 210PO CG           GG(THETA): 1954Mi70, 1963Sc15.                               
 210PO CG           AUGER electrons: 1982Ba67, 1986Ba60.                         
 210PO CG           No G+- (LT 5%) scin (1953Ho49).                              
+210PO DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
+210PO CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
+210PO2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
 210PO CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
-210PO CL J,T       From adopted levels.                                         
+210PO CL J,T       From Adopted Levels, except otherwise noted.                 
 210PO CL E(B)      CONF=((P,1H9/2) (P,1I13/2)) mixed with                       
 210PO2CL CONF=((208PB 5-) (P,1H9/2,2,0)).                                       
-210PO4CL And the split in (A,T) strengths between the 5- levels                 
+210PO3CL And the split in (A,T) strengths between the 5- levels                 
 210AT  P 0.0         (5)+              8.1 H     4              3981      8     
 210PO  N  0.995    25          0.99825 201.0                                    
 210PO PN                                 1.0                                 3  
@@ -595,266 +907,337 @@
 210PO  G     2266.8 3   0.029 5                                                 
 210PO  L        0.0     0+             138.376 D 2                              
 210PO  L     1181.4 1   2+             5.9 PS    12                             
-210PO  G     1181.4 1   100.025E2                      0.00541                  
-210POS G KC= 0.00431   $LC= 0.000822                                            
-210PO  L     1426.7 1   4+             1.53 NS   5                              
-210PO CL           A2(245G) (1181G)(THETA)=0.092 22 (1963Sc15) scin             
-210PO  G      245.3 1      80 4E2                        0.240                  
-210POS G KC=    0.107  $LC=   0.0985   $MC=    0.0258  $NC+=     0.00863        
+210PO  G 1181.4    1    100.025E2                      0.00535                  
+210POS G KC=0.00428 6$LC=0.000812 12$MC=0.000193 3                              
+210POS G NC=4.97E-5 7$OC=1.025E-5 15$PC=1.270E-6 18$IPC=2.37E-6 4               
+210PO  L     1426.7 1   4+             1.56 NS   6                              
+210PO CL T$Other values: 1.53 NS 8 (1973Be30), 1.8 NS 2 (1963Fu02), 1.60 NS 6   
+210PO2CL (1973Na21) via 210AT EC decay.                                         
+210PO  G 245.3     1       80 4E2                      0.236                    
+210PO CG           A2(245G) (1181G)(THETA)=0.092 22 (1963Sc15) scin             
+210POS G KC=0.1057 15$LC=0.0971 14$MC=0.0255 4                                  
+210POS G NC=0.00654 10$OC=0.001265 18$PC=0.0001225 18                           
 210PO CG           EKC=0.110 13, ELC=0.102 18                                   
 210PO CG           L1+L2/L3=2.32 24 (1972Ja12), 2.1 (1954Mi70)                  
 210PO  L     1473.2 1   6+             42.6 NS   10                             
 210PO  E                 0.09LT    2.9 LT     8.4GT                    3  LT   ?
 210POS E EAV=     684 5$CK=     0.773 7$CL=    0.1484 13$CM+=      0.0496 4     
-210PO  G      46.48 5    0.13  E2                          274                  
-210POS G                LC=       203  $MC=     53.5                            
+210PO  G 46.48     5     0.13  E2                      269                      
+210POS G LC=200 3$MC=53.1 8                                                     
+210POS G NC=13.57 21$OC=2.57 4$PC=0.225 4                                       
 210PO CG E         from 1958Ho71. Others: 46.4 3 (1968Pr03), 46.6 2 (1972Ja12)  
 210PO CG RI        from I(CEL 46G)=26.3 (1958Ho71), LC(E2)=200. Other:          
 210PO2CG 0.110 16 (1968Pr03) semi                                               
 210PO CG           L1+L2/L3=1.01 8 (1972Ja12), 1.1 1 (1968Pr03). Others:        
 210PO2CG 1954Mi70, 1958Ho71                                                     
 210PO  L     1556.8 1   8+             98.9 NS   25                             
-210PO  G      83.54 8   0.031 2E2                         16.3                  
-210POS G                LC=      12.0  $MC=      3.19  $NC+=         1.08       
+210PO  G 83.54     8    0.031 2E2                      15.97                    
+210POS G LC=11.83 18$MC=3.16 5                                                  
+210POS G NC=0.809 12$OC=0.1535 23$PC=0.01364 20                                 
 210PO CG E         from 1976BaYH. Others: 83.44 8 (1958Ho71), 83.67 (1970BeZQ)  
 210PO CG RI        from TI(83G)=TI(631G+881G) for level intensity balance       
 210PO CG           L2/L3=1.24 (1954Mi70); L1/L2/L3=4 1/131 10/100 6 (1976BaYH)  
 210PO  L     2187.6 2   8+                                                      
-210PO  G      630.9 2    0.31 2M1+E2        0.52  5    0.0612 17                
-210POS G KC=  0.0495 15$LC=  0.00881 23                                         
+210PO  G 630.9     2     0.31 2M1+E2     0.52    5     0.0583 19                
+210POS G KC=0.0473 16$LC=0.00840 23$MC=0.00198 6                                
+210POS G NC=0.000510 14$OC=0.000106 3$PC=1.36E-5 4                              
 210PO CG           EKC=0.057 5                                                  
 210PO  L     2290.2 2   2+                                                     ?
-210PO  G     2290.0 3   0.012 3E2                                              ?
+210PO  G 2290.0    3    0.012 3E2                      0.00198                 ?
+210POS G KC=0.001303 19$LC=0.000213 3$MC=4.97E-5 7                              
+210POS G NC=1.276E-5 18$OC=2.66E-6 4$PC=3.42E-7 5$IPC=0.000395 6                
 210PO  L     2326.0 2   6+                                                      
 210PO  E              8.1E-4  8    0.59 6    8.75 6                   0.59 6    
 210POS E EAV=     310 5$CK=    0.789 11$CL=    0.1567 21$CM+=      0.0527 7     
-210PO  G      852.7 2    1.39 5M1+E2     0.59    15    0.0272 22                
-210POS G KC=  0.0221 18$LC=    0.0039 3                                         
+210PO  G 852.7     2     1.39 5M1+E2     0.59    15    0.0259 21                
+210POS G KC=0.0211 18$LC=0.0037 3$MC=0.00087 6                                  
+210POS G NC=0.000223 16$OC=4.7E-5 4$PC=6.0E-6 5                                 
 210PO CG           EKC=0.024 2                                                  
 210PO  L     2382.4 1   4+                                                      
 210PO  E              2.8E-4 10   0.3  1     9.0 2                    0.3  1    
 210POS E EAV=     285 5$CK=    0.789 11$CL=    0.1572 22$CM+=      0.0529 7     
-210PO  G       92.1 2  0.0011 3 (E2)                      10.3                  
-210POS G                LC=     7.56   $MC=      2.01  $NC+=       0.686        
+210PO  G 92.1      2   0.0011 3(E2)                    10.07  18                
+210POS G LC=7.46 13$MC=1.99 4                                                   
+210POS G NC=0.510 9$OC=0.0969 17$PC=0.00865 15                                  
 210PO CG RI        from TI(92G)=TI(2290G) for level intensity balance           
 210PO CG           I(CE) L2,L3 lines predominant (1958Ho71)                     
 210PO  G      909.2 3    0.09 3                                                 
-210PO  G      955.8 1    1.81 6M1+E2     0.47    17    0.0217 18                
-210POS G KC=  0.0177 15$LC=  0.00304 24                                         
+210PO  G 955.8     1     1.81 6M1+E2     0.47    17    0.0206 17                
+210POS G KC=0.0168 15$LC=0.00289 22$MC=0.00068 5                                
+210POS G NC=0.000175 13$OC=3.7E-5 3$PC=4.7E-6 4                                 
 210PO CG           EKC=0.019 2                                                  
-210PO  G     1201.2 2    0.16 2E2                      0.00524                  
-210POS G KC= 0.00418   $LC= 0.000793                                            
+210PO  G 1201.2    2     0.16 2E2                      0.00519                  
+210POS G KC=0.00415 6$LC=0.000783 11$MC=0.000186 3                              
+210POS G NC=4.79E-5 7$OC=9.89E-6 14$PC=1.226E-6 18$IPC=3.78E-6 6                
 210PO CG M         from EKC LT 0.012 and PI(initial)=PI(final)                  
 210PO  L     2386.8 1   3-             0.3 PS    AP                             
-210PO  G      960.1 5    0.04LTE1                      0.00294                 ?
-210POS G KC=  0.00243  $LC= 0.000379                                            
-210PO  G     1205.4 2    0.80 3E1                      0.00196                  
-210POS G KC=  0.00163  $LC=  0.000251                                           
+210PO  G 960.1     5     0.04LTE1                      0.00292                 ?
+210POS G KC=0.00243 4$LC=0.000378 6$MC=8.78E-5 13                               
+210POS G NC=2.25E-5 4$OC=4.68E-6 7$PC=5.97E-7 9                                 
+210PO  G 1205.4    2     0.80 3E1                      0.00197                  
+210POS G KC=0.001627 23$LC=0.000250 4$MC=5.79E-5 9                              
+210POS G NC=1.484E-5 21$OC=3.10E-6 5$PC=3.97E-7 6$IPC=1.619E-5 24               
 210PO CG           EKC LT 0.0025                                                
-210PO  G     2386.8 3   0.008 2 [E3]                                            
+210PO  G 2386.8    3    0.008 2[E3]                    0.00309                  
+210POS G KC=0.00227 4$LC=0.000409 6$MC=9.68E-5 14                               
+210POS G NC=2.49E-5 4$OC=5.18E-6 8$PC=6.57E-7 10$IPC=0.000286 4                 
 210PO  L     2403.1 1   5+                                                      
 210PO CL           BR: IG(930G)/IG(976G)=0.94 6 (1972Ja12), 0.90 (1971Fa18) via 
 210PO2CL (A,2NG)                                                                
 210PO  E               8E-5  LT    0.1 LT     9.4GT                  0.1  LT    
 210POS E EAV=     276 5$CK=    0.789 12$CL=    0.1574 22$CM+=      0.0530 7     
-210PO  G       77.2 2   0.027AP  M1                      4.69                   
-210POS G                LC=      3.57  $MC=    0.842   $NC+=        0.285       
+210PO  G 77.2      2    0.027APM1                      4.47   8                 
+210POS G LC=3.41 6$MC=0.805 13                                                  
+210POS G NC=0.207 4$OC=0.0434 7$PC=0.00560 9                                    
 210PO CG E         from E(CE L1)=60.2 (1972Ja12). Other: 77.20 (1976BaYH)       
 210PO CG RI        from TI(77G) AP 0.15 (1972Ja12), 0.16 4 (1976BaYH)           
 210PO CG           L1/L2/M=100 10/14 3/29 7 (1976BaYH)                          
-210PO  G      929.9 2    0.76 3M1+E2     0.72    11    0.0204 12                
-210POS G KC=  0.0165 10$LC=  0.00290 16                                         
+210PO  G 929.9     2     0.76 3M1+E2     0.72    11    0.0194 12                
+210POS G KC=0.0158 10$LC=0.00277 16$MC=0.00065 4                                
+210POS G NC=0.000168 9$OC=3.50E-5 20$PC=4.5E-6 3                                
 210PO CG           EKC=0.020 2                                                  
-210PO  G      976.5 2    0.81 4M1+E2     0.61    20    0.0192 20                
-210POS G KC=  0.0156 16$LC=  0.00270 25                                         
+210PO  G 976.5     2     0.81 4M1+E2     0.61    20    0.0182 19                
+210POS G KC=0.0148 16$LC=0.00257 24$MC=0.00061 6                                
+210POS G NC=0.000156 14$OC=3.3E-5 3$PC=4.2E-6 4                                 
 210PO CG           EKC=0.019 2                                                  
 210PO  L     2438.1 2   7+                                                      
 210PO CL           BR: IG(965G)/IG(881G)/IG(250G)=73 19/100/95 21 (1972Ja12),   
 210PO2CL 33/100/83 (1971Fa18) via (A,2NG)                                       
-210PO  G      112.2 3    0.03AP   (M1)                   8.39                   
-210POS G KC=    6.80   $LC=      1.21  $MC=     0.285  $NC+=      0.0970        
+210PO  G 112.2     3     0.03AP(M1)                    7.99   13                
+210POS G KC=6.48 11$LC=1.154 19$MC=0.272 5                                      
+210POS G NC=0.0702 12$OC=0.01468 24$PC=0.00190 3                                
 210PO CG E         from E(CEL1)=95.27 KEV (1958Ho71)                            
 210PO CG RI        from TI(112G) AP 0.27 (1972Ja12) and CC=8.4                  
-210PO  G      250.5 2    0.21 4    M1                   0.869                   
-210POS G KC=   0.706   $LC=     0.124  $MC=    0.0292  $NC+=     0.00979        
+210PO  G 250.5     2     0.21 4M1                      0.830                    
+210POS G KC=0.675 10$LC=0.1184 17$MC=0.0279 4                                   
+210POS G NC=0.00719 11$OC=0.001504 22$PC=0.000194 3                             
 210PO CG           EKC=0.70 14                                                  
-210PO  G      881.1 2    0.22 2 M1+E2    0.56    17    0.0255 23                
-210POS G KC=  0.0207 19$LC=    0.0036 3                                         
+210PO  G 881.1     2     0.22 2M1+E2     0.56    17    0.0242 22                
+210POS G KC=0.0197 18$LC=0.0034 3$MC=0.00081 7                                  
+210POS G NC=0.000208 16$OC=4.3E-5 4$PC=5.6E-6 5                                 
 210PO CG           EKC=0.018 3                                                  
-210PO  G      964.9 2    0.16 4M1+E2     1.0     2     0.0161 15                
-210POS G KC=  0.0130 12$LC=  0.00232 19                                         
+210PO  G 964.9     2     0.16 4M1+E2     1.0     2     0.0153 17                
+210POS G KC=0.0124 14$LC=0.00222 21$MC=0.00052 5                                
+210POS G NC=0.000135 13$OC=2.8E-5 3$PC=3.6E-6 4                                 
 210PO  L     2910.0 1   5-                                                  B   
 210PO CL           BR: IG(1437G)/IG(1483G)=0.62 4 (1972Ja12), 0.60 (1971Fa18)   
 210PO2CL via (A,2NG)                                                            
-210PO CL           A2(1483G) (245G)(THETA)=-0.084 21 (1963Sc15) scin            
 210PO  E             2.38E-7 10      70 3    6.27 4                  70    3    
 210POS E EAV=      32 6$CK=    0.781 17$CL=      0.164 3$CM+=     0.0556 11     
-210PO  G      506.8 2    0.69 2 E1                     0.01005                  
-210POS G KC= 0.00825   $LC=   0.00136                                           
+210PO  G 506.8     2     0.69 2E1                      0.00998                  
+210POS G KC=0.00822 12$LC=0.001349 19$MC=0.000315 5                             
+210POS G NC=8.06E-5 12$OC=1.664E-5 24$PC=2.07E-6 3                              
 210PO CG           EKC=0.0092 12                                                
-210PO  G      527.6 1    1.15 4   E1                   0.00925                  
-210POS G KC= 0.00760   $LC=   0.00125                                           
+210PO  G 527.6     1     1.15 4E1                      0.00919                  
+210POS G KC=0.00758 11$LC=0.001238 18$MC=0.000289 4                             
+210POS G NC=7.40E-5 11$OC=1.528E-5 22$PC=1.90E-6 3                              
 210PO CG           EKC=0.0083 8                                                 
-210PO  G      584.0 2    0.34 2 E1                     0.00753                  
-210POS G KC= 0.00619   $LC= 0.001006                                            
+210PO  G 584.0     2     0.34 2E1                      0.00749                  
+210POS G KC=0.00618 9$LC=0.001001 14$MC=0.000234 4                              
+210POS G NC=5.98E-5 9$OC=1.236E-5 18$PC=1.548E-6 22                             
 210PO CG           EKC=0.0070 11                                                
-210PO  G     1436.7 1    29.213E1                      0.00145                  
-210POS G KC=  0.00121  $LC=  0.000184                                           
+210PO  G 1436.7    1     29.213E1                      1.57E-3                  
+210POS G KC=0.001205 17$LC=0.000184 3$MC=4.25E-5 6                              
+210POS G NC=1.089E-5 16$OC=2.27E-6 4$PC=2.93E-7 4$IPC=0.0001258 18              
 210PO CG           EKC=0.00113 10                                               
-210PO  G     1483.3 1    46.820E1                      0.00138                  
-210POS G KC=  0.00114  $LC=  0.000174                                           
+210PO  G 1483.3    1     46.820E1                      1.52E-3                  
+210PO CG           A2(1483G) (245G)(THETA)=-0.084 21 (1963Sc15) scin            
+210POS G KC=0.001142 16$LC=0.0001738 25$MC=4.02E-5 6                            
+210POS G NC=1.031E-5 15$OC=2.15E-6 3$PC=2.77E-7 4$IPC=0.0001557 22              
 210PO CG           EKC=0.00106 10                                               
 210PO  L     3016.7 3   (7)-                                                   ?
 210PO  E                           0.04LT     9.4GT                 0.04  LT   ?
 210POS E CK=    0.777 19$CL=      0.166 4$CM+=     0.0565 13                    
-210PO  G     1543.5 3    0.03 1E1                      0.00107                 ?
-210POS G KC=  0.00107                                                           
+210PO  G 1543.5    3     0.03 1E1                      1.48E-3                 ?
+210POS G KC=0.001069 15$LC=0.0001623 23$MC=3.76E-5 6                            
+210POS G NC=9.62E-6 14$OC=2.01E-6 3$PC=2.59E-7 4$IPC=0.000196 3                 
 210PO  L     3026.2 1   5-                                                  B   
-210PO CL           A2(1600G) (245G)(THETA)=-0.082 24 (1963Sc15) scin            
 210PO  E                             19 1    6.73 4                   19   1    
 210POS E CK=    0.777 20$CL=      0.166 4$CM+=     0.0566 13                    
-210PO  G      116.2 1    0.65 6M1                        7.58                   
-210POS G KC=    6.15   $LC=      1.09  $MC=     0.258  $NC+=      0.0877        
+210PO  G 116.2     1     0.65 6M1                      7.23                     
+210POS G KC=5.87 9$LC=1.043 15$MC=0.246 4                                       
+210POS G NC=0.0634 9$OC=0.01327 19$PC=0.001714 25                               
 210PO CG E         other: 116.1 1 (1958Ho71)                                    
 210PO CG           ELC=1.22 14, EMC=0.30 4                                      
 210PO CG           K/L=5.8 (1958Ho71), L1/L2=9 (1954Mi70)                       
-210PO  G      623.0 2    0.43 2   E1                   0.00662                  
-210POS G KC= 0.00545   $LC= 0.000881                                            
+210PO  G 623.0     2     0.43 2E1                      0.00659                  
+210POS G KC=0.00544 8$LC=0.000877 13$MC=0.000204 3                              
+210POS G NC=5.23E-5 8$OC=1.083E-5 16$PC=1.359E-6 19                             
 210PO CG           EKC=0.0064 11                                                
-210PO  G      639.4 2    0.26 2    E2                   0.0185                  
-210POS G KC=   0.0137  $LC=   0.00368                                           
+210PO  G 639.4     2     0.26 2E2                      0.0183                   
+210POS G KC=0.01353 19$LC=0.00363 5$MC=0.000897 13                              
+210POS G NC=0.000230 4$OC=4.65E-5 7$PC=5.33E-6 8                                
 210PO CG           EKC=0.0125 17                                                
-210PO  G      643.8 2    0.46 2  E1                    0.00621                  
-210POS G KC= 0.00512   $LC= 0.000824                                            
+210PO  G 643.8     2     0.46 2E1                      0.00618                  
+210POS G KC=0.00511 8$LC=0.000820 12$MC=0.000191 3                              
+210POS G NC=4.89E-5 7$OC=1.013E-5 15$PC=1.274E-6 18                             
 210PO CG           EKC=0.0047 8                                                 
 210PO  G     1552.7 2    0.17 1                                                 
-210PO  G     1599.5 1    13.5 6E1                      1.0E-3                   
-210POS G KC=0.001011                                                            
+210PO  G 1599.5    1     13.5 6E1                      1.44E-3                  
+210PO CG           A2(1600G) (245G)(THETA)=-0.082 24 (1963Sc15) scin            
+210POS G KC=0.001007 14$LC=0.0001527 22$MC=3.53E-5 5                            
+210POS G NC=9.06E-6 13$OC=1.89E-6 3$PC=2.44E-7 4$IPC=0.000235 4                 
 210PO CG           EKC=0.00093 10                                               
 210PO  L     3075.1 2  (4)-                                                    ?
 210PO  E                        0.072  8    9.1   1                 0.072 8     
 210POS E CK=    0.775 21$CL=      0.168 4$CM+=     0.0571 14                    
-210PO  G     1648.4 2 0.072  8 E1                                              ?
+210PO  G 1648.4    2  0.072  8 E1                      1.42E-3                 ?
+210POS G KC=0.000958 14$LC=0.0001451 21$MC=3.36E-5 5                            
+210POS G NC=8.60E-6 12$OC=1.80E-6 3$PC=2.32E-7 4$IPC=0.000270 4                 
 210PO  L     3111.5 2   4-                                                      
 210PO  E                           0.04LT     9.3GT                   0.04LT   ?
 210POS E CK=    0.774 22$CL=      0.169 4$CM+=     0.0576 14                    
-210PO  G      724.7 2    0.21 3M1+E2     1.02    27      0.032 4                
-210POS G KC=    0.026 4$LC=    0.0048 6                                         
+210PO  G 724.7     2     0.21 3M1+E2     1.02    27    0.031  6                 
+210POS G KC=0.025 5$LC=0.0046 7$MC=0.00109 15                                   
+210POS G NC=0.00028 4$OC=5.8E-5 8$PC=7.3E-6 11                                  
 210PO CG           EKC=0.040 4                                                  
-210PO  G     1684.6 5   0.026 4E1                                               
+210PO  G 1684.6    5    0.026 4E1                      1.40E-3                  
+210POS G KC=0.000924 13$LC=0.0001398 20$MC=3.23E-5 5                            
+210POS G NC=8.29E-6 12$OC=1.732E-6 25$PC=2.24E-7 4$IPC=0.000296 5               
 210PO  L     3124.7 2  (6)-                                                    ?
 210PO  E                           0.08LT     9.0GT                   0.08LT   ?
 210POS E CK=    0.773 22$CL=      0.169 4$CM+=     0.0577 15                    
-210PO  G      721.6 3    0.10 4E1                      0.00498                 ?
-210POS G KC= 0.00411   $LC= 0.000655                                            
-210PO  G      798.6 3    0.06 2E1                      0.00412                 ?
-210POS G KC=  0.00340  $LC= 0.000537                                            
+210PO  G 721.6     3     0.10 4E1                      0.00496                 ?
+210POS G KC=0.00411 6$LC=0.000653 10$MC=0.0001521 22                            
+210POS G NC=3.89E-5 6$OC=8.07E-6 12$PC=1.019E-6 15                              
+210PO  G 798.6     3     0.06 2E1                      0.00410                 ?
+210POS G KC=0.00340 5$LC=0.000536 8$MC=0.0001247 18                             
+210POS G NC=3.19E-5 5$OC=6.63E-6 10$PC=8.40E-7 12                               
 210PO  L     3428.3 1   5-                                                      
 210PO  E                            2.2 1    7.14 5                   2.2  1    
 210POS E CK=      0.75 4$CL=      0.185 8$CM+=     0.0642 25                    
-210PO  G      316.8 2    0.17 1    M1                   0.456                   
-210POS G KC=    0.370  $LC=   0.0648   $MC=    0.0152  $NC+=     0.00509        
+210PO  G 316.8     2     0.17 1M1                      0.435                    
+210POS G KC=0.354 5$LC=0.0619 9$MC=0.01458 21                                   
+210POS G NC=0.00375 6$OC=0.000785 11$PC=0.0001015 15                            
 210PO CG           EKC=0.31 7, ELC=0.062 8                                      
-210PO  G      402.0 2    0.78 2M1                        0.239                  
-210POS G KC=    0.195  $LC=    0.0338  $MC=  0.00796   $NC+=      0.00266       
+210PO  G 402.0     2     0.78 2M1                      0.228                    
+210POS G KC=0.186 3$LC=0.0323 5$MC=0.00760 11                                   
+210POS G NC=0.00196 3$OC=0.000410 6$PC=5.30E-5 8                                
 210PO CG           EKC=0.212 15, ELC=0.037 4                                    
-210PO  G      518.3 2    0.15 1    M1                    0.122                  
-210POS G KC=  0.0988   $LC=    0.0171                                           
+210PO  G 518.3     2     0.15 1M1                      0.1158                   
+210POS G KC=0.0945 14$LC=0.01628 23$MC=0.00383 6                                
+210POS G NC=0.000986 14$OC=0.000206 3$PC=2.67E-5 4                              
 210PO CG           EKC=0.107 11                                                 
-210PO  G     1041.6 2    0.30 4(E2)                    0.00687                  
-210POS G KC= 0.00542   $LC=   0.00109                                           
+210PO  G 1041.6    2     0.30 4(E2)                    0.00680                  
+210POS G KC=0.00539 8$LC=0.001073 15$MC=0.000257 4                              
+210POS G NC=6.61E-5 10$OC=1.359E-5 19$PC=1.663E-6 24                            
 210PO  G     1045.9 3    0.16 3                                                 
-210PO  G     1955.0 2    0.41 2E1                                               
+210PO  G 1955.0    2     0.41 2E1                      1.36E-3                  
+210POS G KC=0.000723 11$LC=0.0001088 16$MC=2.52E-5 4                            
+210POS G NC=6.45E-6 9$OC=1.348E-6 19$PC=1.746E-7 25$IPC=0.000492 7              
 210PO  G     2001.7 2    0.11 1                                                 
 210PO  G     2246.6 5   0.026 4                                                ?
+210PO CG E$Uncertain placement - not adopted.                                   
 210PO  L     3525.2 2   6-                                                      
 210PO  E                            0.5 1    7.6 1                    0.5  1    
 210POS E CK=      0.74 4$CL=     0.196 10$CM+=       0.069 3                    
-210PO  G      498.9 2    0.15 1M1                        0.134                  
-210POS G KC=    0.109  $LC=    0.0189  $MC=  0.00446   $NC+=      0.00150       
+210PO  G 498.9     2     0.15 1M1                      0.1282                   
+210POS G KC=0.1045 15$LC=0.0180 3$MC=0.00424 6                                  
+210POS G NC=0.001092 16$OC=0.000229 4$PC=2.96E-5 5                              
 210PO CG           EKC=0.110 10                                                 
-210PO  G      615.3 2    0.36 2M1+E2     1.1     2     0.0775                   
-210POS G KC=  0.0631   $LC=    0.0108                                           
+210PO  G 615.3     2     0.36 2M1+E2     1.1     2     0.044  6                 
+210POS G KC=0.035 5$LC=0.0069 7$MC=0.00165 15                                   
+210POS G NC=0.00042 4$OC=8.7E-5 8$PC=1.09E-5 12                                 
 210PO CG           EKC=0.059 5                                                  
-210PO  G     1087.2 3    0.22 3(E1+M2)   0.29    6     0.0054 12                
-210POS G KC=  0.0044 10$LC=  0.00077 17                                         
-210PO  G     2051.9 3   0.071 3   (E1)                                          
+210PO  G 1087.2    3     0.22 3(E1+M2)   0.29    6     0.0053 12                
+210POS G KC=0.0043 10$LC=0.00075 19$MC=0.00018 5                                
+210POS G NC=4.5E-5 12$OC=9.5E-6 24$PC=1.2E-6 3                                  
+210PO  G 2051.9    3    0.071 3(E1)                    1.36E-3                  
+210POS G KC=0.000668 10$LC=0.0001004 14$MC=2.32E-5 4                            
+210POS G NC=5.95E-6 9$OC=1.244E-6 18$PC=1.612E-7 23$IPC=0.000561 8              
 210PO  L     3699.3 2    5-                                                     
 210PO  E                           0.39 1    7.2  1                 0.39  1     
 210POS E CK=      0.67 8$CL=     0.241 19$CM+=       0.088 7                    
-210PO  G     2226.0 3   0.046 3E1+M2       0.61   19                            
-210PO  G     2272.7 3    0.35 1E1                                               
+210PO  G 2226.0    3    0.046 3E1+M2     0.61    19    0.0028 7                 
+210POS G KC=0.0018 6$LC=0.00031 10$MC=7.2E-5 24                                 
+210POS G NC=1.9E-5 6$OC=3.9E-6 13$PC=5.1E-7 17$IPC=0.00058 5                    
+210PO  G 2272.7    3     0.35 1E1                      1.39E-3                  
+210POS G KC=0.000566 8$LC=8.48E-5 12$MC=1.96E-5 3                               
+210POS G NC=5.02E-6 7$OC=1.051E-6 15$PC=1.364E-7 20$IPC=0.000711 10             
 210PO  L     3711.2 3  (5-)                                                    ?
 210PO  E                          0.037 3    8.1  1                  0.037 3   ?
 210POS E CK=      0.66 8$CL=     0.247 21$CM+=       0.090 7                    
-210PO  G     2237.9 5   0.018 2(E1)                                            ?
+210PO  G 2237.9    5    0.018 2(E1)                    1.38E-3                 ?
+210POS G KC=0.000581 9$LC=8.70E-5 13$MC=2.01E-5 3                               
+210POS G NC=5.15E-6 8$OC=1.078E-6 16$PC=1.399E-7 20$IPC=0.000688 10             
 210PO  G     2284.5 3   0.019 2                                                ?
 210PO  L     3727.2 1   (6)-                                                    
 210PO  E                            5.4 1    5.9  1                  5.4  1     
 210POS E CK=      0.65 9$CL=     0.257 23$CM+=       0.095 8                    
 210PO CE           CK/EC exp=0.45 9 (1963Sc15) scin                             
-210PO  G      201.8 2    0.15 2    M1                     1.58                  
-210POS G KC=     1.29  $LC=     0.227  $MC=   0.0534   $NC+=       0.0180       
+210PO  G 201.8     2     0.15 2M1                      1.516                    
+210POS G KC=1.231 18$LC=0.217 3$MC=0.0511 8                                     
+210POS G NC=0.01316 19$OC=0.00275 4$PC=0.000356 5                               
 210PO CG           EKC=1.24 11, ELC=0.22 2                                      
-210PO  G      298.8 2    0.11 2    M1                   0.535                   
-210POS G KC=   0.435   $LC=   0.0761   $MC=    0.0179  $NC+=     0.00598        
+210PO  G 298.8     2     0.11 2M1                      0.511                    
+210POS G KC=0.416 6$LC=0.0727 11$MC=0.01713 25                                  
+210POS G NC=0.00441 7$OC=0.000923 13$PC=0.0001192 17                            
 210PO CG           EKC=0.44 4, ELC=0.08 1                                       
-210PO  G      602.5 2    0.12 2  M1                    0.0819                   
-210POS G KC=  0.0666   $LC=    0.0115                                           
+210PO  G 602.5     2     0.12 2M1                      0.0778                   
+210POS G KC=0.0635 9$LC=0.01090 16$MC=0.00256 4                                 
+210POS G NC=0.000660 10$OC=0.0001381 20$PC=1.79E-5 3                            
 210PO CG           EKC=0.080 12                                                 
-210PO  G      701.0 2    0.47 2  M1                    0.0551                   
-210POS G KC=  0.0449   $LC=  0.00769                                            
+210PO  G 701.0     2     0.47 2M1                      0.0523                   
+210POS G KC=0.0427 6$LC=0.00730 11$MC=0.001716 24                               
+210POS G NC=0.000442 7$OC=9.25E-5 13$PC=1.198E-5 17                             
 210PO CG           EKC=0.039 4                                                  
-210PO  G      817.2 2    1.72 5M1+E2       0.53  23      0.031 4                
-210POS G KC=    0.025 3$LC=    0.0044 5                                         
+210PO  G 817.2     2     1.72 5M1+E2     0.53    23    0.030  4                 
+210POS G KC=0.024 3$LC=0.0042 5$MC=0.00100 11                                   
+210POS G NC=0.00026 3$OC=5.4E-5 6$PC=6.9E-6 8                                   
 210PO CG           EKC=0.030 2, ELC=0.0055 5                                    
 210PO  G     1289.0 2    0.52 2                                                 
 210PO  G     1324.1 2    0.47 2                                                 
-210PO  G     2254.0 2    1.53 5E1                                               
+210PO  G 2254.0    2     1.53 5E1                      1.38E-3                  
+210POS G KC=0.000574 8$LC=8.60E-5 12$MC=1.99E-5 3                               
+210POS G NC=5.09E-6 8$OC=1.066E-6 15$PC=1.383E-7 20$IPC=0.000698 10             
 210PO  L     3779.4 2(4,5)-                                                     
 210PO  E                           0.31 2    6.9  1                 0.31  2     
 210POS E CK=     0.58 11$CL=       0.31 4$CM+=      0.116 12                    
-210PO  G      869.4 2    0.13 2 M1+E2      2     LE     0.023 11                
-210POS G KC=    0.018 9$LC=   0.0033 14                                         
+210PO  G 869.4     2     0.13 2M1+E2     2       LE    0.022  8                 
+210POS G KC=0.018 7$LC=0.0031 10$MC=0.00074 24                                  
+210POS G NC=0.00019 6$OC=4.0E-5 13$PC=5.1E-6 18                                 
 210PO CG           EKC LE 0.017 4                                               
 210PO  G     2306.2 3   0.037 2                                                 
-210PO  G     2352.8 2    0.14 1E1                                               
+210PO  G 2352.8    2     0.14 1E1                      1.40E-3                  
+210POS G KC=0.000536 8$LC=8.02E-5 12$MC=1.85E-5 3                               
+210POS G NC=4.75E-6 7$OC=9.93E-7 14$PC=1.290E-7 18$IPC=0.000763 11              
                                                                                 
-210PO    214RN A DECAY (0.27 US)       1970TO07,1970VA13         03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO C  T1/2(214RN)=0.27 US 2, measured by 1970Va13, is adopted in 1995El07 and
-210PO2C  used here.                                                             
-210PO C                                                                         
-210PO C  %A(214RN)=100. The nucleus is BETA stable.                             
-210PO C                                                                         
-210PO C  QA(214RN)=9208 9 is recommended by 1995Au04.                           
+210PO    214RN A DECAY (0.27 US)       1970TO07,1970VA13         14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C  1970To07: 214RN was obtained from the decay of 222TH, produced in      
+210PO2C  bombardments of 208PB targets with 16O. Measured EA.                   
+210PO C  1970Va13: 214RN was obtained from the decay of 222TH, produced in      
+210PO2C  bombardments of 208PB targets with different heavy ions. Measured EA.  
 210PO CA HF        R0(210PO)=1.532 6 is computed from HF(9036A)=1.0 (1998AK04). 
 214RN  P 0.0         0+                0.27 US   2              9208      9     
 210PO  N                       1.0                                              
 210PO  L 0.0         0+                138.376 D 2                              
 210PO  A 9036      9            1.0                                             
-210PO CA E         measured energies are 9040 20 (1970To07) and 9035 10         
-210PO2CA (1970Va13). These energies were used as input values by 1995Au04 in    
-210PO3CA their mass adjustment. The QA of 9208 9 yields EA=9036 9. The weighted 
-210PO4CA average of the measured energies is also 9036 9.                       
+210PO CA E         Weighted average of 9040 20 (1970To07) and 9035 10           
+210PO2CA (1970Va13). The QA of 9208 9 yields EA=9036 9.                         
 210PO CA IA        no ALPHA to excited states has been observed. Intensity      
 210PO2CA of a 7876.6A to the 2+, 1181.40 level is estimated as <0.089%          
 210PO2CA by assuming its hindrance factor to be greater than 1. Probable        
 210PO3CA ALPHA transitions to other excited states are neglected.               
 210PO CA           IA(9036A to GS)=99.95 5 is used for the calculation of R0.   
                                                                                 
-210PO    214RN A DECAY (0.7 NS)        1981GO06                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
+210PO    214RN A DECAY (0.69 NS)       1981GO06                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO CA $%A decay is not known.                                                
-214RN  P 1442.7      6+                0.7 NS    3              9208      9     
+210PO C  214RN was produced from 208PB(12C,|a2n) reaction, measured EA.         
+214RN  P 1442.7      6+                0.69 NS   21             9208      9     
 210PO  L 0.0         0+                138.376 D 2                              
 210PO  A 10460     30 100    LE                                                 
-210PO CA E         measurement of 1981Go06. EA=10453 11 from QA(GS)=9209 10 and 
+210PO CA E         measurement of 1981Go06. EA=10452 9 from QA(GS)=9208 9 and   
 210PO2CA E(parent level)=1442.7                                                 
 210PO CA IA        only one ALPHA group was observed.                           
                                                                                 
-210PO    214RN A DECAY (6.5 NS)        1981GO06                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
+210PO    214RN A DECAY (6.5 NS)        1981GO06                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C  214RN was produced from 208PB(12C,|a2n) reaction, measured EA.         
 210PO CA HF        R0(210PO)=1.532 6 has been used in calculations (1998AK04).  
 214RN  P 1625.1        8+              6.5 NS    30             9208      9     
 210PO  N                       0.10    AP                                       
@@ -866,16 +1249,114 @@
 210PO2CA A DECAY to the 8+ level at 1557 KEV in 210PO was given by 1983Lo01 as  
 210PO3CA IA(to 0+)/IA(to 8+) GE 1.8.                                            
 210PO  L 1556.8    2  8+                                                        
-210PO  A 9104      11 36     LE 1.0    GE                                      S
+210PO  A 9103      9  36     LE 1.0    GE                                      S
 210PO CA           ALPHA was not observed (1983Lo01).                           
 210PO CA E$calculated by the evaluator from QA(GS), E(parent level)=1625.1,     
 210PO2CA and E(daughter level)=1556.8.                                          
 210PO CA IA        requirement of HF LE 4.0 yields IA GE 85.7. If ALPHA         
 210PO2CA decay branch of this isomer is 10%, then IA GE 8.6.                    
                                                                                 
-210PO    208PB(A,2NG)                  1971FA18,1985KA07,1985BE2203NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  MODIFIED BY E. BROWNE (MARCH 1991).                                    
+210PO    204HG(13C,A3NG)               2008DR03                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C  Target: Enriched 204HG oxide, Projectile: 13C, E=88 MeV;               
+210PO2C  Measured E|g, I|g, |g|g-t coin from two sets of experiments, first:    
+210PO3C  using six Compton suppressed HPGe at |+97|', |+148|', and |+48|' and   
+210PO4C  one ^LEPS in the vertical plane, and second: with additional three HPGe
+210PO5C  and one ^LEPS detectors in the horizontal plane. Measured Lifetime     
+210PO6C  using a pulsed beam. Studied only transitions feeding the 16+ isomeric 
+210PO7C  state.                                                                 
+210PO CG M$From angular distribution coefficients A2, deduced in 2008Dr03       
+210PO2CG from a three-point anisotropy assuming A4=0.                           
+210PO CL E$ From least-squares fit to EG assuming DE=0.3 keV.                   
+210PO CL J$Assigned in 2008Dr03 from shell model calculations, G-ray feeding    
+210PO2CL and multipolarities.                                                   
+210PO PN                                                                     5  
+210PO  L 0.0            0+                                                      
+210PO CL E,J$From Adopted Levels                                                
+210PO  L   4371.96 4  13-                                                       
+210PO DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+210PO CL E,J$From Adopted Levels                                                
+210PO  L 4777.26   25 14-                                                       
+210PO  G 405.3                                                                  
+210PO  L 5057.56   25 16+              263 NS    5                              
+210PO CL T         From Adopted Levels                                          
+210PO  G 280.3                                                                  
+210PO  G 685.6                                                                  
+210PO  L 5614.6     4 17+                                                       
+210PO  G 556.9        100       D+Q                                             
+210PO2 G A2=-0.87 16                                                            
+210PO  L 6070.2     4 17+                                                       
+210PO  G 1012.6       21     3  D+Q                                             
+210PO2 G A2=-0.9 2                                                              
+210PO  L 6085.2     4 18(+)                                                     
+210PO  G 470.7        39     4                                                  
+210PO2 G A2=-0.52 25                                                            
+210PO  G 1027.7       29     4  Q                                               
+210PO2 G A2=+0.6 3                                                              
+210PO  L 6342.7     4 (19-)                                                     
+210PO  G 257.6        21     3                                                  
+210PO  G 1285.3       16     4                                                  
+210PO  L 6384.5     4 18(-)                                                     
+210PO  G 42.0                                                        48   5    S
+210PO  G 769.8        53     7  D                                               
+210PO2 G A2=-0.36 23                                                            
+210PO  L 6422.0     4 18                                                        
+210PO  G 351.8        20     3                                                  
+210PO2 G A2=-0.10 26                                                            
+210PO  G 807.3        4      2                                                  
+210PO  L 6713.4     4 19(+)                                                     
+210PO  G 291.3        30     3                                                  
+210PO2 G A2=-0.32 31                                                            
+210PO  G 328.9        56     5    D                                             
+210PO2 G A2=-0.32 17                                                            
+210PO  G 628.2        43     5    D+Q                                           
+210PO2 G A2=-0.80 23                                                            
+210PO  L 6983.8     5 20(-)                                                     
+210PO  G 270.4        32     3    D                                             
+210PO2 G A2=-0.36 18                                                            
+210PO  L 6995.0     5 20(-)                                                     
+210PO  G 281.6        40     5    D                                             
+210PO2 G A2=-0.33 19                                                            
+210PO  L 7719.6     6 21(-)                                                     
+210PO  G 724.6        14     2                                                  
+210PO  L 7989.3     5 (21)                                                      
+210PO  G 1005.5       24     3    (D)                                           
+210PO2 G A2=-0.39 34                                                            
+210PO  L 8074.2     5 (23+)            9.0 NS    14                             
+210PO cL T$ from |g|g(t) (2008Dr03)                                             
+210PO cL $Possible configuration=|p(h{-9/2}i{-13/2})                            
+210PO2cL ~#|n[(p{-1/2}{+-2}g{-9/2}j{-15/2}) or (i{-13/2}{+-1}j{-15/2})]         
+210PO  G 1079.3       41     5                                                  
+210PO2 G A2=+0.7 4                                                              
+210PO  G 1090.3       7      2                                                  
+210PO  L 8831.1     6 (24+)                                                     
+210PO  G 756.8        20     3    D+Q                                           
+210PO2 G A2=-1.0 3                                                              
+210PO  L 8893.5     6 (23)                                                      
+210PO  G 904.3        12     3                                                 ?
+210PO  L 9199.1     6 (25)                                                      
+210PO  G 305.7        9      2                                                 ?
+210PO  G 368.0        3      1                                                 ?
+210PO cG RI$value is uncertain                                                  
+210PO  L 9420.8     6 (25)                                                      
+210PO  G 589.7        10     3                                                  
+210PO  L 9464.8     6 (25)                                                      
+210PO  G 633.7        8      AP                                                 
+210PO  L 9535.1     6 (26)                                                      
+210PO  G 704          10     2                                                  
+210PO  L 9567.2     7 (26)                                                      
+210PO  G 368.1        13     3                                                 ?
+210PO  L 9581.8     6 (26)                                                      
+210PO  G 750.7        9      2                                                  
+210PO  L 9590.1     6 (26)                                                      
+210PO  G 759          6      AP                                                 
+210PO  L 10084.1    7 (27)                                                      
+210PO  G 502.3        7      2                                                  
+                                                                                
+210PO    208PB(A,2NG)                  1971FA18,1985KA07,1985BE2214NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO C  1971Fa18: target: 95.06% enriched 208PB. E(A)=23-43 MEV. Measured EG,  
 210PO2C  RI, G(THETA), excitation functions. Detectors: GE(LI).                 
 210PO C  1985Ka07, 1985Be22: target: 99.5% enriched 208PB. This high enrichment 
@@ -895,11 +1376,11 @@
 210PO2CG 210AT EC decay.                                                        
 210PO CG M(T)      Dipole inferred from A2 LT 0.                                
 210PO CG           MR(M1+E2) estimated from A2,A4 coef (1971Fa18);              
-210PO2CG G(THETA=90,120,135,150) measured at EA=29 MEV.                         
+210PO2CG G(THETA=90 DEG, 120 DEG, 135 DEG, 150 DEG) measured at EA=29 MEV.      
 210PO CL T         From G(T) pulsed beam, except for GS and as noted.           
 210PO CL E$Deduced by evaluator from a least-squares fit to G-ray energies.     
-210PO CL J         From adopted levels.                                         
-210PO CL J$Configuration assignments are from 1971Fa18. See adopted levels for  
+210PO CL J         From Adopted Levels.                                         
+210PO CL J$Configuration assignments are from 1971Fa18. See Adopted Levels for  
 210PO2CL adopted configurations.                                                
 210PO CL           G-FACTORS were measured by IG(THETA,H,T) via 208PB(A,2NG),   
 210PO2CL and not corrected for KNIGHT shift and diamagnetism,                   
@@ -922,10 +1403,8 @@
 210PO  G     1181.4 3     100  E2                                           F   
 210PO CG           A2=0.16 1                                                    
 210PO CG           BE2W=0.56 11                                                 
-210PO  L     1426.7 3   4+             1.53 NS   5                          A   
-210PO CL T         weighted av: 1.53 NS 8 (1973Be30), 1.53 NS 7 (1976Ha56)      
-210PO2CL GG(T). Others: 1.8 NS 2 (1963Fu02), 1.60 NS 6 (1973Na21)               
-210PO3CL via 210AT EC decay                                                     
+210PO  L     1426.7 3   4+             1.53 NS   7                          A   
+210PO CL T$From 1976Ha56 - GG(T). Other: 1.8 NS 2 (1963Fu02).                   
 210PO  G      245.3 1      80  E2                                           F   
 210PO CG           A2=0.16 1                                                    
 210PO CG           BE2W=4.53 18                                                 
@@ -984,10 +1463,11 @@
 210PO3CL (1973Br14) for 209BI GS CONF=(P,2H9/2)                                 
 210PO  G      661.1 3     1.8                                                   
 210PO CG RI        IG(660.1G) from 208PO was subtracted                         
-210PO CG           BE3W=20                                                      
+210PO CG E$Placement from the level scheme (1971Fa18). In the text some         
+210PO2CG discussion of 661.1G under section 3.2. and the 2187.9 keV level       
+210PO3CG appears to be a typo.                                                  
 210PO  G     1292.2 3      33                                                   
 210PO CG           A2=0.48 2                                                    
-210PO CG           BE3W=3.4                                                     
 210PO  L     2910.0 5   5-                                                  D   
 210PO  G     1436.7 5     0.9  E1                                           F   
 210PO CG           A2=-0.41 8                                                   
@@ -1013,7 +1493,7 @@
 210PO  G      333.5 2     2.9                                                   
 210PO CG           A2=-0.19 4                                                   
 210PO  G     1626.0 5     0.4                                                   
-210PO  L     4324.3 6 (11)-                                                 E   
+210PO  L     4324.3 6   (11-)                                               E   
 210PO  G     1475.1 5      11                                                   
 210PO CG           A2=0.36 2                                                    
 210PO  G     2767.310     0.4                                                   
@@ -1050,13 +1530,9 @@
 210PO CG M         from CEK/CEL exp=2.7 5 (1985Ka07).                           
 210PO CG RI        IG(686.5G) from 208PO was subtracted                         
                                                                                 
-210PO    209BI(P,P') IAR               1972CO05                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO C  E=14-21 MEV; measured excitation functions at THETA=145,165 (semi)     
-210PO C  COULOMB displacement energy=18.94 MEV 5 (1972Co05)                     
-                                                                                
-210PO    209BI(T,2NG)                  1988MA32                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
+210PO    209BI(T,2NG)                  1988MA32                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO D  Added 1991Be03 "Others". E. Browne, August 16, 2002.                   
 210PO C  Target: metallic BI. Projectile: tritons, E(T)=11.5-17 MEV.            
 210PO2C  Measured EG, RI, excitation functions for E(T)=11.5, 12, 13, 15, and   
@@ -1257,7 +1733,7 @@
 210PO  L 4324.11   3   11-                                                      
 210PO  G 178.81    1  0.63   16                                             F   
 210PO  G 1474.94   1  8.14   2 M1                                               
-210PO  G 2767.12   35 0.29   4                                                  
+210PO  G 2767.1    4  0.29   4                                                  
 210PO  L 4371.94   3   13-              56.1 NS  14                             
 210PO  G 47.8                                                   4.6       3     
 210PO CG TI        from G-ray branchings in delayed spectra.                    
@@ -1278,8 +1754,9 @@
 210POF G FL=4777.28                                                             
 210PO  G 685.69    2   12.2  4                                              G   
                                                                                 
-210PO    209BI(3HE,DG)                 1999KL03                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
+210PO    209BI(3HE,DG)                 1999KL03                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO C  Target: 209BI(JPI=9/2-). Projectile: 3HE, E=20.5 MeV.  This beam energy
 210PO2C  is below the Coulomb barrier. Measured GG COIN. Detector: ^EUROBALL,   
 210PO3C  an array of seven GELI detectors.                                      
@@ -1336,7 +1813,6 @@
 210PO  G 2583.8    3  100    20                                                 
 210PO  G 2665.5    4  30     10                                                 
 210POF G FL=1473.3                                                              
-210POF G FL=1473.3                                                              
 210PO  L 4329.5    4                                                            
 210PO  G 2003.5    3  100                                                       
 210PO  L 4386.9    4                                                            
@@ -1354,7 +1830,7 @@
 210PO  L 4553.6    4  (7+)                                                  E   
 210PO  G 2365.6    4  80     20                                                 
 210PO  G 2997.9    6  100    20                                                 
-210PO  L 4592.5    4  (3+)                                                      
+210PO  L 4592.5    4                                                            
 210PO  G 4592.5    4  100                                                       
 210PO  L 4621.5    3  (3+)                                                      
 210PO  G 2207.9    3  100    30                                                 
@@ -1378,13 +1854,14 @@
 210PO  L 4998.2    5                                                            
 210PO  G 2810.2    5  100                                                       
                                                                                 
-210PO    209BI(3HE,D) E=30 MEV         1980GR09                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  SLIGHTLY MODIFIED BY E. BROWNE (MARCH, 1991).                          
-210PO C  Other: 1971LaZZ E(3HE)=28,30 MEV; 1980Bo19, 1985Si15.                  
+210PO    209BI(3HE,D) E=30 MEV         1980GR09                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
+210PO C  JPI(209BI)=9/2-                                                        
+210PO C  Others: 1971LaZZ E(3HE)=28,30 MEV; 1980Bo19, 1985Si15.                 
 210PO C  Measured differential cross sections with Q3D spectrometer;            
 210PO2C  resolution=10-14 KEV (FWHM)                                            
-210PO C  Q({+3}He,d)=-0.516 MEV                                                 
+210PO C  Q({+3}He,d)=-0.510 MEV                                                 
 210PO CL           L-transfers are deduced from E(level) dependence of          
 210PO2CL (3HE,D)/(A,T) cross-section ratio compared with calc                   
 210PO CL           (3HE,D) reaction favors cross sections to small L-transfer   
@@ -1395,7 +1872,7 @@
 210PO4CL strengths correspond with measured totals of unresolved                
 210PO5CL C2S'(2382,2391,2403,2412 levels)=3.09 10,                              
 210PO6CL C2S'(4591,4624,4644 levels)=2.65 8                                     
-210PO CL J         From adopted levels                                          
+210PO CL J         From Adopted Levels, except otherwise noted.                 
 210PO CL E(A)      CONF=(P,1H9/2,2); L=5 transfer                               
 210PO2CL with summed C2S' normalized to 8.80                                    
 210PO CL E(B)      CONF=((P,1H9/2) (P,2F7/2)); L=3 transfer                     
@@ -1428,7 +1905,8 @@
 210PO CL           C2S'=0.9 theory; predominant L=3 strength is extracted       
 210PO2CL and given in (A,T)                                                     
 210PO CL           L=1+3                                                        
-210PO  L 4591      1 (3+)                                       0.75      CAF   
+210PO  L 4591      1  3+                                        0.75      CAF   
+210PO CL J$From 1980Gr09                                                        
 210PO  L 4624      1 (5+)                                       1.35      CAF   
 210PO  L 4644      1 (6+)                                       0.55      CAF   
 210PO  L 4991      1                                            0.34      2 G   
@@ -1436,21 +1914,21 @@
 210PO  L 5186      1                                            0.19      2 G   
 210PO  L 5270      1                                            0.65      3 G   
                                                                                 
-210PO    209BI(A,T) E=40 MEV           1980GR09                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  SLIGHTLY MODIFIED BY E. BROWNE (MARCH 1991).                           
+210PO    209BI(A,T) E=40 MEV           1980GR09                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO C  Others: 1971LaZZ EA=30 MEV, 1971Ti01 EA=45 MEV; 1983Sh04, 1984La31.    
 210PO C  Measured differential cross sections with pc-Q3D spectrometer;         
 210PO2C  resolution=10-14 KEV (FWHM)                                            
-210PO C  Q(a,T)=-14.837 MEV                                                     
+210PO C  Q(|a,t)=-14.830 MEV                                                    
 210PO CL           L-transfers are deduced from E(level) dependence of          
 210PO2CL (3HE,D)/(A,T) cross-section ratio compared with calc                   
 210PO CL           (A,T) reaction favors cross sections to large L-transfer     
 210PO2CL states (L AP 5)                                                        
 210PO CL           Exp C2S' sums correspond with monopole sum rule limits       
-210PO2CL of 8.8,8.0,14.0,6.0 for respective p-p                                 
-210PO3CL CONF=( H9/2,H9/2),(h9/2,f7/2),(h9/2,i13/2),(h9/2,f5/2)                 
-210PO CL J         From adopted levels                                          
+210PO2CL of 8.8,8.0,14.0,6.0 for respective p-p configuration=(h{-9/2},         
+210PO3CL h{-9/2}),(h{-9/2},f{-7/2}),(h{-9/2},i{-13/2}),(h{-9/2},f{-5/2})        
+210PO CL J         From Adopted Levels                                          
 210PO CL S         To unfold composite peaks, stripping sum rules               
 210PO2CL (1966Co31) are used to estimate relative C2S' for J's within a         
 210PO3CL configuration with results shown in parentheses. Individual            
@@ -1535,8 +2013,9 @@
 210PO CL S         excess strength may be the missing C2S'=0.3 of 4+ member     
 210PO CL           L=3+1                                                        
                                                                                 
-210PO    209BI(7LI,6HE) E=210 MEV      1993YO01                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
+210PO    209BI(7LI,6HE) E=210 MEV      1993YO01                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO C  Target: 209BI. Projectile: 7Li, E=210 MeV.  Measured reaction product  
 210PO2C  linear momentum with a magnetic spectrograph, FWHM=500 keV.            
 210PO CL E         DE=150 keV.  Levels have not been included in                
@@ -1557,13 +2036,13 @@
 210PO  L 9700                                                                   
 210PO CL           WIDTH=4000 keV                                               
                                                                                 
-210PO    210PO(D,D') E=17 MEV          1973EL06                  03NDS    200307
-210PO  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 99, 649 (2003)$CUT=1-Jun-2002$           
-210PO D  SLIGHTLY MODIFIED BY E. BROWNE (MARCH 1991).                           
+210PO    210PO(D,D') E=17 MEV          1973EL06                  14NDS    201408
+210PO  H TYP=FUL$AUT=M. SHAMSUZZOHA BASUNIA$CIT=NDS 121, 561 (2014)$            
+210PO2 H CUT=31-Mar-2014$                                                       
 210PO C  Others: (P,P') E=17.8 MEV, (T,T') E=20 MEV, with 95% 210PO target      
 210PO2C  (1973El06)                                                             
 210PO C  Collective excitations were studied primarily by (D,D'), supplemented  
-210PO2C  by (P,P'),(T,T'), using magnetic s. Measured (D,D') spectrum           
+210PO2C  by (P,P'),(T,T'), using magnetic spectrometer. Measured (D,D') spectrum
 210PO3C  at 7 angles (THETA=36-90), (P,P') at 4 angles (THETA=34-130),          
 210PO4C  (T,T') at 5 angles (THETA=30-95).                                      
 210PO CL DE        Uncertainty=10 KEV; energies are shifted AP 7 KEV upward     
@@ -1571,7 +2050,7 @@
 210PO2CL close to analogous states of the 208PB core                            
 210PO CL J(A)      Consistent with absolute cross-sections and angular          
 210PO2CL distributions compared with DWBA calc                                  
-210PO CL J         From adopted levels                                          
+210PO CL J         From Adopted Levels                                          
 210PO  L 0.0         0+                                                         
 210PO  L 1185      10 2+                                                    A   
 210PO CL           BE2(0+ to 2+)=0.021 4 (1973El06) relative to                 
