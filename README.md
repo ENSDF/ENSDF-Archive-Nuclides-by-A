@@ -1,4 +1,4 @@
-# ENSDF-Archive-Nuclides /2004-2026/ ver.2014-10-22
+# ENSDF-Archive-Nuclides /2004-2026/ ver.2015-06-02
 
 ### Introduction
 ENSDF - Evaluated Nuclear Structure Data File: recommended nuclear structure and decay data for known nuclides.\
