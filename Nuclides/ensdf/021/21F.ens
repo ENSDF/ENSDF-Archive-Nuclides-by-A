@@ -1,6 +1,6 @@
- 21F     ADOPTED LEVELS, GAMMAS                                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
- 21F   Q 5684.2    188101.5  1811134.0 21-10344  15    2003AU03                 
+ 21F     ADOPTED LEVELS, GAMMAS                                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
+ 21F   Q 5684.2    188101.5  1811132.7 20-10344  15    2012WA38                 
  21F  c  Populated by {+22}O |b-n decay and {+23}O |b-2n decay.  No level       
  21F 2c  data measured.                                                         
  21F   XA19F(T,P),(T,PG)                                                        
@@ -8,30 +8,33 @@
  21F   XE22NE(D,3HE),(POL D,3HE)                                                
  21F   XG21O B- DECAY                                                           
  21F   XH19F(A,2HE)                                                             
+ 21F   XI208PB(22NE,XG)                                                         
  21F  PN                                                                     6  
  21F   L 0.0         5/2+              4.158 S   20                             
- 21F X L XREF=ADEGH                                                             
+ 21F X L XREF=ADEGHI                                                            
  21F 2 L %B-=100                                                                
- 21F M L MOMM1=3.94 5$MOME2=0.110 22                                            
- 21F  cL MOMM1$ from 2001StZZ                                                   
- 21F  cL MOME2$ from 1999Sa75                                                   
- 21F  cL T$ from 1981Wa06, others: 4.27 s 5 (1963Bu04), 4.34 s 4                
- 21F 2CL  (1965Fo05)                                                            
+ 21F M L MOMM1=3.93 5$MOME2=0.11 2                                              
+ 21F  cL MOMM1,MOME2$From 2011StZZ                                              
+ 21F  cL T$From 1981Wa06, others: 4.27 s {I5} (1963Bu04), 4.34 s {I4}           
+ 21F 2cL (1965Fo05)                                                             
  21F  cL J$L=2 in (d,|t)                                                        
  21F   L 279.93    6 1/2+              6.1 NS    6                              
- 21F X L XREF=ADEGH                                                             
+ 21F X L XREF=ADEGHI                                                            
  21F  cL J$L=0 in (d,|t)                                                        
  21F   G 279.92    6 100       (E2)                                             
  21F B G BE2W=15.7 16                                                           
  21F   L 1100.9    20 1/2-             0.30 FS   6                              
  21F X L XREF=ADE                                                               
  21F  cL J$L=1 in (d,|t)                                                        
- 21F   G 821       2 100                                                        
+ 21F   G 821       2 100       [E1]                                             
+ 21F B G BE1W=5.4 11                                                            
  21F   L 1730.40   6 3/2+              0.05 PS   4                              
  21F X L XREF=ADEGH                                                             
  21F  cL J$L=2 in (d,|t)                                                        
- 21F   G 1450.5    2     22.025                                                 
- 21F   G 1730.28   8    100.025                                                 
+ 21F   G 1450.5    2     22.025 [M1]                                            
+ 21F B G BM1W=0.026 21                                                          
+ 21F   G 1730.28   8    100.025 [M1]                                            
+ 21F B G BM1W=0.07 6                                                            
  21F   L 1754.83   8 (7/2+,9/2+)       2.4 PS    3                              
  21F X L XREF=AGH                                                               
  21F  cL T$From {+7}Li({+18}O,|a|g) (1983Ko01).                                 
@@ -40,8 +43,10 @@
  21F   L 2039.8    123/2-              35 FS     LT                             
  21F X L XREF=AE                                                                
  21F  cL J$L=1 in (d,|t)                                                        
- 21F   G 1759.0    15      32 8                                                 
- 21F   G 2041.1    20    100 8                                                  
+ 21F   G 1759.0    15      32 8 [E1]                                            
+ 21F B G BE1W>0.0011                                                            
+ 21F   G 2041.1    20    100 8  [E1]                                            
+ 21F B G BE1W>0.0023                                                            
  21F   L 2071      2                   55 FS     21                             
  21F X L XREF=A                                                                 
  21F   G 2070.9    20100                                                        
@@ -57,8 +62,10 @@
  21F   L 3517.67   7 (3/2,5/2)+        0.7 PS    LT                             
  21F X L XREF=ADEG                                                              
  21F  cL J$L=2 in (d,{+3}He)                                                    
- 21F   G 1787.16   8       92 4                                                 
- 21F   G 3517.40   10     100 4                                                 
+ 21F   G 1787.16   8       92 4  [M1]                                           
+ 21F B G BM1W>0.0026                                                            
+ 21F   G 3517.40   10     100 4  [M1]                                           
+ 21F B G BM1W>0.00038                                                           
  21F   L 3638.95   12 (3/2+,5/2+)                                               
  21F X L XREF=ADGH                                                              
  21F  cL J$From {+19}F(|a,{+2}He)                                               
@@ -77,7 +84,7 @@
  21F X L XREF=A                                                                 
  21F   L 4572.38   25(3/2,5/2,7/2)+                                             
  21F X L XREF=EG                                                                
- 21F  cL J$L=2 in (d,|t) to 4572+4584, logft=4.60 from (5/2+)                   
+ 21F  CL J$L=2 in (d,|t) to 4572+4584, LOGFT=4.60 from (5/2+)                   
  21F   G 933.2     3      100 4                                                 
  21F   G 4572.2    4       82 4                                                 
  21F   L 4584.0    3 (3/2,5/2)+                                                 
@@ -135,12 +142,12 @@
  21F X L XREF=E                                                                 
  21F  cL J$L=1 in (d,|t)                                                        
                                                                                 
- 21F     21O B- DECAY                  1981AL07                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
+ 21F     21O B- DECAY                  1981AL07                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
  21F  c  {+21}O was produced by the {+9}Be({+18}O,2p|a) reaction,               
- 21F 2c  E({+18}O)=80-110 MeV.  He Jet Recoil Transfer.  |g|g and |b|g          
+ 21F 2c  E({+18}O)=80-110 MeV. He Jet Recoil Transfer. |g|g and |b|g            
  21F 3c  coincidence measurements.                                              
- 21F  CB IB$Calculated assuming no beta feeding to the G.S. IB(GS)=0.4% from    
+ 21F  cB IB$Calculated assuming no beta feeding to the g.s. I|b(g.s.)=0.4% from 
  21F 2cB shell model calculations of Chung and Wildenthal (unpublished)         
  21F 3cB reported in 1981Al07.                                                  
  21O   P 0.0         (5/2+)            3.42 S    10             8110      12    
@@ -183,12 +190,12 @@
  21F S B EAV=    1568 6                                                         
  21F   G 4583.5    3 116     12                                                 
                                                                                 
- 21F     19F(T,P),(T,PG)               1970WA36                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
+ 21F     19F(T,P),(T,PG)               1970WA36                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
  21F  c  {+19}F(t,p|g) E(t)=2.4-3.5 MeV. Doppler Shift measurements.            
  21F  cG E,RI$From coincidence measurements for E>3 MeV (1970Wa36).             
  21F  cL E$Values with |DE=5 keV are from 1962Hi01, corrected for               
- 21F 2cL systematic differences by 1981Al07.  Values with |DE=20 keV            
+ 21F 2cL systematic differences by 1981Al07. Values with |DE=20 keV             
  21F 3cL are from 1964Ho07.                                                     
  21F  cL L$From 1964Ho07                                                        
  21F   L 0.0                                             2                      
@@ -233,10 +240,10 @@
  21F   L 5787      20                                                           
  21F   L 5881      20                                                           
                                                                                 
- 21F     19F(A,2HE)                    1997VO07                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
- 21F  c  1997Vo07: {+19}F(|a,{+2}He) E(|a)=55 MeV.  Detected coincidence        
- 21F 2c  breakup protons with |DE-E telescope.  Measured angular distribution.  
+ 21F     19F(A,2HE)                    1997VO07                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
+ 21F  c  1997Vo07: {+19}F(|a,{+2}He) E(|a)=55 MeV. Detected coincidence         
+ 21F 2c  breakup protons with |DE-E telescope. Measured angular distribution.   
  21F 3c  DWBA analysis.                                                         
  21F   L 0                                                                      
  21F   L 300          1/2+                             0                        
@@ -248,9 +255,9 @@
  21F   L 8090         (3/2,5/2)+                       2                        
  21F   L 8820         (3/2,5/2)+                       2                        
                                                                                 
- 21F     22NE(D,3HE),(POL D,3HE)       1981MA24                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
- 21F  c  {+22}Ne(d,{+3}He) E=52 MeV.  Enriched target. DWBA analysis.           
+ 21F     22NE(D,3HE),(POL D,3HE)       1981MA24                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
+ 21F  c  {+22}Ne(d,{+3}He) E=52 MeV. Enriched target. DWBA analysis.            
  21F   L 0            5/2+                             2        2.52            
  21F   L 280          1/2+                             0        0.67            
  21F   L 1101         1/2-                             1        3.07            
@@ -269,9 +276,9 @@
  21F   L 8560         (1/2,3/2)-                       1        0.35           ?
  21F   L 9430         (1/2,3/2)-                       1        0.40           ?
                                                                                 
- 21F     22NE(T,A)                     1961SI03                  04NDS    200412
- 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 103, 269 (2004)$CUT=30-Sep-2003$    
- 21F  c  1961Si03: {+22}Ne(t,|a) E(t)=2.62 MeV.  Magnetic Spectrometer.         
+ 21F     22NE(T,A)                     1961SI03                  ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
+ 21F  c  1961Si03: {+22}Ne(t,|a) E(t)=2.62 MeV. Magnetic Spectrometer.          
  21F   L 0                                                                      
  21F   L 285       18                                                           
  21F   L 1104      18                                                           
@@ -283,4 +290,18 @@
  21F   L 3977      25                                                           
  21F   L 4056      25                                                           
  21F   L 4158      25                                                           
+                                                                                
+ 21F     208PB(22NE,XG)                2012BO09,2013BO07         ENSDF    201503
+ 21F   H TYP=FUL$AUT=R.B. FIRESTONE$CUT=15-Jan-2015$CIT=ENSDF$                  
+ 21F  c  {+22}Ne beam at E=128 MeV provided by the PIAVEALPI accelerator        
+ 21F  c  complex. Target=300 |mg/cm{+2} {+208}Pb sandwiched between two layers  
+ 21F 2c  of 10 and 15 |mg/cm{+2} {+12}C. Measured mass spectra, total kinetic   
+ 21F 3c  energy loss spectra (TKEL), angular distribution, E|g, I|g,            
+ 21F 4c  (particle)|g-coin, differential cross sections using the PRISMA        
+ 21F 5c  magnetic spectrometer and the |g-array CLARA consisting of 21 HPGe     
+ 21F 6c  clover detectors at the Legnaro National Laboratories of INFN.         
+ 21F  cL J$From Adopted Levels of {+21}F in ENSDF database                      
+ 21F   L 0            5/2+                                                      
+ 21F   L 280          1/2+                                                      
+ 21F   G 280                                                                    
                                                                                 
