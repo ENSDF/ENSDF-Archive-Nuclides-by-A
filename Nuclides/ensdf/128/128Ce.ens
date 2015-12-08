@@ -1,605 +1,620 @@
-128CE    ADOPTED LEVELS, GAMMAS                                  01NDS    200112
-128CE  H TYP=ERR$AUT=J. Tuli$DAT=30-Jan-2008$COM=Corrected T1/2(207),BE2W$      
-128CE  H TYP=FUL$AUT=M. KANBE, K. KITAO$CIT=NDS 94, 227 (2001)$CUT=1-Sep-2000$  
-128CE  Q -9.20E3   4 1.163E4 4 4.93E3  4 1.13E3  3     2012WA38                 
-128CE CQ Note: Current evaluation has used the following Q record               
-128CE  Q -9.25E+3  501.169E+4424.77E+3 371.10E+3 30    1995AU04                 
+128CE    ADOPTED LEVELS, GAMMAS                                  15NDS    201510
+128CE  H TYP=FUL$AUT=ZOLTAN ELEKES AND JANOS TIMAR$CIT=NDS 129, 191 (2015)$     
+128CE2 H CUT=28-Feb-2015$                                                       
+128CE  Q -9200     40 11630  40 4930   40 1130    30   2012Wa38                 
+128CE CQ $S(2N)=20860 40,  S(2P)=7440 30 (2012Wa38)                             
+128CE CG E$From (HI,XNG), unless otherwise noted                                
+128CE CG E(L)$From 128PR EC decay                                               
+128CE CG E(M)$weighted average from 128PR EC decay and (HI,XNG)                 
+128CE CG M$From (HI,XNG)                                                        
+128CE CL E$From a least-squares fit to the adopted E|g's by the evaluator       
+128CE CL J$From assignment to a band in addition to the argument given, except  
+128CE2CL for levels populated by 128PR EC decay                                 
+128CE CL J(G)$J=(8-) was given by authors as that of the bandhead at 1247 KEV,  
+128CE2CL but it is not established                                              
+128CE CL T$From (HI,XNG), unless otherwise noted                                
+128CE CL $Quasiparticle labels used in band configuration assignments, with     
+128CE2CL main components:                                                       
+128CE cL $a: |n{-7/2}[523], |a=-1/2                                             
+128CE cL $b: |n{-7/2}[523], |a=+1/2                                             
+128CE cL $e: |n{-5/2}[402], |a=+1/2                                             
+128CE cL $f: |n{-5/2}[402], |a=-1/2                                             
+128CE cL $A: |p{-3/2}[541], |a=-1/2                                             
+128CE cL $B: |p{-3/2}[541], |a=+1/2                                             
+128CE cL $C: |p{-1/2}[550], |a=-1/2                                             
+128CE cL $D: |p{-1/2}[550], |a=+1/2                                             
+128CE cL $E: |p{-1/2}[420], |a=+1/2                                             
+128CE cL $F: |p{-1/2}[420], |a=-1/2                                             
+128CE cL $G: |p{-3/2}[422], |a=+1/2                                             
+128CE cL $H: |p{-3/2}[422], |a=-1/2                                             
+128CE CL BAND(A)$GAMMA band, ALPHA=1                                            
+128CE CL BAND(B)$GAMMA band, ALPHA=0                                            
+128CE CL BAND(C)$possible BETA band with coupled AB configuration above spin 12 
+128CE cL BAND(D)$possible triaxial ab band                                      
+128CE cL BAND(E)$g.s. band                                                      
+128CE cL BAND(F)$AB band                                                        
+128CE cL BAND(H)$possible AFef band                                             
+128CE cL BAND(I)$possible AF band                                               
+128CE cL BAND(J)$possible AFBC band                                             
+128CE cL BAND(K)$possible AH band                                               
+128CE cL BAND(P)$possible AG band                                               
+128CE cL BAND(Q)$possible ae band                                               
+128CE cL BAND(R)$possible af band                                               
+128CE CG MR$From (HI,XNG), unless otherwise noted                               
+128CE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.10 FOR E2/M1, MR=1.00 FOR     
+128CE2CG E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                        
+128CE D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
 128CE  XA128PR EC DECAY                                                         
 128CE  XB(HI,XNG)                                                               
-128CE CL BAND(A)   QUASI GAMMA BAND 1, (PI,ALPHA)=(+,1)                         
-128CE CL BAND(B)   QUASI GAMMA BAND 2, (PI,ALPHA)=(+,0)                         
-128CE CL BAND(C)   2-QUASIPROTON BAND, (PI,ALPHA)=(+,0)                         
-128CE CL BAND(D)   GROUND STATE superband, (PI,ALPHA)=(+,1)                     
-128CE CL BAND(E)   GROUND STATE BAND, (PI,ALPHA)=(+,0)                          
-128CE CL BAND(F)   GROUND STATE superband, (PI,ALPHA)=(+,0)                     
-128CE CL BAND(G)   2-quasiproton BAND, (PI,ALPHA)=(-,0)                         
-128CE CL BAND(H)   4-QUASIPROTON NEGATIVE PARITY BAND                           
-128CE CL BAND(I)   2-quasiproton BAND, (PI,ALPHA)=(-,1)                         
-128CE CL BAND(J)   4-QUASIPROTON NEGATIVE PARITY BAND                           
-128CE CL BAND(K)   2-quasiproton BAND, (PI,ALPHA)=(-,1)                         
-128CE CL BAND(P)   2-quasiproton BAND, (PI,ALPHA)=(-,0)                         
-128CE CL BAND(Q)   2-QUASINEUTRON BAND, (PI,ALPHA)=(-,0)                        
-128CE CL BAND(R)   2-QUASINEUTRON BAND, (PI,ALPHA)=(-,1)                        
-128CE CL E         From a least-squares fit to the adopted E(G's) by            
-128CE2CL the evaluators                                                         
-128CE CL J         From assignment to a band in addition to the argument        
-128CE2CL given, except for levels populated by 128PR EC decay                   
-128CE CL J(G)      J=(8-) was given by authors as that of the bandhead          
-128CE2CL at 1247 KEV, but it is not established                                 
-128CE CL T         From (HI,XNG), unless otherwise noted                        
-128CE CG E         From (HI,XNG), unless otherwise noted                        
-128CE CG E(L)      From 128PR EC decay                                          
-128CE CG E(M)      Weighted av from 128PR EC decay and (HI,XNG)                 
-128CE CG M         From (HI,XNG)                                                
 128CE PN                                                                     6  
-128CE  L 0.0         0+                3.93 M    2                          E   
-128CE CL T         weighted av of 4.0 M 1 (2000LI08), 4.1 M 3 (1997HA30) and    
-128CE2CL 3.925 M 21 (1997AS05)                                                  
+128CE  L 0.0          0+                3.93 M    2                         E   
 128CEX L XREF=AB                                                                
 128CE2 L %EC+%B+=100                                                            
-128CE  L     207.09182+                0.30 NS    3                         E   
+128CE CL T$from 2012Au07                                                        
+128CE  L 207.09    18 2+                0.30 NS   3                         E   
 128CEX L XREF=AB                                                                
-128CE CL J         stretched E2 G to 0+                                         
-128CE  G 207.13    19100       E2                       0.164               M   
-128CEB G BE2W=1.11E+2 12                                                        
-128CE  L     606.77234+                8.0 PS    +18-14                     E   
+128CE CL J$stretched E2 G to 0+                                                 
+128CE  G 207.13    19 100       E2                      0.1634                  
+128CEF G FLAG=M                                                                 
+128CEB G BE2W=111 12                                                            
+128CE  L 606.77    23 4+                8.0 PS   +18-14                     E   
 128CEX L XREF=AB                                                                
-128CE CL J         stretched E2 G to 4+                                         
-128CE  G 399.63    17100       E2                       0.0204              M   
+128CE CL J$stretched E2 G to 4+                                                 
+128CE  G 399.63    17 100       E2                      0.0203                  
+128CEF G FLAG=M                                                                 
 128CEB G BE2W=1.8E+2 4                                                          
-128CE  L      869.4 32+                                                     B   
+128CE  L 869.4     3  2+                                                    B   
 128CEX L XREF=AB                                                                
-128CE CL J         G to 0+, G from 4+                                           
-128CE  G 662.3     3 100     18                                             M   
-128CE  G 869.4     5 56      11                                                 
-128CE  L     1052.4 4(3,4+)                                                     
+128CE CL J$G to 0+, G from 4+                                                   
+128CE  G 662.3     3  100    18                                                 
+128CEF G FLAG=M                                                                 
+128CE  G 869.4     5  56     11                                                 
+128CE  L 1052.4    4  0+                                                        
 128CEX L XREF=A                                                                 
-128CE CL J         G to 2+, strong B+EC feeding from 4-                         
-128CE  G 845.3     3 100                                                    L   
-128CE  G 1052      1 0.06    2 E0                                               
-128CE  L     1138.5 33+                                                     A   
+128CE CL J$E0 transition to 0+, disagreement with strong B+EC feeding from      
+128CE2CL 4,5,6                                                                  
+128CE  G 845.3     3  100.0  18                                                 
+128CEF G FLAG=L                                                                 
+128CE  G 1052      1  0.06   2  E0                                              
+128CE  L 1138.5    3  3+                                                    A   
 128CEX L XREF=AB                                                                
-128CE CL J         M1+E2 G to 2+, no G to 0+                                    
-128CE  G 531.5     5 7.1     21                                                 
-128CE  G 931.6     3 100     8 M1+E2     4.2     +24-15                     M   
-128CE  L     1157.1 36+                2.0 PS    +13-10                     E   
+128CE CL J$M1+E2 G to 2+, no G to 0+                                            
+128CE  G 531.5     5  7.1    21                                                 
+128CE  G 931.6     3  100    8  M1+E2     4.2    +24-150.002418                 
+128CEF G FLAG=M                                                                 
+128CE  L 1157.1    3  6+                1.49 PS   35                        E   
 128CEX L XREF=AB                                                                
-128CE CL J         stretched E2 G to 4+                                         
-128CE  G 550.39    17100       E2                                           M   
-128CEB G BE2W=1.5E+2 10                                                         
-128CE  L     1306.0 42+                                                         
+128CE CL J$stretched E2 G to 4+                                                 
+128CE  G 550.39    17 100       E2                     0.00834                  
+128CEF G FLAG=M                                                                 
+128CEB G BE2W=1.9E+2 5                                                          
+128CE  L 1306.0    4  2+                                                        
 128CEX L XREF=A                                                                 
-128CE CL J         G's to 0+, 4+                                                
-128CE  G 699.4     4 38      14                                             L   
-128CE  G 1099.0    4 100     14                                             L   
-128CE  G 1305      1                                                        L   
-128CE  L     1312.1 34+                                                     B   
+128CE CL J$G's to 0+, 4+                                                        
+128CE  G 699.4     4  38     17                                                 
+128CEF G FLAG=L                                                                 
+128CE  G 1099.0    4  100    14                                                 
+128CEF G FLAG=L                                                                 
+128CE  G 1305      1                                                            
+128CEF G FLAG=L                                                                 
+128CE  L 1312.1    3  4+                                                    B   
 128CEX L XREF=AB                                                                
-128CE CL J         DJ=0 M1+E2 G to 4+                                           
-128CE  G 442.9     5 20      3                                                  
-128CE  G 705.3     2 100     7 M1+E2                                        M   
-128CE  G 1105.0    5 18      3                                                  
-128CE  L     1663.4 45+                                                     A   
+128CE CL J$DJ=0 M1+E2 G to 4+                                                   
+128CE  G 442.9     5  20     3                                                  
+128CE  G 705.3     2  100    7  M1+E2                  0.00664                  
+128CEF G FLAG=M                                                                 
+128CE  G 1105.0    5  18     3                                                  
+128CE  L 1663.4    4  5+                                                    A   
 128CEX L XREF=B                                                                 
-128CE CL J         DJ=1 G to 4+, G to (3)+, no G to 2+                          
-128CE  G 525.2     5 88      8                                                  
-128CE  G 1056.4    5 100     9 D+Q                                              
-128CE  L     1700.7 4                                                           
+128CE CL J$DJ=1 G to 4+, G to (3)+, no G to 2+                                  
+128CE  G 525.2     5  88     8                                                  
+128CE  G 1056.4    5  100    9  D+Q                                             
+128CE  L 1700.7    4                                                            
 128CEX L XREF=AB                                                                
-128CE  G 1093.9    3 100                                                    M   
-128CE  L     1819.3 38+                0.46 PS   7                          E   
+128CE  G 1093.9    3  100                                                       
+128CEF G FLAG=M                                                                 
+128CE  L 1819.3    3  8+                0.46 PS   7                         E   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 6+                                         
-128CE  G 662.2     2 100       E2                                               
+128CE CL J$stretched E2 G to 6+                                                 
+128CE  G 662.2     2  100       E2                     0.00520                  
 128CEB G BE2W=2.5E+2 4                                                          
-128CE  L     1847.1 46+                                                     B   
+128CE  L 1847.1    4  6+                                                    B   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 4+                                                      
-128CE  G 534.9     5 100     5                                                  
-128CE  G 690.1     5 25      3                                                  
-128CE  L     1888.8 45-                                                     I   
+128CE CL J$G to 4+                                                              
+128CE  G 534.9     5  100    5                                                  
+128CE  G 690.1     5  25     3                                                  
+128CE  L 1888.8    4  5-                                                    I   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 4+, G from 7-                                           
-128CE  G 731.8     4 100     4 D                                            M   
-128CE  G 1282.0    5 9.4     14                                                 
-128CE  L     1979.5 44(-)                                                   P   
+128CE CL J$G to 4+, G from 7-                                                   
+128CE  G 731.8     4  100    4  D                                               
+128CEF G FLAG=M                                                                 
+128CE  G 1282.0    5  9.4    14                                                 
+128CE  L 1979.5    4  4(-)                                                  P   
 128CEX L XREF=AB                                                                
-128CE CL J         DJ=0,1 G to 4+, G from 6(-)                                  
-128CE  G 1372.7    3 100       D                                            M   
-128CE  L     2177.1 46+                                                     C   
+128CE CL J$DJ=0,1 G to 4+, G from 6(-)                                          
+128CE  G 1372.7    3  100       D                                               
+128CEF G FLAG=M                                                                 
+128CE  L 2177.1    4  6+                                                    C   
 128CEX L XREF=B                                                                 
-128CE CL J         DJ=0,1 G to 6+, G to 4+, no G to 3+                          
-128CE  G 1020.2    5 100     9 D+Q                                              
-128CE  G 1570.0    5 52      7                                                  
-128CE  L     2240.5 3(5-)                                                       
+128CE CL J$DJ=0,1 G to 6+, G to 4+, no G to 3+                                  
+128CE  G 1020.2    5  100    9  D+Q                                             
+128CE  G 1570.0    5  52     7                                                  
+128CE  L 2240.5    3  (5-)                                                      
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G from 6-, no G to 8+                                  
-128CE  G 351.8     5 57      12                                                 
-128CE  G 393.6     5 29      4                                                  
-128CE  G 576.9     5 19      6                                                  
-128CE  G 928.4     5 50      9                                                  
-128CE  G 1083.4    5 39      6                                                  
-128CE  G 1633.7    5 100     7                                                  
-128CE  L     2244.7 47-                                                     I   
+128CE CL J$M1+E2 G from 6-, no G to 8+                                          
+128CE  G 351.8     5  57     12                                                 
+128CE  G 393.6     5  29     4                                                  
+128CE  G 576.9     5  19     6                                                  
+128CE  G 928.4     5  50     9                                                  
+128CE  G 1083.4    5  39     6                                                  
+128CE  G 1633.7    5  100    7                                                  
+128CE  L 2244.7    4  7-                                                    I   
 128CEX L XREF=B                                                                 
-128CE CL J         E1 G to 8+, E1 G to 6+                                       
-128CE  G 355.9     5 100     4                                                  
-128CE  G 425.1     5 85      4 E1                                               
-128CE  G 1087.5    5 12.8    13E1                                               
-128CE  L     2285.9 55-                                                     R   
+128CE CL J$E1 G to 8+, E1 G to 6+                                               
+128CE  G 355.9     5  100    4                                                  
+128CE  G 425.1     5  85     4  E1                     0.00524                  
+128CE  G 1087.5    5  12.8   13 E1                     7.23E-4                  
+128CE  L 2286.0    5  5-                                                    R   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G from 6-, no G to 8+                                  
-128CE  G 1128.7    5 100                                                        
-128CE  L     2298.3 67+                                                     A   
+128CE CL J$M1+E2 G from 6-, no G to 8+                                          
+128CE  G 1128.7    5  100                                                       
+128CE  L 2298.3    6  7+                                                    A   
 128CEX L XREF=B                                                                 
-128CE CL J         G to (5)+, no G to 4+                                        
-128CE  G 634.9     5 100                                                        
-128CE  L     2332.5 46(-)                                                   P   
+128CE CL J$G to (5)+, no G to 4+                                                
+128CE  G 634.9     5  100                                                       
+128CE  L 2332.5    4  6(-)                                                  P   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 4-, DJ=2 G from 8(-)                                    
-128CE  G 352.7     5 51      3                                                  
-128CE  G 1175.3    5 100     5 D                                                
-128CE  L     2369.6 6                                                           
+128CE CL J$G to 4-, DJ=2 G from 8(-)                                            
+128CE  G 352.7     5  51     3                                                  
+128CE  G 1175.3    5  100    5  D                                               
+128CE  L 2369.6    6                                                            
 128CEX L XREF=B                                                                 
-128CE  G 1212.5    5 100                                                        
-128CE  L     2384.6 46-                                                     Q   
+128CE  G 1212.5    5  100                                                       
+128CE  L 2384.6    4  6-                                                    Q   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G to 5-, DJ=2 G to 4-                                  
-128CE  G 98.5      5 26      5 M1+E2     -0.18   10      1.28  4                
-128CE  G 144.0     5 36      5 M1+E2     -0.45   20     0.452 19                
-128CE  G 405.1     5 100     9 (E2)                     0.0196                  
-128CE  G 495.8     5 97      14                                                 
-128CE  G 537.5     5 36      8                                                  
-128CE  G 721.5     5 15      7                                                  
-128CE  G 1227.7    5 66      8 (E1)                                             
-128CE  L     2417.5 6                                                       G   
+128CE CL J$M1+E2 G to 5-, DJ=2 G to 4-                                          
+128CE  G 98.5      5  26     5  M1+E2     -0.18  10     1.27  5                 
+128CE  G 144.0     5  36     5  M1+E2     -0.45  20     0.447 21                
+128CE  G 405.1     5  100    9  (E2)                    0.0195                  
+128CE  G 495.8     5  97     14                                                 
+128CE  G 537.5     5  36     8                                                  
+128CE  G 721.5     5  15     7                                                  
+128CE  G 1227.7    5  66     8  (E1)                   6.22E-4                  
+128CE  L 2466.3    5  8+                                                    B   
 128CEX L XREF=B                                                                 
-128CE  G 598.2     5 100                                                        
-128CE  L     2466.3 58+                                                     B   
+128CE CL J$G to 6+, DJ=0 G to 8+                                                
+128CE  G 619.2     5  100    6                                                  
+128CE  G 647.4     5  68     5  (M1+E2)                0.00818                  
+128CE  L 2519.7    4  7-                                                    K   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 6+, DJ=0 G to 8+                                        
-128CE  G 619.2     5 100     6                                                  
-128CE  G 647.4     5 68      5 (M1+E2)                                          
-128CE  L     2519.7 47-                                                     K   
+128CE CL J$E1 G to 6+, G to 8+                                                  
+128CE  G 275.0     5  11     3                                                  
+128CE  G 700.3     5  21     6                                                  
+128CE  G 1362.5    5  100    6  E1                     6.00E-4                  
+128CE  L 2530.5    4  10+               0.31 PS   7                         E   
 128CEX L XREF=B                                                                 
-128CE CL J         E1 G to 6+, G to 8+                                          
-128CE  G 275.0     5 11      3                                                  
-128CE  G 700.3     5 21      6                                                  
-128CE  G 1362.5    5 100     6 E1                                               
-128CE  L     2530.5 410+               2.4 PS    4                          E   
+128CE CL J$stretched E2 G to 8+                                                 
+128CE  G 711.1     2  100       E2                     0.00437                  
+128CEB G BE2W=2.6E+2 6                                                          
+128CE  L 2586.1    5  7-                                                    R   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 8+                                         
-128CE  G 711.1     2 100       E2                                               
-128CEB G BE2W=34 6                                                              
-128CE  L     2586.1 57-                                                     R   
+128CE CL J$M1+E2 G 6-, G to 6+                                                  
+128CE  G 201.6     5  100    3  M1+E2     -0.05  10     0.167 3                 
+128CE  G 300.1     5  3.6    12                                                 
+128CE  L 2659.0    4  8+                                                    C   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G 6-, G to 6+                                          
-128CE  G 201.6     5 100     3 M1+E2     -0.05   10     0.169                   
-128CE  G 300.1     5 3.6     12                                                 
-128CE  L     2659.0 48+                                                     C   
-128CEX L XREF=B                                                                 
-128CE  G 481.7     5 100     10                                                 
+128CE  G 481.7     5  100    10                                                 
 128CE  G 839                                                                    
-128CE  G 1502.2    5 100     9                                                  
-128CE  L     2700.4 48-                                                     P   
+128CE  G 1502.2    5  100    9                                                  
+128CE  L 2700.4    4  8-                                                    P   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G to 7-, DJ=0 G to 8+                                  
-128CE  G 180.6     5 4.9     14                                                 
-128CE  G 368.0     5 100     6 Q                                                
-128CE  G 455.7     5 48      5 M1+E2                    0.017  3                
-128CE  G 881.3     5 80      7 D                                                
-128CE  L     2735.3 49-                                                     I   
+128CE CL J$M1+E2 G to 7-, DJ=0 G to 8+                                          
+128CE  G 180.6     5  4.9    14                                                 
+128CE  G 368.0     5  100    6  Q                                               
+128CE  G 455.7     5  48     5  M1+E2                   0.0196                  
+128CE  G 881.3     5  80     7  D                                               
+128CE  L 2735.3    4  9-                                                    I   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 7-                                                      
+128CE CL J$G to 7-                                                              
 128CE  G 205                                                                    
-128CE  G 490.6     2 100                                                        
+128CE  G 490.6     2  100                                                       
 128CE  G 917                                                                    
-128CE  L     2812.0 58-                                                     Q   
+128CE  L 2812.0    5  8-                                                    Q   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G to 7-, G to 6-                                       
-128CE  G 226.0     5 100     4 M1+E2     -0.12   10     0.124                   
-128CE  G 427.6     5 16.8    2                                                  
-128CE  G 479.2     5 3.5     17                                                 
-128CE  L     2859.6 59-                                                     K   
+128CE CL J$M1+E2 G to 7-, G to 6-                                               
+128CE  G 226.0     5  100    4  M1+E2     -0.12  10     0.122519                
+128CE  G 427.6     5  16.8   20                                                 
+128CE  G 479.2     5  3.5    17                                                 
+128CE  L 2859.6    5  9-                                                    K   
 128CEX L XREF=B                                                                 
-128CE CL J         E1 G to 8+, G to 7-                                          
-128CE  G 339.8     5 96      8                                                  
-128CE  G 1040.3    5 100     7 E1                                               
-128CE  L     2869.9 610+                                                        
+128CE CL J$E1 G to 8+, G to 7-                                                  
+128CE  G 339.8     5  96     8                                                  
+128CE  G 1040.3    5  100    7  E1                     7.85E-4                  
+128CE  L 2869.9    6  10+                                                       
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 8+                                         
-128CE  G 339.3     5 63      6                                                 ?
-128CE  G 1050.6    5 100     8 E2                                               
-128CE  L     2974.6 6                                                           
+128CE CL J$stretched E2 G to 8+                                                 
+128CE  G 339.3     5  63     6                                                 ?
+128CE  G 1050.6    5  100    8  E2                     0.00182                  
+128CE  L 2974.6    6                                                            
 128CEX L XREF=B                                                                 
-128CE  G 1155.3    5 100                                                        
-128CE  L     3001.3 89+                                                     A   
+128CE  G 1155.3    5  100                                                       
+128CE  L 3001.3    8  9+                                                    A   
 128CEX L XREF=B                                                                 
-128CE  G 703.0     5 100                                                        
-128CE  L     3014.7 8                                                       G   
+128CE  G 703.0     5  100                                                       
+128CE  L 3086.5    5  9-                                                    R   
 128CEX L XREF=B                                                                 
-128CE  G 597.2     5 100                                                        
-128CE  L     3086.5 59-                                                     R   
+128CE CL J$M1+E2 G to 8-, G to 7-                                               
+128CE  G 274.4     5  100    5  M1+E2     -0.09  6      0.0728                  
+128CE  G 500.5     5  6      3                                                  
+128CE  L 3106.5    4  12+               1.7 PS    5                         F   
 128CEX L XREF=B                                                                 
-128CE CL J         M1+E2 G to 8-, G to 7-                                       
-128CE  G 274.4     5 100     5 M1+E2     -0.09   6      0.0737 1                
-128CE  G 500.5     5 6       3                                                  
-128CE  L     3106.5 412+               1.7 PS    5                          F   
-128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 10+                                        
-128CE  G 576.0     2 100       E2                                               
+128CE CL J$stretched E2 G to 10+                                                
+128CE  G 576.0     2  100       E2                     0.00740                  
 128CEB G BE2W=1.4E+2 4                                                          
-128CE  L     3130.0 610-                                                    P   
+128CE  L 3130.0    6  10-                                                   P   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 8-                                         
-128CE  G 270.4     5 24      2                                                  
-128CE  G 429.6     5 100     5 E2                       0.0165                  
-128CE  L     3131.6 7(10+)                                                      
+128CE CL J$stretched E2 G to 8-                                                 
+128CE  G 270.4     5  24.3   19                                                 
+128CE  G 429.6     5  100    5  E2                     0.01649                  
+128CE  L 3131.6    7  (10+)                                                     
 128CEX L XREF=B                                                                 
-128CE CL J         G to 10+                                                     
-128CE  G 601.1     5 100                                                        
-128CE  L     3143.6 610+                                                    B   
+128CE CL J$G to 10+                                                             
+128CE  G 601.1     5  100                                                       
+128CE  L 3143.6    6  10+                                                   B   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 8+                                                      
-128CE  G 677.8     5 100                                                        
-128CE  L     3269.1 510+                                                    C   
+128CE CL J$G to 8+                                                              
+128CE  G 677.8     5  100                                                       
+128CE  L 3269.1    5  10+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G 610.0     5 100     7                                                  
-128CE  G 802.8     5 36      5                                                  
-128CE  L     3323.9 711-                                                    I   
+128CE  G 610.0     5  100    7                                                  
+128CE  G 802.8     5  36     5                                                  
+128CE  L 3323.9    7  11-                                                   I   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 9-                                         
-128CE  G 588.7     5 100       E2                                               
-128CE  L     3383.2 7(11-)                                                  K   
+128CE CL J$stretched E2 G to 9-                                                 
+128CE  G 588.7     5  100       E2                     0.00700                  
+128CE  L 3383.2    7  (11-)                                                 K   
 128CEX L XREF=B                                                                 
-128CE  G 523.6     5 100                                                        
-128CE  L     3397.6 610-                                                    Q   
+128CE  G 523.6     5  100                                                       
+128CE  L 3397.7    6  10-                                                   Q   
 128CEX L XREF=B                                                                 
-128CE CL J         G's to 8-, 9-                                                
-128CE  G 311.1     5 100     6                                                  
-128CE  G 585.7     5 63      16                                                 
-128CE  L     3478.0 5 12+                                                   D   
+128CE CL J$G's to 8-, 9-                                                        
+128CE  G 311.1     5  100    6                                                  
+128CE  G 585.7     5  63     16                                                 
+128CE  L 3478.0    5  12+                                                   D   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 to 10+                                          
-128CE  G 371.5     5 21      3 D                                                
-128CE  G 947.2     5 100     8 E2                                               
-128CE  L     3585.0 8(12+)                                                      
+128CE CL J$stretched E2 to 10+                                                  
+128CE  G 371.5     5  21     3  D                                               
+128CE  G 947.2     5  100    8  E2                     0.00227                  
+128CE  L 3585.0    8  (12+)                                                     
 128CEX L XREF=B                                                                 
-128CE  G 453.4     5 100                                                        
-128CE2 G FL=3131.6                                                              
-128CE  L     3666.4 514+               1.5 PS    4                          F   
+128CE  G 453.4     5  100                                                       
+128CEL G FL=3131.6                                                              
+128CE  L 3666.4    5  14+               1.5 PS    4                         F   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 12+                                        
-128CE  G 559.9     2 100       E2                                               
+128CE CL J$stretched E2 G to 12+                                                
+128CE  G 559.9     2  100       E2                     0.00797                  
 128CEB G BE2W=1.8E+2 5                                                          
-128CE  L     3676.810                                                       G   
+128CE  L 3722.9    6  11-                                                   R   
 128CEX L XREF=B                                                                 
-128CE  G 662.1     5 100                                                        
-128CE  L     3722.9 611-                                                    R   
+128CE CL J$G's to 9-, 10-                                                       
+128CE  G 325.2     5  81     8                                                  
+128CE  G 636.4     5  100    12                                                 
+128CE  L 3727.1    8  12-                                                   P   
 128CEX L XREF=B                                                                 
-128CE CL J         G's to 9-, 10-                                               
-128CE  G 325.2     5 81      8                                                  
-128CE  G 636.4     5 100     12                                                 
-128CE  L     3727.1 812-                                                    P   
+128CE CL J$Q G to 10-                                                           
+128CE  G 597.1     5  100       Q                                               
+128CEL G FL=3130.0                                                              
+128CE  L 3809.5    7  (12+)                                                 B   
 128CEX L XREF=B                                                                 
-128CE CL J         Q G to 10-                                                   
-128CE  G 597.1     5 100       Q                                                
-128CE2 G FL=3130.0                                                              
-128CE  L     3809.5 7(12+)                                                  B   
+128CE CL J$G to 10+                                                             
+128CE  G 666.2     5  100                                                       
+128CE  L 3965.8    8  (13-)                                                 I   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 10+                                                     
-128CE  G 666.2     5 100                                                        
-128CE  L     3965.8 813-                                                    I   
-128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to (11-)                                      
-128CE  G 641.9     5 100       E2                                               
-128CE  L     3996.3 612+                                                    C   
+128CE CL J$stretched E2 G to (11-)                                              
+128CE  G 641.9     5  100       E2                     0.00562                  
+128CE  L 3996.3    6  12+                                                   C   
 128CEX L XREF=B                                                                 
 128CE  G 517                                                                    
-128CE  G 727.2     5 100       Q                                                
+128CE  G 727.2     5  100       Q                                               
 128CE  G 853                                                                    
-128CE  L     4086.2 712-                                                    Q   
+128CE  L 4086.2    7  12-                                                   Q   
 128CEX L XREF=B                                                                 
-128CE CL J         G's G to 10-, 11-                                            
-128CE  G 363.0     5 67      LT                                                 
-128CE  G 688.6     5 100     20                                                 
-128CE  L     4102.4 9(13-)                                                  K   
+128CE CL J$G's G to 10-, 11-                                                    
+128CE  G 363.0     5  67     LT                                                 
+128CE  G 688.6     5  100    20                                                 
+128CE  L 4102.4    9  (13-)                                                 K   
 128CEX L XREF=B                                                                 
-128CE  G 719.2     5 100                                                        
-128CE  L     4120.8 7                                                           
+128CE  G 719.2     5  100                                                       
+128CE  L 4120.8    7                                                            
 128CEX L XREF=B                                                                 
-128CE  G 1014.3    5 100                                                        
-128CE  L     4281.6 714+               0.90 PS   14                         D   
+128CE  G 1014.3    5  100                                                       
+128CE  L 4281.6    7  14+               0.90 PS   14                        D   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 12+                                                     
+128CE CL J$G to 12+                                                             
 128CE  G 615                                                                    
-128CE  G 803.7     5 100                                                        
-128CE  L     4356.8 716+                                                    F   
+128CE  G 803.7     5  100                                                       
+128CE  L 4356.8    7  16+                                                   F   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 14+                                        
-128CE  G 690.2     5 100       E2                                               
-128CE  L     4404.6 713-                                                    R   
+128CE CL J$stretched E2 G to 14+                                                
+128CE  G 690.2     5  100       E2                     0.00470                  
+128CE  L 4404.6    7  13-                                                   R   
 128CEX L XREF=B                                                                 
-128CE CL J         G's to 11-, 13-                                              
-128CE  G 318.0     5 60      LT                                                 
-128CE  G 682.0     5 100     16                                                 
-128CE  L     4427.811                                                       G   
+128CE CL J$G's to 11-, 13-                                                      
+128CE  G 318.0     5  60     LT                                                 
+128CE  G 682.0     5  100    16                                                 
+128CE  L 4476.5    9  14-                                                   P   
 128CEX L XREF=B                                                                 
-128CE  G 751.0     5 100       E2                                               
-128CE  L     4476.5 914-                                                    P   
+128CE CL J$stretched E2 to 12-                                                  
+128CE  G 749.4     5  100       E2                     0.00386                  
+128CE  L 4544.0    9  (14+)                                                 B   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 to 12-                                          
-128CE  G 749.4     5 100       E2                                               
-128CE  L     4544.0 9(14+)                                                  B   
+128CE CL J$G to 12+                                                             
+128CE  G 734.5     5  100                                                       
+128CE  L 4595.0    6  14+                                                   C   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 12+                                                     
-128CE  G 734.5     5 100                                                        
-128CE  L     4595.0 614+                                                    C   
-128CEX L XREF=B                                                                 
-128CE  G 598.4     5 100       Q                                                
+128CE  G 598.4     5  100       Q                                               
 128CE  G 787                                                                    
 128CE  G 929                                                                    
-128CE  L     4688.1 915-                                                    I   
+128CE  L 4688.1    9  15-                                                   I   
 128CEX L XREF=B                                                                 
-128CE CL J         stretched E2 G to 13-                                        
-128CE  G 722.4     5 100       E2                                               
-128CE  L     4791.8 8(14-)                                                  Q   
+128CE CL J$stretched E2 G to 13-                                                
+128CE  G 722.4     5  100       E2                     0.00421                  
+128CE  L 4791.8    8  (14-)                                                 Q   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 12-                                                     
-128CE  G 705.6     5 100                                                        
-128CE  L     4846.8 7                                                           
+128CE CL J$G to 12-                                                             
+128CE  G 705.6     5  100                                                       
+128CE  L 4846.8    7                                                            
 128CEX L XREF=B                                                                 
-128CE  G 1180.4    5 100                                                        
-128CE  L     4935.610(15-)                                                  K   
+128CE  G 1180.4    5  100                                                       
+128CE  L 4935.6    10 (15-)                                                 K   
 128CEX L XREF=B                                                                 
-128CE  G 833.2     5 100                                                        
-128CE  L     5069.1 7                                                           
+128CE  G 833.2     5  100                                                       
+128CE  L 5069.1    7                                                            
 128CEX L XREF=B                                                                 
-128CE  G 1402.7    5 100                                                        
-128CE  L     5072.7 9(15-)                                                  R   
+128CE  G 1402.7    5  100                                                       
+128CE  L 5072.7    9  (15-)                                                 R   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 13-                                                     
-128CE  G 668.1     5 100                                                        
-128CE  L     5126.8 816+                                                    D   
+128CE CL J$G to 13-                                                             
+128CE  G 668.1     5  100                                                       
+128CE  L 5126.8    8  16+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G 845.2     5 100                                                        
-128CE  L     5184.5 818+               0.21 PS   3                          F   
+128CE  G 845.2     5  100                                                       
+128CE  L 5184.5    8  18+               0.21 PS   3                         F   
 128CEX L XREF=B                                                                 
-128CE  G 827.6     5 100       (E2)                                             
+128CE  G 827.6     5  100       (E2)                   0.00307                  
 128CEB G BE2W=1.8E+2 3                                                          
-128CE  L     5192.4 916+                                                    C   
+128CE  L 5192.4    9  16+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G       598                                                              
-128CE  G       835                                                              
-128CE  L     5280.612                                                       G   
+128CE  G 598                                                                    
+128CE  G 835                                                                    
+128CE  L 5301.7    10 (16-)                                                 P   
 128CEX L XREF=B                                                                 
-128CE  G 852.8     5 100                                                        
-128CE  L     5301.710(16-)                                                  P   
+128CE CL J$G to 14-                                                             
+128CE  G 825.2     5  100                                                       
+128CE  L 5352.0    14 (16+)                                                 B   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 14-                                                     
-128CE  G 825.2     5 100                                                        
-128CE  L     5352.014(16+)                                                  B   
+128CE  G 808          100                                                       
+128CE  L 5479.0    10 17-                                                   I   
 128CEX L XREF=B                                                                 
-128CE  G       808                                                              
-128CE  L     5373.610(18-)                                                  P   
+128CE  G 790.9     5  100                                                       
+128CE  L 5854.4    14 18+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G 897.1     5 100                                                        
-128CE  L     5478.91017-                                                    I   
+128CE  G 662                                                                    
+128CE  L 6005.8    13 18+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G 790.9     5 100                                                        
-128CE  L     5854.41418+                                                    C   
+128CE  G 879                                                                *   
+128CE  L 6142.7    10 20+               0.12 PS   3                         F   
 128CEX L XREF=B                                                                 
-128CE  G       662                                                              
-128CE  L     6005.81318+                                                    D   
+128CE CL J$G to 18+                                                             
+128CE  G 958.2     5  100                                                       
+128CE  L 6198.8    12 (18-)                                                 P   
 128CEX L XREF=B                                                                 
-128CE  G       879                                                          *   
-128CE  L     6142.71020+               0.12 PS   3                          F   
+128CE  G 897.1     5  100                                                       
+128CE  L 6225.0    17 (18+)                                                 B   
 128CEX L XREF=B                                                                 
-128CE CL J         G to 18+                                                     
-128CE  G 958.2     5 100                                                        
-128CE  L     6225.017(18+)                                                  B   
-128CEX L XREF=B                                                                 
-128CE  G       873                                                              
-128CE  L     6252.624                                                           
-128CEX L XREF=B                                                                 
-128CE  G 972       2                                                            
-128CE  L     6316.91119-                                                    I   
+128CE  G 873          100                                                       
+128CE  L 6316.9    11 19-                                                   H   
 128CEX L XREF=B                                                                 
 128CE  G 839       2                                                            
 128CE  G 1132                                                                   
-128CE  L     6376.01419-                                                    I   
+128CE  L 6376.0    14 19-                                                   I   
 128CEX L XREF=B                                                                 
-128CE  G       897                                                              
-128CE  L     6501.014(19-)                                                  J   
+128CE  G 897          100                                                       
+128CE  L 6501.0    14 (19-)                                                 J   
 128CEX L XREF=B                                                                 
-128CE  G      1022                                                              
-128CE  L     6605.41720+                                                    C   
+128CE  G 1022         100                                                       
+128CE  L 6605.4    17 20+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G       751                                                              
-128CE  L     6929.81720+                                                    D   
+128CE  G 751          100                                                       
+128CE  L 6929.8    17 20+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G       924                                                              
-128CE  L     7175.51321-                                                    I   
+128CE  G 924          100                                                       
+128CE  L 7175.5    13 21-                                                   H   
 128CEX L XREF=B                                                                 
 128CE  G 858       2                                                            
 128CE  G 1033                                                                   
-128CE  L     7219.41122+               0.28 PS   LT                         F   
+128CE  L 7219.4    11 22+               0.28 PS   LT                        F   
 128CEX L XREF=B                                                                 
-128CE  G 1076.7    5                                                            
+128CE  G 1076.7    5  100       [E2]                                            
 128CEB G BE2W>36                                                                
-128CE  L     7296.01821-                                                    I   
+128CE  L 7296.0    18 21-                                                   I   
 128CEX L XREF=B                                                                 
-128CE  G       920                                                              
-128CE  L       7336 3                                                       G   
+128CE  G 920          100                                                       
+128CE  L 7380.0    18 (21-)                                                 J   
 128CEX L XREF=B                                                                 
-128CE  G 1083      2                                                            
-128CE  L     7380.018(21-)                                                  J   
+128CE  G 879          100                                                   *   
+128CE  L 7462.4    20 22+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G       879                                                          *   
-128CE  L     7462.42022+                                                    C   
+128CE  G 857          100                                                       
+128CE  L 7911.8    20 22+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G       857                                                              
-128CE  L     7911.82022+                                                    D   
+128CE  G 982          100                                                       
+128CE  L 8139.5    24 23-                                                   H   
 128CEX L XREF=B                                                                 
-128CE  G       982                                                              
-128CE  L     8139.52423-                                                    H   
+128CE  G 964       2  100                                                       
+128CE  L 8361.0    20 (23-)                                                 J   
 128CEX L XREF=B                                                                 
-128CE  G 964       2                                                            
-128CE  L     8361.020(23-)                                                  J   
+128CE  G 981          100                                                       
+128CE  L 8405.4    12 24+                                                   F   
 128CEX L XREF=B                                                                 
-128CE  G       981                                                              
-128CE  L     8405.41224+                                                    F   
+128CE  G 1186.0    5  100                                                       
+128CE  L 8432.4    22 24+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G 1186.0    5                                                            
-128CE  L     8432.52224+                                                    C   
+128CE  G 970          100                                                       
+128CE  L 8956.8    22 24+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G       970                                                              
-128CE  L       8521 4                                                       G   
+128CE  G 1045         100                                                       
+128CE  L 9219      3  (25-)                                                 H   
 128CEX L XREF=B                                                                 
-128CE  G 1185      2                                                            
-128CE  L     8956.82224+                                                    D   
+128CE  G 1079         100                                                       
+128CE  L 9472.0    23 (25-)                                                 J   
 128CEX L XREF=B                                                                 
-128CE  G      1045                                                              
-128CE  L       9219 3(25-)                                                  H   
+128CE  G 1111         100                                                       
+128CE  L 9514.5    24 26+                                                   C   
 128CEX L XREF=B                                                                 
-128CE  G      1079                                                              
-128CE  L     9472.023(25-)                                                  J   
+128CE  G 1082         100                                                       
+128CE  L 9695.4    23 (26+)                                                 F   
 128CEX L XREF=B                                                                 
-128CE  G      1111                                                              
-128CE  L     9514.52426+                                                    C   
+128CE  G 1290      2  100                                                       
+128CE  L 10076.9   24 26+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G      1082                                                              
-128CE  L     9695.423(26+)                                                  F   
+128CE  G 1120         100                                                       
+128CE  L 10403     3  (27-)                                                 H   
 128CEX L XREF=B                                                                 
-128CE  G 1290      2                                                            
-128CE  L       9800 5                                                       G   
+128CE  G 1184         100                                                   *   
+128CE  L 10698     3  (28+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G 1279      2                                                            
-128CE  L    10076.82426+                                                    D   
+128CE  G 1184         100                                                   *   
+128CE  L 11078     3  (28+)                                                 F   
 128CEX L XREF=B                                                                 
-128CE  G      1120                                                              
-128CE  L      10403 3(27-)                                                  H   
+128CE  G 1383      2  100                                                       
+128CE  L 11271     3  28+                                                   D   
 128CEX L XREF=B                                                                 
-128CE  G      1184                                                          *   
-128CE  L      10698 3(28+)                                                  C   
+128CE  G 1194         100                                                       
+128CE  L 11975     3  (30+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G      1184                                                          *   
-128CE  L      11078 3(28+)                                                  F   
+128CE  G 1277         100                                                       
+128CE  L 12541     3  (30+)                                                 D   
 128CEX L XREF=B                                                                 
-128CE  G 1383      2                                                            
-128CE  L      11271 328+                                                    D   
+128CE  G 1270         100                                                       
+128CE  L 12547     4  (30+)                                                 F   
 128CEX L XREF=B                                                                 
-128CE  G      1194                                                              
-128CE  L      11975 3(30+)                                                  C   
+128CE  G 1469         100                                                       
+128CE  L 13333     3  (32+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G      1277                                                              
-128CE  L      12541 3(30+)                                                  D   
+128CE  G 1358         100                                                       
+128CE  L 13875     3  (32+)                                                 D   
 128CEX L XREF=B                                                                 
-128CE  G      1270                                                              
-128CE  L      12547 4(30+)                                                  F   
+128CE  G 1334         100                                                       
+128CEL G FL=12541                                                               
+128CE  L 14762     4  (34+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G      1469                                                              
-128CE  L      13333 3(32+)                                                  C   
+128CE  G 1429         100                                                       
+128CE  L 16265     4  (36+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G      1358                                                              
-128CE  L      13875 3(32+)                                                  D   
+128CE  G 1503         100                                                       
+128CE  L 17839     4  (38+)                                                 C   
 128CEX L XREF=B                                                                 
-128CE  G      1334                                                              
-128CE2 G FL=12541                                                               
-128CE  L      14762 4(34+)                                                  C   
-128CEX L XREF=B                                                                 
-128CE  G      1429                                                              
-128CE  L      16265 4(36+)                                                  C   
-128CEX L XREF=B                                                                 
-128CE  G      1503                                                              
-128CE  L      17839 4(38+)                                                  C   
-128CEX L XREF=B                                                                 
-128CE  G      1573                                                              
+128CE  G 1573         100                                                       
                                                                                 
-128CE    128PR EC DECAY                1999XI03                  01NDS    200112
-128CE  H TYP=FUL$AUT=M. KANBE, K. KITAO$CIT=NDS 94, 227 (2001)$CUT=1-Sep-2000$  
+128CE    128PR EC DECAY                1999XI03                  15NDS    201510
+128CE  H TYP=FUL$AUT=ZOLTAN ELEKES AND JANOS TIMAR$CIT=NDS 129, 191 (2015)$     
+128CE2 H CUT=28-Feb-2015$                                                       
 128CE C  1999XI03: 96RU(36AR,XPYN) E(36AR)=22O MEV; 94% enriched target,        
 128CE2C  HE-jet method; HPGe G GG(T), (XK)G(T)                                  
-128CE C  1988BA42,1994GIZZ: {+92-}96MO(40CA,xnyp),E(40CA)=250 MEV,              
-128CE2C  HE-jet method; G                                                       
-128CE C  1997AS05,1998ASZX: for experimental details, see the comment on the    
+128CE C  1988BA42, 1994GIZZ: {+92-}96MO(40CA,xnyp),E(40CA)=250 MEV, HE-jet      
+128CE2C  method; G                                                              
+128CE C  1997AS05, 1998ASZX: for experimental details, see the comment on the   
 128CE2C  128LA EC DECAY (LT 1.4 M)                                              
 128CE C  The decay scheme is that proposed by 1999XI03. The levels at 799 and   
 128CE2C  1080 KEV proposed by 1988BA42 are not confirmed in 1999XI03            
-128CE CL E         From a least-squares fit to E(G's) by the evaluators.        
-128CE CL J         From adopted levels                                          
-128CE CG E,RI      From 1999XI03, unless otherwise noted                        
-128CE CG E(B)      From 1998ASZX                                                
-128CE CG E(A)      From 1988BA42, but those were not confirmed by 1999XI03      
+128CE CG E,RI$From 1999XI03, unless otherwise noted                             
+128CE CG E(B)$From 1998ASZX                                                     
+128CE CG E(A)$From 1988BA42, but those were not confirmed by 1999XI03           
 128CE CG E(D),RI(D)$From 1994GIZZ                                               
-128CE CG M         From (HI,XNG)                                                
-128PR  P 0.0         (4-)              2.85 S    9              9.25E+3   50    
-128CE  N 1.000     5           1.0       1.0                                    
+128CE CG M$From Adopted Gammas                                                  
+128CE CL E$From a least-squares fit to E|g's by the evaluators.                 
+128CE CL J$From adopted levels                                                  
+128CE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.10 FOR E2/M1, MR=1.00 FOR     
+128CE2CG E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                        
+128CE D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+128PR  P 0.0          4,5,6             2.85 S    9              9.20E+3  4     
+128CE  N 1.000     5            1.0       1.0                                   
 128CE PN                                                                     3  
-128CE  G 253                                                                B   
-128CE  G 592                                                                A  ?
-128CE  G 799                                                                A  ?
-128CE  G 873                                                                A  ?
-128CE  L 0.0         0+                3.93 M    2                              
-128CE  L      207.0 52+                                                         
-128CE  E               49.3  13   1.3  3   5.00  13             50.6      13    
-128CES E EAV=3.76E3 25$CK=0.021 5$CL=0.0029 6$CM+=0.00082 17                    
-128CE  G 207.3     5 85.9      E2                       0.164                C  
-128CE CG RI        from TI=100 given by author's                                
-128CE  L      606.6 54+                                                         
-128CE  E               16.2  14  0.49  11  5.38  14             16.7      14    
-128CES E EAV=3.56E3 25$CK=0.025 6$CL=0.0034 8$CM+=0.00095 20                    
-128CE  G 399.7     3 26      1 E2                       0.0203               C  
-128CE  L      869.4 62+                                                         
-128CE  E               4.65  21  0.15  3   5.85  14             4.80      21    
-128CES E EAV=3.43E3 25$CK=0.027 6$CL=0.0037 9$CM+=0.00105 23                    
-128CE  G 662.4     4 4.8     2                                               C  
-128CE  L     1052.3 50+                                                         
-128CE  E               10.81 22  0.39  9   5.43  15             11.20     21    
-128CES E EAV=3.35E3 25$CK=0.029 7$CL=0.0040 9$CM+=0.0011 3                      
-128CE  G 845.3     3 11.2    2                                               C  
-128CE  G 1052      1  0.0071 21E0                                           D   
-128CE  L     1138.6 63+                                                         
-128CE  E                3.9  3   0.14  3   5.86  15             4.0       3     
-128CES E EAV=3.30E3 25$CK=0.030 7$CL=0.0042 10$CM+=0.0012 3                     
-128CE  G 931.6     4 4.0     3 M1+E2     4.2     +24-15                         
-128CE  L     1157.2 66+                                                         
-128CE  E                1.5  5   0.057 22  6.25  20             1.6       5     
-128CES E EAV=3.29E3 25$CK=0.031 7$CL=0.0042 10$CM+=0.0012 3                     
-128CE  G 550.6     3 3.4     3                                               C  
-128CE  L     1305.9 52+                                                         
-128CE  E                3.8  7   0.15  4   5.81  17             4.0       7     
-128CES E EAV=3.22E3 25$CK=0.032 8$CL=0.0044 11$CM+=0.0012 3                     
-128CE  G 253       1                                                        B   
-128CE  G 699.4     4 1.1     5                                               C  
-128CE CG E         value of 669.4 KEV in the authors' table 2 is misprint.      
-128CE  G 1099.0    4 2.9     4                                               C  
-128CE CG E         other: 1100 (1998ASZX)                                       
-128CE  G 1305      1                                                        B   
-128CE CG E         not reported in 1999XI03.                                    
-128CE  L     1311.8 74+                                                         
-128CE  E                1.4  4   0.057 20  6.24  19             1.5       4     
-128CES E EAV=3.22E3 25$CK=0.032 8$CL=0.0044 11$CM+=0.0013 3                     
-128CE  G 705.2     4 1.5     4 M1+E2                                         C  
-128CE  L     1700.7 7                                                           
-128CE  E                1.3  4   0.063 24  6.15  20             1.4       4     
-128CES E EAV=3.03E3 25$CK=0.038 10$CL=0.0052 13$CM+=0.0015 4                    
-128CE  G 1094.1    4 1.4     4                                               C  
-128CE  L     1889.0 75-                                                         
-128CE  E                1.7  4   0.09  3   5.99  19             1.8       4     
-128CES E EAV=2.94E3 25$CK=0.041 11$CL=0.0057 15$CM+=0.0016 4                    
-128CE  G 731.8     4 1.8     4 D                                             C  
-128CE  L     1979.4 74(-)                                                       
-128CE  E                2.3  4   0.12  4   5.83  18             2.4       4     
-128CES E EAV=2.90E3 25$CK=0.043 11$CL=0.0059 16$CM+=0.0017 5                    
-128CE  G 1372.8    4 2.4     4 D                                             C  
+128CE  G 253                                                                    
+128CEX G FLAG=B                                                                 
+128CE  G 592                                                                   ?
+128CEX G FLAG=A                                                                 
+128CE  G 799                                                                   ?
+128CEX G FLAG=A                                                                 
+128CE  G 873                                                                   ?
+128CEX G FLAG=A                                                                 
+128CE  L 0.0          0+                3.93 M    2                             
+128CE  L 207.0     5  2+                                                        
+128CE  G 207.3     5  85.9      E2                      0.163 3              C  
+128CE CG RI$from TI=100 given by author's                                       
+128CE  E             49.3    131.30    4 4.990   21             50.6      13    
+128CES E EAV=3731 20$CK=0.0218 4$CL=0.00298 5$CM+=0.000839 12                   
+128CE  L 606.6     5  4+                                                        
+128CE  G 399.7     3  26     1  E2                      0.0203               C  
+128CE  E             16.2    140.50    4 5.37    4              16.7      14    
+128CES E EAV=3537 20$CK=0.0252 4$CL=0.00345 6$CM+=0.000970 15                   
+128CE  L 869.4     6  2+                                                        
+128CE  G 662.4     4  4.8    2                                               C  
+128CE  E             4.64    200.157   7 5.84    3              4.80      21    
+128CES E EAV=3410 20$CK=0.0279 5$CL=0.00381 6$CM+=0.001071 17                   
+128CE  L 1052.3    5  0+                                                        
+128CE  G 845.3     3  11.2   2                                               C  
+128CE  G 1052      1  0.0071 21 E0                                              
+128CEF G FLAG=D                                                                 
+128CE  E             10.81   200.394   105.423   20             11.20     21    
+128CES E EAV=3321 20$CK=0.0299 5$CL=0.00409 7$CM+=0.001150 19                   
+128CE  L 1138.6    6  3+                                                        
+128CE  G 931.6     4  4.0    3  M1+E2     4.2    +24-150.002418                 
+128CE  E             3.9     3 0.15    1 5.85    4              4.0       3     
+128CES E EAV=3280 20$CK=0.0309 5$CL=0.00423 7$CM+=0.001190 20                   
+128CE  L 1157.2    6  6+                                                        
+128CE  G 550.6     3  3.4    3                                               C  
+128CE  E             1.5     5 0.059   186.24    14             1.6       5     
+128CES E EAV=3271 20$CK=0.0312 5$CL=0.00426 7$CM+=0.001199 20                   
+128CE  L 1305.9    5  2+                                                        
+128CE  G 253       1                                                            
+128CEF G FLAG=B                                                                 
+128CE  G 699.4     4  1.1    5                                               C  
+128CE CG E$value of 669.4 KEV in the authors' Table 2 is misprint.              
+128CE  G 1099.0    4  2.9    4                                               C  
+128CE CG E$other: 1100 (1998ASZX)                                               
+128CE  G 1305      1                                                            
+128CEF G FLAG=B                                                                 
+128CE CG E$not reported in 1999XI03.                                            
+128CE  E             3.8     7 0.16    3 5.80    8              4.0       7     
+128CES E EAV=3199 20$CK=0.0331 6$CL=0.00453 8$CM+=0.001273 21                   
+128CE  L 1311.8    7  4+                                                        
+128CE  G 705.2     4  1.5    4  M1+E2                  0.00665               C  
+128CE  E             1.4     4 0.058   166.22    12             1.5       4     
+128CES E EAV=3196 20$CK=0.0332 6$CL=0.00454 8$CM+=0.001276 21                   
+128CE  L 1700.7    7                                                            
+128CE  G 1094.1    4  1.4    4                                               C  
+128CE  E             1.3     4 0.064   186.14    13             1.4       4     
+128CES E EAV=3008 20$CK=0.0390 7$CL=0.00534 10$CM+=0.00150 3                    
+128CE  L 1889.0    7  5-                                                        
+128CE  G 731.8     4  1.8    4  D                                            C  
+128CE  E             1.7     4 0.089   205.97    10             1.8       4     
+128CES E EAV=2918 20$CK=0.0423 8$CL=0.00579 11$CM+=0.00163 3                    
+128CE  L 1979.4    7  4(-)                                                      
+128CE  G 1372.8    4  2.4    4  D                                            C  
+128CE  E             2.3     4 0.12    2 5.82    8              2.4       4     
+128CES E EAV=2874 20$CK=0.0440 8$CL=0.00603 11$CM+=0.00169 3                    
                                                                                 
-128CE    (HI,XNG)                      1996LU09,2000PA48         01NDS    200112
-128CE  H TYP=FUL$AUT=M. KANBE, K. KITAO$CIT=NDS 94, 227 (2001)$CUT=1-Sep-2000$  
+128CE    (HI,XNG)                      1996LU09,2000PA48         15NDS    201510
+128CE  H TYP=FUL$AUT=ZOLTAN ELEKES AND JANOS TIMAR$CIT=NDS 129, 191 (2015)$     
+128CE2 H CUT=28-Feb-2015$                                                       
+128CE C  2006Ba75: 100MO(32S,4NG) E(32S)=120 MEV; measured recoil-distance      
+128CE2C  DOPPLER shift and DSAM; deduced T1/2, B(E2)                            
 128CE C  1996LU09,1994LU07: 103RH(28SI,P2NG) E(28SI)=105 MEV; measured G, GG,   
 128CE2C  G(THETA), DCO                                                          
-128CE C  2000PA48: 100MO(32S,4NG) E(32S)=155,160 MEV; measured G, GG,           
-128CE2C  G(THETA) and DCO using euroball spectrometer                           
+128CE C  2000PA48: 100MO(32S,4NG) E(32S)=155,160 MEV; measured G, GG, G(THETA)  
+128CE2C  and DCO using Euroball spectrometer                                    
 128CE C  1996LI41: 100RU(32S,2P2N) E(32S)=141 MEV; DSA, T                       
 128CE C  1991CA19: 94MO(37CL,P2NG) E(37CL)=158 MEV; G, GG, G(THETA)             
 128CE C  1985CA12: 112CD(20NE,4NG) E(20NE)=103 MEV; G, GG, G(THETA)             
@@ -610,462 +625,490 @@
 128CE C  Others: 1968WA14, 1982CAZZ, 1982WEZZ                                   
 128CE C  The level scheme is that proposed by 1996LU09, except for some         
 128CE2C  high-lying high-spin states from 1991CA19 and 2000PA48                 
-128CE CL E         From least-squares fit to E(G's) by the evaluators           
-128CE CL E(A)      Quasi GAMMA band 1, (PI,ALPHA)=(+,1)                         
-128CE CL E(B)      Quasi GAMMA band 2, (PI,ALPHA)=(+,0)                         
-128CE CL E(C)      2-quasiproton band, (PI,ALPHA)=(+,0)                         
-128CE CL E(D)      Ground state superband, (PI,ALPHA)=(+,1)                     
-128CE CL E(E)      Ground state band, (PI,ALPHA)=(+,0)                          
-128CE CL E(F)      Ground state superband, (PI,ALPHA)=(+,0)                     
-128CE CL E(G)      2-quasiproton band, (PI,ALPHA)=(-,0)                         
-128CE CL E(H)      4-quasiproton negative parity band                           
-128CE CL E(I)      2-quasiproton band, (PI,ALPHA)=(-,1)                         
-128CE CL E(J)      4-quasiproton negative parity band                           
-128CE CL E(K)      2-quasiproton band, (PI,ALPHA)=(-,1)                         
-128CE CL E(P)      2-quasiproton band, (PI,ALPHA)=(-,0)                         
-128CE CL E(Q)      2-quasineutron band, (PI,ALPHA)=(-,0)                        
-128CE CL E(R)      2-quasineutron band, (PI,ALPHA)=(-,1)                        
-128CE CL J         From adopted levels.                                         
-128CE CL T         From DSA (1996LI41) and DOPPLER-shift recoil-distance        
-128CE2CL (1984WE17), see comment                                                
-128CE CG E         From 1996LU09, unless otherwise noted                        
-128CE CG M         From G(THETA) and DCO ratios                                 
-128CE CG MR        From 1996LU09                                                
-128CE CL E(V)      From 2000PA48                                                
-128CE CL E(X)      From 1991CA19                                                
-128CE CG E(W)      From 2000PA48                                                
-128CE CG E(Y)      From 1991CA19. Uncertainty is assumed by evaluators          
-128CE CL           Delete 9167L and its decaying 1026G from 1991CA19            
+128CE CG E$From 1996LU09, unless otherwise noted                                
+128CE CG M$From G(THETA) and DCO ratios                                         
+128CE CG MR$From 1996LU09                                                       
+128CE CG E(W)$From 2000PA48                                                     
+128CE CG E(Y)$From 1991CA19. Uncertainty is assigned by evaluators              
+128CE CL E$From least-squares fit to E|g's by the evaluators                    
+128CE CL J$From Adopted Levels.                                                 
+128CE CL T$From DSA (1996LI41) and DOPPLER-shift recoil-distance (1984WE17),    
+128CE2CL see comment                                                            
+128CE CL E(V)$From 2000PA48                                                     
+128CE CL E(X)$From 1991CA19                                                     
+128CE CL $Quasiparticle labels used in band configuration assignments, with     
+128CE2CL main components:                                                       
+128CE cL $a: |n{-7/2}[523], |a=-1/2                                             
+128CE cL $b: |n{-7/2}[523], |a=+1/2                                             
+128CE cL $e: |n{-5/2}[402], |a=+1/2                                             
+128CE cL $f: |n{-5/2}[402], |a=-1/2                                             
+128CE cL $A: |p{-3/2}[541], |a=-1/2                                             
+128CE cL $B: |p{-3/2}[541], |a=+1/2                                             
+128CE cL $C: |p{-1/2}[550], |a=-1/2                                             
+128CE cL $D: |p{-1/2}[550], |a=+1/2                                             
+128CE cL $E: |p{-1/2}[420], |a=+1/2                                             
+128CE cL $F: |p{-1/2}[420], |a=-1/2                                             
+128CE cL $G: |p{-3/2}[422], |a=+1/2                                             
+128CE cL $H: |p{-3/2}[422], |a=-1/2                                             
+128CE CL BAND(A)$GAMMA band, ALPHA=1                                            
+128CE CL BAND(B)$GAMMA band, ALPHA=0                                            
+128CE CL BAND(C)$possible BETA band with coupled AB configuration above spin 12 
+128CE cL BAND(D)$possible triaxial ab band                                      
+128CE cL BAND(E)$g.s. band                                                      
+128CE cL BAND(F)$AB band                                                        
+128CE cL BAND(H)$possible AFef band                                             
+128CE cL BAND(I)$possible AF band                                               
+128CE cL BAND(J)$possible AFBC band                                             
+128CE cL BAND(K)$possible AH band                                               
+128CE cL BAND(P)$possible AG band                                               
+128CE cL BAND(Q)$possible ae band                                               
+128CE cL BAND(R)$possible af band                                               
+128CE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.10 FOR E2/M1, MR=1.00 FOR     
+128CE2CG E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                        
+128CE D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
 128CE  N 1.0                                                                    
 128CE PN                                                                     5  
 128CE  G 649                                                                    
-128CE  G 1026      2                                                        Y   
-128CE CG E         placed at 3384L (1991CA19)                                   
-128CE  L 0.0         0+                3.93 M    2                          E   
-128CE  L     207.12192+                0.30 NS   3                          E   
-128CE CL T         from 1984WE17                                                
-128CE  G 207.1     2 100       E2                       0.164                   
-128CE CG           A2=0.247 6, A4=-0.056 9; DCO=0.96 3 (1996LU09)               
-128CE  L      606.8 34+                8.0 PS    +18-14                     E   
-128CE CL T         from 1984WE17                                                
-128CE  G 399.6     2 96      2 E2                       0.0204                  
-128CE CG RI        other: 58.3 12 (1996LI41)                                    
-128CE CG           A2=0.256 4, A4=-0.095 7; DCO=1.01 3 (1996LU09)               
-128CE  L      869.3 42+                                                     B   
-128CE  G 662.2     5 0.45    8                                                  
-128CE  G 869.4     5 0.25    5                                                  
-128CE  L     1138.4 43+                                                     A   
-128CE  G 531.5     5 0.17    5                                                  
-128CE  G 931.7     5 2.4     2 M1+E2     4.2     +24-15                         
-128CE CG           A2=0.41 7, A4=0.25 9; DCO=1.22 10 (1996LU09)                 
-128CE  L     1157.1 36+                2.0 PS    +13-10                     E   
-128CE CL T         from 1984WE17                                                
-128CE  G 550.3     2 72.7    18E2                                               
-128CE CG RI        other: 39.2 9 (1996LI41)                                     
-128CE CG           A2=0.273 6, A4=-0.101 10; DCO=1 (1996LU09)                   
-128CE  L     1312.1 44+                                                     B   
-128CE  G 442.9     5 0.54    8                                                  
-128CE  G 705.3     5 2.7     2 M1+E2                                            
-128CE CG           A2=-0.13 2, A4=-0.16 17; DCO=0.64 9 (1996LU09)               
-128CE CG           MR=-0.8 +3-5 or 4.5 +INFNT-2.0                               
-128CE  G 1105.0    5 0.49    8                                                  
-128CE  L     1663.4 45+                                                     A   
+128CE  G 1026      2                                                            
+128CEX G FLAG=Y                                                                 
+128CE  L 0.0          0+                3.93 M    2                         E   
+128CE  L 207.11    19 2+                0.30 NS   3                         E   
+128CE CL T$from 1984WE17                                                        
+128CE  G 207.1     2  100       E2                      0.1635                  
+128CE CG $A2=0.247 6, A4=-0.056 9; DCO=0.96 3 (1996LU09)                        
+128CE  L 606.8     3  4+                8.0 PS   +18-14                     E   
+128CE CL T$from 1984WE17                                                        
+128CE  G 399.6     2  96     2  E2                      0.0203                  
+128CE CG RI$other: 58.3 12 (1996LI41)                                           
+128CE CG $A2=0.256 4, A4=-0.095 7; DCO=1.01 3 (1996LU09)                        
+128CE  L 869.3     4  2+                                                    B   
+128CE  G 662.2     5  0.45   8                                                  
+128CE  G 869.4     5  0.25   5                                                  
+128CE  L 1138.4    4  3+                                                    A   
+128CE  G 531.5     5  0.17   5                                                  
+128CE  G 931.7     5  2.4    2  M1+E2     4.2    +24-150.002418                 
+128CE CG $A2=0.41 7, A4=0.25 9; DCO=1.22 10 (1996LU09)                          
+128CE  L 1157.1    3  6+                1.49 PS   35                        E   
+128CE CL T$from 2006Ba75. Other: 2.0 PS +13-10 (1984WE17)                       
+128CE  G 550.3     2  72.7   18 E2                     0.00834                  
+128CE CG RI$other: 39.2 9 (1996LI41)                                            
+128CE CG $A2=0.273 6, A4=-0.101 10; DCO=1 (1996LU09)                            
+128CE  L 1312.1    4  4+                                                    B   
+128CE  G 442.9     5  0.54   8                                                  
+128CE  G 705.3     5  2.7    2  M1+E2                  0.00664                  
+128CE CG $A2=-0.13 2, A4=-0.16 17; DCO=0.64 9 (1996LU09)                        
+128CE CG $MR=-0.8 +3-5 or 4.5 {I+INFNT-2.0}                                     
+128CE  G 1105.0    5  0.49   8                                                  
+128CE  L 1663.4    4  5+                                                    A   
 128CE  G 351                                                                   ?
-128CE CG E         321 quoted in figure 2 of 1996LU09 is incorrect. Not         
-128CE2CG reported in 2000PA48                                                   
-128CE  G 525.2     5 1.27    12                                                 
-128CE  G 1056.4    5 1.45    13D+Q                                              
-128CE CG           A2=-0.21 5, A4=0.32 7; DCO=2.5 3 (1996LU09)                  
-128CE  L     1700.3 6                                                           
-128CE  G 1093.5    5 0.56    9                                                  
-128CE  L     1819.3 48+                0.46 PS   7                          E   
-128CE CL T         from 1996LI41. Other: 0.6 PS +4-6 (1984WE17)                 
-128CE  G 662.2     2 41      3 E2                                               
-128CE CG           DCO=0.99 5 (1996LU09)                                        
-128CE  L     1847.0 46+                                                     B   
-128CE  G 534.9     5 3.9     2                                                  
-128CE  G 690.1     5 0.97    13                                                 
-128CE  L     1888.7 45-                                                     I   
-128CE  G 731.6     5 7.2     3 D                                                
-128CE CG           A2=-0.02 4, A4=0.12 6; DCO=0.76 5 (1996LU09)                 
-128CE  G 1282.0    5 0.68    10                                                 
-128CE  L     1979.5 54(-)                                                   P   
-128CE  G 1372.6    5 2.03    12D                                                
-128CE CG           DCO=1.14 14 (1996LU09)                                       
-128CE  L     2177.1 56+                                                     C   
-128CE  G 1020.2    5 0.86    8 D+Q                                              
-128CE CG           A2=0.39 7, A4=0.17 9; DCO=0.8 3 (1996LU09)                   
-128CE  G 1570.0    5 0.45    6                                                  
-128CE  L     2240.5 4(5-)                                                       
-128CE  G 351.8     5 0.63    13                                                 
-128CE  G 393.6     5 0.32    6                                                  
-128CE  G 576.9     5 0.21    7                                                  
-128CE2 G FL=1663.4                                                              
-128CE  G 928.4     5 0.56    10                                                 
-128CE  G 1083.4    5 0.43    7                                                  
-128CE  G 1633.7    5 1.11    8                                                  
-128CE  L     2244.6 47-                                                     I   
-128CE  G 355.9     5 8.2     3                                                  
-128CE  G 425.1     5 7.0     3 E1                                               
-128CE CG           A2=-0.21 4, A4=-0.01 6; DCO=0.56 2 (1996LU09), =0.50 12      
-128CE2CG (1991CA19)                                                             
-128CE  G 1087.5    5 1.05    11E1                                               
-128CE CG           DCO=0.78 13 (1996LU09)                                       
-128CE CG E         other: 1091 (2000PA48)                                       
-128CE  L     2285.9 55-                                                     R   
-128CE  G 1128.7    5 0.62    12                                                 
-128CE  L     2298.3 77+                                                     A   
-128CE  G 634.9     5 1.49    15                                                 
-128CE2 G FL=1663.4                                                              
-128CE  L     2332.4 46(-)                                                   P   
-128CE  G 352.7     5 1.75    12                                                 
-128CE  G 1175.3    5 3.45    17D                                                
-128CE CG           A2=-0.198 18, A4=0.12 3 (1996LU09)                           
-128CE  L     2369.6 6                                                           
-128CE  G 1212.5    5 0.23    5                                                  
-128CE  L     2384.6 46-                                                     Q   
-128CE  G 98.5      5 0.19    4 M1+E2     -0.18   10      1.28  4                
-128CE CG           A2=-0.45 6, A4=0.03 8 (1996LU09)                             
-128CE  G 144.0     5 0.27    4 M1+E2     -0.45   20     0.452 19                
-128CE CG           A2=-0.73 4, A4=0.02 6 (1996LU09)                             
-128CE  G 405.1     5 0.74    7 Q                                                
-128CE CG           A2=0.32 15, A4=0.14 20 (1996LU09)                            
-128CE  G 495.8     5 0.72    10                                                 
-128CE  G 537.5     5 0.27    6                                                  
-128CE2 G FL=1847.0                                                              
-128CE  G 721.5     5 0.11    5                                                  
-128CE2 G FL=1663.4                                                              
-128CE  G 1227.7    5 0.49    6 D                                                
-128CE CG           DCO=1.3 4 (1996LU09)                                         
-128CE  L     2417.5 6                                                       G   
-128CE  G 598.2     5 4.8     3                                                  
-128CE CG E         from 1985CA12                                                
-128CE  L     2466.2 58+                                                     B   
-128CE  G 619.2     5 2.80    18                                                 
-128CE  G 647.4     5 1.90    14D+Q                                              
-128CE CG           DCO=0.77 8 (1996LU09)                                        
-128CE CG E         other: 645 (2000PA48)                                        
-128CE  L     2519.7 47-                                                     K   
-128CE  G 275.0     5 0.22    7                                                  
-128CE  G 700.3     5 0.42    12                                                 
-128CE  G 1362.5    5 2.02    12E1                                               
-128CE CG           A2=-0.64 9, A4=0.14 12; DCO=0.62 9 (1996LU09)                
-128CE  L     2530.4 410+               2.4 PS    4                          E   
-128CE CL T         from 1996LI41. Other: 0.8 PS 4 (1984WE17)                    
-128CE  G 711.1     2 25.3    7 E2                                               
-128CE CG           A2=0.275 15, A4=-0.136 23; DCO=1.00 3 (1996LU09)             
-128CE  L     2586.0 57-                                                     R   
-128CE  G 201.6     5 5.9     2 M1+E2     -0.05   10     0.169                   
-128CE CG           A2=-0.29 4, A4=0.11 5 (1996LU09)                             
-128CE  G 300.1     5 0.21    7                                                  
-128CE  L     2659.0 58+                                                     C   
-128CE  G 481.7     5 0.92    9                                                  
-128CE  G       839                                                          W   
-128CE  G 1502.2    5 0.92    8                                                  
-128CE  L     2700.4 48-                                                     P   
-128CE  G 180.6     5 0.14    4                                                  
-128CE  G 368.0     5 2.86    17Q                                                
-128CE CG           A2=0.11 7, A4=-0.18 10 (1996LU09)                            
-128CE  G 455.7     5 1.37    14M1+E2                    0.017  3                
-128CE CG E         other: 457 (1991CA19)                                        
-128CE CG           A2=-0.05 5, A4=0.02 7 (1996LU09)                             
-128CE  G 881.3     5 2.3     2 D                                                
-128CE CG           DCO=1.02 10 (1996LU09)                                       
-128CE  L     2735.3 59-                                                     I   
-128CE  G       205                                                          W   
-128CE  G 490.6     2 10.0    4                                                  
-128CE  G       917                                                          W   
-128CE CG E         922 quoted in figure 2 of 2000PA48 is incorrect              
-128CE  L     2812.0 58-                                                     Q   
-128CE  G 226.0     5 4.05    15M1+E2     -0.12   10     0.124                   
-128CE CG           A2=-0.41 9, A4=0.11 13 (1996LU09)                            
-128CE  G 427.6     5 0.68    8                                                  
-128CE  G 479.2     5 0.14    7                                                  
-128CE  L     2859.5 59-                                                     K   
-128CE  G 339.8     5 2.3     2                                                  
-128CE  G 1040.3    5 2.39    16E1                                               
-128CE CG           DCO=0.71 9 (1996LU09)                                        
-128CE  L     2869.9 610+                                                        
-128CE  G 339.3     5 1.12    11                                                ?
-128CE CG E         from authors' drawing (1996LU09)                             
-128CE  G 1050.6    5 1.79    14E2                                               
-128CE CG           DCO=1.08 9 (1996LU09)                                        
-128CE  L     2974.6 6                                                           
-128CE  G 1155.3    5 0.5     LT                                                 
-128CE  L     3001.3 89+                                                     A   
-128CE  G 703.0     5 0.51    10                                                 
-128CE  L     3014.7 8                                                       G   
-128CE  G 597.2     5                                                            
-128CE CG E         from 1985CA12                                                
-128CE  L     3086.5 69-                                                     R   
-128CE  G 274.4     5 2.93    15M1+E2     -0.09   6      0.0737 1                
-128CE CG           A2=-0.36 6, A4=-0.01 8 (1996LU09)                            
-128CE  G 500.5     5 0.17    9                                                  
-128CE  L     3106.5 512+               1.7 PS    5                          F   
-128CE CL T         from 1996LI41. Other: 0.5 PS 4 (1984WE17)                    
-128CE  G 576.0     2 19.0    6 E2                                               
-128CE CG           A2=0.292 14, A4=-0.120 21; DCO=0.97 3 (1996LU09)             
-128CE  L     3130.0 610-                                                    P   
-128CE  G 270.4     5 1.02    8                                                  
-128CE  G 429.6     5 4.2     2 E2                       0.0165                  
-128CE CG           DCO=0.99 12 (1996LU09)                                       
-128CE  L     3131.5 7(10+)                                                      
-128CE  G 601.1     5 0.79    10                                                 
-128CE  L     3143.6 610+                                                    B   
-128CE  G 677.8     5 1.11    9                                                  
-128CE  L     3269.0 510+                                                    C   
-128CE  G 610.0     5 2.07    15                                                 
-128CE  G 802.8     5 0.75    11                                                 
-128CE CG E         other: 804 in 2000PA48                                       
-128CE  L     3323.9 711-                                                    I   
-128CE  G 588.7     5 4.8     2 E2                                               
-128CE CG           A2=0.14 5, A4=-0.05 7; DCO=1.19 10 (1996LU09)                
-128CE  L     3383.1 7(11-)                                                  K   
-128CE  G 523.6     5 2.27    16                                                 
-128CE  L     3397.6 610-                                                    Q   
-128CE  G 311.1     5 1.90    12                                                 
-128CE  G 585.7     5 1.2     3                                                  
-128CE  L     3477.9 5 12+                                                   D   
-128CE  G 371.5     5 0.38    6 D                                                
-128CE CG           DCO=0.6 2 (1996LU09)                                         
-128CE CG M         DJ=0,Q transition                                            
-128CE  G 947.2     5 1.79    15E2                                               
-128CE CG           DCO=1.0 1 (1996LU09)                                         
-128CE  L     3584.9 8(12+)                                                      
-128CE  G 453.4     5 0.50    10                                                 
-128CE2 G FL=3131.5                                                              
-128CE  L     3666.4 514+               1.5 PS    4                          F   
-128CE CL T         from 1996LI41. Other: 1.7 PS +5-16 (1984WE17)                
-128CE  G 559.9     2 13.0    5 E2                                               
-128CE CG           A2=0.254 16, A4=-0.079 24; DCO=1.02 3 (1996LU09)             
-128CE  L     3676.810                                                       G   
-128CE  G 662.1     5 5       2                                                  
-128CE  L     3722.9 611-                                                    R   
-128CE  G 325.2     5 1.0     1                                                  
-128CE  G 636.4     5 1.24    15                                                 
-128CE  L     3727.1 812-                                                    P   
-128CE  G 597.1     5 4.0     3 Q                                                
-128CE2 G FL=3130.0                                                              
-128CE CG           DCO=0.84 16 (1996LU09)                                       
-128CE  L     3809.4 7(12+)                                                  B   
-128CE  G 666.2     5 1.55    13                                                 
-128CE  L     3965.7 813-                                                    I   
-128CE  G 641.9     5 3.7     2 E2                                               
-128CE CG           A2=0.28 11, A4=-0.14 17; DCO=1.00 12 (1996LU09)              
-128CE  L     3996.3 612+                                                    C   
-128CE  G       517                                                          W   
-128CE  G 727.2     5 1.43    14Q                                                
-128CE CG           A2=0.14 5, A4=0.11 8 (1996LU09)                              
-128CE  G       853                                                          W   
-128CE  L     4086.2 712-                                                    Q   
-128CE  G 363.0     5 0.5     LT                                                 
-128CE  G 688.6     5 0.75    15                                                 
-128CE  L     4102.3 9(13-)                                                  K   
-128CE  G 719.2     5 0.86    14                                                 
-128CE  L     4120.8 7                                                           
-128CE  G 1014.3    5 1.1     1                                                  
-128CE  L     4281.6 714+               0.90 PS   14                         D   
-128CE CL T         from 1996LI41                                                
-128CE  G       615                                                          W   
-128CE  G 803.7     5 1       AP                                                 
-128CE CG E         other: 805 (2000PA48)                                        
-128CE  L     4356.8 716+                                                    F   
-128CE  G 690.2     5 6.1     3 E2                                               
-128CE CG RI        other: 11.4 3 (1996LI41)                                     
-128CE CG           DCO=0.92 9 (1996LU09)                                        
-128CE  L     4404.5 713-                                                    R   
-128CE  G 318.0     5 0.5     LT                                                 
-128CE  G 682.0     5 0.84    13                                                 
-128CE  L     4427.811                                                       G   
-128CE  G 751.0     5 1       LEE2                                               
-128CE CG E         from 1985CA12                                                
-128CE CG           A2=0.21 8, A4=-0.12 11 (1996LU09)                            
-128CE  L     4476.5 914-                                                    P   
-128CE  G 749.4     5 2.7     2 E2                                               
-128CE CG           A2=0.27 13, A4=-0.18 18 (1996LU09)                           
-128CE  L     4543.9 9(14+)                                                  B   
-128CE  G 734.5     5 0.63    9                                                  
-128CE  L     4595.0 714+                                                    C   
-128CE  G 598.4     5 1.25    20Q                                                
-128CE CG           DCO=0.72 9 (1996LU09)                                        
-128CE2 G FL=3996.3                                                              
-128CE  G       787                                                          W   
-128CE  G       929                                                          W   
-128CE  L     4688.1 915-                                                    I   
-128CE  G 722.4     5 0.11    5 E2                                               
-128CE CG E         other: 721.3 5 (1985CA12)                                    
-128CE CG           DCO=0.96 16 (1996LU09)                                       
-128CE  L     4791.8 9(14-)                                                  Q   
-128CE  G 705.6     5 0.2     LT                                                 
-128CE  L     4846.8 7                                                           
-128CE  G 1180.4    5 0.33    10                                                 
-128CE  L     4935.510(15-)                                                  K   
-128CE  G 833.2     5 0.36    8                                                  
-128CE  L     5069.1 7                                                           
-128CE  G 1402.7    5 0.51    9                                                  
-128CE  L     5072.6 9(15-)                                                  R   
-128CE  G 668.1     5 1.38    13                                                 
-128CE  L     5126.8 916+                                                    D   
-128CE  G 845.2     5 0.5     LT                                                 
-128CE CG E         other: 843 (2000PA48)                                        
-128CE  L     5184.5 818+               0.21 PS   3                          F   
-128CE CL T         from 1996LI41                                                
-128CE  G 827.6     5 1.5     2 Q                                                
-128CE CG RI        other: 4.8 3 (1996LI41)                                      
-128CE CG           DCO=0.83 8 (1996LU09)                                        
-128CE  L     5192.4 916+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G       598                                                          W   
-128CE  G       835                                                          W   
-128CE  L     5280.612                                                       G   
-128CE  G 852.8     5 0.5     LT                                                 
-128CE CG E         other: 857.9 5 (1991CA19)                                    
-128CE  L     5301.711(16-)                                                  P   
-128CE  G 825.2     5 0.83    15                                                 
-128CE  L     5351.914(16+)                                                  B   
-128CE  G       808                                                              
-128CE  L     5373.611(18-)                                                  P   
-128CE  G 897.1     5 1.38    16                                                 
-128CE  L     5478.91017-                                                    I   
-128CE  G 790.9     5 0.98    15                                                 
-128CE CG E         other: 791.9 5 (1985CA12)                                    
-128CE  L     5854.41418+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G       662                                                          W   
-128CE  L     6005.81318+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G       879                                                          *   
-128CE2 G FLAG=W                                                                 
-128CE  L     6142.61020+               0.12 PS   3                          F   
-128CE CL T         from 1996LI41                                                
-128CE  G 958.2     5 0.2     1                                                  
-128CE CG E         from 1985CA12. Other: 957 (2000PA48)                         
-128CE CG RI        other: 4.7 3 (1996LI41)                                      
-128CE  L     6224.917(18+)                                                  B   
-128CE  G       873                                                              
-128CE  L     6252.624                                                       G   
-128CE2 L FLAG=X                                                                 
-128CE  G 972       2                                                        Y   
-128CE  L     6316.91119-                                                    H   
-128CE2 L FLAG=X                                                                 
-128CE  G 839       2                                                        Y   
-128CE  G      1132                                                          W   
-128CE  L     6375.91519-                                                    I   
-128CE2 L FLAG=V                                                                 
-128CE  G       897                                                          W   
-128CE  L     6500.915(19-)                                                  J   
-128CE2 L FLAG=V                                                                 
-128CE  G      1022                                                          W   
-128CE  L     6605.41720+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G       751                                                          W   
-128CE  L     6929.81720+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G       924                                                          W   
-128CE  L     7175.51321-                                                    H   
-128CE2 L FLAG=X                                                                 
-128CE  G 858       2                                                        Y   
-128CE CG E         other: 856 (2000PA48)                                        
-128CE  G      1033                                                          W   
-128CE  L     7219.31122+               0.28 PS   LT                         F   
-128CE2 L FLAG=X                                                                 
-128CE CL T         from 1996LI41, value is not corrected for feeding            
-128CE  G 1076.7    5 2.3     4                                                  
-128CE CG E         from 1985CA12                                                
-128CE CG RI        from 1996LI41                                                
-128CE  L     7295.91821-                                                    I   
-128CE2 L FLAG=V                                                                 
-128CE  G       920                                                          W   
-128CE  L       7336 3                                                       G   
-128CE2 L FLAG=X                                                                 
-128CE  G 1083      2                                                        Y   
-128CE  L     7379.918(21-)                                                  J   
-128CE2 L FLAG=V                                                                 
-128CE  G       879                                                          *   
-128CE2 G FLAG=W                                                                 
-128CE  L     7462.42022+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G       857                                                          W   
-128CE  L     7911.82022+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G       982                                                          W   
-128CE  L     8139.52423-                                                    H   
-128CE2 L FLAG=X                                                                 
-128CE  G 964       2                                                        Y   
-128CE CG E         other: 962 (2000PA48)                                        
-128CE  L     8360.920(23-)                                                  J   
-128CE2 L FLAG=V                                                                 
-128CE  G       981                                                          W   
-128CE  L     8405.31224+                                                    F   
-128CE2 L FLAG=X                                                                 
+128CE CG E$321 quoted in Fig. 2 of 1996LU09 is incorrect. Not reported in       
+128CE2CG 2000PA48                                                               
+128CE  G 525.2     5  1.27   12                                                 
+128CE  G 1056.4    5  1.45   13 D+Q                                             
+128CE CG $A2=-0.21 5, A4=0.32 7; DCO=2.5 3 (1996LU09)                           
+128CE  L 1700.3    6                                                            
+128CE  G 1093.5    5  0.56   9                                                  
+128CE  L 1819.3    4  8+                0.46 PS   7                         E   
+128CE CL T$from 1996LI41. Other: 0.6 PS +4-6 (1984WE17)                         
+128CE  G 662.2     2  41     3  E2                     0.00520                  
+128CE CG $DCO=0.99 5 (1996LU09)                                                 
+128CE  L 1847.0    4  6+                                                    B   
+128CE  G 534.9     5  3.9    2                                                  
+128CE  G 690.1     5  0.97   13                                                 
+128CE  L 1888.7    4  5-                                                    I   
+128CE  G 731.6     5  7.2    3  D                                               
+128CE CG $A2=-0.02 4, A4=0.12 6; DCO=0.76 5 (1996LU09)                          
+128CE  G 1282.0    5  0.68   10                                                 
+128CE  L 1979.5    5  4(-)                                                  P   
+128CE  G 1372.6    5  2.03   12 D                                               
+128CE CG $DCO=1.14 14 (1996LU09)                                                
+128CE  L 2177.1    5  6+                                                    C   
+128CE  G 1020.2    5  0.86   8  D+Q                                             
+128CE CG $A2=0.39 7, A4=0.17 9; DCO=0.8 3 (1996LU09)                            
+128CE  G 1570.0    5  0.45   6                                                  
+128CE  L 2240.5    4  (5-)                                                      
+128CE  G 351.8     5  0.63   13                                                 
+128CE  G 393.6     5  0.32   6                                                  
+128CE  G 576.9     5  0.21   7                                                  
+128CEL G FL=1663.4                                                              
+128CE  G 928.4     5  0.56   10                                                 
+128CE  G 1083.4    5  0.43   7                                                  
+128CE  G 1633.7    5  1.11   8                                                  
+128CE  L 2244.6    4  7-                                                    I   
+128CE  G 355.9     5  8.2    3                                                  
+128CE  G 425.1     5  7.0    3  E1                     0.00524                  
+128CE CG $A2=-0.21 4, A4=-0.01 6; DCO=0.56 2 (1996LU09), =0.50 12 (1991CA19)    
+128CE  G 1087.5    5  1.05   11 E1                     7.23E-4                  
+128CE CG $DCO=0.78 13 (1996LU09)                                                
+128CE CG E$other: 1091 (2000PA48)                                               
+128CE  L 2285.9    5  5-                                                    R   
+128CE  G 1128.7    5  0.62   12                                                 
+128CE  L 2298.3    7  7+                                                    A   
+128CE  G 634.9     5  1.49   15                                                 
+128CEL G FL=1663.4                                                              
+128CE  L 2332.4    4  6(-)                                                  P   
+128CE  G 352.7     5  1.75   12                                                 
+128CE  G 1175.3    5  3.45   17 D                                               
+128CE CG $A2=-0.198 18, A4=0.12 3; DCO=1.02 5 (1996LU09)                        
+128CE  L 2369.6    6                                                            
+128CE  G 1212.5    5  0.23   5                                                  
+128CE  L 2384.6    4  6-                                                    Q   
+128CE  G 98.5      5  0.19   4  M1+E2     -0.18  10     1.27  5                 
+128CE CG $A2=-0.45 6, A4=0.03 8 (1996LU09)                                      
+128CE  G 144.0     5  0.27   4  M1+E2     -0.45  20     0.447 21                
+128CE CG $A2=-0.73 4, A4=0.02 6 (1996LU09)                                      
+128CE  G 405.1     5  0.74   7  Q                                               
+128CE CG $A2=0.32 15, A4=0.14 20 (1996LU09)                                     
+128CE  G 495.8     5  0.72   10                                                 
+128CE  G 537.5     5  0.27   6                                                  
+128CEL G FL=1847.0                                                              
+128CE  G 721.5     5  0.11   5                                                  
+128CEL G FL=1663.4                                                              
+128CE  G 1227.7    5  0.49   6  D                                               
+128CE CG $DCO=1.3 4 (1996LU09)                                                  
+128CE  L 2466.2    5  8+                                                    B   
+128CE  G 619.2     5  2.80   18                                                 
+128CE  G 647.4     5  1.90   14 D+Q                                             
+128CE CG $DCO=0.77 8 (1996LU09)                                                 
+128CE CG E$other: 645 (2000PA48)                                                
+128CE  L 2519.6    4  7-                                                    K   
+128CE  G 275.0     5  0.22   7                                                  
+128CE  G 700.3     5  0.42   12                        6.00E-4                  
+128CE  G 1362.5    5  2.02   12 E1                                              
+128CE CG $A2=-0.64 9, A4=0.14 12; DCO=0.62 9 (1996LU09)                         
+128CE  L 2530.4    4  10+               0.31 PS   7                         E   
+128CE CL T$from 2006Ba75. Others: 0.8 PS 4 (1984WE17), 2.4 PS 4 (1996Li41)      
+128CE  G 711.1     2  25.3   7  E2                     0.00437                  
+128CE CG $A2=0.275 15, A4=-0.136 23; DCO=1.00 3 (1996LU09)                      
+128CE  L 2586.0    5  7-                                                    R   
+128CE  G 201.6     5  5.9    2  M1+E2     -0.05  10     0.167 3                 
+128CE CG $A2=-0.29 4, A4=0.11 5 (1996LU09)                                      
+128CE  G 300.1     5  0.21   7                                                  
+128CE  L 2659.0    5  8+                                                    C   
+128CE  G 481.7     5  0.92   9                                                  
+128CE  G 839                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 1502.2    5  0.92   8                                                  
+128CE  L 2700.4    4  8-                                                    P   
+128CE  G 180.6     5  0.14   4                                                  
+128CE  G 368.0     5  2.86   17 Q                                               
+128CE CG $A2=0.11 7, A4=-0.18 10 (1996LU09)                                     
+128CE  G 455.7     5  1.37   14 M1+E2                   0.0196                  
+128CE CG E$other: 457 (1991CA19)                                                
+128CE CG $A2=-0.05 5, A4=0.02 7 (1996LU09)                                      
+128CE  G 881.3     5  2.3    2  D                                               
+128CE CG $DCO=1.02 10 (1996LU09)                                                
+128CE  L 2735.3    5  9-                                                    I   
+128CE  G 205                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 490.6     2  10.0   4                                                  
+128CE  G 917                                                                    
+128CEF G FLAG=W                                                                 
+128CE CG E$922 quoted in Fig. 2 of 2000PA48 is incorrect                        
+128CE  L 2812.0    5  8-                                                    Q   
+128CE  G 226.0     5  4.05   15 M1+E2     -0.12  10     0.122519                
+128CE CG $A2=-0.41 9, A4=0.11 13 (1996LU09)                                     
+128CE  G 427.6     5  0.68   8                                                  
+128CE  G 479.2     5  0.14   7                                                  
+128CE  L 2859.5    5  9-                                                    K   
+128CE  G 339.8     5  2.3    2                                                  
+128CE  G 1040.3    5  2.39   16 E1                     7.85E-4                  
+128CE CG $DCO=0.71 9 (1996LU09)                                                 
+128CE  L 2869.9    6  10+                                                       
+128CE  G 339.3     5  1.12   11                                                ?
+128CE CG E$from authors' drawing (1996LU09)                                     
+128CE  G 1050.6    5  1.79   14 E2                     0.00182                  
+128CE CG $DCO=1.08 9 (1996LU09)                                                 
+128CE  L 2974.6    6                                                            
+128CE  G 1155.3    5  0.5    LT                                                 
+128CE  L 3001.3    8  9+                                                    A   
+128CE  G 703.0     5  0.51   10                                                 
+128CE  L 3086.5    6  9-                                                    R   
+128CE  G 274.4     5  2.93   15 M1+E2     -0.09  6      0.0728                  
+128CE CG $A2=-0.36 6, A4=-0.01 8 (1996LU09)                                     
+128CE  G 500.5     5  0.17   9                                                  
+128CE  L 3106.5    5  12+               1.7 PS    5                         F   
+128CE CL T$from 1996LI41. Other: 0.5 PS 4 (1984WE17)                            
+128CE  G 576.0     2  19.0   6  E2                     0.00740                  
+128CE CG $A2=0.292 14, A4=-0.120 21; DCO=0.97 3 (1996LU09)                      
+128CE  L 3130.0    6  10-                                                   P   
+128CE  G 270.4     5  1.02   8                                                  
+128CE  G 429.6     5  4.2    2  E2                     0.01649                  
+128CE CG $DCO=0.99 12 (1996LU09)                                                
+128CE  L 3131.5    7  (10+)                                                     
+128CE  G 601.1     5  0.79   10                                                 
+128CE  L 3143.6    6  10+                                                   B   
+128CE  G 677.8     5  1.11   9                                                  
+128CE  L 3269.0    5  10+                                                   C   
+128CE  G 610.0     5  2.07   15                                                 
+128CE  G 802.8     5  0.75   11                                                 
+128CE CG E$other: 804 in 2000PA48                                               
+128CE  L 3323.9    7  11-                                                   I   
+128CE  G 588.7     5  4.8    2  E2                     0.00700                  
+128CE CG $A2=0.14 5, A4=-0.05 7; DCO=1.19 10 (1996LU09)                         
+128CE  L 3383.1    7  (11-)                                                 K   
+128CE  G 523.6     5  2.27   16                                                 
+128CE  L 3397.6    6  10-                                                   Q   
+128CE  G 311.1     5  1.90   12                                                 
+128CE  G 585.7     5  1.2    3                                                  
+128CE  L 3477.9    5  12+                                                   D   
+128CE  G 371.5     5  0.38   6  D                                               
+128CE CG $DCO=0.6 2 (1996LU09)                                                  
+128CE CG M$DJ=0, Q transition                                                   
+128CE  G 947.2     5  1.79   15 E2                     0.00227                  
+128CE CG $DCO=1.0 1 (1996LU09)                                                  
+128CE  L 3584.9    8  (12+)                                                     
+128CE  G 453.4     5  0.50   10                                                 
+128CEL G FL=3131.5                                                              
+128CE  L 3666.4    5  14+               1.5 PS    4                         F   
+128CE CL T$from 1996LI41. Other: 1.7 PS +5-16 (1984WE17)                        
+128CE  G 559.9     2  13.0   5  E2                     0.00797                  
+128CE CG $A2=0.254 16, A4=-0.079 24; DCO=1.02 3 (1996LU09)                      
+128CE  L 3722.8    6  11-                                                   R   
+128CE  G 325.2     5  1.0    1                                                  
+128CE  G 636.4     5  1.24   15                                                 
+128CE  L 3727.1    8  12-                                                   P   
+128CE  G 597.1     5  4.0    3  Q                                               
+128CEL G FL=3130.0                                                              
+128CE CG $DCO=0.84 16 (1996LU09)                                                
+128CE  L 3809.4    7  (12+)                                                 B   
+128CE  G 666.2     5  1.55   13                                                 
+128CE  L 3965.7    8  13-                                                   I   
+128CE  G 641.9     5  3.7    2  E2                     0.00562                  
+128CE CG $A2=0.28 11, A4=-0.14 17; DCO=1.00 12 (1996LU09)                       
+128CE  L 3996.3    6  12+                                                   C   
+128CE  G 517                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 727.2     5  1.43   14 Q                                               
+128CE CG $A2=0.14 5, A4=0.11 8 (1996LU09)                                       
+128CE  G 853                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 4086.2    7  12-                                                   Q   
+128CE  G 363.0     5  0.5    LT                                                 
+128CE  G 688.6     5  0.75   15                                                 
+128CE  L 4102.3    9  (13-)                                                 K   
+128CE  G 719.2     5  0.86   14                                                 
+128CE  L 4120.8    7                                                            
+128CE  G 1014.3    5  1.1    1                                                  
+128CE  L 4281.6    7  14+               0.90 PS   14                        D   
+128CE CL T$from 1996LI41                                                        
+128CE  G 615                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 803.7     5  1      AP                                                 
+128CE CG E$other: 805 (2000PA48)                                                
+128CE  L 4356.8    7  16+                                                   F   
+128CE  G 690.2     5  6.1    3  E2                     0.00470                  
+128CE CG RI$other: 11.4 3 (1996LI41)                                            
+128CE CG $DCO=0.92 9 (1996LU09)                                                 
+128CE  L 4404.5    7  13-                                                   R   
+128CE  G 318.0     5  0.5    LT                                                 
+128CE  G 682.0     5  0.84   13                                                 
+128CE  L 4476.5    9  14-                                                   P   
+128CE  G 749.4     5  2.7    2  E2                     0.00386                  
+128CE CG $A2=0.27 13, A4=-0.18 18 (1996LU09)                                    
+128CE  L 4543.9    9  (14+)                                                 B   
+128CE  G 734.5     5  0.63   9                                                  
+128CE  L 4595.0    7  14+                                                   C   
+128CE  G 598.4     5  1.25   20 Q                                               
+128CEL G FL=3996.3                                                              
+128CE CG $DCO=0.72 9 (1996LU09)                                                 
+128CE  G 787                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 929                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 4688.1    9  15-                                                   I   
+128CE  G 722.4     5  2.39   18 E2                     0.00421                  
+128CE CG E$other: 721.3 5 (1985CA12)                                            
+128CE CG $DCO=0.96 16 (1996LU09)                                                
+128CE  L 4791.8    9  (14-)                                                 Q   
+128CE  G 705.6     5  0.2    LT                                                 
+128CE  L 4846.8    7                                                            
+128CE  G 1180.4    5  0.33   10                                                 
+128CE  L 4935.5    10 (15-)                                                 K   
+128CE  G 833.2     5  0.36   8                                                  
+128CE  L 5069.1    7                                                            
+128CE  G 1402.7    5  0.51   9                                                  
+128CE  L 5072.6    9  (15-)                                                 R   
+128CE  G 668.1     5  1.38   13                                                 
+128CE  L 5126.8    9  16+                                                   D   
+128CE  G 845.2     5  0.5    LT                                                 
+128CE CG E$other: 843 (2000PA48)                                                
+128CE  L 5184.5    8  18+               0.21 PS   3                         F   
+128CE CL T$from 1996LI41                                                        
+128CE  G 827.6     5  1.5    2  Q                                               
+128CE CG RI$other: 4.8 3 (1996LI41)                                             
+128CE CG $DCO=0.83 8 (1996LU09)                                                 
+128CE  L 5192.4    9  16+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 598                                                                    
+128CEF G FLAG=W                                                                 
+128CE  G 835                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 5301.7    11 (16-)                                                 P   
+128CE  G 825.2     5  0.83   15                                                 
+128CE  L 5351.9    14 (16+)                                                 B   
+128CE  G 808                                                                    
+128CE  L 5478.9    10 17-                                                   I   
+128CE  G 790.9     5  0.98   15                                                 
+128CE CG E$other: 791.9 5 (1985CA12)                                            
+128CE  L 5854.4    14 18+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 662                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 6005.8    13 18+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 879                                                                *   
+128CEF G FLAG=W                                                                 
+128CE  L 6142.6    10 20+               0.12 PS   3                         F   
+128CE CL T$from 1996LI41                                                        
+128CE  G 958.2     5  0.2    1                                                  
+128CE CG E$from 1985CA12. Other: 957 (2000PA48)                                 
+128CE CG RI$other: 4.7 3 (1996LI41)                                             
+128CE  L 6198.8    12 (18-)                                                 P   
+128CE  G 897.1     5  1.38   16                                                 
+128CE  L 6224.9    17 (18+)                                                 B   
+128CE  G 873                                                                    
+128CE  L 6316.9    11 19-                                                   H   
+128CEF L FLAG=X                                                                 
+128CE  G 839       2                                                            
+128CEF G FLAG=Y                                                                 
+128CE  G 1132                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 6375.9    15 19-                                                   I   
+128CEF L FLAG=V                                                                 
+128CE  G 897                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 6500.9    15 (19-)                                                 J   
+128CEF L FLAG=V                                                                 
+128CE  G 1022                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 6605.4    17 20+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 751                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 6929.8    17 20+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 924                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 7175.5    13 21-                                                   H   
+128CEF L FLAG=X                                                                 
+128CE  G 858       2                                                            
+128CEF G FLAG=Y                                                                 
+128CE CG E$other: 856 (2000PA48)                                                
+128CE  G 1033                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 7219.3    11 22+               0.28 PS   LT                        F   
+128CEF L FLAG=X                                                                 
+128CE CL T$from 1996LI41, value is not corrected for feeding                    
+128CE  G 1076.7    5  2.3    4                                                  
+128CE CG E$from 1985CA12                                                        
+128CE CG RI$from 1996LI41                                                       
+128CE  L 7295.9    18 21-                                                   I   
+128CEF L FLAG=V                                                                 
+128CE  G 920                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 7379.9    18 (21-)                                                 J   
+128CEF L FLAG=V                                                                 
+128CE  G 879                                                                *   
+128CEF G FLAG=W                                                                 
+128CE  L 7462.4    20 22+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 857                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 7911.8    20 22+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 982                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 8139.5    24 23-                                                   H   
+128CEF L FLAG=X                                                                 
+128CE  G 964       2                                                            
+128CEF G FLAG=Y                                                                 
+128CE CG E$other: 962 (2000PA48)                                                
+128CE  L 8360.9    20 (23-)                                                 J   
+128CEF L FLAG=V                                                                 
+128CE  G 981                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 8405.3    12 24+                                                   F   
+128CEF L FLAG=X                                                                 
 128CE  G 1186.0    5                                                            
-128CE CG E         from 1985CA12                                                
-128CE  L     8432.42224+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G       970                                                          W   
-128CE  L       8521 4                                                       G   
-128CE2 L FLAG=X                                                                 
-128CE  G 1185      2                                                        Y   
-128CE  L     8956.82224+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G      1045                                                          W   
-128CE  L       9219 3(25-)                                                  H   
-128CE2 L FLAG=V                                                                 
-128CE  G      1079                                                          W   
-128CE  L     9471.923(25-)                                                  J   
-128CE2 L FLAG=V                                                                 
-128CE  G      1111                                                          W   
-128CE  L     9514.42426+                                                    C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1082                                                          W   
-128CE  L     9695.324(26+)                                                  F   
-128CE2 L FLAG=X                                                                 
-128CE  G 1290      2                                                        Y   
-128CE CG E         other: 1288 (2000PA48)                                       
-128CE  L       9800 5                                                       G   
-128CE2 L FLAG=X                                                                 
-128CE  G 1279      2                                                        Y   
-128CE  L    10076.82426+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G      1120                                                          W   
-128CE  L      10403 3(27-)                                                  H   
-128CE2 L FLAG=V                                                                 
-128CE  G      1184                                                          *   
-128CE2 G FLAG=W                                                                 
-128CE  L      10698 3(28+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1184                                                          *   
-128CE2 G FLAG=W                                                                 
-128CE  L      11078 3(28+)                                                  F   
-128CE2 L FLAG=X                                                                 
-128CE  G 1383      2                                                        Y   
-128CE CG E         other: 1381 (2000PA48)                                       
-128CE  L      11271 328+                                                    D   
-128CE2 L FLAG=V                                                                 
-128CE  G      1194                                                          W   
-128CE  L      11975 3(30+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1277                                                          W   
-128CE  L      12541 3(30+)                                                  D   
-128CE2 L FLAG=V                                                                 
-128CE  G      1270                                                          W   
-128CE  L      12547 4(30+)                                                  F   
-128CE2 L FLAG=V                                                                 
-128CE  G      1469                                                          W   
-128CE  L      13333 3(32+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1358                                                          W   
-128CE  L      13875 3(32+)                                                  D   
-128CE2 L FLAG=V                                                                 
-128CE  G      1334                                                          W   
-128CE2 G FL=12541                                                               
-128CE  L      14762 4(34+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1429                                                          W   
-128CE  L      16265 4(36+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1503                                                          W   
-128CE  L      17838 4(38+)                                                  C   
-128CE2 L FLAG=V                                                                 
-128CE  G      1573                                                          W   
+128CE CG E$from 1985CA12                                                        
+128CE  L 8432.4    22 24+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 970                                                                    
+128CEF G FLAG=W                                                                 
+128CE  L 8956.8    22 24+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 1045                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 9218      3  (25-)                                                 H   
+128CEF L FLAG=V                                                                 
+128CE  G 1079                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 9471.9    23 (25-)                                                 J   
+128CEF L FLAG=V                                                                 
+128CE  G 1111                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 9514.4    24 26+                                                   C   
+128CEF L FLAG=V                                                                 
+128CE  G 1082                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 9695.3    24 (26+)                                                 F   
+128CEF L FLAG=X                                                                 
+128CE  G 1290      2                                                            
+128CEF G FLAG=Y                                                                 
+128CE CG E$other: 1288 (2000PA48)                                               
+128CE  L 10076.8   24 26+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 1120                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 10402     3  (27-)                                                 H   
+128CEF L FLAG=V                                                                 
+128CE  G 1184                                                               *   
+128CEF G FLAG=W                                                                 
+128CE  L 10698     3  (28+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1184                                                               *   
+128CEF G FLAG=W                                                                 
+128CE  L 11078     3  (28+)                                                 F   
+128CEF L FLAG=X                                                                 
+128CE  G 1383      2                                                            
+128CEF G FLAG=Y                                                                 
+128CE CG E$other: 1381 (2000PA48)                                               
+128CE  L 11271     3  28+                                                   D   
+128CEF L FLAG=V                                                                 
+128CE  G 1194                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 11975     3  (30+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1277                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 12541     3  (30+)                                                 D   
+128CEF L FLAG=V                                                                 
+128CE  G 1270                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 12547     4  (30+)                                                 F   
+128CEF L FLAG=V                                                                 
+128CE  G 1469                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 13333     3  (32+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1358                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 13875     3  (32+)                                                 D   
+128CEF L FLAG=V                                                                 
+128CE  G 1334                                                                   
+128CEL G FL=12541                                                               
+128CEF G FLAG=W                                                                 
+128CE  L 14762     4  (34+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1429                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 16265     4  (36+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1503                                                                   
+128CEF G FLAG=W                                                                 
+128CE  L 17838     4  (38+)                                                 C   
+128CEF L FLAG=V                                                                 
+128CE  G 1573                                                                   
+128CEF G FLAG=W                                                                 
                                                                                 
