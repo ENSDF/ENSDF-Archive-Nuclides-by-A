@@ -1,17 +1,15 @@
- 52FE    ADOPTED LEVELS, GAMMAS                                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
- 52FE  Q -1.434E4  SY16201   117378    7 -7936   10    2012WA38                 
- 52FE CQ Note: Current evaluation has used the following Q record               
- 52FE  Q -14420    SY 16181  16  7379   7 -7937   10   2003AU03                 
- 52FE DQ DQ-       SY=70                                                        
+ 52FE    ADOPTED LEVELS, GAMMAS                                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
+ 52FE  Q -14340    SY 16201  11  7378   7 -7936   10   2012WA38                 
+ 52FE CQ DQ-       SY=200                                                       
  52FE cG E,RI      From {+50}Cr({+3}He,n|g), except as noted.                   
  52FE cG E(X),RI(X)$From {+28}Si({+28}Si,2p2n|g).                               
  52FE cG E(F)      From {+52}Co |e decay.                                       
- 52FE cG RI        Relative photon branching for each level.                    
- 52FE CG M         Typical values of ^R(ADO), in 28SI(28SI,2P2NG), for |q=60|'  
- 52FE2cG in the gasp geometry are |?1.17 for a stretched |DJ=2 transition and   
- 52FE3cG |?0.85 for a stretched |DJ=1 transition. See 1998Ur05 and 2005Ga20.    
+ 52FE cG M         From values of R(ado) in {+28}Si({+28}Si,2p2n|g)             
+ 52FExcG and using RULER to rule out mults, except as noted.                    
+ 52FE cG M(Z)      From values of R(ado) in {+28}Si({+28}Si,2p2n|g)             
+ 52FExcG and D|J|p from adopted levels.                                         
  52FE cL $Ispin and analog state assignments taken from                         
  52FE2cL {+54}Fe(p,t) and {+50}Cr({+3}He,n). Analogs identified in both         
  52FE3cL reactions are given.                                                   
@@ -33,6 +31,7 @@
  52FE  XH28SI(28SI,2P2NG)                                                       
  52FE  XI9BE(55NI,XG)                                                           
  52FE  XJCOULOMB EXCITATION                                                     
+ 52FE PN                                                                     6  
  52FE  L 0.0         0+                  8.275 H 8                          A   
  52FE cL T         from 1974Ro18. Others: 8.23 h {I4} (1967Pa22).               
  52FE cL T         stripped atom T{-1/2}({+52}Fe{+26+})=12.5 h {I+15-12}        
@@ -41,76 +40,85 @@
  52FE3 L %EC+%B+=100$                                                           
  52FE  L 849.45    102+                  7.8 PS   10                        A   
  52FE2 L XREF=AB(840)CDEFGHIJ                                                   
- 52FE3 L BE2=0.082 10 (2004YU07)                                                
- 52FE CL T         FROM BE2 (COULOMB EXCITATION). OTHER: >0.7 PS DSAM           
- 52FE2CL           {+50}Cr({+3}He,n|g).                                         
- 52FE CL J         FROM BE2 (COULOMB EXCITATION).                               
- 52FE  G 849.43    10100       E2                                           F   
+ 52FE3 L BE2=0.082 10 (2004Yu07)                                                
+ 52FE cL T         from B(E2) (Coulomb excitation). Other: >0.7 ps DSAM         
+ 52FE2cL {+50}Cr({+3}He,n|g).                                                   
+ 52FE cL J         from L(3HE,N)=L(P,T)=2.                                      
+ 52FE  G 849.43    10100       [E2]                                         F   
  52FEB G BE2W=14.2 19                                                           
  52FE  L 2384.55   174+                  0.22 PS  5                         A   
- 52FE CL T         OTHER: 0.28 PS +14-21 DSAM {+50}Cr({+3}He,n|g).              
- 52FE2 L XREF=B(2360)CDEF                                                       
- 52FE CL J         FROM E2 G to 2+.                                             
+ 52FE cL T         other: 0.28 ps {I+14-21} DSAM {+50}Cr({+3}He,n|g).           
+ 52FE2 L XREF=B(2360)CDEFH                                                      
+ 52FE cL J         from L(3HE,N)=L(P,T)=4.                                      
  52FE  G 1535.27   15100       E2                                           F   
  52FEB G BE2W=26 6                                                              
- 52FE  L 2758.8     72+                  0.17 PS  5                             
+ 52FE  L 2758.8     72+                  0.14 PS  +9-5                          
  52FE cL J         L({+3}He,n)=2.                                               
- 52FE CL T         OTHER: 0.14 PS +9-5 DSAM {+50}Cr({+3}He,n|g).                
+ 52FE cL T         From DSAM in {+50}Cr({+3}He,n|g).                            
  52FE2 L XREF=B(2750)CE(2762)$                                                  
- 52FE  G 1910      2  32     11                                                 
- 52FE  G 2760      1 100     11                                                 
+ 52FE  G 1910      2  32     11[E2]                                             
+ 52FEB G BE2W=3.3 +17-25                                                        
+ 52FE  G 2760      1 100     11[E2]                                             
+ 52FEB G BE2W=1.7 +7-11                                                         
  52FE  L 3585.0     34+                  0.28 PS +21-7                          
  52FE2 L XREF=B(3590)CE(3583)H$                                                 
  52FE3 L FLAG=BN                                                                
- 52FE CL J         FROM E2 G to 2+.                                             
- 52FE  G 2735.0    3  100    11 E2                                          X   
- 52FE cG M$Angular distribution analysis could not be performed for the 2735    
- 52FE2cG and 2753 transitions in 1998Ur05 since their broadened lineshapes      
- 52FE3cG were overlapping.                                                      
+ 52FE cL J         from L(3HE,N)=L(P,T)=4.                                      
+ 52FE  G 2735.0    3  100    11 [E2]                                        X   
  52FEB G BE2W=1.1 +3-9                                                          
  52FE  L     4145.6200+                                                         
  52FE2 L XREF=B(4160)CE(4142)$                                                  
+ 52FE cL J         from L(3HE,N)=L(P,T)=0.                                      
  52FE  G 3296      2 100                                                        
- 52FE  L 4325.5     3 6+                                                    A   
- 52FE2 L XREF=CE(4326)FH$                                                       
- 52FE CL J         FROM E2 G to 4+.                                             
- 52FE  G 1941.0    3  100    5   E2                                         X   
+ 52FE  L 4325.5     3 6+                0.17 PS   5                         A   
+ 52FE2 L XREF=CEFH$                                                             
+ 52FE cL J         from E2 |g from 8+ and 1941 |g to 4+.                        
+ 52FE  G 1941.0    3  100        (E2)                                           
+ 52FE2 G FLAG=XZ                                                                
+ 52FEB G BE2W=10 3                                                              
  52FE  L 4396.3     3 3-                                                        
  52FE2 L XREF=CE(4400)H$                                                        
- 52FE  G 3546.3    3  100    21                                             X   
+ 52FE cL J         from E2 |g from 5- and 3546G to 2+.                          
+ 52FE  G 3546.3    3  100        (E1)                                           
+ 52FE2 G FLAG=XZ                                                                
  52FE  L 4456      8 2+                                                         
  52FE2 L XREF=B(4430)E$                                                         
+ 52FE cL J         from L(3HE,N)=L(P,T)=2.                                      
  52FE  L 4850.6    11(5-,6+)             0.5 PS  +23-2                      N   
  52FE2 L XREF=CE(4869)$                                                         
+ 52FE cL J         from L(P,T)=(5,6).                                           
  52FE  G 2466      1 100                                                        
- 52FE  L 4872.2     3 6+               0.21 PS   8                          B   
+ 52FE  L 4872.2     3  6+              0.21 PS   8                          B   
  52FE2 L XREF=H$                                                                
- 52FE  G 1286.7    3   23     5                                             X   
- 52FE  G 2488.0    3  100     7                                             X   
+ 52FE cL J         from E2 |g to 4+.                                            
+ 52FE  G 1286.7    3   23     5  [E2]                                       X   
+ 52FEB G BE2W=12 6                                                              
+ 52FE  G 2488.0    3  100     7  E2                                         X   
+ 52FEB G BE2W=2.0 8                                                             
  52FE  L 4896      15                                                           
  52FE2 L XREF=E$                                                                
- 52FE  L 5137.4     3 5-                                                        
- 52FE2 L XREF=CE(5134)H$                                                        
- 52FE CL J         FROM E2 G to 3-.                                             
- 52FE  G 740.6     3  28     3  E2                                          X   
+ 52FE  L 5136.9     4 5-                                                        
+ 52FE2 L XREF=E(*5134)H$                                                        
+ 52FE cL J         from L(P,T)=5.                                               
+ 52FE  G 740.6     3  55     6  (E2)                                            
+ 52FE2 G FLAG=XZ                                                                
  52FES G CC=0.00043$KC=0.00038 1                                                
- 52FE  G 1553      1  5      2                                              X   
+ 52FE  G 1553      1  10     5  [E1]                                        X   
  52FE cG E$Uncertainty assigned to transition by evaluators.                    
- 52FE cG M$|DJ=1 transition (implied by spin assignment made in 1998Ur05).      
- 52FE  G 2380      1  40     20                                                 
- 52FE  G 2753.0    3  75     8                                              X   
+ 52FE  G 2753.0    3  100    20 [E1]                                        X   
  52FE cG RI$Intensity of transition has been corrected for the angular          
  52FE2cG distribution by 1998Ur05, as specified in literature.                  
- 52FE cG M$Angular distribution analysis could not be performed for the 2735    
- 52FE2CG and 2753 transitions by 28SI(28SI,2P2NG) 1998Ur05 since their          
- 52FE3cG broadened lineshapes                                                   
- 52FE4cG were overlapping; the authors assume this |g-ray to be of |DJ=1        
- 52FE5cG character.                                                             
- 52FE  G 4286      4 100     40                                                 
+ 52FE  L 5139.6    13 5-                                                        
+ 52FE2 L XREF=CE(*5134)$                                                        
+ 52FE cL J         from L(P,T)=5.                                               
+ 52FE  G 2380      1  40     20 [E3]                                            
+ 52FE  G 4286      4  10E1   4  [E3]                                            
  52FE  L 5328      8 4+                                                         
  52FE2 L XREF=E$                                                                
+ 52FE cL J         From L(P,T)=4.                                               
  52FE  L 5363      5 0+                                                         
  52FE2 L XREF=B(5360)E$                                                         
+ 52FE cL J         From L(3HE,N)=L(P,T)=0.                                      
  52FE  L 5439      15                                                           
  52FE2 L XREF=E$                                                                
  52FE  L 5483      204+                                                         
@@ -125,13 +133,13 @@
  52FE2 L XREF=EF$                                                               
  52FE  G 1328.95   25100                                                    F   
  52FE  L 5718      8 0+                                                         
- 52FE2 L XREF=B(*760)E$                                                         
+ 52FE2 L XREF=B(*5760)E$                                                        
  52FE cL J         L({+3}He,n)=0.                                               
- 52FE cL E         5718+5792 are doublet.                                       
  52FE  L 5792      10                                                           
- 52FE2 L XREF=B(*)E$                                                            
+ 52FE2 L XREF=B(*5760)E$                                                        
  52FE  L 5829      5 2+                                                         
  52FE2 L XREF=B(5820)E$                                                         
+ 52FE cL J         from L(3HE,N)=L(P,T)=2.                                      
  52FE  L 5965      154+                                                         
  52FE2 L XREF=E$                                                                
  52FE  L 6034      5 2+                                                         
@@ -152,7 +160,9 @@
  52FE2cL of the experimental spectrum with that obtained after summing the      
  52FE3cL calculated line shape of the 2035 |g-ray and the experimental line     
  52FE4cL shape of the 2045 contaminant line from {+49}Cr.                       
- 52FE  G 2035.3    3  100    14                                             X   
+ 52FE cL J         from E2 |g to 6+.                                            
+ 52FE  G 2035.3    3  100       E2                                          X   
+ 52FEB G BE2W=9 4                                                               
  52FE  L 6416      5 4+                                                         
  52FE cL           IAS ({+52}Mn 732 keV)? see {+54}Fe(p,t).                     
  52FE2 L XREF=E$                                                                
@@ -163,8 +173,11 @@
  52FE2 L XREF=E$                                                                
  52FE  L 6493.1     4 8+               0.18 PS   4                          B   
  52FE2 L XREF=H$                                                                
- 52FE  G 1620.8    3  68     14                                             X   
- 52FE  G 2167.6    3  100    10                                             X   
+ 52FE cL J         from E2 |g to 6+.                                            
+ 52FE  G 1620.8    3  68     14 [E2]                                        X   
+ 52FEB G BE2W=10 4                                                              
+ 52FE  G 2167.6    3  100    10 E2                                          X   
+ 52FEB G BE2W=3.4 9                                                             
  52FE  L 6531      103-                                                         
  52FE cL J         L({+3}He,n)=3.                                               
  52FE2 L XREF=B(6520)E$                                                         
@@ -185,24 +198,24 @@
  52FE2 L XREF=E$                                                                
  52FE  L 6958.0     4 12+              45.9 S    6                           M1 
  52FE2 L XREF=H$                                                                
- 52FE3 L %EC+%B+=100$%IT<0.004 (2003Au02)                                       
- 52FE cL           1979Ge02 searched for |g decay branch cascading through      
- 52FE2cL 2385-keV 4+ level and 850-keV 2+ level, found upper limit for |g       
- 52FE3cL decay branch of isomer relative to |b{++} decay to be <0.004           
- 52FE4cL (2|s limit).                                                           
+ 52FE3 L %EC+%B+=100$%IT=0.021 5 (2005Da20)                                     
  52FE cL E$from 2005Ga20; others: 6957.3 keV {I5} (2003Ax01,2004Ur02)           
  52FE2cL and 6820 keV {I130} (1998Ur05).                                        
  52FE cL T         from 1979Ge02.                                               
  52FE DL $Hindered E4 decay of the 12+ isomer in 28SI(28SI,2P2NG).              
- 52FE CL J         FROM E4 G to 8+.                                             
+ 52FE cL J         from E4 |g to 8+.                                            
  52FE  G 465.0     3  75     25 E4                      0.0167              X   
  52FES G KC=0.0146 5$LC=0.00157 5                                               
  52FE DG CC        E4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 1990Ne01)              
- 52FEB G BE4W=0.0003 3                                                          
+ 52FE CG M$From experimental E4 systematics for f7/2-shell nuclei               
+ 52FE2cG see {+28}Si({+28}Si,2p2n|g) (2005Ga20).                                
+ 52FEB G BE4W=0.0033 16                                                         
  52FE  G 597.1     3  100    33 E4                      0.0057              X   
  52FES G CC=0.00566$KC=0.00497 15$LC=0.00052 2                                  
  52FE DG CC        E4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 1990Ne01)              
- 52FEB G BE4W=4.E-5 +5-4                                                        
+ 52FE CG M$From experimental E4 systematics for f7/2-shell nuclei               
+ 52FE2cG see {+28}Si({+28}Si,2p2n|g) (2005Ga20).                                
+ 52FEB G BE4W=0.00046 22                                                        
  52FE  L 7013      5  3-                                                        
  52FE2 L XREF=E$                                                                
  52FE  L 7124      10(4+)                                                       
@@ -213,22 +226,24 @@
  52FE2 L XREF=B(*7280)E$                                                        
  52FE  L 7338      10                                                           
  52FE2 L XREF=B(*7280)E$                                                        
- 52FE  L 7381.9     4 10+                                                   A   
+ 52FE  L 7381.9     4 (10+)                                                 A   
  52FE2 L XREF=H$                                                                
- 52FE  G 888.5     3  88     6                                              X   
- 52FE  G 1021.4    3  100    19                                             X   
+ 52FE cL J         from (E2) |g to 8+.                                          
+ 52FE  G 888.5     3  88     6  (E2)                                        X   
+ 52FE  G 1021.4    3  100    19 [E2]                                        X   
  52FE  L 7463      8 2+                                                         
  52FE2 L XREF=B(7470)E$                                                         
+ 52FE cL J         from L(3HE,N)=L(P,T)=2.                                      
  52FE  L 7510      15                                                           
  52FE2 L XREF=E$                                                                
  52FE  L 7611      10 6+                                                        
- 52FE2 L XREF=B(*)E$                                                            
+ 52FE2 L XREF=B(*7640)E$                                                        
  52FE3 L ISPIN=1                                                                
  52FE  L 7636      154+                                                         
  52FE2 L ISPIN=1                                                                
  52FE2 L XREF=B(*7640)E$                                                        
  52FE  L 7787      10                                                           
- 52FE2 L XREF=B(*)E$                                                            
+ 52FE2 L XREF=B(*7820)E$                                                        
  52FE  L 7817      15                                                           
  52FE2 L XREF=B(*7820)E$                                                        
  52FE  L 7935      10 2+                                                        
@@ -236,6 +251,7 @@
  52FE  L 8037      12 0+                                                        
  52FE2 L XREF=B(8050)E$                                                         
  52FE4 L ISPIN=1                                                                
+ 52FE cL J         from L(3HE,N)=L(P,T)=0.                                      
  52FE cL           IAS ({+52}Mn 2474 keV) in {+50}Cr({+3}He,n).                 
  52FE  L 8067      8                                                            
  52FE2 L XREF=E$                                                                
@@ -256,6 +272,7 @@
  52FE  L 8354      5  2+                                                        
  52FE cL           IAS ({+52}Mn 2796 keV) in {+50}Cr({+3}He,n) and {+54}Fe(p,t).
  52FE2 L XREF=B(8360)E$                                                         
+ 52FE cL J         from L(3HE,N)=L(P,T)=2.                                      
  52FE cL           T=(1)                                                        
  52FE  L 8401      8  2+                                                        
  52FE2 L XREF=E$                                                                
@@ -273,6 +290,7 @@
  52FExcL {+50}Cr({+3}He,n).                                                     
  52FE2 L XREF=B(8570)E$                                                         
  52FE3 L ISPIN= 2                                                               
+ 52FE cL J         from L(3HE,N)=L(P,T)=0.                                      
  52FE  L 8618      8                                                            
  52FE2 L XREF=E$                                                                
  52FE  L 8661      15(4+)                                                       
@@ -329,6 +347,7 @@
  52FE2 L XREF=E$                                                                
  52FE  L 10332     5  0+                                                        
  52FE2 L XREF=B(10310)E$                                                        
+ 52FE cL J         from L(3HE,N)=L(P,T)=0.                                      
  52FE  L 10810     50                                                           
  52FE2 L XREF=B$                                                                
  52FE  L 10990     20 0+                                                        
@@ -347,35 +366,43 @@
  52FE2 L XREF=B$                                                                
  52FE3 L ISPIN=2                                                                
                                                                                 
- 52FE    52CO EC DECAY                 1997HA04                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    52CO EC DECAY                 1997HA04                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  Source produced by {+40}Ca({+14}N,2n) E=62 MeV.                        
  52FE2c  HPGe detectors and scin; measured E|g, I|g.                            
+ 52FE3c  The proposed decay scheme was intensity unbalance at each level.       
+ 52FE4c  The authors explained that the source may contain an expected but yet  
+ 52FE5c  unobserved 2+ isomer of {+52}Co and the intensity of the 1942|g,       
+ 52FE6c  which appears as a doublet with the 1944 |g-ray from {+50m}Mn.         
  52FE c  See also 1990MiZK, 1995HaZS.                                           
- 52FE cL J,T       From adopted levels.                                         
- 52CO  P 0           (6+)               115 MS   23                14420  SY    
- 52CO cP T         From 1997Ha04.                                               
+ 52FE c  According to the intensity and placement of |g-ray, and intensity      
+ 52FE2c  balance of a level, I(EC+B+)'s feeding to 2385 and 5655 level          
+ 52FE3c  are obtained by evaluators.                                            
+ 52FE cL J,T$From adopted levels.                                               
+ 52CO  P 0           (6+)               104 MS   7                 14340  SY    
+ 52CO cP QP$ 14340 {I200} (syst,2012Wa38)                                       
  52FE  N 0.9998      1          1        1                                      
- 52FE cN NR        from assuming mult=[E2] for 849|g, |a=0.00012 22             
+ 52FE cN NR        from assuming mult=[E2] for 849|g, |a=0.00012 {I22}          
+ 52FE PN                                                                     3  
  52FE  L 0           0+                  8.275 H 8                              
  52FE  L 849.44    102+                                                         
  52FE  G 849.43    10100                                                        
  52FE cG RI        possibly overestimated; source may contain an expected       
  52FE2cG but yet unobserved 2+ isomer of {+52}Co (1997Ha04).                    
  52FE  L 2384.73   184+                                                         
+ 52FE  E                                    3.4  AP               23            
  52FE  G 1535.27   1569      6                                                  
- 52FE  L 4326.4    4 (6+)                                                       
+ 52FE  L 4326.4    4 6+                                                         
  52FE  G 1941.7    4 46      10                                                 
- 52FE cG RI        connected for contribution from {+50}Mn decay |g.            
+ 52FE cG RI        corrected for contribution from {+50m}Mn decay |g.           
  52FE  L 5655.4    5  6+                                                        
- 52FE  E                                    3.4  AP               100           
- 52FES E EAV=3657                                                               
+ 52FE  E                                    3.4  AP               63            
  52FE  G 1328.95   2563      7                                                  
                                                                                 
- 52FE    53CO P DECAY (247 MS)         1970CE04,1972CE01,1976VI0207NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    53CO P DECAY (247 MS)         1970CE04,1972CE01,1976VI0215NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  1970Ce04,1972Ce01: {+53}Co produced by {+54}Fe(p,2n), E=35 MeV,        
  52FE2c  measured E(p), I(p), a counter telescope, 14 |mm |DE detectors,        
  52FE3c  50 |mm E detector                                                      
@@ -389,26 +416,26 @@
  52FE5c  detector which was used as a rejection detector to eliminate           
  52FE6c  positron interference.                                                 
  52FE cL J         From adopted levels.                                         
- 53CO  P 3190        (19/2-)           247 MS    12             1602      19    
+ 53CO  P 3190        (19/2-)           247 MS    12             1615      7     
  53CO cP T         From 1972Ce01. Others: 260 ms {I20} (1976Vi02), 242 ms {I15} 
  53CO2cP (1970Ce04), 218 ms (1993Xu04).                                         
  53CO cP E         From 1972Ce01.                                               
- 52FE  N 1.0         1.0                                                        
+ 52FE  N                       0.015                                            
  52FE cN NP        from comparison of measured and calculated |s for            
  52FE2cN {+54}Fe(p,2n) (1972Ce01).                                              
  52FE  L 0.0         0+                                                         
- 52FE   P1590      301.5     AP                                                 
+ 52FE   P1590      30100     AP                                                 
  52FE c PE         From 1972Ce01. Others: 1570 {I30} (1970Ce04),                
  52FE2c P          1540 (1993Xu04), and 1590 (1976Vi02).                        
  52FE  L 849         2+                                                        S
- 52FE   P750       AP0.006   LT                                                 
+ 52FE   P750       AP0.4     LT                                                 
  52FE c PE         From 1972Ce01.                                               
- 52FE c PIp        p decay to 2+ 849-keV state in {+52}Fe was not observed.     
+ 52FE c PIP        p decay to 2+ 849-keV state in {+52}Fe was not observed.     
  52FE2c P          other: <0.05 (1976Vi02).                                     
                                                                                 
- 52FE    53NI ECP DECAY                1976VI02                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    53NI ECP DECAY                2007DO17                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  1976Vi02: {+53}Ni produced by {+40}Ca({+16}O,3n), E=65 MeV,            
  52FE2c  measured: E(p), T{-1/2}, a semiconductor counter telescope,            
  52FE3c  14-19 |mm for the |DE detectors, 107-250 |mm for the E detectors.      
@@ -419,18 +446,34 @@
  52FE4c  |DE detector, 250 |mm for the E detector, 250 |mm for the E{-rej}      
  52FE5c  detector which was used as a rejection detector to eliminate           
  52FE6c  positron interference.                                                 
+ 52FE c  2007Do17: Fragmentation reaction used to produce {+53}Ni isotope,      
+ 52FE2c  primary beam: {+58}Ni{+26+} at 74.5 MeV/nucleon; target=natural Ni.    
+ 52FE3c  Fragment separator=ALPHA-LISE3. Fragment identification by energy      
+ 52FE4c  loss, residual energy and time-of-flight measurements using two        
+ 52FE5c  micro-channel plate (MCP) detectors and Si detectors. Double-sided     
+ 52FE6c  silicon-strip detectors (DSSSD) and a thick Si(Li) detector were       
+ 52FE7c  used to detect implanted events, charged particles and |b particles.   
+ 52FE8c  |g rays were detected by four Ge detectors. Coincidences measured      
+ 52FE9c  between charged particles and |g rays. T{-1/2} measured by time        
+ 52FEAc  correlation of implantation events due to {+53}Ni and subsequent       
+ 52FEBc  emission of protons and |g rays. A partil decay scheme was built.      
+ 52FE c  All dada are from 2007Do17, except as noted.                           
  52FE cL J         From adopted levels.                                         
- 53NI  P 0.0         (7/2-)            45 MS     15             10279     SY    
- 53NI cP T         From 1976Vi02. Other: < 85 ms (1993Xu04).                    
- 52FE  N                       0.45    AP              0.45   AP                
+ 53NI  P 0.0         (7/2-)            55.2 MS   15             11412     26    
+ 52FE  N 1           1          0.234  10              0.234  10                
+ 52FE PN                                                                     3  
+ 52FE  L 0.0         0+                                                         
  52FE  L 849         2+                                                         
- 52FE  DP1.94E3    5 100       4390                                             
- 52FE cDPE         from 1976Vi02. Other: E(p)=1920 (1993Xu04).                  
+ 52FE  DP1929      1823       2  4380                                           
+ 52FE cDPE$Others: E(p)=1940 50 (1976Vi02), E(p)=1920 (1993Xu04).               
+ 52FE cDPIP$Total proton-emission branching ratio is 23.4 10, branching         
+ 52FE2cDPratio of EP=1929 is 5.4 4.                                             
+ 52FE  G 849.3     3 12.5    14                                                 
                                                                                 
- 52FE    9BE(55NI,XG)                  2005WO01                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
- 52FE C  E=171 MEV/NUCLEON, Measured EG, IG, (PARTICLE)G-COIN,                  
+ 52FE    9BE(55NI,XG)                  2005WO01                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
+ 52FE c  E=171 MeV/nucleon, Measured E|g, I|g, (particle)|g-coin,               
  52FE2c  EUROBALL Ge-Cluster detectors, MINIBALL Ge detectors,                  
  52FE3c  BaF2-HECTOR detectors, fragment separator.                             
  52FE cL J         From adopted levels.                                         
@@ -438,15 +481,15 @@
  52FE  L 849         2+                                                         
  52FE  G 849                                                                    
                                                                                 
- 52FE    28SI(28SI,2P2NG)              1998UR05,2004UR02,2005GA2007NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    28SI(28SI,2P2NG)              1998UR05,2004UR02,2005GA2015NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  Includes Si({+36}Ar,X|g) from 2003Ax01 and 2005Ga20                    
  52FE c  1998Ur05,2004Ur02: E=115 MeV.  Measured E|g, I|g, |g|g, |g|g(|q),      
  52FE2c  (charged particle)|g (coin), and lifetimes with the GASP array of 40   
  52FE3c  Compton-suppressed large volume HPGe detectors, an inner ball of 80    
  52FE4c  BGO crystals and the ancillary charged-particle detector ISIS, of 40   
- 52FE5c  E-|DE Si telescopes. see also 1998Le43.                                
+ 52FE5c  E-|DE Si telescopes. See also 1998Le43.                                
  52FE c  2005Ga20, 2003Ax01: Si({+36}Ar,X|g) at E=170 MeV (2005Ga20), 209 MeV   
  52FE2c  (2003Ax01), measured E|g, I|g, |g|g, |b|g coin, |g|g(|q) using two     
  52FE3c  composite Ge detectors (a Cluster and a large Clover), a 60% single    
@@ -455,13 +498,13 @@
  52FE c  All data are from 1998Ur05, unless otherwise stated.                   
  52FE cG $R(ADO)=[[I|g(|q)+I|g(180|'-|q)]/2]/I|g(90|'). Values given for        
  52FE2cG R(ADO) were measured by 1998Ur05 at |q=60|'.                           
- 52FE cG RI        Extracted from the 90|' spectrum in coincidence with the     
- 52FE2cG 850 keV 2+ to 0+ transition in 1998Ur05, so as to avoid the            
- 52FE3cG uncertainties introduced by the line shape broadening.                 
+ 52FE cG RI$Extracted from the 90|' spectrum in coincidence with the 850 keV    
+ 52FE2cG 2+ to 0+ transition in 1998Ur05, so as to avoid the uncertainties      
+ 52FE3cG introduced by the line shape broadening, except as noted.              
  52FE cG M         Typical values of R(ADO), in 1998Ur05, for |q=60|' in the    
  52FE2cG gasp geometry are |?1.17 for a stretched |DJ=2 transition and |?0.85   
  52FE3cG for a stretched |DJ=1 transition.                                      
- 52FE cG E(X),RI(X),M(X)$From 2005Ga20. Intensities based on combined           
+ 52FE cG E(X),RI(X)$From 2005Ga20. Intensities based on combined                
  52FE2cG information of |g|g coin matrices with and without |b-detector         
  52FE3cG veto. For details on methods used to evaluate the intensity,           
  52FE4cG refer to 2005Ga20. Intensity is in photons/100 decays.                 
@@ -469,7 +512,7 @@
  52FE2cL by 1998Ur05, unless otherwise stated.                                  
  52FE cL E         From least-squares fit to E|g's; |DE|g=0.3 keV               
  52FE2cL assumed for each transition, unless otherwise stated.                  
- 52FE cL T         From DSAM in 1998Ur05.                                       
+ 52FE cL T         From DSAM in 1998Ur05, except as noted.                      
  52FE CL BAND(A)$ GS BAND                                                       
  52FE CL BAND(B)$ 4+ BAND (2004Ur02)                                            
  52FE PN                                                                     5  
@@ -477,33 +520,33 @@
  52FE  L 849.57    24 2+                                                    A   
  52FE  G 849.5     3                                                            
  52FE  L 2383.9     3 4+               0.22 PS   5                          A   
- 52FE  G 1534.5    3  100.0  6                                                  
+ 52FE  G 1534.5    3  100.0  6  Q                                               
  52FE cG $R(ADO)=1.16 {I4}                                                      
  52FE  L 3584.8     3 4+                                                    B   
- 52FE cL J$from {+52}Fe adopted levels.                                         
+ 52FE cL J$from adopted levels.                                                 
  52FE  G 2735.0    3  15.0   17                                                 
  52FE DG M         Angular distribution analysis could not be performed for the 
  52FE2DG 2735and 2753 transitions in 1998Ur05 since their broadened line shapes 
  52FE3DG were overlapping.                                                      
  52FE  L 4324.9     3 6+               0.17 PS   5                          A   
- 52FE  G 1941.0    3  55     3                                                  
+ 52FE  G 1941.0    3  55     3  Q                                               
  52FE cG $R(ADO)=1.15 {I6}                                                      
  52FE  L 4396.1     4 3-                                                        
- 52FE  G 3546.3    3  7.0    15                                                 
+ 52FE  G 3546.3    3  7.0    15 D                                               
  52FE cG $R(ADO)=0.92 {I8}                                                      
  52FE  L 4871.7     3 6+               0.21 PS   8                          B   
  52FE  G 1286.7    3  5.0    10                                                 
- 52FE  G 2488.0    3  21.9   15                                                 
+ 52FE  G 2488.0    3  21.9   15 Q                                               
  52FE cG $R(ADO)=1.34 {I19}                                                     
  52FE  L 5136.9     4 5-                                                        
  52FE cL J         from adopted levels.                                         
- 52FE  G 740.6     3  5.5    6  E2                                              
+ 52FE  G 740.6     3  5.5    6  Q                                               
  52FE cG $R(ADO)=1.27 {I11}                                                     
- 52FE  G 1553      1  1.0    5                                                  
+ 52FE  G 1553      1  1.0    5  D                                               
  52FE cG E         Uncertainty assigned to transition by evaluators.            
  52FE cG M         |DJ=1 transition (implied by spin assignment made            
  52FE2cG in 1998Ur05).                                                          
- 52FE  G 2753.0    3  10.0   20                                                 
+ 52FE  G 2753.0    3  10.0   20 D                                               
  52FE cG RI        Intensity of transition has been corrected for the angular   
  52FE2cG distribution by 1998Ur05.                                              
  52FE DG M         Angular distribution analysis could not be performed for     
@@ -515,49 +558,45 @@
  52FE2cL fit of the experimental spectrum with that obtained after summing the  
  52FE3cL calculated line shape of the 2035 |g-ray and the experimental line     
  52FE4cL shape of the 2045 contaminant line from {+49}Cr.                       
- 52FE  G 2035.3    3  21     3                                                  
+ 52FE  G 2035.3    3  21     3  Q                                               
  52FE cG $R(ADO)=1.46 {I18}                                                     
  52FE  L 6492.63   22 8+               0.18 PS   4                          B   
  52FE  G 1620.8    3  14     3                                                  
- 52FE  G 2167.6    3  20.7   20                                                 
+ 52FE  G 2167.6    3  20.7   20 Q                                               
  52FE cG $R(ADO)=1.24 {I11}                                                     
  52FE  L 6957.5     4 12+              45.9 S    6                              
- 52FE DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
- 52FE cL           %IT<0.004 (1979Ge02)                                         
+ 52FE cL           %IT=0.009 3 (2005Ga20)                                       
  52FE cL E         from 2005Ga20; Others: 6957.3 keV {I5} (2003Ax01,2004Ur02)   
  52FE2cL and 6820 keV {I130} (1998Ur05).                                        
- 52FE cL T         from {+52m}Fe |e decay (1979Ge02).                           
+ 52FE cL T         from adopted levels.                                         
  52FE DL $Hindered E4 decay of the 12+ isomer (1998Ur05).                       
  52FE  G 465.0     3  0.009  3  E4                                          X   
- 52FE2 G BE4W=0.0035 13                                                         
  52FE DG CC        E4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 1990Ne01)              
+ 52FE CG M$From experimental E4 systematics for f7/2-shell nuclei (2005Ga20).   
  52FE  G 597.1     3  0.012  4  E4                                          X   
- 52FE2 G BE4W=0.00046 17                                                        
  52FE DG CC        E4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 1990Ne01)              
+ 52FE CG M$From experimental E4 systematics for f7/2-shell nuclei (2005Ga20).   
  52FE  L 7381.4     3 10+                                                   A   
- 52FE  G 888.5     3  11.5   8                                                  
+ 52FE  G 888.5     3  11.5   8  Q                                               
  52FE cG $R(ADO)=1.20 {I8}                                                      
  52FE  G 1021.4    3  13.1   25                                                 
                                                                                 
- 52FE    50CR(3HE,N)                   1975BO14,1975AL05,1972EV0207NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
- 52FE c  1975Bo14: E=13 MeV, measured                                           
- 52FE2C  SIGMA(THETA,EN), ^tof (time resolution:                                
+ 52FE    50CR(3HE,N)                   1975BO14,1975AL05,1972EV0215NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
+ 52FE c  1975Bo14: E=13 MeV, measured |s(|q,E(n)), tof (time resolution:        
  52FE2c  1.3-2 ns FWHM, 17.5-meter path). The neutrons were detected in 12      
- 52FE3C  detectors placed between 0 DEG and 55 DEG at intervals of 5 DEG.       
+ 52FE3c  detectors placed between 0|' and 55|' at intervals of 5|'.             
  52FE4c  DWBA analysis.                                                         
- 52FE c  1975Al05: E=15 MeV, measured                                           
- 52FE2C  SIGMA(THETA,EN), ^tof (time resolution:                                
+ 52FE c  1975Al05: E=15 MeV, measured |s(|q,E(n)), tof (time resolution:        
  52FE2c  |?0.75 ns FWHM, 4-meter path). The neutrons were detected in 10.2      
- 52FE3c  cm diameter NE 213 liquid scintillators of thickness 2.5 cm or 3.8     
+ 52FE3c  cm diameter |= 213 liquid scintillators of thickness 2.5 cm or 3.8     
  52FE4c  cm mounted on 12.7 cm photomultipliers. DWBA analysis.                 
- 52FE c  1972Ev02: E=18,21 MeV, measured                                        
- 52FE2C  SIGMA(THETA,EN), ^tof (energy                                          
- 52FE2c  resolution: 220-500 keV at 28 MeV, 8.7-meter path),                    
- 52FE3c  The neutrons were detected in 12.7 cm diameter NE 213 liquid           
- 52FE4c  scintillator of thickness 2.54 cm coupled to an XP 1041                
- 52FE5c  photomultipliers. DWBA analysis. See also 1974Ev02.                    
+ 52FE c  1972Ev02: E=18,21 MeV, measured |s(|q,E(n)), tof (energy resolution:   
+ 52FE2c  220-500 keV at 28 MeV, 8.7-meter path). The neutrons were detected     
+ 52FE3c  in 12.7 cm diameter |= 213 liquid scintillator of thickness 2.54 cm    
+ 52FE4c  coupled to an XP 1041 photomultipliers. DWBA analysis.                 
+ 52FE5c  See also 1974Ev02.                                                     
  52FE c  1975Al05 concentrate on 0+ pairing-vibrational states. Discussion      
  52FE2c  and classification of 0+ states in terms of pairing-vibration model    
  52FE3c  also undertaken by 1972Ev02. See these works for details.              
@@ -612,16 +651,17 @@
  52FE2 L ISPIN=2                                                                
  52FE cL           Identified as IAS ({+52}Cr 3162 keV)                         
                                                                                 
- 52FE    50CR(3HE,NG)                  1977IR02                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    50CR(3HE,NG)                  1977IR02                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  E=8 MeV, measured n|g-coin, |g|g-coin, DSAM.                           
  52FE2c  a vertical-type 55 cm{+3} Ge(Li) detector, a horizontal-type 55 cm{+3} 
- 52FE3c  Ge(Li) detector, liquid scintillotos NE-213 neutron detector.          
+ 52FE3c  Ge(Li) detector, liquid scintillator |=-213 neutron detector.          
  52FE c  Other: 1976GeZZ.                                                       
  52FE cG RI        Relative photon intensity.                                   
  52FE cL J         From adopted levels, except as noted.                        
  52FE cL T         DSAM measurements                                            
+ 52FE PN                                                                     5  
  52FE  L 0.0         0+                                                         
  52FE  L 849.6     7 2+                0.7 PS      GT                           
  52FE  G 849.5     7 100                                                     C  
@@ -641,50 +681,51 @@
  52FE  G 3547      3   6     2                                                  
  52FE  L 4851.7    14(5-,6+)           0.5 PS    +23-2                          
  52FE  G 2466      1  12     2                                               C  
- 52FE  L 5139.6    13                                                           
+ 52FE  L 5139.6    13 5-                                                        
  52FE  G 2380      1  2      1                                                  
  52FE  G 4286      4  5      2                                                  
                                                                                 
- 52FE    50CR(A,2NG)                   1977EV03                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    50CR(A,2NG)                   1977EV03                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  E=23.5, 27.2 MeV, measured |s(90|',E|g), |g|g coin, nn|g coin.         
- 52FE2c  two 60 cm{+3} Ge(Li) counters, two conical NE 213/RCA 8854 counters.   
+ 52FE2c  two 60 cm{+3} Ge(Li) counters, two conical |= 213/RCA 8854 counters.   
  52FE cG RI        Photon intensity normalized to I|g=100 for 870-keV (7+)      
  52FE2cG to g.s. (6+) transition in {+52}Mn produced in the experiment          
  52FE3cG via {+50}Cr(|a,pn). The small relative yield of {+52}Fe is             
  52FE4cG discussed (1977Ev03).                                                  
  52FE cL J         From adopted levels.                                         
+ 52FE PN                                                                     5  
  52FE  L 0           0+                                                         
  52FE  L 848.3     9 2+                                                         
  52FE  G 848.3     9  4      1                                                  
  52FE  L 2383.3    134+                                                         
  52FE  G 1535.0    9                                                            
                                                                                 
- 52FE    COULOMB EXCITATION            2004YU07                  07NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
- 52FE C  {+197}Au({+52}FE,{+52}FE'|g) at E({+52}FE)=65.2 MeV/nucleon            
- 52FE C  {+52}Fe produced by impinging the primary beam of {+58}Ni              
- 52FE2C  at 140 MeV/nucleon on a 376 mg/cm2 {+9}Be target, and selecting        
- 52FE3C  in the large-acceptance A 1900 fragment separator. A {+197}Au          
+ 52FE    COULOMB EXCITATION            2004YU07                  15NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
+ 52FE c  {+197}Au({+52}Fe,{+52}Fe'|g) at E({+52}Fe)=65.2 MeV/nucleon            
+ 52FE c  {+52}Fe produced by impinging the primary beam of {+58}Ni              
+ 52FE2c  at 140 MeV/nucleon on a 376 mg/cm2 {+9}Be target, and selecting        
+ 52FE3c  in the large-acceptance a 1900 fragment separator. A {+197}Au          
  52FE4c  (257.7 mg/cm2) target used for Coulomb excitation.                     
- 52FE C  Measured E|g, |g(scattered {+52}FE) coin, cross section with           
- 52FE2C  segmented germanium array of 18 detectors, the intrinsic energy        
+ 52FE c  Measured E|g, |g(scattered {+52}Fe) coin, cross section with           
+ 52FE2c  segmented germanium array of 18 detectors, the intrinsic energy        
  52FE3c  resolution of the detectors is approximately 2.5-2.8 keV at 1332       
  52FE4c  keV, a total of 13 segmented HPGe detectors were mounted in the        
- 52FE5C  array for the present experiment, six detectors in the ring at         
- 52FE6C  37 DEG to the beam direction, and seven in the 90 DEG ring.            
- 52FE C  SEE ALSO 2004MU09 AND 2005GA15.                                        
+ 52FE5c  array for the present experiment, six detectors in the ring at         
+ 52FE6c  37|' to the beam direction, and seven in the 90|' ring.                
+ 52FE c  See also 2004Mu09 and 2005Ga15.                                        
  52FE  L 0.0           0+                                                       
  52FE  L 849.1     5   2+               7.8 PS   10                             
  52FE cL T$from B(E2)                                                           
  52FE2 L BE2=0.082 10                                                           
  52FE  G 849.1     5                                                            
                                                                                 
- 52FE    54FE(P,T)                     1978DE18,1977SU01,1971VI0307NDS    200705
- 52FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, MA CHUNHUI$CIT=NDS 108, 773 (2007)$     
- 52FE2 H CUT=1-Mar-2006$                                                        
+ 52FE    54FE(P,T)                     1978DE18,1977SU01,1971VI0315NDS    201509
+ 52FE  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
+ 52FE2 H CUT=10-Jul-2015$                                                       
  52FE c  1977Su01: E=51.9 MeV, magnetic spectrograph, |?80 keV FWHM, measured   
  52FE2c  |s(E(t),|q).                                                           
  52FE c  1978De18: E=45 MeV, magnetic spectrograph, |?15 keV FWHM, measured     
@@ -706,6 +747,7 @@
  52FE2cL of 1977Su01 and 1978De18. Both works also include DWBA fits with       
  52FE3cL assumed shell-model configurations.                                    
  52FE CL S$LABEL=(SIGMA/2PI)(UB)                                                
+ 52FE CL S$From 1978De18.                                                       
  52FE  L 0                                              0        13.4           
  52FE  L 850       5                                    2         6.0           
  52FE  L 2385      5                                    4         1.5           
@@ -718,7 +760,7 @@
  52FE cL L         from 1978De18 and 1977Su01. 1971Vi03 assigned L=4.           
  52FE  L 4456      8                                    2         0.44          
  52FE  L 4869      15                                  (5,6)      0.44          
- 52FE cL           1971Vi03 assigned L=(5), 1977Su01 assigned L=(5,6).          
+ 52FE cL L$1971Vi03 assigned L=(5), 1977Su01 assigned L=(5,6).                  
  52FE  L 4896      15                                             0.11          
  52FE  L 5134      8                                    5         2.7           
  52FE cL L         from 1978De18. 1971Vi03 assigned L=(3).                      
@@ -729,7 +771,7 @@
  52FE  L 5529      20                                   4         0.10          
  52FE  L 5563      8                                   (3)        0.25          
  52FE  L 5652      8                                    6         1.6           
- 52FE2 L ISPIN=1 (1978DE18)                                                     
+ 52FE2 L ISPIN=1 (1978De18)                                                     
  52FE cL           Identified as IAS ({+52}Mn g.s.), see 1978De18, 1977Su01,    
  52FExcL 1971Vi03.                                                              
  52FE  L 5718       8                                   0         0.66          
@@ -737,13 +779,13 @@
  52FE  L 5829       5                                   2         0.88          
  52FE  L 5965      15                                   4         0.26          
  52FE  L 6034      5                                    2         3.9       Q   
- 52FE2 L ISPIN=1 (1978DE18)                                                     
+ 52FE2 L ISPIN=1 (1978De18)                                                     
  52FE  L 6044      5                                    2         2.6       Q   
- 52FE2 L ISPIN=1 (1978DE18)                                                     
+ 52FE2 L ISPIN=1 (1978De18)                                                     
  52FE  L 6174      15                                  (6)        0.23          
  52FE  L 6231      15                                             0.15          
  52FE  L 6416      5                                    4         4.7           
- 52FE2 L ISPIN=1 (1978DE18,1977SU01,1978KO27)                                   
+ 52FE2 L ISPIN=1 (1978De18,1977Su01,1978Ko27)                                   
  52FE cL           This level appears to correspond to 6390 keV {I20} level     
  52FE2cL of 1977Su01 and 6380 keV {I30} level of 1971Vi03. 1977Su01 and         
  52FE3cL 1978De18 assigned L=4. 1971Vi03 assigned L=5.                          
@@ -766,9 +808,9 @@
  52FE  L 7463       8                                   2         0.60          
  52FE  L 7510      15                                             0.20          
  52FE  L 7611      10                                   6         0.84          
- 52FE2 L ISPIN=1 (1978DE18)                                                     
+ 52FE2 L ISPIN=1 (1978De18)                                                     
  52FE  L 7636      15                                   4         0.73          
- 52FE2 L ISPIN=1 (1978DE18)                                                     
+ 52FE2 L ISPIN=1 (1978De18)                                                     
  52FE  L 7787      10                                             0.26          
  52FE  L 7817      15                                             0.16          
  52FE  L 7935      10                                   2         0.60          
@@ -782,14 +824,14 @@
  52FE  L 8240      10                                             0.72          
  52FE  L 8327      10                                  (3)        0.64          
  52FE  L 8354       5                                   2         1.6           
- 52FE2 L ISPIN=(1) (1978DE18)                                                   
+ 52FE2 L ISPIN=(1) (1978De18)                                                   
  52FE  L 8401       8                                   2         0.55          
  52FE  L 8425      15                                             0.25          
  52FE  L 8461      10                                                           
  52FE  L 8511       8                                   4         0.76          
  52FE  L 8535       5                                   4         2.7           
  52FE  L 8561       5                                   0         7.3       D   
- 52FE2 L ISPIN=2 (1978DE18)                                                     
+ 52FE2 L ISPIN=2 (1978De18)                                                     
  52FE cL           Identified as IAS ({+52}Cr g.s., {+52}Mn 2926 level). See    
  52FE2cL 1978De18, 1971Vi03, 1978Ko27.                                          
  52FE  L 8618       8                                             0.55          
@@ -797,14 +839,14 @@
  52FE  L 8677      10                                             0.34          
  52FE  L 8727      15                                                           
  52FE  L 8748      10                                    4        1.3           
- 52FE2 L ISPIN=(1) (1978DE18)                                                   
+ 52FE2 L ISPIN=(1) (1978De18)                                                   
  52FE  L 8770      10                                   (3)       0.87          
  52FE  L 8832      10                                             0.31          
  52FE  L 8872      10                                                           
  52FE  L 8900       8                                   (2)       0.44          
  52FE  L 8936      10                                             0.35          
  52FE  L 8962      10                                   (6)       2.2       E   
- 52FE2 L ISPIN=(1) (1978DE18)                                                   
+ 52FE2 L ISPIN=(1) (1978De18)                                                   
  52FE  L 8985      10                                                           
  52FE  L 9044      15                                             0.29          
  52FE  L 9059      15                                             0.46          
@@ -816,7 +858,7 @@
  52FE  L 9458      10                                             0.36          
  52FE  L 9497       8                                             0.57          
  52FE  L 10006      5                                  (2)        1.4           
- 52FE2 L ISPIN=(2) (1978DE18)                                                   
+ 52FE2 L ISPIN=(2) (1978De18)                                                   
  52FE cL           Identified as IAS ({+52}Cr 1434 keV, {+52}Mn 4390 keV), see  
  52FE2cL 1978De18 and 1971Vi03.                                                 
  52FE  L 10049     10                                             0.56          
