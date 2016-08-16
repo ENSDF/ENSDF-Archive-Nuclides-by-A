@@ -1,637 +1,874 @@
-227FR    ADOPTED LEVELS, GAMMAS                                  01NDS    200110
-227FR  H TYP=ERR$AUT=B. Singh$DAT=23-Aug-2010$COM=corrected gs JPI argument$    
-227FR  H TYP=FMT$AUT=J. Tuli$DAT=22-APR-2005$COM=Fixed Fmt/Typo$                
-227FR  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 93, 920 (2001)$CUT=1-May-2001$           
-227FR  Q 2506      145926    186350    173833    20    2012WA38                 
-227FR CQ Note: Current evaluation has used the following Q record               
-227FR  Q 2.48E+3   105.75E3  136400    SY3600    SY    1995AU04                 
+227FR    ADOPTED LEVELS, GAMMAS                                  16NDS    201602
+227FR  H TYP=FUL$AUT=ICTP-2014 Workshop Group$CIT=NDS 132, 257 (2016)$          
+227FR2 H CUT=15-Jan-2016$                                                       
+227FR  H TYP=FUL$CIT=ENSDF$CUT=15-JAN-2016$                                     
+227FR2 H AUT=J. Tuli, S. Deepa, R. Gowrishankar, M. Sainath, K. Vijay Sai$      
+227FR  Q 2506      13 5926   18 6350   17 3833   19    2012WA38                 
+227FR cQ $S(2n)=10278 {I18}, S(2p)=15290 {I300} (syst) (2012Wa38)               
+227FR c                                                                         
+227FR c  {B{+227}Fr evaluated by J. Tuli, S. Deepa, R. Gowrishankar,}           
+227FR2c  {BM. Sainath and K. Vijay Sai.}                                        
+227FR c                                                                         
+227FR C  All data are from 1997Ku20, unless indicated otherwise.                
+227FR CG CC$ FROM BrIcc v2.3 (9-Dec-2011) 2008Ki07, "Frozen Orbitals" appr.     
+227FR2CG CC overlaps M1 and E2 if MR NOT GIVEN                                  
 227FR CL J$Spin, parity, and rotational band assignments are based mostly on    
-227FR2CL G-ray multipolarities and the band structure expected from the         
+227FR2CL |g-ray multipolarities and the band structure expected from the        
 227FR3CL reflection-symmetric rotor model, including an octupole deformation.   
-227FR4CL Only the better established rotational bands are presented here.       
-227FR5CL In addition, arguments based on G-ray multipolarities have been        
+227FR4CL Only the better established rotational bands are presented here. In    
+227FR5CL addition, arguments based on |g-ray multipolarities have been          
 227FR6CL included for individual levels.                                        
 227FR CL J$Although octupole deformations are small in this region, nuclear     
 227FR2CL states are no longer fully characterized by single Nilsson orbitals.   
-227FR3CL This terminology, however, is used throughout this evaluation to       
-227FR4CL label states rather than to accurately describe their nature.          
-227FR CL E$From 1997KU20                                                        
-227FR CL BAND(A)   1/2+(400) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(a)   1/2-(530) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(B)   3/2+(402) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(b)   3/2-(532) PARITY DOUBLET ROTATIONAL BAND                     
-227FR  XA227RN B- DECAY                                                         
-227FR  L 0.0          1/2+             2.47 M    3                          A   
-227FRX L XREF=A                                                                 
-227FR CL T         from 1981VO03. Other value: 2.4 MIN 2 (1975RA03).            
-227FR CL J$J from atomic beam laser spect (1985Co24).                           
-227FR2CL Parity assignment is based on the agreement between calculated MOMM1   
-227FR3CL (=+0.94 to +1.5) for a 1/2+,1/2[400] NILSSON state, and the measured   
-227FR4CL value of +1.50 3 (1985CO24). This assignment is supported by the       
-227FR5CL energy systematics of this NILSSON state in 231AC and 237PA, the GS    
-227FR6CL in both nuclei. Although the calculated MOMM1 (=2.15 to 2.50) for      
-227FR7CL a 1/2+,1/2[660] NILSSON state may also be consistent with the measured 
-227FR8CL value, this assignment would be unlikely because of the large (AP 6.7) 
-227FR9CL theoretical decoupling constant for this band. Such a decoupling       
-227FRACL constant would cause the J=5/2 and 9/2 members of the band to lie below
-227FRBCL the J=1/2 state.                                                       
-227FRCCL Nevertheless, the GS of 227FR is very likely mixed with other          
-227FRDCL even-parity states through the CORIOLIS and DELTA N=2 interactions     
-227FRECL (1987BO04). See 1986EK02 for a detailed discussion of magnetic moments 
-227FRFCL in this nucleus. A stable octupole deformation is preferred over a     
-227FRGCL reflection-symmetric interpretation (1988LE13).                        
+227FR3CL K=1/2 and 3/2 bands are expected parity-doublet pairs with same K      
+227FR4CL but different parity. Decoupling parameters for these bands are the    
+227FR5CL same but of opposite sign and enhanced E1 transitions connecting       
+227FR6CL parity-pair band levels (1997KU20)                                     
+227FR cL T$From |b|g(t) and |b|g|g(t) in {+227}Rn decay (1997Ku20)              
+227FR CL E$From 1997Ku20. See also 227RN B- DECAY (20.2 S).                     
+227FR CL BAND(A)$KPI=1/2+ Band.                                                 
+227FR2CL Possible CONF=(P,1/2[400]) (1997KU20)                                  
+227FR CL BAND(a)$KPI=1/2- Band.                                                 
+227FR2CL Possible CONF=(P,1/2[530]) (1997KU20)                                  
+227FR CL BAND(B)$KPI=3/2+ Band.                                                 
+227FR2CL Possible CONF=(P,3/2[402]) (1997KU20)                                  
+227FR CL BAND(b)$KPI=3/2- Band.                                                 
+227FR2CL Possible CONF=(P,3/2[532]) (1997KU20)                                  
+227FR  XA227RN B- DECAY (20.2 S)                                                
+227FR PN                                                                     6  
+227FR  L 0.0         1/2+              2.47 M    3                          A   
 227FR2 L %B-=100                                                                
-227FR CL           %A is negligible (Theory, 1997MO25)                          
-227FR2 L MOMM1=+1.50 3                                                          
-227FR cL MOMM1     atomic beam (laser optical pumping) (1985Co24,1989Ra17).     
-227FR2CL Other: 1987CO19. Measured isotope shifts (1985CO24).                   
-227FR  L 2.78      6  (3/2-)                                                b   
+227FR2 L MOMM1=+1.50 3 (1985CO24,2014STZZ)                                      
 227FRX L XREF=A                                                                 
-227FR CL J$the 141.5- and 162.2-KEV E1 G rays strongly feed this level          
-227FR2CL from the JPI=3/2+ and JPI=5/2+ members of the KPI=3/2+ band,           
-227FR3CL respectively. The strength of these                                    
-227FR4CL E1 transitions suggest that the 2.78 state is the bandhead of          
-227FR5CL a KPI=3/2- parity doublet rotational band. This assignment             
-227FR6CL supports the transitional character of 227FR and explains the          
-227FR7CL presence of octupole correlations in this nucleus (1997Ku20).          
-227FR  G 2.78           100.0   [E1]                                           S
-227FR  L 32.05     10 (5/2+)                                                A   
+227FR cL $Evaluated rms charge radius=5.734 fm {I18} (2013An02)                 
+227FR CL T$from 1981Vo03. Other value: 2.4 min {I2} (1975Ra03).                 
+227FR CL J$J from atomic beam laser spect (1985Co24). Parity assignment is      
+227FR2CL based on the agreement between calculated |m (=+0.94 to +1.5) for a    
+227FR3CL 1/2+,1/2[400] Nilsson state, and the measured value of +1.50 {I3}      
+227FR4CL (1985Co24). This assignment is supported by the energy systematics of  
+227FR5CL this Nilsson state in {+231}Ac and {+237}Pa, the g.s. in both nuclei.  
+227FR6CL Although the calculated |m (=2.15 to 2.50) for a 1/2+,1/2[660]         
+227FR7CL Nilsson state may also be consistent with the measured value, this     
+227FR8CL assignment would be unlikely because of the large (|?6.7) theoretical  
+227FR9CL decoupling constant for this band. Such a decoupling constant would    
+227FRaCL cause the J=5/2 and 9/2 members of the band to lie below the J=1/2     
+227FRbCL state. Nevertheless, the g.s. of {+227}Fr is very likely mixed with    
+227FRcCL other even-parity states through the Coriolis and |DN=2 interactions   
+227FRdCL (1987Bo04). See 1986Ek02 for a detailed discussion of magnetic         
+227FReCL moments in this nucleus. A stable octupole deformation is preferred    
+227FRfCL over a reflection-symmetric interpretation (1988Le13).                 
+227FR CL $%|a is negligible (Theory, 1997Mo25)                                  
+227FR CL MOMM1$atomic beam laser optical pumping method (1985Co24). Other:      
+227FR2CL 1987Co19. Measured isotope shifts: 1985Co24.                           
+227FR  L 2.74      4 (3/2-)                                                 b   
 227FRX L XREF=A                                                                 
-227FR  G 32.05          100.0   [E2]                    2.16E3                 S
-227FR  L 34.20     15 (5/2-)                                                b   
+227FR CL J$the 141.5- and 162.2-keV E1 |g rays strongly feed this level from    
+227FR2CL the J|p=3/2+ and J|p=5/2+ members of the K|p=3/2+ band, respectively.  
+227FR3CL The strength of these E1 transitions suggest that the 2.74 state is    
+227FR4CL the bandhead of a K|p=3/2- parity doublet rotational band. This        
+227FR5CL assignment supports the transitional character of {+227}Fr and         
+227FR6CL explains the presence of octupole correlations in this nucleus         
+227FR7CL (1997Ku20).                                                            
+227FR  G 2.74        100.0     [E1]                    74.5                    S
+227FRS G  NC=67.5 10$OC=6.77 10$PC=0.262 4$QC=0.00218 3                         
+227FR  L 31.96     4 (5/2+)                                                 A   
 227FRX L XREF=A                                                                 
-227FR  G 31.42          100.0   [E2]                    2.38E3                 S
-227FR  L 39.88     5  3/2+             2.7 NS    2                          A   
+227FR  G 31.96       100.0     [E2]                    2.12E3                  S
+227FRS G  LC=1567 22$MC=420 6                                                   
+227FRS G  NC=109.8 16$OC=22.6 4$PC=2.87 4$QC=0.00364 6                          
+227FR  L 34.09     10(5/2-)                                                 b   
 227FRX L XREF=A                                                                 
-227FR CL J$39.9G M1+E2 to 1/2+.                                                 
-227FR  G 39.88     8    100.0   M1+E2    0.15    AP    58     AP                
-227FRB G BM1W AP 0.0021$BE2W AP 9.4                                             
-227FR  L 56.00     10 1/2,3/2                                                   
+227FR  G 31.35       100.0     [E2]                    2.34E3                  S
+227FRS G  LC=1727 25$MC=463 7                                                   
+227FRS G  NC=121.0 17$OC=25.0 4$PC=3.16 5$QC=0.00399 6                          
+227FR  L 39.90     4 3/2+              2.7 NS    2                          A   
 227FRX L XREF=A                                                                 
-227FR CL J$56.0G M1,E1 to 1/2+.                                                 
-227FR  G 56.00     10   100.0   M1,E1                     8    8                
-227FR  L 59.10     5  1/2-,3/2-                                                 
+227FR CL J$39.9|g M1+E2 to 1/2+.                                                
+227FR  G 39.88     8 100.0     M1+E2     0.16    14    59     40                
+227FRB G BE2W AP 9.4$BM1W AP 0.0021                                             
+227FRS G  LC=44 29$MC=10.9 79                                                   
+227FRS G  NC=2.9 21$OC=0.62 43$PC=0.094 53$QC=0.00389 17                        
+227FR  L 56.03      91/2,3/2                                                    
 227FRX L XREF=A                                                                 
-227FR CL J$59.1G E1 to 1/2+.                                                    
-227FR  G 59.10     5    100.0   E1                      0.443                   
-227FR  L 63.07     10 1/2-                                                  a   
+227FR CL J$56.0|g M1,E1 to 1/2+.                                                
+227FR  G 56.00     10100.0     M1,E1                   7.9    74                
+227FRS G  LC=6.0 56$MC=1.4 14                                                   
+227FRS G  NC=0.37 35$OC=0.084 79$PC=0.013 13$QC=7.4E-4 72                       
+227FR  L 59.10     5 1/2-,3/2-                                                  
 227FRX L XREF=A                                                                 
-227FR CL J$63.1G E1 to 1/2+.                                                    
-227FR  G 63.07     10   100.0   E1                      0.372                   
-227FR  L 66.50     10 3/2+                                                      
+227FR CL J$59.1|g E1 to 1/2+.                                                   
+227FR  G 59.10     5 100.0     E1                      0.436                    
+227FRS G  LC=0.330 5$MC=0.0801 12                                               
+227FRS G  NC=0.0206 3$OC=0.00429 6$PC=0.000578 9$QC=1.78E-5 3                   
+227FR  L 62.97     7 1/2-                                                   a   
 227FRX L XREF=A                                                                 
-227FR CL J$66.5G M1+E2 to 1/2+.                                                 
-227FR  G 7.40                   [E1]                     29.4                   
-227FR  G 66.50     10     100 7 M1+E2    0.56    15       22   5                
-227FR  L 87.96     10  (7/2-)                                               b   
+227FR CL J$63.1|g E1 to 1/2+.                                                   
+227FR  G 63.07     10100.0     E1                      0.366                    
+227FRS G  LC=0.278 4$MC=0.0672 10                                               
+227FRS G  NC=0.0173 3$OC=0.00361 6$PC=0.000491 8$QC=1.545E-5 23                 
+227FR  L 66.35     5 3/2+                                                       
 227FRX L XREF=A                                                                 
-227FR CL J$54.3G to (5/2-).                                                     
-227FR  G 54.3      5    100.0                                                   
-227FR  L 95.42     5  3/2-                                                  a   
+227FR CL J$66.5|g M1+E2 to 1/2+.                                                
+227FR  G 7.40                  [E1]                    27.8                     
+227FRS G  MC=21.6 3                                                             
+227FRS G  NC=5.26 8$OC=0.845 12$PC=0.0625 9$QC=0.000875 13                      
+227FR  G 66.50     10100     7 M1+E2     0.57    23    21.9   75                
+227FRS G  LC=16.3 55$MC=4.2 16                                                  
+227FRS G  NC=1.11 40$OC=0.235 81$PC=0.0324 99$QC=0.00070 11                     
+227FR  L 87.98      6(7/2-)                                                 b   
 227FRX L XREF=A                                                                 
-227FR CL J$95.4G E1 to 1/2+.                                                    
-227FR  G 32.35                  [M1,E2]                 1.1E3 10                
-227FR  G 61.22          9.6  LE E2                        92                    
-227FR  G 92.65     5     53.622 (M1)                     3.72                   
-227FR  G 95.42     5      100 4 E1                      0.123                   
-227FR  L 121.56    20   (7/2+)                                              A   
+227FR CL J$54.3|g to (5/2-).                                                    
+227FR  G 54.3      5 100.0                                                      
+227FR  L 95.40      4 3/2-                                                  a   
 227FRX L XREF=A                                                                 
-227FR CL J$89.5G to (5/2+).                                                     
-227FR  G 89.51          100.0                                                  ?
-227FR  L 132.10    11                                                           
+227FR CL J$95.4|g E1 to 1/2+.                                                   
+227FR  G 32.35                 [M1,E2]                 1.05E+398                
+227FRS G  LC=7.8E+2 72$MC=2.1E+2 20                                             
+227FRS G  NC=54 51$OC=11 11$PC=1.4 13$QC=0.0054 20                              
+227FR  G 61.22       9.6     LEE2                      90.4                     
+227FRS G  LC=66.6 10$MC=18.0 3                                                  
+227FRS G  NC=4.71 7$OC=0.974 14$PC=0.1244 18$QC=0.000203 3                      
+227FR  G 92.65     5 53.6    22(M1)                    3.52                     
+227FRS G  LC=2.67 4$MC=0.637 9                                                  
+227FRS G  NC=0.1669 24$OC=0.0373 6$PC=0.00599 9$QC=0.000335 5                   
+227FR  G 95.42     5 100     4 E1                      0.1212                   
+227FRS G  LC=0.0920 13$MC=0.0221 4                                              
+227FRS G  NC=0.00571 8$OC=0.001215 17$PC=0.0001723 25$QC=6.18E-6 9              
+227FR  L 121.45    16(7/2+)                                                 A   
 227FRX L XREF=A                                                                 
-227FR  G 97.90     10   100.0                                                   
-227FR  L 144.32    8  3/2+             38 PS     12                         B   
+227FR CL J$89.5|g to (5/2+).                                                    
+227FR cL $Band assignment is tentative                                          
+227FR  G 89.51       100.0                                                     ?
+227FR  L 132.08     8                                                           
 227FRX L XREF=A                                                                 
-227FR CL J$77.9G M1+E2 to 3/2+, 112.2G M1+E2 to (5/2+).                         
-227FR  G 48.77     10      10 4 [E1]                    0.742                   
+227FR  G 97.90     10100.0                                                      
+227FR  L 144.16     4 3/2+             38 PS     12                         B   
+227FRX L XREF=A                                                                 
+227FR CL J$77.9|g M1+E2 to 3/2+, 112.2|g M1+E2 to (5/2+).                       
+227FR  G 48.77     1010      4 [E1]                    0.729                    
 227FRB G BE1W=0.00019 10                                                        
-227FR  G 77.85     5     67.925 M1+E2    0.47    22       10   4                
-227FRB G BM1W=0.031 20$BE2W=4.E+2 4                                             
-227FR  G 104.4     1       81 7 M1+E2    0.78    23      11.2  9                
-227FRB G BM1W=0.012 5$BE2W=2.0E+2 11                                            
-227FR  G 112.22    5       33 3 M1+E2    1.00    24      8.2   8                
-227FRB G BM1W=0.0031 14$BE2W=8.E+1 4                                            
-227FR  G 141.53    5      100 7 E1                      0.206               @   
+227FRS G  LC=0.552 9$MC=0.1346 21                                               
+227FRS G  NC=0.0345 6$OC=0.00712 11$PC=0.000934 14$QC=2.69E-5 4                 
+227FR  G 77.85     5 67.9    25M1+E2     0.5     4     10.4   57                
+227FRB G BE2W=4.E+2 4$BM1W=0.031 20                                             
+227FRS G  LC=7.8 42$MC=2.0 12                                                   
+227FRS G  NC=0.52 31$OC=0.111 62$PC=0.0159 74$QC=4.6E-4 12                      
+227FR  G 104.4     1 81      7 M1+E2     1.0     5     10.0   16                
+227FRB G BE2W=2.0E+2 11$BM1W=0.012 5                                            
+227FRS G  KC=5.2 30$LC=3.6 11$MC=0.94 30                                        
+227FRS G  NC=0.247 78$OC=0.052 16$PC=0.0071 18$QC=1.32E-4 63                    
+227FR  G 112.22    5 33      3 M1+E2     1.0     5     7.9    15                
+227FRB G BE2W=8.E+1 4$BM1W=0.0031 14                                            
+227FRS G  KC=4.3 24$LC=2.66 68$MC=0.69 20                                       
+227FRS G  NC=0.182 52$OC=0.039 11$PC=0.0053 12$QC=1.07E-4 52                    
+227FR  G 141.53    5 100     7 E1                      0.204                @   
 227FRB G BE1W=8.E-5 3                                                           
-227FR  G 144.4     3      6.911 [M1+E2]                  3.6  17                
-227FR  L 164.95    10 5/2+             49 PS     8                          B   
+227FRS G  KC=0.1607 23$LC=0.0326 5$MC=0.00780 11                                
+227FRS G  NC=0.00202 3$OC=0.000435 7$PC=6.37E-5 9$QC=2.54E-6 4                  
+227FR  G 144.4     3 6.9     11[M1+E2]                 3.5    16                
+227FRS G  KC=2.2 19$LC=0.97 23$MC=0.250 74                                      
+227FRS G  NC=0.066 20$OC=0.0140 37$PC=0.0020 4$QC=5.2E-5 42                     
+227FR  L 164.95    4 5/2+              49 PS     8                          B   
 227FRX L XREF=A                                                                 
-227FR CL J$98.5G M1 to 3/2+, 132.9G M1 to (5/2+).                               
-227FR  G 20.63                  [M1+E2]                 1.0E4 10                
-227FR  G 98.53     10     6.420 M1                       3.11                   
+227FR CL J$98.5|g M1 to 3/2+, 132.9|g M1 to (5/2+).                             
+227FR  G 20.63                 [M1+E2]                 9.4E+3 92                
+227FRS G  LC=7.0E+3 68$MC=1.9E+3 19                                             
+227FRS G  NC=4.9E+2 48$OC=1.01E+2 98$PC=13 13$QC=0.0274 6                       
+227FR  G 98.53     106.4     20M1                      2.94                     
 227FRB G BM1W=0.008 3                                                           
-227FR  G 124.6     4     1.1514 [M1,E2]                  5.8  23                
-227FR  G 132.95    5     30.010 M1                       6.71                   
+227FRS G  LC=2.23 4$MC=0.533 8                                                  
+227FRS G  NC=0.1397 20$OC=0.0312 5$PC=0.00501 8$QC=0.000280 4                   
+227FR  G 124.6     4 1.15    14[M1,E2]                 5.6    21                
+227FRS G  KC=3.2 30$LC=1.73 60$MC=0.45 18                                       
+227FRS G  NC=0.118 48$OC=0.0251 93$PC=0.00350 96$QC=7.9E-5 64                   
+227FR  G 132.95    5 30.0    10M1                      6.37                     
 227FRB G BM1W=0.015 3                                                           
-227FR  G 162.17    8      100 4 E1                      0.148                   
+227FRS G  KC=5.13 8$LC=0.943 14$MC=0.225 4                                      
+227FRS G  NC=0.0589 9$OC=0.01317 19$PC=0.00211 3$QC=0.0001179 17                
+227FR  G 162.17    8 100     4 E1                      0.1462                   
 227FRB G BE1W=0.00022 4                                                         
-227FR  G 165.3     5      3.9 7 [E2]                     1.15                   
+227FRS G  KC=0.1160 17$LC=0.0229 4$MC=0.00547 8                                 
+227FRS G  NC=0.001419 20$OC=0.000307 5$PC=4.53E-5 7$QC=1.87E-6 3                
+227FR  G 165.3     5 3.9     7 [E2]                    1.123  21                
 227FRB G BE2W=11 3                                                              
-227FR  L 224.13    10 3/2-,5/2-        36 PS     LT                             
+227FRS G  KC=0.233 4$LC=0.656 13$MC=0.177 4                                     
+227FRS G  NC=0.0464 9$OC=0.00966 19$PC=0.001268 25$QC=7.22E-6 12                
+227FR  L 224.07    4 3/2-,5/2-         36 PS     LT                             
 227FRX L XREF=A                                                                 
-227FR CL J$128.8G M1 to 3/2-, 135.9G to (7/2-).                                 
-227FR  G 128.78    5      100 3 M1                       7.35                   
-227FR  G 135.9     2     10.110                                                 
-227FR  G 157.90    10    18.219 [E1]                    0.158                   
-227FR  G 192.06    5       31 5 [E1]                    0.098                   
-227FR  L 298.35    20                                                           
+227FR CL J$128.8|g M1 to 3/2-, 135.9|g to (7/2-).                               
+227FR  G 128.78    5 100     3 M1                      6.97                     
+227FRS G  KC=5.61 8$LC=1.033 15$MC=0.246 4                                      
+227FRS G  NC=0.0645 9$OC=0.01443 21$PC=0.00231 4$QC=0.0001292 19                
+227FR  G 135.9     2 10.1    10                                                 
+227FR  G 157.90    1018.2    19[E1]                    0.1560                   
+227FRS G  KC=0.1237 18$LC=0.0245 4$MC=0.00587 9                                 
+227FRS G  NC=0.001520 22$OC=0.000328 5$PC=4.84E-5 7$QC=1.98E-6 3                
+227FR  G 192.06    5 31      5 [E1]                    0.0971                   
+227FRS G  KC=0.0776 11$LC=0.01487 21$MC=0.00355 5                               
+227FRS G  NC=0.000921 13$OC=0.000200 3$PC=2.98E-5 5$QC=1.275E-6 18              
+227FR  L 298.19    8                                                            
 227FRX L XREF=A                                                                 
-227FR  G 133.0     2       50 8                                                 
-227FR  G 154.25    10     10010                                                 
-227FR  G 235.06    10      72 8                                                 
-227FR  L 306.53    5  3/2+             24 PS     LT                             
+227FR  G 133.0     2 50      8                                                  
+227FR  G 154.25    10100     10                                                 
+227FR  G 235.06    1072      8                                                  
+227FR  L 306.49     43/2+              24 PS     LT                             
 227FRX L XREF=A                                                                 
-227FR CL J$306.5G M1 to 1/2+, 141.5G M1 to 5/2+.                                
-227FR  G 141.53    5       43 5 M1                       5.62               @   
-227FR  G 162.22    8      100 8 M1                       3.81                   
-227FR  G 174.43    10    18.419                                                 
-227FR  G 210.76    10    16.617 [E1]                    0.0784                  
-227FR  G 240.3     5    9.278AP [M1+E2]                  0.8   5                
-227FR  G 266.55    5     39.524 M1+E2    1.1     3       0.55 12                
-227FR  G 303.74    5     45.318 (E1)                    0.0335                  
-227FR  G 306.53    5     74.923 M1                      0.646                   
-227FR  L 330.88    15                                                           
+227FR CL J$306.5|g M1 to 1/2+, 141.5|g M1 to 5/2+.                              
+227FR  G 141.53    5 43      5 M1                      5.33                 @   
+227FRS G  KC=4.29 6$LC=0.788 11$MC=0.188 3                                      
+227FRS G  NC=0.0493 7$OC=0.01101 16$PC=0.001766 25$QC=9.86E-5 14                
+227FR  G 162.22    8 100     8 M1                      3.62                     
+227FRS G  KC=2.92 5$LC=0.534 8$MC=0.1273 18                                     
+227FRS G  NC=0.0334 5$OC=0.00746 11$PC=0.001196 17$QC=6.68E-5 10                
+227FR  G 174.43    1018.4    19                                                 
+227FR  G 210.76    1016.6    17[E1]                    0.0778                   
+227FRS G  KC=0.0623 9$LC=0.01177 17$MC=0.00281 4                                
+227FRS G  NC=0.000729 11$OC=0.0001584 23$PC=2.38E-5 4$QC=1.037E-6 15            
+227FR  G 240.3     5 9.278   AP[M1+E2]                 0.75   46                
+227FRS G  KC=0.54 43$LC=0.155 22$MC=0.039 4                                     
+227FRS G  NC=0.0102 9$OC=0.0022 3$PC=0.00033 7$QC=1.24E-5 96                    
+227FR  G 266.55    5 39.5    24M1+E2     1.0     3     0.56   12                
+227FRS G  KC=0.41 11$LC=0.110 8$MC=0.0274 15                                    
+227FRS G  NC=0.0072 4$OC=0.00157 10$PC=0.000235 21$QC=9.4E-6 25                 
+227FR  G 303.74    5 45.3    18(E1)                    0.0333                   
+227FRS G  KC=0.0269 4$LC=0.00484 7$MC=0.001149 16                               
+227FRS G  NC=0.000299 5$OC=6.54E-5 10$PC=1.000E-5 14$QC=4.68E-7 7               
+227FR  G 306.53    5 74.9    23M1                      0.613                    
+227FRS G  KC=0.495 7$LC=0.0897 13$MC=0.0214 3                                   
+227FRS G  NC=0.00560 8$OC=0.001251 18$PC=0.000201 3$QC=1.120E-5 16              
+227FR  L 330.77    12                                                           
 227FRX L XREF=A                                                                 
-227FR CL           267.8G M1+E2 to 1/2- suggests JPI=3/2-.                      
-227FR2CL 209.3G to (7/2+) is inconsistent with this assignment.                 
-227FR  G 209.32    10      27 3                                                 
-227FR  G 267.81    10     100 6 M1+E2    0.4     AP      0.84 AP                
-227FR  G 296.3     5    33   AP                                                 
-227FR  L 378.61    15                                                           
+227FR CL $267.8|g M1(+E2) to 1/2- suggests J|p=3/2-. 209.3|g to (7/2+) is       
+227FRaCL inconsistent with this assignment.                                     
+227FR  G 209.32    1027      3                                                  
+227FR  G 267.81    10100     6 M1(+E2)   0.3     AP    0.833  AP                
+227FRS G  KC AP 0.666$LC AP 0.1268$MC AP 0.0304                                 
+227FRS G  NC AP 0.00796$OC AP 0.001774$PC AP 0.000282$QC AP 1.512E-5            
+227FR  G 296.3     5 33      AP                                                 
+227FR  L 378.55     9                                                           
 227FRX L XREF=A                                                                 
-227FR  G 213.66    10   100.0                                                   
-227FR  L 418.96    8  3/2-,5/2-        29 PS     LT                             
+227FR  G 213.66    10100.0                                                      
+227FR  L 418.95    4 3/2-,5/2-         29 PS     LT                             
 227FRX L XREF=A                                                                 
-227FR CL J$194.9G M1+E2 to 3/2-,5/2-, 379.0G to 3/2+.                           
+227FR CL J$194.9|g M1+E2 to 3/2-,5/2-, 379.0|g to 3/2+.                         
 227FR  G 88.08                                                                  
-227FR  G 112.38    10   14   AP [E1]                    0.362                   
-227FR  G 194.95    5      10010 M1+E2    1.0     2       1.44 19                
-227FR  G 253.85    10    12.713 [E1]                    0.0505                  
-227FR  G 331.00    5       44 4                                                 
-227FR  G 379.05    5     48.623 [E1]                    0.0205                  
-227FR  G 387.03    5     60.425 [E1]                    0.0195                  
-227FR  G 416.16    5       84 3 [M1+E2]                  0.17 12                
-227FR  L 427.78    10                                                           
+227FR  G 112.38    1014      AP[E1]                    0.356                    
+227FRS G  KC=0.277 4$LC=0.0596 9$MC=0.01432 21                                  
+227FRS G  NC=0.00370 6$OC=0.000791 12$PC=0.0001139 17$QC=4.27E-6 6              
+227FR  G 194.95    5 100     10M1+E2     0.9     3     1.5    3                 
+227FRS G  KC=1.04 29$LC=0.319 5$MC=0.0803 23                                    
+227FRS G  NC=0.0211 6$OC=0.00456 9$PC=0.000672 19$QC=2.40E-5 64                 
+227FR  G 253.85    1012.7    13[E1]                    0.0502                   
+227FRS G  KC=0.0404 6$LC=0.00744 11$MC=0.001770 25                              
+227FRS G  NC=0.000460 7$OC=0.0001004 14$PC=1.521E-5 22$QC=6.89E-7 10            
+227FR  G 331.00    5 44      4                                                  
+227FR  G 379.05    5 48.6    23[E1]                    0.0204                   
+227FRS G  KC=0.01656 24$LC=0.00290 4$MC=0.000687 10                             
+227FRS G  NC=0.000179 3$OC=3.93E-5 6$PC=6.07E-6 9$QC=2.95E-7 5                  
+227FR  G 387.03    5 60.4    25[E1]                    0.0195                   
+227FRS G  KC=0.01584 23$LC=0.00277 4$MC=0.000655 10                             
+227FRS G  NC=0.0001706 24$OC=3.75E-5 6$PC=5.79E-6 9$QC=2.82E-7 4                
+227FR  G 416.16    5 84      3 [M1+E2]                 0.16   11                
+227FRS G  KC=0.126 91$LC=0.028 11$MC=0.0068 25                                  
+227FRS G  NC=0.00179 64$OC=3.9E-4 15$PC=6.1E-5 26$QC=2.8E-6 21                  
+227FR  L 427.73    5                                                            
 227FRX L XREF=A                                                                 
-227FR  G 262.63    10      31 4                                                 
-227FR  G 283.60    10    20.522                                                 
-227FR  G 295.54    10      87 5 M1                      0.714                   
-227FR  G 332.40    5      100 6                                                 
-227FR  G 427.4     2       35 3                                                 
-227FR  L 445.00    20                                                           
+227FR  G 262.63    1031      4                                                  
+227FR  G 283.60    1020.5    22                                                 
+227FR  G 295.54    1087      5 M1                      0.678                    
+227FRS G  KC=0.548 8$LC=0.0993 14$MC=0.0236 4                                   
+227FRS G  NC=0.00619 9$OC=0.001384 20$PC=0.000222 4$QC=1.239E-5 18              
+227FR  G 332.40    5 100     6                                                  
+227FR  G 427.4     2 35      3                                                  
+227FR  L 444.88    7                                                            
 227FRX L XREF=A                                                                 
 227FR  G 66.39     10                                                           
-227FR  G 279.9     2       65 7                                                 
-227FR  G 300.80    10     100 6                                                 
-227FR  L 534.65    10 (3/2)-                                                    
+227FR  G 279.9     2 65      7                                                  
+227FR  G 300.80    10100     6                                                  
+227FR  L 534.63    5 (3/2)-                                                     
 227FRX L XREF=A                                                                 
-227FR  G 369.5     5       31 6 [E1]                    0.0216                  
-227FR  G 468.4     5     13.220 [E1]                    0.0131                  
-227FR  G 502.88    10      52 3 (E1)                    0.0113                  
-227FR  G 531.87    5      100 4 M1                      0.146                   
-227FR  G 534.52    10      32 4 [E1]                    0.0100                  
-227FR  L 579.96    10 1/2-,3/2-,5/2-                                            
+227FR  G 369.5     5 31      6 [E1]                    0.0215                   
+227FRS G  KC=0.0175 3$LC=0.00307 5$MC=0.000728 11                               
+227FRS G  NC=0.000190 3$OC=4.16E-5 6$PC=6.42E-6 10$QC=3.10E-7 5                 
+227FR  G 468.4     5 13.2    20[E1]                    0.01303                  
+227FRS G  KC=0.01064 15$LC=0.00182 3$MC=0.000430 6                              
+227FRS G  NC=0.0001120 16$OC=2.47E-5 4$PC=3.84E-6 6$QC=1.92E-7 3                
+227FR  G 502.88    1052      3 (E1)                    0.01126                  
+227FRS G  KC=0.00921 13$LC=0.001564 22$MC=0.000369 6                            
+227FRS G  NC=9.61E-5 14$OC=2.12E-5 3$PC=3.31E-6 5$QC=1.675E-7 24                
+227FR  G 531.87    5 100     4 M1                      0.1383                   
+227FRS G  KC=0.1120 16$LC=0.0200 3$MC=0.00475 7                                 
+227FRS G  NC=0.001246 18$OC=0.000279 4$PC=4.47E-5 7$QC=2.50E-6 4                
+227FR  G 534.52    1032      4 [E1]                    0.00996                  
+227FRS G  KC=0.00815 12$LC=0.001376 20$MC=0.000324 5                            
+227FRS G  NC=8.45E-5 12$OC=1.87E-5 3$PC=2.92E-6 4$QC=1.489E-7 21                
+227FR  L 579.96    121/2-,3/2-,5/2-                                             
 227FRX L XREF=A                                                                 
-227FR CL J$520.9G M1 to 1/2-,3/2-                                               
-227FR  G 520.86    10   100.0   M1                      0.155                   
-227FR  L 675.51    10 3/2+,5/2+                                                 
+227FR CL J$520.9|g M1 to 1/2-,3/2-                                              
+227FR  G 520.86    10100.0     M1                      0.1462                   
+227FRS G  KC=0.1184 17$LC=0.0212 3$MC=0.00503 7                                 
+227FRS G  NC=0.001318 19$OC=0.000295 5$PC=4.73E-5 7$QC=2.65E-6 4                
+227FR  L 675.46    5 3/2+,5/2+                                                  
 227FRX L XREF=A                                                                 
-227FR CL J$643.5G M1 to 5/2+, 672.7G to 3/2-.                                   
-227FR  G 247.8     5    10   AP                                                 
-227FR  G 510.4     5       19 4 [M1+E2]                  0.10  7                
-227FR  G 643.51    5       92 4 M1                      0.088                   
-227FR  G 672.71    5      100 3 [E1]                                            
-227FR  L 686.22    5  3/2+                                                      
+227FR CL J$643.5|g M1 to 5/2+, 672.7|g to 3/2-.                                 
+227FR  G 247.8     5 10      AP                                                 
+227FR  G 510.4     5 19      4 [M1+E2]                 0.095  60                
+227FRS G  KC=0.074 51$LC=0.0155 69$MC=0.0038 16                                 
+227FRS G  NC=9.9E-4 41$OC=2.18E-4 93$PC=3.4E-5 16$QC=1.7E-6 12                  
+227FR  G 643.51    5 92      4 M1                      0.0835                   
+227FRS G  KC=0.0676 10$LC=0.01203 17$MC=0.00285 4                               
+227FRS G  NC=0.000748 11$OC=0.0001672 24$PC=2.69E-5 4$QC=1.505E-6 21            
+227FR  G 672.71    5 100     3 [E1]                    0.00635                  
+227FRS G  KC=0.00522 8$LC=0.000862 12$MC=0.000203 3                             
+227FRS G  NC=5.28E-5 8$OC=1.171E-5 17$PC=1.84E-6 3$QC=9.67E-8 14                
+227FR  L 686.23    5 3/2+                                                       
 227FRX L XREF=A                                                                 
-227FR CL J$686.2G M1 to 1/2+, 623.6G to 1/2-.                                   
-227FR  G 623.6     3      4.2 5 [E1]                                            
-227FR  G 686.22    5      100 3 M1                      0.0746                  
-227FR  L 689.08    15 (3/2+,5/2+)                                               
+227FR CL J$686.2|g M1 to 1/2+, 623.6|g to 1/2-.                                 
+227FR  G 623.6     3 4.2     5 [E1]                    0.00735                  
+227FRS G  KC=0.00603 9$LC=0.001003 14$MC=0.000236 4                             
+227FRS G  NC=6.15E-5 9$OC=1.362E-5 20$PC=2.14E-6 3$QC=1.112E-7 16               
+227FR  G 686.22    5 100     3 M1                      0.0704                   
+227FRS G  KC=0.0571 8$LC=0.01014 15$MC=0.00241 4                                
+227FRS G  NC=0.000630 9$OC=0.0001409 20$PC=2.26E-5 4$QC=1.269E-6 18             
+227FR  L 689.09    6 (3/2+,5/2+)                                                
 227FRX L XREF=A                                                                 
-227FR CL J$656.9G M1(+E0) to (5/2+), 593.8G to 3/2-.                            
-227FR  G 244.33    10    12.812                                                 
-227FR  G 593.8     2     15.418 [E1]                                            
-227FR  G 601.10    5       55 3                                                 
-227FR  G 655.3     2       25 4 [E1]                                            
-227FR  G 656.95    10     100 5 M1(+E0)                                         
-227FR  L 690.47    15                                                           
+227FR CL J$656.9|g M1(+E0) to (5/2+), 593.8|g to 3/2-.                          
+227FR  G 244.33    1012.8    12                                                 
+227FR  G 593.8     2 15.4    18[E1]                    0.00809                  
+227FRS G  KC=0.00663 10$LC=0.001108 16$MC=0.000261 4                            
+227FRS G  NC=6.80E-5 10$OC=1.504E-5 21$PC=2.36E-6 4$QC=1.219E-7 17              
+227FR  G 601.10    5 55      3                                                  
+227FR  G 655.3     2 25      4 [E1]                    0.00668                  
+227FRS G  KC=0.00549 8$LC=0.000908 13$MC=0.000214 3                             
+227FRS G  NC=5.57E-5 8$OC=1.233E-5 18$PC=1.94E-6 3$QC=1.015E-7 15               
+227FR  G 656.95    10100     5 M1(+E0)                                          
+227FR  L 690.31    11                                                           
 227FRX L XREF=A                                                                 
-227FR  G 546.15    10   100.0                                                   
-227FR  L 716.01    10                                                           
+227FR  G 546.15    10100.0                                                      
+227FR  L 715.91     9                                                           
 227FRX L XREF=A                                                                 
-227FR  G 652.94    5    100.0                                                   
-227FR  L 849.96    20                                                           
+227FR  G 652.94    5 100.0                                                      
+227FR  L 849.95    21                                                           
 227FRX L XREF=A                                                                 
-227FR  G 431.0     2    100.0                                                   
-227FR  L 861.00    20                                                           
+227FR  G 431.0     2 100.0                                                      
+227FR  L 860.88    10                                                           
 227FRX L XREF=A                                                                 
-227FR  G 442.3     5    71   AP                                                 
-227FR  G 765.8     2       49 5                                                 
-227FR  G 794.41    10     100 4                                                 
-227FR  G 798.7     5     16.322                                                 
-227FR  G 801.7     5       21 3                                                 
-227FR  L 872.02    10                                                           
+227FR  G 442.3     5 71      AP                                                 
+227FR  G 765.8     2 49      5                                                  
+227FR  G 794.41    10100     4                                                  
+227FR  G 798.7     5 16.3    22                                                 
+227FR  G 801.7     5 21      3                                                  
+227FR  L 872.03    8                                                            
 227FRX L XREF=A                                                                 
-227FR  G 815.97    10      71 3                                                 
-227FR  G 838.2     5     16.718                                                 
-227FR  G 872.05    10     100 3                                                 
-227FR  L 892.90    10 (3/2,5/2)+                                                
+227FR  G 815.97    1071      3                                                  
+227FR  G 838.2     5 16.7    18                                                 
+227FR  G 872.05    10100     3                                                  
+227FR  L 892.83    5 (3/2,5/2)+                                                 
 227FRX L XREF=A                                                                 
-227FR CL J$586.2G M1 to 3/2+.                                                   
-227FR  G 473.95    10    31.916                                                 
-227FR  G 586.16    10     10010 M1                      0.113                   
-227FR  G 748.78    5     25.710                                                 
-227FR  G 826.4     5      9.3 7                                                 
-227FR  G 892.54    10    16.711                                                 
-227FR  L 898.93    15                                                           
+227FR CL J$586.2|g M1 to 3/2+.                                                  
+227FR  G 473.95    1031.9    16                                                 
+227FR  G 586.16    10100     10M1                      0.1068                   
+227FRS G  KC=0.0865 13$LC=0.01543 22$MC=0.00366 6                               
+227FRS G  NC=0.000960 14$OC=0.000215 3$PC=3.45E-5 5$QC=1.93E-6 3                
+227FR  G 748.78    5 25.7    10                                                 
+227FR  G 826.4     5 9.3     7                                                  
+227FR  G 892.54    1016.7    11                                                 
+227FR  L 898.79    8                                                            
 227FRX L XREF=A                                                                 
-227FR  G 470.5     5       25 5                                                 
-227FR  G 754.48    10      55 6                                                 
-227FR  G 835.98    10     100 6                                                 
-227FR  G 864.7     5       38 4                                                 
-227FR  L 904.15    6  3/2+,5/2+                                                 
+227FR  G 470.5     5 25      5                                                  
+227FR  G 754.48    1055      6                                                  
+227FR  G 835.98    10100     6                                                  
+227FR  G 864.7     5 38      4                                                  
+227FR  L 904.10    4 3/2+,5/2+                                                  
 227FRX L XREF=A                                                                 
-227FR CL J$597.6G M1 to 3/2+, 739.2G M1 to 5/2+.                                
-227FR  G 485.16    5     11.3 6 [E1]                    0.0122                  
-227FR  G 597.57    5    35.84   M1                      0.107                   
-227FR  G 680.06    10     9.2 4 [E1]                                            
-227FR  G 739.16    5      100 3 M1                      0.0614                  
-227FR  G 759.97    5     40.911 M1                      0.0571                  
-227FR  G 901.38    10    10.3 4 [E1]                                            
-227FR  L 923.03    20                                                           
+227FR CL J$597.6|g M1 to 3/2+, 739.2|g M1 to 5/2+.                              
+227FR  G 485.16    5 11.3    6 [E1]                    0.01212                  
+227FRS G  KC=0.00990 14$LC=0.001688 24$MC=0.000398 6                            
+227FRS G  NC=0.0001038 15$OC=2.29E-5 4$PC=3.57E-6 5$QC=1.80E-7 3                
+227FR  G 597.57    5 35.84     M1                      0.1015                   
+227FRS G  KC=0.0822 12$LC=0.01465 21$MC=0.00348 5                               
+227FRS G  NC=0.000912 13$OC=0.000204 3$PC=3.27E-5 5$QC=1.83E-6 3                
+227FR  G 680.06    109.2     4 [E1]                    0.00622                  
+227FRS G  KC=0.00512 8$LC=0.000844 12$MC=0.000198 3                             
+227FRS G  NC=5.17E-5 8$OC=1.146E-5 16$PC=1.80E-6 3$QC=9.48E-8 14                
+227FR  G 739.16    5 100     3 M1                      0.0579                   
+227FRS G  KC=0.0470 7$LC=0.00832 12$MC=0.00197 3                                
+227FRS G  NC=0.000517 8$OC=0.0001157 17$PC=1.86E-5 3$QC=1.043E-6 15             
+227FR  G 759.97    5 40.9    11M1                      0.0539                   
+227FRS G  KC=0.0437 7$LC=0.00773 11$MC=0.00183 3                                
+227FRS G  NC=0.000481 7$OC=0.0001075 15$PC=1.726E-5 25$QC=9.69E-7 14            
+227FR  G 901.38    1010.3    4 [E1]                    0.00369                  
+227FRS G  KC=0.00305 5$LC=0.000491 7$MC=0.0001151 17                            
+227FRS G  NC=3.00E-5 5$OC=6.67E-6 10$PC=1.058E-6 15$QC=5.72E-8 8                
+227FR  L 922.92    16                                                           
 227FRX L XREF=A                                                                 
-227FR  G 592.15    10  100.00                                                   
-227FR  L 949.10    10 (3/2,5/2)-                                                
+227FR  G 592.15    10100.00                                                     
+227FR  L 949.00     5(3/2,5/2)-                                                 
 227FRX L XREF=A                                                                 
-227FR CL J$724.9G M1 to 3/2-,5/2-                                               
-227FR  G 529.90    10    15.711 [M1+E2]                  0.09  6                
-227FR  G 724.95    5     53.616 M1                      0.0646                  
-227FR  G 804.96    5      100 4 [E1]                                            
-227FR  G 853.17    10    18.119 [M1,E2]                 0.027 16                
-227FR3 G FL=95.42                                                               
-227FR  L 955.06    8                                                            
+227FR CL J$724.9|g M1 to 3/2-,5/2-                                              
+227FR  G 529.90    1015.7    11[M1+E2]                 0.086  54                
+227FRS G  KC=0.067 46$LC=0.0140 63$MC=0.0034 15                                 
+227FRS G  NC=8.9E-4 37$OC=1.96E-4 85$PC=3.1E-5 15$QC=1.5E-6 11                  
+227FR  G 724.95    5 53.6    16M1                      0.0610                   
+227FRS G  KC=0.0494 7$LC=0.00876 13$MC=0.00208 3                                
+227FRS G  NC=0.000545 8$OC=0.0001218 17$PC=1.96E-5 3$QC=1.098E-6 16             
+227FR  G 804.96    5 100     4 [E1]                    0.00454                  
+227FRS G  KC=0.00374 6$LC=0.000608 9$MC=0.0001427 20                            
+227FRS G  NC=3.72E-5 6$OC=8.26E-6 12$PC=1.305E-6 19$QC=6.99E-8 10               
+227FR  G 853.17    1018.1    19[M1,E2]                 0.026  14                
+227FRX G FL=95.40                                                               
+227FRS G  KC=0.021 12$LC=0.0039 18$MC=9.3E-4 42                                 
+227FRS G  NC=2.4E-4 11$OC=5.4E-5 25$PC=8.6E-6 41$QC=4.5E-7 27                   
+227FR  L 955.02    6                                                            
 227FRX L XREF=A                                                                 
-227FR  G 536.10    5      100 8                                                 
-227FR  G 810.75    10      56 4                                                 
+227FR  G 536.10    5 100     8                                                  
+227FR  G 810.75    1056      4                                                  
                                                                                 
-227FR    227RN B- DECAY                1997KU20                  01NDS    200110
-227FR  H TYP=FMT$AUT=J. Tuli$DAT=22-APR-2005$COM=Fixed Fmt/Typo$                
-227FR  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 93, 920 (2001)$CUT=1-May-2001$           
-227FR C  1997KU20: the 227RN activity was produced by spallation of 1-GEV       
-227FR2C  protons on a 232TH target and subsequently mass separated              
-227FR3C  in the ISOLDE mass-separator. The separated activity was               
-227FR4C  deposited on a tape transport for G-ray, conversion electron, and B-   
-227FR5C  measurements. The assignment of G rays to 227RN was based on its       
-227FR6C  half-life of about 20 S. Measured EG, RI, GG coin, BG coin, ICE,       
-227FR7C  BG(T), and BGG(T). Detectors: hyper-pure germanium detectors;          
-227FR8C  the TESSA array of 12 COMPTON-suppressed germanium detectors for       
-227FR9C  G rays; a plastic scintillator for B- particles; and a                 
-227FRAC  mini-orange magnetic spectrometer for conversion electrons.            
-227FRBC  Deduced levels half-life and G-ray multipolarities.                    
+227FR    227RN B- DECAY (20.2 S)       1997KU20                  16NDS    201602
+227FR  H TYP=FUL$AUT=ICTP-2014 Workshop Group$CIT=NDS 132, 257 (2016)$          
+227FR2 H CUT=15-Jan-2016$                                                       
+227FR  H TYP=FUL$CIT=ENSDF$CUT=15-JAN-2016$                                     
+227FR2 H AUT=J. Tuli, S. Deepa, R. Gowrishankar, M. Sainath, K. Vijay Sai$      
+227FR c  1997Ku20: the {+227}Rn activity was produced by spallation of 1-GeV    
+227FR2c  protons on a {+232}Th target and subsequently mass separated in the    
+227FR3c  ISOLDE mass-separator. The separated activity was deposited on a tape  
+227FR4c  transport for |g-ray, conversion electron, and |b{+-} measurements.    
+227FR5c  The assignment of |g rays to {+227}Rn was based on its half-life of    
+227FR6c  about 20 s. Measured E|g, I|g, |g|g coin, |b|g coin, Ice, |b|g(t),     
+227FR7c  and |b|g|g(t). Detectors: hyper-pure germanium detectors; the TESSA    
+227FR8c  array of 12 Compton-suppressed germanium detectors for |g rays; a      
+227FRac  plastic scintillator for |b{+-} particles; and a mini-orange magnetic  
+227FRbc  spectrometer for conversion electrons. Deduced levels half-life and    
+227FRcc  |g-ray multipolarities.                                                
+227FR C  1997KU20 measured K| x ray intensities of 790 {I25} (K|a{-2}| x ray),  
+227FR2C  1260 {I50} (K|a{-1}| x ray), 453 {I20} (K|b{-1}'| x ray), and 128 {I10}
+227FR3C  (K|b{-2}'| x ray). The following values calculated by                  
+227FR4C  the evaluators using the computer program ^RADLST: 674 {I60} (K|a{-2}| 
+227FR5C  x ray), 1106 {I98} (K|a{-1}| x ray), 512 {I45} (K|b '| x ray), and     
+227FR6C  3929 {I1780} (L| x ray).  The normalization of the                     
+227FR7C  decay scheme, however, cannot be done accurately because possible      
+227FR8C  |b{+-} feedings to low energy levels are unknown. Nevertheless,        
+227FRaC  1997Ku20 normalized the decay scheme assuming no |b{+-} feeding to     
+227FRbC  any level below 40 keV. Except for the g.s. (1/2+), this assumption    
+227FRcC  seems  unrealistic since these levels have spins of 3/2 or 5/2, and    
+227FRdC  the parent nucleus {+227}Rn is expected to have a spin of 5/2. As      
+227FReC  1997Ku20 pointed out, their |b{+-} and |g-ray deduced absolute         
+227FRfC  intensities are just limits. Others: 1989Bo11, 1986Bo35.               
 227FR C  Other measurements:                                                    
-227FR C  1989BO11: measured EG, RI, BG coin. Detector: plastic scintillator for 
-227FR2C  B- particles, and a hyper-pure germanium detector for G rays. Authors  
-227FR3C  reported 33 G rays, none of them placed in the level scheme.           
-227FR C  1986BO35: the activity was produced by spallation of 600-MEV protons on
-227FR2c  targets of {+232}Th. Assignment to {+227}Rn is based on mass           
+227FR C  1989Bo11: measured E|g, I|g, |b|g coin. Detector: plastic              
+227FR2C  scintillator for |b{+-} particles, and a hyper-pure germanium          
+227FR3C  detector for |g rays. Authors reported 33 |g rays, none of them        
+227FR4C  placed in the level scheme.                                            
+227FR C  1986Bo35: the activity was produced by spallation of 600-MeV protons   
+227FR2C  on targets of {+232}Th. Assignment to {+227}Rn is based on mass        
 227FR3C  separation, and on the genetic relationship with its daughter nucleus  
-227FR4C  227FR. Measured B-. Detector: plastic scintillator (1986BO35).         
-227FR C  Measured XK intensities of 790 25 (XKA2), 1260 50 (XKA1),              
-227FR2C  453 20 (XKB1P), and 128 10 (XKB2P) agree well with the following       
-227FR3C  values calculated by the evaluator using the computer program          
-227FR4C  ^RADLST: 740 36 (XKA2), 1214 59 (XKA1), and                            
-227FR5C  562 28 (XKB1P + XKB2P). This agreement shows that most G rays with     
-227FR6C  EG GE 101 KEV (the K-binding energy in francium) have correct          
-227FR7C  multipolarities and accurate mixing ratios. The normalization of the   
-227FR8C  decay scheme, however, cannot be done accurately because possible B-   
-227FR9C  feedings to low energy levels are unknown. Nevertheless, 1997KU20      
-227FRAC  normalized the decay scheme assuming no B- feeding to any level below  
-227FRBC  40 KEV. Except for the GS (1/2+), this assumption is unrealistic since 
-227FRCC  these levels have spins of 3/2 or 5/2, and the parent nucleus 227RN    
-227FRDC  is expected to have a spin of 5/2. As 1997KU20 pointed out, their      
-227FREC  B- and G-ray deduced absolute intensities are just limits.             
-227FRFC  Others: 1989BO11, 1986BO35.                                            
-227FR CL J$Spin, parity, and rotational band assignments are based mostly       
-227FR2CL on G-ray multipolarities and the band structure expected from the      
+227FR4C  {+227}Fr. Measured |b{+-}. Detector: plastic scintillator (1986Bo35).  
+227FR C  All data are from 1997Ku20, unless given otherwise.                    
+227FR CG RI$Relative photon intensity                                           
+227FR CG CC$ FROM BrIcc v2.3 (9-Dec-2011) 2008Ki07, "Frozen Orbitals" appr.     
+227FR2CG CC overlaps M1 and E2 if MR NOT GIVEN                                  
+227FR CL J$Spin, parity, and rotational band assignments are based mostly on    
+227FR2CL |g-ray multipolarities and the band structure expected from the        
 227FR3CL reflection-symmetric rotor model, including an octupole deformation.   
-227FR4CL Only the better established rotational bands are presented in          
-227FR5CL this evaluation.                                                       
+227FR4CL Only the better established rotational bands are presented in this     
+227FR5CL evaluation.                                                            
 227FR CL J$Although octupole deformations are small in this region, nuclear     
 227FR2CL states are no longer fully characterized by single Nilsson orbitals.   
-227FR3CL This terminology, however, is used throughout this evaluation to       
-227FR4CL label states rather than to accurately describe their nature.          
-227FR CL E$From 1997KU20                                                        
-227FR CL BAND(A)   1/2+(400) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(a)   1/2-(530) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(B)   3/2+(402) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CL BAND(b)   3/2-(532) PARITY DOUBLET ROTATIONAL BAND                     
-227FR CG RI$Relative photon intensity                                           
-227RN  P 0.0          5/2              20.8 S    7              3300      SY    
+227FR3CL K=1/2 and 3/2 bands are expected parity-doublet pairs with same K      
+227FR4CL but different parity. Decoupling parameters for these bands are the    
+227FR5CL same but of opposite sign and enhanced E1 transitions connecting       
+227FR6CL parity-pair band levels (1997KU20)                                     
+227FR cL T$From |b|g(t) and |b|g|g(t) (1997Ku20)                                
+227FR CL E$From least-squares fit to EG, by evaluators.                         
+227FR CL BAND(A)$KPI=1/2+ Band.                                                 
+227FR2CL Possible CONF=(P,1/2[400]) (1997KU20)                                  
+227FR CL BAND(a)$KPI=1/2- Band.                                                 
+227FR2CL Possible CONF=(P,1/2[530]) (1997KU20)                                  
+227FR CL BAND(B)$KPI=3/2+ Band.                                                 
+227FR2CL Possible CONF=(P,3/2[402]) (1997KU20)                                  
+227FR CL BAND(b)$KPI=3/2- Band.                                                 
+227FR2CL Possible CONF=(P,3/2[532]) (1997KU20)                                  
+227RN  P 0.0         (5/2)             20.2 S    4              3200      19    
+227RN cP J,T$From {+227}Rn Adopted Levels                                       
+227RN cP QP$From 2012Wa38                                                       
 227FR  N                       1.0                                              
 227FR PN                                                                     5  
-227FR  G 55.40     10 9.2    15                                                 
-227FR  G 114.48    5  10.7   9                                                  
-227FR  G 202.05    10 13.1   13                                                 
-227FR  G 239.35    5  27.4   14 M1,E2                    0.8   5                
-227FRS G KC=0.6 5$LC=0.16 3$MC=0.041 4$NC+=0.0143 14                            
-227FR CG M$from ELC=0.13 5.                                                     
-227FR  G 258.24    5  24.2   15                                                 
-227FR  G 270.35    10 20.9   10                                                 
-227FR  G 297.32    10 14.3   14                                                 
-227FR  G 322.60    10 14.7   15 M1+E2    2       AP     0.207 AP                
-227FRS G KC=0.139 $LC=0.0507 $MC=0.0129 $NC+=0.00454                            
-227FR CG MR$deduced by evaluator from EKC=0.14 7.                               
-227FR  G 367.53    10 14.5   12                                                 
-227FR  G 399.7     5  7.9    8                                                  
-227FR  G 489.95    10 9.3    9                                                  
-227FR  G 518.66    10 14.3   13                                                 
-227FR  G 538.84    10 14.0   11                                                 
-227FR  G 544.55    10 12.3   14                                                 
-227FR  G 559.6     5  6.0    6                                                  
-227FR  G 660.8     2  17.7   18                                                 
-227FR  G 695.33    10 14.9   12                                                 
-227FR  G 707.10    10 16.0   10                                                 
-227FR  G 711.50    10 27.0   14                                                 
-227FR  G 744.46    10 15.0   10                                                 
-227FR  G 762.29    10 23.5   14                                                 
-227FR  G 845.12    10 35.5   12                                                 
-227FR  G 861.00    10 26.8   27                                                 
-227FR  G 876.66    10 11.2   8                                                  
-227FR  G 889.34    10 16.0   40                                                 
-227FR  G 897.7     5  5.5    8                                                  
-227FR  L 0.0          1/2+                                                  A   
-227FR  L 2.78      6  (3/2-)                                                b   
-227FR  G 2.78                   [E1]                                           S
-227FR CG           G ray not observed.                                          
-227FR  L 32.05     10 (5/2+)                                                A   
-227FR  G 32.05        5      LE [E2]                    2.16E3                 S
-227FRS G LC=1.59E3$MC=425                                                       
-227FR CG           G ray not observed.                                          
-227FR  L 34.20     15 (5/2-)                                                b   
-227FR CL           %B- LE 4.7, LOGFT GE 6.7 (1997KU20).                         
-227FR  G 31.42                  [E2]                    2.38E3                 S
-227FRS G LC=1.76E3$MC=469                                                       
-227FR CG           G ray not observed.                                          
-227FR  L 39.88     5  3/2+             2.7 NS    2                          A   
-227FR  G 39.88     8  30     4  M1+E2    0.15    AP      59.0 AP                
-227FRS G LC=44.4 $MC=11.0                                                       
-227FR CG MR$deduced by evaluator from EMC=11 3.                                 
-227FR  L 56.00     10 1/2,3/2                                                   
-227FR  G 56.00     10 12.1   15 M1,E1                     8    8                
-227FRS G LC=6 6$MC=1.5 15$NC+=0.5 5                                             
-227FR CG M$from EMC LE 12                                                       
-227FR  L 59.10     5  1/2-,3/2-                                                 
-227FR  G 59.10     5  56.7   20 E1                      0.443                   
-227FRS G LC=0.335$MC=0.0810$NC+=0.0269                                          
-227FR CG M$from EL1C + EL2C LE 2.                                               
-227FR  L 63.07     10 1/2-                                                  a   
-227FR  G 63.07     10 23.9   31 E1                      0.372                   
-227FRS G LC=0.281$MC=0.0679$NC+=0.0226                                          
-227FR CG M$from EL1C + EL2C LE 0.28.                                            
-227FR  L 66.50     10 3/2+                                                      
-227FR  G 7.40                   [E1]                     29.4   20        AP    
-227FRS G M/T=0.727                                                              
-227FR  G 66.50     10 24.4   15 M1+E2    0.56    15       22   5                
-227FRS G LC=16 4$MC=4.3 10$NC+=1.5 4                                            
-227FR CG MR$deduced by evaluator from EKC=5 2.                                  
-227FR  L 87.96     10  (7/2-)                                               b   
+227FR  G 55.40     109.2     15                                                 
+227FR  G 114.48    5 10.7    9                                                  
+227FR  G 202.05    1013.1    13                                                 
+227FR  G 239.35    5 27.4    14M1,E2                   0.76   46                
+227FRS G  KC=0.55 44$LC=0.157 22$MC=0.039 4                                     
+227FRS G  NC=0.0103 9$OC=0.00224 25$PC=0.00033 7$QC=1.26E-5 97                  
+227FR  G 258.24    5 24.2    15                                                 
+227FR  G 270.35    1020.9    10                                                 
+227FR  G 297.32    1014.3    14                                                 
+227FR  G 322.60    1014.7    15M1+E2     1.9     5     0.21   5                 
+227FRS G  KC=0.140 45$LC=0.050 5$MC=0.0127 10                                   
+227FRS G  NC=0.00333 24$OC=0.00072 6$PC=0.000104 11$QC=3.2E-6 10                
+227FR  G 367.53    1014.5    12                                                 
+227FR  G 399.7     5 7.9     8                                                  
+227FR  G 489.95    109.3     9                                                  
+227FR  G 518.66    1014.3    13                                                 
+227FR  G 538.84    1014.0    11                                                 
+227FR  G 544.55    1012.3    14                                                 
+227FR  G 559.6     5 6.0     6                                                  
+227FR  G 660.8     2 17.7    18                                                 
+227FR  G 695.33    1014.9    12                                                 
+227FR  G 707.10    1016.0    10                                                 
+227FR  G 711.50    1027.0    14                                                 
+227FR  G 744.46    1015.0    10                                                 
+227FR  G 762.29    1023.5    14                                                 
+227FR  G 845.12    1035.5    12                                                 
+227FR  G 861.00    1026.8    27                                                 
+227FR  G 876.66    1011.2    8                                                  
+227FR  G 889.34    1016.0    40                                                 
+227FR  G 897.7     5 5.5     8                                                  
+227FR  L 0.0         1/2+                                                   A   
+227FR  L 2.74      4 (3/2-)                                                 b   
+227FR  G 2.74                  [E1]                    74.5                    S
+227FRS G  NC=67.5 10$OC=6.77 10$PC=0.262 4$QC=0.00218 3                         
+227FR CG $|g ray not observed.                                                  
+227FR  L 31.96     4 (5/2+)                                                 A   
+227FR  G 31.96       5       LE[E2]                    2.12E3                  S
+227FRS G  LC=1567 22$MC=420 6                                                   
+227FRS G  NC=109.8 16$OC=22.6 4$PC=2.87 4$QC=0.00364 6                          
+227FR CG $|g ray not observed.                                                  
+227FR  L 34.09     10(5/2-)                                                 b   
+227FR CL $%|b{+-}|<4.7, log| {Ift}|>6.7 (1997Ku20).                             
+227FR  G 31.35                 [E2]                    2.34E3                  S
+227FRS G  LC=1727 25$MC=463 7                                                   
+227FRS G  NC=121.0 17$OC=25.0 4$PC=3.16 5$QC=0.00399 6                          
+227FR CG $|g ray not observed.                                                  
+227FR  L 39.90     4 3/2+              2.7 NS    2                          A   
+227FR  G 39.88     8 30      4 M1+E2     0.16    14    59     40                
+227FRS G  LC=44 29$MC=10.9 79                                                   
+227FRS G  NC=2.9 21$OC=0.62 43$PC=0.094 53$QC=0.00389 17                        
+227FR CG MR$deduced by evaluator from |a(M)exp=11 {I3}.                         
+227FR  L 56.03      91/2,3/2                                                    
+227FR  G 56.00     1012.1    15M1,E1                   7.9    74                
+227FRS G  LC=6.0 56$MC=1.4 14                                                   
+227FRS G  NC=0.37 35$OC=0.084 79$PC=0.013 13$QC=7.4E-4 72                       
+227FR CG M$from |a(M)exp|<12                                                    
+227FR  L 59.10     5 1/2-,3/2-                                                  
+227FR  G 59.10     5 56.7    20E1                      0.436                    
+227FRS G  LC=0.330 5$MC=0.0801 12                                               
+227FRS G  NC=0.0206 3$OC=0.00429 6$PC=0.000578 9$QC=1.78E-5 3                   
+227FR CG M$from |a(L1)exp + |a(L2)exp|<2.                                       
+227FR  L 62.97     7 1/2-                                                   a   
+227FR  G 63.07     1023.9    31E1                      0.366                    
+227FRS G  LC=0.278 4$MC=0.0672 10                                               
+227FRS G  NC=0.0173 3$OC=0.00361 6$PC=0.000491 8$QC=1.545E-5 23                 
+227FR CG M$from |a(L1)exp + |a(L2)exp|<0.28.                                    
+227FR  L 66.35     5 3/2+                                                       
+227FR  G 7.40                  [E1]                    27.8     20        AP    
+227FRS G  M/T=0.751 7                                                           
+227FRS G  N/T=0.183 4$O/T=0.0294 6$P/T=0.00217 5$Q/T=3.04E-5 6                  
+227FRS G  MC=21.6 3                                                             
+227FRS G  NC=5.26 8$OC=0.845 12$PC=0.0625 9$QC=0.000875 13                      
+227FR  G 66.50     1024.4    15M1+E2     0.57    23    21.9   75                
+227FRS G  LC=16.3 55$MC=4.2 16                                                  
+227FRS G  NC=1.11 40$OC=0.235 81$PC=0.0324 99$QC=0.00070 11                     
+227FR CG MR$deduced by evaluator from |a(L3)exp=5 {I2}.                         
+227FR  L 87.98      6(7/2-)                                                 b   
 227FR CL J$based on rotational band structure.                                  
-227FR  G 54.3      5  7.8    37                                                 
-227FR  L 95.42     5  3/2-                                                  a   
-227FR  G 32.35                  [M1,E2]                 1.1E3 1035        AP    
-227FRS G L/T=0.74 23$M/T=0.20 20                                                
-227FR  G 61.22        5      LE E2                        92                    
-227FRS G LC=67.4$MC=18.2$NC+=6.39                                               
-227FR CG M$from EMC GT 4.8                                                      
-227FR  G 92.65     5  27.9   11 (M1)                     3.72                   
-227FRS G LC=2.81$MC=0.671$NC+=0.237                                             
-227FR CG M$E1,M1 from EL3C LE 0.4. Decay scheme requires M1.                    
-227FR  G 95.42     5  52.1   20 E1                      0.123                   
-227FRS G LC=0.093$MC=0.0223$NC+=0.00757                                         
-227FR CG M$from EL1C + EL2C LE 0.3.                                             
-227FR  L 121.56    20   (7/2+)                                              A   
-227FR CL J$based on rotational band structure.                                  
+227FR  G 54.3      5 7.8     37                                                 
+227FR  L 95.40      4 3/2-                                                  a   
+227FR  G 32.35                 [M1,E2]                 1.05E+39835        AP    
+227FRS G  L/T=0.74 50$M/T=0.20 24                                               
+227FRS G  N/T=0.052 66$O/T=0.011 14$P/T=0.0014 18$Q/T=5.1E-6 51                 
+227FRS G  LC=7.8E+2 72$MC=2.1E+2 20                                             
+227FRS G  NC=54 51$OC=11 11$PC=1.4 13$QC=0.0054 20                              
+227FR  G 61.22       5       LEE2                      90.4                     
+227FRS G  LC=66.6 10$MC=18.0 3                                                  
+227FRS G  NC=4.71 7$OC=0.974 14$PC=0.1244 18$QC=0.000203 3                      
+227FR CG M$from |a(M)exp>4.8                                                    
+227FR  G 92.65     5 27.9    11(M1)                    3.52                     
+227FRS G  LC=2.67 4$MC=0.637 9                                                  
+227FRS G  NC=0.1669 24$OC=0.0373 6$PC=0.00599 9$QC=0.000335 5                   
+227FR CG M$E1,M1 from |a(L3)exp|<0.4. Decay scheme requires M1.                 
+227FR  G 95.42     5 52.1    20E1                      0.1212                   
+227FRS G  LC=0.0920 13$MC=0.0221 4                                              
+227FRS G  NC=0.00571 8$OC=0.001215 17$PC=0.0001723 25$QC=6.18E-6 9              
+227FR CG M$from |a(L1)exp + |a(L2)exp|<0.3.                                     
+227FR  L 121.45    16(7/2+)                                                 A   
+227FR CL J$based on tentative assignment in rotational band structure.          
 227FR  G 89.51                                                                 ?
-227FR CG           1997KU20 presented this G ray in the decay scheme only.      
-227FR  L 132.10    11                                                           
-227FR  G 97.90     10 44     7                                                  
-227FR  L 144.32    8  3/2+             38 PS     12                         B   
-227FR CL           %B- LE 12.8, LOGFT GE 6.2 (1997KU20).                        
-227FR  G 48.77     10 8      3  [E1]                    0.742                   
-227FRS G LC=0.561$MC=0.136                                                      
-227FR  G 77.85     5  53.0   19 M1+E2    0.47    22       10   4                
-227FRS G LC=7.7 24$MC=2.0 7$NC+=0.69 24                                         
-227FR CG M,MR$from EL1C + EL2C=6.0 10.                                          
-227FR  G 104.4     1  63     5  M1+E2    0.78    23      11.2  9                
-227FRS G KC=6.8 16$LC=3.3 5$MC=0.84 15$NC+=0.30 5                               
-227FR CG M,MR$from EL1C + EL2C=2.5 3.                                           
-227FR  G 112.22    5  26     2  M1+E2    1.00    24      8.2   8                
-227FRS G KC=4.5 12$LC=2.7 3$MC=0.71 9$NC+=0.25 4                                
-227FR CG M,MR$from ELC=2.7 5, EMC AP 0.2.                                       
-227FR  G 141.53    5  78     5  E1                      0.206               @   
-227FRS G KC=0.163$LC=0.0329$MC=0.00785$NC+=0.00268                              
-227FR CG M$from ELC=0.30 5 for the 141.5-KEV doublet.                           
-227FR  G 144.4     3  5.4    8  [M1+E2]                  3.6  17                
-227FRS G KC=2.3 20$LC=1.00 22$MC=0.26 7$NC+=0.09 3                              
-227FR  L 164.95    10 5/2+             49 PS     8                          B   
-227FR CL           %B- LE 17.2, LOGFT GE 6.0 (1997KU20).                        
-227FR  G 20.63                  [M1+E2]                 1.0E4 10100       20    
-227FRS G L/T=0.74 24$M/T=0.20 21                                                
-227FR  G 98.53     10 27.9   84 M1                       3.11                   
-227FRS G LC=2.35$MC=0.561$NC+=0.198                                             
-227FR CG M$from EL1C + EL2C=2.3 7.                                              
-227FR  G 124.6     4  5.0    6  [M1,E2]                  5.8  23                
-227FRS G KC=3 3$LC=1.8 6$MC=0.46 18$NC+=0.16 7                                  
-227FR  G 132.95    5  130    4  M1                       6.71                   
-227FRS G KC=5.40$LC=0.99$MC=0.237$NC+=0.084                                     
-227FR CG M$from ELC=0.6 3.                                                      
-227FR  G 162.17    8  433    15 E1                      0.148                   
-227FRS G KC=0.117$LC=0.0231$MC=0.00551$NC+=0.00188                              
-227FR CG M$from ELC=0.071 12 for 162.17G + 162.22G.                             
-227FR  G 165.3     5  17     3  [E2]                     1.15                   
-227FRS G KC=0.236$LC=0.666$MC=0.179$NC+=0.0633                                  
-227FR  L 224.13    10 3/2-,5/2-        36 PS     LT                             
-227FR CL           %B- LE 6.2, LOGFT GE 6.4 (1997KU20).                         
-227FR  G 128.78    5  80.4   24 M1                       7.35                   
-227FRS G KC=5.91$LC=1.09$MC=0.259$NC+=0.092                                     
-227FR CG M$from ELC=1.2 2.                                                      
-227FR  G 135.9     2  8.1    8                                                  
-227FR  G 157.90    10 14.6   15 [E1]                    0.158                   
-227FRS G KC=0.125$LC=0.0248$MC=0.00591$NC+=0.00201                              
-227FR  G 192.06    5  25     4  [E1]                    0.098                   
-227FRS G KC=0.0782$LC=0.0150$MC=0.00357$NC+=0.00122                             
-227FR  L 298.35    20                                                           
-227FR  G 133.0     2  5.5    8                                                  
-227FR  G 154.25    10 10.9   11                                                 
-227FR  G 235.06    10 7.8    8                                                  
-227FR  L 306.53    5  3/2+             24 PS     LT                             
-227FR CL           %B- LE 13.1, LOGFT GE 6.1 (1997KU20).                        
-227FR  G 141.53    5  42     4  M1                       5.62               @   
-227FRS G KC=4.52$LC=0.830$MC=0.198$NC+=0.0698                                   
-227FR CG M$from ELC=0.30 5 for the 141.5-KEV doublet.                           
-227FR  G 162.22    8  97     7  M1                       3.81                   
-227FRS G KC=3.06$LC=0.562$MC=0.134$NC+=0.0472                                   
-227FR CG M$from ELC=0.071 12 for 162.17G + 162.22G.                             
-227FR  G 174.43    10 17.8   18                                                 
-227FR  G 210.76    10 16.1   16 [E1]                    0.0784                  
-227FRS G KC=0.0628$LC=0.0119$MC=0.00283$NC+=0.00096                             
-227FR  G 240.3     5  9      AP [M1+E2]                  0.8   5                
-227FRS G KC=0.6 5$LC=0.16 3$MC=0.040 4$NC+=0.0141 14                            
-227FR  G 266.55    5  38.3   23 M1+E2    1.1     3       0.55 12                
-227FRS G KC=0.40 11$LC=0.112 8$MC=0.0280 15$NC+=0.0098 5                        
-227FR CG MR$deduced by evaluator from EKC=0.41 8.                               
-227FR  G 303.74    5  43.9   17 (E1)                    0.0335                  
-227FRS G KC=0.0271$LC=0.00487$MC=0.00116$NC+=0.00040                            
-227FR CG M$E1,E2 from EKC=0.11 3. Decay scheme requires E1.                     
-227FR  G 306.53    5  72.7   22 M1                      0.646                   
-227FRS G KC=0.521$LC=0.095$MC=0.0225$NC+=0.00786                                
-227FR CG M$from EKC=0.48 10.                                                    
-227FR  L 330.88    15                                                           
-227FR CL           267.8G M1+E2 to 1/2- suggests JPI=1/2-,3/2-.                 
-227FR2CL 209.3G to (7/2+) is inconsistent with this assignment.                 
-227FR  G 209.32    10 12.1   13                                                 
-227FR  G 267.81    10 45.1   27 M1+E2    0.4     AP      0.84 AP                
-227FRS G KC=0.663 $LC=0.131 $MC=0.0314 $NC+=0.0110                              
-227FR CG MR$deduced by evaluator from EKC=0.66 13.                              
-227FR  G 296.3     5  15     AP                                                 
-227FR  L 378.61    15                                                           
-227FR  G 213.66    10 18.1   18                                                 
-227FR  L 418.96    8  3/2-,5/2-        29 PS     LT                             
-227FR CL           %B- LE 3.0, LOGFT GE 6.6 (1997KU20).                         
+227FR CG $1997Ku20 presented this |g ray in the decay scheme only.              
+227FR  L 132.08     8                                                           
+227FR  G 97.90     1044      7                                                  
+227FR  L 144.16     4 3/2+             38 PS     12                         B   
+227FR CL $%|b{+-}|<12.8, log| {Ift}|>6.2 (1997Ku20).                            
+227FR  G 48.77     108       3 [E1]                    0.729                    
+227FRS G  LC=0.552 9$MC=0.1346 21                                               
+227FRS G  NC=0.0345 6$OC=0.00712 11$PC=0.000934 14$QC=2.69E-5 4                 
+227FR  G 77.85     5 53.0    19M1+E2     0.5     4     10.4   57                
+227FRS G  LC=7.8 42$MC=2.0 12                                                   
+227FRS G  NC=0.52 31$OC=0.111 62$PC=0.0159 74$QC=4.6E-4 12                      
+227FR CG M,MR$from |a(L1)exp + |a(L2)exp=6.0 {I10}.                             
+227FR  G 104.4     1 63      5 M1+E2     1.0     5     10.0   16                
+227FRS G  KC=5.2 30$LC=3.6 11$MC=0.94 30                                        
+227FRS G  NC=0.247 78$OC=0.052 16$PC=0.0071 18$QC=1.32E-4 63                    
+227FR CG M,MR$from |a(L1)exp + |a(L2)exp=2.5 {I3}.                              
+227FR  G 112.22    5 26      2 M1+E2     1.0     5     7.9    15                
+227FRS G  KC=4.3 24$LC=2.66 68$MC=0.69 20                                       
+227FRS G  NC=0.182 52$OC=0.039 11$PC=0.0053 12$QC=1.07E-4 52                    
+227FR CG M,MR$from |a(L)exp=2.7 {I5}, |a(M)exp|?0.2.                            
+227FR  G 141.53    5 78      5 E1                      0.204                @   
+227FRS G  KC=0.1607 23$LC=0.0326 5$MC=0.00780 11                                
+227FRS G  NC=0.00202 3$OC=0.000435 7$PC=6.37E-5 9$QC=2.54E-6 4                  
+227FR CG M$from |a(L)exp=0.30 {I5} for the 141.5-keV doublet.                   
+227FR  G 144.4     3 5.4     8 [M1+E2]                 3.5    16                
+227FRS G  KC=2.2 19$LC=0.97 23$MC=0.250 74                                      
+227FRS G  NC=0.066 20$OC=0.0140 37$PC=0.0020 4$QC=5.2E-5 42                     
+227FR  L 164.95    4 5/2+              49 PS     8                          B   
+227FR CL $%|b{+-}|<17.2, log| {Ift}|>6.0 (1997Ku20).                            
+227FR  G 20.63                 [M1+E2]                 9.4E+3 92100       20    
+227FRS G  L/T=0.74 52$M/T=0.20 25                                               
+227FRS G  N/T=0.052 69$O/T=0.011 15$P/T=0.0014 19$Q/T=2.9E-6 29                 
+227FRS G  LC=7.0E+3 68$MC=1.9E+3 19                                             
+227FRS G  NC=4.9E+2 48$OC=1.01E+2 98$PC=13 13$QC=0.0274 6                       
+227FR  G 98.53     1027.9    84M1                      2.94                     
+227FRS G  LC=2.23 4$MC=0.533 8                                                  
+227FRS G  NC=0.1397 20$OC=0.0312 5$PC=0.00501 8$QC=0.000280 4                   
+227FR CG M$from |a(L1)exp + |a(L2)exp=2.3 {I7}.                                 
+227FR  G 124.6     4 5.0     6 [M1,E2]                 5.6    21                
+227FRS G  KC=3.2 30$LC=1.73 60$MC=0.45 18                                       
+227FRS G  NC=0.118 48$OC=0.0251 93$PC=0.00350 96$QC=7.9E-5 64                   
+227FR  G 132.95    5 130     4 M1                      6.37                     
+227FRS G  KC=5.13 8$LC=0.943 14$MC=0.225 4                                      
+227FRS G  NC=0.0589 9$OC=0.01317 19$PC=0.00211 3$QC=0.0001179 17                
+227FR CG M$from |a(L)exp=0.6 {I3}.                                              
+227FR  G 162.17    8 433     15E1                      0.1462                   
+227FRS G  KC=0.1160 17$LC=0.0229 4$MC=0.00547 8                                 
+227FRS G  NC=0.001419 20$OC=0.000307 5$PC=4.53E-5 7$QC=1.87E-6 3                
+227FR CG M$from |a(L)exp=0.071 {I12} for 162.17|g + 162.22|g.                   
+227FR  G 165.3     5 17      3 [E2]                    1.123  21                
+227FRS G  KC=0.233 4$LC=0.656 13$MC=0.177 4                                     
+227FRS G  NC=0.0464 9$OC=0.00966 19$PC=0.001268 25$QC=7.22E-6 12                
+227FR  L 224.07    4 3/2-,5/2-         36 PS     LT                             
+227FR CL $%|b{+-}|<6.2, log| {Ift}|>6.4 (1997Ku20).                             
+227FR  G 128.78    5 80.4    24M1                      6.97                     
+227FRS G  KC=5.61 8$LC=1.033 15$MC=0.246 4                                      
+227FRS G  NC=0.0645 9$OC=0.01443 21$PC=0.00231 4$QC=0.0001292 19                
+227FR CG M$from |a(L)exp=1.2 {I2}.                                              
+227FR  G 135.9     2 8.1     8                                                  
+227FR  G 157.90    1014.6    15[E1]                    0.1560                   
+227FRS G  KC=0.1237 18$LC=0.0245 4$MC=0.00587 9                                 
+227FRS G  NC=0.001520 22$OC=0.000328 5$PC=4.84E-5 7$QC=1.98E-6 3                
+227FR  G 192.06    5 25      4 [E1]                    0.0971                   
+227FRS G  KC=0.0776 11$LC=0.01487 21$MC=0.00355 5                               
+227FRS G  NC=0.000921 13$OC=0.000200 3$PC=2.98E-5 5$QC=1.275E-6 18              
+227FR  L 298.19    8                                                            
+227FR  G 133.0     2 5.5     8                                                  
+227FR  G 154.25    1010.9    11                                                 
+227FR  G 235.06    107.8     8                                                  
+227FR  L 306.49     43/2+              24 PS     LT                             
+227FR CL $%|b{+-}|<13.1, log| {Ift}|>6.1 (1997Ku20).                            
+227FR  G 141.53    5 42      4 M1                      5.33                 @   
+227FRS G  KC=4.29 6$LC=0.788 11$MC=0.188 3                                      
+227FRS G  NC=0.0493 7$OC=0.01101 16$PC=0.001766 25$QC=9.86E-5 14                
+227FR CG M$from |a(L)exp=0.30 {I5} for the 141.5-keV doublet.                   
+227FR  G 162.22    8 97      7 M1                      3.62                     
+227FRS G  KC=2.92 5$LC=0.534 8$MC=0.1273 18                                     
+227FRS G  NC=0.0334 5$OC=0.00746 11$PC=0.001196 17$QC=6.68E-5 10                
+227FR CG M$from |a(L)exp=0.071 {I12} for 162.17|g + 162.22|g.                   
+227FR  G 174.43    1017.8    18                                                 
+227FR  G 210.76    1016.1    16[E1]                    0.0778                   
+227FRS G  KC=0.0623 9$LC=0.01177 17$MC=0.00281 4                                
+227FRS G  NC=0.000729 11$OC=0.0001584 23$PC=2.38E-5 4$QC=1.037E-6 15            
+227FR  G 240.3     5 9       AP[M1+E2]                 0.75   46                
+227FRS G  KC=0.54 43$LC=0.155 22$MC=0.039 4                                     
+227FRS G  NC=0.0102 9$OC=0.0022 3$PC=0.00033 7$QC=1.24E-5 96                    
+227FR  G 266.55    5 38.3    23M1+E2     1.0     3     0.56   12                
+227FRS G  KC=0.41 11$LC=0.110 8$MC=0.0274 15                                    
+227FRS G  NC=0.0072 4$OC=0.00157 10$PC=0.000235 21$QC=9.4E-6 25                 
+227FR CG MR$deduced by evaluator from |a(K)exp=0.41 {I8}.                       
+227FR  G 303.74    5 43.9    17(E1)                    0.0333                   
+227FRS G  KC=0.0269 4$LC=0.00484 7$MC=0.001149 16                               
+227FRS G  NC=0.000299 5$OC=6.54E-5 10$PC=1.000E-5 14$QC=4.68E-7 7               
+227FR CG M$E1,E2 from |a(K)exp=0.11 {I3}. Decay scheme requires E1.             
+227FR  G 306.53    5 72.7    22M1                      0.613                    
+227FRS G  KC=0.495 7$LC=0.0897 13$MC=0.0214 3                                   
+227FRS G  NC=0.00560 8$OC=0.001251 18$PC=0.000201 3$QC=1.120E-5 16              
+227FR CG M$from |a(K)exp=0.48 {I10}.                                            
+227FR  L 330.77    12                                                           
+227FR CL $267.8|g M1(+E2) to 1/2- suggests J|p=1/2-,3/2-. 209.3|g to (7/2+) is  
+227FR2CL inconsistent with this assignment.                                     
+227FR  G 209.32    1012.1    13                                                 
+227FR  G 267.81    1045.1    27M1(+E2)   0.3     AP    0.833  AP                
+227FRS G  KC AP 0.666$LC AP 0.1268$MC AP 0.0304                                 
+227FRS G  NC AP 0.00796$OC AP 0.001774$PC AP 0.000282$QC AP 1.512E-5            
+227FR CG MR$deduced by evaluator from |a(K)exp=0.66 {I13}.                      
+227FR  G 296.3     5 15      AP                                                 
+227FR  L 378.55     9                                                           
+227FR  G 213.66    1018.1    18                                                 
+227FR  L 418.95    4 3/2-,5/2-         29 PS     LT                             
+227FR CL $%|b{+-}|<3.0, log| {Ift}|>6.6 (1997Ku20).                             
 227FR  G 88.08                                                  20        AP    
-227FR  G 112.38    10 10     AP [E1]                    0.362                   
-227FRS G KC=0.282$LC=0.0603$MC=0.0144$NC+=0.00492                               
-227FR  G 194.95    5  70     7  M1+E2    1.0     2       1.44 19                
-227FRS G KC=1.00 19$LC=0.330 1$MC=0.084 1$NC+=0.0293 3                          
-227FR CG M,MR$from EKC=1.0 2.                                                   
-227FR  G 253.85    10 8.9    9  [E1]                    0.0505                  
-227FRS G KC=0.0406$LC=0.00750$MC=0.00178$NC+=0.00061                            
-227FR  G 331.00    5  30.8   22                                                 
-227FR  G 379.05    5  34.0   16 [E1]                    0.0205                  
-227FRS G KC=0.0166$LC=0.00291$MC=0.00069$NC+=0.00024                            
-227FR  G 387.03    5  42.3   17 [E1]                    0.0195                  
-227FRS G KC=0.0159$LC=0.00278$MC=0.00066$NC+=0.00023                            
-227FR  G 416.16    5  58.6   18 [M1+E2]                  0.17 12                
-227FRS G KC=0.13 10$LC=0.029 12$MC=0.007 3$NC+=0.0025 10                        
-227FR  L 427.78    10                                                           
-227FR CL           %B- LE 2.2, LOGFT GE 6.8 (1997KU20).                         
-227FR  G 262.63    10 11.7   12                                                 
-227FR  G 283.60    10 7.7    8                                                  
-227FR  G 295.54    10 32.8   16 M1                      0.714                   
-227FRS G KC=0.576$LC=0.105$MC=0.0249$NC+=0.0087                                 
-227FR CG M$from EKC=0.8 2.                                                      
-227FR  G 332.40    5  37.5   22                                                 
-227FR  G 427.4     2  13.0   10                                                 
-227FR  L 445.00    20                                                           
+227FR  G 112.38    1010      AP[E1]                    0.356                    
+227FRS G  KC=0.277 4$LC=0.0596 9$MC=0.01432 21                                  
+227FRS G  NC=0.00370 6$OC=0.000791 12$PC=0.0001139 17$QC=4.27E-6 6              
+227FR  G 194.95    5 70      7 M1+E2     0.9     3     1.5    3                 
+227FRS G  KC=1.04 29$LC=0.319 5$MC=0.0803 23                                    
+227FRS G  NC=0.0211 6$OC=0.00456 9$PC=0.000672 19$QC=2.40E-5 64                 
+227FR CG M,MR$from |a(K)exp=1.0 {I2}.                                           
+227FR  G 253.85    108.9     9 [E1]                    0.0502                   
+227FRS G  KC=0.0404 6$LC=0.00744 11$MC=0.001770 25                              
+227FRS G  NC=0.000460 7$OC=0.0001004 14$PC=1.521E-5 22$QC=6.89E-7 10            
+227FR  G 331.00    5 30.8    22                                                 
+227FR  G 379.05    5 34.0    16[E1]                    0.0204                   
+227FRS G  KC=0.01656 24$LC=0.00290 4$MC=0.000687 10                             
+227FRS G  NC=0.000179 3$OC=3.93E-5 6$PC=6.07E-6 9$QC=2.95E-7 5                  
+227FR  G 387.03    5 42.3    17[E1]                    0.0195                   
+227FRS G  KC=0.01584 23$LC=0.00277 4$MC=0.000655 10                             
+227FRS G  NC=0.0001706 24$OC=3.75E-5 6$PC=5.79E-6 9$QC=2.82E-7 4                
+227FR  G 416.16    5 58.6    18[M1+E2]                 0.16   11                
+227FRS G  KC=0.126 91$LC=0.028 11$MC=0.0068 25                                  
+227FRS G  NC=0.00179 64$OC=3.9E-4 15$PC=6.1E-5 26$QC=2.8E-6 21                  
+227FR  L 427.73    5                                                            
+227FR CL $%|b{+-}|<2.2, log| {Ift}|>6.8 (1997Ku20).                             
+227FR  G 262.63    1011.7    12                                                 
+227FR  G 283.60    107.7     8                                                  
+227FR  G 295.54    1032.8    16M1                      0.678                    
+227FRS G  KC=0.548 8$LC=0.0993 14$MC=0.0236 4                                   
+227FRS G  NC=0.00619 9$OC=0.001384 20$PC=0.000222 4$QC=1.239E-5 18              
+227FR CG M$from |a(K)exp=0.8 {I2}.                                              
+227FR  G 332.40    5 37.5    22                                                 
+227FR  G 427.4     2 13.0    10                                                 
+227FR  L 444.88    7                                                            
 227FR  G 66.39     10                                           10        AP    
-227FR  G 279.9     2  10.0   10                                                 
-227FR  G 300.80    10 15.4   9                                                  
-227FR  L 534.65    10 (3/2)-                                                    
-227FR CL           %B- LE 2.0, LOGFT GE 6.8 (1997KU20).                         
-227FR  G 369.5     5  16     3  [E1]                    0.0216                  
-227FRS G KC=0.0176$LC=0.00309$MC=0.00073$NC+=0.00025                            
-227FR  G 468.4     5  6.9    10 [E1]                    0.0131                  
-227FRS G KC=0.0107$LC=0.00183$MC=0.00043$NC+=0.00015                            
-227FR  G 502.88    10 27.3   16 (E1)                    0.0113                  
-227FRS G KC=0.0093$LC=0.00157                                                   
-227FR CG M$E1,E2 from EKC LE 0.09. Decay scheme requires E1.                    
-227FR  G 531.87    5  52.1   21 M1                      0.146                   
-227FRS G KC=0.118$LC=0.0212                                                     
-227FR CG M$from EKC=0.15 7.                                                     
-227FR  G 534.52    10 16.5   17 [E1]                    0.0100                  
-227FRS G KC=0.00819$LC=0.00138                                                  
-227FR  L 579.96    10 1/2-,3/2-,5/2-                                            
-227FR  G 520.86    10 33.6   13 M1                      0.155                   
-227FRS G KC=0.125$LC=0.0224                                                     
-227FR CG M$from EKC=0.13 4.                                                     
-227FR  L 675.51    10 3/2+,5/2+                                                 
-227FR CL           %B- LE 2.5, LOGFT GE 6.6 (1997KU20).                         
-227FR  G 247.8     5  6      AP                                                 
-227FR  G 510.4     5  12     2  [M1+E2]                  0.10  7                
-227FRS G KC=0.08 6$LC=0.016 8                                                   
-227FR  G 643.51    5  56.7   22 M1                      0.088                   
-227FRS G KC=0.0714$LC=0.0128                                                    
-227FR CG M$from EKC=0.23 10.                                                    
-227FR  G 672.71    5  61.8   19 [E1]                                            
-227FRS G CC=0.00638$KC=0.00523$LC=0.00087                                       
-227FR  L 686.22    5  3/2+                                                      
-227FR CL           %B- LE 4.7, LOGFT GE 6.3 (1997KU20).                         
-227FR  G 623.6     3  11.2   11 [E1]                                            
-227FRS G CC=0.00739$KC=0.00605$LC=0.00101                                       
-227FR  G 686.22    5  268    8  M1                      0.0746                  
-227FRS G KC=0.0603$LC=0.0108                                                    
-227FR CG M$from EKC=0.11 2.                                                     
-227FR  L 689.08    15 (3/2+,5/2+)                                               
-227FR CL           %B- LE 2.6, LOGFT GE 6.5 (1997KU20).                         
-227FR  G 244.33    10 9.6    9                                                  
-227FR  G 593.8     2  11.6   13 [E1]                                            
-227FRS G CC=0.00814$KC=0.00665$LC=0.00111                                       
-227FR  G 601.10    5  41.5   21                                                 
-227FR  G 655.3     2  18.7   24 [E1]                                            
-227FRS G CC=0.00671$KC=0.00550$LC=0.00091                                       
-227FR  G 656.95    10 75.1   38 M1(+E0)                                         
-227FR CG M$from EKC=0.22 7.                                                     
-227FR  L 690.47    15                                                           
-227FR  G 546.15    10 17.6   18                                                 
-227FR  L 716.01    10                                                           
-227FR  G 652.94    5  25.6   13                                                 
-227FR  L 849.96    20                                                           
-227FR  G 431.0     2  9.6    10                                                 
-227FR  L 861.00    20                                                           
-227FR  G 442.3     5  20     AP                                                 
-227FR  G 765.8     2  13.7   14                                                 
-227FR  G 794.41    10 28.2   11                                                 
-227FR  G 798.7     5  4.6    6                                                  
-227FR  G 801.7     5  5.8    8                                                  
-227FR  L 872.02    10                                                           
-227FR  G 815.97    10 32.6   13                                                 
-227FR  G 838.2     5  7.6    8                                                  
-227FR  G 872.05    10 45.6   14                                                 
-227FR  L 892.90    10 (3/2,5/2)+                                                
-227FR CL           %B- LE 3.1, LOGFT GE 6.3 (1997KU20).                         
-227FR  G 473.95    10 31.9   16                                                 
-227FR  G 586.16    10 100    10 M1                      0.113                   
-227FRS G KC=0.091$LC=0.0164                                                     
-227FR CG M$from EKC=0.11 2.                                                     
-227FR  G 748.78    5  25.7   10                                                 
-227FR  G 826.4     5  9.3    7                                                  
-227FR  G 892.54    10 16.7   11                                                 
-227FR  L 898.93    15                                                           
-227FR  G 470.5     5  5.4    10                                                 
-227FR  G 754.48    10 11.8   12                                                 
-227FR  G 835.98    10 21.5   12                                                 
-227FR  G 864.7     5  8.1    8                                                  
-227FR  L 904.15    6  3/2+,5/2+                                                 
-227FR CL           %B- LE 5.1, LOGFT GE 6.1 (1997KU20).                         
-227FR  G 485.16    5  31.6   16 [E1]                    0.0122                  
-227FRS G KC=0.0099$LC=0.00170$MC=0.00040$NC+=0.00014                            
-227FR  G 597.57    5  100       M1                      0.107                   
-227FRS G KC=0.087$LC=0.0155                                                     
-227FR CG M$from EKC=0.12 4.                                                     
-227FR  G 680.06    10 25.7   10 [E1]                                            
-227FRS G CC=0.00625$KC=0.00512$LC=0.00085                                       
-227FR  G 739.16    5  279    8  M1                      0.0614                  
-227FRS G KC=0.0496$LC=0.0088                                                    
-227FR CG M$from EKC=0.05 2.                                                     
-227FR  G 759.97    5  114    3  M1                      0.0571                  
-227FRS G KC=0.0462$LC=0.00821                                                   
-227FR CG M$from EKC=0.06 3.                                                     
-227FR  G 901.38    10 28.6   11 [E1]                                            
-227FR  L 923.03    20                                                           
-227FR  G 592.15    10 24.4   19                                                 
-227FR  L 949.10    10 (3/2,5/2)-                                                
-227FR  G 529.90    10 24.8   17 [M1+E2]                  0.09  6                
-227FRS G KC=0.07 5$LC=0.015 7                                                   
-227FR  G 724.95    5  84.7   25 M1                      0.0646                  
-227FRS G KC=0.0522$LC=0.0093                                                    
-227FR CG M$from EKC=0.13 6.                                                     
-227FR  G 804.96    5  158    5  [E1]                                            
-227FRS G CC=0.00455$KC=0.00374$LC=0.00061                                       
-227FR  G 853.17    10 28.6   30 [M1,E2]                 0.027 16                
-227FR3 G FL=95.42                                                               
-227FRS G KC=0.022 13$LC=0.0041 20                                               
-227FR  L 955.06    8                                                            
-227FR  G 536.10    5  25.2   20                                                 
-227FR  G 810.75    10 14.2   9                                                  
+227FR  G 279.9     2 10.0    10                                                 
+227FR  G 300.80    1015.4    9                                                  
+227FR  L 534.63    5 (3/2)-                                                     
+227FR CL $%|b{+-}|<2.0, log| {Ift}|>6.8 (1997Ku20).                             
+227FR  G 369.5     5 16      3 [E1]                    0.0215                   
+227FRS G  KC=0.0175 3$LC=0.00307 5$MC=0.000728 11                               
+227FRS G  NC=0.000190 3$OC=4.16E-5 6$PC=6.42E-6 10$QC=3.10E-7 5                 
+227FR  G 468.4     5 6.9     10[E1]                    0.01303                  
+227FRS G  KC=0.01064 15$LC=0.00182 3$MC=0.000430 6                              
+227FRS G  NC=0.0001120 16$OC=2.47E-5 4$PC=3.84E-6 6$QC=1.92E-7 3                
+227FR  G 502.88    1027.3    16(E1)                    0.01126                  
+227FRS G  KC=0.00921 13$LC=0.001564 22$MC=0.000369 6                            
+227FRS G  NC=9.61E-5 14$OC=2.12E-5 3$PC=3.31E-6 5$QC=1.675E-7 24                
+227FR CG M$E1,E2 from |a(K)exp|<0.09. Decay scheme requires E1.                 
+227FR  G 531.87    5 52.1    21M1                      0.1383                   
+227FRS G  KC=0.1120 16$LC=0.0200 3$MC=0.00475 7                                 
+227FRS G  NC=0.001246 18$OC=0.000279 4$PC=4.47E-5 7$QC=2.50E-6 4                
+227FR CG M$from |a(K)exp=0.15 {I7}.                                             
+227FR  G 534.52    1016.5    17[E1]                    0.00996                  
+227FRS G  KC=0.00815 12$LC=0.001376 20$MC=0.000324 5                            
+227FRS G  NC=8.45E-5 12$OC=1.87E-5 3$PC=2.92E-6 4$QC=1.489E-7 21                
+227FR  L 579.96    121/2-,3/2-,5/2-                                             
+227FR  G 520.86    1033.6    13M1                      0.1462                   
+227FRS G  KC=0.1184 17$LC=0.0212 3$MC=0.00503 7                                 
+227FRS G  NC=0.001318 19$OC=0.000295 5$PC=4.73E-5 7$QC=2.65E-6 4                
+227FR CG M$from |a(K)exp=0.13 {I4}.                                             
+227FR  L 675.46    5 3/2+,5/2+                                                  
+227FR CL $%|b{+-}|<2.5, log| {Ift}|>6.6 (1997Ku20).                             
+227FR  G 247.8     5 6       AP                                                 
+227FR  G 510.4     5 12      2 [M1+E2]                 0.095  60                
+227FRS G  KC=0.074 51$LC=0.0155 69$MC=0.0038 16                                 
+227FRS G  NC=9.9E-4 41$OC=2.18E-4 93$PC=3.4E-5 16$QC=1.7E-6 12                  
+227FR  G 643.51    5 56.7    22M1                      0.0835                   
+227FRS G  KC=0.0676 10$LC=0.01203 17$MC=0.00285 4                               
+227FRS G  NC=0.000748 11$OC=0.0001672 24$PC=2.69E-5 4$QC=1.505E-6 21            
+227FR CG M$from |a(K)exp=0.23 {I10}.                                            
+227FR  G 672.71    5 61.8    19[E1]                    0.00635                  
+227FRS G  KC=0.00522 8$LC=0.000862 12$MC=0.000203 3                             
+227FRS G  NC=5.28E-5 8$OC=1.171E-5 17$PC=1.84E-6 3$QC=9.67E-8 14                
+227FR  L 686.23    5 3/2+                                                       
+227FR CL $%|b{+-}|<4.7, log| {Ift}|>6.3 (1997Ku20).                             
+227FR  G 623.6     3 11.2    11[E1]                    0.00735                  
+227FRS G  KC=0.00603 9$LC=0.001003 14$MC=0.000236 4                             
+227FRS G  NC=6.15E-5 9$OC=1.362E-5 20$PC=2.14E-6 3$QC=1.112E-7 16               
+227FR  G 686.22    5 268     8 M1                      0.0704                   
+227FRS G  KC=0.0571 8$LC=0.01014 15$MC=0.00241 4                                
+227FRS G  NC=0.000630 9$OC=0.0001409 20$PC=2.26E-5 4$QC=1.269E-6 18             
+227FR CG M$from |a(K)exp=0.11 {I2}.                                             
+227FR  L 689.09    6 (3/2+,5/2+)                                                
+227FR CL $%|b{+-}|<2.6, log| {Ift}|>6.5 (1997Ku20).                             
+227FR  G 244.33    109.6     9                                                  
+227FR  G 593.8     2 11.6    13[E1]                    0.00809                  
+227FRS G  KC=0.00663 10$LC=0.001108 16$MC=0.000261 4                            
+227FRS G  NC=6.80E-5 10$OC=1.504E-5 21$PC=2.36E-6 4$QC=1.219E-7 17              
+227FR  G 601.10    5 41.5    21                                                 
+227FR  G 655.3     2 18.7    24[E1]                    0.00668                  
+227FRS G  KC=0.00549 8$LC=0.000908 13$MC=0.000214 3                             
+227FRS G  NC=5.57E-5 8$OC=1.233E-5 18$PC=1.94E-6 3$QC=1.015E-7 15               
+227FR  G 656.95    1075.1    38M1(+E0)                                          
+227FR CG M$from |a(K)exp=0.22 {I7}.                                             
+227FR  L 690.31    11                                                           
+227FR  G 546.15    1017.6    18                                                 
+227FR  L 715.91     9                                                           
+227FR  G 652.94    5 25.6    13                                                 
+227FR  L 849.95    21                                                           
+227FR  G 431.0     2 9.6     10                                                 
+227FR  L 860.88    10                                                           
+227FR  G 442.3     5 20      AP                                                 
+227FR  G 765.8     2 13.7    14                                                 
+227FR  G 794.41    1028.2    11                                                 
+227FR  G 798.7     5 4.6     6                                                  
+227FR  G 801.7     5 5.8     8                                                  
+227FR  L 872.03    8                                                            
+227FR  G 815.97    1032.6    13                                                 
+227FR  G 838.2     5 7.6     8                                                  
+227FR  G 872.05    1045.6    14                                                 
+227FR  L 892.83    5 (3/2,5/2)+                                                 
+227FR CL $%|b{+-}|<3.1, log| {Ift}|>6.3 (1997Ku20).                             
+227FR  G 473.95    1031.9    16                                                 
+227FR  G 586.16    10100     10M1                      0.1068                   
+227FRS G  KC=0.0865 13$LC=0.01543 22$MC=0.00366 6                               
+227FRS G  NC=0.000960 14$OC=0.000215 3$PC=3.45E-5 5$QC=1.93E-6 3                
+227FR CG M$from |a(K)exp=0.11 {I2}.                                             
+227FR  G 748.78    5 25.7    10                                                 
+227FR  G 826.4     5 9.3     7                                                  
+227FR  G 892.54    1016.7    11                                                 
+227FR  L 898.79    8                                                            
+227FR  G 470.5     5 5.4     10                                                 
+227FR  G 754.48    1011.8    12                                                 
+227FR  G 835.98    1021.5    12                                                 
+227FR  G 864.7     5 8.1     8                                                  
+227FR  L 904.10    4 3/2+,5/2+                                                  
+227FR CL $%|b{+-}|<5.1, log| {Ift}|>6.1 (1997Ku20).                             
+227FR  G 485.16    5 31.6    16[E1]                    0.01212                  
+227FRS G  KC=0.00990 14$LC=0.001688 24$MC=0.000398 6                            
+227FRS G  NC=0.0001038 15$OC=2.29E-5 4$PC=3.57E-6 5$QC=1.80E-7 3                
+227FR  G 597.57    5 100       M1                      0.1015                   
+227FRS G  KC=0.0822 12$LC=0.01465 21$MC=0.00348 5                               
+227FRS G  NC=0.000912 13$OC=0.000204 3$PC=3.27E-5 5$QC=1.83E-6 3                
+227FR CG M$from |a(K)exp=0.12 {I4}.                                             
+227FR  G 680.06    1025.7    10[E1]                    0.00622                  
+227FRS G  KC=0.00512 8$LC=0.000844 12$MC=0.000198 3                             
+227FRS G  NC=5.17E-5 8$OC=1.146E-5 16$PC=1.80E-6 3$QC=9.48E-8 14                
+227FR  G 739.16    5 279     8 M1                      0.0579                   
+227FRS G  KC=0.0470 7$LC=0.00832 12$MC=0.00197 3                                
+227FRS G  NC=0.000517 8$OC=0.0001157 17$PC=1.86E-5 3$QC=1.043E-6 15             
+227FR CG M$from |a(K)exp=0.05 {I2}.                                             
+227FR  G 759.97    5 114     3 M1                      0.0539                   
+227FRS G  KC=0.0437 7$LC=0.00773 11$MC=0.00183 3                                
+227FRS G  NC=0.000481 7$OC=0.0001075 15$PC=1.726E-5 25$QC=9.69E-7 14            
+227FR CG M$from |a(K)exp=0.06 {I3}.                                             
+227FR  G 901.38    1028.6    11[E1]                    0.00369                  
+227FRS G  KC=0.00305 5$LC=0.000491 7$MC=0.0001151 17                            
+227FRS G  NC=3.00E-5 5$OC=6.67E-6 10$PC=1.058E-6 15$QC=5.72E-8 8                
+227FR  L 922.92    16                                                           
+227FR  G 592.15    1024.4    19                                                 
+227FR  L 949.00     5(3/2,5/2)-                                                 
+227FR  G 529.90    1024.8    17[M1+E2]                 0.086  54                
+227FRS G  KC=0.067 46$LC=0.0140 63$MC=0.0034 15                                 
+227FRS G  NC=8.9E-4 37$OC=1.96E-4 85$PC=3.1E-5 15$QC=1.5E-6 11                  
+227FR  G 724.95    5 84.7    25M1                      0.0610                   
+227FRS G  KC=0.0494 7$LC=0.00876 13$MC=0.00208 3                                
+227FRS G  NC=0.000545 8$OC=0.0001218 17$PC=1.96E-5 3$QC=1.098E-6 16             
+227FR CG M$from |a(K)exp=0.13 {I6}.                                             
+227FR  G 804.96    5 158     5 [E1]                    0.00454                  
+227FRS G  KC=0.00374 6$LC=0.000608 9$MC=0.0001427 20                            
+227FRS G  NC=3.72E-5 6$OC=8.26E-6 12$PC=1.305E-6 19$QC=6.99E-8 10               
+227FR  G 853.17    1028.6    30[M1,E2]                 0.026  14                
+227FRF G FL=95.40                                                               
+227FRS G  KC=0.021 12$LC=0.0039 18$MC=9.3E-4 42                                 
+227FRS G  NC=2.4E-4 11$OC=5.4E-5 25$PC=8.6E-6 41$QC=4.5E-7 27                   
+227FR  L 955.02    6                                                            
+227FR  G 536.10    5 25.2    20                                                 
+227FR  G 810.75    1014.2    9                                                  
                                                                                 
