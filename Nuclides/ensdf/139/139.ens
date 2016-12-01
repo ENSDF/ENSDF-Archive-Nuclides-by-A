@@ -1,318 +1,74 @@
-139      COMMENTS                                                01NDS    200104
-139    H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 92, 623 (2001)$CUT=9-Feb-2001$       
+139      COMMENTS                                                16NDS    201611
+139    H TYP=FUL$AUT=PARESH K. JOSHI, BALRAJ SINGH, SUKHJEET SINGH$             
+139  2 H CIT=NDS 138, 1 (2016)$CUT=15-Oct-2016$                                 
 139   C  TITL$NUCLEAR DATA SHEETS FOR A=139                                     
-139   c  AUTH$T. W. BURROWS                                                     
-139   c  INST$National Nuclear Data Center                                      
-139  #c       Brookhaven National Laboratory                                    
-139  #c       Upton, NY 11973                                                   
-139   c  ABST$The 1989 evaluation of A=139 (1989Bu12) has been revised using    
-139  2c  experimental decay and reaction data received by February 9, 2001.     
-139   c  CUT$February 9, 2001; all references entered into the Nuclear          
-139  2c  Structure References file, papers, and private communications received 
-139  3c  by this date were considered.                                          
-139   c  ACKN$I thank the staff of the National Nuclear Data Center for their   
-139  2c  aid in the preparation of this evaluation. The many useful comments    
-139  3c  and criticisms the reviewer are greatly appreciated.                   
-139   c  FUND$Research sponsored by the US Department of Energy, under contract 
-139  xc  no. DE-AC02-98CH10886.                                                 
-139   c  COMM$                                                                  
-139  @c  Abbreviations specific to this evaluation:                             
-139  #c  AB Atomic beam                                                         
-139  #c  ABLS LASER induced optical pumping of thermal atomic beam with         
-139  xc  magnetic state selection                                               
-139  #c  CFBLS Collinear fast-beam LASER spectroscopy                           
-139  #c  Ge(HP) High-purity or hyperpure germanium detector                     
-139  #c  G-M Geiger-Muller counter                                              
-139  #c  NMR/ON NMR on oriented nuclei                                          
-139  #c  NO/S Static (low temperature) nuclear orientation                      
-139  #c  RIMS Resonance ionization mass spectrometry                            
-139  #c  spect Spectrometer                                                     
-139  @c  Conversion coefficients: calculated by the evaluator based on adopted  
-139  2c  |g properties, except as noted. E3 |a(theory)'s multiplied by 0.975    
-139  3c  {I10} and M4 |a(theory)'s multiplied by 0.975 {I5} ({ICf}.  1990Ne01). 
-139  @c  Experimental methods: except as noted, the following types of          
-139  2c  measurements used the detectors indicated.                             
-139  #c  Charged-particle |s(|q): magnetic spectrometer, emulsions              
-139  #c  |b{+-}'s, |b{++}'s, ce's: magnetic spectrometer                        
-139  #c  Low-energy photons and x rays: Ge                                      
-139  #c  Photons: Ge(Li)                                                        
-139  @c  I|b{+-},I|b{++},I|e,I(|e+|b{++}): from intensity balancing at each     
-139  xc  level and theoretical |e/|b{++} ratios, except as noted.               
-139  @c  Level energies: for levels connected by gammas the energies have been  
-139  2c  calculated by the evaluator using least-squares adjustment procedures  
-139  3c  and other energies in Adopted Levels are from the reactions indicated  
-139  4c  in the cross-reference column, except as noted.                        
-139  @c  Neutron-induced reactions: only data relevant to nuclear structure     
-139  2c  have been included here. See the bibliography CINDA and its            
-139  3c  supplements, 1984MuZY, and 1988McZT for neutron-induced reaction data  
-139  4c  including fission yields and distributions.                            
-139  @c  Photon intensities: except as noted, adopted |g-ray intensities are    
-139  2c  photon branching ratios normalized to 100 for the strongest transition 
-139  3c  from each level and intensities in other tables are relative.          
-139  @c  Principle means of production: see 1978LeZA.                           
-139  @c  Reduced transition probabilities: calculated by the evaluator based on 
-139  2c  adopted level and |g properties.                                       
-139   C  CIT$NDS 92, 623 (2001)                                                 
-                                                                                
-139      REFERENCES                                              01NDS    200104
-139    R 1951ST03 JOUR PHRVA 81 8                                               
-139    R 1955GE38 JOUR PHYSA 21 601                                             
-139    R 1956DE57 JOUR NUPHA 1 281                                              
-139    R 1956KE23 JOUR PHRVA 103 190                                            
-139    R 1962BE31 JOUR PHLTA 2 344                                              
-139    R 1962FR04 JOUR PHRVA 127 1262                                           
-139    R 1962GR17 JOUR PHMAA 7 1087                                             
-139    R 1962TA03 JOUR BAPSA 7 352, XA4                                         
-139    R 1963HA07 JOUR PHRVA 129 1601                                           
-139    R 1965AN07 REPT NP-15663                                                 
-139    R 1965GE04 JOUR NUPHA 68 352                                             
-139    R 1966BE42 JOUR YAFIA 4 1097                                             
-139    R 1967GE09 JOUR CJPHA 45 2281                                            
-139    R 1967LA19 JOUR RAACA 8 123                                              
-139    R 1967MA07 JOUR NUPAB A95 632                                            
-139    R 1967YA05 JOUR NDSAA A3 1                                               
-139    R 1967YU01 JOUR NUPAB A94 442                                            
-139    R 1968BAZW CONF Dubna(Nucl.Struct.) P21                                  
-139    R 1968DA14 JOUR CJPHA 46 1849                                            
-139    R 1968HA52 JOUR ADNDA A4 1                                               
-139    R 1968HI13 JOUR NUPAB A119 53                                            
-139    R 1968LI08 JOUR NUPAB A118 379                                           
-139    R 1968RA18 JOUR NUPAB A119 641                                           
-139    R 1968YA07 JOUR NUPAB A121 161                                           
-139    R 1969BE15 JOUR NUPAB A128 294                                           
-139    R 1969BE64 JOUR PHRVA 188 1851                                           
-139    R 1969CA03 JOUR NUPAB A125 267                                           
-139    R 1969GR31 JOUR YAFIA 10 681                                             
-139    R 1969MA05 JOUR NUPAB A124 111                                           
-139    R 1969MO13 JOUR PHRVA 180 1105                                           
-139    R 1969SU01 JOUR NUPAB A124 673                                           
-139    R 1969VA03 JOUR NUPAB A124 433                                           
-139    R 1969WIZX THESIS J B Wilhelmy, UCRL-18978                               
-139    R 1970KO38 JOUR NUKLA 15 649                                             
-139    R 1970MO30 JOUR PRVCA C2 1938                                            
-139    R 1970RUZR CONF CERN 70-30,Vol1,P341                                     
-139    R 1970SZ01 JOUR NUPAB A148 369                                           
-139    R 1970VO04 JOUR PRVCB C1 2066                                            
-139    R 1971AR43 JOUR MSTCA 14 1883                                            
-139    R 1971BU22 JOUR IANFA 35 1618                                            
-139    R 1971CH02 JOUR PLRAA A3 25                                              
-139    R 1971CH07 JOUR NUPAB A164 176                                           
-139    R 1971DU02 JOUR PRVCA C3 1391                                            
-139    R 1971GR46 JOUR NUPAB A176 433                                           
-139    R 1971JO05 JOUR PRVCA C4 1398                                            
-139    R 1971JO16 JOUR PRVCA C4 580                                             
-139    R 1971WI04 JOUR PRVCA C3 1199                                            
-139    R 1972AC02 JOUR PRVCA C5 1759                                            
-139    R 1972BA02 JOUR PRVCA C5 182                                             
-139    R 1972CA07 JOUR NUIMA 98 433                                             
-139    R 1972EH02 JOUR PRVCA C6 618                                             
-139    R 1972EK04 JOUR NUPAB A196 178                                           
-139    R 1972EM01 JOUR NSENA 48 319                                             
-139    R 1972GO25 JOUR PRVCA C6 587                                             
-139    R 1972HO08 JOUR PRVCA C5 1015                                            
-139    R 1972KR24 JOUR IANFA 36 777                                             
-139    R 1972LEYH JOUR BAPSA 17 898                                             
-139    R 1972SC08 JOUR ZEPYA 249 286                                            
-139    R 1972SC48 JOUR RAACA 18 123                                             
-139    R 1972WO21 JOUR PRVCA C6 2276                                            
-139    R 1973AD04 JOUR PRVCA C8 767                                             
-139    R 1973HAWF CONF Munich(Nucl Phys),Vol1 P183                              
-139    R 1973IN04 JOUR PHSTB 7 24                                               
-139    R 1973IP01 JOUR NUPAB A206 114                                           
-139    R 1973LE29 JOUR NUIMA 112 101                                            
-139    R 1973LEZO REPT CEA-R-4427                                               
-139    R 1973LU01 JOUR PRVCA C7 1678                                            
-139    R 1973MEYE REPT AECL-4657 P30                                            
-139    R 1973NA08 JOUR PYLBB 44B 443                                            
-139    R 1973RA10 JOUR PRVCA C7 1995                                            
-139    R 1973TA30 JOUR ADNDA 12 101                                             
-139    R 1973VAYZ REPT KFK-1768                                                 
-139    R 1973WEZK CONF Munich(Nucl Phys),Vol1 P696                              
-139    R 1974BO32 JOUR NUPAB A229 61                                            
-139    R 1974CLZX CONF Rochester(Phys,Chem of Fission),Vol2 P221                
-139    R 1974KR21 JOUR NUPAB A229 179                                           
-139    R 1975AL11 JOUR NUPAB A246 425                                           
-139    R 1975AS04 JOUR NUPAB A247 359                                           
-139    R 1975FL07 JOUR ZEPYA A272 219                                           
-139    R 1975HA43 JOUR ZEPYA A274 335                                           
-139    R 1975MO12 JOUR JUPSA 38 322                                             
-139    R 1975PL06 JOUR IJARA 26 579                                             
-139    R 1975VA14 JOUR PRVCA C12 2111                                           
-139    R 1975VY02 JOUR IANFA 39 1671                                            
-139    R 1976BE10 JOUR JOPQA 37 311                                             
-139    R 1976BE18 JOUR ZEPYA A277 9                                             
-139    R 1976FU06 JOUR JPCRB 5 835                                              
-139    R 1976GLZV PC G Gleason,11/3/76                                          
-139    R 1976HA11 JOUR ZEPYA A276 303                                           
-139    R 1976HA36 JOUR ZPAAD A278 183                                           
-139    R 1976KAYZ CONF Baku,P12,Karadzhev                                       
-139    R 1976LU07 JOUR PHSTB 14 133                                             
-139    R 1976MEZK REPT AECL-5546,P32,Merritt                                    
-139    R 1976VA03 JOUR PRVCA C13 372                                            
-139    R 1976VA30 JOUR IJARA 27 727                                             
-139    R 1976ZA03 JOUR PRVCA C13 1590                                           
-139    R 1977BA48 JOUR RMPHA 49 77                                              
-139    R 1977BL12 JOUR ADNDA 20 241                                             
-139    R 1977CL02 JOUR NUPAB A285 109                                           
-139    R 1977DE06 JOUR PRVCA C15 800                                            
-139    R 1977KR12 JOUR PYLAA 62A 131                                            
-139    R 1977LU04 JOUR ZPAAD A281 287                                           
-139    R 1977SC38 JOUR IPRXA 13 311                                             
-139    R 1977ST33 JOUR PRVCA C16 2193                                           
-139    R 1978AHZX BOOK Gamma-Ray Spectra from Fast Neutron Scattering, Moscow   
-139    R 1978GI11 JOUR JPHGB G4 L171                                            
-139    R 1978LA03 JOUR PRVCA C17 1498                                           
-139    R 1978LA21 JOUR IJARA 29 269                                             
-139    R 1978LEZA BOOK Table of Isotopes, 7th Ed., John Wiley and Sons          
-139    R 1978RO22 JOUR ADNDA 21 92                                              
-139    R 1978WO15 JOUR PRVCA C18 2328                                           
-139    R 1978WU04 JOUR ZPAAD A288 105                                           
-139    R 1979BO01 JOUR ZPAAD A289 227                                           
-139    R 1979BO26 JOUR NUIMA 164 579                                            
-139    R 1979EK02 JOUR PHSTB 19 516                                             
-139    R 1979KE07 JOUR ZPAAD A291 319                                           
-139    R 1979KR22 JOUR JPCRB 8 307                                              
-139    R 1979KU18 JOUR CJPHA 57 1940                                            
-139    R 1980AL15 JOUR ZPAAD A295 331                                           
-139    R 1980BA47 JOUR JUPSA 49 1665                                            
-139    R 1980CL08 JOUR NUPAB 349 258                                            
-139    R 1980GE04 JOUR IJARA 31 37                                              
-139    R 1980HAZE REPT McMaster Univ,1979-1980 Annual,P20,Hammaren              
-139    R 1980KEZQ CONF East Lansing(Atomic Masses,Fund Constants) P485,Keyser   
-139    R 1980LE03 JOUR PRVCA C21 328                                            
-139    R 1980LU04 JOUR ZPAAD A294 233                                           
-139    R 1980MU10 JOUR NUPAB 344 89                                             
-139    R 1980PI03 JOUR NUPAB A342 53                                            
-139    R 1980RUZY REPT AECL-6692,Rutledge                                       
-139    R 1981ARZW REPT JINR-P6-81-524,Artamonova                                
-139    R 1981DE25 JOUR ZPAAD 301 165                                            
-139    R 1981HO07 JOUR NUPAB 359 9                                              
-139    R 1981PE04 JOUR NDSBA 32 1                                               
-139    R 1982AL01 JOUR NSENA 80 74                                              
-139    R 1982BA08 JOUR ZPAAD 304 285                                            
-139    R 1982DE06 JOUR PRVCA 25 504                                             
-139    R 1982HO02 JOUR ZPAAD 304 279                                            
-139    R 1982HOZF REPT NBS-SP-626,P117,Hoppes                                   
-139    R 1982HOZJ REPT NBS-SP-626,P85,Hoppes                                    
-139    R 1982PRZV CONF Kiev,P80,Prokhazka                                       
-139    R 1982RUZV REPT NBS-SP-626,P5,Rutledge                                   
-139    R 1982RUZY REPT Univ Mainz,1981 Annual,P31,Runte                         
-139    R 1982RYZX REPT NBS-SP-626,P32,Rytz                                      
-139    R 1983AKZY CONF Moscow,P98,Akhmedova                                     
-139    R 1983AL06 JOUR ZPAAD 310 247                                            
-139    R 1983NI05 JOUR ZPAAD 312 265                                            
-139    R 1983REZX CONF Brookhaven(Yields Decay Data Fission Prod Nucl),P337,Reed
-139    R 1984MA39 JOUR NSENA 87 418                                             
-139    R 1984MUZY BOOK Neutron Cross Sections,Vol1,Part B,Academic Press        
-139    R 1984VO12 JOUR YAFIA 40 289                                             
-139    R 1985AN25 JOUR JRNCD 95 219                                             
-139    R 1985DI12 JOUR NUPAB 441 189                                            
-139    R 1985HAZA REPT European Appl Res Rept Nucl Sci Tech 6 777,EUR 9478 EN   
-139    R 1985LU06 JOUR ZPAAD 321 177                                            
-139    R 1985RO13 JOUR ZPAAD 321 705                                            
-139    R 1985WAZQ REPT DOE/ER/10494-6,Walters                                   
-139    R 1986DE35 JOUR ZPAAD 325 421                                            
-139    R 1986FA08 JOUR PRVCA 34 654                                             
-139    R 1986HEZY JOUR DABBB 46,3897,Hetherington                               
-139    R 1986RE11 JOUR ZPAAD 325 127                                            
-139    R 1986ROZT PC J D Robertson                                              
-139    R 1987AB17 JOUR NCIAA 97 647                                             
-139    R 1987BEYL CONF Yurmala,P528,Begzhanov                                   
-139    R 1987CHZD REPT CNDC(87)P16,Christmas                                    
-139    R 1987PR06 JOUR NUPAB 472 381                                            
-139    R 1987SC30 JOUR PRVCA 36 2533                                            
-139    R 1987XU01 JOUR PRVCA 36 1649                                            
-139    R 1988AR07 JOUR PRVCA 37 1855                                            
-139    R 1988BI03 JOUR JPHGB 14 995                                             
-139    R 1988CH23 JOUR PRVCA 38 625                                             
-139    R 1988DAZS CONF Baku,P541,Danilenko                                      
-139    R 1988FA06 JOUR PRVCA 38 905                                             
-139    R 1988ISZX CONF Baku,P94,Islamov                                         
-139    R 1988KOZM CONF Baku,P553,Konstantinov                                   
-139    R 1988MCZT BOOK Neutron Cross Sections,Vol2,Academic Press,New York      
-139    R 1988MI19 JOUR JNSTA 25 757                                             
-139    R 1988RI08 JOUR JPHGB 14 1301                                            
-139    R 1988WE07 JOUR ZPAAD 329 407                                            
-139    R 1989AB05 JOUR JRNCD 135 1                                              
-139    R 1989BO03 JOUR PYLBB 216 7                                              
-139    R 1989BRZI THESIS M C Brady,Texas A-M Univ,LA-11534-T                    
-139    R 1989BU12 JOUR NDSBA 57 337                                             
-139    R 1989MA03 JOUR PRVCA 39 530                                             
-139    R 1989NY02 JOUR NUPAB 501 513                                            
-139    R 1989RA17 JOUR ADNDA 42 189                                             
-139    R 1989SC07 JOUR PRVCA 39 1774                                            
-139    R 1990BA13 JOUR ZPAAD 335 363                                            
-139    R 1990IS07 JOUR PRVCA 42 207                                             
-139    R 1990MA53 JOUR JPGPE 16 1233                                            
-139    R 1990NE01 JOUR NIMAE 286 601                                            
-139    R 1990NEZY PC R Neugart                                                  
-139    R 1990PR03 JOUR PHSTB 42 556                                             
-139    R 1990SH13 JOUR PLRAA 41 2566                                            
-139    R 1991BO47 JOUR YAFIA 54 901                                             
-139    R 1991BR31 JOUR JPAMA 24 1669                                            
-139    R 1991HI01 JOUR PRVCA 43 461                                             
-139    R 1991HO16 JOUR NUPAB 530 111                                            
-139    R 1991MU06 JOUR JUPSA 60 845                                             
-139    R 1991PA04 JOUR JPGPE 17 605                                             
-139    R 1992GR06 JOUR NIMAE 311 512                                            
-139    R 1992GR18 JOUR NIMAE 314 514                                            
-139    R 1992GR21 JOUR NIMAE 317 175                                            
-139    R 1992LE09 JOUR JPGPE 18 1177                                            
-139    R 1992PA04 JOUR JPGPE 18 121                                             
-139    R 1992SI22 JOUR HYIND 75 471                                             
-139    R 1992UN01 JOUR NIMAE 312 349                                            
-139    R 1993BEZW CONF Dubna,P61,Begzhanov                                      
-139    R 1993KO26 JOUR NIMAE 325 478                                            
-139    R 1993MI20 JOUR PRLTA 71 4120                                            
-139    R 1993RU01 JOUR ADNDA 53 1                                               
-139    R 1993SU29 JOUR NIMBE 79 186                                             
-139    R 1994AL35 JOUR YAFIA 57,No 11,1926                                      
-139    R 1994BE24 JOUR PYLBB 331 19                                             
-139    R 1994BE25 JOUR ZPAAD 348 245                                            
-139    R 1994ENZZ REPT LA-UR-94-3106,England                                    
-139    R 1994HE33 JOUR NIMAE 339 189                                            
-139    R 1994KU43 JOUR ARISE 45 875                                             
-139    R 1994TU02 JOUR NDSBA 72 355                                             
-139    R 1994VA15 JOUR PRVCA 50 104                                             
-139    R 1994WA31 JOUR JUPSA 63 1560                                            
-139    R 1995AJ01 JOUR NUPAB 585 173c                                           
-139    R 1995AU04 JOUR NUPAB 595 409                                            
-139    R 1995RO15 JOUR APOBB 26 237                                             
-139    R 1995VA22 JOUR PRVCA 52 1270                                            
-139    R 1995VE08 JOUR BRSPE 59 1851                                            
-139    R 1996BR33 JOUR PYLBB 388 468                                            
-139    R 1996HA05 JOUR PRVCA 53 1210                                            
-139    R 1996HA47 JOUR HYIND 103 245                                            
-139    R 1996HI14 JOUR PRVCA 54 2709                                            
-139    R 1996RO04 JOUR PRVCA 54 57                                              
-139    R 1997AU04 JOUR NUPAB 624 1                                              
-139    R 1997BE63 JOUR NUPAB 626 343c                                           
-139    R 1997HIZZ REPT UTTAC 1996 Annual,P29,Hirota,UTTAC-64                    
-139    R 1997MO05 JOUR PRLTA 78 824                                             
-139    R 1997MO25 JOUR ADNDA 66 131                                             
-139    R 1997PE06 JOUR NUPAB 617 228                                            
-139    R 1997RO03 JOUR NUPAB 615 391                                            
-139    R 1997RO13 JOUR NUPAB 624 225                                            
-139    R 1997SA05 JOUR PYLBB 391 11                                             
-139    R 1997STZR PREPRINT Stone,8/5/97                                         
-139    R 1997ZH23 JOUR JPGPE 23 L77                                             
-139    R 1998DO08 JOUR ZAANE 1 407                                              
-139    R 1998HW04 JOUR PRVCA 57 2250                                            
-139    R 1999AK02 JOUR NDSBA 87 249                                             
-139    R 1999AL12 JOUR NIMAE 423 49                                             
-139    R 1999AM05 JOUR NUPAB 651 3                                              
-139    R 1999BEZQ REPT CEA-ISBN 2-7272-0200-8,Be                                
-139    R 1999BEZS REPT CEA-ISBN 2-7272-0211-3,Be                                
-139    R 1999NO04 JOUR NUPAB 655 243c                                           
-139    R 1999NO05 JOUR ZAANE 6 1                                                
-139    R 1999XI04 JOUR ZAANE 6 239                                              
-139    R 1999XU05 JOUR PRVCA 60 061302                                          
-139    R 2000BE42 JOUR ZAANE 8 307                                              
-139    R 2000HE14 JOUR NIMAE 450 35                                             
-139    R 2000KA02 JOUR NIMBE 160 1                                              
-139    R 2000PE01 JOUR PRVCA 61 011305                                          
-139    R 2000SO11 JOUR PHSTB T88 153                                            
-139    R 2000UR06 JOUR PRVCA 62 044315                                          
-139    R 2000URZY CONF St Andrews(Fission and Properties Neutron-Rich Nuclei) Pr
-139    R 2000URZZ PC W Urban,11/6/2000                                          
+139   c  AUTH$PARESH K. JOSHI                                                   
+139   c  INST$Homi Bhabha Centre for Science Education, TIFR, Mumbai, India     
+139  #c                                                                         
+139   c  AUTH$BALRAJ SINGH                                                      
+139   c  INST$Department of Physics and Astronomy, McMaster                     
+139  #c       University, Hamilton, Ontario, L8S 4M1, Canada.                   
+139  #c                                                                         
+139   c  AUTH$SUKHJEET SINGH                                                    
+139   c  INST$Department of Physics, Maharishi Markandeshwar University,        
+139  #c       Mullana, Ambala, Haryana, India                                   
+139  #c                                                                         
+139   c  AUTH$ASHOK K. JAIN                                                     
+139   c  INST$Department of Physics, IIT-Roorkee, Roorkee, Uttarakhand, India   
+139  #c                                                                         
+139   c  ABST$The experimental nuclear spectroscopic data for known nuclides of 
+139  2c  mass number 139 (Sn, Sb, Te, I, Xe, Cs, Ba, La, Ce, Pr, Nd, Pm, Sm, Eu,
+139  3c  Gd, Tb, Dy) have been evaluated and presented together with adopted    
+139  4c  properties for levels and gamma rays. This evaluation represents a     
+139  5c  revision of previous one (2001Bu16) by T.W. Burrows. Since then        
+139  6c  extensive new data have become available for many A=139 nuclides       
+139  7c  although, no excited state data are yet available for                  
+139  8c  {+139}Sn, {+139}Sb, {+139}Tb, and {+139}Dy. The decay schemes of       
+139  9c  {+139}Sn, {+139}Sb, {+139}I, {+139}Tb and                              
+139  Ac  {+139}Dy nuclei are not known, and those for {+139}Gd and              
+139  Bc  {+139}Eu are poorly known. Particle-transfer data are available for    
+139  Cc  {+139}Ba, {+139}La, {+139}Ce and {+139}Pr. Limited high-spin data are  
+139  Dc  available for {+139}Te, {+139}I, {+139}Cs, {+139}Ba, {+139}La and      
+139  Ec  {+139}Ce, while such data are extensive for {+139}Pr, {+139}Nd,        
+139  Fc  {+139}Pm, {+139}Sm, {+139}Eu and {+139}Gd. Recent {+139}Pm high-spin   
+139  Gc  data from two independent studies using the same reaction and          
+139  Hc  similar beam energy are in conflict and could be                       
+139  Ic  improved using state-of-the-art large gamma-detector arrays in         
+139  Jc  contrast to the smaller arrays currently used.                         
+139  Kc  Cases                                                                  
+139  Lc  for which no new                                                       
+139  Mc  experimental information are available since the last update           
+139  4c  have undergone checking resulting in some changes in the current work, 
+139  5c  but for the most part these are taken from the previous                
+139  6c  evaluations. Thus, the present work has greatly benefited              
+139  7c  from all prior NDS evaluations (2001Bu16, 1989Bu12, 1981Pe04,          
+139  8c  1974Gr46), but at the same time data presented herein supersede those  
+139  9c  in the earlier evaluations.                                            
+139   c  CUT$Literature available up to October 15, 2016 has been consulted.    
+139  2c  Main source of bibliographic information was the NSR database          
+139  3c  (2011Pr03) available at NNDC, BNL webpage.                             
+139   c  ACKN$ The evaluators thank Dr. J.K. Tuli (BNL) for help in the         
+139  2c  evaluation of one of the nuclides in this mass chain, McMaster         
+139  3c  undergraduate students M. Lee, S. Geraedts, B. Karamy, M. Mitchell,    
+139  3c  E. Thiagalingam and J. Choquette for 32 compiled datasets available    
+139  4c  in the XUNDL database from publications after the 2001 NDS update      
+139  5c  of A=139; and JoAnn Totans for sending copies of several references.   
+139  6c  We are especially grateful to Elizabeth McCutchan (BNL) for a detailed 
+139  7c  and helpful review of this work, and for editorial corrections.        
+139   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+139  2c  is carried out through computer codes available at data center in      
+139  3c  Brookhaven (www.nndc.bnl.gov). Theoretical conversion coefficients are 
+139  4c  from BrIcc code (2008Ki07) with "Frozen Orbitals" approximation, and   
+139  5c  with an implicit uncertainty of 1.4%. Measured static magnetic dipole  
+139  6c  are from 2014StZZ compilation, and electric quadrupole moments from    
+139  7c  2016St14 evaluation, when available. All Q values and particle         
+139  8c  separation energies are from 2012Wa38 (AME-2012). When weighted or     
+139  9c  other averages are taken, the recommended uncertainty is generally not 
+139  Ac  lower than the lowest uncertainty in a set of measurements that is     
+139  Bc  being averaged.                                                        
+139   C  CIT$NDS 138, 1 (2016)                                                  
+139   c  FUND$Work at TIFR was supported by a grant 15654/R1 from the IAEA,     
+139  2c  Vienna. Work at McMaster was partly supported by the office of Nuclear 
+139  3c  Physics, office of Science of the DOE of the United States through a   
+139  4c  contract from Brookhaven National Laboratory, Upton, NY, USA.          
                                                                                 
