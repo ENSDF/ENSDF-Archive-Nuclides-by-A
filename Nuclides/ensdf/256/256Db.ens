@@ -1,28 +1,11 @@
-256DB    COMMENTS                                                ENSDF    201603
-256DB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-MAR-2016$                    
-256DB C  TITL$NUCLEAR DATA SHEETS FOR 256DB                                     
-256DB c  AUTH$BALRAJ SINGH                                                      
-256DB c  INST$Department of Physics and Astronomy, McMaster University,         
-256DB#c       Hamilton, Ontario L8S 4M1, Canada                                 
-256DB c  ABST$Confirmed identification, decay mode and half-life of {+256}Db    
-256DB2c  from experimental studies by 2001He35 and 2008Ne01 are included in     
-256DB3c  this update. The previous evaluation of A=256 nuclides published in    
-256DB4c  NDS by 1998Ak02 contained only a tentative identification of {+256}Db  
-256DB5c  from a preprint 1983OgZX. The fine structure of |a spectrum observed   
-256DB6c  by 2008Ne01 in the decay of {+260}Bh is suggestive of several excited  
-256DB7c  states in {+256}Db, but no discrete levels have been proposed for the  
-256DB8c  time being.                                                            
-256DB c  CUT$Literature available up to March 15, 2016 has been consulted.      
-256DB C  CIT$ENSDF                                                              
-256DB c  FUND$                                                                  
-                                                                                
-256DB    ADOPTED LEVELS                                          ENSDF    201603
-256DB  H TYP=FUL$AUT=B. SINGH$CIT=ENSDF$CUT=15-MAR-2016$                        
-256DB  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 287 (1999)$CUT=1-Oct-1998$       
-256DB  Q             7310    SY 1120   SY 9340   30    2012WA38                 
-256DB cQ $Estimated uncertainties (2012Wa38): 490 for S(n), 270 for S(p)        
+256DB    ADOPTED LEVELS                                          17NDS    201704
+256DB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 141, 327 (2017)$CUT=22-Mar-2017$      
+256DB  Q             7170    SY 1120   SY 9340   30    2017WA10                 
+256DB cQ $Estimated uncertainties (2017Wa10): 430 for S(n), 270 for S(p)        
 256DB cQ $S(2n)=16140 (theory,1997M025). S(2p)=3950 {I390}, Q(|ep)=3260 {I240}  
-256DB2cQ (syst,2012Wa38)                                                        
+256DB2cQ (syst,2017Wa10)                                                        
+256DB c  Theoretical calculations: consult the Nuclear Science References (NSR) 
+256DB2c  database for about 27 theory references.                               
 256DB c  1983OgZX: {+256}Db claimed to have been observed as an SF              
 256DB2c  activity in {+209}Bi({+49}Ti,2n); measured half-life from SF           
 256DB3c  and |a-decay curves. According to results of experiments in 2001He35,  
@@ -41,16 +24,17 @@
 256DB3c  LBNL. The nuclei were analyzed using Berkeley Gas-Filled Separator.    
 256DB4c  {+256}Db, {+252}Lr and {+248}Md formed through successive              
 256DB5c  |a-decay chain.                                                        
-256DB c  There are several |a groups reported by 2008Ne01 in {+260}Bh |a        
+256DB c  There are several |a groups reported by 2008Ne01 in {+260}Bh |a decay  
 256DB2c  which suggests population of excited states in {+256}Db, but           
-256DB3c  no levels have been explicitly defined at the moment.                  
+256DB3c  no levels have been explicitly proposed at present.                    
 256DB  XA260BH A DECAY (35 MS)                                                  
 256DB  L 0.0                           1.6 S     +5-3                           
 256DB2 L %A=70 11$ %EC=30 11$ %SF=?                                             
 256DBX L XREF=A                                                                 
-256DB cL %A$from 2008Ne01, based on %|e=36 {I12} (2001He35), thus %|a=64 {I12}, 
-256DB2cL and %|a obtained by 2008Ne01, which is not stated but probably is      
-256DB3cL 76% {I11}                                                              
+256DB cL %A$weighted average taken by 2008Ne01 of their result, which is not    
+256DB2cL stated in the paper but presumably 76% {I11}, and %|a=64 {I12} implied 
+256DB3cL from measured %|e=36 {I12} by 2001He35                                 
+256DB cL $%|e=100-%|a. Other: 36% {I12} (2001He35)                              
 256DB cL $2001He35 did not find any evidence for SF decay mode of {+256}Db,     
 256DB2cL however, did observe SF events while studying the decay of {+256}Db.   
 256DB3cL These SF events were ascribed to the decay of {+256}Rf, |e daughter    
@@ -73,8 +57,8 @@
 256DB5cL with experimental results from 2008Ne01 and 2001He35, who              
 256DB6cL determined large |a and |b branches, and no evidence of SF decay       
                                                                                 
-256DB    260BH A DECAY (35 MS)         2008NE01                  ENSDF    201603
-256DB  H TYP=FUL$AUT=B. SINGH$CIT=ENSDF$CUT=15-MAR-2016$                        
+256DB    260BH A DECAY (35 MS)         2008NE01                  17NDS    201704
+256DB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 141, 327 (2017)$CUT=22-Mar-2017$      
 256DB c  2008Ne01: production of {+260}Bh in {+209}Bi({+52}Cr,n) reaction;      
 256DB2c  {+256}Db, {+252}Lr and {+248}Md through successive |a-decay chain, and 
 256DB3c  {+256}Rf and {+248}Fm through |e decays.                               
@@ -83,18 +67,27 @@
 256DB6c  Detectors: A focal plan Si strip detector and a Si-strip detector      
 256DB7c  array, with a resolution of FWHM=55 keV.                               
 256DB8c  Eight correlated decay chains were detected, which are listed          
-256DB9c  in {+260}Bh Adopted Levels in the ENSDF database                       
+256DB9c  in {+260}Bh Adopted Levels in the ENSDF database.                      
+256DB c  The alpha-particle energies measured from the eight chains are:        
+256DB2c  10.24, 10.17, 10.17, 10.08, 10.19, 10.13 and 10.03 MeV. 2008Ne01       
+256DB3c  assign a group of alpha-particle energies between 10.13 and 10.19      
+256DB4c  MeV to the same transition with an average of 10.16 MeV, assigned      
+256DB5c  here as g.s. to g.s. alpha transition. The other three alpha energies  
+256DB6c  may be transitions to other states in {+256}Db, and left here as       
+256DB7c  as unplaced transitions                                                
+256DB cA E(A)$Observed only in one decay chain. This |a group may be a          
+256DB2cA transition to an excited state in {+256}Db                             
 260BH  P 0                             35 MS     +19-9          10400     50    
 260BH cP E$The 35-ms activity is assumed to belong to g.s. of {+260}Bh          
 260BH cP T$From (implants)|a-correlated events (2008Ne01)                       
-260BH cP QP$From 2012Wa38. Other: 10320 {I30}, from average E|a=10.16 MeV {I3}  
+260BH cP QP$From 2017Wa10. Other: 10320 {I30}, from average E|a=10.16 MeV {I3}  
 260BH2cP (2008Ne01) for four |a decay events with E|a=10.17, 10.17, 10.19 and   
 260BH3cP 10.13 MeV                                                              
 256DB  N                        1      AP                                       
 256DB cN BR$%|a|?100 for |a decay of {+260}Bh                                   
-256DB  A 10.03E3                                                                
-256DB  A 10.08E3                                                                
-256DB  A 10.24E3                                                                
+256DB  A 10.03E3                                                            A   
+256DB  A 10.08E3                                                            A   
+256DB  A 10.24E3                                                            A   
 256DB  L 0                              1.6 S    +5-3                           
 256DB2 L %A=70 11$ %EC=30 11$ %SF=?                                             
 256DB cL E$the 1.6-s activity is assumed to belong to g.s. of {+256}Db          
@@ -102,9 +95,12 @@
 256DB cL %A$from 2008Ne01, based on %|e=36 {I12} (2001He35), thus %|a=64 {I12}, 
 256DB2cL and %|a obtained by 2008Ne01, which is not stated but probably is      
 256DB3cL 76% {I11}                                                              
-256DB  A 10.16E3   3   100      53                                              
+256DB  A 10.16E3   3   100                                                      
 256DB cA E$from average of four |a decay events with E|a=10.17, 10.17, 10.19    
 256DB2cA and 10.13 MeV (2008Ne01). This |a group is assumed to feed the g.s.    
 256DB3cA of {+256}Db                                                            
-256DB cA HF$from 2008Ne01                                                       
+256DB cA HF$value of 53 is quoted by 2008Ne01, without the method used to       
+256DB2cA deduce this value is not given. Authors cite 1997Sm03 reference, but   
+256DB3cA this paper deals with theoretical |a-decay half-lives only for         
+256DB4cA even-even alpha emitters                                               
                                                                                 
