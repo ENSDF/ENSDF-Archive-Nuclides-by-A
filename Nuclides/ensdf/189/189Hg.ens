@@ -1,770 +1,1029 @@
-189HG    ADOPTED LEVELS, GAMMAS                                  03NDS    200309
-189HG  H TYP=FUL$AUT=S. -C. WU, H. NIU$CIT=NDS 100, 1 (2003)$CUT=31-May-2003$   
-189HG D   DATASET REVISED TO INCLUDE SD BAND FROM 1992Be18 (SEPT 15,92;         
-189HG2D   UPDATED FEB 15, 93: BY B. SINGH). NO NEW SD BAND DATA JULY 1995       
-189HG  Q -5.02E3   4 7.49E3  4 4.64E3  4 4.64E3  4     2012WA38                 
-189HG CQ Note: Current evaluation has used the following Q record               
-189HG  Q  -5.18E3  20 7500   SY  4500  SY  4400  SY    1995AU04                 
-189HG cQ           |DS(n)=300, |DS(p)=300 |DQ(|a)=400 (1995Au04)                
-189HG cQ $Q(|b{+-})=-5030 {I140}, S(n)=7370 {I140}, S(p)=4489 {I140},           
-189HG2cQ Q(|a)=4595 {I140}                                                      
-189HG  XA(HI,XNG)                                                               
-189HG  XB189TL EC DECAY (2.3 M)                                                 
-189HG  XC160GD(34S,5NG):SD                                                      
-189HG cG E,M$From (HI,xn|g) and {+160}Gd({+34}S,5n|g):SD, except as noted.      
-189HG cG MR$From 1981Bo08.                                                      
-189HG cG RI$Relative photon branching from (HI,xn|g)                            
-189HG cG TI$Relative I(|g+ce)'s within the superdeformed band                   
-189HG cL E,J$From (HI,xn|g) and {+160}Gd({+34}S,5n|g):SD, except as noted.      
-189HG cL E$x|?120 keV {I80} (from systematics, 1997Au04)                        
-189HG CL BAND(A)$Ground state rotational band, |p=+,|a=+1/2,                    
-189HG2cL quasiparticle configuration A (1994Be27,1983Gu12)                      
-189HG CL BAND(B)$Rotational band, |p=+,|a=+1/2,                                 
-189HG2cL quasiparticle configuration ABC (1994Be27,1983Gu12)                    
-189HG CL BAND(C)$Rotational band based on 33/2+                                 
-189HG2cL quasiparticle configuration ACD (1983Gu12)                             
-189HG CL BAND(D)$Rotational band, |p=-,|a=-1/2,                                 
-189HG2cL quasiparticle configuration ABE at low spin (1994Be27,1983Gu12),       
-189HG3cL  and ABCDE after crossing (1994Be27)                                   
-189HG CL BAND(E)$Rotational band, |p=-,|a=+1/2,                                 
-189HG2cL quasiparticle configuration ABF (1994Be27,1983Gu12)                    
-189HG CL BAND(F)$Noncollective band based on 33/2-, |p=-,|a=+1/2,               
-189HG2cL quasiparticle configuration ABF' (1994Be27)                            
-189HG CL BAND(G)$Noncollective band based on 33/2-, |p=-,|a=+1/2                
-189HG CL BAND(H)$Band based on 15/2                                             
-189HG cL BAND(S)$SD Band                                                        
-189HG2cL identified from |g|g coin with known transitions in {+189}Hg.          
+189HG    ADOPTED LEVELS, GAMMAS                                  201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG  Q -5010     30 7500   30 4540   30 4640   40    2017Wa10                 
+189HG cQ $S(2n)=17650 {I30}, S(2p)=7520 {I40}, Q(|ep)=910 30 (2017Wa10)         
+189HG c  {+189}Hg produced and identified by 1955Sm42 in proton bombardment     
+189HG2c  of gold target, followed by half-life measurements. Later studies      
+189HG3c  of {+189}Hg decay: 1957Ch34, 1960Po07, 1961An02, 1963Ka17, 1966Na01,   
+189HG4c  1966Fo13, 1967Na02, 1970ErZX, 1975Be17, 1976KeZO, 1988Ko22, 1996Wo04   
+189HG d  $Production cross section measurements from 600 MeV {+18}O             
+189HG2d  on Pb in 2004Zh28                                                      
+189HG cG E$Weighted averages of values from {+160}Gd({+34}S,5n|g),              
+189HG2cG {+175}Lu({+19}F,5n|g) and {+181}Ta({+14}N,6n|g), as available, with    
+189HG3cG exceptions noted. For SD band, values are from {+160}Gd({+34}S,5n|g):SD
+189HG cG M$From |g(|q), |g|g(|q)(DCO), |g|g(lin pol) and ce data                
+189HG2cG in various heavy-ion reaction datasets, except as noted                
+189HG cG RI$Relative photon branching ratios deduced from {+160}Gd({+34}S,5n|g) 
+189HG cG MR$From 1981Bo08 unless otherwise stated                               
+189HG cG TI$Relative I(|g+ce) values within the superdeformed band              
+189HG CG CC$FROM BrIcc code (2008Ki07), "Frozen Orbitals" appr.                 
+189HG cL J$From heavy-ion reaction data, except as noted.                       
+189HG CL BAND(A)$Ground state band, |p=+,|a=+1/2.                               
+189HG2CL Quasiparticle configuration ^A (1994Be27,1983Gu12)                     
+189HG CL BAND(B)$Rotational band, |p=+,|a=+1/2.                                 
+189HG2CL Quasiparticle configuration ^ABC (1994Be27,1983Gu12)                   
+189HG CL BAND(C)$Rotational band based on 33/2+.                                
+189HG2CL Quasiparticle configuration ^ACD (1983Gu12)                            
+189HG CL BAND(D)$Rotational band, |p=-,|a=-1/2.                                 
+189HG2CL Quasiparticle configuration ^ABE at low spin (1994Be27,1983Gu12),      
+189HG3CL and ^ABCDE after crossing (1994Be27)                                   
+189HG CL BAND(E)$Rotational band, |p=-,|a=+1/2.                                 
+189HG2CL Quasiparticle configuration ^ABF (1994Be27,1983Gu12)                   
+189HG CL BAND(F)$Noncollective band based on 33/2-,|a=+1/2.                     
+189HG2CL Quasiparticle configuration ^ABF' (1994Be27)                           
+189HG CL BAND(G)$Noncollective band based on 37/2-,|a=+1/2                      
+189HG CL BAND(H)$Band based on (15/2-)                                          
+189HG cL BAND(S)$SD Band.                                                       
+189HG2cL Identified from |g|g coin with known transitions in {+189}Hg.          
 189HG3cL Population of this band is 0.5% of total yield for {+189}Hg.           
-189HG  L 0.0           3/2-              7.6 M   1                              
-189HGX L XREF=B                                                                 
-189HG2 L %EC+%B+=100$%A LT 0.00003                                              
-189HGM L MOMM1=-0.6086 8$MOME2=-0.8 4 (2001StZZ)                                
+189HG  XA189TL EC DECAY (2.3 M)                                                 
+189HG  XF189TL EC DECAY (1.4 M)                                                 
+189HG  XB160GD(34S,5NG)                                                         
+189HG  XC160GD(34S,5NG):SD                                                      
+189HG  XE175LU(19F,5NG)                                                         
+189HG  XD181TA(14N,6NG)                                                         
+189HG PN                                                                     6  
+189HG  L 0.0           3/2-              7.6 M   2                              
+189HG2 L %EC+%B+=100 $ %A LT 0.00003                                            
+189HG2 L MOMM1=-0.6086 8 (1986UL02,2014STZZ)$                                   
+189HG2 L MOME2=-0.8 3 (1986UL02,2016ST14)                                       
+189HG cL $RMS charge radius <r{+2}>{+1/2}=5.4100 fm {I40} (2013An02 evaluation) 
+189HGX L XREF=A                                                                 
 189HG cL %A$from 1963Ka17, determined for both parent and isomer assuming       
 189HG2cL T{-1/2}=9.5 min. E(|a)|?4850 from systematics. Not seen by 1963Ka17.   
 189HG cL MOMM1$optical pumping/rad detection and NMR/rad detection (1986Ul02).  
-189HG cL MOME2$optical pumping/rad detection (1986Ul02). Other values:          
-189HG2cL optical pumping/rad detection 1.1 {I4} (1985Kl09), 1.15 {I25}          
-189HGxcL (1976Bo09)                                                             
-189HG cL J$from optical pumping/rad detection (1976Bo09). Parity from           
-189HG2cL comparison of |m with Schmidt limit for configuration=(|n p{-3/2}).    
+189HG cL MOME2$NMR optical pumping/rad detection (1986Ul02). Other values:      
+189HG2cL 1.1 {I4} (1985Kl09, optical pumping/rad detection),                    
+189HG3cL 1.15 {I25} (1976Bo09)                                                  
+189HG cL J$spin from optical pumping/rad detection (1976Bo09), parity from      
+189HG2cL comparison of |m with Schmidt limit for configuration=|np{-3/2}        
 189HG cL T$weighted average of 8.0 min {I7} (1976KeZO), 7.5 min {I2}            
-189HG2cL (1975Be17), and 7.7 min {I2} (1970ErZX).                               
+189HG2cL (1975Be17) and 7.7 min {I2} (1970ErZX). Others: 8.5 min {I2}           
+189HG3cL (1966Na01), 9.5 min (1963Ka17), 9.6 min (1961An02), 9 min (1960Po07),  
+189HG4cL 23 min {I2} (1957Ch34), 20 min {I10} (1955Sm42)                        
 189HG  L 64.3       5 (5/2)-             0.40 NS 4                              
-189HGX L XREF=B                                                                 
-189HG cL J$M1+E2 to 3/2-, systematics of odd-A Hg isotopes                      
+189HGX L XREF=A                                                                 
+189HG cL J$M1+E2 to 3/2-; systematics of odd-A Hg isotopes                      
 189HG cL T$from {+189}Tl |e decay (2.3 min) (1985Ab03)                          
-189HG  G 64.3       5  100      M1+E2      0.01  AP      5.41 AP                
-189HGB G BM1W=0.032 3$BE2W AP 0.3                                               
-189HG  L      0.0+X   13/2+               8.6 M   1                         AM  
-189HGX L XREF=A                                                                 
+189HG  G 64.3      5   100     M1(+E2)   0.01    AP    5.18                     
+189HG cG E,M,MR$from {+189}Tl |e decay (2.3 min) (1985Ab03)                     
+189HGB G BM1W=0.033 3$BE2W AP 0.32                                              
+189HGS G  LC=3.98$MC=0.93$NC=0.233$OC=0.0440$PC=0.00336                         
+189HG  L      0.0+X   13/2+               8.6 M   2                         AM  
 189HG2 L %EC+%B+=100$%A LT 0.00003                                              
-189HGM L MOMM1=-1.058 6$MOME2=+0.7 3 (2001StZZ)                                 
+189HG2 L MOMM1=-1.058 6 (1979DA06,2014STZZ)                                     
+189HG2 L MOME2=+0.66 19 (1986UL02,2016ST14)                                     
+189HGX L XREF=BDE                                                               
 189HG cL %A$see comment on ground state                                         
-189HG cL MOMM1$optical quantum beat spectroscopy (1979Da06).                    
-189HG cL MOME2$LASER spectroscopy (1986Ul02), recalculated by 1989Ra17.         
-189HG2cL Corrected for the Sternheimer effect.                                  
-189HG cL E$x=100 {I50} from 2001Sc41                                            
-189HG CL E$80 30 (2012AU07) FROM MASS MEASUREMENT                               
-189HG cL J$from optical quantum beat spectroscopy (1979Da06). Parity from       
-189HG2cL comparison of |m with Schmidt limit for configuration=(|n i{-13/2}).   
+189HG cL MOMM1$collinear laser spectroscopy (1979Da06).                         
+189HG cL MOME2$NMR/optical pumping/rad detection (1986Ul02)                     
+189HG cL E$x=80 {I30} (2001Sc41,2017Au03, mass doublet)                         
+189HG cL J$spin from optical quantum beat spectroscopy (1979Da06), parity from  
+189HG2cL comparison of |m with Schmidt limit for configuration=|ni{-13/2}.      
 189HG cL T$weighted average of 8.7 min {I2} (1975Be17), 8.7 min {I2} (1970ErZX),
-189HG2cL 8.5 min {I3} (1967Na02), and 8.4 min {I5} (1966Fo13).                  
-189HG  L   403.10+X1017/2+                                                  A   
-189HGX L XREF=A                                                                 
-189HG  G     403.1 1   100      E2                      0.0469                  
+189HG2cL 8.5 min {I3} (1967Na02) and 8.4 min {I5} (1966Fo13).                   
+189HG  L   403.1+X 2 17/2+                                                  A   
+189HGX L XREF=BDE                                                               
+189HG  G 403.1     2   100     E2                      0.0465                   
+189HGS G  KC=0.0315 5$LC=0.01134 16$MC=0.00283 4                                
+189HGS G  NC=0.000704 10$OC=0.0001237 18$PC=4.14E-6 6                           
 189HG  L   473.93+X1715/2+                                                      
-189HGX L XREF=A                                                                 
-189HG  G     473.9 2   100      M1+E2      0.11  7      0.109  2                
+189HGX L XREF=BDE                                                               
+189HG  G 473.9     2   100     M1+E2     -0.11   7     0.1048 21                
+189HGS G  KC=0.0862 18$LC=0.01425 25$MC=0.00331 6                               
+189HGS G  NC=0.000830 15$OC=0.000157 3$PC=1.206E-5 25                           
 189HG  L   901.02+X24 (15/2-)                                               H   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     901.1 3   100       D                                              
-189HG  L  1029.91+X13 21/2+                                                 A   
-189HGX L XREF=A                                                                 
-189HG  G     626.8 1   100      E2                      0.0161                  
-189HG  L  1110.26+X16 19/2+                                                     
-189HGX L XREF=A                                                                 
-189HG  G     636.3 2   100    3 E2                      0.0156                  
-189HG  G     707.2 2    83    3 M1+E2     0.52   15     0.033  3                
-189HG  L  1440.04+X20 (19/2-)                                               H   
-189HGX L XREF=A                                                                 
+189HG  L  1029.94+X22 21/2+                                                 A   
+189HGX L XREF=BDE                                                               
+189HG  G 626.8     2   100     E2                      0.01594                  
+189HGS G  KC=0.01210 17$LC=0.00292 5$MC=0.000708 10                             
+189HGS G  NC=0.0001767 25$OC=3.19E-5 5$PC=1.606E-6 23                           
+189HG  L  1110.26+X19 19/2+                                                     
+189HGX L XREF=BDE                                                               
+189HG  G 636.3     2   100    3 E2                     0.01542                  
+189HGS G  KC=0.01173 17$LC=0.00280 4$MC=0.000678 10                             
+189HGS G  NC=0.0001693 24$OC=3.06E-5 5$PC=1.557E-6 22                           
+189HG  G 707.2     2    83    3 M1+E2    -0.52   15    0.0318 25                
+189HGS G  KC=0.0261 21$LC=0.0044 3$MC=0.00102 7                                 
+189HGS G  NC=0.000255 17$OC=4.8E-5 4$PC=3.6E-6 3                                
+189HG  L  1440.04+X23 (19/2-)                                               H   
+189HGX L XREF=B                                                                 
 189HG  G     539.1 3    16    5                                                 
 189HG  G    1036.9 3   100   14  D                                              
-189HG  L  1691.05+X1721/2-                                                  E   
-189HGX L XREF=A                                                                 
+189HG  L  1691.05+X2121/2-                                                  E   
+189HGX L XREF=BDE                                                               
 189HG  G     251.0 3     5.4 13                                                 
-189HG  G     580.8 2    97    2 E1                     0.00656                  
-189HG  G     661.0 2   100    3 E1                     0.00506                  
-189HG  L  1762.89+X1625/2+                                                  A   
-189HGX L XREF=A                                                                 
-189HG  G     733.0 1   100      E2                      0.0115                  
-189HG  L  1916.88+X1825/2-                                                  E   
-189HGX L XREF=A                                                                 
-189HG  G     154.1 3     1.7  6  D                                              
-189HG  G     225.8 1   100.0 14 E2                      0.263                   
-189HG  L   1976.1+X 3 (23/2-)                                               D   
-189HGX L XREF=A                                                                 
-189HG  G     946.3 3   100      (E1)                   0.00256                  
+189HG  G 580.8     2    97    2 E1                     0.00652                  
+189HGS G  KC=0.00543 8$LC=0.000844 12$MC=0.000194 3                             
+189HGS G  NC=4.85E-5 7$OC=9.05E-6 13$PC=6.43E-7 9                               
+189HG  G 661.0     2   100    4 E1                     0.00504                  
+189HGS G  KC=0.00420 6$LC=0.000646 9$MC=0.0001485 21                            
+189HGS G  NC=3.71E-5 6$OC=6.93E-6 10$PC=5.01E-7 7                               
+189HG  L  1762.9+X 3 25/2+                                                  A   
+189HGX L XREF=BDE                                                               
+189HG  G 733.0     2   100     E2                      0.01135                  
+189HGS G  KC=0.00883 13$LC=0.00192 3$MC=0.000461 7                              
+189HGS G  NC=0.0001152 17$OC=2.10E-5 3$PC=1.169E-6 17                           
+189HG  L  1916.9+X 3 25/2-                                                  E   
+189HGX L XREF=BDE                                                               
+189HG  G     154.1 3     1.7  6  (D)                                            
+189HG  G 225.8     2   100.0 14 E2                     0.260                    
+189HGS G  KC=0.1262 18$LC=0.1002 15$MC=0.0258 4                                 
+189HGS G  NC=0.00640 10$OC=0.001088 16$PC=1.585E-5 23                           
+189HG  L   1976.1+X 4 (23/2-)                                               D   
+189HGX L XREF=BD                                                                
+189HG  G 946.2     3   100      D                                               
 189HG  L   2034.3+X 3 (23/2-)                                               H   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     594.3 3   100   15                                                 
 189HG  G    1004.3 3    65   23  D                                              
-189HG  L  2220.40+X25 (27/2-)                                               D   
-189HGX L XREF=A                                                                 
-189HG  G     244.4 3    69    2  Q                                              
-189HG  G     457.6 3   100    5 (E1)                    0.0108                  
-189HG  L   2235.9+X 3 (29/2-)                                                   
-189HGX L XREF=A                                                                 
-189HG  G     319.1 3   100       Q                                              
-189HG  L   2244.6+X 3 (29/2-)                                                   
-189HGX L XREF=A                                                                 
-189HG  G     327.9 3   100       Q                                              
-189HG  L  2252.93+X2029/2-                                                  E   
-189HGX L XREF=A                                                                 
-189HG  G     336.0 1   100      E2                      0.0774                  
-189HG  L  2477.02+X1929/2+                                                  B   
-189HGX L XREF=A                                                                 
-189HG  G     714.1 1   100      E2                      0.0121                  
-189HG  L   2616.1+X 329/2+                                                  A   
-189HGX L XREF=A                                                                 
-189HG  G     853.4 3   100      E2                      0.0084                  
-189HG  L   2674.3+X 333/2+                                                  B   
-189HGX L XREF=A                                                                 
-189HG  G       58.8 5    1   LT E2                       62.9                   
-189HG  G     197.2 2   100   14 E2                      0.416                   
-189HG  L   2675.6+X 4 (25/2-)                                               H   
-189HGX L XREF=A                                                                 
+189HG  L  2220.5+X 3  (27/2-)                                               D   
+189HGX L XREF=BD                                                                
+189HG  G 244.4     3    69    2(E2)                    0.201                    
+189HGS G  KC=0.1039 15$LC=0.0727 11$MC=0.0186 3                                 
+189HGS G  NC=0.00463 7$OC=0.000790 12$PC=1.314E-5 19                            
+189HG  G 457.6     2   100    5 D                                               
+189HG  L   2236.0+X 4 (29/2-)                                                   
+189HGX L XREF=B                                                                 
+189HG  G 319.1     3   100     (E2)                    0.0888                   
+189HGS G  KC=0.0544 8$LC=0.0259 4$MC=0.00656 10                                 
+189HGS G  NC=0.001633 24$OC=0.000283 4$PC=7.04E-6 10                            
+189HG  L   2244.7+X 4 (29/2-)                                                   
+189HGX L XREF=B                                                                 
+189HG  G 327.9     3   100     (E2)                    0.0821                   
+189HGS G  KC=0.0509 8$LC=0.0235 4$MC=0.00592 9                                  
+189HGS G  NC=0.001475 22$OC=0.000256 4$PC=6.61E-6 10                            
+189HG  L  2253.1+X 3 29/2-                                                  E   
+189HGX L XREF=BDE                                                               
+189HG  G 336.0     2   100     E2                      0.0765                   
+189HGS G  KC=0.0481 7$LC=0.0215 3$MC=0.00541 8                                  
+189HGS G  NC=0.001348 19$OC=0.000234 4$PC=6.25E-6 9                             
+189HG  L  2477.0+X 4 29/2+                                                  B   
+189HGX L XREF=BDE                                                               
+189HG  G 714.1     2   100     E2                      0.01200                  
+189HGS G  KC=0.00930 13$LC=0.00206 3$MC=0.000494 7                              
+189HGS G  NC=0.0001235 18$OC=2.25E-5 4$PC=1.232E-6 18                           
+189HG  L   2615.9+X 429/2+                                                  A   
+189HGX L XREF=BD                                                                
+189HG  G 853.3     5   100     (E2)                    0.00828                  
+189HGS G  KC=0.00656 10$LC=0.001316 19$MC=0.000313 5                            
+189HGS G  NC=7.82E-5 11$OC=1.438E-5 21$PC=8.65E-7 13                            
+189HG  L   2674.3+X 433/2+                                                  B   
+189HGX L XREF=BDE                                                               
+189HG  G 58.8      5   0.56  4  E2                     62     3                 
+189HG cG RI$from B(E2)(58.8|g)/B(E2)(197.2|g)=1.84 {I8} (1983Gu12) in           
+189HG2cG ({+14}N,6n|g)                                                          
+189HGS G  LC=46.4 21$MC=12.1 6                                                  
+189HGS G  NC=2.99 14$OC=0.494 22$PC=0.000644 24                                 
+189HG  G 197.2     2   100.0 21 E2                     0.410                    
+189HGS G  KC=0.1753 25$LC=0.176 3$MC=0.0455 7                                   
+189HGS G  NC=0.01131 17$OC=0.00191 3$PC=2.19E-5 4                               
+189HG  L   2675.6+X 5 (25/2-)                                               H   
+189HGX L XREF=B                                                                 
 189HG  G     641.3 3   100       D                                              
 189HG  L   2682.0+X 4 (29/2+)                                                   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     919.1 3   100       Q                                              
-189HG  L   2686.0+X 3 (31/2-)                                               D   
-189HGX L XREF=A                                                                 
+189HG  L   2686.1+X 4 (31/2-)                                               D   
+189HGX L XREF=BD                                                                
 189HG  G     432.9 3    13    2  D+Q                                            
-189HG  G     465.7 2   100    6 (E2)                    0.0323                  
-189HG  L   2821.2+X 333/2-                                                  E   
-189HGX L XREF=A                                                                 
-189HG  G     568.2 2   100      (E2)                    0.0201                  
-189HG  L   2947.3+X 3 (31/2-)                                                   
-189HGX L XREF=A                                                                 
+189HG  G 465.7     2   100    6(E2)                    0.0321                   
+189HGS G  KC=0.0228 4$LC=0.00706 10$MC=0.001744 25                              
+189HGS G  NC=0.000435 7$OC=7.71E-5 11$PC=3.01E-6 5                              
+189HG  L   2821.3+X 433/2-                                                  E   
+189HGX L XREF=BDE                                                               
+189HG  G 568.2     2   100     (E2)                    0.0199                   
+189HG cG E$565.5 {I2} in ({+19}F,5n|g) is not used in averaging                 
+189HGS G  KC=0.01483 21$LC=0.00386 6$MC=0.000940 14                             
+189HGS G  NC=0.000235 4$OC=4.22E-5 6$PC=1.97E-6 3                               
+189HG  L   2947.2+X 4 (31/2-)                                                   
+189HGX L XREF=B                                                                 
 189HG  G     331.5 3    69   15  D                                              
 189HG  G     470.0 3   100   23  D                                              
-189HG  L   2949.1+X 3 (33/2-)                                               F   
-189HGX L XREF=A                                                                 
+189HG  L   2949.2+X 4 (33/2-)                                               F   
+189HGX L XREF=BD                                                                
 189HG  G     696.0 3    77    9  Q                                              
 189HG  G     704.6 3   100    9  Q                                              
 189HG  G     713.3 3    97    9  Q                                              
-189HG  L   3123.4+X 4 (33/2+)                                               C   
-189HGX L XREF=A                                                                 
-189HG  G     441.4 3     6    2  Q                                             ?
+189HG  L   3123.4+X 5 (33/2+)                                               C   
+189HGX L XREF=BD                                                                
+189HG  G 441.4     3     6    2(E2)                    0.0367                  ?
+189HGS G  KC=0.0256 4$LC=0.00839 12$MC=0.00208 3                                
+189HGS G  NC=0.000518 8$OC=9.16E-5 13$PC=3.39E-6 5                              
 189HG  G     646.4 3   100    5  Q                                              
-189HG  L   3153.6+X 437/2+                                                  B   
-189HGX L XREF=A                                                                 
-189HG  G     479.3 2   100       Q                                              
+189HG  L   3153.6+X 537/2+                                                  B   
+189HGX L XREF=BDE                                                               
+189HG  G 479.3     2   100     (E2)                    0.0299                   
 189HGF G FL=2674.3+X                                                            
-189HG  L   3307.1+X 4 (33/2+)                                                   
-189HGX L XREF=A                                                                 
+189HGS G  KC=0.0214 3$LC=0.00645 9$MC=0.001589 23                               
+189HGS G  NC=0.000396 6$OC=7.05E-5 10$PC=2.83E-6 4                              
+189HG  L   3307.1+X 5 (33/2+)                                                   
+189HGX L XREF=B                                                                 
 189HG  G     830.1 3   100       Q                                              
-189HG  L   3343.8+X 4 (35/2-)                                               D   
-189HGX L XREF=A                                                                 
-189HG  G     657.8 3   100       Q                                              
-189HG  L   3400.3+X 3(33/2+)                                                A   
-189HGX L XREF=A                                                                 
+189HG  L   3343.9+X 4 (35/2-)                                               D   
+189HGX L XREF=BD                                                                
+189HG  G     657.8 2   100       Q                                              
+189HG  L   3400.2+X 4(33/2+)                                                A   
+189HGX L XREF=B                                                                 
 189HG  G     784.0 3   100   33  Q                                              
 189HG  G     923.5 3    67   22  Q                                              
-189HG  L   3439.2+X 4(37/2-)                                                G   
-189HGX L XREF=A                                                                 
+189HG  L   3439.3+X 5(37/2-)                                                G   
+189HGX L XREF=B                                                                 
 189HG  G     618.0 3   100       Q                                              
-189HG  L   3449.2+X 4(37/2-)                                                    
-189HGX L XREF=A                                                                 
+189HG  L   3449.3+X 5(37/2-)                                                    
+189HGX L XREF=B                                                                 
 189HG  G     628.0 3   100                                                      
-189HG  L   3467.0+X 3 (37/2-)                                               F   
-189HGX L XREF=A                                                                 
-189HG  G     517.9 3   100    8 (E2)                    0.0250                  
+189HG  L   3467.1+X 4 (37/2-)                                               F   
+189HGX L XREF=BD                                                                
+189HG  G 517.9     3   100    8(E2)                    0.0248                   
+189HGS G  KC=0.0181 3$LC=0.00508 8$MC=0.001245 18                               
+189HGS G  NC=0.000311 5$OC=5.55E-5 8$PC=2.40E-6 4                               
 189HG  G     645.8 3     6    2  Q                                              
-189HG  L   3540.6+X 437/2-                                                  E   
-189HGX L XREF=A                                                                 
+189HG  L   3540.7+X 437/2-                                                  E   
+189HGX L XREF=BD                                                                
 189HG  G     719.4 3   100       Q                                              
-189HG  L   3793.1+X 5 (37/2+)                                               C   
-189HGX L XREF=A                                                                 
+189HG  L   3793.2+X 5 (37/2+)                                               C   
+189HGX L XREF=BD                                                                
 189HG  G     669.7 3   100       Q                                              
 189HG  L   3826.0+X 5 (37/2+)                                                   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     702.6 3   100       Q                                              
-189HG  L   3875.4+X 541/2+                                                  B   
-189HGX L XREF=A                                                                 
+189HG  L   3875.4+X 641/2+                                                  B   
+189HGX L XREF=BD                                                                
 189HG  G     721.8 3   100       Q                                              
 189HG  L   3992.4+X 5 (39/2-)                                               D   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     648.5 3   100       Q                                              
-189HG  L   4062.7+X 5(41/2+)                                                    
-189HGX L XREF=A                                                                 
+189HG  L   4062.7+X 6(41/2+)                                                    
+189HGX L XREF=B                                                                 
 189HG  G     909.1 3   100       Q                                              
-189HG  L   4172.6+X 4 (41/2-)                                               E   
-189HGX L XREF=A                                                                 
+189HG  L   4172.7+X 5 (41/2-)                                               E   
+189HGX L XREF=B                                                                 
 189HG  G     632.0 3    21    5  Q                                              
 189HG  G     705.7 3   100    8  Q                                              
-189HG  L   4227.7+X 4 (41/2-)                                               F   
-189HGX L XREF=A                                                                 
+189HG  L   4227.9+X 5 (41/2-)                                               F   
+189HGX L XREF=B                                                                 
 189HG  G     687.1 3    26   11  Q                                              
 189HG  G     760.8 3   100   21  Q                                              
-189HG  L   4237.2+X 4(41/2-)                                                G   
-189HGX L XREF=A                                                                 
+189HG  L   4237.3+X 5(41/2-)                                                G   
+189HGX L XREF=B                                                                 
 189HG  G     788.0 3   100   27  Q                                              
 189HG  G     798.0 3   100   27  Q                                              
-189HG  L   4329.0+X 5 (41/2+)                                               C   
-189HGX L XREF=A                                                                 
-189HG  G     503.0 3   100   22  Q                                              
-189HG  G     535.8 3    61   11  Q                                              
-189HG  L   4438.4+X 6 (41/2+)                                                   
-189HGX L XREF=A                                                                 
+189HG  L   4329.0+X 6 (41/2+)                                               C   
+189HGX L XREF=B                                                                 
+189HG  G 503.0     3   100   22(E2)                    0.0265                   
+189HGS G  KC=0.0192 3$LC=0.00555 8$MC=0.001364 20                               
+189HGS G  NC=0.000340 5$OC=6.07E-5 9$PC=2.55E-6 4                               
+189HG  G 535.8     3    61   11(E2)                    0.0228                   
+189HGS G  KC=0.01679 24$LC=0.00459 7$MC=0.001122 16                             
+189HGS G  NC=0.000280 4$OC=5.01E-5 7$PC=2.23E-6 4                               
+189HG  L   4438.5+X 6 (41/2+)                                                   
+189HGX L XREF=B                                                                 
 189HG  G     645.3 3   100       Q                                              
 189HG  L   4479.3+X 6 (43/2-)                                               D   
-189HGX L XREF=A                                                                 
-189HG  G     486.9 3   100       Q                                              
-189HG  L   4517.2+X 5(43/2-)                                                    
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
+189HG  G 486.9     3   100     (E2)                    0.0287                   
+189HGS G  KC=0.0206 3$LC=0.00614 9$MC=0.001511 22                               
+189HGS G  NC=0.000377 6$OC=6.71E-5 10$PC=2.73E-6 4                              
+189HG  L   4517.3+X 6(43/2-)                                                    
+189HGX L XREF=B                                                                 
 189HG  G     280.0 3   100       D                                              
-189HG  L   4549.7+X 5(39/2-)                                                    
-189HGX L XREF=A                                                                 
+189HG  L   4549.8+X 5(39/2-)                                                    
+189HGX L XREF=B                                                                 
 189HG  G     557.3 3    38   15                                                 
 189HG  G    1205.9 3   100   31                                                 
-189HG  L   4700.6+X 5 (45/2-)                                               E   
-189HGX L XREF=A                                                                 
-189HG  G     528.0 3   100       Q                                              
-189HG  L   4713.1+X 645/2+                                                  B   
-189HGX L XREF=A                                                                 
-189HG  G     837.7 3   100       Q                                              
-189HG  L   4760.6+X 5(45/2-)                                                G   
-189HGX L XREF=A                                                                 
+189HG  L   4700.8+X 6 (45/2-)                                               E   
+189HGX L XREF=B                                                                 
+189HG  G 528.0     3   100     (E2)                    0.0236                   
+189HGS G  KC=0.01733 25$LC=0.00479 7$MC=0.001173 17                             
+189HGS G  NC=0.000293 5$OC=5.24E-5 8$PC=2.30E-6 4                               
+189HG  L   4713.2+X 645/2+                                                  B   
+189HGX L XREF=BD                                                                
+189HG  G     837.8 3   100       Q                                              
+189HG  L   4760.7+X 6(45/2-)                                                G   
+189HGX L XREF=B                                                                 
 189HG  G     243.4 3   100   13  D                                              
-189HG  G     523.4 3    63   13  Q                                              
+189HG  G 523.4     3    63   13(E2)                    0.0241                   
+189HGS G  KC=0.01765 25$LC=0.00492 7$MC=0.001205 17                             
+189HGS G  NC=0.000301 5$OC=5.38E-5 8$PC=2.34E-6 4                               
 189HG  L   4869.6+X 6 (45/2+)                                                   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     994.2 3   100       Q                                              
 189HG  L   4960.4+X 6(43/2-)                                                    
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     968.0 3   100                                                      
 189HG  L   5002.2+X 6 (45/2+)                                               C   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     673.2 3   100       Q                                              
-189HG  L   5035.7+X 4(45/2-)                                                F   
-189HGX L XREF=A                                                                 
+189HG  L   5035.9+X 5(45/2-)                                                F   
+189HGX L XREF=B                                                                 
 189HG  G     808.0 3   100   33                                                 
 189HG  G     863.1 3   100   33  Q                                              
 189HG  L   5117.7+X 7 (47/2-)                                               D   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     638.4 3   100       Q                                              
 189HG  L   5544.5+X 7 (47/2+)                                               C   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     542.3 3   100       D                                              
-189HG  L   5583.1+X 7 49/2+                                                 B   
-189HGX L XREF=A                                                                 
+189HG  L   5583.2+X 7 49/2+                                                 B   
+189HGX L XREF=BD                                                                
 189HG  G     870.0 3   100       Q                                              
-189HG  L   5702.4+X 6(49/2-)                                                G   
-189HGX L XREF=A                                                                 
+189HG cG E$866.3 {I6} in ({+14}N,6n|g) is not used in averaging                 
+189HG  L   5702.5+X 6(49/2-)                                                G   
+189HGX L XREF=B                                                                 
 189HG  G     941.8 3   100       Q                                              
-189HG  L   5899.7+X 5(49/2-)                                                F   
-189HGX L XREF=A                                                                 
+189HG  L   5899.9+X 6(49/2-)                                                F   
+189HGX L XREF=B                                                                 
 189HG  G     864.0 3   100       Q                                              
 189HG  L   5952.2+X 7(51/2-)                                                D   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     834.5 3   100       Q                                              
-189HG  L   6535.6+X 7(53/2+)                                                B   
-189HGX L XREF=A                                                                 
+189HG  L   6535.7+X 8(53/2+)                                                B   
+189HGX L XREF=B                                                                 
 189HG  G     952.5 3   100       Q                                              
 189HG  L   6819.7+X 8(55/2-)                                                D   
-189HGX L XREF=A                                                                 
+189HGX L XREF=B                                                                 
 189HG  G     867.5 3   100       Q                                              
 189HG  L    Y         J AP (29/2,31/2)                                      S   
 189HGX L XREF=C$                                                                
-189HG  L  366.4+Y     J+2                                                   S   
+189HG  L  366.4+Y  2  J+2                                                   S   
 189HGX L XREF=C$                                                                
-189HG  G  366.4    2                                    0.0607  1.00      10    
-189HG  L  774.5+Y     J+4                                                   S   
+189HG  G 366.4     2           [E2]                    0.0601   1.00      10    
+189HGS G  K/T=0.0370 5$L/T=0.01487 21$M/T=0.00373 6                             
+189HGS G  N/T=0.000928 14$O/T=0.0001621 23$P/T=4.84E-6 7                        
+189HGS G  KC=0.0392 6$LC=0.01576 23$MC=0.00395 6                                
+189HGS G  NC=0.000984 14$OC=0.0001719 25$PC=5.13E-6 8                           
+189HG  L  774.5+Y  3  J+4                                                   S   
 189HGX L XREF=C$                                                                
-189HG  G  408.1    2                                    0.0454  1.00      15    
-189HG  L 1223.2+Y     J+6                                                   S   
+189HG  G 408.1     2           [E2]                    0.0450   1.00      15    
+189HGS G  K/T=0.0293 4$L/T=0.01041 15$M/T=0.00259 4                             
+189HGS G  N/T=0.000646 10$O/T=0.0001136 16$P/T=3.85E-6 6                        
+189HGS G  KC=0.0306 5$LC=0.01088 16$MC=0.00271 4                                
+189HGS G  NC=0.000675 10$OC=0.0001187 17$PC=4.03E-6 6                           
+189HG  L 1223.2+Y  4  J+6                                                   S   
 189HGX L XREF=C$                                                                
-189HG  G  448.7    2                                    0.0355  0.86      19    
-189HG  L 1711.7+Y     J+8                                                   S   
+189HG  G 448.7     2           [E2]                    0.0352   0.86      19    
+189HGS G  K/T=0.0239 4$L/T=0.00769 11$M/T=0.00190 3                             
+189HGS G  N/T=0.000474 7$O/T=8.39E-5 12$P/T=3.15E-6 5                           
+189HGS G  KC=0.0247 4$LC=0.00796 12$MC=0.00197 3                                
+189HGS G  NC=0.000491 7$OC=8.69E-5 13$PC=3.27E-6 5                              
+189HG  L 1711.7+Y  4  J+8                                                   S   
 189HGX L XREF=C$                                                                
-189HG  G  488.5    2                                    0.0287  0.89      16    
-189HG  L 2239.7+Y     J+10                                                  S   
+189HG  G 488.5     2           [E2]                    0.0285   0.89      16    
+189HGS G  K/T=0.0199 3$L/T=0.00591 9$M/T=0.001454 21                            
+189HGS G  N/T=0.000363 6$O/T=6.46E-5 9$P/T=2.64E-6 4                            
+189HGS G  KC=0.0205 3$LC=0.00608 9$MC=0.001496 21                               
+189HGS G  NC=0.000373 6$OC=6.64E-5 10$PC=2.72E-6 4                              
+189HG  L 2239.7+Y  5  J+10                                                  S   
 189HGX L XREF=C$                                                                
-189HG  G  528.0    2                                    0.0239  0.62      11    
-189HG  L 2806.6+Y     J+12                                                  S   
+189HG  G 528.0     2           [E2]                    0.0236   0.62      11    
+189HGS G  K/T=0.01693 24$L/T=0.00468 7$M/T=0.001146 16                          
+189HGS G  N/T=0.000286 4$O/T=5.12E-5 8$P/T=2.25E-6 4                            
+189HGS G  KC=0.01733 25$LC=0.00479 7$MC=0.001173 17                             
+189HGS G  NC=0.000293 5$OC=5.24E-5 8$PC=2.30E-6 4                               
+189HG  L 2806.6+Y  5  J+12                                                  S   
 189HGX L XREF=C$                                                                
-189HG  G  566.9    2                                    0.0202  0.58      11    
-189HG  L 3410.5+Y     J+14                                                  S   
+189HG  G 566.9     2           [E2]                    0.0200   0.58      11    
+189HGS G  K/T=0.01461 21$L/T=0.00381 6$M/T=0.000928 13                          
+189HGS G  N/T=0.000232 4$O/T=4.16E-5 6$P/T=1.94E-6 3                            
+189HGS G  KC=0.01490 21$LC=0.00389 6$MC=0.000947 14                             
+189HGS G  NC=0.000236 4$OC=4.25E-5 6$PC=1.98E-6 3                               
+189HG  L 3410.5+Y  6  J+14                                                  S   
 189HGX L XREF=C$                                                                
-189HG  G  603.9    2                                    0.0175  0.53      14    
-189HG  L 4050.8+Y     J+16                                                  S   
+189HG  G 603.9     2           [E2]                    0.01733  0.53      14    
+189HGS G  K/T=0.01284 18$L/T=0.00319 5$M/T=0.000774 11                          
+189HGS G  N/T=0.000193 3$O/T=3.48E-5 5$P/T=1.704E-6 24                          
+189HGS G  KC=0.01306 19$LC=0.00324 5$MC=0.000787 11                             
+189HGS G  NC=0.000196 3$OC=3.54E-5 5$PC=1.734E-6 25                             
+189HG  L 4050.8+Y  6  J+16                                                  S   
 189HGX L XREF=C$                                                                
-189HG  G  640.3    2                                    0.0154  0.58      11    
-189HG  L 4726.7+Y     J+18                                                  S   
+189HG  G 640.3     2           [E2]                    0.01521  0.58      11    
+189HGS G  K/T=0.01141 16$L/T=0.00271 4$M/T=0.000656 10                          
+189HGS G  N/T=0.0001639 23$O/T=2.97E-5 5$P/T=1.514E-6 22                        
+189HGS G  KC=0.01159 17$LC=0.00276 4$MC=0.000666 10                             
+189HGS G  NC=0.0001664 24$OC=3.01E-5 5$PC=1.537E-6 22                           
+189HG  L 4726.7+Y  6  J+18                                                  S   
 189HGX L XREF=C$                                                                
 189HG  G  675.9    2                                                            
-189HG  L 5434.3+Y     J+20                                                  S  ?
+189HG  L 5434.3+Y  9  J+20                                                  S  ?
 189HGX L XREF=C$                                                                
 189HG  G  707.6    6                                                           ?
                                                                                 
-189HG    189TL EC DECAY (2.3 M)        1974HA10,1976HA25,1985AB0303NDS    200309
-189HG  H TYP=ERR$DAT=25-Feb-11$COM=corrected parent record                      
-189HG  H TYP=FUL$AUT=S. -C. WU, H. NIU$CIT=NDS 100, 1 (2003)$CUT=31-May-2003$   
-189HG c  Substantial additional data in 1976GoZE have not been included         
-189HG2c  here at the request (1980WoZN)                                         
+189HG    189TL EC DECAY (2.3 M)        1974HA10,1976HA25,1985AB03201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG c  Substantial amount of data available in 1976GoZE thesis have not been  
+189HG2c  included here based on advice from J. Wood (1980WoZN)                  
 189HG cG E,RI$From 1974Ha10, except as noted                                    
-189HG cG E(A),M(A)$From 1985Ab03                                                
-189TL  P      0       (1/2+)             2.3 M        2            5.18E3 20    
+189HG CG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+189HG cL J$From Adopted Levels                                                  
+189TL  P      0       (1/2+)             2.3 M        2            5010   30    
+189TL cP J,T$From {+189}Tl Adopted Levels                                       
+189TL cP QP$From 2017Wa10                                                       
 189HG  N                         1.0                                            
+189HG PN                                                                     5  
 189HG  G 333.7       100     13                                                 
 189HG  G 451.0       49       9                                                 
 189HG  G 522.3       27       7                                                 
 189HG  G 942.2       69      16                                                 
 189HG  L 0.0          3/2-                                                      
 189HG  L 64.3       5(5/2)-              0.40 NS 4                              
-189HG  G 64.3       5           M1+E2     0.01   AP      5.41               A   
+189HG cL T$measured by 1985Ab03                                                 
+189HG  G 64.3      5           M1(+E2)   0.01    AP    5.18                     
+189HG cG E,M,MR$from 1985Ab03                                                   
+189HGS G  LC=3.98$MC=0.93$NC=0.233$OC=0.0440$PC=0.00336                         
 189HG cG MR$other: 0.4 from 1987BoZT                                            
-189HGS G                LC=     4.14   $MC=    0.963   $NC+=        0.307       
                                                                                 
-189HG    189TL EC DECAY (1.4 M)        1972VA12,1974HA10,1976HA2503NDS    200309
-189HG  H TYP=FUL$AUT=S. -C. WU, H. NIU$CIT=NDS 100, 1 (2003)$CUT=31-May-2003$   
-189HG c  Substantial additional data in 1976GoZE have not been included         
-189HG2c  here at the request (1980WoZN)                                         
+189HG    189TL EC DECAY (1.4 M)        1972VA12,1974HA10,1976HA25201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG c  Substantial amount of data available in 1976GoZE thesis have not been  
+189HG2c  included here based on advice from J. Wood (1980WoZN)                  
 189HG cG E,RI$From 1974Ha10                                                     
-189TL  P      257.713  9/2-              1.4 M        1            5.18E3 20    
+189TL  P  281      7   (9/2-)            1.4 M        1            5010   30    
+189TL cP E,J,T$From {+189}Tl Adopted Levels                                     
+189TL cP QP$From 2017Wa10                                                       
 189HG  N                         1.0                                            
+189HG PN                                                                     5  
 189HG  G  215.6      100      8                                                 
 189HG  G  228.4      56       6                                                 
 189HG  G  317.5      111     11                                                 
 189HG  G  335        70      AP                                                 
 189HG  G  445.2      15       3                                                 
                                                                                 
-189HG    160GD(34S,5NG):SD             1992BE18,1991DR04         03NDS    200309
-189HG  H TYP=FUL$AUT=S. -C. WU, H. NIU$CIT=NDS 100, 1 (2003)$CUT=31-May-2003$   
-189HG D  DATASET INCLUDED FOR SD BAND (SEPT 15, 92; UPDATED FEB 13, 93: BY      
-189HG2D  B. SINGH). NO NEW SD BAND DATA JULY 1995                               
-189HG c  1992Be18, 1991Dr04: {+160}Gd({+34}S,5n|g)                              
-189HG2c  E=167, 172 MeV; 0.5 mg/cm{+2},                                         
-189HG3c  self-supporting target, >97% enriched. Argonne-Notre Dame BGO |g-ray   
-189HG4c  facility. SD band deduced from |g, |g|g data. See also 1990Ja13.       
+189HG    160GD(34S,5NG):SD             1992BE18,1991DR04         201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG c  1992Be18, 1991Dr04 (also 1990Ja13): {+160}Gd({+34}S,5n|g),E=167,       
+189HG2c  172 MeV; 0.5 mg/cm{+2} self-supporting target, >97% enriched.          
+189HG3c  Argonne-Notre Dame BGO |g-ray facility. SD band deduced from |g and    
+189HG4c  |g|g data.                                                             
+189HG cG E$From 1992Be18                                                        
+189HG cG TI$Relative I(|g+ce) values within the band (1991Dr04)                 
+189HG cL E$From E|g values                                                      
 189HG CL BAND(A)$SD BAND (1992Be18).                                            
 189HG2cL Population of this band is 0.5% of total yield for {+189}Hg. The SD    
 189HG3cL band was identified from |g|g coin with known transitions in {+189}Hg  
-189HG cG E$From 1992Be18                                                        
-189HG cG TI$Relative I(|g+ce)'s within the band (1991Dr04)                      
-189HG  N                                                                        
 189HG PN                                                                     1  
 189HG  L    Y        J AP (29/2,31/2)                                       A   
-189HG cL J$from fitting by 1992Be18 and 1992Be25.                               
+189HG DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+189HG cL J$from fitting by 1992Be18 and 1992Be25. The procedure, as             
+189HG2cL described in 1992Be18, involves fitting of the experimental dynamic    
+189HG3cL moments of inertia with rotational frequencies ~h|w.                   
 189HG2cL Other: J=31/2 from fitting by 1994Zh40 and 1998Li54.                   
-189HG  L  366.4+Y      J+2                                                  A   
+189HG  L 366.4+Y   2   J+2                                                  A   
 189HG  G  366.4    2                                            1.00      10    
-189HG  L  774.5+Y      J+4                                                  A   
+189HG  L 774.5+Y    3  J+4                                                  A   
 189HG  G  408.1    2                                            1.00      15    
-189HG  L 1223.2+Y      J+6                                                  A   
+189HG  L 1223.2+Y   4  J+6                                                  A   
 189HG  G  448.7    2                                            0.86      19    
-189HG  L 1711.7+Y      J+8                                                  A   
+189HG  L 1711.7+Y   4  J+8                                                  A   
 189HG  G  488.5    2                                            0.89      16    
-189HG  L 2239.7+Y      J+10                                                 A   
+189HG  L 2239.7+Y   5  J+10                                                 A   
 189HG  G  528.0    2                                            0.62      11    
-189HG  L 2806.6+Y      J+12                                                 A   
+189HG  L 2806.6+Y   5  J+12                                                 A   
 189HG  G  566.9    2                                            0.58      11    
-189HG  L 3410.5+Y      J+14                                                 A   
+189HG  L 3410.5+Y   6  J+14                                                 A   
 189HG  G  603.9    2                                            0.53      14    
-189HG  L 4050.8+Y      J+16                                                 A   
+189HG  L 4050.8+Y   6  J+16                                                 A   
 189HG  G  640.3    2                                            0.58      11    
-189HG  L 4726.7+Y      J+18                                                 A   
+189HG  L 4726.7+Y   6  J+18                                                 A   
 189HG  G  675.9    2                                                            
-189HG  L 5434.3+Y      J+20                                                 A  ?
+189HG  L 5434.3+Y   9  J+20                                                 A  ?
 189HG  G  707.6    6                                                           ?
                                                                                 
-189HG    (HI,XNG)                      1994BE27,1983GU12,1981BO0803NDS    200309
-189HG  H TYP=FUL$AUT=S. -C. WU, H. NIU$CIT=NDS 100, 1 (2003)$CUT=31-May-2003$   
+189HG    160GD(34S,5NG)                1994BE27                  201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
 189HG c  1994Be27: {+160}Gd({+34}S,5n|g), E=159, 162 and 165 MeV. Measured E|g, 
 189HG2c  I|g, |g|g and |g|g(|q)(DCO) using the Argonne-Notre Dame BGO |g-ray    
 189HG3c  facility, an array consisting of 12 Compton-suppressed                 
-189HG4c  Ge spectrometers and 50 hexagonal BGO scintillators.                   
-189HG c  1983Gu12: {+181}Ta({+14}N,6n|g), E({+14}N)=90-110 MeV. Measured        
-189HG2c  E|g, I|g, |g|g, ce-ce coincidence. NaI, Ge detectors for               
-189HG3c  |g-measurements; a spectrometer with a superconducting solenoid        
-189HG4c  electron transporter and two Si(Li) detectors                          
-189HG5c  for electron measurements.                                             
-189HG c  1981Bo08: {+175}Lu({+19}F,5n|g), E({+19}F)=100 MeV. Measured           
-189HG2c  E|g, I|g, |g|g using two Ge(Li) detectors.                             
-189HG cG           A{-2} and A{-4} values with polarizations are from           
-189HG2cG 1981Bo08, and values without polarization are from 1983Gu12.           
-189HG3cG Conversion electron values were deduced from ce-ce coincidence data    
-189HG4cG (1983Gu12). DCO values are from 1994Be27.                              
-189HG cG E,RI,M$From 1994Be27, except as noted.                                 
-189HG cG E(A)$Weighted average of values from 1994Be27, 1983Gu12                
-189HG2cG and 1981Bo08.                                                          
-189HG cG E(P)$Observed in 1994Be27 and1983Gu12, transition placed by 1994Be27.  
-189HG cG E(U)$From 1983Gu12 only.                                               
-189HG cG M(B)$From angular distribution data (1981Bo08,1983Gu12) and            
-189HG2cG conversion electron data (1983Gu12).                                   
-189HG3dG RUL rules out quadrupole M2,and dipole transitions are assigned        
-189HG4dG on the basis of polarization of proposed J|p values.                   
-189HG cG MR$From 1981Bo08.                                                      
-189HG cL E$From least-squares fit to E|g's.                                     
-189HG cL J$From 1994Be27 from band structures and DCO values.                   
-189HG CL BAND(A)$Ground state rotational band, |p=+,|a=+1/2,                    
-189HG2cL quasiparticle configuration A (1994Be27,1983Gu12)                      
-189HG CL BAND(B)$Rotational band, |p=+,|a=+1/2,                                 
-189HG2cL quasiparticle configuration ABC (1994Be27,1983Gu12)                    
-189HG CL BAND(C)$Rotational band based on 33/2+                                 
-189HG2cL quasiparticle configuration ACD (1983Gu12)                             
-189HG CL BAND(D)$Rotational band, |p=-,|a=-1/2,                                 
-189HG2cL quasiparticle configuration ABE at low spin (1994Be27,1983Gu12),       
-189HG3cL  and ABCDE after crossing (1994Be27)                                   
-189HG CL BAND(E)$Rotational band, |p=-,|a=+1/2,                                 
-189HG2cL quasiparticle configuration ABF (1994Be27,1983Gu12)                    
-189HG CL BAND(F)$Noncollective band based on 33/2-, |p=-,|a=+1/2,               
-189HG2cL quasiparticle configuration ABF' (1994Be27)                            
-189HG CL BAND(G)$Noncollective band based on 33/2-, |p=-,|a=+1/2,               
-189HG CL BAND(H)$Band based on 15/2                                             
-189HG CL J(H)$Parity tentatively assigned (1994Be27).                           
+189HG4c  Ge detectors and 50 hexagonal BGO scintillators.                       
+189HG cG E,RI,M$From 1994Be27, except as noted. Multipolarities are based       
+189HG2cG on DCO data in 1994Be27, mult=Q indicates stretched quadrupole         
+189HG3cG (most likely E2 for intraband transitions), mult=D indicates           
+189HG4cG |DJ=1, dipole (M1 or M1+E2 for all intraband transitions; E1 or M1     
+189HG5cG or M1+E2 for interband transitions). For stretched quadrupole          
+189HG6cG transitions, (E2) is assigned here for E|g<600 keV based on assumed    
+189HG7cG level half-life <20 ns (typical coincidence resolving time) and RUL    
+189HG8cG for E2 and M2                                                          
+189HG CG CC$FROM BrIcc code (2008Ki07), "Frozen Orbitals" appr.                 
+189HG cL $Level scheme was first proposed by 1981Bo08 with 12 excited states    
+189HG2cL and two bands, later extended by 1983Gu12 with 25 excited states and   
+189HG3cL four band structures. The level scheme adopted here is from 1994Be27,  
+189HG4cL which is much enhanced, yet built on levels from previous studies.     
+189HG5cL Only in a few cases levels in 1983Gu12 are different from those in     
+189HG6cL 1994Be27, as a result of some missing transitions in 1983Gu12 in       
+189HG7cL band structures.                                                       
+189HG CL $^A, ^B, ^C, ^D, ^E, ^F and ^F' refer to quasineutron orbitals         
+189HG cL E$From least-squares fit to E|g values                                 
+189HG cL J$From 1994Be27 based on band structures and DCO values.               
+189HG2cL Also |g(|q) and |g(pol) data from 1981Bo08 and |g(|q) data             
+189HG3cL from 1983Gu12 are used in assigning multipolarities and J|p values     
+189HG CL J(H)$Parity is tentatively assigned (1994Be27).                        
+189HG CL BAND(A)$Ground state band, |p=+,|a=+1/2.                               
+189HG2CL Quasiparticle configuration ^A (1994Be27,1983Gu12),                    
+189HG3CL ^ABC after alignment                                                   
+189HG CL BAND(B)$Rotational band, |p=+,|a=+1/2.                                 
+189HG2CL Quasiparticle configuration ^ABC (1994Be27,1983Gu12)                   
+189HG CL BAND(C)$Band based on 33/2+.                                           
+189HG2CL Quasiparticle configuration ^ACD (1983Gu12)                            
+189HG CL BAND(D)$Rotational band, |p=-,|a=-1/2.                                 
+189HG2CL Quasiparticle configuration ^ABE at low spin (1994Be27,1983Gu12),      
+189HG3CL and ^ABCDE after crossing (1994Be27)                                   
+189HG CL BAND(E)$Rotational band, |p=-,|a=+1/2.                                 
+189HG2CL Quasiparticle configuration ^ABF (1994Be27,1983Gu12)                   
+189HG CL BAND(F)$Noncollective band based on 33/2-, |p=-,|a=+1/2.               
+189HG2CL Quasiparticle configuration ^ABF' (1994Be27)                           
+189HG CL BAND(G)$Noncollective band based on 33/2-, |p=-,|a=+1/2.               
+189HG CL BAND(H)$Band based on (15/2-)                                          
 189HG PN                                                                     5  
-189HG  G    731.5                                                           U   
-189HG  G    866.3  6    3     2                                                 
-189HG3 G FLAG=U                                                                 
-189HG cG RI$from 1983Gu12                                                       
 189HG  L     0.0+X   13/2+                                                  A   
-189HG cL E$x|?100 keV {I50} (2001sC41)                                          
 189HG DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-189HG  L   403.10+X1017/2+                                                  A   
-189HG  G     403.1 1   100.0  2 E2                      0.0469                  
-189HGS G KC=0.0317$LC=0.0115$MC=0.00286$NC+=0.00090                             
-189HG4 G K/L=2.8 3                                                              
-189HG cG           A{-2}=0.20 {I2}, A{-4}=-0.08 {I2}, pol=0.25 {I8};            
-189HG2cG           DCO=1.37 {I3}                                                
-189HG cG RI$others: 100 {I2} (1983Gu12) and 100 {I10} (1981Bo08)                
-189HG3 G FLAG=AB                                                                
-189HG  L   473.93+X1715/2+                                                      
-189HG  G     473.9 2     1.0  3 M1+E2      0.11  7      0.109  2                
-189HGS G KC=0.090 1$LC=0.0149 2$MC=0.00344 4$NC+=0.00110 1                      
-189HG3 G FLAG=AB                                                                
-189HG cG RI$others: 9 {I1} (1983Gu12) and 15 {I2} (1981Bo08)                    
-189HG cG           A{-2}=-0.79 {I3}, A{-4}=0.06 {I3}, pol=-0.07 {I10};          
-189HG2cG           DCO=0.67 {I7}                                                
-189HG  L   901.02+X24 (15/2-)                                               H   
+189HG cL E$x=80 keV {I30} (2001Sc41,2017Au03)                                   
+189HG  L 403.3+X   3 17/2+                                                  A   
+189HG  G 403.3     3   100.0  2(E2)                    0.0464                   
+189HG2 G DCO=1.37 3                                                             
+189HGS G  KC=0.0314 5$LC=0.01132 17$MC=0.00282 4                                
+189HGS G  NC=0.000703 10$OC=0.0001235 18$PC=4.13E-6 6                           
+189HG  L 474.10+X  2515/2+                                                      
+189HG  G     474.1 3     1.0  3  D+Q                                            
+189HG2 G DCO=0.67 7                                                             
+189HG  L 901.10+X  25 (15/2-)                                               H   
 189HG  G     901.1 3     1.0  3  D                                              
-189HG cG           DCO=0.70 {I22}                                               
-189HG  L  1029.91+X13 21/2+                                                 A   
-189HG  G     626.8 1   100.0 14 E2                      0.0161                  
-189HGS G KC=0.0122$LC=0.00295                                                   
-189HG4 G K/L=4.0 5                                                              
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.24 {I2}, A{-4}=-0.07 {I2}, pol=0.22 {I7};            
-189HG2cG           DCO=1.26 {I3}                                                
-189HG cG RI$others: 77 {I2} (1983Gu12) and 73 {I7} (1981Bo08)                   
-189HG  L  1110.26+X16 19/2+                                                     
-189HG  G     636.3 2    15.6  5 E2                      0.0156                  
-189HGS G KC=0.0118$LC=0.00283                                                   
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.31 {I4}, A{-4}=-0.10 {I4}, pol=0.43 {I12};           
-189HG2cG           DCO=1.25 {I5}                                                
-189HG cG RI$others: 10 {I1} (1983Gu12) and 14 {I1} (1981Bo08)                   
-189HG  G     707.2 2    13.0  5 M1+E2     0.52   15     0.033  3                
-189HGS G KC=0.0272 22$LC=0.0046 3                                               
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=-0.37 {I4}, A{-4}=0.03 {I5}, pol=-0.07 {I19};          
-189HG2cG           DCO=0.68 {I5}                                                
-189HG cG RI$others: 7 {I2} (1983Gu12) and 12 {I1} (1981Bo08)                    
-189HG  L  1440.04+X20 (19/2-)                                               H   
+189HG2 G DCO=0.70 22                                                            
+189HG  L 1030.2+X   3 21/2+                                                 A   
+189HG  G     626.9 3   100.0 14  Q                                              
+189HG2 G DCO=1.26 3                                                             
+189HG  L 1110.4+X   3 19/2+                                                     
+189HG  G     636.3 3    15.6  5  Q                                              
+189HG2 G DCO=1.25 5                                                             
+189HG  G     707.1 3    13.0  5  D+Q                                            
+189HG2 G DCO=0.68 5                                                             
+189HG  L 1440.2+X   3 (19/2-)                                               H   
 189HG  G     539.1 3     0.6  2                                                 
 189HG  G    1036.9 3     3.7  5  D                                              
-189HG cG           DCO=0.81 {I11}                                               
-189HG  L  1691.05+X1721/2-                                                  E   
-189HG  G     251.0 3     1.2  3                                                 
-189HG cG           DCO=0.80 {I12}                                               
-189HG  G     580.8 2    21.7  5 E1                                              
-189HGS G CC=0.00656$KC=0.00543$LC=0.00085                                       
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=-0.17 {I3}, A{-4}=-0.08 {I4}, pol=0.18 {I13};          
-189HG2cG           DCO=0.70 {I6}                                                
-189HG cG RI$others: 11 {I3} (1983Gu12) and 27 {I3} (1981Bo08)                   
-189HG  G     661.0 2    22.4  8 E1                                              
-189HGS G CC=0.00506$KC=0.00420$LC=0.00065                                       
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.09 {I3}, A{-4}=-0.03 {I3}, pol=-0.65 {I17};          
-189HG2cG           DCO=1.33 {I5}                                                
-189HG cG RI$others: 13 {I2} (1983Gu12) and 13 {I1} (1981Bo08)                   
-189HG  L  1762.89+X1625/2+                                                  A   
-189HG  G     733.0 1    64.0 14 E2                      0.0115                  
-189HGS G KC=0.0089$LC=0.00194                                                   
-189HG4 G K/L=4 1                                                                
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.20 {I2}, A{-4}=-0.13 {I2}, pol=0.43 {I10};           
-189HG2cG           DCO=1.40 {I3}                                                
-189HG cG RI$others: 50 {I2} (1983Gu12) and 43 {I4} (1981Bo08)                   
-189HG  L  1916.88+X1825/2-                                                  E   
-189HG  G     154.1 3     0.6  2  D                                          P   
-189HG cG           DCO=0.76 {I14}                                               
-189HG  G     225.8 1    35.4  5 E2                      0.263                   
-189HGS G KC=0.127$LC=0.102$MC=0.0260$NC+=0.00811                                
-189HG4 G K/L=1.1 3                                                              
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.26 {I2}, A{-4}=-0.14 {I2}, pol=0.35 {I8};            
-189HG2cG           DCO=1.12 {I3}                                                
-189HG cG RI$others: 28 {I1} (1983Gu12) and 27 {I3} (1981Bo08)                   
-189HG  L   1976.1+X 323/2-                                                  D   
-189HG  G     946.3 3     7.9  4 (E1)                                            
-189HGS G CC=0.00256$KC=0.00213$LC=0.00032                                       
-189HG3 G FLAG=A                                                                 
-189HG cG           A{-2}=-0.46 {I4};                                            
-189HG2cG           DCO=0.75 {I8}                                                
-189HG cG RI$others: 5 {I2} (1983Gu12)                                           
-189HG  L   2034.3+X 3 (23/2-)                                               H   
+189HG2 G DCO=0.81 11                                                            
+189HG  L 1691.2+X   321/2-                                                  E   
+189HG  G     251.0 3     1.2  3  D                                              
+189HG2 G DCO=0.80 12                                                            
+189HG  G     580.8 2    21.7  5  D                                              
+189HG2 G DCO=0.70 6                                                             
+189HG  G     661.0 3    22.4  8 D                                               
+189HG2 G DCO=1.33 5                                                             
+189HG cG M$|DJ=0 transition                                                     
+189HG  L 1763.2+X   425/2+                                                  A   
+189HG  G     733.0 3    64.0 14  Q                                              
+189HG2 G DCO=1.40 3                                                             
+189HG  L 1917.3+X   425/2-                                                  E   
+189HG  G     154.1 3     0.6  2 (D)                                             
+189HG2 G DCO=0.76 14                                                            
+189HG cG M$|DJ=0 transition                                                     
+189HG  G 226.1     3    35.4  5(E2)                    0.259                    
+189HG2 G DCO=1.12 3                                                             
+189HGS G  KC=0.1257 18$LC=0.0997 15$MC=0.0256 4                                 
+189HGS G  NC=0.00637 10$OC=0.001082 17$PC=1.580E-5 23                           
+189HG  L 1976.4+X   423/2-                                                  D   
+189HG  G     946.2 3     7.9  4  D                                              
+189HG2 G DCO=0.75 8                                                             
+189HG  L 2034.5+X   4 (23/2-)                                               H   
 189HG  G     594.3 3     4.0  6                                                 
 189HG  G    1004.3 3     2.6  9  D                                              
-189HG cG           DCO=0.64 {I15}                                               
-189HG  L  2220.40+X25 (27/2-)                                               D   
-189HG  G     244.4 3     6.1  2  Q                                          A   
-189HGS G KC=0.104$LC=0.0736$MC=0.0188$NC+=0.00587                               
-189HG cG           DCO=1.12 {I8}                                                
-189HG cG RI$others: 6 {I2} (1983Gu12)                                           
-189HG  G     457.6 3     8.9  5 (E1)                    0.0108                  
-189HGS G KC=0.0089$LC=0.00141$MC=0.00033$NC+=0.00010                            
-189HG3 G FLAG=A                                                                 
-189HG cG           A{-2}=-0.30 {I10};                                           
-189HG2cG           DCO=0.67 {I6}                                                
-189HG cG RI$other: 8 {I1} (1983Gu12)                                            
-189HG  L   2235.9+X 3 (29/2-)                                                   
-189HG  G     319.1 3     2.8  2  Q                                              
-189HGS G KC=0.0548$LC=0.0262$MC=0.00663$NC+=0.00207                             
-189HG cG           DCO=1.53 {I9}                                                
-189HG  L   2244.6+X 3 (29/2-)                                                   
-189HG  G     327.9 3     2.8  2  Q                                              
-189HGS G KC=0.0514$LC=0.0237$MC=0.00599$NC+=0.00187                             
-189HG cG           DCO=1.43 {I6}                                                
-189HG  L  2252.93+X2029/2-                                                  E   
-189HG  G     336.0 1    23.9  5 E2                      0.0774                  
-189HGS G KC=0.0485$LC=0.0217$MC=0.00547$NC+=0.00171                             
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.27 {I4}, A{-4}=-0.12 {I4}, pol=0.44 {I9};            
-189HG2cG           DCO=1.44 {I4}                                                
-189HG cG RI$others: 16 {I1} (1983Gu12) and 15 {I2} (1981Bo08)                   
-189HG  L  2477.02+X1929/2+                                                  B   
-189HG  G     714.1 1    37.9  7 E2                      0.0121                  
-189HGS G KC=0.0094$LC=0.00208                                                   
-189HG4 G K/L=4 1                                                                
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.18 {I2}, A{-4}=-0.05 {I2}, pol=0.30 {I10};           
-189HG2cG           DCO=1.26 {I3}                                                
-189HG cG RI$others: 23 {I2} (1983Gu12) and 30 {I3} (1981Bo08)                   
-189HG  L   2616.1+X 329/2+                                                  A   
-189HG  G     853.4 3     7.0  5 E2                                              
-189HGS G CC=0.0084$KC=0.00660$LC=0.00133                                        
-189HG3 G FLAG=AB                                                                
-189HG cG           K(853)/K(733)=0.7 {I1}, deduced from ce-ce coincidence       
-189HG2cG intensities in the ce(L)(59 keV) gate (1983Gu12)                       
-189HG cG           DCO=1.44 {I12}                                               
-189HG cG RI$others: 6 {I2} (1983Gu12)                                           
-189HG  L   2674.3+X 333/2+                                                  B   
-189HG  G       58.8 5  0.13  LT E2                       62.9               B   
-189HGS G LC=46.9$MC=12.2$NC+=3.77                                               
-189HG4 G (L1+L2)/L3=1.0 5                                                       
-189HG cG E,RI$observed in 1983Gu12 only. other: E|g=57.7 (1994Be27) referred    
-189HG2cG from |g-energies of other transitions.                                 
-189HG  G     197.2 2    14.1  3 E2                      0.416                   
-189HGS G KC=0.177$LC=0.179$MC=0.0460$NC+=0.0143                                 
-189HG4 G K/L=1.0 1                                                              
-189HG3 G FLAG=AB                                                                
-189HG cG           A{-2}=0.23 {I10}, A{-4}=0.04 {I10};                          
-189HG2cG           DCO=1.24 {I7}                                                
-189HG cG RI$other: 14 {I2} (1983Gu12)                                           
-189HG  L   2675.6+X 4 (25/2-)                                               H   
+189HG2 G DCO=0.64 15                                                            
+189HG  L 2220.9+X   4 (27/2-)                                               D   
+189HG  G 244.5     3     6.1  2(E2)                    0.200                    
+189HG2 G DCO=1.12 8                                                             
+189HGS G  KC=0.1038 15$LC=0.0726 11$MC=0.0186 3                                 
+189HGS G  NC=0.00462 7$OC=0.000788 12$PC=1.312E-5 19                            
+189HG  G     457.7 3     8.9  5  D                                              
+189HG2 G DCO=0.67 6                                                             
+189HG  L 2236.4+X   5 (29/2-)                                                   
+189HG  G 319.1     3     2.8  2(E2)                    0.0888                   
+189HG2 G DCO=1.53 9                                                             
+189HGS G  KC=0.0544 8$LC=0.0259 4$MC=0.00656 10                                 
+189HGS G  NC=0.001633 24$OC=0.000283 4$PC=7.04E-6 10                            
+189HG  L 2245.2+X   5 (29/2-)                                                   
+189HG  G 327.9     3     2.8  2(E2)                    0.0821                   
+189HG2 G DCO=1.43 6                                                             
+189HGS G  KC=0.0509 8$LC=0.0235 4$MC=0.00592 9                                  
+189HGS G  NC=0.001475 22$OC=0.000256 4$PC=6.61E-6 10                            
+189HG  L 2253.7+X   429/2-                                                  E   
+189HG  G 336.4     3    23.9  5(E2)                    0.0763                   
+189HG2 G DCO=1.44 4                                                             
+189HGS G  KC=0.0479 7$LC=0.0214 3$MC=0.00539 8                                  
+189HGS G  NC=0.001342 20$OC=0.000233 4$PC=6.23E-6 9                             
+189HG  L 2477.6+X   529/2+                                                  B   
+189HG  G     714.2 3    37.9  7 Q                                               
+189HG2 G DCO=1.26 3                                                             
+189HG  L 2616.7+X   529/2+                                                  A   
+189HG  G     853.7 3     7.0  5  Q                                              
+189HG2 G DCO=1.44 12                                                            
+189HG  L 2674.7+X   533/2+                                                  B   
+189HG  G 57.7                  [E2]                    67.9                    S
+189HGS G  LC=50.8 8$MC=13.25 19                                                 
+189HGS G  NC=3.28 5$OC=0.541 8$PC=0.000693 10                                   
+189HG  G 197.2     3    14.1  3(E2)                    0.410                    
+189HG2 G DCO=1.24 7                                                             
+189HGS G  KC=0.175 3$LC=0.176 3$MC=0.0455 7                                     
+189HGS G  NC=0.01131 18$OC=0.00191 3$PC=2.19E-5 4                               
+189HG  L 2675.8+X   5 (25/2-)                                               H   
 189HG  G     641.3 3     3.4  3  D                                              
-189HG cG           DCO=0.73 {I18}                                               
-189HG  L   2682.0+X 4 (29/2+)                                                   
+189HG2 G DCO=0.73 18                                                            
+189HG  L 2682.3+X   5 (29/2+)                                                   
 189HG  G     919.1 3     4.2  5  Q                                              
-189HG cG           DCO=1.33 {I11}                                               
-189HG  L   2686.0+X 3 (31/2-)                                               D   
+189HG2 G DCO=1.33 11                                                            
+189HG  L 2686.6+X   5 (31/2-)                                               D   
 189HG  G     432.9 3     1.3  2  D+Q                                            
-189HG cG           DCO=0.91 {I8}                                                
-189HG  G     465.7 2    10.4  6 (E2)                    0.0323                  
-189HGS G KC=0.0229$LC=0.00715$MC=0.00176$NC+=0.00055                            
-189HG3 G FLAG=A                                                                 
-189HG cG           A{-2}=0.33 {I6};                                             
-189HG2cG           DCO=1.43 {I5}                                                
-189HG cG RI$other: 15 {I2} (1983Gu12)                                           
-189HG  L   2821.2+X 333/2-                                                  E   
-189HG  G     568.2 2    14.5  5 (E2)                    0.0201                  
-189HGS G KC=0.0149$LC=0.00390                                                   
-189HG cG E$weighted average of values from 1994Be27 and 1983Gu12.               
-189HG2cG This transition was reported as 565.5 keV by 1981Bo08 with             
-189HG3cG A{-2}=0.02 {I10}, A{-4}=-0.05 {I10}, and pol=-0.12 {I19}.              
-189HG4cG The evaluator assumes the energy was misprinted.                       
-189HG cG           A{-2}=0.12 {I4};                                             
-189HG2cG           DCO=1.37 {I5}                                                
-189HG cG RI$others: 13 {I3} (1983Gu12) and 7 {I1} (1981Bo08)                    
-189HG  L   2947.3+X 3 (31/2-)                                                   
+189HG2 G DCO=0.91 8                                                             
+189HG  G 465.7     3    10.4  6(E2)                    0.0321                   
+189HG2 G DCO=1.43 5                                                             
+189HG  L 2821.9+X   533/2-                                                  E   
+189HG  G 568.2     3    14.5  5(E2)                    0.0199                   
+189HG2 G DCO=1.37 5                                                             
+189HG  L 2947.9+X   5 (31/2-)                                                   
 189HG  G     331.5 3     0.9  2  D                                              
-189HG cG           DCO=0.66 {I26}                                               
+189HG2 G DCO=0.66 26                                                            
 189HG  G     470.0 3     1.3  3  D                                              
-189HG cG           DCO=0.65 {I24}                                               
-189HG  L   2949.1+X 3 (33/2-)                                               F   
+189HG2 G DCO=0.65 24                                                            
+189HG  L 2949.7+X   4 (33/2-)                                               F   
 189HG  G     696.0 3     2.7  3  Q                                              
-189HG cG           DCO=1.41 {I11}                                               
-189HG  G     704.6 3     3.5  3  Q                                              
-189HG3 G FLAG=AP                                                                
-189HG cG           DCO=1.44 {I5}                                                
-189HG cG RI$others: 5 {I2} (1983Gu12)                                           
+189HG2 G DCO=1.41 11                                                            
+189HG  G     704.5 3     3.5  3  Q                                              
+189HG2 G DCO=1.44 5                                                             
 189HG  G     713.3 3     3.4  3  Q                                              
-189HG cG           DCO=1.35 {I7}                                                
-189HG  L   3123.4+X 4 (33/2+)                                               C   
-189HG  G     441.4 3     0.5  2  Q                                             ?
-189HG cG           DCO=1.19 {I16}                                               
-189HG  G     646.4 3     8.4  4  Q                                              
-189HG3 G FLAG=A                                                                 
-189HG cG           DCO=1.37 {I4}                                                
-189HG cG RI$other: 8 {I1} (1983Gu12)                                            
-189HG  L   3153.6+X 437/2+                                                  B   
-189HG  G     479.3 2    13.6  5  Q                                              
-189HG3 G FLAG=A                                                                 
-189HGF G FL=2674.3+X                                                            
-189HG cG           A{-2}=0.40 {I10}, A{-4}=0.00 {I10};                          
-189HG2cG           DCO=1.40 {I3}                                                
-189HG cG RI$others: 12 {I2} (1983Gu12) and 8 {I1} (1981Bo08)                    
-189HG  L   3307.1+X 4 (33/2+)                                                   
+189HG2 G DCO=1.35 7                                                             
+189HG  L 3123.9+X   6 (33/2+)                                               C   
+189HG  G 441.4     3     0.5  2(E2)                    0.0367                  ?
+189HG2 G DCO=1.19 16                                                            
+189HG  G     646.3 3     8.4  4  Q                                              
+189HG2 G DCO=1.37 4                                                             
+189HG  L 3154.4+X   637/2+                                                  B   
+189HG  G 479.7     3    13.6  5(E2)                    0.0298                   
+189HGF G FL=2674.7+X                                                            
+189HG2 G DCO=1.40 3                                                             
+189HG  L 3307.7+X   6 (33/2+)                                                   
 189HG  G     830.1 3     1.6  2  Q                                              
-189HG cG           DCO=1.62 {I26}                                               
-189HG  L   3343.8+X 4 (35/2-)                                               D   
+189HG2 G DCO=1.62 26                                                            
+189HG  L 3344.4+X   5 (35/2-)                                               D   
 189HG  G     657.8 3     8.8  5  Q                                              
-189HG3 G FLAG=A                                                                 
-189HG cG           A{-2}=0.41 {I6}, A{-4}=-0.16 {I8};                           
-189HG2cG           DCO=1.38 {I11}                                               
-189HG cG RI$other: 9 {I1} (1983Gu12)                                            
-189HG  L   3400.3+X 3(33/2+)                                                A   
+189HG2 G DCO=1.38 11                                                            
+189HG  L 3400.9+X   5(33/2+)                                                A   
 189HG  G     784.0 3     0.9  3  Q                                              
-189HG cG           DCO=1.39 {I15}                                               
-189HG  G     923.5 3     0.6  2  Q                                              
-189HG cG           DCO=0.85 {I31}                                               
-189HG  L   3439.2+X 4(37/2-)                                                G   
+189HG2 G DCO=1.39 15                                                            
+189HG  G     923.5 3     0.6  2  (Q)                                            
+189HG2 G DCO=0.85 31                                                            
+189HG  L 3439.9+X   6(37/2-)                                                G   
 189HG  G     618.0 3     0.5  2  Q                                              
-189HG cG           DCO=1.41 {I14}                                               
-189HG  L   3449.2+X 4(37/2-)                                                    
+189HG2 G DCO=1.41 14                                                            
+189HG  L 3449.9+X   6(37/2-)                                                    
 189HG  G     628.0 3     0.5  3                                                 
-189HG  L   3467.0+X 3 (37/2-)                                               F   
-189HG  G     517.9 3     8.5  7 (E2)                    0.0250                  
-189HGS G KC=0.0182$LC=0.00514                                                   
-189HG3 G FLAG=AP                                                                
-189HG cG           A{-2}=0.40 {I20};                                            
-189HG2cG           DCO=1.39 {I5}                                                
-189HG cG RI$other: 6 {I2} (1983Gu12)                                            
+189HG  L 3467.6+X   5 (37/2-)                                               F   
+189HG  G 517.8     3     8.5  7(E2)                    0.0248                   
+189HG2 G DCO=1.39 5                                                             
 189HG  G     645.8 3     0.5  2  Q                                              
-189HG cG           DCO=1.63 {I20}                                               
-189HG  L   3540.6+X 437/2-                                                  E   
-189HG  G     719.4 3     8.4  6  Q                                              
-189HG3 G FLAG=A                                                                 
-189HG cG           DCO=1.48 {I6}                                                
-189HG cG RI$others: 7 {I2} (1983Gu12)                                           
-189HG  L   3793.1+X 5 (37/2+)                                               C   
-189HG  G     669.7 3     3.7  3  Q                                              
-189HG3 G FLAG=A                                                                 
-189HG cG           DCO=1.39 {I10}                                               
-189HG cG RI$others: 4 {I2} (1983Gu12)                                           
-189HG  L   3826.0+X 5 (37/2+)                                                   
+189HG2 G DCO=1.63 20                                                            
+189HG  L 3541.2+X   537/2-                                                  E   
+189HG  G     719.3 3     8.4  6  Q                                              
+189HG2 G DCO=1.48 6                                                             
+189HG  L 3793.7+X   6 (37/2+)                                               C   
+189HG  G     669.8 3     3.7  3  Q                                              
+189HG2 G DCO=1.39 10                                                            
+189HG  L 3826.5+X   6 (37/2+)                                                   
 189HG  G     702.6 3     4.4  3  Q                                              
-189HG cG           DCO=1.49 {I9}                                                
-189HG  L   3875.4+X 541/2+                                                  B   
+189HG2 G DCO=1.49 9                                                             
+189HG  L 3876.2+X   741/2+                                                  B   
 189HG  G     721.8 3     6.8  5  Q                                              
-189HG3 G FLAG=A                                                                 
-189HG cG           DCO=1.41 {I10}                                               
-189HG cG RI$others: 7 {I2} (1983Gu12)                                           
-189HG  L   3992.4+X 5 (39/2-)                                               D   
+189HG2 G DCO=1.41 10                                                            
+189HG  L 3992.9+X   6 (39/2-)                                               D   
 189HG  G     648.5 3     5.5  4  Q                                              
-189HG cG           DCO=1.36 {I5}                                                
-189HG  L   4062.7+X 5(41/2+)                                                    
+189HG2 G DCO=1.36 5                                                             
+189HG  L 4063.5+X   7(41/2+)                                                    
 189HG  G     909.1 3     0.8  3  Q                                              
-189HG cG           DCO=1.09 {I14}                                               
-189HG  L   4172.6+X 4 (41/2-)                                               E   
+189HG2 G DCO=1.09 14                                                            
+189HG  L 4173.2+X   5 (41/2-)                                               E   
 189HG  G     632.0 3     0.8  2  Q                                              
-189HG cG           DCO=1.37 {I11}                                               
+189HG2 G DCO=1.37 11                                                            
 189HG  G     705.7 3     3.9  3  Q                                              
-189HG cG           DCO=1.44 {I5}                                                
-189HG  L   4227.7+X 4 (41/2-)                                               F   
+189HG2 G DCO=1.44 5                                                             
+189HG  L 4228.3+X   5 (41/2-)                                               F   
 189HG  G     687.1 3     0.5  2  Q                                              
-189HG cG           DCO=1.24 {I15}                                               
+189HG2 G DCO=1.24 15                                                            
 189HG  G     760.8 3     1.9  4  Q                                              
-189HG cG           DCO=1.38 {I9}                                                
-189HG  L   4237.2+X 4(41/2-)                                                G   
+189HG2 G DCO=1.38 9                                                             
+189HG  L 4237.9+X   6(41/2-)                                                G   
 189HG  G     788.0 3     1.1  3  Q                                              
-189HG cG           DCO=1.68 {I10}                                               
+189HG2 G DCO=1.68 10                                                            
 189HG  G     798.0 3     1.1  3  Q                                              
-189HG cG           DCO=1.64 {I13}                                               
-189HG  L   4329.0+X 5 (41/2+)                                               C   
-189HG  G     503.0 3     1.8  4  Q                                              
-189HG cG           DCO=1.41 {I12}                                               
-189HG  G     535.8 3     1.1  2  Q                                              
-189HG cG           DCO=1.41 {I12}                                               
-189HG  L   4438.4+X 6 (41/2+)                                                   
+189HG2 G DCO=1.64 13                                                            
+189HG  L 4329.5+X   6 (41/2+)                                               C   
+189HG  G 503.0     3     1.8  4(E2)                    0.0265                   
+189HG2 G DCO=1.41 12                                                            
+189HG  G 535.8     3     1.1  2(E2)                    0.0228                   
+189HG2 G DCO=1.41 12                                                            
+189HG  L 4439.0+X   7 (41/2+)                                                   
 189HG  G     645.3 3     1.1  3  Q                                              
-189HG cG           DCO=1.37 {I7}                                                
-189HG  L   4479.3+X 6 (43/2-)                                               D   
-189HG  G     486.9 3     2.7  2  Q                                              
-189HG cG           DCO=1.46 {I9}                                                
-189HG  L   4517.2+X 5(43/2-)                                                    
+189HG2 G DCO=1.37 7                                                             
+189HG  L 4479.8+X   7 (43/2-)                                               D   
+189HG  G 486.9     3     2.7  2(E2)                    0.0287                   
+189HG2 G DCO=1.46 9                                                             
+189HG  L 4517.9+X   6(43/2-)                                                    
 189HG cL J$from figure 1 of 1994Be27. J|p=(43/2+) in table 1 of 1994Be27        
 189HG2cL seems a misprint                                                       
 189HG  G     280.0 3     1.7  2  D                                              
-189HG cG           DCO=0.69 {I10}                                               
-189HG  L   4549.7+X 5(39/2-)                                                    
+189HG2 G DCO=0.69 10                                                            
+189HG  L 4550.3+X   6(39/2-)                                                    
 189HG cL J$from figure 1 of 1994Be27. J=(37/2) in table 1 of 1994Be27           
 189HG  G     557.3 3     0.5  2                                                 
 189HG  G    1205.9 3     1.3  4                                                 
-189HG cG           DCO=0.82 {I16}                                               
-189HG  L   4700.6+X 5 (45/2-)                                               E   
-189HG  G     528.0 3     0.5  2  Q                                              
-189HGS G KC=0.0174$LC=0.00485                                                   
-189HG cG           DCO=1.12 {I12}                                               
-189HG  L   4713.1+X 645/2+                                                  B   
+189HG2 G DCO=0.82 16                                                            
+189HG  L 4701.2+X   6 (45/2-)                                               E   
+189HG  G 528.0     3     0.5  2(E2)                    0.0236                   
+189HG2 G DCO=1.12 12                                                            
+189HG  L 4713.9+X   845/2+                                                  B   
 189HG  G     837.7 3     2.1  5  Q                                              
-189HG3 G FLAG=AP                                                                
-189HG cG           DCO=1.39 {I9}                                                
-189HG cG RI$other: 6 {I2} (1983Gu12)                                            
-189HG  L   4760.6+X 5(45/2-)                                                G   
+189HG2 G DCO=1.39 9                                                             
+189HG  L 4761.3+X   6(45/2-)                                                G   
 189HG  G     243.4 3     1.6  2  D                                              
-189HG cG           DCO=0.68 {I8}                                                
-189HG  G     523.4 3     1.0  2  Q                                              
-189HG cG           DCO=0.99 {I14}                                               
-189HG  L   4869.6+X 6 (45/2+)                                                   
+189HG2 G DCO=0.68 8                                                             
+189HG  G 523.4     3     1.0  2(E2)                    0.0241                   
+189HG2 G DCO=0.99 14                                                            
+189HG  L 4870.4+X   8 (45/2+)                                                   
 189HG  G     994.2 3     0.9  3  Q                                              
-189HG cG           DCO=1.53 {I15}                                               
-189HG  L   4960.4+X 6(43/2-)                                                    
+189HG2 G DCO=1.53 15                                                            
+189HG  L 4960.9+X   7(43/2-)                                                    
 189HG  G     968.0 3     0.7  3                                                 
-189HG  L   5002.2+X 6 (45/2+)                                               C   
+189HG  L 5002.7+X   7 (45/2+)                                               C   
 189HG  G     673.2 3     1.2  3  Q                                              
-189HG cG           DCO=1.41 {I28}                                               
-189HG  L   5035.7+X 4(45/2-)                                                F   
+189HG2 G DCO=1.41 28                                                            
+189HG  L 5036.3+X   6(45/2-)                                                F   
 189HG  G     808.0 3     0.6  2                                                 
 189HG  G     863.1 3     0.6  2  Q                                              
-189HG cG           DCO=1.46 {I19}                                               
-189HG  L   5117.7+X 7 (47/2-)                                               D   
+189HG2 G DCO=1.46 19                                                            
+189HG  L 5118.2+X   7 (47/2-)                                               D   
 189HG  G     638.4 3     0.7  2  Q                                              
-189HG cG           DCO=1.45 {I14}                                               
-189HG  L   5544.5+X 7 (47/2+)                                               C   
+189HG2 G DCO=1.45 14                                                            
+189HG  L 5545.0+X   8 (47/2+)                                               C   
 189HG cL J$|p=+ from figure 1 of 1994Be27; |p=- in table 1 of 1994Be27          
 189HG2cL seems a misprint                                                       
 189HG  G     542.3 3     0.9  2  D                                              
-189HG cG           DCO=0.74 {I10}                                               
-189HG  L   5583.1+X 749/2+                                                  B   
+189HG2 G DCO=0.74 10                                                            
+189HG  L 5583.9+X   849/2+                                                  B   
 189HG  G     870.0 3     0.7  2  Q                                              
-189HG cG           DCO=1.32 {I8}                                                
-189HG  L   5702.4+X 6(49/2-)                                                G   
+189HG2 G DCO=1.32 8                                                             
+189HG  L 5703.1+X   7(49/2-)                                                G   
 189HG  G     941.8 3     1.4  3  Q                                              
-189HG cG           DCO=1.20 {I10}                                               
-189HG  L   5899.7+X 5(49/2-)                                                F   
+189HG2 G DCO=1.20 10                                                            
+189HG  L 5900.3+X   6(49/2-)                                                F   
 189HG  G     864.0 3     0.5  2  Q                                              
-189HG cG           DCO=1.46 {I19}                                               
-189HG  L   5952.2+X 7(51/2-)                                                D   
+189HG2 G DCO=1.46 19                                                            
+189HG  L 5952.7+X   8(51/2-)                                                D   
 189HG  G     834.5 3     0.8  2  Q                                              
-189HG cG           DCO=1.00 {I12}                                               
-189HG  L   6535.6+X 7(53/2+)                                                B   
+189HG2 G DCO=1.00 12                                                            
+189HG  L 6536.4+X   9(53/2+)                                                B   
 189HG  G     952.5 3     0.5  2  Q                                              
-189HG cG           DCO=0.91 {I20}                                               
-189HG  L   6819.7+X 8(55/2-)                                                D   
+189HG2 G DCO=0.91 20                                                            
+189HG  L 6820.2+X   9(55/2-)                                                D   
 189HG  G     867.5 3     0.5  2  Q                                              
-189HG cG           DCO=1.40 {I23}                                               
+189HG2 G DCO=1.40 23                                                            
+                                                                                
+189HG    175LU(19F,5NG)                1981BO08                  201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG c  1981Bo08: {+175}Lu({+19}F,5n|g), E({+19}F)=100 MeV. Measured           
+189HG2c  E|g, I|g, |g|g, |g(|q), |g(lin pol) using two Ge(Li) detectors.        
+189HG3c  A total of 14 |g rays reported                                         
+189HG CG CC$FROM BrIcc code (2008Ki07), "Frozen Orbitals" appr.                 
+189HG cL E$From least-squares fit to E|g values                                 
+189HG cL J$As proposed by 1981Bo08 based on |g(|q), |g(lin pol) and band        
+189HG2cL assignments                                                            
+189HG CL BAND(A)$Band based on 13/2+                                            
+189HG cL BAND(B)$Band based on 21/2-                                            
+189HG PN                                                                     5  
+189HG  L     0.0+X   13/2+                                                  A   
+189HG DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+189HG cL E$x=80 keV {I30} (2001Sc41,2017Au03)                                   
+189HG  L 403.0+X   2 17/2+                                                  A   
+189HG  G 403.0     2   100     E2                      0.0465                   
+189HG2 G A2=+0.20 2 $ A4=-0.08 2                                                
+189HGS G  KC=0.0315 5$LC=0.01135 16$MC=0.00283 4                                
+189HGS G  NC=0.000705 10$OC=0.0001239 18$PC=4.14E-6 6                           
+189HG cG $Pol=+0.25 {I8}                                                        
+189HG  L 473.89+X  1815/2+                                                      
+189HG  G 473.9     2     15   2M1+E2     -0.11   7     0.1048 21                
+189HG2 G A2=-0.79 3$ A4=+0.06 3                                                 
+189HGS G  KC=0.0862 18$LC=0.01425 25$MC=0.00331 6                               
+189HGS G  NC=0.000830 15$OC=0.000157 3$PC=1.206E-5 25                           
+189HG cG $Pol=-0.07 {I10}                                                       
+189HG  L 1029.87+X 23 21/2+                                                 A   
+189HG  G 626.8     2   73    7 E2                      0.01594                  
+189HG2 G A2=+0.24 2 $ A4=-0.07 2                                                
+189HG cG $Pol=+0.22 {I7}                                                        
+189HG  L 1110.18+X 20 19/2+                                                     
+189HG  G 636.3     2    14    2E2                      0.01542                  
+189HG2 G A2=+0.31 4 $ A4=-0.10 4                                                
+189HG cG $Pol=+0.43 {I12}                                                       
+189HG  G 707.2     2    12    1M1+E2     -0.52   15    0.0318 25                
+189HG2 G A2=-0.37 4 $ A4=+0.03 5                                                
+189HG cG $Pol=-0.07 {I19}                                                       
+189HG  L 1690.92+X 2421/2-                                                  B   
+189HG  G 580.8     2    27    3E1                      0.00652                  
+189HG2 G A2=-0.17 3 $ A4=-0.08 4                                                
+189HG cG $Pol=+0.18 {I13}                                                       
+189HG  G 661.0     2    13    1E1                      0.00504                  
+189HG2 G A2=+0.09 3 $ A4=-0.03 3                                                
+189HG cG $Pol=-0.65 {I17}                                                       
+189HG  L 1763.0+X   325/2+                                                  A   
+189HG  G 733.1     2  43     4 E2                      0.01135                  
+189HG2 G A2=+0.20 2 $ A4=-0.13 2                                                
+189HG cG $Pol=+0.43 {I10}                                                       
+189HG  L 1916.6+X   325/2-                                                  B   
+189HG  G 225.7     2    27    3E2                      0.260                    
+189HG2 G A2=+0.26 2 $ A4=-0.14 2                                                
+189HGS G  KC=0.1263 18$LC=0.1004 15$MC=0.0258 4                                 
+189HGS G  NC=0.00642 10$OC=0.001090 16$PC=1.587E-5 23                           
+189HG cG $Pol=+0.35 {I8}                                                        
+189HG cG E$from level-scheme Fig. 3 in 1981Bo08. E|g=255.7 in authors' Table 1  
+189HG2cG seems a misprint                                                       
+189HG  L 2252.5+X   429/2-                                                  B   
+189HG  G 335.9     2    15    2E2                      0.0766                   
+189HG2 G A2=+0.27 4 $ A4=-0.12 4                                                
+189HGS G  KC=0.0481 7$LC=0.0215 3$MC=0.00542 8                                  
+189HGS G  NC=0.001349 20$OC=0.000234 4$PC=6.25E-6 9                             
+189HG cG $Pol=+0.44 {I9}                                                        
+189HG  L 2477.1+X   429/2+                                                  A   
+189HG  G 714.1     2    30    3E2                      0.01200                  
+189HG2 G A2=+0.18 2 $ A4=-0.05 2                                                
+189HG cG $Pol=+0.30 {I10}                                                       
+189HG  L 2674.3+X   5 (33/2+)                                               A   
+189HG  G 197.2     2           [E2]                    0.410                    
+189HGS G  KC=0.1753 25$LC=0.176 3$MC=0.0455 7                                   
+189HGS G  NC=0.01131 17$OC=0.00191 3$PC=2.19E-5 4                               
+189HG cG E$mixed with line from {+19}F                                          
+189HG  L 2818.0+X   5 (33/2-)                                               B  ?
+189HG  G     565.5 2    7     1 [E2]                    0.0201                  
+189HG cG E$568.2 in Adopted dataset                                             
+189HG2 G A2=+0.02 10$ A4=-0.05 10                                               
+189HG cG $Pol=-0.12 {I19}                                                       
+189HG  L 3153.5+X   5 (37/2+)                                               A   
+189HG  G     479.2 2    8     1                                                 
+189HGF G FL=2674.3+X                                                            
+                                                                                
+189HG    181TA(14N,6NG)                1983GU12                  201704   201704
+189HG  H TYP=FUL$AUT=T.D. JOHNSON, BALRAJ SINGH$CIT=NDS 142, 1 (2017)$          
+189HG2 H CUT=15-Apr-2017$                                                       
+189HG c  1983Gu12: {+181}Ta({+14}N,6n|g), E({+14}N)=90-110 MeV. Measured        
+189HG2c  E|g, I|g, |g|g, |g(|q), ce-ce coincidence. NaI, Ge detectors for       
+189HG3c  |g-measurements; a spectrometer with a superconducting solenoid        
+189HG4c  electron transporter and two Si(Li) detectors                          
+189HG5c  for electron measurements. A total of 28 |g rays were reported         
+189HG cG $Experimental internal conversion electron data such as K/L ratios     
+189HG2cG are from 1983Gu12 deduced from their (ce)(ce) coincidence experiment   
+189HG cG E$1983Gu12 state an uncertainty of 0.2 keV for most |g rays, rising to 
+189HG2cG 0.6 keV for the weakest ones. Evaluators assign 0.2 keV for I|g|>10,   
+189HG3cG 0.4 keV for I|g=5-9 and 0.6 keV for I|g<5                              
+189HG CG CC$FROM BrIcc code (2008Ki07), "Frozen Orbitals" appr.                 
+189HG cG M$For stretched quadrupole transitions, (E2) is assigned here for      
+189HG2cG E|g<600 keV based on assumed level half-life <20 ns (typical           
+189HG3cG coincidence resolving time) and RUL for E2 and M2                      
+189HG cG E(X)$Ordering of the 704.8-518.2 |g cascade is reversed                
+189HG2cG as well as built on another level in 1994Be27 and Adopted Levels       
+189HG cL $There are some differences in the level scheme presented by 1983Gu12  
+189HG2cL and the adopted level scheme from {+160}Gd({+34}S,5n|g) (1994Be27). For
+189HG3cL example the 704.8-518.2 cascade is reversed in 1994Be27 and also there 
+189HG4cL is another transition connecting this cascade to the band based        
+189HG5cL on 21/2-                                                               
+189HG cL E$From least-squares fit to E|g values                                 
+189HG cL J$As proposed by 1983Gu12 based on |g(|q) data and band assignments    
+189HG CL BAND(A)$Band based on 13/2+                                            
+189HG cL BAND(B)$Band based on 29/2+                                            
+189HG CL BAND(E)$Band based on 21/2-                                            
+189HG CL BAND(D)$Band based on 23/2-                                            
+189HG PN                                                                     5  
+189HG  G    731.5                                                               
+189HG cG E$from the single spectra shown in Fig. 1 in 1983Gu12,                 
+189HG2cG    however, not listed in authors' Table 1                             
+189HG  L     0.0+X   13/2+                                                  A   
+189HG DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+189HG cL E$x=80 keV {I30} (2001Sc41,2017Au03)                                   
+189HG  L 403.00+X  1917/2+                                                  A   
+189HG  G 403.0     2   100    2E2                      0.0465                   
+189HG2 G K/L=2.8 3$ A2=+0.40 5 $ A4=0.00 5                                      
+189HGS G  KC=0.0315 5$LC=0.01135 16$MC=0.00283 4                                
+189HGS G  NC=0.000705 10$OC=0.0001239 18$PC=4.14E-6 6                           
+189HG cG $I|g(142|')/I|g(90|')=1.30 {I4}                                        
+189HG  L 473.8+X    315/2+                                                      
+189HG  G     473.8 4   9     1   D+Q                                            
+189HG2 G A2=-0.75 5 $ A4=+0.39 20                                               
+189HG cG $I|g(142|')/I|g(90|')=0.47 {I9}                                        
+189HG  L 1029.80+X 25 21/2+                                                 A   
+189HG  G 626.8     2    77   2 E2                      0.01594                  
+189HG2 G A2=+0.20 2 $ A4=-0.05 4 $K/L=4.0 5                                     
+189HG cG $I|g(142|')/I|g(90|')=1.37 {I20}                                       
+189HG  L 1110.1+X   3 19/2+                                                     
+189HG  G     636.3 2    10    1  Q                                              
+189HG2 G A2=+0.20 6 $ A4=+0.12 8                                                
+189HG cG $Note that positive A{-4} is inconsistent with stretched quadrupole    
+189HG cG $I|g(142|')/I|g(90|')=1.44 {I25}                                       
+189HG  G     707.1 4     7    2   D+Q                                           
+189HG2 G A2=-0.70 10 $ A4=+0.45 10                                              
+189HG cG $I|g(142|')/I|g(90|')=0.43 {I12}                                       
+189HG  L 1690.8+X   321/2-                                                  E   
+189HG  G     580.7 2    11    2  D                                              
+189HG2 G A2=-0.37 5 $ A4=-0.04 6                                                
+189HG cG $I|g(142|')/I|g(90|')=0.73 {I9}                                        
+189HG  G     661.0 2    13    2  D                                              
+189HG2 G A2=+0.12 4                                                             
+189HG cG $I|g(142|')/I|g(90|')=1.04 {I19}; |DJ=0 transition                     
+189HG  L 1762.8+X   425/2+                                                  A   
+189HG  G 733.0     2    50   2 (E2)                    0.01135                  
+189HG2 G A2=+0.25 2 $ A4=+0.01 2 $ K/L=4 1                                      
+189HG cG $I|g(142|')/I|g(90|')=1.63 {I14}                                       
+189HG  L 1916.7+X   425/2-                                                  E   
+189HG  G 225.9     2   28    1 E2                      0.259                    
+189HG2 G A2=+0.29 6 $ A4=-0.11 3 $ K/L=1.1 3                                    
+189HGS G  KC=0.1260 18$LC=0.1000 15$MC=0.0257 4                                 
+189HGS G  NC=0.00639 10$OC=0.001086 16$PC=1.584E-5 23                           
+189HG cG $I|g(142|')/I|g(90|')=1.23 {I9}                                        
+189HG  L 1976.1+X   523/2-                                                  D   
+189HG  G     946.4 4   5     2   D                                              
+189HG2 G A2=-0.46 4                                                             
+189HG cG $I|g(142|')/I|g(90|')=0.54 {I20}                                       
+189HG  L 2220.4+X   5  27/2-                                                D   
+189HG  G     244.3 4   6     2                                                  
+189HG cG $I|g(142|')/I|g(90|')=1.2 {I7}                                         
+189HG  G     457.5 4    8    1   D                                              
+189HG2 G A2=-0.30 10                                                            
+189HG cG $I|g(142|')/I|g(90|')=0.82 {I20}                                       
+189HG  L 2252.6+X   429/2-                                                  E   
+189HG  G 335.9     2   16    1 (E2)                    0.0766                   
+189HG2 G A2=+0.36 2 $ A4=-0.10 5                                                
+189HGS G  KC=0.0481 7$LC=0.0215 3$MC=0.00542 8                                  
+189HGS G  NC=0.001349 20$OC=0.000234 4$PC=6.25E-6 9                             
+189HG cG $I|g(142|')/I|g(90|')=1.30 {I13}                                       
+189HG  L 2434.9+X   6 29/2-                                                     
+189HG  G 518.2     4   6     2 (E2)                    0.0247               X   
+189HG2 G A2=+0.40 20                                                            
+189HG cG $I|g(142|')/I|g(90|')=1.14 {I37}                                       
+189HG  L 2476.9+X   429/2+                                                  B   
+189HG  G 714.1     2   23    2 (E2)                    0.01200                  
+189HG2 G A2=+0.13 3 $ K/L=4 1                                                   
+189HG cG $I|g(142|')/I|g(90|')=1.07 {I10}                                       
+189HG  L 2615.5+X   529/2+                                                  A   
+189HG  G 852.7     4   6     2 (E2)                    0.00830                  
+189HG cG $K(853)/K(733)=0.7 {I1}, deduced from ce-ce coincidence                
+189HG2cG intensities in the ce(L)(59 keV) gate                                  
+189HG cG $I|g(142|')/I|g(90|')=1.05 {I29}                                       
+189HG  L 2674.3+X   433/2+                                                  B   
+189HG  G 58.8      5   0.080 13 E2                     62     3                 
+189HG cG RI$deduced by evaluators from B(E2)(58.8)/B(E2)(197.4)=1.84 {I18}      
+189HG2cG (1983Gu12)                                                             
+189HG2 G L12/L3=1.0 5                                                           
+189HGS G  LC=46.4 21$MC=12.1 6                                                  
+189HGS G  NC=2.99 14$OC=0.494 22$PC=0.000644 24                                 
+189HG  G 197.4     2    14   2 E2                      0.409                    
+189HG2 G A2=+0.23 10 $ A4=+0.04 10 $ K/L=1.0 1                                  
+189HGS G  KC=0.1749 25$LC=0.175 3$MC=0.0453 7                                   
+189HGS G  NC=0.01126 17$OC=0.00190 3$PC=2.19E-5 4                               
+189HG cG $I|g(142|')/I|g(90|')=1.04 {I11}                                       
+189HG  L 2686.0+X   5  31/2-                                                D   
+189HG  G 465.6     2  15     2 (E2)                    0.0321                   
+189HG2 G A2=+0.33 6                                                             
+189HG cG $I|g(142|')/I|g(90|')=1.26 {I16}                                       
+189HG  L 2820.7+X   533/2-                                                  E   
+189HG  G 568.1     2   13    3 (E2)                    0.0199                   
+189HG2 G A2=+0.12 4                                                             
+189HG cG $I|g(142|')/I|g(90|')=1.19 {I15}                                       
+189HG  L 3123.7+X   6  33/2+                                                    
+189HG  G     646.8 4    8    1   (Q)                                            
+189HG cG $I|g(142|')/I|g(90|')=1.17 {I22}                                       
+189HG  L 3139.7+X   7 (33/2-)                                                   
+189HG  G     704.8 4    5    2                                              X   
+189HG cG $I|g(142|')/I|g(90|')=1.7 {I9}                                         
+189HG  L 3153.5+X   5 (37/2+)                                               B   
+189HG  G 479.2     2  12     2 (E2)                    0.0299                   
+189HGF G FL=2674.3+X                                                            
+189HG2 G A2=+0.40 10 $ A4=0.00 10                                               
+189HG cG $I|g(142|')/I|g(90|')=1.18 {I19}                                       
+189HG  L 3343.8+X   7 (35/2-)                                               D   
+189HG  G     657.8 4    9    1   Q                                              
+189HG2 G A2=+0.41 6 $ A4=-0.16 8                                                
+189HG cG $I|g(142|')/I|g(90|')=1.5 {I5}                                         
+189HG  L 3540.2+X   637/2-                                                  E   
+189HG  G     719.5 4   7     2   (Q)                                            
+189HG cG $I|g(142|')/I|g(90|')=1.12 {I30}                                       
+189HG  L 3793.1+X   8 (37/2+)                                                   
+189HG  G     669.4 6   4     2                                                  
+189HG  L 3875.2+X   641/2+                                                  B   
+189HG  G     721.7 4    7    2   (Q)                                            
+189HG cG $I|g(142|')/I|g(90|')=1.12 {I30}                                       
+189HG  L 4713.3+X   8 (41/2-)                                                  ?
+189HG cL J$45/2+ in Adopted Levels                                              
+189HG  G    838.1  4    6    2                                                 ?
+189HG  L 5579.6+X  10 (45/2+)                                                  ?
+189HG cL J$49/2+ in Adopted Levels                                              
+189HG  G     866.3 6     3   2                                                 ?
+189HG cG E$870.0 in Adopted dataset                                             
                                                                                 
