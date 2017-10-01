@@ -1,409 +1,60 @@
-193      COMMENTS                                                06NDS    200602
-193    H TYP=ERR$AUT=J. Tuli$DAT=3-Jul-2007$COM=Minor typo/syntex fix$          
-193    H TYP=FUL$AUT=E. Achterberg, G.V. Marti, V.R. Vanin, et al.$             
-193  2 H CIT=NDS 107, 1 (2006)$CUT=30-Sep-2005$                                 
+193      COMMENTS                                                17NDS    201709
+193    H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 143, 1 (2017)$              
+193  2 H CUT=31-Mar-2017$                                                       
 193   C  TITL$ NUCLEAR DATA SHEETS FOR A=193                                    
-193   c  AUTH$ E. Achterberg, O.A. Capurro, G.V. Marti                          
-193   c  INST$ Laboratorio TANDAR                                               
-193  #c        Departamento de Fisica                                           
-193  #c        Comision Nacional de Energia Atomica                             
-193  #c        Buenos Aires, Argentina                                          
-193   c  AUTH$ V.R. Vanin                                                       
-193   c  INST$ Lab. do Acelerador Linear                                        
-193  #c        Universidade de San Paulo                                        
-193  #c        Sao Paulo, SP, Brazil                                            
-193   c  AUTH$ R.M. Castro                                                      
-193   c  INST$ Lab. do Acelerador Linear                                        
-193  #c        Universidade de San Paulo                                        
-193  #c        Sao Paulo, SP, Brazil                                            
-193  #c               and                                                       
-193  #c        Instituto de Estudos Avancados - IEAv                            
-193  #c        Centro Tecnico Aerospacial - CTA                                 
-193  #c        Sao Jose dos Campos, SP, Brazil                                  
-193   C  ABST$ The present revision of the properties for the nuclides          
-193  2C  belonging to the A=193 mass chain contains many improvements,          
-193  3C  corrections and additions to the material presented in previous        
-193  4C  evaluations (1998Ar07, Nucl. Data Sheets 83, 921 (1998);               
-193  xC  1990Sh30, Nucl. Data Sheets 61, 519 (1990)). Among these               
-193  5C  are measurement results for quadrupole moments, angular                
-193  6C  distribution coefficients, half-lives and g-factors, for both          
-193  7C  previously known and new transitions and levels. In addition, major    
-193  8C  changes to the previously known status of this mass chain consist in   
-193  9C  the inclusion of data for new superdeformed bands in {+193}Pb, and the 
-193  AC  creation of level schemes for {+193}Bi, {+193}Po and {+193}At. The     
-193  BC  latter were previously unavailable,                                    
-193  BC  except for a very limited attempt in the case of                       
-193  CC  {+193}Po, which was not confirmed in later work. Furthermore, the      
-193  DC  {+193}Os beta decay was re-evaluated in order to account for           
-193  EC  new absolute intensity measurements.                                   
-193   C  COMM$ In view of the publication of a new atomic mass evaluation       
-193  2C  adjustment (2003Au03, Nucl. Phys. A729, 337 (2003)) we have used the   
-193  3C  newly available data for all Q values, and ^S(p) and ^S(n) energies,   
-193  4C  as well as the values of some other parameters obtained in that        
-193  5C  work.                                                                  
-193   C  CUT$ September 30, 2005.                                               
-193   C  ACKN$ In the course of the present revision we have                    
-193  2C  benefited from interim                                                 
-193  3C  updates produced for several of these nuclides. Thanks is due          
-193  4C  specially to Dr. ^B. Singh and coworkers for their upgrades to         
-193  5C  several of the ^ENSDF data files. We are also grateful to Dr. E.       
-193  6C  Browne for his advice and suggestions, which allowed us to improve     
-193  7C  our work in significant aspects. One of the evaluators (^E.A.) wishes  
-193  8C  to express his gratitude to the Head and staff of the Neutron          
-193  9C  Activation Analysis Lab at the Centro Atomico Bariloche (^CNEA,        
-193  AC  Argentina) for hospitality and encouragement during this work.         
-193  BC  One of the evaluators (^V.R.V.) is grateful to the                     
-193  CC  Nuclear Physics Division of Lawrence Berkeley Lab, and                 
-193  DC  Fundacao de Amparo a Pesquisa do Estado de Sao Paulo (^FAPESP, Brazil) 
-193  EC  for partial financial support.                                         
-193  xC  The evaluators are grateful to the reviewer for a very                 
-193  FC  thorough report and for many helpful comments and suggestions.         
-193   C  FUND$     This work was performed with the support                     
-193  GC  of ^IAEA Contract ^ARG/12480/^RBF.                                     
-193   C  CIT$NDS 107, 1 (2006)                                                  
-                                                                                
-193      REFERENCES                                              06NDS    200602
-193    R 1947GO01 JOUR PHRVA 71 288                                             
-193    R 1948WI01 JOUR PHRVA 73 252                                             
-193    R 1949WI08 JOUR PHRVA 75 1019                                            
-193    R 1950CH11 JOUR PHRVA 79 582                                             
-193    R 1950NE77 JOUR PHRVA 78 191                                             
-193    R 1952FI06 JOUR JACSA 74 2457                                            
-193    R 1953CO13 JOUR PHRVA 90 444                                             
-193    R 1953SW20 JOUR PHRVA 90 257                                             
-193    R 1954CO29 JOUR PHRVA 94 1218                                            
-193    R 1954DE04 JOUR PHYSA 20 41                                              
-193    R 1954GI04 JOUR PHRVA 93 124                                             
-193    R 1955BR12 JOUR HPACA 28 475                                             
-193    R 1955BR41 JOUR HPACA 28 85                                              
-193    R 1955FI30 JOUR PHRVA 99 764                                             
-193    R 1956BR04 JOUR HPACA 29 238                                             
-193    R 1956DA40 JOUR PHRVA 103 1801                                           
-193    R 1956HU49 JOUR KDVSA 30 No.17                                           
-193    R 1957BE56 JOUR PHRVA 105 1524                                           
-193    R 1957BO12 JOUR PHRVA 105 974                                            
-193    R 1957BR53 JOUR HPACA 30 269                                             
-193    R 1957EW34 JOUR CJPHA 35 672                                             
-193    R 1957MC34 JOUR PHRVA 107 1674                                           
-193    R 1958BR88 JOUR HPACA 31 335                                             
-193    R 1958DU76 JOUR PHRVA 111 920                                            
-193    R 1958MA50 JOUR ZETFA 35 1103                                            
-193    R 1958MC02 JOUR PHRVA 109 901                                            
-193    R 1958NA15 JOUR CJPHA 36 1409                                            
-193    R 1959AN30 JOUR AENGA 7 268                                              
-193    R 1960CH05 JOUR JINCA 13 1                                               
-193    R 1960FE03 JOUR ANPHA 5 181                                              
-193    R 1960MA28 JOUR IANFA 24 1109                                            
-193    R 1961AN03 JOUR JINCA 17 15                                              
-193    R 1961FO06 JOUR AFYSA 19 369                                             
-193    R 1961KR02 JOUR IANFA 25 1257                                            
-193    R 1961RE12 JOUR AFYSA 20 415                                             
-193    R 1962DI03 JOUR COREA 254 1972                                           
-193    R 1962DI05 JOUR COREA 254 3851                                           
-193    R 1962HA24 JOUR PHRVA 128 1186                                           
-193    R 1962JA04 JOUR COREA 254 1411                                           
-193    R 1962MA18 JOUR AFYSA 22 289                                             
-193    R 1963DI10 JOUR NUPHA 45 632                                             
-193    R 1963KA17 JOUR AFYSA 23 57                                              
-193    R 1965KAZZ REPT PPAD-2137-566,P27                                        
-193    R 1965MU05 JOUR NUPHA 64 65                                              
-193    R 1966HA47 REPT UCRL-16969                                               
-193    R 1966SY01 JOUR IANFA 30 162                                             
-193    R 1967AG06 JOUR PHRVA 164 1495                                           
-193    R 1967AT03 JOUR PHRVA 163 314                                            
-193    R 1967HE11 JOUR ZEPYA 205 503                                            
-193    R 1967JO14 JOUR PYLBB 26B 83                                             
-193    R 1967LE21 JOUR AFYSA 36 183                                             
-193    R 1967ME12 JOUR PHRVA 161 1249                                           
-193    R 1967PE03 JOUR NUPAB A99 497                                            
-193    R 1967SI09 JOUR NUPAB A101 129                                           
-193    R 1967TR06 JOUR NUPAB A97 405                                            
-193    R 1967WA12 JOUR PYLBB 25B 253                                            
-193    R 1967WA20 JOUR ZEPYA 207 500                                            
-193    R 1968AT01 JOUR PRLTA 20 691                                             
-193    R 1968AV01 JOUR NUPAB A114 365                                           
-193    R 1968AV02 JOUR NUPAB A115 405                                           
-193    R 1968MA51 JOUR AFYSA 37 427                                             
-193    R 1968NA01 JOUR PHRVA 165 506                                            
-193    R 1968PL03 JOUR NUPAB A121 367                                           
-193    R 1968RA24 JOUR IJPYA 42 621                                             
-193    R 1968SA13 JOUR NUPAB A121 65                                            
-193    R 1968SV01 JOUR ZEPYA 210 466                                            
-193    R 1969AV01 JOUR NUPAB A127 412                                           
-193    R 1969AV03 JOUR NUPAB A135 678                                           
-193    R 1969BA28 JOUR RRPQA 14 471                                             
-193    R 1969BA42 JOUR NUPAB A138 429                                           
-193    R 1969BI01 JOUR NUPAB A125 305                                           
-193    R 1969CO08 JOUR PHRVA 182 1286                                           
-193    R 1969DE09 JOUR NUPAB A131 305                                           
-193    R 1969HO14 JOUR PHRVA 185 1565                                           
-193    R 1969LI13 JOUR NUPAB A137 511                                           
-193    R 1969PE05 JOUR PRLTA 23 680                                             
-193    R 1969PR02 JOUR CJPHA 47 727                                             
-193    R 1969ST04 JOUR ZEPYA 221 281                                            
-193    R 1969VA36 REPT UUIP-662                                                 
-193    R 1970AV02 JOUR NUPAB A147 200                                           
-193    R 1970BA56 JOUR NUPAB A156 647                                           
-193    R 1970BE06 JOUR NUPAB A143 177                                           
-193    R 1970FO08 JOUR NUPAB A153 301                                           
-193    R 1970ME16 JOUR PRVCA C2 2024                                            
-193    R 1970PL01 JOUR ZEPYA 233 122                                            
-193    R 1970PL02 JOUR CZYPA 20B 132                                            
-193    R 1970RA37 JOUR NUIMA 87 7                                               
-193    R 1970TA14 JOUR YAFIA 12 455                                             
-193    R 1970WA18 JOUR ZEPYA 233 1                                              
-193    R 1970ZE04 JOUR ZEPYA 239 197                                            
-193    R 1971BB09 JOUR SCEFA 23 877                                             
-193    R 1971HO01 JOUR NUPAB A163 277                                           
-193    R 1971HO17 JOUR PRVCA C4 606                                             
-193    R 1971LU08 JOUR NUIMA 94 193                                             
-193    R 1971MAYD REPT 1971 Annual Max-Planck Institut, p54                     
-193    R 1971MO24 JOUR PRVCA C4 620                                             
-193    R 1971NO01 JOUR NUPAB A162 449                                           
-193    R 1971OW01 JOUR PRVCA C3 411                                             
-193    R 1971PR13 JOUR NUPAB A176 338                                           
-193    R 1971RA18 JOUR PRVCA C4 601                                             
-193    R 1972AL47 JOUR HPACA 45 771                                             
-193    R 1972BE85 JOUR IUZFA No4 48                                             
-193    R 1972DE67 JOUR JRACB 10 125                                             
-193    R 1972GA27 JOUR PRLTA 29 958                                             
-193    R 1972LO06 JOUR NUPAB A181 11                                            
-193    R 1972PR04 JOUR NUPAB A187 641                                           
-193    R 1972RA38 JOUR HPACA 45 427                                             
-193    R 1973IL02 JOUR IUZFA No4 79                                             
-193    R 1973KR05 JOUR PRVCA C7 1555                                            
-193    R 1973RE04 JOUR PRVCA C7 2065                                            
-193    R 1973WA05 JOUR PYLAA 42A 483                                            
-193    R 1974BA77 JOUR NUPAB A234 469                                           
-193    R 1974BE11 JOUR PRLTA 32 843                                             
-193    R 1974BE78 JOUR AENGA 37 437                                             
-193    R 1974LE02 JOUR PRVCA C9 1091                                            
-193    R 1974MA14 JOUR ATKOA 16 133                                             
-193    R 1974NE16 JOUR NUPAB A236 225                                           
-193    R 1974SA08 JOUR PLRBA B9 29                                              
-193    R 1974TJ02 JOUR NUPAB A231 397                                           
-193    R 1974VA23 JOUR IANFA 38 689                                             
-193    R 1974VIZS REPT CSNSM-T-74-01,mf                                         
-193    R 1975BA35 JOUR PRVCA C12 451                                            
-193    R 1975BE29 JOUR JOPQA 36 613                                             
-193    R 1975KA16 JOUR JUPSA 38 897                                             
-193    R 1975LAYS JOUR PPSSA 18B 239                                            
-193    R 1975LI16 JOUR NUPAB A248 317                                           
-193    R 1975MA32 JOUR ZEPYA A274 15                                            
-193    R 1975PI02 JOUR PRLTA 34 1110                                            
-193    R 1975STZE REPT ZFK-295 P38                                              
-193    R 1975ZG01 JOUR PYLBB 58B 159                                            
-193    R 1976DI15 JOUR NUIMA 139 181                                            
-193    R 1976DIZM REPT CERN-76-13,P447,Dionisio                                 
-193    R 1976EK03 JOUR HYIND 1 437                                              
-193    R 1976FU06 JOUR JPCRB 5 835                                              
-193    R 1976GO22 JOUR PRLTA 37 1123                                            
-193    R 1976GOZP REPT ORNL-5137,P14                                            
-193    R 1976HA25 JOUR IANFA 40 2                                               
-193    R 1976PI03 JOUR PRVCA C13 2208                                           
-193    R 1976SA22 JOUR ZPAAD A279 27                                            
-193    R 1976VIZM REPT CERN-76-13,P462                                          
-193    R 1977DE32 JOUR JPSLB 38 L 393                                           
-193    R 1977DO07 JOUR ZENAA 32 345                                             
-193    R 1977GO12 JOUR PYLBB 70B 159                                            
-193    R 1977LI20 JOUR HYIND 3 381                                              
-193    R 1977SA01 JOUR PRVCA C15 94                                             
-193    R 1977SM03 JOUR NUPAB A290 72                                            
-193    R 1978BA38 JOUR PRVCA C18 131                                            
-193    R 1978BE09 JOUR PRVCA C17 529                                            
-193    R 1978BE22 JOUR ZPAAD A285 405                                           
-193    R 1978BU17 JOUR ZPAAD A286 333                                           
-193    R 1978ME11 JOUR NUPAB A301 365                                           
-193    R 1978RO21 JOUR ADNDA 21 291                                             
-193    R 1978TI02 JOUR ZPAAD A288 67                                            
-193    R 1978YA03 JOUR ZPAAD A285 191                                           
-193    R 1979ER09 JOUR NUPAB A332 41                                            
-193    R 1979GO15 JOUR NUPAB A327 269                                           
-193    R 1979VI06 JOUR ZPAAD A290 301                                           
-193    R 1979WA04 JOUR NUPAB A316 13                                            
-193    R 1980DA12 JOUR PRVCA 22 1233                                            
-193    R 1980EK04 JOUR NUPAB 348 25                                             
-193    R 1980HA47 JOUR PYLBB 97 21                                              
-193    R 1980RO07 JOUR PRVCA C21 1232                                           
-193    R 1980RY04 JOUR CPHCB 19 93                                              
-193    R 1981CI02 JOUR PRLTA 46 1264                                            
-193    R 1981IW01 JOUR PRVCA 23 1477                                            
-193    R 1981LE23 JOUR PRVCA 24 2370                                            
-193    R 1981SC01 JOUR PRVCA 23 261                                             
-193    R 1982BO04 JOUR PRVCA 25 941                                             
-193    R 1983CI01 JOUR PRVCA 27 1040                                            
-193    R 1983HA10 JOUR NUPAB 399 83                                             
-193    R 1983JO04 JOUR NUPAB 396 479c                                           
-193    R 1983KE07 JOUR PRVCA 28 2162                                            
-193    R 1983LI21 JOUR HYIND 14 125                                             
-193    R 1984BU15 JOUR PYLBB 140 17                                             
-193    R 1984CO13 JOUR ATKOA 26 56                                              
-193    R 1984GH01 JOUR NUPAB 426 20                                             
-193    R 1984MU19 JOUR NUPAB 426 144                                            
-193    R 1984MUZY BOOK Neutron Cross Sections,Vol1,Part B,Academic Press        
-193    R 1984TA04 JOUR PRVCA 29 1830                                            
-193    R 1984YA02 JOUR ATKOA 26 49                                              
-193    R 1985BE03 JOUR JPHGB 11 287                                             
-193    R 1985CO06 JOUR PRLTA 54 1783                                            
-193    R 1985DE51 JOUR JPFMA 15 2403                                            
-193    R 1985HU07 JOUR PRVCA 32 2087                                            
-193    R 1985KO13 JOUR NUPAB 439 189                                            
-193    R 1985RI05 JOUR PHSTB 31 321                                             
-193    R 1985SC15 JOUR HYIND 22 163                                             
-193    R 1985ST02 JOUR PRVCA 31 582                                             
-193    R 1985ST10 JOUR ZPAAD 321 537                                            
-193    R 1985ST28 JOUR HYIND 24 223                                             
-193    R 1985TH02 JOUR NUPAB 435 125                                            
-193    R 1986AR03 JOUR PRVCA 33 1482                                            
-193    R 1986BL09 JOUR NUPAB 456 397                                            
-193    R 1986CO12 JOUR ZPAAD 324 485                                            
-193    R 1986HU02 JOUR NUPAB 453 316                                            
-193    R 1986KO20 JOUR NUPAB 456 349                                            
-193    R 1986LO05 JOUR PRVCA 33 1641                                            
-193    R 1986SC04 JOUR PRLTA 56 1051                                            
-193    R 1986UL02 JOUR ZPAAD 325 247                                            
-193    R 1987BO44 JOUR PRVCA 36 2560                                            
-193    R 1987LI16 JOUR PRVCA 36 1132                                            
-193    R 1987MC01 JOUR PRVCA 35 968                                             
-193    R 1987PR10 JOUR IANFA 51 1889                                            
-193    R 1987SE03 JOUR PRVCA 35 844                                             
-193    R 1987ZH04 JOUR JPHGB 13 L75                                             
-193    R 1988AR12 JOUR PRVCA 38 493                                             
-193    R 1988FE11 JOUR IANFA 52 2127                                            
-193    R 1988ZH11 JOUR ZETFA 94 32                                              
-193    R 1989BA76 JOUR ZETFA 96 525                                             
-193    R 1989ED01 JOUR PRVCA 40 2246                                            
-193    R 1989MEZZ REPT GSI-89-06,Menges                                         
-193    R 1989PI14 JOUR NUPAB 504 103                                            
-193    R 1989RA17 JOUR ADNDA 42 189                                             
-193    R 1989SA31 JOUR ZDACE 14 9                                               
-193    R 1989WA11 JOUR NUPAB 493 224                                            
-193    R 1990BA48 JOUR IANFA 54 15                                              
-193    R 1990BU26 JOUR NUPAB 517 1                                              
-193    R 1990CU05 JOUR PRLTA 65 1547                                            
-193    R 1990CU06 JOUR NUPAB 520 105c                                           
-193    R 1990FE07 JOUR NUPAB 517 386                                            
-193    R 1990HE09 JOUR ZPAAD 335 361                                            
-193    R 1990HE23 JOUR NUPAB 520 115c                                           
-193    R 1990KA04 JOUR NIMAE 287 499                                            
-193    R 1990KEZW CONF Oak Ridge(Nucl Struct Nineties) Proc,P24,Kelly           
-193    R 1990KO06 JOUR ZPAAD 335 379                                            
-193    R 1990KO22 JOUR YAFIA 51 631                                             
-193    R 1990KO28 JOUR HYIND 59 173                                             
-193    R 1990PI08 JOUR JRNCD 144 417                                            
-193    R 1990SH30 JOUR NDSBA 61 519                                             
-193    R 1991BA63 JOUR IANFA 55 2121                                            
-193    R 1991CH36 JOUR PYLBB 266 243                                            
-193    R 1991DU07 JOUR ZPAAD 341 39                                             
-193    R 1991LA07 JOUR NUPAB 530 437                                            
-193    R 1991RY01 JOUR ADNDA 47 205                                             
-193    R 1991SA33 JOUR NIMBE 62 253                                             
-193    R 1991SC28 JOUR ZPAAD 340 235                                            
-193    R 1992AN13 JOUR JRNCD 164 303                                            
-193    R 1992HI07 JOUR ZPAAD 342 1                                              
-193    R 1992RE08 JOUR NUPAB 548 331                                            
-193    R 1992RI11 JOUR HYIND 75 59                                              
-193    R 1992SHZR CONF Strasbourg(Future Dir Nucl Phys Gamma Detection Sys) Proc
-193    R 1992TK01 JOUR NUPAB 539 209                                            
-193    R 1992WU01 JOUR PRVCA 45 261                                             
-193    R 1993CU02 JOUR PRVCA 47 1298                                            
-193    R 1993DE42 JOUR PYLBB 319 63                                             
-193    R 1993FA07 JOUR PRLTA 70 2690                                            
-193    R 1993HI10 JOUR NUPAB 562 205                                            
-193    R 1993HU06 JOUR YTHLD 15,No 1,45                                         
-193    R 1993JO09 JOUR PRLTA 71 2176                                            
-193    R 1993RO03 JOUR PRVCA 47 R930                                            
-193    R 1993WA04 JOUR PRVCA 47 1447                                            
-193    R 1994BA54 JOUR PRVCA 50 1807                                            
-193    R 1994HE24 JOUR PRVCA 50 812                                             
-193    R 1994JO10 JOUR PYLBB 340 150                                            
-193    R 1994LA33 JOUR NIMAE 339 226                                            
-193    R 1994PA37 JOUR NUPAB 580 173                                            
-193    R 1994TK02 JOUR ZETFA 105 449                                            
-193    R 1994ZH40 JOUR YTHLD 16,No 1,85                                         
-193    R 1995BA54 JOUR PRVCA 52 956                                             
-193    R 1995CH27 JOUR PRVCA 51 2942                                            
-193    R 1995FO13 JOUR JPGPE 21 911                                             
-193    R 1995HU01 JOUR PRVCA 51 R447                                            
-193    R 1995LA16 JOUR PRVCA 52 1516                                            
-193    R 1995LE15 JOUR APOBB 26 309                                             
-193    R 1995MO14 JOUR ZPAAD 352 7                                              
-193    R 1995RO13 JOUR NUPAB 588 71c                                            
-193    R 1996BA54 JOUR PRVCA 54 1106                                            
-193    R 1996BO02 JOUR PRVCA 53 R9                                              
-193    R 1996BO15 JOUR APOBB 27 197                                             
-193    R 1996BR26 JOUR NDSBA 79 277                                             
-193    R 1996DU05 JOUR PRVCA 53 2701                                            
-193    R 1996DU18 JOUR ZPAAD 356 241                                            
-193    R 1996EN02 JOUR ZPAAD 354 9                                              
-193    R 1996GI09 JOUR PRVCA 54 2276                                            
-193    R 1996HA09 JOUR HYIND 97/98 409                                          
-193    R 1996LA27 JOUR ZPAAD 356 155                                            
-193    R 1996PE20 JOUR ZPAAD 356 1                                              
-193    R 1996SAZU REPT UTTAC 1995 Annual,P54,Saitoh,UTTAC-63                    
-193    R 1996SC06 JOUR NIMAE 369 527                                            
-193    R 1996SE06 JOUR NUPAB 602 41                                             
-193    R 1996ST22 JOUR HYIND 97/98 479                                          
-193    R 1996TY01 JOUR PLRAA 53 2547                                            
-193    R 1996WIZY PC A Wilson                                                   
-193    R 1997CH33 JOUR PRLTA 79 2002                                            
-193    R 1997DR04 JOUR NUPAB 621 655                                            
-193    R 1997DU07 JOUR NUPAB 621 10c                                            
-193    R 1997FA15 JOUR ZPAAD 358 231                                            
-193    R 1997FO06 JOUR PRVCA 56 723                                             
-193    R 1997FOZX PC N Fotiades,5/13/1997                                       
-193    R 1997HU13 JOUR PRVCA 56 2523                                            
-193    R 1997MO25 JOUR ADNDA 66 131                                             
-193    R 1997OL01 JOUR PRVCA 56 381                                             
-193    R 1997WU06 JOUR PRVCA 56 1814                                            
-193    R 1998AK04 JOUR NDSBA 84 1                                               
-193    R 1998AR07 JOUR NDSBA 83 921                                             
-193    R 1998BO20 JOUR ZAANE 2 245                                              
-193    R 1998BO32 JOUR PRVCA 58 3260                                            
-193    R 1998BU03 JOUR PRVCA 57 R1017                                           
-193    R 1998CL06 JOUR PYLBB 440 251                                            
-193    R 1998IS08 JOUR PRAMC 50 173                                             
-193    R 1998LI54 JOUR PRVCA 58 3266                                            
-193    R 1998VA18 JOUR PYLBB 434 14                                             
-193    R 1998WE19 JOUR NIMAE 416 351                                            
-193    R 1998WE23 JOUR NCIAA 111 675                                            
-193    R 1999BE63 JOUR NUPAB 660 87                                             
-193    R 1999FU05 JOUR NIMAE 421 211                                            
-193    R 1999HA56 JOUR ADNDA 73 43                                              
-193    R 1999HE32 JOUR ZAANE 6 289                                              
-193    R 1999KR19 JOUR ZAANE 5 367                                              
-193    R 1999RO21 JOUR NUPAB 660 393                                            
-193    R 1999SM07 JOUR ZAANE 5 43                                               
-193    R 1999WE02 JOUR NUPAB 645 191                                            
-193    R 1999WE04 JOUR PYLBB 446 22                                             
-193    R 2000BE07 JOUR NUPAB 669 241                                            
-193    R 2000ZW03 JOUR JPGPE 26 1723                                            
-193    R 2001GL05 JOUR NIMAE 463 593                                            
-193    R 2001GU31 JOUR NIMAE 474 132                                            
-193    R 2001MO07 JOUR NUPAB 683 266                                            
-193    R 2001SA44 JOUR YAFIA 64,No 6,1210                                       
-193    R 2001SH20 JOUR PRVCA 63 054602                                          
-193    R 2001TA31 JOUR PRVCA 64 054614                                          
-193    R 2002BO66 JOUR FIZBE 11 83                                              
-193    R 2002MA18 JOUR NIMAE 480 591                                            
-193    R 2002NO01 JOUR NUPAB 697 92                                             
-193    R 2002ST11 JOUR NUPAB 700 83                                             
-193    R 2002VA13 JOUR PRVCA 65 064301                                          
-193    R 2003AU02 JOUR NUPAB 729 3                                              
-193    R 2003AU03 JOUR NUPAB 729 337                                            
-193    R 2003GL05 JOUR APOBB 34 2395                                            
-193    R 2003KE08 JOUR ZAANE 17 537                                             
-193    R 2003NIZZ CONF Berkeley (Frontiers Nucl Struct) Proc,P63,Nieminen       
-193    R 2004AN14 JOUR ADNDA 87 185                                             
-193    R 2004BA31 JOUR ZAANE 20 191                                             
-193    R 2004GL04 JOUR PRVCA 69 024617                                          
-193    R 2004IO01 JOUR PRVCA 70 034305                                          
-193    R 2004NI06 JOUR PRVCA 69 064326                                          
-193    R 2004NI14 JOUR PRVCA 70 054305                                          
-193    R 2004SU11 JOUR YAFIA 67 684                                             
-193    R 2005CA02 JOUR ZAANE 23 201                                             
-193    R 2005DE01 JOUR ZAANE 23 243                                             
-193    R 2005GL09 JOUR JPGPE 31 S1559                                           
-193    R 2005KI01 JOUR NUPAB 748 3                                              
-193    R 2005UU02 JOUR PRVCA 71 024306                                          
+193   c  AUTH$M. Shamsuzzoha Basunia                                            
+193   c  INST$Nuclear Science Division                                          
+193  #c       Lawrence Berkeley National Laboratory                             
+193  #c       MS 88R0192                                                        
+193  #c       1 Cyclotron Road                                                  
+193  #c       Berkeley, California 94720                                        
+193   C  ABST$Evaluated spectroscopic data and level schemes from radioactive   
+193  2C  decay and nuclear reaction studies are presented for 193TA, {+193}W,   
+193  3C  193RE, 193OS, 193IR, 193PT, 193AU, 193HG, 193TL, 193PB, 193BI, 193PO,  
+193  4C  193AT, and 193RN. This evaluation for A=193 supersedes the earlier     
+193  4C  one by E. Achterberg, {Iet}. {Ial}. (2006Ac01).                        
+193  @C  Highlights of this evaluation are the following:                       
+193  @c  Based on |g|g-coincidence measurements by 2005Za15, excited levels     
+193  2C  848.93 and 849.083 in 193IR have been merged.                          
+193  @C  Proposed new spin-parity assignments for 2213.8+X                      
+193  2C  (JPI=23/2+), 2426.7+X (JPI=25/2+), and 2584.8+X (JPI=27/2+) by 2011Ba02
+193  3C  (28SI,5NG) indicate 1~h lower spin assignments for many of the         
+193  4C  excited levels in the 193PB Adopted Levels including the Magnetic      
+193  5C  dipole band 1 based on 2584.8+X level.                                 
+193  @C  2015He27 identified many new structures in 193BI close to the          
+193  2C  yrast line. Many new states have been added, significantly extending   
+193  3C  the previously known level scheme of 193BI, including several new      
+193  4C  rotational bands.                                                      
+193   c                                                                         
+193   c  CUT$All data received by March 31, 2017 have been evaluated. The NSR   
+193  2c  database (2014Pr09) (www.nndc.bnl.gov/nsr/) is the primary             
+193  3c  source for the bibliography.                                           
+193   c                                                                         
+193   c  ACKN$The evaluator would like to thank the compilers of XUNDL          
+193  2c  data sets                                                              
+193  3c  [B. Singh, S. Geraedts, B. Karamy, M. Birch, M. Walters (McMaster);    
+193  4c  E.A. McCutchan (NNDC,BNL); W. Murrey, F.G. Kondev (ANL); D.M Symochko  
+193  5c  (IEP, NAS, Ukraine)] for initial entry from references:                
+193  6c  2005Ca02, 2007Ok05, 2009Al30, 2011Ba02, 2011Fa07, 2011St21, 2012Dr02,  
+193  7c  2012Kr05, 2014Ga14, 2014Ka23, 2014Th02, 2015He27, 2016Ba42. This       
+193  8c  evaluation benefits from earlier evaluations by E. Achterberg, et. al. 
+193  9c  (2006Ac01), Agda Artna-Cohen (1998Ar07), and V.S. Shirley              
+193  ac  (1990Sh30, 1981Sh13). The evaluator is also thankful to B. Singh       
+193  bC  and M. Birch (McMaster) for evalutions of 193TA (30-Sep-2013),         
+193  cC  193W (31-May-2011), 193PO (30-Nov-2015), and 193RN (30-Nov-2015)       
+193  cC  nuclides in the ENSDF database. Finally, the evaluator is thankful to  
+193  dC  the reviewer of this manuscript for an in-depth review and constructive
+193  eC  feedback.                                                              
+193   C                                                                         
+193   c  FUND$This work was supported by the Office of Basic Energy Sciences,   
+193  2c  US Department of Energy, under contract DE-AC02-05CH11231.             
+193   C                                                                         
+193   C  COMM$The internal conversion coefficients (ICC) presented in this      
+193  2C  evaluation have been calculated using the computer code ^BrIcc         
+193  3C  (2008Ki07) based on Band-Raman tables of conversion coefficients. The  
+193  4C  Limitation of Relative Statistical Weight (^LWM) averaging method      
+193  5C  (1985ZiZY) has been used for some discrepant data sets in this         
+193  6C  evaluation.                                                            
+193   C                                                                         
+193   C  CIT$NDS 143, 1 (2017)                                                  
                                                                                 
