@@ -1,298 +1,46 @@
-138      COMMENTS                                                03NDS    200305
-138    H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 98, 515 (2003)$CUT=1-Dec-2002$       
-138   c  AUTH$A.A. Sonzogni                                                     
-138   c  INST$National Nuclear Data Center                                      
-138  #c       Brookhaven National Laboratory                                    
-138  #c       Upton, New York 11973-5000, USA                                   
-138   c  ABST$ Experimental data on ground- and excited-state properties for    
-138  bc  all known nuclei with mass number A=138 have been compiled and         
-138  cc  evaluated.  States populated in radioactive decay as well as in        
-138  dc  nuclear reactions have been considered. For these nuclei, level and    
-138  ec  decay schemes, as well as tables of nuclear properties are given.      
-138  fc  This work supersedes the 1995 evaluation by J.K. Tuli (1995Tu01).      
-138  gc  Manuscripts published before December 2002 have been included in this  
-138  fc  work.                                                                  
-138   c  CUT$December 2002.                                                     
-138   c  ACKN$Evaluator is grateful to Judy Tallarine and Marion Blennau for    
-138  bc  their valuable assistance in the preparation of this manuscript.  The  
-138  cc  use of data from the XUNDL database has greatly helped to optimize the 
-138  dc  evaluation time.                                                       
-138   c  FUND$Research sponsored by US Department of Energy, under contract     
-138  xc  DE-AC02-98CH10886.                                                     
-138   C  CIT$NDS 98, 515 (2003)                                                 
-                                                                                
-138      REFERENCES                                              03NDS    200305
-138    R 1956BA66 JOUR CJCHA 34 201                                             
-138    R 1956BU01 JOUR PHRVA 103 1417                                           
-138    R 1956TU17 JOUR PHRVA 103 1000                                           
-138    R 1957GL20 JOUR PHMAA 2 49                                               
-138    R 1958DA13 JOUR CJPHA 36 1487                                            
-138    R 1960MO19 JOUR ZETFA 39 973                                             
-138    R 1963AL31 JOUR IANFA 27 1285                                            
-138    R 1963CU04 JOUR NUPHA 48 561                                             
-138    R 1963RE02 JOUR IANFA 27 125                                             
-138    R 1964FU08 JOUR NUPHA 60 294                                             
-138    R 1964RA09 JOUR ZETFA 46 1476                                            
-138    R 1964RE10 CONF Paris(Intern.Phys.Nucl.) Vol II, p581                    
-138    R 1965ARZZ THESIS N P Archer,McMaster Univ                               
-138    R 1965BA45 JOUR YAFIA 2 966                                              
-138    R 1965CH20 JOUR NUPHA 72 657                                             
-138    R 1965GR38 JOUR IANFA 29 1093                                            
-138    R 1965ZA03 JOUR PHLTA 19 45                                              
-138    R 1966AR08 JOUR CJPHA 44 1823                                            
-138    R 1966DE04 JOUR PHYSA 32 991                                             
-138    R 1966EJ02 JOUR JUPSA 21 1021                                            
-138    R 1966GR15 JOUR NUPHA 88 225                                             
-138    R 1967BA66 JOUR IANFA 31 1724                                            
-138    R 1967MO15 JOUR PRLTA 19 592                                             
-138    R 1968BU20 PC D.Buss,qouted by 1968GR32 1968                             
-138    R 1968GR32 JOUR NDSAA A5 1                                               
-138    R 1968MA35 JOUR PHRVA 174 1485                                           
-138    R 1968NA04 JOUR JUPSA 24 623                                             
-138    R 1969CA03 JOUR NUPAB A125 267                                           
-138    R 1969FU11 JOUR NDSAA A5 433                                             
-138    R 1969RA10 REPT AFCRL-69-0071                                            
-138    R 1970GR21 JOUR IANFA 34 768                                             
-138    R 1970HO28 JOUR CJCHA 48 2151                                            
-138    R 1970LU05 JOUR NUIMA 79 333                                             
-138    R 1970NA03 JOUR JUPSA 28 283                                             
-138    R 1970SM05 JOUR PRVCA C1 1548                                            
-138    R 1970VO04 JOUR PRVCA C1 2066                                            
-138    R 1970WI16 JOUR PRLTA 25 1122                                            
-138    R 1971AF05 JOUR IANFA 35 1603                                            
-138    R 1971CA21 JOUR NUPAB A171 209                                           
-138    R 1971CH44 JOUR PRVCA C4 1913                                            
-138    R 1971JO16 JOUR PRVCA C4 580                                             
-138    R 1971JU01 JOUR PRVCA C3 751                                             
-138    R 1971VOZV PC D. von Ehrenstein (July 1971)                              
-138    R 1972AC02 JOUR PRVCA C5 1759                                            
-138    R 1972BA16 JOUR PYLAA 38A 401                                            
-138    R 1972BA98 JOUR PRVCA C6 1795                                            
-138    R 1972CAYY THESIS Iowa State Univ,G H Carlson                            
-138    R 1972EH02 JOUR PRVCA C6 618                                             
-138    R 1972EK04 JOUR NUPAB A196 178                                           
-138    R 1972EL02 JOUR NUPAB A179 540                                           
-138    R 1972GR45 JOUR PANUA 4 143                                              
-138    R 1972HI02 JOUR PRVCA C5 532                                             
-138    R 1972HO08 JOUR PRVCA C5 1015                                            
-138    R 1972KE16 JOUR PRVCA C6 1016                                            
-138    R 1972LA20 JOUR ZEPYA 253 17                                             
-138    R 1972LEYB THESIS J R Legg,Yale Univ                                     
-138    R 1972LU01 JOUR NUPAB A184 473                                           
-138    R 1972MA31 JOUR CHDBA 274 904                                            
-138    R 1972MO33 JOUR NUPAB A195 192                                           
-138    R 1972SH21 JOUR PRVCA C6 1082                                            
-138    R 1972WI15 JOUR PRVCA C5 2041                                            
-138    R 1973AC01 JOUR PRVCA C7 365                                             
-138    R 1973HE02 JOUR NUPAB A201 225                                           
-138    R 1973KE07 JOUR NUPAB A206 245                                           
-138    R 1973LU01 JOUR PRVCA C7 1678                                            
-138    R 1973SI33 JOUR NUPAB A212 382                                           
-138    R 1973VAYZ REPT KFK-1768                                                 
-138    R 1973WEZK CONF Munich(Nucl Phys),Vol1 P696                              
-138    R 1973WY01 JOUR PRVCA C8 796                                             
-138    R 1974AC02 JOUR NUIMA 116 453                                            
-138    R 1974BAZU CONF Kharkov P91,Baier                                        
-138    R 1974BU03 JOUR IANFA 38 63                                              
-138    R 1974CA02 JOUR PRVCA C9 283                                             
-138    R 1974GR29 JOUR JINCA 36 2409                                            
-138    R 1974KR21 JOUR NUPAB A229 179                                           
-138    R 1974LA06 JOUR PRVCA C9 1574                                            
-138    R 1974NOZR REPT IS-T-627                                                 
-138    R 1974RU07 JOUR NUPAB A235 397                                           
-138    R 1975AS04 JOUR NUPAB A247 359                                           
-138    R 1975BA21 JOUR NUIMA 124 381                                            
-138    R 1975FR23 JOUR NUIMA 131 511                                            
-138    R 1975ISZY THESIS A.Islam, McMaster Univ                                 
-138    R 1975KR17 JOUR INUCA 11 331                                             
-138    R 1975SCZZ PC W C Schick,Jr,January 1975                                 
-138    R 1975WE16 JOUR CJPHA 53 1401                                            
-138    R 1975YO01 JOUR NUPAB A243 143                                           
-138    R 1976ALYV REPT CERN-76-13, P113                                         
-138    R 1976BOYP CONF Baku p97                                                 
-138    R 1976IK04 JOUR HYIND 2 331                                              
-138    R 1976LU02 JOUR PRVCA C13 1544                                           
-138    R 1976LU05 JOUR ZPAAD A277 357                                           
-138    R 1976LU07 JOUR PHSTB 14 133                                             
-138    R 1976PA04 JOUR NDSBA 18 167                                             
-138    R 1976WE20 JOUR PRVCA C14 275                                            
-138    R 1977BO02 JOUR NUPAB A275 229                                           
-138    R 1977GO15 JOUR IANFA 41 1673                                            
-138    R 1977SH01 JOUR NUPAB A275 76                                            
-138    R 1977SH06 JOUR PRVCA C15 903                                            
-138    R 1977SW03 JOUR PRVCA C15 1967                                           
-138    R 1978AU08 JOUR JINCA 40 1611                                            
-138    R 1978KI09 JOUR ZPAAD A286 415                                           
-138    R 1978ME18 JOUR PRVCA C18 2138                                           
-138    R 1978MU09 JOUR NUPAB A304 1                                             
-138    R 1978SC27 JOUR PYLBB 79B 209                                            
-138    R 1978WO15 JOUR PRVCA C18 2328                                           
-138    R 1978WU04 JOUR ZPAAD A288 105                                           
-138    R 1979AL07 JOUR NUPAB A321 45                                            
-138    R 1979BO01 JOUR ZPAAD A289 227                                           
-138    R 1979BO11 JOUR ZPAAD A291 49                                            
-138    R 1979BO26 JOUR NUIMA 164 579                                            
-138    R 1979EK02 JOUR PHSTB 19 516                                             
-138    R 1979HO21 JOUR JINCA 41 1523                                            
-138    R 1979KRZT REPT INDC(NDS)-107/G+SP,P103,Kratz                            
-138    R 1979MU03 JOUR ZPAAD A290 43                                            
-138    R 1979RUZQ REPT INDC(NDS)-107/G+SP,P69,Rudstam                           
-138    R 1979TA21 JOUR JUPSA 47 1395                                            
-138    R 1980LU04 JOUR ZPAAD A294 233                                           
-138    R 1980ME11 JOUR NUPAB 346 281                                            
-138    R 1980MO04 JOUR NUIMA 169 631                                            
-138    R 1980MU10 JOUR NUPAB 344 89                                             
-138    R 1980REZQ REPT PNL-SA-8766,Reeder                                       
-138    R 1980ZHZZ CONF Leningrad,P96,Zhumamuratov                               
-138    R 1981ABZV REPT JINR-P6-81-489,Abdumalikov                               
-138    R 1981DE38 JOUR ZPAAD 303 151                                            
-138    R 1981FL01 JOUR PYLBB 98 166                                             
-138    R 1981HO07 JOUR NUPAB 359 9                                              
-138    R 1981SA42 JOUR RRALA 46 145                                             
-138    R 1981TH06 JOUR NUPAB 367 1                                              
-138    R 1982AL01 JOUR NSENA 80 74                                              
-138    R 1982NO15 JOUR APOBB 13 879                                             
-138    R 1982PRZX CONF Yamanashi(Dynamics Nucl.Collective Motion) Contrib,P34   
-138    R 1983AL06 JOUR ZPAAD 310 247                                            
-138    R 1983AL10 JOUR JOPQA 44 579                                             
-138    R 1983DA29 JOUR HYIND 15/16 101                                          
-138    R 1983GAZT CONF Moscow,P90,Ganbaatar                                     
-138    R 1983LA27 JOUR ZPAAD 314 9                                              
-138    R 1983MAYT THESIS G Mamane,Weizmann Inst Science                         
-138    R 1983NO02 JOUR PRVCA 27 1321                                            
-138    R 1984DI03 JOUR JPHGB 10 969                                             
-138    R 1984LO14 JOUR ZPAAD 318 195                                            
-138    R 1984MA46 JOUR JPHGB 10 1765                                            
-138    R 1985BU01 JOUR NUPAB 432 514                                            
-138    R 1985BU13 JOUR NUPAB 442 289                                            
-138    R 1985CH25 JOUR ZPAAD 321 697                                            
-138    R 1985LI13 JOUR PRLTA 55 810                                             
-138    R 1985LU06 JOUR ZPAAD 321 177                                            
-138    R 1985RO13 JOUR ZPAAD 321 705                                            
-138    R 1986BAZJ CONF Harrogate(Nucl Phys) Proc,P113,Baxter                    
-138    R 1986DIZY CONF Harrogate(Nucl Phys) Proc,P162,Dioszegi                  
-138    R 1986EN06 JOUR ANPYA 43 424                                             
-138    R 1986HA15 JOUR RAEFB 93 17                                              
-138    R 1986ISZU CONF Harrogate(Nucl Physics), Contrib,P45,Ishii               
-138    R 1986MA39 JOUR PRVCA 34 576                                             
-138    R 1986MLZX CONF Chicago(Nuclei Off the Line of Stability),P502,Mlekodaj  
-138    R 1986RE11 JOUR ZPAAD 325 127                                            
-138    R 1986RI07 JOUR NSENA 94 413                                             
-138    R 1987AL25 JOUR PZETA 46 136                                             
-138    R 1987BA65 JOUR ZPAAD 328 275                                            
-138    R 1987BAZC CONF Yurmala,P98,Baratova                                     
-138    R 1987CH16 JOUR JRNCD 109 117                                            
-138    R 1987HO10 JOUR NIMBE 24/25 503                                          
-138    R 1987KE05 JOUR PRVCA 36 1514                                            
-138    R 1987LO12 JOUR NUPAB 470 266                                            
-138    R 1987PA30 JOUR PRVCA 36 2380                                            
-138    R 1987PL05 JOUR NIMBE 26 314                                             
-138    R 1987PR06 JOUR NUPAB 472 381                                            
-138    R 1988AL41 JOUR IANFA 52 1651                                            
-138    R 1988BEYG CONF Rosseau Lake(Nuclei Far from Stability) Proc,P445,Beraud 
-138    R 1988BI03 JOUR JPHGB 14 995                                             
-138    R 1988FIZV CONF Baku,P127,Filatenkov                                     
-138    R 1988LI29 JOUR PRVCA 38 2432                                            
-138    R 1989BRZI THESIS M C Brady,Texas A-M Univ,LA-11534-T                    
-138    R 1989BU07 JOUR NUPAB 494 102                                            
-138    R 1989FA13 JOUR YTHLD 11,No 1,35                                         
-138    R 1989GA24 JOUR YAFIA 50 1217                                            
-138    R 1989KU17 JOUR YAFIA 49 1572                                            
-138    R 1989LO01 JOUR ZPAAD 332 103                                            
-138    R 1989OGZY JOUR GEKEA 33 145                                             
-138    R 1989RA17 JOUR ADNDA 42 189                                             
-138    R 1989SIZV REPT Daresbury 1988-1989 Annual,Appendix,P44,Singleton        
-138    R 1990AU01 JOUR APNYA 197 376                                            
-138    R 1990BE28 JOUR PRVCA 42 541                                             
-138    R 1990HA24 JOUR JNSTA 27 577                                             
-138    R 1990IS07 JOUR PRVCA 42 207                                             
-138    R 1990SIZY REPT Daresbury 1989-1990 Annual,Appendix,P39,Singleton        
-138    R 1990TAZW REPT CYRIC 1989 Annual,P66,Tanikawa                           
-138    R 1991AU04 JOUR NUPAB 527 443c                                           
-138    R 1991BEZT CONF Minsk,P294,Belyaev                                       
-138    R 1992BA02 JOUR PRVCA 45 197                                             
-138    R 1992CO26 JOUR ZPAAD 344 35                                             
-138    R 1992LE09 JOUR JPGPE 18 1177                                            
-138    R 1992OD01 JOUR PRVCA 46 2259                                            
-138    R 1992RI09 JOUR ZPAAD 344 221                                            
-138    R 1992SI22 JOUR HYIND 75 471                                             
-138    R 1993BE03 JOUR PRVCA 47 392                                             
-138    R 1993BEZL CONF Bernkastel-Kues(Nuclei Far from Stability) Proc,P683,Belg
-138    R 1993BU12 JOUR JPGPE 19 L121                                            
-138    R 1993LI40 JOUR PRVCA 48 3113                                            
-138    R 1993RU01 JOUR ADNDA 53 1                                               
-138    R 1993SE11 JOUR JNSTA 30 1099                                            
-138    R 1994BE24 JOUR PYLBB 331 19                                             
-138    R 1994BE25 JOUR ZPAAD 348 245                                            
-138    R 1994DE11 JOUR PRVCA 49 2990                                            
-138    R 1994KNZZ CONF Dubna(Selected Topics Nucl Struct) Proc,P290,Kneissl     
-138    R 1994PA14 JOUR JPGPE 20 751                                             
-138    R 1994PA27 JOUR JPGPE 20 1405                                            
-138    R 1995AU04 JOUR NUPAB 595 409                                            
-138    R 1995BO05 JOUR NUPAB 584 279                                            
-138    R 1995HE25 JOUR NUPAB 592 211                                            
-138    R 1995MA75 JOUR PHSTB T56 270                                            
-138    R 1995TU01 JOUR NDSBA 74 349                                             
-138    R 1995VA36 JOUR CJPHA 73 484                                             
-138    R 1995ZH57 JOUR PLRAA 51 4483                                            
-138    R 1996BE30 JOUR YAFIA 59,No 3,389                                        
-138    R 1996BO11 JOUR ZPAAD 355 117                                            
-138    R 1996LA03 JOUR NUPAB 597 35                                             
-138    R 1996PR08 JOUR PRVCA 54 1221                                            
-138    R 1996SH18 JOUR ZPAAD 355 247                                            
-138    R 1996ZI02 JOUR NUPAB 599 147c                                           
-138    R 1997BR02 JOUR PRVCA 55 620                                             
-138    R 1997FIZZ CONF Trieste(Nucl Data for Sci and Technol) Proc,Pt1,P598,Fila
-138    R 1997GR20 JOUR NSENA 126 324                                            
-138    R 1997HO05 JOUR NUPAB 618 107                                            
-138    R 1997NI12 JOUR RAACA 77 191                                             
-138    R 1997YOZT REPT RIKEN-96 Annual,P124,Yokoyama                            
-138    R 1998CU03 JOUR PRVCA 58 846                                             
-138    R 1998DO08 JOUR ZAANE 1 407                                              
-138    R 1998KO07 JOUR PRVCA 57 R1558                                           
-138    R 1998MA97 JOUR RAACA 83 117                                             
-138    R 1998PH04 JOUR ZAANE 3 205                                              
-138    R 1998PR04 JOUR NUPAB 632 307                                            
-138    R 1999GO06 JOUR JRNCD 239 109                                            
-138    R 1999HE31 JOUR PRVCA 60 051307                                          
-138    R 1999HO30 JOUR ZAANE 6 375                                              
-138    R 1999IS02 JOUR PRVCA 59 1794                                            
-138    R 1999PR03 JOUR NUPAB 648 181                                            
-138    R 1999XI04 JOUR ZAANE 6 239                                              
-138    R 1999XU01 JOUR PRVCA 59 731                                             
-138    R 1999ZH28 JOUR CPLEE 16 635                                             
-138    R 1999ZHZR REPT INDC(CPR)-048/L,P118,Zhao                                
-138    R 2000ADZS CONF St Petersburg,P301,Adam                                  
-138    R 2000BE42 JOUR ZAANE 8 307                                              
-138    R 2000DU06 JOUR PRVCA 61 054303                                          
-138    R 2000GA58 JOUR BRSPE 64 718                                             
-138    R 2000GA60 JOUR FECLA 103 5                                              
-138    R 2000JOZZ CONF St Andrews(Fission and Properties Neutron-Rich Nuclei) Pr
-138    R 2000KO15 JOUR ZAANE 7 167                                              
-138    R 2000LH02 JOUR ZAANE 9 385                                              
-138    R 2000NA07 JOUR ZAANE 7 377                                              
-138    R 2000NAZY REPT INDC(JPN)-185/U,P20,Nakamura                             
-138    R 2000PE01 JOUR PRVCA 61 011305                                          
-138    R 2000POZY CONF St Andrews(Fission and Properties Neutron-Rich Nuclei) Pr
-138    R 2000RA23 JOUR NUPAB 677 75                                             
-138    R 2000SO11 JOUR PHSTB T88 153                                            
-138    R 2000TA24 JOUR PRVCA 62 017601                                          
-138    R 2000VR04 JOUR PRVCA 62 045502                                          
-138    R 2000WA38 JOUR JNSTA 37 827                                             
-138    R 2000YO08 JOUR PRVCA 62 024309                                          
-138    R 2000YOZS CONF Santa Fe(Capture Gamma-Ray Spectroscopy) Proc,P192,Younes
-138    R 2000ZE01 JOUR NIMBE 160 216                                            
-138    R 2000ZHZV REPT INDC(CPR)-050/L,P120,Zhao                                
-138    R 2001AN05 JOUR NUPAB 683 227                                            
-138    R 2001DA22 JOUR NUPAB 694 375                                            
-138    R 2001HE15 JOUR PRVCA 63 051302                                          
-138    R 2001JA20 JOUR PRAMC 57 611                                             
-138    R 2001JI03 JOUR PLRAA 63 064501                                          
-138    R 2001MAZV REPT GSI 2001-1,P13,Mayet                                     
-138    R 2001RA27 JOUR ADNDA 78 1                                               
-138    R 2001SH06 JOUR PRLTA 86 1171                                            
-138    R 2001TY03 JOUR PRVCA 64 027302                                          
-138    R 2002KOZY PC A Korgul,2/06/02                                           
-138    R 2002PAZZ PC E Paul,3/11/2002                                           
-138    R 2002PI02 JOUR PRLTA 88 012502                                          
+138      COMMENTS                                                17NDS    201711
+138    H TYP=FUL$AUT=JUN CHEN$CIT=NDS 146, 1 (2017)$CUT=30-Sep-2017$            
+138   C  TITL$NUCLEAR DATA SHEETS FOR A=138                                     
+138   c  AUTH$JUN CHEN                                                          
+138   c  INST$National Superconducting Cyclotron Laboratory                     
+138  #c       Michigan State University                                         
+138  #c       East Lansing, Michigan 48824, USA                                 
+138   c  ABST$Experimental nuclear structure data from various reactions and    
+138  2c  decays are compiled and evaluated for all known nuclides with mass     
+138  3c  number A=138 (Sn,Sb,Te,I,Xe,Cs,Ba,La,Ce,Pr,Nd,Pm,Sm,Eu,Gd,Tb). Detailed
+138  4c  evaluated nuclear structure information is presented for each          
+138  5c  reaction and decay and the best values combining all available data are
+138  6c  recommended for level energies, half-lives, |g-ray energies and        
+138  7c  intensities, decay properties (energies, intensities and placement of  
+138  8c  radiations), and other spectroscopic properties. This work supersedes  
+138  9c  the previous full evaluation of A=138 by A.A. Sonzogni (2003So13).     
+138   c  CUT$Literature available up to September 30, 2017 has been included.   
+138  2c  The main bibliographic source was the NSR database (2011Pr03) at the   
+138  3c  Brookhaven laboratory webpage: www.nndc.bnl.gov/nsr/                   
+138   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+138  2c  is carried out through computer codes available at NNDC, BNL website:  
+138  3c  www.nndc.bnl.gov. The direct feedings to excited                       
+138  4c  states in |b{+-} and |e decays have generally been computed from       
+138  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
+138  6c  values are calculated using the log| {Ift} code. The Q values and      
+138  7c  particle-separation energies have been adopted from 2017Wa10 (AME-16). 
+138  8c  In cases where weighted averaging procedures have been used, the       
+138  9c  assigned uncertainty is generally not lower than the lowest uncertainty
+138  Ac  given in a measurement. Nuclear charge radii have been adopted from    
+138  Bc  the 2013An02 evaluation. Moments are from 2014StZZ and 2016St14        
+138  Cc  whenever possible. Theoretical total conversion coefficients are from  
+138  Dc  the BrIcc code (2008Ki07) for frozen-orbit option with an implicit     
+138  Ec  uncertainty of 1.4% when not stated. Quoted values of calculated       
+138  FC  neutron emission probabilities are from supplementary material provided
+138  GC  by the author of 2003Mo09.                                             
+138   c  ACKN$The author expresses his gratitude to Dr. E.A. McCutchan, Dr.     
+138  2c  J.K. Tuli, and Mrs. J. Totans from the National Nuclear Data Center for
+138  3c  their assistance during the evaluation process and the preparation of  
+138  4c  the manuscript. The author is thankful to the reviewer for his/her     
+138  5c  critical reading of the manuscript and many useful comments, and       
+138  6c  suggestions. The author is also grateful to all compilers of XUNDL     
+138  7c  datasets that have been used in this work.                             
+138   C  CIT$NDS 146, 1 (2017)                                                  
+138   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
+138  2c  Science, U.S. Department of Energy.                                    
                                                                                 
