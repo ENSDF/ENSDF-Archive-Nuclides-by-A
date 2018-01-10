@@ -1,159 +1,462 @@
-164W     ADOPTED LEVELS, GAMMAS                                  NDS01    200107
-164W   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
-164W   Q -1.070E4  8 1.139E4 6 2.98E3  4 5278.5  20    2012WA38                 
-164W  CQ Note: Current evaluation has used the following Q record               
-164W   Q -10559    SY11377   SY 2952   785278.8  21    1995AU04                 
-164W  CQ           |D(Q-)=312, |D(SN)=308 (1995AU04)                            
-164W  CQ           Q(ECP)=3821 317 (syst,1995AU04)                              
-164W   XB168OS A DECAY (2.10 S)                                                 
-164W   XA104PD(63CU,P2NG)                                                       
-164W  C  1992DRZU in 109AG(58NI,2NPG) reaction report two negative-parity       
-164W 2C  bands (possibly signature partners) in an alignment plot with          
-164W 3C  8 transitions in one and 7 in the other. The energy range of the       
-164W 4C  transitions in these bands is estimated as AP 300 to                   
-164W 5C  800 KEV from the alignment plot.                                       
-164W  CL J$Probable GS band members                                             
-164W  CL BAND(A)$ GS BAND                                                       
+164W     ADOPTED LEVELS, GAMMAS                                  18NDS    201712
+164W   H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 147, 1 (2018)$       
+164W 2 H CUT=30-Nov-2017$                                                       
+164W   Q -10760    60 11400  50 2990   40 5278.3 20    2017Wa10                 
+164W  cQ $S(2n)=20379 {I20}, S(2p)=3645 {I13}, Q(|ep)=3739 {I27} (2017Wa10)     
+164W  c  1973Ea01: {+164}W produced and identified in                           
+164W 2c  {+147}Sm({+24}Mg,7n) reaction. Later studies of {+164}W decay:         
+164W 3c  1975To05, 1979Ho10, 1994TeZZ.                                          
+164W  c  For theoretical nuclear structure calculations, consult NSR database,  
+164W 2c  for about 10 references. These are listed in the ENSDF dataset as      
+164W 3c  document records                                                       
+164W  d  Theoretical nuclear structure calculations: 2016Ma54, 2016Ya10,        
+164W 2d  2012Gu24, 2012Ze02, 2006Fi03, 1997Lo07, 1990Na14, 1990Su09, 1987Ku24,  
+164W 3d  1984Al36, 1984Sa16.                                                    
+164W  d  Theoretical calculations of |a-decay half-life: 2017Is06, 2017Ph01,    
+164W 2d  2017Se07, 2016Sa16, 2016Su09, 2015Ab11, 2014De43, 2014Gi01, 2014Is09,  
+164W 3d  2014Xu10, 2013Se17, 2012Re06, 2011Qi01, 2011Se13, 2009Ni11, 2005Pe08,  
+164W 4d  1996Bu35, 1986Ka46.                                                    
+164W  cG E,RI$From {+106}Cd({+60}Ni,2p|g) (2016Jo01). Values for the g.s. band  
+164W 2cG are also available from {+104}Pd({+63}Cu,p2n|g) (1991Si08), which are  
+164W 3cG systematically higher by |?0.6 keV as compared to those in 2016Jo01    
+164W  cG M$From DCO data in both the reactions, combined with RUL               
+164W 2cG (for E2 and M2) for low-energy transitions, assuming level half-lives  
+164W 3cG are less than 20 ns, typical resolution time in |g|g-coincidence       
+164W 4cG experiments. Mult=Q indicates |DJ=2 transition, most likely E2,        
+164W 5cG while mult=D indicates |DJ=1 transition. For the ground-state band,    
+164W 6cG the in-band transitions up to 28+ are assigned (E2) based on DCO values
+164W 7cG supporting stretched quadrupoles, and lack of evidence for any isomers.
+164W  cL E$From least-squares fit to E|g values                                 
+164W  cL J$As proposed by 2016Jo01, based on multipolarities and |DJ|p deduced  
+164W 2cL from |g|g(|q)(DCO) data, and from band associations. Parentheses for   
+164W 3cL some of the levels have been added by evaluators due to lack of strong 
+164W 4cL arguments for J|p assignments                                          
+164W  cL $Quasiparticle orbital labeling scheme (2016Jo01):                     
+164W  cL $A: |ni{-13/2},|a=+1/2; first orbital                                  
+164W  cL $B: |ni{-13/2},|a=-1/2; first orbital                                  
+164W  cL $E: |n(h{-9/2},f{-7/2}),|a=+1/2; first orbital                         
+164W  cL $F: |n(h{-9/2},f{-7/2}),|a=-1/2; first orbital                         
+164W  cL $G: |n(h{-9/2},f{-7/2}),|a=+1/2; second orbital                        
+164W  cL $H: |n(h{-9/2},f{-7/2}),|a=-1/2; second orbital                        
+164W  cL $e: |ph{-11/2},|a=+1/2; first orbital                                  
+164W  cL $f: |ph{-11/2},|a=+1/2; first orbital                                  
+164W  cL BAND(A)$g.s. band.                                                     
+164W 2cL Configuration=|ni{-13/2}{+2} before the band crossing at               
+164W 3CL ~h|w|?0.3 MeV, |ni{-13/2}{+2}~#|n(^AB) after the crossing (2016Jo01)   
+164W  CL BAND(B)$Band based on (5-).                                            
+164W 2cL Configuration=|ni{-13/2}~#|n(h{-9/2},f{-7/2}) before the band          
+164W 3CL crossing at ~h|w|?0.2 MeV, |ni{-13/2}~#|n(h{-9/2},f{-7/2})(^AE)        
+164W 3cL after the crossing (2016Jo01)                                          
+164W  CL BAND(C)$Band based on (2-).                                            
+164W 2cL Configuration=|ni{-13/2}~#|n(h{-9/2},f{-7/2}) before the band          
+164W 3CL crossing at ~h|w|?0.2 MeV, |ni{-13/2}~#|n(h{-9/2},f{-7/2})(^AF)        
+164W 3cL after the crossing (2016Jo01)                                          
+164W   XA168OS A DECAY (2.1 S)                                                  
+164W   XB104PD(63CU,P2NG)                                                       
+164W   XC106CD(60NI,2PG)                                                        
 164W  PN                                                                     6  
-164W   L 0           0+                6.3 S     2                          A   
+164W   L 0.0         0+                6.3 S     2                          A   
 164W 2 L %A=3.8 12 $ %EC+%B+=96.2 12                                            
-164W X L XREF=AB                                                                
-164W  CL T$weighted average of 6.3 S 5,                                         
-164W 2CL (1973EA01), 5.5 S 5 (1975TO05), 6.4 S 8 (1979HO10) and                 
-164W 3CL 6.44 S 17 (1994TEZZ)                                                   
-164W  cL %A$ average of experimental |a branchings of                           
+164W X L XREF=ABC                                                               
+164W  cL T$weighted average of 6.3 s {I5} (1973Ea01), 5.5 s {I5} (1975To05),    
+164W 2cL 6.4 s {I8} (1979Ho10) and 6.44 s {I17} (1994TeZZ)                      
+164W  cL %A$average of experimental |a branchings of                            
 164W 2cL 2.6% {I17} (1979Ho10) and 5% {I1} (1996Pa01). The calculated r{-0}     
 164W 3cL parameters are 1.543 for %|a=2.6 and 1.588 for %|a=5.0. Since both of  
 164W 4cL the r{-0} values seem to fit the systematics, an unweighted            
 164W 5cL average of %|a=3.8 {I12} is used here. It should be noted, however,    
 164W 6cL that r{-0}=1.543 fits the r{-0} systematics better than r{-0}=1.588,   
 164W 7cL thus favoring %|a=2.6 {I17}.                                           
-164W   L 332.7       2+                                                     A   
-164W X L XREF=A                                                                 
-164W   G 332.7       100                                                        
-164W   L 823.7        (4+)                                                  A   
-164W X L XREF=A                                                                 
-164W   G 491.0       100                                                        
-164W   L 1431.5       (6+)                                                  A   
-164W X L XREF=A                                                                 
-164W   G 607.8                                                                  
-164W   L 2118.2       (8+)                                                  A   
-164W X L XREF=A                                                                 
-164W   G 686.7       100                                                        
-164W   L 2833.3        (10+)                                                A   
-164W X L XREF=A                                                                 
-164W   G 715.1                                                                  
-164W   L 3441.3       (12+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 608.0                                                                  
-164W   L 3834.0       (14+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 392.7       100                                                        
-164W   L 4342.6       (16+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 508.6       100                                                        
-164W   L 4907.5       (18+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 564.9       100                                                        
-164W   L 5529.2       (20+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 621.7       100                                                        
-164W   L 6196.1       (22+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 666.9       100                                                        
-164W   L 6907.4       (24+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 711.3                                                                  
-164W   L 7672.5       (26+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 765.1       100                                                        
-164W   L 8471.7       (28+)                                                 A   
-164W X L XREF=A                                                                 
-164W   G 799.2       100                                                        
-164W   L 9296.7        (30+)                                                A  ?
-164W X L XREF=A                                                                 
-164W   G 825.0        100                                                      ?
+164W   L 331.9     5   2+               18 PS    12                         A   
+164W X L XREF=BC                                                                
+164W  cL J$E2 |g to 0+                                                          
+164W  cL T$mean lifetime |t=26 ps {I17} from RDDS method (2017Do06) in          
+164W 2cL {+92}Mo({+78}Kr,|a2p|g) reaction at 380 MeV using DPUNS differential   
+164W 3cL plunger device and RITU separator at Jyvaskyla accelerator laboratory  
+164W   G 331.9     5  100        E2                     0.0632                  
+164W B G BE2W=138 +276-55                                                       
+164W  cG M$from |DJ=2, Q (DCO data in both the high-spin reactions) and RUL     
+164W   L 822.4     7   4+                                                   A   
+164W X L XREF=BC                                                                
+164W  cL J$stretched (E2) |g to 0+                                              
+164W   G 490.4     5  100        (E2)                                           
+164W   L 1429.2    8   6+                                                   A   
+164W X L XREF=BC                                                                
+164W   G 606.6     5  100        (E2)                                           
+164W   L 1480.0    10(2-)                                                   C   
+164W X L XREF=C                                                                 
+164W  cL J$|g to 2+, possible bandhead                                          
+164W   G  1148.5   10 100                                                       
+164W   L 1757.6    8 (5-)                                                   B   
+164W X L XREF=C                                                                 
+164W  cL J$|g to 4+, possible bandhead                                          
+164W   G 935.3     5  100                                                       
+164W   L 1823.5    10(4-)                                                   C   
+164W X L XREF=C                                                                 
+164W   G  343.6    5  100    16                                                 
+164W   G  1001.2   20  26    8                                                  
+164W   L 2115.1    9   8+                                                   A   
+164W X L XREF=BC                                                                
+164W   G 686.0     5   100      (E2)                                            
+164W   L 2181.4    9 (7-)                                                   B   
+164W X L XREF=C                                                                 
+164W   G  424.4    10  35    3                                                  
+164W   G  751.9    5  100    8   D                                              
+164W   L 2238.6    9 (6-)                                                   C   
+164W X L XREF=C                                                                 
+164W   G  415.5    10 100    14                                                 
+164W   G  480.9    10  96    14                                                 
+164W   L 2572.6    9 (8-)                                                   C   
+164W X L XREF=C                                                                 
+164W   G  334.0    5  100    9                                                  
+164W   G  391.0    5   91    9                                                  
+164W   L 2632.4    9 (9-)                                                   B   
+164W X L XREF=C                                                                 
+164W   G  451.0    5  100    7                                                  
+164W   G  517.4    5   61    5                                                  
+164W   L 2718.4    10(10-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G   85.8    20 18     LT                                                 
+164W   G   145.7   5  100    8   (E2)                                           
+164W   L 2829.7    10  10+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 714.7     5  100        (E2)                                           
+164W   L 2906.0    10 (11-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  187.4    5  69     5                                                  
+164W   G  273.7    5  100    7   (E2)                                           
+164W   L 2906.5    12 (10+)                                                     
+164W X L XREF=C                                                                 
+164W   G 791.0     10 100                                                       
+164W   L 3119.7    14(11-)                                                      
+164W X L XREF=C                                                                 
+164W   G  487.3    10 100                                                       
+164W   L 3133.0    11(12-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  414.6    5  100                                                       
+164W   L 3325.7    11 (13-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  419.7    5  100                                                       
+164W F G FL=2906.0                                                              
+164W   L 3438.5    11  12+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 531.6     10 18.4   19 (E2)                                            
+164W F G FL=2906.5                                                              
+164W   G 608.9     5  100    8                                                  
+164W   L 3673.5    12(14-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  540.5    5  100                                                       
+164W   L 3830.4    12  14+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 391.9     5  100       (E2)                                            
+164W   L 3877.4    12 (15-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  551.7    5  100                                                       
+164W   L 4292.6    13(16-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  619.1    5  100                                                       
+164W   L 4338.4    13  16+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 508.0     5  100        (E2)                                           
+164W   L 4524.6    13 (17-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  647.2    5  100                                                       
+164W   L 4902.5    14  18+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 564.1     5  100        (E2)                                           
+164W   L 4966.4    14(18-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  673.8    5  100                                                       
+164W   L 5232.2    14 (19-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  707.6    5  100                                                       
+164W   L 5523.9    15  20+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 621.4     5  100        (E2)                                           
+164W   L 5691.0    15(20-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  724.6    5  100                                                       
+164W   L 5985.9    15 (21-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  753.7    5  100                                                       
+164W   L 6190.2    16  22+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 666.3     5  100        (E2)                                           
+164W   L 6466.5    18(22-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  775.5    10  100                                                      
+164W   L 6778.5    16 (23-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  792.6    5   100                                                      
+164W   L 6900.6    17  24+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 710.4     5  100        (E2)                                           
+164W   L 7282.9    21(24-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  816.4    10  100                                                      
+164W   L 7600.9    19 (25-)                                                 B   
+164W X L XREF=C                                                                 
+164W   G  822.4    10  100                                                      
+164W   L 7665.2    20  26+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 764.6     10 100        (E2)                                           
+164W   L 8122.2    29(26-)                                                  C   
+164W X L XREF=C                                                                 
+164W   G  839.3    20 100                                                       
+164W   L 8463.5    22  28+                                                  A   
+164W X L XREF=BC                                                                
+164W   G 798.3     10 100        (E2)                                           
+164W   L 8468.0    28 (27-)                                                 B  ?
+164W X L XREF=C                                                                 
+164W   G  867.1    20 100                                                      ?
+164W   L 9303.6    24 (30+)                                                 A   
+164W X L XREF=BC                                                                
+164W   G 840.1     10  100                                                      
+164W  cG E$825.0 in {+104}Pd({+63}Cu,p2n|g) (1991Si08) is in disagreement       
+164W F G FL=8463.5                                                              
                                                                                 
-164W     168OS A DECAY (2.10 S)        1996PA01,1995HI02,1982EN03NDS01    200107
-164W   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
-164W  C  T1/2(168OS)=2.10 S 10 from 1996PA01 is recommended here. Others:       
-164W 2C  2.1 S 6 (1995HI02), 2.0 S 2 (1984SC06), and 2.2 S 1 (1982EN03),        
-164W 3C  1.9 S 1 (1978CA11,1977CA23), 2.4 S 2 (1978SC26)                        
-164W  C                                                                         
-164W  C  QA=5818 3 is from the mass adjustments by 1995AU04 where the input QA  
-164W 2C  value was 5813 8. EA=5676 4 gives QA(168OS)=5814 4.                    
-164W  CA HF        R0(164W)=1.563 11 is calculated from HF(5676A)=1.0.          
-168OS  P 0.0         0+                2.10 S    10             5818      3     
-164W   N                       0.44    4                                        
-164W  CN BR$From %A=44 4, average of 49% 3 (1982EN03) and 40% 3 (1996PA01).     
+164W     168OS A DECAY (2.1 S)         1996PA01,1995HI02,1982EN0318NDS    201712
+164W   H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 147, 1 (2018)$       
+164W 2 H CUT=30-Nov-2017$                                                       
+164W  CA HF$r{-0}(164W)=1.563 11 is deduced from HF(5676A)=1.0.                 
+168OS  P 0.0         0+                2.1 S     1              5815.6    27    
+168OS cP T$From {+168}Os Adopted Levels (2010Ba27)                              
+168OS CP QP$From 2017Wa10                                                       
+164W   N                       0.43    4                                        
+164W  CN BR$From %A=43 4 (from {+168}Os Adopted Levels, 2010Ba27) based on      
+164W 2CN measured values of 49% 3 (1982EN03) and 40% 3 (1996PA01).              
 164W   L 0.0         0+                                                         
-164W   A 5676      4           1.0                                              
-164W  CA E$recommended by 1991RY01. EA=5674 8 (1995HI02) does                   
-164W 2CA not change the recommended EA. Other references for EA:                
-164W 3CA 1978CA11 (also 1977CA23), 1978SC26 and 1982DE11                        
-164W  CA IA        only one ALPHA group was observed. Intensity of an           
+164W   A 5676      4  97     3 1.0                                              
+164W  CA E$recommended by 1991RY01. E|a=5674 8 (1995HI02) does                  
+164W 2CA not change the recommended E|a. Other E|a=5662 8 (1984Sc06),           
+164W 3CA 5680 3 (1982De11, earlier value from this group was 5660 10 in         
+164W 4CA 1978Ca11 and 1977Ca23), 5660 10 (1978Sc26)                             
+164W  CA IA$only one ALPHA group was observed. Intensity of an                  
 164W 2CA unobserved 5383A to 2+ state at 332 is estimated to be less            
 164W 3CA than 6% of ALPHA decay by requiring its hindrance factor to be         
-164W 4CA greater than 1                                                         
-164W  CA           IA(5676A)=97 3 per 100 A DECAYS is recommended here, and     
-164W 2CA this IA is used in computation of the R0 parameter.                    
+164W 4CA greater than 1.0. Thus IA(5676A)=97 3 per 100 A DECAYS is assigned     
+164W 5CA and used in computation of the R0 parameter.                           
                                                                                 
-164W     104PD(63CU,P2NG)              1991SI08                  NDS01    200107
-164W   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
-164W  C  1991SI08: E=285 MEV. Measured EG, IG, GG, GG(THETA) (DCO)              
-164W  C  Other: 1992DRZU (also 1992DRZW): 109AG(58NI,2NPG) E=253 MEV.           
-164W 2C  Measured |g, |g(x-ray) coin. The authors report two bands in the       
-164W 3C  alignment plots only: a positive-parity band of 14 transitions and     
-164W 4C  two negative-parity bands (possibly signature partners) with           
-164W 5C  8 transitions in one and 7 in the other. The energy range of the       
-164W 6C  transitions in the negative-parity bands is estimated as AP 300 to     
-164W 7C  800 KEV from the alignment plot. The positive-parity band in this plot 
-164W 8C  seems the same as the one reported by 1991SI08. The details of this    
-164W 9C  study are not available.                                               
-164W  cL J$ As given by 1991Si08, based on |g|g(|q)(DCO) data                   
-164W  CL BAND(A)   GS BAND                                                      
+164W     104PD(63CU,P2NG)              1991SI08                  18NDS    201712
+164W   H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 147, 1 (2018)$       
+164W 2 H CUT=30-Nov-2017$                                                       
+164W  c  1991Si08: E=285 MeV. Measured E|g, I|g, |g|g, |g|g(|q)(DCO)            
+164W  cG M$Assigned by evaluators based on DCO ratios, combined with RUL        
+164W 2cG (for E2 and M2) assuming level half-lives are less than 20 ns,         
+164W 3cG typical resolution time in |g|g-coincidence experiments. Mult=Q        
+164W 4cG indicates |DJ=2 transition, most likely E2                             
+164W  cL E$From E|g data                                                        
+164W  cL J$As proposed by 1991Si08, based on |g|g(|q)(DCO) data                 
+164W  CL BAND(A)$GS BAND                                                        
 164W  PN                                                                     5  
 164W   L 0.0         0+                                                     A   
 164W   L 332.7       2+                                                     A   
-164W   G 332.7       100                                                        
-164W  cG           DCO(2)=0.91 1                                                
+164W   G 332.7       100         (E2)                                           
+164W 2 G DCO(2)=0.91 1                                                          
 164W   L 823.7       4+                                                     A   
-164W   G 491.0       89.0    23                                                 
-164W  cG           DCO(1)=1.02 4, DCO(2)=0.96 2                                 
+164W   G 491.0       89.0    23   (E2)                                          
+164W 2 G DCO(1)=1.02 4 $DCO(2)=0.96 2                                           
 164W   L 1431.5      6+                                                     A   
-164W   G 607.8                                                                  
-164W  cG           DCO(1)=0.93 3, DCO(2)=0.95 2                                 
+164W   G 607.8                    Q                                             
+164W 2 G DCO(1)=0.93 3 $DCO(2)=0.95 2                                           
 164W   L 2118.2      8+                                                     A   
-164W   G 686.7       51.2    18                                                 
-164W  cG           DCO(1)=0.96 4, DCO(2)=0.98 3                                 
+164W   G 686.7       51.2    18   Q                                             
+164W 2 G DCO(1)=0.96 4 $DCO(2)=0.98 3                                           
 164W   L 2833.3      10+                                                    A   
 164W   G 715.1                                                                  
 164W   L 3441.3      12+                                                    A   
-164W   G 608.0                                                                  
-164W  cG           DCO(1)=0.93 3, DCO(2)=0.95 2                                 
+164W   G 608.0                     Q                                            
+164W 2 G DCO(1)=0.93 3 $DCO(2)=0.95 2                                           
 164W   L 3834.0      14+                                                    A   
-164W   G 392.7       34.2    15                                                 
-164W  cG           DCO(1)=1.01 5, DCO(2)=1.05 3                                 
+164W   G 392.7       34.2    15    (E2)                                         
+164W 2 G DCO(1)=1.01 5 $DCO(2)=1.05 3                                           
 164W   L 4342.6      16+                                                    A   
-164W   G 508.6       25.3    9                                                  
-164W  cG           DCO(1)=1.06 3, DCO(2)=1.06 4                                 
+164W   G 508.6       25.3    9      Q                                           
+164W 2 G DCO(1)=1.06 3 $DCO(2)=1.06 4                                           
 164W   L 4907.5      18+                                                    A   
-164W   G 564.9       17.0    11                                                 
-164W  cG           DCO(1)=1.29 5                                                
+164W   G 564.9       17.0    11     Q                                           
+164W 2 G DCO(1)=1.29 5                                                          
 164W   L 5529.2      20+                                                    A   
-164W   G 621.7       12.2    6                                                  
-164W  cG           DCO(1)=1.10 5, DCO(2)=1.08 5                                 
+164W   G 621.7       12.2    6      Q                                           
+164W 2 G DCO(1)=1.10 5 $DCO(2)=1.08 5                                           
 164W   L 6196.1      22+                                                    A   
-164W   G 666.9       10.9    9                                                  
-164W  cG           DCO(1)=0.96 6, DCO(2)=0.86 10                                
+164W   G 666.9       10.9    9      Q                                           
+164W 2 G DCO(1)=0.96 6 $DCO(2)=0.86 10                                          
 164W   L 6907.4      24+                                                    A   
 164W   G 711.3                                                                  
 164W   L 7672.5      26+                                                    A   
-164W   G 765.1       4.3     5                                                  
-164W  cG           DCO(1)=0.84 7                                                
+164W   G 765.1       4.3     5      Q                                           
+164W 2 G DCO(1)=0.84 7                                                          
 164W   L 8471.7      28+                                                    A   
-164W   G 799.2       2.1     4                                                  
-164W  cG           DCO(1)=0.86 8                                                
+164W   G 799.2       2.1     4      Q                                           
+164W 2 G DCO(1)=0.86 8                                                          
 164W   L 9296.7      (30+)                                                  A  ?
 164W   G 825.0        1.0    AP                                                ?
+164W  cG E$840.1 in 2016Jo01                                                    
+                                                                                
+164W     106CD(60NI,2PG)               2016JO01                  18NDS    201712
+164W   H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 147, 1 (2018)$       
+164W 2 H CUT=30-Nov-2017$                                                       
+164W  c  Includes 2017Do06: {+92}Mo({+78}Kr,|a2p|g),E=380 MeV; measured lifetime
+164W 2c  of the first 2+ state by recoil-distance Doppler-shift (RDDS) method   
+164W 3c  using DPUNS differential plunger device and RITU separator at          
+164W 4c  Jyvaskyla.                                                             
+164W  c  2016Jo01: E=270 MeV. Target=1.0 mg/cm{+2} thick, 96.5% enriched        
+164W 2c  {+106}Cd self-supporting foil. Measured E|g, I|g, |g|g-coin,           
+164W 3c  |g|g(|q)(DCO), recoil implants, (implants)|g-coin. Recoil-decay tagging
+164W 4c  technique using RITU gas-filled separator and GREAT spectrometer and   
+164W 5c  JUROGAM array at University of Jyvaskyla accelerator laboratory.       
+164W 6c  Deduced high-spin levels, J|p, bands, configurations, alignments.      
+164W 7c  Comparison with predictions of cranked shell-model calculations        
+164W  c  Other: 1992DrZU (also 1992DrZW): {+109}Ag({+58}Ni,2np|g) E=253 MeV.    
+164W 2c  Measured E|g, |g(x-ray) coin. The authors report two bands in the      
+164W 3c  alignment plots only: a positive-parity band of 14 transitions and     
+164W 4c  two negative-parity bands (possibly signature partners) with eight     
+164W 5c  transitions in one and  seven in the other. The energy range of the    
+164W 6c  transitions in the negative-parity bands is estimated as |?300 keV to  
+164W 7c  800 keV from the alignment plot. All three bands are reported in       
+164W 8c  2016Jo01, where the second author is the first author of 1992DrZU      
+164W  cG $The DCO ratios are for 90|' and 158|' geometry, with gates on         
+164W 2cG |DJ=2, quadrupole transitions. For a guide, DCO values for known       
+164W 3cG transitions were 0.94 {I9} for 490, 4+ --> 2+ transition, and          
+164W 4cG 0.67 {I14} for 752, 7- --> 6+ transition                               
+164W  cG E$2016Jo01 assign uncertainty of 0.5 keV for |g rays with I|g>10,      
+164W 2cG up to 2 keV for weaker |g rays. Evaluators assign 1.0 keV for          
+164W 3cG |g rays with I|g=2-10, and 2.0 keV for I|g<2                           
+164W  cG M$Assigned by evaluators based on DCO ratios, combined with RUL        
+164W 2cG (for E2 and M2) assuming level half-lives are less than 20 ns,         
+164W 3cG typical resolution time in |g|g-coincidence experiments. Mult=Q        
+164W 4cG indicates |DJ=2 transition, most likely E2, while mult=D indicates     
+164W 5cG |DJ=1 transition                                                       
+164W  cL $Quasiparticle orbital labeling scheme:                                
+164W  cL $A: |ni{-13/2},|a=+1/2; first orbital                                  
+164W  cL $B: |ni{-13/2},|a=-1/2; first orbital                                  
+164W  cL $E: |n(h{-9/2},f{-7/2}),|a=+1/2; first orbital                         
+164W  cL $F: |n(h{-9/2},f{-7/2}),|a=-1/2; first orbital                         
+164W  cL $G: |n(h{-9/2},f{-7/2}),|a=+1/2; second orbital                        
+164W  cL $H: |n(h{-9/2},f{-7/2}),|a=-1/2; second orbital                        
+164W  cL $e: |ph{-11/2},|a=+1/2; first orbital                                  
+164W  cL $f: |ph{-11/2},|a=+1/2; first orbital                                  
+164W  cL E$From least-squares fit to E|g values                                 
+164W  cL J$As proposed by 2016Jo01, based on |g|g(|q)(DCO) data                 
+164W  CL BAND(A)$GS band.                                                       
+164W 2cL Configuration=|ni{-13/2}{+2} before the band crossing at               
+164W 3cL ~h|w|?0.3 MeV, |ni{-13/2}{+2}~#|n(AB) after the crossing               
+164W  CL BAND(B)$Band based on (5-).                                            
+164W 2cL Configuration=|ni{-13/2}~#|n(h{-9/2},f{-7/2}) before the band          
+164W 3cL crossing at ~h|w|?0.2 MeV, |ni{-13/2}~#|n(h{-9/2},f{-7/2})(AE)         
+164W 3cL after the crossing                                                     
+164W  CL BAND(C)$Band based on (2-).                                            
+164W 2cL Configuration=|ni{-13/2}~#|n(h{-9/2},f{-7/2}) before the band          
+164W 3cL crossing at ~h|w|?0.2 MeV, |ni{-13/2}~#|n(h{-9/2},f{-7/2})(AF)         
+164W 3cL after the crossing                                                     
+164W  PN                                                                     5  
+164W   L 0.0         0+                                                     A   
+164W   L 331.9     5 2+                 18 PS    12                         A   
+164W  cL T$mean lifetime |t=26 ps {I17} from RDDS method (2017Do06)             
+164W   G 331.9     5  100.0  6    E2                    0.0632                  
+164W 2 G DCO=0.8 1                                                              
+164W  cG $B(E2)(W.u.)=150 {I100} (2017Do06), but the evaluators obtain          
+164W 2cG B(E2)(W.u.)=138 {I+276-55} using upper and lower bounds of half-life   
+164W  cG M$from DCO and RUL                                                     
+164W   L 822.4     7 4+                                                     A   
+164W   G 490.4     5  95     6   (E2)                                           
+164W 2 G DCO=0.9 1                                                              
+164W   L 1429.2    8 6+                                                     A   
+164W   G 606.6     5  80     5   Q                                              
+164W 2 G DCO=0.8 1                                                              
+164W   L 1480.0    10(2-)                                                   C   
+164W   G  1148.5   10 3.6    15                                                 
+164W   L 1757.6    8 (5-)                                                   B   
+164W   G 935.3     5  11.9   15                                                 
+164W   L 1823.5    10(4-)                                                   C   
+164W   G  343.6    5   5.0   8                                                  
+164W   G  1001.2   20  1.3   4                                                  
+164W   L 2115.1    9 8+                                                     A   
+164W   G 686.0     5  55     4  Q                                               
+164W 2 G DCO=1.7 4                                                              
+164W   L 2181.4    9 (7-)                                                   B   
+164W   G  424.4    10 9.0    8                                                  
+164W   G  751.9    5  25.6   21  D                                              
+164W 2 G DCO=0.7 1                                                              
+164W   L 2238.6    9 (6-)                                                   C   
+164W   G  415.5    10  4.9   7                                                  
+164W   G  480.9    10  4.7   7                                                  
+164W   L 2572.6    9 (8-)                                                   C   
+164W   G  334.0    5  11.7   10                                                 
+164W   G  391.0    5  10.7   11                                                 
+164W   L 2632.4    9 (9-)                                                   B   
+164W   G  451.0    5  22.1   16                                                 
+164W   G  517.4    5  13.5   10                                                 
+164W   L 2718.4    10(10-)                                                  C   
+164W   G   85.8    20 2.0    LT                                                 
+164W   G   145.7   5  11.2   9   (E2)                                           
+164W 2 G DCO=1.3 6                                                              
+164W   L 2829.7    10 10+                                                   A   
+164W   G 714.7     5  37     3   Q                                              
+164W 2 G DCO=1.2 2                                                              
+164W   L 2906.0    10 (11-)                                                 B   
+164W   G  187.4    5  11.2   8                                                  
+164W   G  273.7    5  16.3   11  (E2)                                           
+164W 2 G DCO=1.3 3                                                              
+164W   L 2906.5    12 (10+)                                                     
+164W   G 791.0     10 5.6    11                                                 
+164W   L 3119.7    14(11-)                                                      
+164W   G  487.3    10 2.9    8                                                  
+164W   L 3133.0    11(12-)                                                  C   
+164W   G  414.6    5  22.0   16                                                 
+164W   L 3325.7    11 (13-)                                                 B   
+164W   G  419.7    5  28.9   19                                                 
+164W F G FL=2906.0                                                              
+164W   L 3438.5    11 (12+)                                                 A   
+164W   G 531.6     10 6.8    7                                                  
+164W F G FL=2906.5                                                              
+164W   G 608.9     5  37     3                                                  
+164W   L 3673.5    12(14-)                                                  C   
+164W   G  540.5    5  20.1   14                                                 
+164W   L 3830.4    12 (14+)                                                 A   
+164W   G 391.9     5  34.6   23                                                 
+164W   L 3877.4    12 (15-)                                                 B   
+164W   G  551.7    5  27.5   19                                                 
+164W   L 4292.6    13(16-)                                                  C   
+164W   G  619.1    5  17.0   13                                                 
+164W   L 4338.4    13 (16+)                                                 A   
+164W   G 508.0     5  41     3                                                  
+164W   L 4524.6    13 (17-)                                                 B   
+164W   G  647.2    5  26.9   18                                                 
+164W   L 4902.5    14 (18+)                                                 A   
+164W   G 564.1     5  31.7   21                                                 
+164W   L 4966.4    14(18-)                                                  C   
+164W   G  673.8    5  15.1   11                                                 
+164W   L 5232.2    14 (19-)                                                 B   
+164W   G  707.6    5  18.0   13                                                 
+164W   L 5523.9    15 (20+)                                                 A   
+164W   G 621.4     5  22.5   16                                                 
+164W   L 5691.0    15(20-)                                                  C   
+164W   G  724.6    5  12.5   10                                                 
+164W   L 5985.9    15 (21-)                                                 B   
+164W   G  753.7    5  12.5   11                                                 
+164W   L 6190.2    16 (22+)                                                 A   
+164W   G 666.3     5  20.5   15                                                 
+164W   L 6466.5    18(22-)                                                  C   
+164W   G  775.5    10  7.0   7                                                  
+164W   L 6778.5    16 (23-)                                                 B   
+164W   G  792.6    5   7.5   7                                                  
+164W   L 6900.6    17 (24+)                                                 A   
+164W   G 710.4     5  13.1   10                                                 
+164W   L 7282.9    21(24-)                                                  C   
+164W   G  816.4    10  3.7   5                                                  
+164W   L 7600.9    19 (25-)                                                 B   
+164W   G  822.4    10  4.1   5                                                  
+164W   L 7665.2    20 (26+)                                                 A   
+164W   G 764.6     10 9.2    8                                                  
+164W   L 8122.2    29(26-)                                                  C   
+164W   G  839.3    20 1.8    4                                                  
+164W   L 8463.5    22 (28+)                                                 A   
+164W   G 798.3     10 6.1    6                                                  
+164W   L 8468.0    28 (27-)                                                 B  ?
+164W   G  867.1    20 1.7    4                                                 ?
+164W   L 9303.6    24 (30+)                                                 A   
+164W   G 840.1     10  2.1   4                                                  
+164W F G FL=8463.5                                                              
                                                                                 
