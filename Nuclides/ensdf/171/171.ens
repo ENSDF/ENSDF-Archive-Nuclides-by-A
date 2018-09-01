@@ -1,336 +1,53 @@
-171      COMMENTS                                                02NDS    200209
-171    H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 96,399 (2002)$CUT=5-Aug-2002$      
+171      COMMENTS                                                18NDS    201808
+171    H TYP=FUL$AUT=CORAL M. BAGLIN, E.A. MCCUTCHAN$CIT=NDS 151, 334 (2018)$   
+171  2 H CUT=30-Jun-2018$                                                       
 171   C  TITL$NUCLEAR DATA SHEETS FOR A=171                                     
 171   c  AUTH$CORAL M. BAGLIN                                                   
 171   c  INST$Nuclear Science Division                                          
 171  #c       Lawrence Berkeley Laboratory                                      
 171  #c       1 Cyclotron Road                                                  
 171  #c       Berkeley, California 94720                                        
+171   c  AUTH$E.A. MCCUTCHAN                                                    
+171   C  INST$National Nuclear Data Center                                      
+171  #C  Brookhaven National Laboratory                                         
+171  #C  Upton, New York 11973-5000, USA                                        
 171   c  ABST$Experimental data pertaining to all nuclei with mass number A=171 
-171  2c  have been evaluated. Level schemes from both radioactive decay and     
-171  3c  reaction studies are presented, along with associated tables of        
-171  4c  experimental data and adopted properties for levels and |g rays. This  
-171  8c  evaluation for A=171, which considers data received by 5 August 2002,  
-171  9c  supersedes the 1992 evaluation (with a literature cutoff date of June  
-171  Ac  1991) by V. Shirley, published in {INuclear Data Sheets} {b66}, 69     
-171  Bc  (1992) and the subsequent evaluations of Os, Ir, Pt and Au by C.       
-171  Cc  Baglin (literature cutoff date of December 1998).                      
-171   c  CUT$All data received by 5 August 2002 have been evaluated.            
-171   c  ACKN$The evaluator thanks H. Kettunen for making data available prior  
-171  2c  to its publication and is grateful to compilers of the XUNDL database  
-171  2c  (E. Browne, J. Chenkin, S.Y. Chu, A. Davies, R. Firestone, D.          
-171  3c  Radford, G. Reed, B. Singh, K. Singh) for data entry for eight         
-171  2c  datasets. Thanks also go to the reviewer of this mass chain for        
-171  3c  constructive comments.                                                 
-171   c  FUND$This work was supported by the Director, Office of Science,       
-171  xc  Office of High Energy and Nuclear Physics, Nuclear Physics Division of 
-171  xc  the U.S. Department of Energy under contract DE-AC03-76SF00098.        
-171   c  COMM$Uncertainties of absolute |g-ray intensities are calculated using 
-171  Dc  the method of Browne (1986Br21).                                       
+171  2c  (Tb, Dy, Ho, Er, Tm, Yb, Lu, Hf, Ta, W, Re, Os, Ir, Pt, Au, Hg)        
+171  3c  have been evaluated. Level schemes from both radioactive decay and     
+171  4c  reaction studies are presented, along with associated tables of        
+171  5c  experimental data and adopted properties for levels and |g rays. This  
+171  6c  evaluation for A=171, which considers data received by 30 June         
+171  7c  2018, supersedes the 2002 evaluation (with a literature cutoff date of 
+171  8c  August 2002) by Coral M. Baglin, published in {INuclear Data Sheets}   
+171  9c  {b96}, 399 (2002) and the subsequent evaluation of the ENSDF file for  
+171  Ac  171Pt by C. Baglin (literature cutoff date of 15 April 2010).          
+171   c  CUT$All data received by 30 June 2018 have been considered.            
+171  2c  The NSR                                                                
+171  3c  database (2014Pr09) is the primary                                     
+171  4c  source for the bibliography.                                           
+171   c  ACKN$The evaluators are grateful to compilers of the XUNDL database    
+171  2c  (M. Mitchell, J. Roediger, E. Thiagalingam and B. Singh) for initial   
+171  3c  data entry. Thanks also go to the reviewer of this                     
+171  4c  mass chain for constructive comments.                                  
+171   c  FUND$This work was supported by Office of Nuclear Physics,             
+171  2c  Office of Science, US Department of Energy                             
+171  3c  under contracts DE-AC02-05CH11231 and                                  
+171  4c  DE-AC02-98CH10946.                                                     
+171   c  COMM$The internal conversion coefficients (ICC) presented in this      
+171  2C  evaluation have been calculated using the computer code ^BrIcc         
+171  3C  (2008Ki07) based on Band-Raman tables of conversion coefficients.      
 171  #c                                                                         
-171  @c  Throughout this evaluation, rotational band parameters are calculated  
+171   c  Throughout this evaluation, rotational band parameters are calculated  
 171  2c  from the standard energy equation:                                     
 171  #c                                                                         
 171  #c  E{-K}(J)=E{-0}+A(J(J+1)-K{+2})+B(J(J+1)-K{+2}){+2}+                    
 171  #c                                                                         
 171  #c  + (-){+(J+K)}(J+K)!/(J-K)!(A{-2K}+B{-2K}(J(J+1)-K{+2})                 
 171  #c                                                                         
-171  #c  where {|b|a} is given in keV, and {|b|b} is given in eV. If            
-171  xc  not explicitly given, {|b|b} is assumed to be 0. For K=1/2 bands, {Ba} 
-171  3c  (=A{-1}/A) and {Bb} (=B{-1}/A and applied to odd-proton states only)   
-171  4c  are dimensionless. The levels used to calculate each set of parameters 
-171  5c  are identified.                                                        
-171  #c                                                                         
-171   C  CIT$NDS 96,399 (2002)                                                  
-                                                                                
-171      REFERENCES                                              02NDS    200209
-171    R 1948DE05 JOUR PHRVA 74 728                                             
-171    R 1948KE11 JOUR PHRVA 73 1269A                                           
-171    R 1951KE44 JOUR PHRVA 84 1079                                            
-171    R 1951WI08 JOUR PHRVA 81 540                                             
-171    R 1954WA02 JOUR PHYSA 20 36                                              
-171    R 1955BI65 JOUR NUCIA 2 172                                              
-171    R 1955NE03 JOUR PHRVA 97 1092                                            
-171    R 1956KO21 JOUR BKNSA 6 1                                                
-171    R 1957BO61 JOUR IANFA 21 940                                             
-171    R 1957GR01 JOUR IANFA 21 1573                                            
-171    R 1957HA19 JOUR PHRVA 108 113                                            
-171    R 1957JO12 JOUR PHRVA 105 189                                            
-171    R 1957MI65 JOUR PHRVA 106 1232                                           
-171    R 1957MI67 JOUR PHRVA 108 989                                            
-171    R 1957SM73 JOUR PHRVA 107 1314                                           
-171    R 1958CH36 JOUR PHRVA 112 518                                            
-171    R 1958CR84 JOUR PHRVA 110 1427                                           
-171    R 1958KE88 JOUR ZETFA 35 1309                                            
-171    R 1958LE25 JOUR IANFA 22 839                                             
-171    R 1959BA10 JOUR IANFA 23 831                                             
-171    R 1959GR22 REPT JINR-P-483,Pt.3,P121,Grigorev                            
-171    R 1959HA09 JOUR PHRVA 114 1082                                           
-171    R 1960DZ02 JOUR IANFA 24 802                                             
-171    R 1960IO01 JOUR ZETFA 38 1027                                            
-171    R 1960IO02 JOUR IANFA 24 1465                                            
-171    R 1960PL03 JOUR CZYPA 10 544                                             
-171    R 1960WI16 JOUR PHRVA 120 1843                                           
-171    R 1961AN05 JOUR IANFA 25 1088                                            
-171    R 1961AR15 JOUR CJPHA 39 1817                                            
-171    R 1961BL13 JOUR VDPEA 12 185                                             
-171    R 1961BR29 JOUR IANFA 25 1266                                            
-171    R 1961BR39 JOUR CZYPA 11 874                                             
-171    R 1961BU13 JOUR JINCA 20 171                                             
-171    R 1961DZ06 JOUR VLUFB 4 56                                               
-171    R 1961SH06 JOUR NUPHA 25 175                                             
-171    R 1962BO12 JOUR PHRVA 127 217                                            
-171    R 1962VA17 JOUR COREA 255 887                                            
-171    R 1963EL06 THESIS B Elbek, Univ. Copenhagen (1963)                       
-171    R 1963IS01 JOUR PHRVA 130 234                                            
-171    R 1963OR01 JOUR PHRVA 132 355                                            
-171    R 1963RA14 JOUR CJCHA 41 2516                                            
-171    R 1963SC18 JOUR ZEPYA 175 54                                             
-171    R 1964HA52 THESIS P G Hansen,Univ Copenhagen; Riso Rept.No.92            
-171    R 1964SU02 PC R G Summers-Gill                                           
-171    R 1964SU05 JOUR AFYSA 26 397                                             
-171    R 1965AG02 JOUR PHLTA 14 214                                             
-171    R 1965BA10 JOUR COREA 260 4717                                           
-171    R 1965BJ01 JOUR NUPHA 73 593                                             
-171    R 1965BO34 JOUR JOPQA 26 795                                             
-171    R 1965ER08 JOUR IANFA 29 1103                                            
-171    R 1965FL02 JOUR NSENA 22 416                                             
-171    R 1965KA04 JOUR PHRVA 137 B1441                                          
-171    R 1965KA17 JOUR NUPHA 68 529                                             
-171    R 1965VI02 JOUR YAFIA 1 937                                              
-171    R 1966BE51 JOUR PZETA 4 436                                              
-171    R 1966BO16 JOUR PHLTA 22 627                                             
-171    R 1966BU16 JOUR KDVSA 35 2                                               
-171    R 1966DI02 JOUR NUPHA 83 545                                             
-171    R 1966EL01 JOUR ZEPYA 189 138                                            
-171    R 1966GI03 JOUR COREA 263B 625                                           
-171    R 1966GU07 JOUR PHLTA 22 443                                             
-171    R 1966HA23 JOUR NUPHA 81 481                                             
-171    R 1966HE09 JOUR PHLTA 22 446                                             
-171    R 1966KA11 JOUR NUPHA 86 241                                             
-171    R 1966KA12 JOUR PHRVA 152 829                                            
-171    R 1966PA19 JOUR PHRVA 151 1004                                           
-171    R 1966SH03 JOUR PHRVA 143 857                                            
-171    R 1966SI08 JOUR NUPHA 84 385                                             
-171    R 1966WA14 JOUR YAFIA 3 48                                               
-171    R 1967AS03 JOUR NUPAB A101 51                                            
-171    R 1967GI08 JOUR JOPQA 28 249                                             
-171    R 1967GI10 JOUR COREA 265B 97                                            
-171    R 1967HE02 JOUR ZEPYA 199 207                                            
-171    R 1967SI02 JOUR NUPAB A92 475                                            
-171    R 1968CA17 JOUR PYLBB 27B 631                                            
-171    R 1968HA10 JOUR PHRVA 168 1373                                           
-171    R 1968HE23 JOUR ZEPYA 217 438                                            
-171    R 1968KA14 JOUR NUPAB A119 417                                           
-171    R 1968KA17 JOUR YAFIA 7 225                                              
-171    R 1968LO10 JOUR ZEPYA 216 372                                            
-171    R 1968ME02 JOUR NUPAB A107 217                                           
-171    R 1968MU05 JOUR PHRVA 174 1400                                           
-171    R 1968RA09 JOUR NUPAB A114 529                                           
-171    R 1969AR22 JOUR IANFA 33 1232                                            
-171    R 1969BA38 JOUR NUPAB A138 33                                            
-171    R 1969BOZL REPT ZFK-172,M Bonitz                                         
-171    R 1969GA02 JOUR NUPAB A125 531                                           
-171    R 1969GI06 JOUR CHDBA 269B 543                                           
-171    R 1969GI07 JOUR NUIMA 74 213                                             
-171    R 1969NA08 JOUR PHRVA 183 983                                            
-171    R 1969TJ01 JOUR KDVSA 37 No7                                             
-171    R 1970CH17 JOUR PRVCA C2 310                                             
-171    R 1970DEZF CONF CERN 70-30,Vol2,P939                                     
-171    R 1970EL10 JOUR ZENAA 25 1043                                            
-171    R 1970GA19 JOUR IANFA 34 1644                                            
-171    R 1970GI03 JOUR NUPAB A148 561                                           
-171    R 1970HA18 JOUR NUPAB A148 249                                           
-171    R 1970HE25 JOUR PRVCA C2 2414                                            
-171    R 1970KA23 JOUR JINCA 32 2817                                            
-171    R 1970KN04 JOUR JNCEA 24 227                                             
-171    R 1970MO07 JOUR PRVCA C1 254                                             
-171    R 1970NO02 JOUR JUPSA 28 546                                             
-171    R 1970RE11 JOUR PRLTA 25 1499                                            
-171    R 1970WH05 JOUR NUPAB A157 529                                           
-171    R 1971AKZS REPT INSJ 1970 Ann,NP-19155 P53                               
-171    R 1971AL01 JOUR NUPAB A161 209                                           
-171    R 1971BA34 JOUR IANFA 35 18                                              
-171    R 1971BB01 JOUR IANFA 35 2292                                            
-171    R 1971BU01 JOUR NUPAB A161 129                                           
-171    R 1971BU16 JOUR RMPHA 43 348                                             
-171    R 1971HA03 JOUR NUPAB A160 445                                           
-171    R 1971KE05 JOUR NUPAB A164 513                                           
-171    R 1971NA28 JOUR IANFA 35 2207                                            
-171    R 1971PL03 JOUR NUPAB A165 97                                            
-171    R 1971RI09 JOUR NUPAB A173 477                                           
-171    R 1972AG03 JOUR PRVCA C6 321                                             
-171    R 1972AN06 JOUR NUPAB A190 489                                           
-171    R 1972AS14 JOUR PRLTA 29 1106                                            
-171    R 1972BA50 JOUR IANFA 36 71                                              
-171    R 1972BA63 JOUR JOPQA 33 15                                              
-171    R 1972BE85 JOUR IUZFA No4 48                                             
-171    R 1972CH45 JOUR PRVCA C6 1898                                            
-171    R 1972FO01 JOUR NUPAB A178 640                                           
-171    R 1972GR09 JOUR CJPHA 50 513                                             
-171    R 1972HJ02 JOUR JOPQA 33 23                                              
-171    R 1972KR18 JOUR NUPAB A197 352                                           
-171    R 1972LI08 JOUR PRVCA C5 974                                             
-171    R 1972LI25 JOUR NUPAB A193 155                                           
-171    R 1972LO22 JOUR NUPAB A197 553                                           
-171    R 1972RE13 JOUR NUPAB A197 430                                           
-171    R 1972TO06 JOUR PRVCA C5 2060                                            
-171    R 1972TUZV JOUR BAPSA 17 559,HF12,Turner                                 
-171    R 1972WA10 JOUR NUPAB A188 129                                           
-171    R 1973EL13 JOUR ZENAA 28 1959                                            
-171    R 1973FOZX PC D B Fossan (April 1973)                                    
-171    R 1973GA08 JOUR NUPAB A208 360                                           
-171    R 1973GR23 JOUR CJPHA 51 1715                                            
-171    R 1973KE10 JOUR NUPAB A209 271                                           
-171    R 1973LE16 JOUR PRVCA C8 819                                             
-171    R 1973LI03 JOUR PRVCA C7 823                                             
-171    R 1973MC03 JOUR PYLBB 43B 119                                            
-171    R 1973OO01 JOUR NUPAB A213 221                                           
-171    R 1973SC20 JOUR NUPAB A208 417                                           
-171    R 1973TA30 JOUR ADNDA 12 101                                             
-171    R 1974AS05 JOUR NUPAB A226 454                                           
-171    R 1974BA26 JOUR NUPAB A222 377                                           
-171    R 1974BA56 JOUR IANFA 38 681                                             
-171    R 1974BO55 JOUR IANFA 38 2516                                            
-171    R 1974CH44 JOUR CJPHA 52 2108                                            
-171    R 1974GN02 JOUR IANFA 38 781                                             
-171    R 1974HA50 JOUR NUIMA 119 209                                            
-171    R 1974HO38 JOUR NDSBA 11 549                                             
-171    R 1974KU16 JOUR NUPAB A234 308                                           
-171    R 1974LA24 JOUR ATKEA 23 279                                             
-171    R 1975AR15 JOUR IANFA 39 523                                             
-171    R 1975AR26 JOUR IANFA 39 1773                                            
-171    R 1975BU02 JOUR CJPHA 53 948                                             
-171    R 1975CA06 JOUR NUPAB A241 341                                           
-171    R 1975GO06 JOUR PRVCA C11 1364                                           
-171    R 1975GR44 JOUR FECAA 4 971                                              
-171    R 1975JA18 JOUR NUKLA 20 909                                             
-171    R 1975JA19 JOUR NUKLA 20 823                                             
-171    R 1975MC12 JOUR CJPHA 53 1349                                            
-171    R 1976FU06 JOUR JPCRB 5 835                                              
-171    R 1976KR04 JOUR PRVCA C13 1295                                           
-171    R 1976KR21 JOUR ADNDA 18 137                                             
-171    R 1976LI30 JOUR ADNDA 17 431                                             
-171    R 1976PA16 JOUR PRVCA C14 2027                                           
-171    R 1976SC19 JOUR NUPAB A265 58                                            
-171    R 1977BO32 JOUR IANFA 41 1189                                            
-171    R 1977GOZU REPT JINR-P6-10239,V M Gorozhankin,5/11/77                    
-171    R 1977SE05 JOUR ZPAAD A281 263                                           
-171    R 1977TAZA REPT Notre Dame Univ 1977 Prog,P49,Tarara                     
-171    R 1977VYZW REPT JINR-P6-10417                                            
-171    R 1977VYZX REPT JINR-P6-10414                                            
-171    R 1977VYZZ REPT JINR-P6-10416                                            
-171    R 1978BA03 JOUR ZPAAD A284 161                                           
-171    R 1978CA11 JOUR ZPAAD A287 71                                            
-171    R 1978GU18 JOUR NUPAB A309 106                                           
-171    R 1978SC26 JOUR ZPAAD A288 189                                           
-171    R 1979DR02 JOUR JPHGB G5 L19                                             
-171    R 1979DR08 JOUR NUPAB A330 186                                           
-171    R 1979HA10 JOUR NUPAB A318 29                                            
-171    R 1979JA23 JOUR APOBB B10 137                                            
-171    R 1980EGZX CONF Leningrad,P127,Egorov                                    
-171    R 1981BA52 JOUR IANFA 45 697                                             
-171    R 1981BO16 JOUR PRLTA 46 1565                                            
-171    R 1981BY04 JOUR IANFA 45 874                                             
-171    R 1981DE22 JOUR ZPAAD 300 251                                            
-171    R 1981HO10 JOUR ZPAAD 299 281                                            
-171    R 1981LI21 JOUR ZENAA 36 694                                             
-171    R 1982AR22 JOUR IANFA 46 2109                                            
-171    R 1982BU21 JOUR NUIMA 202 159                                            
-171    R 1982DE11 JOUR ANPHA 7 149                                              
-171    R 1982EN03 JOUR PRVCA 25 1830                                            
-171    R 1982KR03 JOUR PRVCA 25 866                                             
-171    R 1982PE10 JOUR IANFA 46 1431                                            
-171    R 1983AL09 JOUR ZPAAD 311 245                                            
-171    R 1983AR09 JOUR NUPAB 401 531                                            
-171    R 1983ARZV CONF Moscow,P137,Artamonova                                   
-171    R 1983BL05 JOUR ZPAAD 312 143                                            
-171    R 1983KR18 JOUR HYIND 15/16 37                                           
-171    R 1983MA32 JOUR PRVCA 28 635                                             
-171    R 1983MA49 JOUR PRLTA 51 1340                                            
-171    R 1983PE21 JOUR IANFA 47 872                                             
-171    R 1983SC24 JOUR ZPAAD 312 21                                             
-171    R 1983YA08 JOUR PYLBB 133 39                                             
-171    R 1984AD02 JOUR IANFA 48 318                                             
-171    R 1984AL36 JOUR IANFA 48 834                                             
-171    R 1984BA57 JOUR JPHGB 10 L275                                            
-171    R 1984BE34 JOUR PRVCA 30 464                                             
-171    R 1984MUZY BOOK Neutron Cross Sections,Vol1,Part B,Academic Press        
-171    R 1985BA48 JOUR NUPAB 442 547                                            
-171    R 1985KR07 JOUR NUPAB 440 203                                            
-171    R 1985LI06 JOUR ZPAAD 320 363                                            
-171    R 1986BR21 JOUR NIMAE 249 461                                            
-171    R 1986DE01 JOUR NUPAB 448 495                                            
-171    R 1986KE03 JOUR NUPAB 452 173                                            
-171    R 1987AR06 JOUR NUPAB 464 430                                            
-171    R 1987AR23 JOUR JPHGB 13 1289                                            
-171    R 1987BAZB CONF Yurmala,P113,Baratova                                    
-171    R 1987MI31 JOUR ZETFA 93 410                                             
-171    R 1987MU09 JOUR PLRAA 35 4147                                            
-171    R 1987RU05 JOUR ZPAAD 328 373                                            
-171    R 1987SCZH REPT HMI-437,P23,Schmidt-Ott                                  
-171    R 1987SCZL CONF Rosseau Lake(Nuclei Far from Stability) Contrib,A20,Schmi
-171    R 1987SZ03 JOUR RAACA 41 5                                               
-171    R 1988AL04 JOUR NUPAB 477 37                                             
-171    R 1988DR04 JOUR NUPAB 483 153                                            
-171    R 1988DR06 JOUR NUPAB 486 414                                            
-171    R 1988MEZY CONF Rosseau Lake(Nuclei Far from Stability) Proc,P509,Meissne
-171    R 1988TA03 JOUR PHSTB 37 62                                              
-171    R 1989AB18 JOUR JRNCD 137 381                                            
-171    R 1989BA29 JOUR JPGPE 15 L169                                            
-171    R 1989BA49 JOUR NUPAB 501 157                                            
-171    R 1989CH05 JOUR ZPAAD 332 239                                            
-171    R 1989GOZU CONF Tashkent,P111,Gorozhankin                                
-171    R 1989RA17 JOUR ADNDA 42 189                                             
-171    R 1989RY04 JOUR NUPAB 499 529                                            
-171    R 1990AHZZ REPT JYFL 1989-1990 Annual,P106,Ahonen                        
-171    R 1990BA29 JOUR NUPAB 514 503                                            
-171    R 1990CH34 JOUR PRVCA 42 R1171                                           
-171    R 1990IRZZ REPT Daresbury 1989-1990 Annual,Appendix,P64,Irwin            
-171    R 1990ME12 JOUR ZPAAD 337 45                                             
-171    R 1991RY01 JOUR ADNDA 47 205                                             
-171    R 1992HEZV REPT Univ Mainz,1991 Annual,P28,Heller                        
-171    R 1992SC16 JOUR NUPAB 545 646                                            
-171    R 1993CA02 JOUR NUPAB 551 295                                            
-171    R 1994ES01 JOUR NUPAB 567 377                                            
-171    R 1994SC51 JOUR IMPEE 3 793                                              
-171    R 1995AB38 JOUR ADNDA 61 127                                             
-171    R 1995AU04 JOUR NUPAB 595 409                                            
-171    R 1995DO32 JOUR HYIND 96 223                                             
-171    R 1995HI02 JOUR PRVCA 51 1736                                            
-171    R 1995MO29 JOUR ADNDA 59 185                                             
-171    R 1996HO12 JOUR PRVCA 54 78                                              
-171    R 1996KO26 JOUR PRVCA 54 1027                                            
-171    R 1996PA01 JOUR PRVCA 53 660                                             
-171    R 1997AU04 JOUR NUPAB 624 1                                              
-171    R 1997CA39 JOUR JPGPE 23 1141                                            
-171    R 1997CU01 JOUR PRVCA 55 508                                             
-171    R 1997DA07 JOUR PRVCA 55 2255                                            
-171    R 1997MO25 JOUR ADNDA 66 131                                             
-171    R 1997UU01 JOUR ZPAAD 358 375                                            
-171    R 1997WU03 JOUR CPLEE 14 17                                              
-171    R 1998AK04 JOUR NDSBA 84 1                                               
-171    R 1998AR08 JOUR PRVCA 57 2924                                            
-171    R 1998BB02 JOUR NUPAB 644 29                                             
-171    R 1998CE10 JOUR PYLBB 443 69                                             
-171    R 1998GE13 JOUR ZAANE 3 225                                              
-171    R 1998SE20 JOUR PRVCA 58 2710                                            
-171    R 1999BA13 JOUR NUPAB 646 399                                            
-171    R 1999BA84 JOUR NUPAB 657 113                                            
-171    R 1999FU05 JOUR NIMAE 421 211                                            
-171    R 1999JO10 JOUR PRVCA 60 034311                                          
-171    R 1999MU05 JOUR PRVCA 59 2009                                            
-171    R 1999PO09 JOUR PRVCA 59 R2979                                           
-171    R 2000CU01 JOUR NUPAB 673 3                                              
-171    R 2000LA11 JOUR ARISE 52 1399                                            
-171    R 2000RA23 JOUR NUPAB 677 75                                             
-171    R 2000ST06 JOUR NUPAB 669 27                                             
-171    R 2000YE02 JOUR JPGPE 26 839                                             
-171    R 2001GO20 JOUR ADNDA 77 311                                             
-171    R 2002KEZY PC H Kettunen,6/2002                                          
-171    R 2002KL02 JOUR PYLBB 524 252                                            
-171    R 2002LEZZ REPT JYFL 2001,P18,Leino                                      
-171    R 2002RO17 JOUR PRVCA 65 054310                                          
-171    R 2002ST11 JOUR NUPAB 700 83                                             
-171    R 2002ZI04 JOUR JPAMA 35 2693                                            
+171  3c  where {|b|a} is given in keV, and {|b|b} is given in eV. If            
+171  4c  not explicitly given, {|b|b} is assumed to be 0. For K=1/2 bands, {Ba} 
+171  5c  (=A{-1}/A) and {Bb} (=B{-1}/A and applied to odd-proton states only)   
+171  6c  are dimensionless. The levels used to calculate each set of parameters 
+171  7c  are identified.                                                        
+171   C  CIT$NDS 151, 334 (2018)                                                
                                                                                 
