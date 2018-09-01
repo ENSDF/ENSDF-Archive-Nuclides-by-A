@@ -1,650 +1,1752 @@
-188AU    ADOPTED LEVELS, GAMMAS                                  02NDS    200204
-188AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 95, 387 (2002)$CUT=26-Feb-2002$       
-188AU  Q -2066     167.32E3  3 2.88E3  3 4.91E3  4     2012WA38                 
-188AU CQ Note: Current evaluation has used the following Q record               
-188AU  Q -2.14E3   10 7584   SY 3071   SY 4745   SY    1995AU04                 
-188AU CQ Q-$from mass excess (188AU)=-32370 100 and                             
-188AU2CQ mass excess (188HG)=-30228 19 (2001SC41). Others: -2040 20 from B+     
-188AU3CQ (1984DAZJ), 2300 150 (syst,1995AU04). Mass excess (188HG)=-30270 100   
-188AU4CQ (2000RA23)                                                             
-188AU CQ $|D(SN)=182 (SN), |D(SP)=207, |D(QA)=288 (syst,1995AU04)               
+188AU    ADOPTED LEVELS, GAMMAS                                  18NDS    201806
+188AU  H TYP=FUL$AUT=F.G. KONDEV, S. JUUTINEN, D.J. HARTLEY$                    
+188AU2 H CIT=NDS 150, 1 (2018)$CUT=1-Feb-2018$                                  
+188AU  Q -2169     13 7415   23 2975   24 4815   28    2017WA10                 
 188AU  XA188HG EC DECAY (3.25 M)                                                
-188AU  XB(HI,XNG)                                                               
-188AU CG M,MR$From CE data in 188HG EC decay. For levels populated in           
-188AU2CG (HI,XNG), assignments are from G(THETA) data. Transitions with         
-188AU3CG mult=Q and mult=D+Q are most likely E2 and M1+E2, respectively         
-188AU CG M(A)$G(THETA) suggests DJ=2, quadrupole (most likely E2) transition    
-188AU CG M(B)$G(THETA) suggests DJ=1, dipole (most likely E1) transition        
-188AU CG M(C)$G(THETA) suggests DJ=1, D+Q (most likely M1+E2) transition        
-188AU CL E$From least-squares fit to EG's                                       
-188AU CL T$From CE G(T) and CE CE(T) (1985AB03) in 188HG EC decay, unless stated
-188AU2CL otherwise                                                              
-188AU CL J(A,B,C,D,E)$From G(THETA) and probable band assignments, the 11-      
-188AU2CL band based on CONF=|ni{-13/2}{+-1}|ph{-11/2}{+-1}                      
-188AU3CL Also comparison with 192AU and 194AU nuclides. The G(THETA) data       
-188AU4CL are indicative of DJ=2 or DJ=1 (in most cases) transitions in an       
-188AU5CL ascending order of spins as the excitation energy increases. The       
-188AU6CL DJ=2 transitions are assumed as E2; DJ=1, dipole transitions as E1     
-188AU7CL and DJ=1, D+Q transitions as M1+E2                                     
-188AU CL BAND(A)$ |ni{-13/2}{+-1}|ph{-11/2}{+-1}, |a=1                          
-188AU CL BAND(B)$ |ni{-13/2}{+-1}|ph{-11/2}{+-1}, |a=0                          
-188AU CL BAND(C)$ 15+ BAND                                                      
-188AU CL BAND(D)$ 18- BAND, |a=1                                                
-188AU CL BAND(E)$ 18- BAND, |a=0                                                
+188AU  XB173YB(19F,4NG) E=93 MEV                                                
+188AU  XC173YB(19F,4NG) E=86 MEV                                                
+188AU CG E,RI$From 2010FA19 (173YB(19F,4NG) E=86 MEV), unless otherwise noted.  
+188AU cG E(a),RI(a)$From {+188}Hg |e decay                                      
+188AU cG MR$From ce data in {+188}Hg |e decay using the BrIccMixing code.       
+188AU cG M$For levels populated in ({+19}F,4n|g), assignments are from |g(|q)   
+188AU2cG data (1992Ja01) and  R{-ADO}(|g)=I|g(40|')/I|g(98|') ratios (2010Fa19).
+188AU3cG R{-ADO} > 1 are expected for |DJ = 2 E2 transitions, while             
+188AU4cG R{-ADO} < 1 are expected for |DJ = 1 dipole transitions.               
+188AU5cG For levels populated in {+188}Hg |e decay, assignments are from ce     
+188AU5cG data                                                                   
+188AU cL E$From least-squares fit to E|g                                        
+188AU cL BAND(A)$ |p(h{-11/2}){+-1}~#|n(i{-13/2}{+-1})                          
+188AU cL BAND(C)$ |p(h{-11/2}){+-1}~#|n(i{-13/2}{+-2},(p{-3/2} or f{-5/2}){+-1})
+188AU cL BAND(B)$ |ph{-11/2}{+-1}~#|n(i{-13/2}{+-2},h{-9/2}{+-1})               
+188AU cL BAND(D)$Possible configurations: |p(h{-9/2}){+-1}~#|n(p{-3/2} or       
+188AU2cL f{-5/2}){+-1}) or |p(h{-11/2}){+-1}~#|n(h{-9/2}){+-1}                  
+188AU cL BAND(E)$Possible configuration: |p(h{-9/2}){+-1}~#|n(i{-13/2}){+-1}.   
+188AU2cL Suggested in 2010Fa19, but the observed signature splitting systematics
+188AU3cL are not consistent with this assignment.                               
+188AU DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
 188AU PN                                                                     6  
-188AU  L   0.0        1(-)               8.84 M  6                              
+188AU  L   0.0        1-                 8.84 M  6                              
 188AUX L XREF=A$                                                                
 188AU2 L %EC+%B+=100                                                            
 188AU2 L MOMM1=-0.067 28 (1989WA11)                                             
-188AU CL MOMM1$LASER-resonance ionization mass spectroscopy (1989WA11,1987WA06, 
-188AU2CL 1987WA23). Other: 0.069 24 (atomic beam magnetic resonance,1980EK04)   
-188AU CL           DAVRSQ(197AU,188AU)=-0.347 FM**2 9                           
-188AU2CL (1989WA11,1987WA06,1987WA23). Other: 1988LEZV                          
-188AU CL J$spin from atomic-beam method (1976EK01,1978EK05,1980EK04).           
-188AU2CL Parity from shell-model configuration                                  
-188AU CL T$from 1972FI12. Others: 8.8 M                                         
-188AU2CL (1978COYZ), 9.0 M 4 (1970JO02), 9 M 1 (1969NA10), and 8 M (1960PO07)   
-188AU  L  16.0     1  (2)-               0.67 NS 8                              
+188AU cL MOMM1$LASER-resonance ionization mass spectroscopy (1989Wa11,1987Wa06, 
+188AU2cL 1987Wa23). Other: 0.069 {I24} (atomic beam magnetic resonance,1980Ek04)
+188AU cL $|D<r{+2}>({+197}Au,{+188}Au)=-0.347 fm{+2} {I9}                       
+188AU2cL (1989Wa11,1987Wa06,1987Wa23). Other: 1988LeZV                          
+188AU cL J$J from atomic-beam magnetic resonance (1976Ek01,1978Ek05,1980Ek04)   
+188AU2cL and resonance ionization mass spectroscopy (1989Wa11). |p is from      
+188AU3CL MOMM1 and systematics                                                  
+188AU cL T$From |b-265.6|g(t) and |b-339.9|g(t) in 1972Fi12,1970Fi16. Others:   
+188AU2cL 8.8 min (1978CoYZ), 9.0 min {I4} (1970Jo02), 9 min {I1} (1969Na10),    
+188AUxcL and 8 min (1960Po07)                                                   
+188AU cL CONF$|p(s{-1/2}/d{-3/2}){+-1}~#|n(p{-1/2}){+-1}                        
+188AU  L 16.00      7 (2)-               0.67 NS 8                              
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to 1(-), no EC feeding from 0+                               
-188AU  G  16.0     1  100       M1+E2     0.044  4      318   14                
-188AUB G BM1W=0.025 4$ BE2W=76 18                                               
-188AU  L  82.7     1  1+                 1.4 NS  2                              
+188AU cL J$ 16|g M1+E2 to 1-, no |e feeding from 0+                             
+188AU cL T$From (ce(M) 16|g)(ce(L) 66|g, ce(L) 98|g, ce(K) 190|g)(t) (1985Ab03) 
+188AU  G  16.0     1  100       M1+E2     0.044  3      352   13            a   
+188AU cG M$From M1/M2/M3=100/21/17 in 1985Ab03                                  
+188AUB G BM1W=0.023 3$BE2W=69 13                                                
+188AUS G  LC=268 10$MC=64.2 25                                                  
+188AUS G  NC=15.9 6$OC=2.85 10$PC=0.158 4                                       
+188AU  L 82.70      8 1+                 1.4 NS  2                              
 188AUX L XREF=A$                                                                
-188AU CL J$LOGFT=4.4 from 0+. The uncertainties in the level scheme from        
-188AU2CL 188HG EC decay do not affect this conclusion very much                 
-188AU  G  66.7     1  100    5  (E1)                    0.251                   
-188AUB G BE1W=3.8E-4 6                                                          
-188AU  G  82.7     1    4.1  4  (E1)                    0.68                    
+188AU cL J$82.7|g (E1) to 1-, 66.7|g (E1) to (2)-; strong direct feeding in     
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU cL T$From (ce(L) 66|g)(KLL Auger)(t) (1985Ab03)                           
+188AU  G  66.7     1  100    5  (E1)                    0.248               a   
+188AU cG M$ L1/L2/L3=100/54/68 in 1985Ab03 allows E1 or M1+E2 with |d=0.38      
+188AU2cG {I2}                                                                   
+188AUB G BE1W=0.00038 6                                                         
+188AUS G  LC=0.190 3$MC=0.0446 7                                                
+188AUS G  NC=0.01086 16$OC=0.00182 3$PC=7.01E-5 11                              
+188AU  G 82.7      1    4.1  4 (E1)                    0.659                a   
+188AU cG M$L1/L2/L3=100/41/34 in 1985Ab03 allows E1 or M1+E2 with |d=0.36 {I2}  
 188AUB G BE1W=8.1E-6 15                                                         
-188AU  L 114.2     1  (1-,2-)                                                  ?
+188AUS G  KC=0.521 8$LC=0.1060 16$MC=0.0248 4                                   
+188AUS G  NC=0.00605 9$OC=0.001027 15$PC=4.27E-5 6                              
+188AU  L 114.20     8 (1)-                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to 1(-)                                                      
-188AU  G  98.2     1   24    6  M1                      7.9                     
-188AU  G 114.2     1  100    7  M1+E2     2.0    4      3.5   2                 
-188AU  L 114.8     1  (1-,2-)            0.22 NS 2                              
+188AU cL J$114.2|g M1+E2 to 1-; direct feeding in {+188}Hg |e decay (J|p=0{++}) 
+188AU  G 98.2      1   24    6 M1+E2     0.03    LT    7.64                 a   
+188AUS G  KC=6.27 9$LC=1.058 16$MC=0.246 4                                      
+188AUS G  NC=0.0612 9$OC=0.01124 17$PC=0.000758 11                              
+188AU cG M$from |a(K)exp=7.6 (1985Ab03). Other: |a(L)exp=0.51 (1970Fi16)        
+188AU  G 114.2     1  100    6 M1+E2     2.02    +18-123.40   7             a   
+188AUS G  KC=1.26 10$LC=1.61 4$MC=0.415 11                                      
+188AUS G  NC=0.1021 25$OC=0.0166 4$PC=0.000151 11                               
+188AU cG M$from  K/L3=2.0  (1985Ab03)                                           
+188AU  L 114.80     8 (2)-               0.22 NS 2                              
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to 1(-)                                                      
-188AU  G  98.8     1   33    3  M1                      7.8                     
-188AUB G BM1W=0.0039 6                                                          
-188AU  G 114.8     1  100    4  M1+E2     0.35   3      4.8   1                 
-188AUB G BM1W=0.0068 8$ BE2W=25 5                                               
-188AU  L 217.5     1  (1,2)+                                                    
+188AU cL J$114.8|g M1+E2 to 1-; weak population, if any, in {+188}Hg |e decay   
+188AU2cL (J|p=0{++}) would argue against J=0,1                                  
+188AU cL T$From (ce(K) 115|g)(ce(K) 190|g, |g)(t) (1985Ab03)                    
+188AU  G 98.8      1   32    3 M1+E2     0.17    LT    7.48                 a   
+188AU cG M$from |a(K)exp=8.3 (1985Ab03).                                        
+188AUS G  KC=6.08 12$LC=1.07 4$MC=0.251 11                                      
+188AUS G  NC=0.062 3$OC=0.0114 4$PC=0.000736 14                                 
+188AUB G BE2W<5.3                                                               
+188AU  G 114.8     1  100    4 M1+E2     0.34    2     4.69                 a   
+188AU cG M$from K/L3=44.5  (1985Ab03)                                           
+188AUB G BM1W=0.0070 8$BE2W=25 4                                                
+188AUS G  KC=3.65 7$LC=0.790 17$MC=0.188 5                                      
+188AUS G  NC=0.0468 11$OC=0.00832 18$PC=0.000440 8                              
+188AU  L 172.0     1  (1)-                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to 1+                                                        
-188AU  G 134.8     1  100       M1+E2     0.9    5      2.5   5                 
-188AU  L 297.1     3  (-)                                                      ?
+188AU cL J$155.8|g M1+E2 to (2)-, 172.1|g M1+E2 to 1-;                          
+188AU2cL direct feeding in {+188}Hg |e decay (J|p=0{++})                        
+188AU  G 155.8     1  100    15 M1+E2    0.94    18    1.52   12            a   
+188AUS G  KC=1.04 15$LC=0.361 19$MC=0.089 6                                     
+188AUS G  NC=0.0221 14$OC=0.00377 18$PC=0.000122 18                             
+188AU cG M$from |a(K)exp=1.15 in 1985Ab03. Other: |a(L)exp=0.59 in 1970Fi16     
+188AU  G 172.1     1   14    3 M1+E2     0.3     LT    1.51   5             a   
+188AUS G  KC=1.23 5$LC=0.215 5$MC=0.0503 13                                     
+188AUS G  NC=0.0125 4$OC=0.00229 5$PC=0.000147 6                                
+188AU cG M$from |a(K)exp=1.4 in 1985Ab03                                        
+188AU  L 217.50    13 (1)+                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to PI=(-) level                                              
-188AU  G 182.9     3  100    10 M1+E2     2.0    +10-5  0.68  9                 
-188AUF G FL=114.2                                                               
-188AU  G 297.1     3   59    12 [M1,E2]                 0.23  12               ?
-188AU  L 304.9     1  (-)                                                       
+188AU cL J$134.8|g M1+E2 to 1+; direct feeding in                               
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 134.8     1  100       M1+E2     0.68   2      2.59  5             a   
+188AUS G  KC=1.84 4$LC=0.569 10$MC=0.140 3                                      
+188AUS G  NC=0.0346 7$OC=0.00595 11$PC=0.000219 5                               
+188AU cG M$from K/L3=10.4 (1985Ab03); |a(L)exp=0.20 (1970Fi16)                  
+188AU  L 297.1     3  (0,1)-                                                    
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=(-) level                                                 
-188AU  G 190.1     1  100    5  M1                      1.21                    
-188AU  G 190.7     1    4.5  11 E2(+M1)   0.6    GT     0.55  10                
-188AU  G 304.9     3    1.1  3                                                 ?
-188AU  L 442.7     4  +                                                         
+188AU cL J$182.9|g M1+E2 to (1)-; direct feeding in                             
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 182.9     3  100    10 M1+E2     1.9    +3-2   0.68  4             a   
+188AUF G FL=114.20                                                              
+188AUS G  KC=0.40 4$LC=0.215 4$MC=0.0543 12                                     
+188AUS G  NC=0.0134 3$OC=0.00223 4$PC=4.5E-5 5                                  
+188AU cG M$from |a(K)exp=0.4 in 1985Ab03                                        
+188AU  G 297.1     3   59    12[M1+E2]                 0.341                a  ?
+188AUS G  KC=0.281 4$LC=0.0463 7$MC=0.01073 16                                  
+188AUS G  NC=0.00267 4$OC=0.000492 7$PC=3.33E-5 5                               
+188AU  L 304.89     9 (1)-                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=+ level                                                   
-188AU  G 225.2     3  100       M1                      0.76                    
-188AU  L 447.1     2  (0,1,2)+                                                  
+188AU cL J$190.1|g M1+E2 to (2)-, 190.7|g M1+E2 to (1)-;                        
+188AU2cL direct feeding in {+188}Hg |e decay (J|p=0{++})                        
+188AU  G 190.1     1  100    5 M1+E2     0.06    3     1.168                a   
+188AUS G  KC=0.960 14$LC=0.1603 23$MC=0.0372 6                                  
+188AUS G  NC=0.00927 14$OC=0.001704 24$PC=0.0001147 17                          
+188AU cG M$from |a(K)exp=1.0, L12/L3=104 (1985Ab03), |a(L)exp=0.10 (1970Fi16)   
+188AU  G 190.7     1    4.5  11 M1+E2     0.7    GT     0.68  25            a   
+188AUS G  KC=0.45 26$LC=0.178 11$MC=0.045 4                                     
+188AUS G  NC=0.0110 10$OC=0.00186 9$PC=5.1E-5 32                                
+188AU cG M$from L2/L3=1.7 in 1985Ab03                                           
+188AU  G 304.9     3    1.1  3                                              a  ?
+188AU  L 442.7     4  (0,1)+                                                    
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to 1+                                                           
-188AU  G 229.6     3  100    10 M1                      0.72                    
-188AU  G 364.4     3   99    10 M1                      0.20                    
-188AU  L 566.6     3  (-)                                                       
+188AU cL J$225.2|g M1+E2 to (1)+; direct feeding in                             
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 225.2     3  100      M1+E2     0.2     LT    0.721  14            a   
+188AUS G  KC=0.592 13$LC=0.0996 15$MC=0.0231 4                                  
+188AUS G  NC=0.00576 9$OC=0.001057 16$PC=7.05E-5 16                             
+188AU cG M$from |a(K)exp=0.73 in 1985Ab03                                       
+188AU  L 447.10    23 (0,1)+                                                    
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=(-) level                                                 
-188AU  G 451.8     3  100       M1                      0.115                   
-188AUF G FL=114.8                                                               
-188AU  L 567.3     2  (0-,1-,2-)                                                
+188AU cL J$364.4|g M1+E2 to 1+; direct feeding in                               
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 229.6     3  100    10M1+E2     0.18    LT    0.685  13            a   
+188AUS G  KC=0.562 11$LC=0.0943 14$MC=0.0219 4                                  
+188AUS G  NC=0.00546 8$OC=0.001002 15$PC=6.70E-5 13                             
+188AU cG M$from |a(K)exp=0.94 in 1985Ab03                                       
+188AU  G 364.4     3   99    10M1+E2     0.6     LT    0.178  19            a   
+188AUS G  KC=0.145 17$LC=0.0250 16$MC=0.0058 4                                  
+188AUS G  NC=0.00145 9$OC=0.000265 17$PC=1.71E-5 20                             
+188AU cG M$from |a(K)exp=0.15 in 1985Ab03                                       
+188AU  L 566.6     3  (1)-                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to 1(-)                                                         
-188AU  G 262.4     2  100    5  E2                      0.156                   
-188AU  G 567.2     3   38    5  M1                      0.063                   
-188AU  L 606.0     2  (0,1,2)+                                                  
+188AU cL J$451.8|g M1+E2 to (2)-; direct feeding in                             
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 451.8     3  100       M1+E2     0.3    LT     0.107 4             a   
+188AUF G FL=114.80                                                              
+188AUS G  KC=0.088 3$LC=0.0146 4$MC=0.00337 9                                   
+188AUS G  NC=0.000840 21$OC=0.000154 4$PC=1.04E-5 4                             
+188AU cG M$from |a(K)exp=0.10 in 1985Ab03                                       
+188AU  L 567.26    18 (0,1)-                                                    
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to 1+                                                           
-188AU  G 523.3     3  100    13 M1                      0.078                   
-188AU  G 606.0     3   60    7  E1                                              
-188AU  L 859.8     3  +                                                         
+188AU cL J$202.4|g E2(+M1) to (1)-; direct feeding in                           
+188AU2cL  {+188}Hg |e decay (J|p=0{++})                                         
+188AU  G 262.4     2  100    5 E2(+M1)   3.5     +12-7 0.178  13            a   
+188AUS G  KC=0.110 12$LC=0.0520 10$MC=0.01308 21                                
+188AUS G  NC=0.00323 6$OC=0.000541 10$PC=1.19E-5 15                             
+188AU cG M$ from |a(K)exp=0.11 in 1985Ab03                                      
+188AU  G 567.2     3   38    5 M1+E2     0.5     LT    0.057  5             a   
+188AUS G  KC=0.047 4$LC=0.0077 5$MC=0.00178 11                                  
+188AUS G  NC=0.00044 3$OC=8.1E-5 5$PC=5.5E-6 5                                  
+188AU cG M$ from |a(K)exp=0.05 in 1985Ab03                                      
+188AU  L 606.02    20 (2)+                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=+ level                                                   
-188AU  G 253.8     3  100       M1                      0.54                    
-188AU  L 1012.1    3  +                                                         
+188AU cL J$606.0|g E1 to 1-; weak population, if any, in {+188}Hg |e decay      
+188AU2cL (J|p=0{++}) would argue against J=0,1                                  
+188AU  G 523.3     3  100    13 M1+E2     0.5    LT     0.070 6             a   
+188AUS G  KC=0.057 5$LC=0.0095 6$MC=0.00221 13                                  
+188AUS G  NC=0.00055 4$OC=0.000101 6$PC=6.7E-6 6                                
+188AU cG M$from |a(K)exp=0.06 in 1985Ab03                                       
+188AU  G 606.0     3   60    7 E1                      0.00576              a   
+188AUS G  KC=0.00481 7$LC=0.000737 11$MC=0.0001691 24                           
+188AUS G  NC=4.19E-5 6$OC=7.61E-6 11$PC=4.82E-7 7                               
+188AU cG M$ from |a(K)exp<0.006 in 1985Ab03                                     
+188AU  L 859.8     3  (2)+                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1+E2 G to PI=+ level                                                
-188AU  G 152.3     1   45    10 M1+E2     1.1    4      1.6   3                 
-188AU  G 406.1     3  100    25 (M1)                    0.15                    
-188AU  L 1047.8    2                                                            
+188AU cL J$253.8|g M1+E2 to (2)+; weak population, if any, in {+188}Hg |e decay 
+188AU2cL (J|p=0{++}) would argue against J=0,1                                  
+188AU  G 253.8     3  100      M1+E2     0.57    19    0.44   5             a   
+188AUS G  KC=0.35 5$LC=0.0682 19$MC=0.0161 4                                    
+188AUS G  NC=0.00401 9$OC=0.000721 22$PC=4.1E-5 5                               
+188AU cG M$ from |a(K)exp=0.35 in 1985Ab03                                      
+188AU  L 961.3     1 (0-,1)                                                     
 188AUX L XREF=A$                                                                
-188AU  G 1031.8    3  100    25                                                 
-188AU  G 1047.7    3  280    LT                                                 
-188AU  L 1103.0    3  +                                                         
+188AU cL J$944.9|g to (2)-, 961.3|g to 1-; direct feeding in                    
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 944.9     3    59   15                                             a   
+188AU  G 961.3     3    100  24                                             a   
+188AU  L 1012.1    3  (1)+                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=+ level                                                   
-188AU  G 243.2     3  100       M1                      0.61                    
-188AU  L 1123.4    3                                                            
+188AU cL J$152.3|g M1+E2 to (2)+; direct feeding in                             
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 152.3     1   45    10M1+E2     1.08    16    1.54   10            a   
+188AUS G  KC=1.00 12$LC=0.408 17$MC=0.102 5                                     
+188AUS G  NC=0.0251 13$OC=0.00425 17$PC=0.000117 15                             
+188AU cG M$from |a(K)exp=1.0 in 1985Ab03                                        
+188AU  G 406.1     3  100    25(M1+E2)                 0.1467               a   
+188AUS G  KC=0.1210 18$LC=0.0198 3$MC=0.00458 7                                 
+188AUS G  NC=0.001142 17$OC=0.000210 3$PC=1.428E-5 21                           
+188AU cG M$ from |a(K)exp<0.2 in 1985Ab03                                       
+188AU  L 1047.75   22 (1)                                                       
 188AUX L XREF=A$                                                                
+188AU cL J$1031.8|g to (2)-; direct feeding in                                  
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 1031.8    3  36     9                                              a   
+188AU  G 1047.7    3  100    8                                              a   
+188AU  L 1103.0    3  (1)+                                                      
+188AUX L XREF=A$                                                                
+188AU cL J$243.2|g M1+E2 to (2)+; direct feeding in                             
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 243.2     3  100      M1+E2     0.21    LT    0.582  12            a   
+188AUS G  KC=0.478 11$LC=0.0802 12$MC=0.0186 3                                  
+188AUS G  NC=0.00464 7$OC=0.000852 13$PC=5.69E-5 13                             
+188AU cG M$from |a(K)exp=0.63 in 1985Ab03                                       
+188AU  L 1123.4    3 (1)                                                        
+188AUX L XREF=A$                                                                
+188AU cL J$1040.7|g to 1+, 263.5|g to (2)+; direct feeding in                   
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
 188AU  G 263.5     3                                                            
-188AU  G 1040.7    3  100    10                                                 
-188AU  L 1205.0    3  +                                                         
+188AU cG E$From {+188}Hg |e decay                                               
+188AU  G 1040.7    3  100                                                   a   
+188AU  L 1205.0    3  (1)+                                                      
 188AUX L XREF=A$                                                                
-188AU CL J$M1 G to PI=+ level                                                   
-188AU  G 102.0     1   30    8  M1                      7.1                     
-188AU  G 192.9     1   32    8  [M1,E2]                 0.8   4                 
-188AU  G 345.2     3  100    10 [M1,E2]                 0.15  8                 
-188AU  L 0.0+X        (11-)                                                 A   
-188AU CL E$x AP 400 (comparison to similar 11- level in 192AU and 194AU         
-188AU2CL at 433 and 476, respectively)                                          
+188AU cL J$102.0|g M1+E2 to (1)+, 345.2|g to (2)+; direct feeding in            
+188AU2cL {+188}Hg |e decay (J|p=0{++})                                          
+188AU  G 102.0     1   30    8 M1+E2     0.2     LT    6.82   11            a   
+188AUS G  KC=5.53 13$LC=0.99 5$MC=0.231 12                                      
+188AUS G  NC=0.058 3$OC=0.0105 5$PC=0.000668 15                                 
+188AU cG M$from |a(K)exp=6.9 in 1985Ab03                                        
+188AU  G 192.9     1   32    8 [M1+E2]                 1.124                a   
+188AUS G  KC=0.924 13$LC=0.1538 22$MC=0.0357 5                                  
+188AUS G  NC=0.00889 13$OC=0.001634 23$PC=0.0001104 16                          
+188AU  G 345.2     3  100    11[M1+E2]                 0.227                a   
+188AUS G  KC=0.187 3$LC=0.0307 5$MC=0.00712 11                                  
+188AUS G  NC=0.00177 3$OC=0.000326 5$PC=2.21E-5 4                               
+188AU  L 0.0+X        (11-)            400 NS    GT                         A   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU cL E$estimated by evaluators as 250 keV {I100}, based on known high-spin  
+188AU2cL isomers in neighboring odd-odd Au nuclei. The excitation energy of     
+188AU3cL the |p(h{-11/2}){+-1} orbital in neighboring odd-Z Au isotopes is      
+188AU4cL 223.9 keV ({+187}Au) and 247.2 keV ({+189}Au),                         
+188AU4cL while that for the |n(i{-13/2}){+-1} one in {+189}Hg (N=109) is        
+188AU5cL unknown, but it is located at 140.8 keV in {+193}Hg (N=113).           
+188AU cL J$Tentative assignment, based on proposed configuration                
+188AU cL T$ Lower experimental limit from the |g|gt measurement in 1992Ja01     
+188AU cL CONF$|p(h{-11/2}){+-1}~#|n(i{-13/2}){+-1}, based on similar signature  
+188AU2cL splitting characteristics  of bands in nearby odd-odd Au nuclei and    
+188AU3cL B(M1)/B(E2) analysis                                                   
+188AUX L XREF=BC$                                                               
+188AU  L 314.76+X  10 (12-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$314.8|g M1+E2 to (11-), band member                                  
+188AU  G 314.8     1  100      M1+E2                   0.291                    
+188AUS G  KC=0.240 4$LC=0.0395 6$MC=0.00916 13                                  
+188AUS G  NC=0.00228 4$OC=0.000420 6$PC=2.84E-5 4                               
+188AU  L 447.74+X  10 (13-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$447.7|g E2 to (11-) and 133.4|g M1+E2 to (12-), band member          
+188AU  G 133.4     3   10.5  12M1+E2                   3.18                     
+188AU2 G FL=314.76+X                                                            
+188AUS G  KC=2.61 4$LC=0.438 7$MC=0.1016 16                                     
+188AUS G  NC=0.0253 4$OC=0.00465 8$PC=0.000314 5                                
+188AU  G 447.7     1  100    8 E2                      0.0340                   
+188AUS G  KC=0.0241 4$LC=0.00748 11$MC=0.00184 3                                
+188AUS G  NC=0.000456 7$OC=7.82E-5 11$PC=2.66E-6 4                              
+188AU  L 804.28+X  12 (14-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$489.5|g E2 to (12-), 356.6|g M1+E2 to (13-), band member             
+188AU  G 356.6     1  100    7 M1+E2                   0.208                    
+188AUS G  KC=0.1713 24$LC=0.0281 4$MC=0.00652 10                                
+188AUS G  NC=0.001623 23$OC=0.000299 5$PC=2.03E-5 3                             
+188AU  G 489.5     3   11.1  15E2                      0.0272                   
+188AU2 G FL=314.76+X                                                            
+188AUS G  KC=0.0198 3$LC=0.00564 8$MC=0.001380 20                               
+188AUS G  NC=0.000342 5$OC=5.90E-5 9$PC=2.19E-6 3                               
+188AU  L 1170.41+X 12 (15-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$722.6|g E2 to (13-), 366.3|g M1+E2 to (14-), band member             
+188AU  G 366.3     1   34    5 M1+E2                   0.193                    
+188AU2 G FL=804.28+X                                                            
+188AUS G  KC=0.1594 23$LC=0.0262 4$MC=0.00606 9                                 
+188AUS G  NC=0.001509 22$OC=0.000278 4$PC=1.88E-5 3                             
+188AU  G 722.6     1  100    8 E2                      0.01117                  
+188AU2 G FL=447.74+X                                                            
+188AUS G  KC=0.00872 13$LC=0.00187 3$MC=0.000446 7                              
+188AUS G  NC=0.0001107 16$OC=1.96E-5 3$PC=9.69E-7 14                            
+188AU  L 1535.97+X 13 (16-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$731.6|g E2 to (14-), 365.7|g M1+E2 to (15-); band member             
+188AU  G 365.7     1   86    10M1+E2                   0.194                    
+188AU2 G FL=1170.41+X                                                           
+188AUS G  KC=0.1601 23$LC=0.0263 4$MC=0.00609 9                                 
+188AUS G  NC=0.001516 22$OC=0.000279 4$PC=1.89E-5 3                             
+188AU  G 731.6     1  100    10E2                      0.01088                  
+188AU2 G FL=804.28+X                                                            
+188AUS G  KC=0.00851 12$LC=0.00181 3$MC=0.000432 6                              
+188AUS G  NC=0.0001072 15$OC=1.90E-5 3$PC=9.45E-7 14                            
+188AU  L 1692.09+X 15 (15+)                                                 C   
+188AUX L XREF=BC$                                                               
+188AU cL J$887.8|g E1 to (14-)                                                  
+188AU  G 887.8     1  100      E1                      0.00275                  
+188AU2 G FL=804.28+X                                                            
+188AUS G  KC=0.00230 4$LC=0.000344 5$MC=7.86E-5 11                              
+188AUS G  NC=1.95E-5 3$OC=3.56E-6 5$PC=2.35E-7 4                                
+188AU  L 1912.69+X 18 (16+)                                                 C   
+188AUX L XREF=BC$                                                               
+188AU cL J$220.6|g to (15+), band member                                        
+188AU  G 220.6     1  100      M1+E2                   0.773                    
+188AU2 G FL=1692.09+X                                                           
+188AUS G  KC=0.636 9$LC=0.1056 15$MC=0.0245 4                                   
+188AUS G  NC=0.00610 9$OC=0.001122 16$PC=7.59E-5 11                             
+188AU  L 1958.39+X 18 (17+)                                                 C   
+188AUX L XREF=BC$                                                               
+188AU cL J$266.3|g E2 to (15+), 422.5|g E1 to (16-), band member                
+188AU  G 266.3     1  100    10E2                      0.1470                   
+188AU2 G FL=1692.09+X                                                           
+188AUS G  KC=0.0833 12$LC=0.0480 7$MC=0.01218 18                                
+188AUS G  NC=0.00301 5$OC=0.000499 7$PC=8.77E-6 13                              
+188AU  G 422.5     3   85    10E1                      0.01233                  
+188AU2 G FL=1535.97+X                                                           
+188AUS G  KC=0.01023 15$LC=0.001617 23$MC=0.000372 6                            
+188AUS G  NC=9.21E-5 13$OC=1.661E-5 24$PC=1.003E-6 15                           
+188AU  L 1965.17+X 15 (17-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$794.7|g E2 to (15-), 429.7|g M1+E2 to (16-), band member             
+188AU  G 429.7     3   62    14M1+E2                   0.1262                   
+188AU2 G FL=1535.97+X                                                           
+188AUS G  KC=0.1041 15$LC=0.01702 24$MC=0.00394 6                               
+188AUS G  NC=0.000981 14$OC=0.000181 3$PC=1.227E-5 18                           
+188AU  G 794.7     1  100    14E2                      0.00914                  
+188AU2 G FL=1170.41+X                                                           
+188AUS G  KC=0.00722 11$LC=0.001469 21$MC=0.000349 5                            
+188AUS G  NC=8.65E-5 13$OC=1.541E-5 22$PC=8.01E-7 12                            
+188AU  L 2217.99+X 20 (18+)                                                 C   
+188AUX L XREF=BC$                                                               
+188AU cL J$259.6|g M1+E2 to (17+)                                               
+188AU  G 259.6     1  100      M1+E2                   0.493                    
+188AU2 G FL=1958.39+X                                                           
+188AUS G  KC=0.406 6$LC=0.0672 10$MC=0.01557 22                                 
+188AUS G  NC=0.00388 6$OC=0.000713 10$PC=4.83E-5 7                              
+188AU  L 2243.07+X 17 (18-)                                                     
+188AUX L XREF=BC$                                                               
+188AU cL J$707.1|g E2 to (16-), 278.1|g M1+E2 to (17-)                          
+188AU  G 278.1     5   32    7 M1+E2                   0.408                    
+188AU2 G FL=1965.17+X                                                           
+188AUS G  KC=0.336 5$LC=0.0555 9$MC=0.01287 20                                  
+188AUS G  NC=0.00321 5$OC=0.000590 9$PC=3.99E-5 6                               
+188AU  G 707.1     1  100    18E2                      0.01170                  
+188AU2 G FL=1535.97+X                                                           
+188AUS G  KC=0.00911 13$LC=0.00198 3$MC=0.000473 7                              
+188AUS G  NC=0.0001173 17$OC=2.07E-5 3$PC=1.012E-6 15                           
+188AU  L 2255.3+X  4                                                            
+188AUX L XREF=C$                                                                
+188AU  G 342.6     3  100      M1+E2                   0.232                    
+188AUS G  KC=0.191 3$LC=0.0314 5$MC=0.00727 11                                  
+188AUS G  NC=0.00181 3$OC=0.000333 5$PC=2.26E-5 4                               
+188AU  L 2258.1+X   4  (18+)                                                    
+188AUX L XREF=BC$                                                               
+188AU cL J$299.8|g M1+E2 to (17+)                                               
+188AU  G 299.8     4  100      M1+E2                   0.333                    
+188AUS G  KC=0.274 4$LC=0.0452 7$MC=0.01047 16                                  
+188AUS G  NC=0.00261 4$OC=0.000480 7$PC=3.25E-5 5                               
+188AU  L 2258.1+Y     (20+)                                                 B   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU cL E$ this level is assumed to decay via two low-energy transitions to two
+188AU2cL (18+) levels at 2217.99+x and 2258.1+x. The |g-rays are expected to be 
+188AU3cL highly converted and lower than the energy threshold of the |g-detector
+188AU4cL array.  This state could be an isomer.                                 
+188AUX L XREF=C$                                                                
+188AU cL J$Based on similarity to structures observed in {+190,192}Au           
+188AU  L 2344.5+X   3 (18-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$808.6|g E2 to (16-), 379.6|g M1+E2 to (17-), band member             
+188AU  G 379.6     5   37    11M1+E2                   0.176  3                 
+188AUS G  KC=0.1449 21$LC=0.0238 4$MC=0.00550 8                                 
+188AUS G  NC=0.001370 20$OC=0.000252 4$PC=1.712E-5 25                           
+188AU  G 808.6     3  100    21E2                      0.00882                  
+188AUS G  KC=0.00698 10$LC=0.001407 20$MC=0.000334 5                            
+188AUS G  NC=8.28E-5 12$OC=1.476E-5 21$PC=7.74E-7 11                            
+188AU  L 2448.6+X   7                                                           
+188AUX L XREF=C$                                                                
+188AU  G 205.7        100                                                       
+188AU  L 2501.5+X  4  (19+)                                                 C   
+188AUX L XREF=C$                                                                
+188AU cL J$283.7|g to (18+), 542.8|g to (17+); band member                      
+188AU  G  243.4    5   40    20                                                 
+188AU  G  283.7    5   60    20                                                 
+188AU  G  542.8    5  100    20                                                 
+188AU  L 2503.8+X   3 (19-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$159.6|g M1+E2 to (18-), 538.5|g E2 to (17-); band member             
+188AU  G 159.6     5   31    7 M1+E2                   1.91   4                 
+188AUS G  KC=1.57 3$LC=0.263 5$MC=0.0609 11                                     
+188AUS G  NC=0.0152 3$OC=0.00279 5$PC=0.000189 4                                
+188AU  G 538.5     3  100    23E2                      0.0216                   
+188AUS G  KC=0.01606 23$LC=0.00423 6$MC=0.001027 15                             
+188AUS G  NC=0.000254 4$OC=4.42E-5 7$PC=1.78E-6 3                               
+188AU  L 2534.9+Y   7                                                           
+188AUX L XREF=C$                                                                
+188AU  G 276.8     5  100                                                       
+188AUF G FL=2258.1+X                                                            
+188AU  L 2734.6+Y   3 (21+)                                                 B   
+188AUX L XREF=BC$                                                               
+188AU cL J$476.4|g M1+E2 to (20+), band member                                  
+188AU  G 476.4     3   100     M1+E2                   0.0961                   
+188AUF G FL=2258.1+Y                                                            
+188AUS G  KC=0.0793 12$LC=0.01291 19$MC=0.00299 5                               
+188AUS G  NC=0.000744 11$OC=0.0001370 20$PC=9.32E-6 14                          
+188AU  L 2753.1+X   8                                                           
+188AUX L XREF=C$                                                                
+188AU  G 304.5     5   100      M1+E2                                           
+188AU  L 2790.50+Y 10  (22+)                                                B   
+188AUX L XREF=BC$                                                               
+188AU cL J$532.3|g E2 to (20+), band member                                     
+188AU  G 532.3     1   100     E2                      0.0222                   
+188AUF G FL=2258.1+Y                                                            
+188AUS G  KC=0.01647 23$LC=0.00437 7$MC=0.001064 15                             
+188AUS G  NC=0.000264 4$OC=4.58E-5 7$PC=1.83E-6 3                               
+188AU  L 2808.0+X   5 (20-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$304.4|g M1+E2 to (19-), band member                                  
+188AU  G 304.4     3   100     M1+E2                   0.319                    
+188AUS G  KC=0.262 4$LC=0.0433 7$MC=0.01003 15                                  
+188AUS G  NC=0.00250 4$OC=0.000460 7$PC=3.11E-5 5                               
+188AU  L 2823.8+X   7  (20+)                                                C   
+188AUX L XREF=C$                                                                
+188AU cL J$322.3|g to (19+); band member                                        
+188AU  G 322.3     5   100                                                      
+188AU  L 2873.4+X   4 (20-)                                                     
+188AUX L XREF=BC$                                                               
+188AU cL J$630.3|g E2 to (18-)                                                  
+188AU  G 630.3     3  100      E2                      0.01506                  
+188AUF G FL=2243.07+X                                                           
+188AUS G  KC=0.01152 17$LC=0.00269 4$MC=0.000648 10                             
+188AUS G  NC=0.0001607 23$OC=2.82E-5 4$PC=1.280E-6 18                           
+188AU  L 2938.1+X   8                                                           
+188AUX L XREF=C$                                                                
+188AU  G 185.1     5   100                                                      
+188AU  L 3013.9+X   5 (21-)                                                 A   
+188AUX L XREF=BC$                                                               
+188AU cL J$206.1|g M1+E2 to (20-); band member                                  
+188AU  G 206.1     3  100    20M1+E2                   0.934  14                
+188AUS G  KC=0.768 12$LC=0.1277 19$MC=0.0296 5                                  
+188AUS G  NC=0.00738 11$OC=0.001357 20$PC=9.17E-5 14                            
+188AU  G  509.8    5   20    7                                                  
+188AU  L 3130.4+Y   6                                                           
+188AUX L XREF=C$                                                                
+188AU  G 395.8     5  100      M1+E2                   0.1572 23                
+188AUS G  KC=0.1296 19$LC=0.0212 3$MC=0.00491 7                                 
+188AUS G  NC=0.001224 18$OC=0.000225 4$PC=1.530E-5 22                           
+188AU  L 3143.1+X   5                                                           
+188AUX L XREF=C$                                                                
+188AU  G 205.1                                                                  
+188AU  G 269.8     5  100    20 M1+E2                                           
+188AU  G 694.5                  E2                                              
+188AU  L 3310.59+Y 22 (23+)                                                 B   
+188AUX L XREF=BC$                                                               
+188AU cL J$520.1|g M1+E2 to (22+) (2790.50+y)                                   
+188AU  G 520.1     3  100      M1+E2                   0.0762                   
+188AUS G  KC=0.0629 9$LC=0.01023 15$MC=0.00237 4                                
+188AUS G  NC=0.000589 9$OC=0.0001085 16$PC=7.39E-6 11                           
+188AU  L 3417.9+X   6 (22-)                                                 A   
 188AUX L XREF=B$                                                                
-188AU  L 314.3+X   2  (12-)                                                 B   
-188AUX L XREF=B$                                                                
-188AU  G 314.3     2  100                                                   C   
-188AU  L 447.3+X   2  (13-)                                                 A   
-188AUX L XREF=B$                                                                
-188AU  G 133.1     2   11.8  12                                             C   
-188AU  G 447.3     2  100                                                   A   
-188AU  L 803.7+X   2  (14-)                                                 B   
-188AUX L XREF=B$                                                                
-188AU  G 356.3     2  100    3                                              C   
-188AU  G 489.4     2   16.5  23                                             A   
-188AU  L 1170.0+X  2  (15-)                                                 A   
-188AUX L XREF=B$                                                                
-188AU  G 366.4     5   35    5                                                  
-188AU  G 722.7     2  100    8                                              A   
-188AU  L 1535.4+X  4  (16-)                                                 B   
-188AUX L XREF=B$                                                                
-188AU  G 365.4     5   66    10                                                 
-188AU  G 731.8     5  100    10                                             A   
-188AU  L 1691.6+X  3  (15+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  887.9    2  100                                                   B   
-188AU  L 1911.8+X  4  (16+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  220.2    2  100                                                   C   
-188AU  L 1957.6+X  4  (17+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  265.8    5  100    11                                             A   
-188AU  G  422.3    3   38    6                                              B   
-188AU  L 1964.8+X  4  (17-)                                                 A   
-188AUX L XREF=B$                                                                
-188AU  G  429.4    4   22    3                                              C   
-188AU  G  794.9    5  100    14                                             A   
-188AU  L 2216.9+X  5                                                            
-188AUX L XREF=B$                                                                
-188AU  G  259.3    2  100                                                   C   
-188AU  L 2242.6+X  4  (18-)                                                 B   
-188AUX L XREF=B$                                                                
-188AU  G  277.8    4   20    3                                              C   
-188AU  G  707.2    2  100    11                                             A   
-188AU  L 2257.0+X  5  (18+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  299.4    2  100                                                   C   
-188AU  L 2344.5+X  4  (18-)                                                 E   
-188AUX L XREF=B$                                                                
-188AU  G  809.2    3  100                                                   A   
-188AU  L 2503.3+X  4  (19-)                                                 D   
-188AUX L XREF=B$                                                                
-188AU  G  158.8    3   37    9                                                  
-188AU  G  538.4    2  100    8                                              A   
-188AU  L 2669.2+X  5  (19-)                                                 A   
-188AUX L XREF=B$                                                                
-188AU  G  426.5    4   75    16                                                 
-188AU  G  704.4    4  100    20                                             A   
-188AU  L 2733.3+X  5  (19+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  476.3    2  100                                                       
-188AU  L 2789.3+X  5  (20+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  532.3    2  100                                                   A   
-188AU  L 2807.2+X  5  (20-)                                                 E   
-188AUX L XREF=B$                                                                
-188AU  G  304.0    2  100                                                   C   
-188AU  L 2873.2+X  5  (20-)                                                 B   
-188AUX L XREF=B$                                                                
-188AU  G  204      1   17    LT                                                ?
-188AU  G  630.6    2  100    11                                             A   
-188AU  L 3012.9+X  5  (21-)                                                 D   
-188AUX L XREF=B$                                                                
-188AU  G  205.6    5  100    9                                                  
-188AU  G  509.5    5   45    18                                                 
-188AU  L 3309.2+X  5  (21+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  519.9    2  100                                                   C   
-188AU  L 3362.9+X  7  (21-)                                                 A   
-188AUX L XREF=B$                                                                
-188AU  G  693.7    5  100                                                       
-188AU  L 3416.9+X  6  (22-)                                                 E   
-188AUX L XREF=B$                                                                
+188AU cL J$404.0|g to (21-), 609.8|g E2 to (20-); band member                   
+188AU cL E$Level not reported in 2010Fa19                                       
 188AU  G  404.0    3  100    33                                                 
-188AU  G  609.8    4   57    12                                             A   
-188AU  L 3567.0+X  5  (22+)                                                 C   
+188AU  G 609.8     4   57    12E2                      0.01622                  
+188AUS G  KC=0.01234 18$LC=0.00295 5$MC=0.000712 10                             
+188AUS G  NC=0.0001765 25$OC=3.09E-5 5$PC=1.371E-6 20                           
+188AU  L 3547.6+X   6                                                           
+188AUX L XREF=C$                                                                
+188AU  G 404.7     5   100   25 M1+E2                                           
+188AU  G 674.1     5    75   10                                                 
+188AU  L 3567.6+Y   3   (24+)                                               B   
+188AUX L XREF=BC$                                                               
+188AU cL J$777.1|g E2 to (22+)                                                  
+188AU  G 257.1     5   20    10                                                 
+188AU  G 777.1     3  100    10E2                      0.00958                  
+188AUS G  KC=0.00755 11$LC=0.001554 22$MC=0.000369 6                            
+188AUS G  NC=9.16E-5 13$OC=1.629E-5 23$PC=8.37E-7 12                            
+188AU  L 3575.3+X   7                                                           
+188AUX L XREF=C$                                                                
+188AU  G 432.2     5   100      M1+E2                                           
+188AU  L 3735.2+X   6                                                           
+188AUX L XREF=BC$                                                               
+188AU  G  861.8    5  100                                                       
+188AU  L 3808.9+X  11 (23-)                                                 A   
 188AUX L XREF=B$                                                                
-188AU  G  257.9    5   31    16                                                 
-188AU  G  777.7    2  100    8                                              A   
-188AU  L 3734.9+X  6                                                            
-188AUX L XREF=B$                                                                
-188AU  G  861.7    4  100                                                       
-188AU  L 3807.9+X  12 (23-)                                                 D   
-188AUX L XREF=B$                                                                
+188AU cL E$Level not reported in 2010Fa19                                       
+188AU cL J$795|g to (21-); band member                                          
 188AU  G  795      1  100                                                       
-188AU  L 4126.7+X  6  (23+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  559.6    3  100                                                   C   
-188AU  L 4215.8+X  7                                                            
-188AUX L XREF=B$                                                                
-188AU  G  480.9    3  100                                                       
-188AU  L 4385.2+X  6  (24+)                                                 C   
-188AUX L XREF=B$                                                                
-188AU  G  258.4    5   33    11                                                 
-188AU  G  818.2    3  100    13                                             A   
-188AU  L 5325.2+X  12 (26+)                                                 C  ?
-188AUX L XREF=B$                                                                
-188AU  G  940      1  100                                                      ?
+188AU  L 4127.6+Y   5    (25+)                                              B   
+188AUX L XREF=BC$                                                               
+188AU cL J$560.1|g to (23+); band member                                        
+188AU  G 560.1     5  100                                                       
+188AU  L 4216.2+X   7                                                           
+188AUX L XREF=BC$                                                               
+188AU  G  481.0    5  100                                                       
+188AU  L 4385.9+Y   4 (26+)                                                 B   
+188AUX L XREF=BC$                                                               
+188AU cL J$818.1|g E2 to (24+); band member                                     
+188AU  G  258.7    5   60    20                                                 
+188AU  G 818.1     5  100    20E2                      0.00861                  
+188AUS G  KC=0.00682 10$LC=0.001367 20$MC=0.000324 5                            
+188AUS G  NC=8.04E-5 12$OC=1.434E-5 21$PC=7.56E-7 11                            
+188AU  L 4473.4+X   9                                                           
+188AUX L XREF=C$                                                                
+188AU  G 257.2     5  100                                                       
+188AU  L Z               J                                                  D   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AUX L XREF=C$                                                                
+188AU cL E$Excitation energy and bandhead spin of this band are unknown         
+188AU  L 86.8+Z     3    J+1                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$87.1|g M1+E2 to J, band member                                       
+188AU  G 87.1      5   100     M1+E2                   10.76  23                
+188AUS G  KC=8.81 19$LC=1.50 4$MC=0.347 8                                       
+188AUS G  NC=0.0865 19$OC=0.0159 4$PC=0.001073 24                               
+188AU  L 359.9+Z    3    J+2                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$359.8|g E2 to J, 273.1|g M1+E2 to J+1, band member                   
+188AU  G 273.1     1   100     M1+E2                   0.429                    
+188AU2 G FL=86.8+Z                                                              
+188AUS G  KC=0.353 5$LC=0.0584 9$MC=0.01353 19                                  
+188AUS G  NC=0.00337 5$OC=0.000620 9$PC=4.20E-5 6                               
+188AU  G 359.8     3   58    13E2                      0.0607                   
+188AUS G  KC=0.0400 6$LC=0.01565 23$MC=0.00391 6                                
+188AUS G  NC=0.000965 14$OC=0.0001632 24$PC=4.35E-6 7                           
+188AU  L 457.1+Z    3    J+3                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$370.3|g E2 to J+1, 97.7|g M1+E2 to J+2, band member                  
+188AU  G 97.7      5   14.3  13M1+E2                   7.75   16                
+188AU2 G FL=359.9+Z                                                             
+188AUS G  KC=6.36 13$LC=1.072 22$MC=0.249 5                                     
+188AUS G  NC=0.0620 13$OC=0.01140 24$PC=0.000769 16                             
+188AU  G 370.3     1   100     E2                      0.0561                   
+188AU2 G FL=86.8+Z                                                              
+188AUS G  KC=0.0374 6$LC=0.01415 20$MC=0.00352 5                                
+188AUS G  NC=0.000871 13$OC=0.0001476 21$PC=4.07E-6 6                           
+188AU  L 729.5+Z    5    J+4                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$272.4|g M1+E2 to J+3, band member                                    
+188AU  G 272.4     3   100     M1+E2                   0.432  7                 
+188AU2 G FL=457.1+Z                                                             
+188AUS G  KC=0.356 5$LC=0.0588 9$MC=0.01363 20                                  
+188AUS G  NC=0.00340 5$OC=0.000625 9$PC=4.23E-5 6                               
+188AU  L 794.8+Z    3    J+5                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$337.7|g E2 to J+3, band member                                       
+188AU  G 337.7     1   100     E2                      0.0725                   
+188AU2 G FL=457.1+Z                                                             
+188AUS G  KC=0.0466 7$LC=0.0196 3$MC=0.00492 7                                  
+188AUS G  NC=0.001215 17$OC=0.000204 3$PC=5.03E-6 7                             
+188AU  L 1215.7+Z   4    J+6                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$420.8|g M1+E2 to J+5, band member                                    
+188AU  G 420.8     3   100     M1+E2                   0.1335                   
+188AU2 G FL=794.8+Z                                                             
+188AUS G  KC=0.1101 16$LC=0.0180 3$MC=0.00417 6                                 
+188AUS G  NC=0.001038 15$OC=0.000191 3$PC=1.298E-5 19                           
+188AU  L 1287.9+Z   4    J+7                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$493.1|g E2 to J+5, band member                                       
+188AU  G 493.1     1   100     E2                      0.0267                   
+188AU2 G FL=794.8+Z                                                             
+188AUS G  KC=0.0195 3$LC=0.00552 8$MC=0.001349 19                               
+188AUS G  NC=0.000334 5$OC=5.77E-5 8$PC=2.15E-6 3                               
+188AU  L 1806.0+Z   5    J+8                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$590.2|g E2 to J+6, 518.2|g M1+E2 to J+7, band member                 
+188AU  G 518.2     5   100   22M1+E2                   0.0770                   
+188AU2 G FL=1287.9+Z                                                            
+188AUS G  KC=0.0635 9$LC=0.01033 15$MC=0.00239 4                                
+188AUS G  NC=0.000595 9$OC=0.0001095 16$PC=7.46E-6 11                           
+188AU  G 590.2     5   67    22E2                      0.01747                  
+188AU2 G FL=1215.7+Z                                                            
+188AUS G  KC=0.01322 19$LC=0.00324 5$MC=0.000783 12                             
+188AUS G  NC=0.000194 3$OC=3.39E-5 5$PC=1.468E-6 21                             
+188AU  L 1885.2+Z   4    J+9                                                D   
+188AUX L XREF=C$                                                                
+188AU cL J$597.3|g E2 to J+7, band member                                       
+188AU  G 597.3     1   100     E2                      0.01700                  
+188AU2 G FL=1287.9+Z                                                            
+188AUS G  KC=0.01289 18$LC=0.00313 5$MC=0.000756 11                             
+188AUS G  NC=0.000187 3$OC=3.28E-5 5$PC=1.432E-6 20                             
+188AU  L 2483.2+Z   5  J+10                                                 D   
+188AUX L XREF=C$                                                                
+188AU cL J$Band member                                                          
+188AU  G 598.0     5   100   40                                                 
+188AU2 G FL=1885.2+Z                                                            
+188AU  G 677.1     5   100   40                                                 
+188AU2 G FL=1806.0+Z                                                            
+188AU  L 2572.4+Z   5  J+11                                                 D   
+188AUX L XREF=C$                                                                
+188AU cL J$687.2|g E2 to J+9, band member                                       
+188AU  G 687.2     3   100     E2                      0.01245                  
+188AU2 G FL=1885.2+Z                                                            
+188AUS G  KC=0.00965 14$LC=0.00213 3$MC=0.000511 8                              
+188AUS G  NC=0.0001266 18$OC=2.24E-5 4$PC=1.072E-6 15                           
+188AU  L 3328.9+Z   7  J+13                                                 D   
+188AUX L XREF=C$                                                                
+188AU cL J$756.5|g E2 to J+11, band member                                      
+188AU  G 756.5     5   100     E2                      0.01014                  
+188AU2 G FL=2572.4+Z                                                            
+188AUS G  KC=0.00796 12$LC=0.001663 24$MC=0.000396 6                            
+188AUS G  NC=9.82E-5 14$OC=1.744E-5 25$PC=8.83E-7 13                            
+188AU  L U             (10-)                                                E   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AUX L XREF=C$                                                                
+188AU cL E$Excitation energy of band is unknown                                 
+188AU cL J$(10-) suggested by 2010Fa19 based on proposed configuration.         
+188AU2cL The assignment is tentative                                            
+188AU  L 328.3+U    4  (12-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$328.3|g E2 to (10-), band member                                     
+188AU  G 328.3     3    100    E2                      0.0786                   
+188AUS G  KC=0.0498 7$LC=0.0218 4$MC=0.00546 8                                  
+188AUS G  NC=0.001348 20$OC=0.000226 4$PC=5.37E-6 8                             
+188AU  L 356.0+U    4  (11-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$356.1|g M1+E2 to (10-), band member                                  
+188AU  G 356.1     5   100     M1+E2                   0.209  8                 
+188AUS G  K/T=0.1423 18$L/T=0.0234 4$M/T=0.00541 8                              
+188AUS G  N/T=0.001348 20$O/T=0.000248 4$P/T=1.683E-5 25                        
+188AUS G  KC=0.1719 25$LC=0.0282 4$MC=0.00654 10                                
+188AUS G  NC=0.001630 24$OC=0.000300 5$PC=2.03E-5 3                             
+188AU  L 688.2+U    5  (13-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$332.2|g E2 to (11-), 359.8|g M1+E2 to (12-), band member             
+188AU  G 332.2     5   100   25E2                      0.0760                   
+188AU2 G FL=356.0+U                                                             
+188AUS G  KC=0.0484 7$LC=0.0208 4$MC=0.00522 8                                  
+188AUS G  NC=0.001290 20$OC=0.000217 4$PC=5.22E-6 8                             
+188AU  G 359.8     5   100   25M1+E2                   0.203                    
+188AU2 G FL=328.3+U                                                             
+188AUS G  KC=0.1672 25$LC=0.0275 4$MC=0.00636 10                                
+188AUS G  NC=0.001585 23$OC=0.000292 5$PC=1.98E-5 3                             
+188AU  L 777.8+U    4  (14-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$449.5|g E2 to (12-), band member                                     
+188AU  G 449.5     3   100     E2                      0.0336                   
+188AU2 G FL=328.3+U                                                             
+188AUS G  KC=0.0239 4$LC=0.00738 11$MC=0.00182 3                                
+188AUS G  NC=0.000450 7$OC=7.72E-5 11$PC=2.64E-6 4                              
+188AU  L 1104.6+U   5  (15-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$416.4|g E2 to (13-), 326.9|g M1+E2 to (14-), band member             
+188AU  G 326.9     5   33    17M1+E2                   0.263                    
+188AU2 G FL=777.8+U                                                             
+188AUS G  KC=0.217 4$LC=0.0357 6$MC=0.00826 12                                  
+188AUS G  NC=0.00206 3$OC=0.000379 6$PC=2.57E-5 4                               
+188AU  G 416.4     5   100   17E2                      0.0410                   
+188AU2 G FL=688.2+U                                                             
+188AUS G  KC=0.0284 4$LC=0.00949 14$MC=0.00234 4                                
+188AUS G  NC=0.000580 9$OC=9.91E-5 15$PC=3.12E-6 5                              
+188AU  L 1296.3+U   6  (16-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$518.4|g E2 to (14-), band member                                     
+188AU  G 518.4     5   100     E2                      0.0237                   
+188AU2 G FL=777.8+U                                                             
+188AUS G  KC=0.01744 25$LC=0.00473 7$MC=0.001154 17                             
+188AUS G  NC=0.000286 4$OC=4.96E-5 7$PC=1.93E-6 3                               
+188AU  L 1600.1+U   6  (17-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$495.5|g E2 to (15-), band member                                     
+188AU  G 303.7     5     20  6                                                  
+188AU2 G FL=1296.3+U                                                            
+188AU  G 495.5     5    100  20E2                      0.0264                   
+188AU2 G FL=1104.6+U                                                            
+188AUS G  KC=0.0192 3$LC=0.00543 8$MC=0.001328 19                               
+188AUS G  NC=0.000329 5$OC=5.69E-5 9$PC=2.13E-6 3                               
+188AU  L 1872.2+U   8  (18-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$575.9|g E2 to (16-), band member                                     
+188AU  G 575.9     5    100    E2                      0.0185                   
+188AU2 G FL=1296.3+U                                                            
+188AUS G  KC=0.01392 20$LC=0.00347 5$MC=0.000841 12                             
+188AUS G  NC=0.000208 3$OC=3.64E-5 6$PC=1.546E-6 22                             
+188AU  L 2165.7+U   8  (19-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$565.6|g E2 to (17-), band member                                     
+188AU  G 565.6     5    100    E2                      0.0193                   
+188AU2 G FL=1600.1+U                                                            
+188AUS G  KC=0.01446 21$LC=0.00366 6$MC=0.000887 13                             
+188AUS G  NC=0.000220 4$OC=3.83E-5 6$PC=1.605E-6 23                             
+188AU  L 2502.9+U   9  (20-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$630.7|g E2 to (18-), band member                                     
+188AU  G 630.7     5    100    E2                      0.01503                  
+188AU2 G FL=1872.2+U                                                            
+188AUS G  KC=0.01151 17$LC=0.00269 4$MC=0.000647 10                             
+188AUS G  NC=0.0001604 23$OC=2.82E-5 4$PC=1.279E-6 18                           
+188AU  L 2790.3+U  10  (21-)                                                E   
+188AUX L XREF=C$                                                                
+188AU cL J$624.6|g to (19-), band member                                        
+188AU  G 624.6     5    100                                                     
+188AU2 G FL=2165.7+U                                                            
                                                                                 
-188AU    188HG EC DECAY (3.25 M)       1985AB03                  02NDS    200204
-188AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 95, 387 (2002)$CUT=26-Feb-2002$       
-188AU C  1985AB03: Mass separated source from 197AU(P,XN) reaction at 200 MEV.  
-188AU2C  Measured G, GG, CE, G x, CE CE(T), CE G(T). Magnetic spectrometer used 
-188AU3C  for CE data for G's below 350 KEV. See also 1975HO03, 1972HUZL,        
-188AU4C  1971JOZK, 1970DU09 from the same laboratory                            
-188AU C  B+ singles data: 1984DAZJ                                              
-188AU C  Others: 1984DAZJ, 1978COYZ, 1971HU02, 1960AL20, 1960PO07               
-188AU CL           The decay scheme has been normalized, assuming EC+B+ feeding 
-188AU2CL to GS as LT 3%, based on LOGFT GT 5.9 for a 0+ to 1- BETA transition.  
-188AU3CL 1985AB03 deduce I(EC+B+)(GS)=17% 12 which gives LOGFT=5.1 5, too low   
-188AU4CL for a 0+ to 1- transition. A large number of G rays are still unplaced.
-188AU5CL From BETA strength function measurements, 1975HO03 and 1970DU09        
-188AU6CL estimated that GT 98% of the integrated G intensity is below 600 KEV,  
-188AU7CL implying that the main EC feedings proceed to levels in 188AU below    
-188AUxCL 600 KEV                                                                
-188AU CE           B strength function measurements: 1975HO03, 1970DU09         
-188AU CG M$From CE data. The CE data are normalized to 266G as E2 from          
-188AU2CG 188AU EC decay. The uncertainties are not available, but probably      
-188AU3CG about 10% for strong lines and AP 25% for weak and unresolved lines    
-188AU CL E$From least-squares fit to EG's                                       
-188AU CL J$From adopted levels                                                  
-188AU CL T$From GCE(T) and (CE)(CE)(T)                                          
-188AU CE           Since a large number of transitions are unplaced, feedings   
-188AU2CE to levels are considered uncertain, except for the 82.7 which seems    
-188AU3CE to obtain a large EC feeding. The LOGFT values for all the levels,     
-188AU4CE except for the 82.7 level should also be considered as tentative       
-188AU  N  0.044    2 0.044   2 1.0       1.0                                    
-188AU CN NR$from I(EC+B+)(GS) LT 3% (for LOGFT GT 5.9 for a 0+ to 1- BETA       
-188AU2CN transition). 1985AB03 deduce I(EC+B+)(GS)=17% 12 which gives           
-188AU3CN LOGFT=5.1 5, lower than expected for such a transition. The            
-188AU4CN uncertainty on the normalization factor takes into account the         
-188AU5CN intensity of a number of unplaced transitions                          
-188AU CN BR$%EC+%B+=99.999963 8, %A=3.7E-5 8                                    
+188AU    188HG EC DECAY (3.25 M)       1985AB03                  18NDS    201806
+188AU  H TYP=FUL$AUT=F.G. KONDEV, S. JUUTINEN, D.J. HARTLEY$                    
+188AU2 H CIT=NDS 150, 1 (2018)$CUT=1-Feb-2018$                                  
+188AU c  1985Ab03: Mass separated source from {+197}Au(p,xn) reaction at 200    
+188AU2c  MeV. Measured |g, |g|g, ce, |g x, ce ce(t), ce |g(t). Magnetic         
+188AU3c  spectrometer used for ce data for |g's below 350 keV. Others (from     
+188AU4c  the same laboratory): 1972HuZL, 1971JoZK                               
+188AU c  Others: 1984DaZJ, 1978CoYZ, 1971Hu02, 1970Fi16, 1960Al20, 1960Po07     
+188AU cE $|b{++}+|e decay strength measurements using total absorption technique
+188AU2cE (1975Ho03,1970Du09) suggest that >98% of the strength                  
+188AU3cE is below 600 keV, implying that the main |b{++}+|e feedings proceed    
+188AU4cE to levels below 600 keV                                                
+188AU cL E$From least-squares fit to E|g's                                      
+188AU cL J$From adopted levels                                                  
+188AU cG E(a)$Placement in the level scheme made by the evaluators, based on the
+188AU2CG observed |g-ray decay pattern                                          
+188AU cG M$From ce data in 1985Ab03, normalized to 266|g, E2 in {+188}Pt.       
+188AU2cG The uncertainties were not reported, but probably about 10% for strong 
+188AU3cG lines and |?25% for weak and unresolved lines                          
+188AU cG MR$From least square fits to experimental I(ce) and |a(K)              
+188AU2cG data (1985Ab03) using the BrIccMixing code. 10% uncertainty was assumed
+188AU3cG to the experimental values, as those were not reported in 1985Ab03     
+188AU DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+188AU  N    0.036   6          1.0       1.0                                    
+188AU cN NR$From I(|e+|b{++})(g.s.)=17% {I12} (1985Ab03)                        
+188AU cN BR$%|e+%|b{++}=99.999963 {I8}, %|a=3.7|*10{+-5} {I8}                   
 188AU PN                                                                     3  
-188HG  P   0           0+              3.25 M    15              2.14E3   10    
-188HG CP QP$2100 140 (mass measurements,2000RA23). Others: 2040 20 (1984DAZJ),  
-188HG2CP 2300 150 (syst,1995AU04)                                               
-188AU  G  54.9     1   0.06     M2                         296   19       2     
-188AUS G               LC=  219.3   $MC=   57.5   $NC+=  18.85                  
-188AU CG RI$deduced from I(CE) (1985AB03)                                       
-188AU CG           L1/L2/L3=100/11/39 (1985AB03), ELC=0.20 (1970FIZZ)           
-188AU CG M$from L1/L2/L3, MR(M2/E1) GT 5. ELC value from 1970FIZZ gives E1      
-188AU  G 126.5     1   1.7   4  M1+E2    1.8     7         2.5 4                
-188AUS G KC=    1.1  6$LC=   1.01 14$MC=   0.26  4$NC+=  0.081 12               
-188AU CG           EKC=1.1                                                      
-188AU  G 141.4     1   3.2   8  M1+E2    1.5     4        1.8 2                 
-188AUS G KC=    1.0  3$LC=   0.61  5$MC=  0.153 14$NC+=  0.048  5               
-188AU CG           EKC=1.0                                                      
-188AU  G 142.4     1   5.5   6  M1+E2    0.5     3         2.5 3                
-188AUS G KC=    1.9  4$LC=   0.44  6$MC=  0.105 17$NC+=  0.033  6               
-188AU CG           EKC=1.85                                                     
-188AU  G 155.8     1  13     2  M1+E2    0.9     3        1.6 2                 
-188AUS G KC=    1.1  3$LC=   0.37  3$MC=  0.090 10$NC+=  0.028  3               
-188AU CG           EKC=1.15 (1985AB03), ELC=0.59 (1970FIZZ)                     
-188AU CG M$ELC from 1970FIZZ gives E2                                           
-188AU  G 167.0     1   2.8   7  (M1)                     1.75                   
-188AUS G KC=  1.434   $LC= 0.2397   $MC= 0.0555   $NC+=0.01756                  
-188AU CG           EKC LT 1.0 allows E2 and E1 also                             
-188AU  G 172.1     1   1.8   4  M1                       1.60                   
-188AUS G KC=  1.315   $LC= 0.2202   $MC= 0.0509   $NC+=0.01611                  
-188AU CG           172G and 156G differ by 16.3 KEV, close in energy of the     
-188AU2CG 16.0-KEV level                                                         
-188AU CG           EKC=1.4 gives MR(E2/M1) LT 0.5                               
-188AU  G 185.8     1    9.4  10 M1,E2                      0.9 4                
-188AUS G KC=    0.6  5$LC=  0.195 18$MC=  0.048  7$NC+= 0.0150 20               
-188AU CG           ELC=0.20 (1970FIZZ)                                          
+188HG  P   0.0         0+              3.25 M    15              2169     13    
+188AU  G 54.9      1   0.066 7 M2                      285    5                 
+188AU2 G %IG=0.0024  5                                                          
+188AUS G  LC=212 4$MC=55.8 9                                                    
+188AUS G  NC=14.14 23$OC=2.51 4$PC=0.1331 22                                    
+188AU cG RI$from I(ce)=19 2 (1985Ab03) and the assumed transition multipolarity 
+188AU cG M$from L1/L2/L3=100/11/39 (1985Ab03)                                   
+188AU  G 126.5     1   1.7   4 M1+E2                   3.70                     
+188AU2 G %IG=0.061 18                                                           
+188AUS G  KC=3.04 5$LC=0.510 8$MC=0.1183 17                                     
+188AUS G  NC=0.0295 5$OC=0.00542 8$PC=0.000366 6                                
+188AU cG M$from |a(K)exp=1.1 in 1985Ab03                                        
+188AU  G 141.4     1   3.2   8 M1+E2                   2.70                     
+188AU2 G %IG=0.12  4                                                            
+188AUS G  KC=2.22 4$LC=0.371 6$MC=0.0860 13                                     
+188AUS G  NC=0.0214 3$OC=0.00394 6$PC=0.000266 4                                
+188AU cG M$from |a(K)exp=1.0 in 1985Ab03                                        
+188AU  G 142.4     1   5.5   6 M1+E2                   2.64                     
+188AU2 G %IG=0.20  4                                                            
+188AUS G  KC=2.17 3$LC=0.363 6$MC=0.0843 12                                     
+188AUS G  NC=0.0210 3$OC=0.00386 6$PC=0.000261 4                                
+188AU cG M$from |a(K)exp=1.85 in 1985Ab03                                       
+188AU  G 167.0     1   2.8   7 (M1+E2)                 1.685                    
+188AU2 G %IG=0.10  3                                                            
+188AUS G  KC=1.385 20$LC=0.231 4$MC=0.0536 8                                    
+188AUS G  NC=0.01335 19$OC=0.00245 4$PC=0.0001658 24                            
+188AU cG M$from |a(K)exp<1.0 in 1985Ab03                                        
+188AU  G 185.8     1    9.4  10M1+E2                   1.249                    
+188AU2 G %IG=0.34  7                                                            
+188AUS G  KC=1.026 15$LC=0.1709 24$MC=0.0396 6                                  
+188AUS G  NC=0.00988 14$OC=0.00182 3$PC=0.0001227 18                            
+188AU cG M$from |a(L)exp=0.20 in 1970Fi16                                       
 188AU  G 196.6     1    3.3  8                                                  
+188AU2 G %IG=0.12  4                                                            
 188AU  G 220.7     3    2.6  7                                                  
-188AU  G 223.1     3    4.0  10 M1+E2      1.6   6        0.4112                
-188AUS G KC=   0.27 12$LC= 0.1009 16$MC=0.02501 15$NC+=0.00781  3               
-188AU CG           EKC=0.28                                                     
-188AU  G 226.3     3    2.2  5  M1                       0.75                   
-188AUS G KC=  0.614   $LC= 0.1021   $MC=0.02359   $NC+=0.00741                  
-188AU CG           EKC=0.77                                                     
+188AU2 G %IG=0.09  3                                                            
+188AU  G 223.1     3    4.0  10M1+E2                   0.750                    
+188AU2 G %IG=0.14  5                                                            
+188AUS G  KC=0.616 9$LC=0.1023 15$MC=0.0237 4                                   
+188AUS G  NC=0.00591 9$OC=0.001087 16$PC=7.35E-5 11                             
+188AU cG M$from |a(K)exp=0.28 in 1985Ab03                                       
+188AU  G 226.3     3    2.2  5 M1+E2                   0.721  11                
+188AU2 G %IG=0.079 22                                                           
+188AUS G  KC=0.593 9$LC=0.0983 15$MC=0.0228 4                                   
+188AUS G  NC=0.00568 9$OC=0.001045 16$PC=7.07E-5 11                             
+188AU cG M$from |a(K)exp=0.77 in 1985Ab03                                       
 188AU  G 268.4     3    5.4  6                                                  
+188AU2 G %IG=0.19  4                                                            
 188AU  G 281.8     3    3.4  9                                                  
+188AU2 G %IG=0.12  4                                                            
 188AU  G 299.6     3    3.1  8                                                  
+188AU2 G %IG=0.11  4                                                            
 188AU  G 332.4     3    9.4  10                                                 
+188AU2 G %IG=0.34  7                                                            
 188AU  G 398.1     3    3.6  9                                                  
+188AU2 G %IG=0.13  4                                                            
 188AU  G 459.7     3    4.7  12                                                 
+188AU2 G %IG=0.17  5                                                            
 188AU  G 479.1     3    4.5  11                                                 
+188AU2 G %IG=0.16  5                                                            
 188AU  G 489.4     3    3.0  7                                                  
-188AU  G 544.2     3    6.7  7  (M1)                    0.071                   
-188AUS G KC= 0.0581   $LC=0.00943                                               
-188AU CG           EKC LT 0.07 allows E2, E1 also                               
+188AU2 G %IG=0.11  3                                                            
+188AU  G 544.2     3    6.7  7 (M1+E2)                 0.0677                   
+188AU2 G %IG=0.24  5                                                            
+188AUS G  KC=0.0559 8$LC=0.00907 13$MC=0.00210 3                                
+188AUS G  NC=0.000522 8$OC=9.62E-5 14$PC=6.56E-6 10                             
+188AU cG M$from |a(K)exp<0.07 in 1985Ab03                                       
 188AU  G 554.0     3    3.1  8                                                  
+188AU2 G %IG=0.11  4                                                            
 188AU  G 576.5     3    2.9  7                                                  
-188AU  G 599.4     3    8.5  9  M1                      0.055                   
-188AUS G KC= 0.0452   $LC=0.00731                                               
-188AU CG           EKC=0.05 gives MR(E2/M1) LT 0.5                              
+188AU2 G %IG=0.10  3                                                            
+188AU  G 599.4     3    8.5  9 M1(+E2)                 0.0526                   
+188AU2 G %IG=0.31  6                                                            
+188AUS G  KC=0.0435 7$LC=0.00703 10$MC=0.001625 23                              
+188AUS G  NC=0.000405 6$OC=7.45E-5 11$PC=5.09E-6 8                              
+188AU cG M$from |a(K)exp=0.05 in 1985Ab03                                       
 188AU  G 614.3     3    3.8  9                                                  
+188AU2 G %IG=0.14  4                                                            
 188AU  G 764.9     3    2.9  7                                                  
+188AU2 G %IG=0.10  3                                                            
 188AU  G 792.2     3    2.7  7                                                  
+188AU2 G %IG=0.10  3                                                            
 188AU  G 830.8     3    4.6  11                                                 
+188AU2 G %IG=0.17  5                                                            
 188AU  G 835.6     3    1.8  4                                                  
+188AU2 G %IG=0.065 18                                                           
 188AU  G 849.4     3    4.1  10                                                 
+188AU2 G %IG=0.15  5                                                            
 188AU  G 851.1     3    5.1  5                                                  
-188AU  G 944.9     3    2.4  6                                                  
-188AU  G 961.3     3    4.1  10                                                 
-188AU CG           961G and 945G differ by 16.4 KEV, close in energy of         
-188AU2CG 16.0-KEV level                                                         
+188AU2 G %IG=0.18  4                                                            
 188AU  G 964.9     3    2.9  7                                                  
+188AU2 G %IG=0.10  3                                                            
 188AU  G 988.2     3    4.0  10                                                 
-188AU  G 1046.9    3   13    1                                                  
-188AU CG RI$for 1046.9+1047.7                                                   
+188AU2 G %IG=0.14  5                                                            
+188AU  G 1046.9    3   13    1                                              &   
+188AU2 G %IG=0.47  9                                                            
+188AU cG RI$for 1046.9|g + 1047.7|g                                             
 188AU  G 1125.2    3    3.2  8                                                  
+188AU2 G %IG=0.12  4                                                            
 188AU  G 1214.2    3    3.6  9                                                  
+188AU2 G %IG=0.13  4                                                            
 188AU  G 1242.1    3    5.6  6                                                  
+188AU2 G %IG=0.20  4                                                            
 188AU  G 1284.4    3    5.6  6                                                  
+188AU2 G %IG=0.20  4                                                            
 188AU  G 1304.5    3    6.7  7                                                  
+188AU2 G %IG=0.24  5                                                            
 188AU  G 1311.3    3   12    1                                                  
-188AU  L   0.0         1(-)                                                     
-188AU  E               0.05  LT    3   LT   5.9  GT              3        LT   ?
-188AUS E EAV=518 44 $CK=0.795 5 $CL=0.1420 12 $CM+=0.0456 4                     
-188AU CE TI$from AUGER electron and XK intensities 1985AB03 give 17% 12. This   
-188AU2CE gives LOGFT=5.1 5, too low for a 0+ to 1- BETA transition. The         
-188AU3CE evaluator assumes EC+B+(to GS) as LT 3%, corresponding to LOGFT GT 5.9 
-188AU4CE for a first-forbidden nonunique transition                             
+188AU2 G %IG=0.43  8                                                            
+188AU  L   0.0         1-              8.84 M    6                              
+188AU cL T$From |b-265.6|g(t) and |b-339.9|g(t) in 1972Fi12,1970Fi16            
+188AU  E               0.32  23   17   12   5.2   3              17       12    
+188AUS E EAV=530.7 57$CK=0.7940 6$CL=0.14169 15$CM+=0.04554 5                   
+188AU cE TI$From Auger electron and K| x ray intensities in 1985Ab03            
 188AU  L   16.0    1   (2)-            0.67 NS   8                              
-188AU CL T$(CEM 16G)(CEL 66G, CEL 98G, CEK 190G)(T)                             
-188AU  G   16.0    1    6.1  3  M1+E2    0.044   4        318 14 1940     95 C  
-188AUS G               LC=    228 10$MC=   67 3                                 
-188AU CG CC$from 1978RO21. From 1968HA53, CC=372                                
-188AU CG RI$deduced from TI=1940 (1985AB03). The value of RI=11 quoted by       
-188AU2CG 1985AB03 would give TI=3509, implying a large EC feeding to 16.0 level 
-188AU CG           M1/M2/M3=100/21/17                                           
-188AU  L  82.7     1   1+              1.4 NS    2                              
-188AU CL T$(CEL 66G)(KLL AUGER)(T)                                              
-188AU  E                1.1  4    79   6   4.44   6              80       6     
-188AUS E EAV=482 44 $CK=0.798 4 $CL=0.1429 11 $CM+=0.0459 4                     
-188AU  G  66.7     1  1430   70  (E1)                    0.251   1790     90 C  
-188AUS G               LC= 0.1925   $MC= 0.0449   $NC+=0.01345                  
-188AU CG RI$deduced from ICE (1985AB03)                                         
-188AU CG           L1/L2/L3=100/56/68 allows E1 or M1+E2 with MR=0.39 7         
-188AU  G  82.7     1   59    6   (E1)                    0.68                C  
-188AUS G KC=  0.539   $LC= 0.1072   $MC=0.02491   $NC+=0.00754                  
-188AU CG           L1/L2/L3=100/41/34 allows E1 or M1+E2 with MR=0.36 4         
-188AU  L 114.2     1  (1-,2-)                                                   
-188AU  E               0.036 15   3.0  4   5.9   1                3.0     4    ?
-188AUS E EAV=468 44 $CK=0.799 4 $CL=0.1432 11 $CM+=0.0461 4                     
-188AU  G  98.2     1    3.3  8   M1                       7.9                C  
-188AUS G KC=   6.52   $LC=  1.092   $MC=  0.254   $NC+= 0.0809                  
-188AU CG           EKC=7.6                                                      
-188AU  G 114.2     1    14   1   M1+E2   2.0     4        3.4817   61     3  C  
-188AUS G KC=    1.3  3$LC=   1.63 10$MC=   0.42  3$NC+=  0.132  8               
-188AU CG RI$deduced from ICE (1985AB03)                                         
-188AU CG           K/L3=2.0                                                     
-188AU  L  114.8    1  (1-,2-)          0.22 NS   2                              
-188AU CL T$(CEK 115G)(CEK 190G, G)(T)                                           
-188AU  G  98.8     1   8.7   9  M1                        7.8                C  
-188AUS G KC=   6.40   $LC=  1.073   $MC= 0.2499   $NC+= 0.0795                  
-188AU CG           EKC=8.3 (1985AB03), ELC=0.51 (1970FIZZ)                      
-188AU  G 114.8     1  26     1  M1+E2    0.35    3        4.85 4   156    7  C  
-188AUS G KC=   3.77  7$LC=  0.820 19$MC=  0.196  6$NC+= 0.0621 17               
-188AU CG RI$deduced from ICE (1985AB03)                                         
-188AU CG           K/L3=44.5                                                    
-188AU  L 217.5     1  (1,2)+                                                    
-188AU  E               0.011 5    1.4  2   6.1   1                 1.4    2    ?
-188AUS E EAV=423 44 $CK=0.8014 24 $CL=0.1442 10 $CM+=0.0464 4                   
-188AU  G 134.8     1  15     2  M1+E2    0.9     5         2.5 5   51     3  C  
-188AUS G KC=    1.6  7$LC=   0.63 14$MC=   0.16  4$NC+=  0.050 12               
-188AU CG RI$deduced from ICE (1985AB03)                                         
-188AU CG           K/L3=10.4 (1985AB03), ELC=0.20 (1970FIZZ)                    
-188AU  L 297.1     3  (-)                                                      ?
-188AU  E               0.003 2    0.6  1   6.5   1                 0.6    1    ?
-188AUS E EAV=388 44 $CK=0.8027 18 $CL=0.1449 9 $CM+=0.0466 4                    
-188AU  G 182.9     3  7.8    8  M1+E2    2.0     +10-5    0.68 9             C  
+188AU cL T$From (ce(M) 16|g)(ce(L) 66|g, ce(L) 98|g, ce(K) 190|g)(t) (1985Ab03) 
+188AU  G 16.0      1    5.5  4 M1+E2     0.044   3     352    13             C  
+188AU2 G %IG=0.20  3                                                            
+188AUS G  LC=268 10$MC=64.2 25                                                  
+188AUS G  NC=15.9 6$OC=2.85 10$PC=0.158 4                                       
+188AU cG RI$From I(|g+ce)=1940 (1985Ab03). The value of I|g=11, also quoted by  
+188AU2cG 1985Ab03, would give I(|g+ce)=3509, implying a large |b{++}+|e feeding 
+188AU3cG to the 16.0 level                                                      
+188AU cG M,MR$From M1/M2/M3=100/21/17 in 1985Ab03                               
+188AU  L  82.7     1    1+             1.4 NS    2                              
+188AU cL T$From (ce(L) 66|g)(KLL Auger)(t) (1985Ab03)                           
+188AU  E               0.94  7    64   4   4.55   4              65       4     
+188AUS E EAV=494.5 57$CK=0.7970 5$CL=0.1426 2$CM+=0.04585 5                     
+188AU  G 66.7      1  1430   70(E1)                    0.248                 C  
+188AU2 G %IG=52  8                                                              
+188AUS G  LC=0.190 3$MC=0.0446 7                                                
+188AUS G  NC=0.01086 16$OC=0.00182 3$PC=7.01E-5 11                              
+188AU cG RI$from I(|g+ce)=1790 {I90} (1985Ab03) and |a for E1 Mult.             
+188AU cG M$ L1/L2/L3=100/54/68 in 1985Ab03 allows E1 or M1+E2 with |d=0.38 2    
+188AU  G 82.7      1   59    6 (E1)                    0.659                 C  
+188AU2 G %IG=2.1  4                                                             
+188AUS G  KC=0.521 8$LC=0.1060 16$MC=0.0248 4                                   
+188AUS G  NC=0.00605 9$OC=0.001027 15$PC=4.27E-5 6                              
+188AU cG M$L1/L2/L3=100/41/34 in 1985Ab03 allows E1 or M1+E2 with |d=0.36 2     
+188AU  L 114.2     1  (1)-                                                      
+188AU  E               0.033 4    2.5  3   5.95   6               2.5     3     
+188AUS E EAV=480.7 57$CK=0.7980 4$CL=0.1429 2$CM+=0.04596 5                     
+188AU  G 98.2      1    3.3  8 M1+E2     0.03    LT    7.64                  C  
+188AU2 G %IG=0.12  4                                                            
+188AUS G  KC=6.27 9$LC=1.058 16$MC=0.246 4                                      
+188AUS G  NC=0.0612 9$OC=0.01124 17$PC=0.000758 11                              
+188AU cG M,MR$from |a(K)exp=7.6 (1985Ab03). Other: |a(L)exp=0.51 (1970Fi16)     
+188AU  G 114.2     1    13.8 8 M1+E2     2.02    +18-123.40   7              C  
+188AU2 G %IG=0.50  9                                                            
+188AUS G  KC=1.26 10$LC=1.61 4$MC=0.415 11                                      
+188AUS G  NC=0.1021 25$OC=0.0166 4$PC=0.000151 11                               
+188AU cG RI$ from Ice=61 {I3} (1985Ab03) and |a                                 
+188AU cG M,MR$from  K/L3=2.0  (1985Ab03)                                        
+188AU  L  114.8    1  (2)-             0.22 NS   2                              
+188AU cL T$From (ce(K) 115|g)(ce(K) 190|g, |g)(t) (1985Ab03)                    
+188AU  E               0.002 LE   0.6  LE   7.7  GE               0.6     LE 1U 
+188AUS E EAV=490.8 56$CK=0.7946$CL=0.1528 2$CM+=0.04974 6                       
+188AU  G 98.8      1   8.7   9 M1+E2     0.17    LT    7.48                  C  
+188AU2 G %IG=0.31  6                                                            
+188AUS G  KC=6.08 12$LC=1.07 4$MC=0.251 11                                      
+188AUS G  NC=0.062 3$OC=0.0114 4$PC=0.000736 14                                 
+188AU cG M,MR$from |a(K)exp=8.3 (1985Ab03).                                     
+188AU  G 114.8     1  27.4   12M1+E2     0.34    2     4.69                  C  
+188AU2 G %IG=0.99 17                                                            
+188AUS G  KC=3.65 7$LC=0.790 17$MC=0.188 5                                      
+188AUS G  NC=0.0468 11$OC=0.00832 18$PC=0.000440 8                              
+188AU cG RI$ from Ice=156 {I7}  (1985Ab03) and |a                               
+188AU cG M,MR$from K/L3=44.5  (1985Ab03)                                        
+188AU  L 172.0     1  (1,2)-                                                    
+188AU  E              0.0143 23  1.33  20  6.19   7               1.34    20    
+188AUS E EAV=455.4 57$CK=0.7997 4$CL=0.1435 2$CM+=0.04616 5                     
+188AU  G 155.8     1  13     2 M1+E2     0.94    18    1.52   12            a   
+188AU2 G %IG=0.47 11                                                            
+188AUS G  KC=1.04 15$LC=0.361 19$MC=0.089 6                                     
+188AUS G  NC=0.0221 14$OC=0.00377 18$PC=0.000122 18                             
+188AU cG M,MR$from |a(K)exp=1.15 in 1985Ab03. Other: |a(L)exp=0.59 in 1970Fi16  
+188AU  G 172.1     1   1.8   4 M1+E2     0.3     LT    1.51   5             a   
+188AU2 G %IG=0.065 18                                                           
+188AUS G  KC=1.23 5$LC=0.215 5$MC=0.0503 13                                     
+188AUS G  NC=0.0125 4$OC=0.00229 5$PC=0.000147 6                                
+188AU cG M$from |a(K)exp=1.4 in 1985Ab03                                        
+188AU  L 217.5     1  (1)+                                                      
+188AU  E              0.0109 14  1.20  14  6.22   6                1.21   14    
+188AUS E EAV=435.4 57$CK=0.8008 3$CL=0.1439 2$CM+=0.04631 5                     
+188AU  G 134.8     1  14.2   9 M1+E2     0.68    2     2.61   5              C  
+188AU2 G %IG=0.51  9                                                            
+188AUS G  KC=1.87 4$LC=0.563 10$MC=0.138 3                                      
+188AUS G  NC=0.0342 7$OC=0.00589 10$PC=0.000223 5                               
+188AU cG RI$from Ice=51 {I3} (1985Ab03)                                         
+188AU cG M,MR$from K/L3=10.4 (1985Ab03); |a(L)exp=0.20 (1970Fi16)               
+188AU  L 297.1     3  (0,1)-                                                    
+188AU  E              0.0031 4   0.47  5   6.59   5                0.47   5     
+188AUS E EAV=400.5 57$CK=0.8023 3$CL=0.1446 2$CM+=0.04656 4                     
+188AU  G 182.9     3  7.8    8 M1+E2     1.9     +3-2  0.68   4              C  
+188AU2 G %IG=0.28  6                                                            
 188AUF G FL=114.2                                                               
-188AUS G KC=   0.39 10$LC=  0.219  5$MC= 0.0553 17$NC+= 0.0173  5               
-188AU CG           EKC=0.4                                                      
-188AU  G 297.1     3  4.6    9  [M1,E2]                 0.23  12               ?
-188AU  L 304.9     1  (-)                                                       
-188AU  E               0.05  3    8.8  7   5.3   1                 8.8    7    ?
-188AUS E EAV=384 44 $CK=0.8028 18 $CL=0.1449 9 $CM+=0.0467 4                    
-188AU  G 190.1     1  100    5  M1                       1.21                C  
-188AUS G KC=  0.995   $LC= 0.1663   $MC= 0.0385   $NC+=0.01213                  
-188AU CG           EKC=1.0, L12/L3=104 (1985AB03), ELC=0.10 (1970FIZZ)          
-188AU CG           MR(E2/M1) LT 0.4                                             
-188AU  G 190.7     1    4.5  11 E2(+M1)   0.6    GT      0.55 10                
-188AU CG           L2/L3=1.7                                                    
-188AU  G 304.9     3    1.1  3  [M1,E2]                 0.2   1                ?
-188AU  L 442.7     4  +                                                         
-188AU  E              0.0008 6    0.3  1   6.7   2                 0.3    1    ?
-188AUS E EAV=324 45 $CK=0.8041 $CL=0.1461 9 $CM+=0.0471 3                       
-188AU  G 225.2     3    3.7  9  M1                       0.76                C  
-188AUS G KC=  0.622   $LC= 0.1035   $MC=0.02392   $NC+=0.00751                  
-188AU CG           EKC=0.73                                                     
-188AU  L 447.1     2 (0,1,2)+                                                   
-188AU  E               0.002 2    0.8  1   6.3   1                 0.8    1    ?
-188AUS E EAV=322 45 $CK=0.8041 $CL=0.1461 9 $CM+=0.0471 3                       
-188AU  G 229.6     3    6.7  7  M1                       0.72                C  
-188AUS G KC=  0.590   $LC= 0.0980   $MC=0.02266   $NC+=0.00711                  
-188AU CG           EKC=0.94                                                     
-188AU  G 364.4     3    6.6  7  M1                      0.204                C  
-188AUS G KC= 0.1679   $LC= 0.0276   $MC=0.00636   $NC+=0.00199                  
-188AU CG           EKC=0.15 gives MR(E2/M1) LT 0.6                              
-188AU  L 566.6     3  (-)                                                       
-188AU  E              0.0007 7    0.6  1   6.3   1                 0.6    1    ?
-188AUS E EAV=269 45 $CK=0.8042 $CL=0.1471 9 $CM+=0.0474 4                       
-188AU  G 451.8     3    12   1  M1                      0.115                C  
+188AUS G  KC=0.40 4$LC=0.215 4$MC=0.0543 12                                     
+188AUS G  NC=0.0134 3$OC=0.00223 4$PC=4.5E-5 5                                  
+188AU cG M,MR$from |a(K)exp=0.4 in 1985Ab03                                     
+188AU  G 297.1     3  4.6    9 [M1+E2]                 0.341                   ?
+188AU2 G %IG=0.17  5                                                            
+188AUS G  KC=0.281 4$LC=0.0463 7$MC=0.01073 16                                  
+188AUS G  NC=0.00267 4$OC=0.000492 7$PC=3.33E-5 5                               
+188AU  L 304.9     1  (1)-                                                      
+188AU  E               0.046 4    7.2  4   5.40   4                7.2    4     
+188AUS E EAV=397.1 57$CK=0.8024 3$CL=0.1447 2$CM+=0.04658 4                     
+188AU  G 190.1     1  100    5 M1+E2     0.06    3     1.168                 C  
+188AU2 G %IG=3.6  6                                                             
+188AUS G  KC=0.960 14$LC=0.1603 23$MC=0.0372 6                                  
+188AUS G  NC=0.00927 14$OC=0.001704 24$PC=0.0001147 17                          
+188AU cG M,MR$from |a(K)exp=1.0, L12/L3=104 (1985Ab03), |a(L)exp=0.10 (1970Fi16)
+188AU  G 190.7     1    4.5  11M1+E2     0.7     GT    0.68   25                
+188AU2 G %IG=0.16  5                                                            
+188AUS G  KC=0.45 26$LC=0.178 11$MC=0.045 4                                     
+188AUS G  NC=0.0110 10$OC=0.00186 9$PC=5.1E-5 32                                
+188AU cG M,MR$from L2/L3=1.7 in 1985Ab03                                        
+188AU  G 304.9     3    1.1  3 [M1+E2]                 0.318                   ?
+188AU2 G %IG=0.040 13                                                           
+188AUS G  KC=0.262 4$LC=0.0431 7$MC=0.00999 15                                  
+188AUS G  NC=0.00249 4$OC=0.000458 7$PC=3.10E-5 5                               
+188AU  L 442.7     4  (0,1)+                                                    
+188AU  E              0.0007520  0.23  6   6.82  12                0.23   6     
+188AUS E EAV=336.5 58$CK=0.80392 9$CL=0.1458 1$CM+=0.04700 4                    
+188AU  G 225.2     3    3.7  9 M1+E2     0.2     LT    0.721  14             C  
+188AU2 G %IG=0.13  4                                                            
+188AUS G  KC=0.592 13$LC=0.0996 15$MC=0.0231 4                                  
+188AUS G  NC=0.00576 9$OC=0.001057 16$PC=7.05E-5 16                             
+188AU cG M,MR$from |a(K)exp=0.73 in 1985Ab03                                    
+188AU  L 447.1     2 (0,1)+                                                     
+188AU  E              0.0022 2   0.69  6   6.34   5                0.69   6     
+188AUS E EAV=334.5 58$CK=0.80395 9$CL=0.1459 1$CM+=0.04701 4                    
+188AU  G 229.6     3    6.7  7 M1+E2     0.18    LT    0.685  13             C  
+188AU2 G %IG=0.24  5                                                            
+188AUS G  KC=0.562 11$LC=0.0943 14$MC=0.0219 4                                  
+188AUS G  NC=0.00546 8$OC=0.001002 15$PC=6.70E-5 13                             
+188AU cG M,MR$from |a(K)exp=0.94 in 1985Ab03                                    
+188AU  G 364.4     3    6.6  7 M1+E2     0.6     LT    0.178  19             C  
+188AU2 G %IG=0.24  5                                                            
+188AUS G  KC=0.145 17$LC=0.0250 16$MC=0.0058 4                                  
+188AUS G  NC=0.00145 9$OC=0.000265 17$PC=1.71E-5 20                             
+188AU cG M,MR$from |a(K)exp=0.15 in 1985Ab03                                    
+188AU  L 566.6     3  (1-)                                                      
+188AU  E              0.000739   0.48  4   6.44   5                0.48   4     
+188AUS E EAV=281.6 58$CK=0.8043$CL=0.1468 1$CM+=0.04736 4                       
+188AU  G 451.8     3    12   1 M1+E2     0.3     LT    0.107  4              C  
+188AU2 G %IG=0.43  8                                                            
 188AUF G FL=114.8                                                               
-188AUS G KC= 0.0946   $LC=0.01548   $MC=0.00357   $NC+=0.00112                  
-188AU CG           EKC=0.10 gives MR(E2/M1) LT 0.5                              
-188AU  L 567.3     2  (0-,1-,2-)                                                
-188AU  E              0.0017 16   1.4  1   6.0   1                 1.4    1    ?
-188AUS E EAV=268 45 $CK=0.8042 $CL=0.1471 9 $CM+=0.0474 4                       
-188AU  G 262.4     3    21   1  E2                      0.156                C  
-188AUS G KC= 0.0871   $LC= 0.0516   $MC=0.01304   $NC+=0.00407                  
-188AU CG           EKC=0.11 gives MR(E2/M1) GT 2.5                              
-188AU  G 567.2     3     8   1  M1                      0.063                   
-188AUS G KC= 0.0521   $LC=0.00846                                               
-188AU CG           EKC=0.05 gives MR(E2/M1) LT 0.7                              
-188AU  L 606.0     2 (0,1,2)+                                                   
-188AU  G 523.3     3     15  2  M1                      0.078                C  
-188AUS G KC= 0.0643   $LC=0.01046                                               
-188AU CG           EKC=0.06 gives MR(E2/M1) LT 0.7                              
-188AU  G 606.0     3      9  1  E1                     0.0058                C  
-188AUS G KC=0.00482   $LC=0.00074                                               
-188AU CG           EKC LT 0.006 gives MR(M2/E1) LT 0.2                          
-188AU  L 859.8     3  +                                                         
-188AU  G 253.8     3    12   1  M1                       0.54                C  
-188AUS G KC=  0.448   $LC= 0.0742   $MC=0.01715   $NC+=0.00537                  
-188AU CG           EKC=0.35 gives MR(E2/M1) LT 0.8                              
-188AU  L 1012.1    3  +                                                         
-188AU  E                          0.3  1   6.3   2                             ?
-188AUS E  CK=0.7993 21 $CL=0.1515 16 $CM+=0.0492 6                              
-188AU  G 152.3     1     2.2 5  M1+E2    1.1     4         1.6 3             C  
-188AUS G KC=    1.0  4$LC=   0.42  5$MC=  0.104 13$NC+=  0.033  4               
-188AU CG           EKC=1.0                                                      
-188AU  G 406.1     3     4.9 12 (M1)                    0.152                C  
-188AUS G KC= 0.1256   $LC=0.02061   $MC=0.00475   $NC+=0.00149                  
-188AU CG           EKC LT 0.2 allows E2, E1 also                                
-188AU  L 1047.8    2                                                            
-188AU  E                          0.8  1   5.9   1                             ?
-188AUS E  CK=0.7986 23 $CL=0.1520 17 $CM+=0.0493 7                              
+188AUS G  KC=0.088 3$LC=0.0146 4$MC=0.00337 9                                   
+188AUS G  NC=0.000840 21$OC=0.000154 4$PC=1.04E-5 4                             
+188AU cG M,MR$from |a(K)exp=0.10 in 1985Ab03                                    
+188AU  L 567.3     2  (0,1)-                                                    
+188AU  E              0.0018119  1.19  6   6.04   3                1.19   6     
+188AUS E EAV=281.3 58$CK=0.8043$CL=0.1468 1$CM+=0.04736 4                       
+188AU  G 262.4     3    21   1 E2(+M1)   3.5     +12-7 0.178  13             C  
+188AU2 G %IG=0.76 13                                                            
+188AUS G  KC=0.110 12$LC=0.0520 10$MC=0.01308 21                                
+188AUS G  NC=0.00323 6$OC=0.000541 10$PC=1.19E-5 15                             
+188AU cG M,MR$ from |a(K)exp=0.11 in 1985Ab03                                   
+188AU  G 567.2     3     8   1 M1+E2     0.5     LT    0.057  5                 
+188AU2 G %IG=0.29  6                                                            
+188AUS G  KC=0.047 4$LC=0.0077 5$MC=0.00178 11                                  
+188AUS G  NC=0.00044 3$OC=8.1E-5 5$PC=5.5E-6 5                                  
+188AU cG M,MR$ from |a(K)exp=0.05 in 1985Ab03                                   
+188AU  L 606.0     2 (2)+                                                       
+188AU  E              0.0002 LE   0.2  LE   6.8  GE                0.2    LE    
+188AUS E EAV=264.1 58$CK=0.8042$CL=0.1471 1$CM+=0.04748 4                       
+188AU  G 523.3     3     15  2 M1+E2     0.5     LT    0.070  6              C  
+188AU2 G %IG=0.54 12                                                            
+188AUS G  KC=0.057 5$LC=0.0095 6$MC=0.00221 13                                  
+188AUS G  NC=0.00055 4$OC=0.000101 6$PC=6.7E-6 6                                
+188AU cG M,MR$from |a(K)exp=0.06 in 1985Ab03                                    
+188AU  G 606.0     3      9  1 E1                      0.00576               C  
+188AU2 G %IG=0.32  7                                                            
+188AUS G  KC=0.00481 7$LC=0.000737 11$MC=0.0001691 24                           
+188AUS G  NC=4.19E-5 6$OC=7.61E-6 11$PC=4.82E-7 7                               
+188AU cG M,MR$ from |a(K)exp<0.006 in 1985Ab03                                  
+188AU  L 859.8     3 (2)+                                                       
+188AU  E                         0.08  LE   7.0  GE                0.08   LE   ?
+188AUS E CK=0.8022 2$CL=0.1494 2$CM+=0.04833 6                                  
+188AU  G 253.8     3    12   1 M1+E2     0.57    19    0.44   5              C  
+188AU2 G %IG=0.43  8                                                            
+188AUS G  KC=0.35 5$LC=0.0682 19$MC=0.0161 4                                    
+188AUS G  NC=0.00401 9$OC=0.000721 22$PC=4.1E-5 5                               
+188AU cG M,MR$ from |a(K)exp=0.35 in 1985Ab03                                   
+188AU  L 961.3     1 (0-,1)                                                     
+188AU  E                         0.23  5   6.50  10                0.23   5     
+188AUS E CK=0.8007 3$CL=0.15050 16$CM+=0.04876 6                                
+188AU  G 944.9     3    2.4  6                                              a   
+188AU2 G %IG=0.09  3                                                            
+188AU  G 961.3     3    4.1  10                                             a   
+188AU2 G %IG=0.15  5                                                            
+188AU  L 1012.1    3 (1)+                                                       
+188AU  E                         0.24  8   6.44  15                0.24   8     
+188AUS E CK=0.7999 3$CL=0.15112 17$CM+=0.04901 7                                
+188AU  G 152.3     1     2.2 5 M1+E2     1.08    16    1.54   10             C  
+188AU2 G %IG=0.079 22                                                           
+188AUS G  KC=1.00 12$LC=0.408 17$MC=0.102 5                                     
+188AUS G  NC=0.0251 13$OC=0.00425 17$PC=0.000117 15                             
+188AU cG M,MR$from |a(K)exp=1.0 in 1985Ab03                                     
+188AU  G 406.1     3     4.9 12(M1+E2)                 0.1467                C  
+188AU2 G %IG=0.18  6                                                            
+188AUS G  KC=0.1210 18$LC=0.0198 3$MC=0.00458 7                                 
+188AUS G  NC=0.001142 17$OC=0.000210 3$PC=1.428E-5 21                           
+188AU cG M$ from |a(K)exp<0.2 in 1985Ab03                                       
+188AU  L 1047.8    2  (1)                                                       
+188AU  E                         0.64  6   5.98   5                0.64   6     
+188AUS E CK=0.7992 3$CL=0.15160 19$CM+=0.04919 7                                
 188AU  G 1031.8    3     4.7 12                                              C  
-188AU  G 1047.7    3    13   1                                                  
-188AU CG RI$for 1046.9G+1047.7G                                                 
-188AU  L 1103.0    3  +                                                         
-188AU  G 243.2     3     2.4 6  M1                       0.61                C  
-188AUS G KC=  0.503   $LC= 0.0835   $MC=0.01930   $NC+=0.00605                  
-188AU CG           EKC=0.63 gives MR(E2/M1) LT 0.3                              
-188AU  L 1123.4    3                                                            
-188AU  E                         0.24  3   6.3   1                             ?
-188AUS E  CK=0.797 3 $CL=0.1532 20 $CM+=0.0498 8                                
+188AU2 G %IG=0.17  5                                                            
+188AU  G 1047.7    3    13   1                                              &   
+188AU2 G %IG=0.47  9                                                            
+188AU cG RI$for 1046.9|g+1047.7|g                                               
+188AU  L 1103.0    3 (1)+                                                       
+188AU  G 243.2     3     2.4 6 M1+E2     0.21    LT    0.582  12             C  
+188AU2 G %IG=0.09  3                                                            
+188AUS G  KC=0.478 11$LC=0.0802 12$MC=0.0186 3                                  
+188AUS G  NC=0.00464 7$OC=0.000852 13$PC=5.69E-5 13                             
+188AU cG M,MR$from |a(K)exp=0.63 in 1985Ab03                                    
+188AU  L 1123.4    3  (1)                                                       
+188AU  E                         0.198 22  6.43   6                0.198  22    
+188AUS E CK=0.7976 3$CL=0.15273 22$CM+=0.04963 9                                
 188AU  G 263.5     3                                                         C  
-188AU CG           From GG. RI not available                                    
+188AU cG E$placement is from  |g-|g coin. I|g not available                     
 188AU  G 1040.7    3     5.5 6                                               C  
-188AU  L 1205.0    3  +                                                         
-188AU  E                          1.2  2   5.5   1                             ?
-188AUS E  CK=0.795 4 $CL=0.1547 24 $CM+=0.0504 9                                
-188AU  G 102.0     1     2.0 5  M1                        7.1                C  
-188AUS G KC=   5.84   $LC=  0.979   $MC= 0.2279   $NC+= 0.0726                  
-188AU CG           EKC=6.9 gives MR(E2/M1) LT 0.4                               
-188AU  G 192.9     1     2.1 5  [M1,E2]                 0.8   4              C  
-188AU  G 345.2     3     6.6 7  [M1,E2]                 0.15  8                 
+188AU2 G %IG=0.20  4                                                            
+188AU  L 1205.0    3 (1)+                                                       
+188AU  E                         1.02  15  5.64   7                1.02   15    
+188AUS E CK=0.7956 4$CL=0.1542 3$CM+=0.05018 10                                 
+188AU  G 102.0     1     2.0 5 M1+E2     0.2     LT    6.82   11             C  
+188AU2 G %IG=0.072 22                                                           
+188AUS G  KC=5.53 13$LC=0.99 5$MC=0.231 12                                      
+188AUS G  NC=0.058 3$OC=0.0105 5$PC=0.000668 15                                 
+188AU cG M,MR$from |a(K)exp=6.9 in 1985Ab03                                     
+188AU  G 192.9     1     2.1 5 [M1+E2]                 1.124                 C  
+188AU2 G %IG=0.076 22                                                           
+188AUS G  KC=0.924 13$LC=0.1538 22$MC=0.0357 5                                  
+188AUS G  NC=0.00889 13$OC=0.001634 23$PC=0.0001104 16                          
+188AU  G 345.2     3     6.6 7 [M1+E2]                 0.227                    
+188AU2 G %IG=0.24  5                                                            
+188AUS G  KC=0.187 3$LC=0.0307 5$MC=0.00712 11                                  
+188AUS G  NC=0.00177 3$OC=0.000326 5$PC=2.21E-5 4                               
                                                                                 
-188AU    (HI,XNG)                      1992JA01                  02NDS    200204
-188AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 95, 387 (2002)$CUT=26-Feb-2002$       
-188AU C  1992JA01: 173YB(19F,4NG). Measured G, GG, G(THETA).                    
-188AU C  Others: 1989POZW, 1983NEZV (also 1982NEZU): 191IR(A,7NG). G, GG data.  
-188AU2C  First 7 levels proposed which agree with the results from 1992JA01     
-188AU CG           G-ray placements are based on GG data                        
-188AU CG E$1992JA01 quoted (EG)=0.2-0.5 KEV, depending on IG. The uncertainty   
-188AU2CG assigned here is as follows: 0.2 for RI GT 10, 0.3 for RI=5-10,        
-188AU3CG 0.4 for RI LT 5 and 0.5 for unresolved structures and where RI is      
-188AU4CG deduced (by 1992JA01) from GG                                          
-188AU CG M(A)$G(THETA) suggests DJ=2, quadrupole (most likely E2) transition    
-188AU CG M(B)$G(THETA) suggests DJ=1, dipole (most likely E1) transition        
-188AU CG M(C)$G(THETA) suggests DJ=1, D+Q (most likely M1+E2) transition        
-188AU CL J$From G(THETA) data and probable band assignments, see adopted        
-188AU2CL levels for band assignments                                            
+188AU    173YB(19F,4NG) E=86 MEV       2010FA19                  18NDS    201806
+188AU  H TYP=FUL$AUT=F.G. KONDEV, S. JUUTINEN, D.J. HARTLEY$                    
+188AU2 H CIT=NDS 150, 1 (2018)$CUT=1-Feb-2018$                                  
+188AU c  2010Fa19: {+173}Yb({+19}F,4n|g).  E=86, 90 MeV beams of {+19}F from the
+188AU2c  Tandem accelerator facility at the Japan Atomic Energy Agency (JAEC)   
+188AU3c  bombarded an enriched, 2.2 mg/cm{+2} {+173}Yb target. The target was   
+188AU4c  backed on a 7.0 mg/cm{+2} Pb foil.  An array of                        
+188AU5c  18 Compton suppressed HPGe detectors were used for                     
+188AU6c  the (x ray)|g-time and |g|g-time coincidences (GEMINI array).          
+188AU7c  Measured: E|g, I|g, |g|g, (x ray)|g coin, |g|g(|q).                    
+188AU cG RI,M$From 2010Fa19. R{-ADO}(|g)=I|g(40|')/I|g(98|'), extracted from    
+188AU2cG |g-ray intensities at 40|' and 98|' in the coin spectra gated by |g    
+188AU3cG transitions (on the y axis) of any multipolarity in the two matrices   
+188AU4cG sorted from |g|g coin data: |g rays detected at all angles (y axis)    
+188AU5cG against those observed at 47|', 147|' (x axis) for one matrix and      
+188AU6cG against those observed at 90|' and 105|' (x axis) for the second       
+188AU7cG matrix. Expected R{-ADO} >1 for |DJ=2, quadrupole (E2), with           
+188AU8cG an average value of 1.16 {I15} for known transitions and significantly 
+188AU9cG <1 for |DJ=1, dipole transitions. The apparent band structures were    
+188AUacG also used to assign Mult.                                              
+188AU cG E$From 2010Fa19 where |D(E|g)=0.1-0.5 keV was quoted, depending on I|g.
+188AU2cG Uncertainties assigned here are as follows: 0.1 keV for I|g>20, 0.3    
+188AU3cG keV for I|g=10-20, and 0.5 keV for I|g<10                              
+188AU cL E$ From a least-squares fit to E|g data                                
+188AU cL J$From deduced transition multipolarities using |g(|q) data and the    
+188AU2cL observed apparent band structures                                      
+188AU CL BAND(A)$ |p(h{-11/2}){+-1}~#|n(i{-13/2}){+-1}                          
+188AU CL BAND(B)$ |p(h{-11/2}){+-1}~#|n(i{-13/2}{+-2}h{-9/2}{+-1})              
+188AU CL BAND(C)$ |p(h{-11/2}){+-1}~#|n(i{-13/2}{+-2},(p{-3/2} or f{-5/2}){+-1})
+188AU CL BAND(D)$ Possible |p(h{-9/2}){+-1}~#|n(p{-3/2} or f{-5/2}){+-1}) or    
+188AU2cL |p(h{-11/2}){+-1}~#|n(h{-9/2}){+-1}                                    
+188AU CL BAND(H)$ Possible |p(h{-9/2}){+-1}~#|n(i{-13/2}){+-1}                  
+188AU DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+188AU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.00 FOR E2/M1,                 
+188AU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
 188AU PN                                                                     5  
-188AU  L    0.0+X     (11-)                                                     
-188AU CL J,E$probably an isomer similar to that in 192AU                        
-188AU2CL and 194AU at 433 and 476, respectively. From energies of               
-188AU3CL 11- levels in 192AU and 194AU, estimated value of X|?400               
-188AU  L  314.3+X  2  (12-)                                                     
-188AU  G  314.3    2  55.2   22                                             C   
-188AU CG           A2=-0.05 1, A4=+0.01 11                                      
-188AU  L  447.3+X  2  (13-)                                                     
-188AU  G  133.1    2  11.8   12                                             C   
-188AU CG           A2=-0.30 3, A4=+0.01 14                                      
-188AU  G  447.3    2  100                                                   A   
-188AU CG           A2=+0.37 1, A4=-0.07 11                                      
-188AU  L  803.7+X  2  (14-)                                                     
-188AU  G  356.3    2   76.8  23                                             C   
-188AU CG           A2=-0.02 1, A4=+0.03 12                                      
-188AU  G  489.4    2   12.7  18                                             A   
-188AU CG           A2=+0.37 6, A4=-0.10 14                                      
-188AU  L 1170.0+X  2  (15-)                                                     
+188AU  L    0+X       (11-)                                                 A   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU cL J$From Adopted Levels                                                  
+188AU  L 314.76+X  10 (12-)                                                 A   
+188AU  G 314.8     1  121    9 M1+E2                   0.291                    
+188AUS G  KC=0.240 4$LC=0.0395 6$MC=0.00916 13                                  
+188AUS G  NC=0.00228 4$OC=0.000420 6$PC=2.84E-5 4                               
+188AU cG M$R{-ADO}=0.83 {I7}                                                    
+188AU  L 447.74+X  10 (13-)                                                 A   
+188AU  G 133.4     3  17     2 M1+E2                   3.18                     
+188AUS G  KC=2.61 4$LC=0.438 7$MC=0.1016 16                                     
+188AUS G  NC=0.0253 4$OC=0.00465 8$PC=0.000314 5                                
+188AU cG  M$R{-ADO}=0.66 {I9}                                                   
+188AU  G 447.7     1  162    13E2                      0.0340                   
+188AUS G  KC=0.0241 4$LC=0.00748 11$MC=0.00184 3                                
+188AUS G  NC=0.000456 7$OC=7.82E-5 11$PC=2.66E-6 4                              
+188AU cG M$R{-ADO}=1.12 {I14}                                                   
+188AU cG RI$ other: I|g(447.7)/I|g(133.4)=8.8 {I6}                              
+188AU  L 804.28+X  12 (14-)                                                 A   
+188AU  G 356.6     1   135   10M1+E2                   0.208                    
+188AUS G  KC=0.1713 24$LC=0.0281 4$MC=0.00652 10                                
+188AUS G  NC=0.001623 23$OC=0.000299 5$PC=2.03E-5 3                             
+188AU cG M$R{-ADO}=0.89 {I7}                                                    
+188AU  G 489.5     3   15    2 E2                      0.0272                   
+188AUS G  KC=0.0198 3$LC=0.00564 8$MC=0.001380 20                               
+188AUS G  NC=0.000342 5$OC=5.90E-5 9$PC=2.19E-6 3                               
+188AU cG M$R{-ADO}=1.24 {I23}                                                   
+188AU cG RI$ other: I|g(489.5)/I|g(356.6)=0.12 {I1}                             
+188AU  L 1170.41+X 12 (15-)                                                 A   
+188AU  G 366.3     1   22    3 M1+E2                   0.193                    
+188AUS G  KC=0.1594 23$LC=0.0262 4$MC=0.00606 9                                 
+188AUS G  NC=0.001509 22$OC=0.000278 4$PC=1.88E-5 3                             
+188AU cG M$R{-ADO}=0.80 {I8}                                                    
+188AU  G 722.6     1   65    5 E2                      0.01117                  
+188AUS G  KC=0.00872 13$LC=0.00187 3$MC=0.000446 7                              
+188AUS G  NC=0.0001107 16$OC=1.96E-5 3$PC=9.69E-7 14                            
+188AU cG M$R{-ADO}=1.19 {I10}                                                   
+188AU cG RI$ other: I|g(722.6)/I|g(366.6)=2.22 {I22}                            
+188AU  L 1535.97+X 13 (16-)                                                 A   
+188AU  G 365.7     1   25    3 M1+E2                   0.194                    
+188AUS G  KC=0.1601 23$LC=0.0263 4$MC=0.00609 9                                 
+188AUS G  NC=0.001516 22$OC=0.000279 4$PC=1.89E-5 3                             
+188AU cG M$R{-ADO}=0.79 {I7}                                                    
+188AU  G 731.6     1   29    3 E2                      0.01088                  
+188AUS G  KC=0.00851 12$LC=0.00181 3$MC=0.000432 6                              
+188AUS G  NC=0.0001072 15$OC=1.90E-5 3$PC=9.45E-7 14                            
+188AU cG M$R{-ADO}=1.08 {I11}                                                   
+188AU cG RI$ other: I|g(731.6)/I|g(365.7)=1.16 {I12}                            
+188AU  L 1692.09+X 15 (15+)                                                 C   
+188AU  G 887.8     1  100    8 E1                      0.00275                  
+188AUS G  KC=0.00230 4$LC=0.000344 5$MC=7.86E-5 11                              
+188AUS G  NC=1.95E-5 3$OC=3.56E-6 5$PC=2.35E-7 4                                
+188AU cG  M$R{-ADO}=0.75 {I6}. The absence of transition to the                 
+188AU2cG (13-) level would argue against Mult.=M1                               
+188AU  L 1912.69+X 18 (16+)                                                 C   
+188AU  G 220.6     1   58    5 M1+E2                   0.773                    
+188AUS G  KC=0.636 9$LC=0.1056 15$MC=0.0245 4                                   
+188AUS G  NC=0.00610 9$OC=0.001122 16$PC=7.59E-5 11                             
+188AU cG M$R{-ADO}=0.79 {I6}                                                    
+188AU  L 1958.39+X 18 (17+)                                                 C   
+188AU  G  45.7                                                                 ?
+188AU cG E$ from level-energy difference. A transition seems to be present      
+188AU2cG in level-scheme figure 2 of 2010Fa19                                   
+188AU  G 266.3     1   20    2 E2                      0.1470                   
+188AUS G  KC=0.0833 12$LC=0.0480 7$MC=0.01218 18                                
+188AUS G  NC=0.00301 5$OC=0.000499 7$PC=8.77E-6 13                              
+188AU cG M$R{-ADO}=1.12 {10}                                                    
+188AU  G 422.5     3   17    2 E1                      0.01233                  
+188AUS G  KC=0.01023 15$LC=0.001617 23$MC=0.000372 6                            
+188AUS G  NC=9.21E-5 13$OC=1.661E-5 24$PC=1.003E-6 15                           
+188AU cG M$R{-ADO}=0.75 {I9}                                                    
+188AU  L 1965.17+X 15 (17-)                                                 A   
+188AU  G 429.7     3   13    3 M1+E2                   0.1262                   
+188AUS G  KC=0.1041 15$LC=0.01702 24$MC=0.00394 6                               
+188AUS G  NC=0.000981 14$OC=0.000181 3$PC=1.227E-5 18                           
+188AU cG M$R{-ADO}=0.66 {I11}                                                   
+188AU  G 794.7     1   21    3 E2                      0.00914                  
+188AUS G  KC=0.00722 11$LC=0.001469 21$MC=0.000349 5                            
+188AUS G  NC=8.65E-5 13$OC=1.541E-5 22$PC=8.01E-7 12                            
+188AU cG M$R{-ADO}=1.07 {I12}                                                   
+188AU cG RI$ other: I|g(794.7)/I|g(429.7)=3.2 {I3}                              
+188AU  L 2217.99+X 20   (18+)                                               C   
+188AU  G 259.6     1   30    3 M1+E2                   0.493                    
+188AUS G  KC=0.406 6$LC=0.0672 10$MC=0.01557 22                                 
+188AUS G  NC=0.00388 6$OC=0.000713 10$PC=4.83E-5 7                              
+188AU cG M$R{-ADO}=0.94 {I8}                                                    
+188AU  L 2243.07+X 17 (18-)                                                     
+188AU  G 278.1     5   9     2 M1+E2                   0.408                    
+188AUS G  KC=0.336 5$LC=0.0555 9$MC=0.01287 20                                  
+188AUS G  NC=0.00321 5$OC=0.000590 9$PC=3.99E-5 6                               
+188AU cG M$R{-ADO}=0.92 {I21}                                                   
+188AU  G 707.1     1   28    5 E2                      0.01170                  
+188AUS G  KC=0.00911 13$LC=0.00198 3$MC=0.000473 7                              
+188AUS G  NC=0.0001173 17$OC=2.07E-5 3$PC=1.012E-6 15                           
+188AU cG M$R{-ADO}=1.21 {I15}                                                   
+188AU cG RI$ other: I|g(707.1)/I|g(278.1)=2.9 {I3}                              
+188AU  L 2255.3+X   4                                                           
+188AU cL J$ (17+) in table I of 2010Fa19, not listed in authors' level-scheme   
+188AU2cL figure 2                                                               
+188AU  G 342.6     3   10    1 M1+E2                   0.232                    
+188AUS G  KC=0.191 3$LC=0.0314 5$MC=0.00727 11                                  
+188AUS G  NC=0.00181 3$OC=0.000333 5$PC=2.26E-5 4                               
+188AU cG M$R{-ADO}=0.88 {I17}                                                   
+188AU  L 2258.19+X 20 (18+)                                                     
+188AU  G 299.8     1   33    3 M1+E2                   0.333                    
+188AUS G  KC=0.274 4$LC=0.0452 7$MC=0.01047 15                                  
+188AUS G  NC=0.00261 4$OC=0.000480 7$PC=3.25E-5 5                               
+188AU cG M$R{-ADO}=0.82 {I7}                                                    
+188AU  L 2258.19+Y    (20+)                                                 B   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU cL E$ this level is assumed to decay via two low-energy transitions to two
+188AU2cL (18+) levels at 2217.99+x and 2258.19+x. The |g-rays are expected to be
+188AU3cL highly converted and lower than the energy threshold of the |g-detector
+188AU4cL array                                                                  
+188AU  G   Y                                                                    
+188AUF G FL=2258.19+X                                                           
+188AU  L 2344.5+X   3  (18-)                                                A   
+188AU  G 379.6     5   7     2 M1+E2                   0.176  3                 
+188AUS G  KC=0.1449 21$LC=0.0238 4$MC=0.00550 8                                 
+188AUS G  NC=0.001370 20$OC=0.000252 4$PC=1.712E-5 25                           
+188AU cG M$R{-ADO}=0.94 {I17}                                                   
+188AU  G 808.6     3   19    4 E2                      0.00882                  
+188AUS G  KC=0.00698 10$LC=0.001407 20$MC=0.000334 5                            
+188AUS G  NC=8.28E-5 12$OC=1.476E-5 21$PC=7.74E-7 11                            
+188AU cG M$R{-ADO}=1.3 {I3}                                                     
+188AU cG RI$ other: I|g(808.6)/I|g(379.6)=2.6 {I6}                              
+188AU  L 2448.6+X   7                                                           
+188AU  G 205.7                                                                  
+188AU cG E$ from level-scheme figure 2 in 2010Fa19, not listed in authors'      
+188AU2cG table I                                                                
+188AU  L 2501.5+X   4  (19+)                                                C   
+188AU  G 243.4     5   2     1                                                  
+188AUF G FL=2258.19+X                                                           
+188AU  G 283.7     5   3     1                                                  
+188AU  G 542.8     5   5     1                                                  
+188AU  L 2503.8+X   3  (19-)                                                A   
+188AU  G 159.6     5   4.0   9 M1+E2                   1.91   4                 
+188AUS G  KC=1.57 3$LC=0.263 5$MC=0.0609 11                                     
+188AUS G  NC=0.0152 3$OC=0.00279 5$PC=0.000189 4                                
+188AU cG M$R{-ADO}=0.87 {I16}                                                   
+188AU  G 538.5     3   13    3 E2                      0.0216                   
+188AUS G  KC=0.01606 23$LC=0.00423 6$MC=0.001027 15                             
+188AUS G  NC=0.000254 4$OC=4.42E-5 7$PC=1.78E-6 3                               
+188AU cG M$R{-ADO}=1.29 {I18}                                                   
+188AU cG RI$ other: I|g(538.5)/I|g(159.6)=3.5 {I3}                              
+188AU  L 2535.0+Y   6                                                           
+188AU  G 276.8     5   1.0   2                                                  
+188AUF G FL=2258.19+X                                                           
+188AU  L 2734.6+Y   3 (21+)                                                 B   
+188AU  G 476.4     3   13    1 M1+E2                   0.0961                   
+188AUF G FL=2258.19+Y                                                           
+188AUS G  KC=0.0793 12$LC=0.01291 19$MC=0.00299 5                               
+188AUS G  NC=0.000744 11$OC=0.0001370 20$PC=9.32E-6 14                          
+188AU cG M$R{-ADO}=0.96 {I12}                                                   
+188AU  L 2753.1+X   8                                                           
+188AU  G 304.5     5   4     1 M1+E2                   0.319                    
+188AUS G  KC=0.262 4$LC=0.0433 7$MC=0.01003 15                                  
+188AUS G  NC=0.00250 4$OC=0.000460 7$PC=3.11E-5 5                               
+188AU cG M$R{-ADO}=0.77 {I14}                                                   
+188AU  L 2790.50+Y 10  (22+)                                                B   
+188AU  G 532.3     1   27    3 E2                      0.0222                   
+188AUF G FL=2258.19+Y                                                           
+188AUS G  KC=0.01647 23$LC=0.00437 7$MC=0.001064 15                             
+188AUS G  NC=0.000264 4$OC=4.58E-5 7$PC=1.83E-6 3                               
+188AU cG M$R{-ADO}=1.26 {I13}                                                   
+188AU  L 2808.0+X   4                                                           
+188AU cL J$ (20-) in table I of 2010Fa19, not listed in authors' level-scheme   
+188AU2cL figure 2                                                               
+188AU  G 304.4     3    13   3 M1+E2                   0.319                    
+188AUS G  KC=0.263 4$LC=0.0433 7$MC=0.01004 15                                  
+188AUS G  NC=0.00250 4$OC=0.000460 7$PC=3.12E-5 5                               
+188AU cG M$R{-ADO}=0.87 {I13}                                                   
+188AU  L 2823.8+X   6                                                       C   
+188AU  G 322.3     5   3     1                                                  
+188AU  L 2873.4+X   4  (20-)                                                A   
+188AU  G 630.3     3   19    3 E2                      0.01506                  
+188AUS G  KC=0.01152 17$LC=0.00269 4$MC=0.000648 10                             
+188AUS G  NC=0.0001607 23$OC=2.82E-5 4$PC=1.280E-6 18                           
+188AU cG M$R{-ADO}=1.2 {I3}                                                     
+188AU  L 2938.1+X   8                                                           
+188AU  G 185.1     5   2     1                                                  
+188AU  L 3014.0+X   5  (21-)                                                A   
+188AU  G 206.1     3   10    2 M1+E2                   0.934  14                
+188AUS G  KC=0.768 12$LC=0.1277 19$MC=0.0296 5                                  
+188AUS G  NC=0.00738 11$OC=0.001357 20$PC=9.17E-5 14                            
+188AU cG M$R{-ADO}=0.75 {I13}                                                   
+188AU  G 509.8     5   2.0   7                                                  
+188AU  L 3130.4+Y   6                                                           
+188AU  G 395.8     5    4    1 M1+E2                   0.1572 23                
+188AUS G  KC=0.1296 19$LC=0.0212 3$MC=0.00491 7                                 
+188AUS G  NC=0.001224 18$OC=0.000225 4$PC=1.530E-5 22                           
+188AU cG M$R{-ADO}=0.70 {I11}                                                   
+188AU  L 3143.1+X   5                                                           
+188AU  G 205.1                                                                  
+188AU cG E$ from level-scheme figure 2 in 2010Fa19, not listed in authors'      
+188AU2cG table I                                                                
+188AU  G 269.8     5    5    1 M1+E2                   0.444                    
+188AUS G  KC=0.365 6$LC=0.0604 9$MC=0.01399 21                                  
+188AUS G  NC=0.00349 6$OC=0.000641 10$PC=4.34E-5 7                              
+188AU cG M$R{-ADO}=0.86 {I14}                                                   
+188AU  G 694.5                 E2                      0.01217                  
+188AUS G  KC=0.00945 14$LC=0.00207 3$MC=0.000496 7                              
+188AUS G  NC=0.0001231 18$OC=2.17E-5 3$PC=1.049E-6 15                           
+188AU cG M$R{-ADO}=1.24 {I24}                                                   
+188AU  L 3310.6+Y   3   (23+)                                               B   
+188AU  G 520.1     3    10   1 M1+E2                   0.0762                   
+188AUS G  KC=0.0629 9$LC=0.01023 15$MC=0.00237 4                                
+188AUS G  NC=0.000589 9$OC=0.0001085 16$PC=7.39E-6 11                           
+188AU cG M$R{-ADO}=0.89 {I10}                                                   
+188AU  L 3547.6+X   6                                                           
+188AU  G 404.7     5   4     1 M1+E2                   0.1481 22                
+188AUS G  KC=0.1221 18$LC=0.0200 3$MC=0.00463 7                                 
+188AUS G  NC=0.001153 17$OC=0.000212 3$PC=1.441E-5 21                           
+188AU cG M$R{-ADO}=0.66 {I17}                                                   
+188AU  G 674.1     5   3.0   4                                                  
+188AU  L 3567.6+Y   3   (24+)                                               B   
+188AU  G 257.1     5   2     1                                                  
+188AU  G 777.1     3   10    1 E2                      0.00958                  
+188AUS G  KC=0.00755 11$LC=0.001554 22$MC=0.000369 6                            
+188AUS G  NC=9.16E-5 13$OC=1.629E-5 23$PC=8.37E-7 12                            
+188AU cG M$R{-ADO}=1.07 {I13}                                                   
+188AU  L 3575.3+X   7                                                           
+188AU  G 432.2     5   4     1 M1+E2                   0.1243                   
+188AUS G  KC=0.1025 15$LC=0.01675 24$MC=0.00388 6                               
+188AUS G  NC=0.000966 14$OC=0.000178 3$PC=1.208E-5 18                           
+188AU cG M$R{-ADO}=0.85 {I17}                                                   
+188AU  L 3735.2+X   6                                                           
+188AU  G 861.8     5   5.0   8                                                  
+188AU  L 4127.5+Y   5    (25+)                                              B   
+188AU  G 560.1     5   4     1                                                  
+188AU  L 4216.2+X   8                                                           
+188AU  G 481.0     5   4     2                                                  
+188AU  L 4386.0+Y   5   (26+)                                               B   
+188AU  G 258.7     5   3     1                                                  
+188AU  G 818.1     5    5    1 E2                      0.00861                  
+188AUS G  KC=0.00682 10$LC=0.001367 20$MC=0.000324 5                            
+188AUS G  NC=8.04E-5 12$OC=1.434E-5 21$PC=7.56E-7 11                            
+188AU cG M$R{-ADO}=1.4 {I3}                                                     
+188AU  L 4473.4+X  10                                                           
+188AU  G 257.2     5   4.0   9                                                  
+188AU  L Z               J                                                  D   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU  L 86.8+Z     3    J+1                                                D   
+188AU  G 87.1      5   7     GTM1+E2                   10.76  23                
+188AUS G  KC=8.81 19$LC=1.50 4$MC=0.347 8                                       
+188AUS G  NC=0.0865 19$OC=0.0159 4$PC=0.001073 24                               
+188AU cG RI$ listed as >8 {I1}                                                  
+188AU cG M$R{-ADO}=0.89 {I15}                                                   
+188AU  L 359.9+Z    3    J+2                                                D   
+188AU  G 273.1     1   34    GTM1+E2                   0.429                    
+188AU2 G FL=86.8+Z                                                              
+188AUS G  KC=0.353 5$LC=0.0584 9$MC=0.01353 19                                  
+188AUS G  NC=0.00337 5$OC=0.000620 9$PC=4.20E-5 6                               
+188AU cG RI$ listed as >37 {I3}                                                 
+188AU cG M$R{-ADO}=0.53 {I6}                                                    
+188AU  G 359.8     3   17    GTE2                      0.0607                   
+188AUS G  KC=0.0400 6$LC=0.01565 23$MC=0.00391 6                                
+188AUS G  NC=0.000965 14$OC=0.0001632 24$PC=4.35E-6 7                           
+188AU cG RI$ listed as >19 {I2}. other: I|g(359.8)/I|g(273.1)=0.58 {I13}        
+188AU cG M$R{-ADO}=1.11 {I11}                                                   
+188AU  L 457.1+Z    3    J+3                                                D   
+188AU  G 97.7      5   4     GTM1+E2                   7.75   16                
+188AU2 G FL=359.9+Z                                                             
+188AUS G  KC=6.36 13$LC=1.072 22$MC=0.249 5                                     
+188AUS G  NC=0.0620 13$OC=0.01140 24$PC=0.000769 16                             
+188AU cG RI$ listed as >6 {I2}                                                  
+188AU cG M$R{-ADO}=0.68 {I17}                                                   
+188AU  G 370.3     1   37    GTE2                      0.0561                   
+188AU2 G FL=86.8+Z                                                              
+188AUS G  KC=0.0374 6$LC=0.01415 20$MC=0.00352 5                                
+188AUS G  NC=0.000871 13$OC=0.0001476 21$PC=4.07E-6 6                           
+188AU cG RI$ listed as >42 {I5}. other: I|g(370.3)/I|g(97.7)=7.0 {I7}           
+188AU cG M$R{-ADO}=1.30 {I12}                                                   
+188AU  L 729.5+Z    4    J+4                                                D   
+188AU  G 272.4     3    19   3 M1+E2                   0.432  7                 
+188AU2 G FL=457.1+Z                                                             
+188AUS G  KC=0.356 5$LC=0.0588 9$MC=0.01363 20                                  
+188AUS G  NC=0.00340 5$OC=0.000625 9$PC=4.23E-5 6                               
+188AU cG M$R{-ADO}=0.84 {I12}                                                   
+188AU  L 794.8+Z    3    J+5                                                D   
+188AU  G 65.3                                                                   
+188AU2 G FL=729.5+Z                                                             
+188AU cG E$ from level-energy difference; transition shown in level-scheme      
+188AU2cG figure 2 of 2010Fa19.                                                  
+188AU  G 337.7     1   66    5 E2                      0.0725                   
+188AU2 G FL=457.1+Z                                                             
+188AUS G  KC=0.0466 7$LC=0.0196 3$MC=0.00492 7                                  
+188AUS G  NC=0.001215 17$OC=0.000204 3$PC=5.03E-6 7                             
+188AU cG M$R{-ADO}=1.17 {I13}                                                   
+188AU  L 1215.7+Z   4    J+6                                                D   
+188AU  G 420.8     3   15    2 M1+E2                   0.1335                   
+188AU2 G FL=794.8+Z                                                             
+188AUS G  KC=0.1101 16$LC=0.0180 3$MC=0.00417 6                                 
+188AUS G  NC=0.001038 15$OC=0.000191 3$PC=1.298E-5 19                           
+188AU cG M$R{-ADO}=0.53 {I9}                                                    
+188AU  L 1287.9+Z   4    J+7                                                D   
+188AU  G 493.1     1   52    6 E2                      0.0267                   
+188AU2 G FL=794.8+Z                                                             
+188AUS G  KC=0.0195 3$LC=0.00552 8$MC=0.001349 19                               
+188AUS G  NC=0.000334 5$OC=5.77E-5 8$PC=2.15E-6 3                               
+188AU cG M$R{-ADO}=1.18 {I11}                                                   
+188AU  L 1806.0+Z   5    J+8                                                D   
+188AU  G 518.2     5   9     2 M1+E2                   0.0770                   
+188AU2 G FL=1287.9+Z                                                            
+188AUS G  KC=0.0635 9$LC=0.01033 15$MC=0.00239 4                                
+188AUS G  NC=0.000595 9$OC=0.0001095 16$PC=7.46E-6 11                           
+188AU cG M$R{-ADO}=0.62 {I15}                                                   
+188AU  G 590.2     5   6     2 E2                      0.01747                  
+188AU2 G FL=1215.7+Z                                                            
+188AUS G  KC=0.01322 19$LC=0.00324 5$MC=0.000783 12                             
+188AUS G  NC=0.000194 3$OC=3.39E-5 5$PC=1.468E-6 21                             
+188AU cG M$R{-ADO}=1.1 {I3}                                                     
+188AU  L 1885.2+Z   4    J+9                                                D   
+188AU  G 597.3     1   33    4 E2                      0.01700                  
+188AU2 G FL=1287.9+Z                                                            
+188AUS G  KC=0.01289 18$LC=0.00313 5$MC=0.000756 11                             
+188AUS G  NC=0.000187 3$OC=3.28E-5 5$PC=1.432E-6 20                             
+188AU cG M$R{-ADO}=1.22 {I11}                                                   
+188AU  L 2483.2+Z   5  J+10                                                 D   
+188AU  G 598.0     5   5     2                                                  
+188AU2 G FL=1885.2+Z                                                            
+188AU  G 677.1     5   5     2                                                  
+188AU2 G FL=1806.0+Z                                                            
+188AU  L 2572.4+Z   5  J+11                                                 D   
+188AU  G 687.2     3   16    3 E2                      0.01245                  
+188AU2 G FL=1885.2+Z                                                            
+188AUS G  KC=0.00965 14$LC=0.00213 3$MC=0.000511 8                              
+188AUS G  NC=0.0001266 18$OC=2.24E-5 4$PC=1.072E-6 15                           
+188AU cG M$R{-ADO}=1.2 {I2}                                                     
+188AU  L 3328.9+Z   7  J+13                                                 D   
+188AU  G 756.5     5   5     2 E2                      0.01014                  
+188AU2 G FL=2572.4+Z                                                            
+188AUS G  KC=0.00796 12$LC=0.001663 24$MC=0.000396 6                            
+188AUS G  NC=9.82E-5 14$OC=1.744E-5 25$PC=8.83E-7 13                            
+188AU cG M$R{-ADO}=1.2 {I3}                                                     
+188AU  L U             (10-)                                                H   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU  L 328.3+U    3  (12-)                                                H   
+188AU  G 328.3     3    17   2 E2                      0.0786                   
+188AUS G  KC=0.0498 7$LC=0.0218 4$MC=0.00546 8                                  
+188AUS G  NC=0.001348 20$OC=0.000226 4$PC=5.37E-6 8                             
+188AU cG M$R{-ADO}=1.16 {I11}                                                   
+188AU  L 356.0+U    4  (11-)                                                H   
+188AU  G 356.1     5   4     1 M1+E2                   0.209                    
+188AUS G  KC=0.1719 25$LC=0.0282 4$MC=0.00654 10                                
+188AUS G  NC=0.001630 24$OC=0.000300 5$PC=2.03E-5 3                             
+188AU cG M$R{-ADO}=0.48 {I6}                                                    
+188AU  L 688.2+U    5  (13-)                                                H   
+188AU  G 332.2     5   4     1 E2                      0.0760                   
+188AU2 G FL=356.0+U                                                             
+188AUS G  KC=0.0484 7$LC=0.0208 4$MC=0.00522 8                                  
+188AUS G  NC=0.001290 20$OC=0.000217 4$PC=5.22E-6 8                             
+188AU cG M$R{-ADO}=1.3 {I4}                                                     
+188AU  G 359.8     5   4     1 M1+E2                   0.203                    
+188AU2 G FL=328.3+U                                                             
+188AUS G  KC=0.1672 25$LC=0.0275 4$MC=0.00636 10                                
+188AUS G  NC=0.001585 23$OC=0.000292 5$PC=1.98E-5 3                             
+188AU cG M$R{-ADO}=0.60 {I9}                                                    
+188AU  L 777.8+U    4  (14-)                                                H   
+188AU  G 449.5     3   13    2 E2                      0.0336                   
+188AU2 G FL=328.3+U                                                             
+188AUS G  KC=0.0239 4$LC=0.00738 11$MC=0.00182 3                                
+188AUS G  NC=0.000450 7$OC=7.72E-5 11$PC=2.64E-6 4                              
+188AU cG M$R{-ADO}=1.26 {I16}                                                   
+188AU  L 1104.6+U   5  (15-)                                                H   
+188AU  G 326.9     5   2     1 M1+E2                   0.263                    
+188AU2 G FL=777.8+U                                                             
+188AUS G  KC=0.217 4$LC=0.0357 6$MC=0.00826 12                                  
+188AUS G  NC=0.00206 3$OC=0.000379 6$PC=2.57E-5 4                               
+188AU cG M$R{-ADO}=0.36 {I7}                                                    
+188AU  G 416.4     5    6    1 E2                      0.0410                   
+188AU2 G FL=688.2+U                                                             
+188AUS G  KC=0.0284 4$LC=0.00949 14$MC=0.00234 4                                
+188AUS G  NC=0.000580 9$OC=9.91E-5 15$PC=3.12E-6 5                              
+188AU cG M$R{-ADO}=1.4 {I3}                                                     
+188AU  L 1296.3+U   6  (16-)                                                H   
+188AU  G 518.4     5    9    2 E2                      0.0237                   
+188AU2 G FL=777.8+U                                                             
+188AUS G  KC=0.01744 25$LC=0.00473 7$MC=0.001154 17                             
+188AUS G  NC=0.000286 4$OC=4.96E-5 7$PC=1.93E-6 3                               
+188AU cG M$R{-ADO}=1.13 {I11}                                                   
+188AU  L 1600.1+U   6  (17-)                                                H   
+188AU  G 303.7     5    1.0  3                                                  
+188AU2 G FL=1296.3+U                                                            
+188AU  G 495.5     5    5    1 E2                      0.0264                   
+188AU2 G FL=1104.6+U                                                            
+188AUS G  KC=0.0192 3$LC=0.00543 8$MC=0.001328 19                               
+188AUS G  NC=0.000329 5$OC=5.69E-5 9$PC=2.13E-6 3                               
+188AU cG M$R{-ADO}=1.00 {I23}                                                   
+188AU  L 1872.2+U   8  (18-)                                                H   
+188AU  G 575.9     5    4    2 E2                      0.0185                   
+188AU2 G FL=1296.3+U                                                            
+188AUS G  KC=0.01392 20$LC=0.00347 5$MC=0.000841 12                             
+188AUS G  NC=0.000208 3$OC=3.64E-5 6$PC=1.546E-6 22                             
+188AU cG M$R{-ADO}=1.17 {I16}                                                   
+188AU  L 2165.7+U   8  (19-)                                                H   
+188AU  G 565.6     5    3    1 E2                      0.0193                   
+188AU2 G FL=1600.1+U                                                            
+188AUS G  KC=0.01446 21$LC=0.00366 6$MC=0.000887 13                             
+188AUS G  NC=0.000220 4$OC=3.83E-5 6$PC=1.605E-6 23                             
+188AU cG M$R{-ADO}=1.09 {I19}                                                   
+188AU  L 2502.9+U   9  (20-)                                                H   
+188AU  G 630.7     5    2    1 E2                      0.01503                  
+188AU2 G FL=1872.2+U                                                            
+188AUS G  KC=0.01151 17$LC=0.00269 4$MC=0.000647 10                             
+188AUS G  NC=0.0001604 23$OC=2.82E-5 4$PC=1.279E-6 18                           
+188AU cG M$R{-ADO}=1.4 {I5}                                                     
+188AU  L 2790.3+U  10  (21-)                                                H   
+188AU  G 624.6     5    2    1                                                  
+188AU2 G FL=2165.7+U                                                            
+188AU cG E$ from table I of 2010Fa19. E|g=624.9 in authors' figure 2            
+                                                                                
+188AU    173YB(19F,4NG) E=93 MEV       1992JA01                  18NDS    201806
+188AU  H TYP=FUL$AUT=F.G. KONDEV, S. JUUTINEN, D.J. HARTLEY$                    
+188AU2 H CIT=NDS 150, 1 (2018)$CUT=1-Feb-2018$                                  
+188AU c  1992Ja01: {+173}Yb({+19}F,4n|g).  E = 93 to 94 MeV beams of {+19}F     
+188AU2c  from McMaster Tandem Accelerator Laboratory.  Enriched {+173}Yb target 
+188AU3c  of 2 mg/cm{+2} with 8 mg/cm{+2} lead backing was used.  Five Ge, five  
+188AU4c  NaI, and one BGO detectors were assembled into the array.  An event    
+188AU5c  trigger of Ge-Ge-NaI(or BGO), or Ge-Ge-Ge was required.  A separate    
+188AU6c  angular distribution experiment was also performed with the same array.
+188AU7c  Measured |g, |g|g, |g|gt, |g(|q).                                      
+188AU c  Others: 1989PoZW, 1983NeZV (also 1982NeZU): {+191}Ir(|a,7n|g). |g,     
+188AU2c  |g|g data. First 7 levels proposed agree with the results from         
+188AUxc  1992Ja01                                                               
+188AU cG E,RI$From 1992Ja01. The authors quoted |DE|g=0.2-0.5 keV,              
+188AU2cG depending on I|g. The uncertainty assigned here is as follows: 0.2 for 
+188AU3cG I|g>10, 0.3 for I|g=5-10, 0.4 for I|g<5 and 0.5 for unresolved         
+188AU4cG structures and where I|g is deduced (by 1992Ja01) from |g|g            
+188AU cG M$From |g(|q) data and the apparent band assignments in 1992Ja01.      
+188AU cL E$From a least-squares fit to E|g                                      
+188AU cL J$From deduced transition multipolarities using |g(|q) data and the    
+188AU2cL apparent band assignments in 1992Ja01.                                 
+188AU CL BAND(A)$|p(h{-11/2}){+-1}~#|n(i{-13/2}){+-1} (oblate)                  
+188AU CL BAND(B)$Possibly |p(h{-11/2}){+-1}~#|n(i{-13/2}){+-3} (oblate)         
+188AU CL BAND(C)$Possibly                                                       
+188AU2CL |ph{-11/2}{+-1}~#|n((i{-13/2}){+-2}(p{-3/2} or f{-5/2}){+-1}) (oblate) 
+188AU DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+188AU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.00 FOR E2/M1,                 
+188AU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+188AU PN                                                                     5  
+188AU  L    0.0+X     (11-)                                                 A   
+188AU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+188AU cL J$From adopted levels                                                  
+188AU  L 314.26+X  16 (12-)                                                 A   
+188AU  G 314.3     2  55.2   22M1+E2                   0.293  5                 
+188AUS G  KC=0.241 4$LC=0.0397 6$MC=0.00920 13                                  
+188AUS G  NC=0.00229 4$OC=0.000421 6$PC=2.86E-5 4                               
+188AU cG  M$A{-2}=-0.05 {I1}, A{-4}=+0.01 {I11}                                 
+188AU  L 447.34+X  16 (13-)                                                 A   
+188AU  G 133.1     2  11.8   12M1+E2                   3.20                     
+188AUS G  KC=2.63 4$LC=0.441 7$MC=0.1022 15                                     
+188AUS G  NC=0.0255 4$OC=0.00468 7$PC=0.000316 5                                
+188AU cG  M$A{-2}=-0.30 {I3}, A{-4}=+0.01 {I14}                                 
+188AU  G 447.3     2  100      E2                      0.0341                   
+188AUS G  KC=0.0242 4$LC=0.00750 11$MC=0.00185 3                                
+188AUS G  NC=0.000457 7$OC=7.84E-5 11$PC=2.66E-6 4                              
+188AU cG  M$A{-2}=+0.37 {I1}, A{-4}=-0.07 {I11}                                 
+188AU  L 803.66+X  20 (14-)                                                 A   
+188AU  G 356.3     2   76.8  23M1+E2                   0.208                    
+188AUS G  KC=0.1717 25$LC=0.0282 4$MC=0.00653 10                                
+188AUS G  NC=0.001627 23$OC=0.000299 5$PC=2.03E-5 3                             
+188AU cG  M$A{-2}=-0.02 {I1}, A{-4}=+0.03 {I12}                                 
+188AU  G 489.4     2   12.7  18E2                      0.0272                   
+188AUS G  KC=0.0198 3$LC=0.00565 8$MC=0.001381 20                               
+188AUS G  NC=0.000342 5$OC=5.91E-5 9$PC=2.19E-6 3                               
+188AU cG  M$A{-2}=+0.37 {I6}, A{-4}=-0.10 {I14}                                 
+188AU  L 1170.02+X 24 (15-)                                                 A   
 188AU  G  366.4    5   14    2                                                  
-188AU CG RI$365G and 366G are unresolved. RI from GG                            
-188AU CG           For 365G+366G, A2=-0.07 7, A4=+0.07 18                       
-188AU  G  722.7    2   39.7  24                                             A   
-188AU CG           A2=+0.40 2, A4=-0.10 12                                      
-188AU  L 1535.4+X  4  (16-)                                                     
+188AU cG RI$365|g and 366|g are unresolved. I|g from |g|g                       
+188AU cG           For 365|g+366|g, A{-2}=-0.07 {I7}, A{-4}=+0.07 {I18}         
+188AU  G 722.7     2   39.7  24E2                      0.01117                  
+188AUS G  KC=0.00872 13$LC=0.00187 3$MC=0.000446 7                              
+188AUS G  NC=0.0001107 16$OC=1.96E-5 3$PC=9.68E-7 14                            
+188AU cG M$A{-2}=+0.40 {I2}, A{-4}=-0.10 {I12}                                  
+188AU  L 1535.4+X  4  (16-)                                                 A   
 188AU  G  365.4    5   19    3                                                  
-188AU CG RI$from GG                                                             
-188AU  G  731.8    5   29    3                                              A   
-188AU CG RI$from GG                                                             
-188AU CG           For the unresolved structure, A2=+0.41 6, A4=+0.08 6         
-188AU  L 1691.6+X  3  (15+)                                                     
-188AU  G  887.9    2   65    3                                              B   
-188AU CG           A2=-0.21 1, A4=+0.11 11                                      
-188AU  L 1911.8+X  4  (16+)                                                     
-188AU  G  220.2    2   29.5  19                                             C   
-188AU CG           A2=-0.15 3, A4=+0.06 14                                      
-188AU  L 1957.6+X  4  (17+)                                                     
-188AU  G  265.8    5   19    2                                              A   
-188AU CG RI$from GG                                                             
-188AU CG           For the unresolved structure, A2=+0.22 2, A4=-0.07 12        
-188AU  G  422.3    3    7.3  11                                             B   
-188AU CG           A2=-0.22 6, A4=+0.20 17                                      
-188AU  L 1964.8+X  4  (17-)                                                     
-188AU  G  429.4    4    4.7  7                                              C   
-188AU CG           A2=-0.35 7, A4=+0.12 18                                      
-188AU  G  794.9    5   21    3                                              A   
-188AU CG RI$unresolved doublet. RI from GG                                      
-188AU CG           For the unresolved doublet, A2=+0.40 3, A4=-0.05 13          
-188AU  L 2216.9+X  5                                                            
-188AU  G  259.3    2   22.4  21                                             C   
-188AU CG           A2=+0.02 2, A4=-0.04 12                                      
-188AU  L 2242.6+X  4  (18-)                                                     
-188AU  G  277.8    4    3.6  5                                              C   
-188AU CG           A2=-0.38 6, A4=+0.20 18                                      
-188AU  G  707.2    2   18.3  17                                             A   
-188AU CG           A2=+0.50 3, A4=-0.04 14                                      
-188AU  L 2257.0+X  5  (18+)                                                     
-188AU  G  299.4    2   27.1  17                                             C   
-188AU CG           A2=+0.06 2, A4=0.00 12                                       
-188AU  L 2344.5+X  4  (18-)                                                     
-188AU  G  809.2    3    7.0  11                                             A   
-188AU CG           A2=+0.30 9, A4=+0.16 19                                      
-188AU  L 2503.3+X  4  (19-)                                                     
-188AU  G  158.8    3    4.4  11                                                 
-188AU CG           A2=-0.41 11, A4=+0.04 12 give DJ=1, mult=^D or D+Q.          
-188AU2CG 1992JA01 assign M1+E2                                                  
-188AU  G  538.4    2   11.8  12                                             A   
-188AU CG           A2=+0.29 5, A4=+0.10 15                                      
-188AU  L 2669.2+X  5  (19-)                                                     
-188AU  G  426.5    4    3.3  7                                                  
-188AU CG           A2=-0.36 11, A4=+0.11 21 give DJ=1, mult=^D or D+Q.          
-188AU2CG 1992JA01 assign M1+E2                                                  
-188AU  G  704.4    4    4.4  9                                              A   
-188AU CG           A2=+0.76 13, A4=+0.07 15                                     
-188AU  L 2733.3+X  5  (19+)                                                     
-188AU  G  476.3    2   16.0  15                                                 
-188AU CG           A2=+0.18 3, A4=+0.01 14 give DJ=0,1,2. 1992JA01 assign       
-188AU2CG DJ=1, M1+E2                                                            
-188AU  L 2789.3+X  5  (20+)                                                     
-188AU  G  532.3    2   35.5  22                                             A   
-188AU CG           A2=+0.35 2, A4=-0.10 12                                      
-188AU  L 2807.2+X  5  (20-)                                                     
-188AU  G  304.0    2   11.7  11                                             C   
-188AU CG           A2=-0.06 4, A4=+0.06 14                                      
-188AU  L 2873.2+X  5  (20-)                                                     
+188AU cG RI$from |g|g                                                           
+188AU  G 731.8     5   29    3 E2                      0.01087                  
+188AUS G  KC=0.00851 12$LC=0.00181 3$MC=0.000432 6                              
+188AUS G  NC=0.0001071 16$OC=1.90E-5 3$PC=9.44E-7 14                            
+188AU cG RI$from |g|g                                                           
+188AU cG M$For the unresolved structure, A{-2}=+0.41 {I6}, A{-4}=+0.08          
+188AUxcG {I6}                                                                   
+188AU  L 1691.6+X  3  (15+)                                                 C   
+188AU  G 887.9     2   65    3 E1                      0.00275                  
+188AUS G  KC=0.00230 4$LC=0.000344 5$MC=7.86E-5 11                              
+188AUS G  NC=1.95E-5 3$OC=3.56E-6 5$PC=2.35E-7 4                                
+188AU cG M$A{-2}=-0.21 {I1}, A{-4}=+0.11 {I11}. The absence of transition to the
+188AU2cG (13-) level would argue against Mult.=M1                               
+188AU  L 1911.8+X  4  (16+)                                                 C   
+188AU  G 220.2     2   29.5  19M1+E2                   0.777                    
+188AUS G  KC=0.639 9$LC=0.1061 15$MC=0.0246 4                                   
+188AUS G  NC=0.00613 9$OC=0.001128 16$PC=7.62E-5 11                             
+188AU cG M$A{-2}=-0.15 {I3}, A{-4}=+0.06 {I14}                                  
+188AU  L 1957.6+X  4  (17+)                                                 C   
+188AU  G 265.8     5   19    2 E2                      0.1479 23                
+188AUS G  KC=0.0837 13$LC=0.0484 8$MC=0.01227 20                                
+188AUS G  NC=0.00303 5$OC=0.000502 8$PC=8.80E-6 13                              
+188AU cG RI$from |g|g                                                           
+188AU cG M$For the unresolved structure, A{-2}=+0.22 {I2}, A{-4}=-0.07          
+188AUxcG {I12}                                                                  
+188AU  G 422.3     3    7.3  11E1                      0.01234                  
+188AUS G  KC=0.01024 15$LC=0.001619 23$MC=0.000373 6                            
+188AUS G  NC=9.22E-5 13$OC=1.662E-5 24$PC=1.004E-6 15                           
+188AU cG M$A{-2}=-0.22 {I6}, A{-4}=+0.20 {I17}                                  
+188AU  L 1964.8+X  4  (17-)                                                 A   
+188AU  G 429.4     4    4.7  7 M1+E2                   0.1265                   
+188AUS G  KC=0.1043 15$LC=0.01705 25$MC=0.00395 6                               
+188AUS G  NC=0.000983 14$OC=0.000181 3$PC=1.229E-5 18                           
+188AU cG M$A{-2}=-0.35 {I7}, A{-4}=+0.12 {I18}                                  
+188AU  G 794.9     5   21    3 E2                      0.00914                  
+188AUS G  KC=0.00722 11$LC=0.001468 21$MC=0.000349 5                            
+188AUS G  NC=8.65E-5 13$OC=1.540E-5 22$PC=8.00E-7 12                            
+188AU cG RI$unresolved doublet. I|g from |g|g                                   
+188AU cG M$For the unresolved doublet, A{-2}=+0.40 {I3}, A{-4}=-0.05            
+188AUxcG {I13}                                                                  
+188AU  L 2216.9+X  5  (18+)                                                     
+188AU  G 259.3     2   22.4  21M1+E2                   0.495                    
+188AUS G  KC=0.407 6$LC=0.0674 10$MC=0.01562 23                                 
+188AUS G  NC=0.00389 6$OC=0.000716 11$PC=4.84E-5 7                              
+188AU cG M$A{-2}=+0.02 {I2}, A{-4}=-0.04 {I12}                                  
+188AU  L 2242.6+X  4  (18-)                                                 A   
+188AU  G 277.8     4    3.6  5 M1+E2                   0.410                    
+188AUS G  KC=0.337 5$LC=0.0557 9$MC=0.01291 19                                  
+188AUS G  NC=0.00322 5$OC=0.000592 9$PC=4.01E-5 6                               
+188AU cG M$A{-2}=-0.38 {I6}, A{-4}=+0.20 {I18}                                  
+188AU  G 707.2     2   18.3  17E2                      0.01170                  
+188AUS G  KC=0.00911 13$LC=0.00198 3$MC=0.000473 7                              
+188AUS G  NC=0.0001172 17$OC=2.07E-5 3$PC=1.012E-6 15                           
+188AU cG M$A{-2}=+0.50 {I3}, A{-4}=-0.04 {I14}                                  
+188AU  L 2257.0+X  5  (18+)                                                 C   
+188AU  G 299.4     2   27.1  17M1+E2                   0.334                    
+188AUS G  KC=0.275 4$LC=0.0453 7$MC=0.01051 15                                  
+188AUS G  NC=0.00262 4$OC=0.000482 7$PC=3.26E-5 5                               
+188AU cG M$A{-2}=+0.06 {I2}, A{-4}=0.00 {I12}                                   
+188AU  L 2344.5+X  4  (18-)                                                 B   
+188AU  G 809.2     3    7.0  11E2                      0.00881                  
+188AUS G  KC=0.00697 10$LC=0.001405 20$MC=0.000333 5                            
+188AUS G  NC=8.27E-5 12$OC=1.473E-5 21$PC=7.73E-7 11                            
+188AU cG M$A{-2}=+0.30 {I9}, A{-4}=+0.16 {I19}                                  
+188AU  L 2503.3+X  4  (19-)                                                 B   
+188AU  G 158.8     3    4.4  11M1+E2                   1.94                     
+188AUS G  KC=1.596 24$LC=0.266 4$MC=0.0618 10                                   
+188AUS G  NC=0.01540 23$OC=0.00283 5$PC=0.000191 3                              
+188AU cG M$A{-2}=-0.41 {I11}, A{-4}=+0.04 {I12}                                 
+188AU  G 538.4     2   11.8  12E2                      0.0216                   
+188AUS G  KC=0.01607 23$LC=0.00423 6$MC=0.001028 15                             
+188AUS G  NC=0.000255 4$OC=4.43E-5 7$PC=1.782E-6 25                             
+188AU cG M$A{-2}=+0.29 {I5}, A{-4}=+0.10 {I15}                                  
+188AU  L 2669.2+X  5  (19-)                                                 A   
+188AU  G 426.5     4    3.3  7 M1+E2                   0.1288 19                
+188AUS G  KC=0.1062 16$LC=0.01736 25$MC=0.00402 6                               
+188AUS G  NC=0.001001 15$OC=0.000184 3$PC=1.252E-5 18                           
+188AU cG M$A{-2}=-0.36 {I11}, A{-4}=+0.11 {I21}                                 
+188AU  G 704.4     4    4.4  9 E2                      0.01180                  
+188AUS G  KC=0.00918 13$LC=0.00200 3$MC=0.000478 7                              
+188AUS G  NC=0.0001185 17$OC=2.10E-5 3$PC=1.020E-6 15                           
+188AU cG M$A{-2}=+0.76 {I13}, A{-4}=+0.07 {I15}                                 
+188AU  L 2733.3+X  5  (19+)                                                 C   
+188AU  G 476.3     2   16.0  15M1+E2                   0.0961                   
+188AUS G  KC=0.0793 12$LC=0.01292 19$MC=0.00299 5                               
+188AUS G  NC=0.000745 11$OC=0.0001371 20$PC=9.33E-6 13                          
+188AU cG M$A{-2}=+0.18 {I3}, A{-4}=+0.01 {I14}                                  
+188AU  L 2789.3+X  5  (20+)                                                 C   
+188AU  G 532.3     2   35.5  22E2                      0.0222                   
+188AUS G  KC=0.01647 23$LC=0.00437 7$MC=0.001064 15                             
+188AUS G  NC=0.000264 4$OC=4.58E-5 7$PC=1.83E-6 3                               
+188AU cG M$A{-2}=+0.35 {I2}, A{-4}=-0.10 {I12}                                  
+188AU  L 2807.2+X  5  (20-)                                                 B   
+188AU  G 304.0     2   11.7  11M1+E2                   0.320                    
+188AUS G  KC=0.264 4$LC=0.0435 7$MC=0.01007 15                                  
+188AUS G  NC=0.00251 4$OC=0.000462 7$PC=3.13E-5 5                               
+188AU cG M$A{-2}=-0.06 {I4}, A{-4}=+0.06 {I14}                                  
+188AU  L 2873.2+X  5  (20-)                                                 A   
 188AU  G  204      1   3     LT                                                ?
-188AU CG RI$unresolved from 205.6G                                              
-188AU  G  630.6    2   17.6  16                                             A   
-188AU CG           A2=+0.33 2, A4=-0.01 13                                      
-188AU  L 3012.9+X  5  (21-)                                                     
+188AU cG RI$unresolved from 205.6|g                                             
+188AU  G 630.6     2   17.6  16E2                      0.01504                  
+188AUS G  KC=0.01151 17$LC=0.00269 4$MC=0.000647 9                              
+188AUS G  NC=0.0001605 23$OC=2.82E-5 4$PC=1.279E-6 18                           
+188AU cG M$A{-2}=+0.33 {I2}, A{-4}=-0.01 {I13}                                  
+188AU  L 3012.9+X  5  (21-)                                                 B   
 188AU  G  205.6    5   10.6  10                                                 
-188AU CG RI$unresolved from 204G                                                
-188AU CG           A2=-0.15 3, A4=+0.03 14 for 204+205.6                        
+188AU cG RI$unresolved from 204|g                                               
+188AU cG M$A{-2}=-0.15 {I3}, A{-4}=+0.03 {I14} for 204+205.6                    
 188AU  G  509.5    5    5    2                                                  
-188AU CG RI$from GG                                                             
-188AU  L 3309.2+X  5  (21+)                                                     
-188AU  G  519.9    2   12.4  12                                             C   
-188AU CG           A2=-0.08 4, A4=+0.03 14                                      
-188AU  L 3362.9+X  7  (21-)                                                     
+188AU cG RI$from |g|g                                                           
+188AU  L 3309.2+X  5  (21+)                                                 C   
+188AU  G 519.9     2   12.4  12M1+E2                   0.0763                   
+188AUS G  KC=0.0630 9$LC=0.01024 15$MC=0.00237 4                                
+188AUS G  NC=0.000590 9$OC=0.0001086 16$PC=7.39E-6 11                           
+188AU cG M$A{-2}=-0.08 {I4}, A{-4}=+0.03 {I14}                                  
+188AU  L 3362.9+X  7  (21-)                                                 A   
 188AU  G  693.7    5    5    2                                                  
-188AU CG RI$from GG                                                             
-188AU  L 3416.9+X  6  (22-)                                                     
+188AU cG RI$from |g|g                                                           
+188AU  L 3416.9+X  6  (22-)                                                 B   
 188AU  G  404.0    3    6    2                                                  
-188AU  G  609.8    4    3.4  7                                              A   
-188AU CG           A2=+0.37 17, A4=+0.03 25                                     
-188AU  L 3567.0+X  5  (22+)                                                     
+188AU  G 609.8     4    3.4  7 E2                      0.01622                  
+188AUS G  KC=0.01234 18$LC=0.00295 5$MC=0.000712 10                             
+188AUS G  NC=0.0001765 25$OC=3.09E-5 5$PC=1.371E-6 20                           
+188AU cG M$A{-2}=+0.37 {I17}, A{-4}=+0.03 {I25}                                 
+188AU  L 3567.0+X  5  (22+)                                                 C   
 188AU  G  257.9    5    4    2                                                  
-188AU CG RI$from GG. Unresolved from 258.4                                      
-188AU  G  777.7    2   13.4  13                                             A   
-188AU CG           A2=+0.34 7, A4=-0.04 15                                      
+188AU cG RI$from |g|g. Unresolved from 258.4                                    
+188AU  G 777.7     2   13.4  13 E2                     0.00957                  
+188AUS G  KC=0.00754 11$LC=0.001551 22$MC=0.000369 6                            
+188AUS G  NC=9.14E-5 13$OC=1.626E-5 23$PC=8.36E-7 12                            
+188AU cG M$A{-2}=+0.34 {I7}, A{-4}=-0.04 {I15}                                  
 188AU  L 3734.9+X  6                                                            
 188AU  G  861.7    4    4.9  10                                                 
-188AU CG           A2=+0.20 11, A4=+0.04 13                                     
-188AU  L 3807.9+X  12 (23-)                                                     
+188AU cG           A{-2}=+0.20 {I11}, A{-4}=+0.04 {I13}                         
+188AU  L 3807.9+X  12 (23-)                                                 B   
 188AU  G  795      1    2    1                                                  
-188AU CG RI$from GG, unresolved from main 794.9G                                
-188AU  L 4126.7+X  6  (23+)                                                     
-188AU  G  559.6    3   5.1   8                                              C   
-188AU CG           A2=-0.02 13, A4=+0.12 20                                     
+188AU cG RI$from |g|g, unresolved from main 794.9|g                             
+188AU  L 4126.7+X  6  (23+)                                                 C   
+188AU  G 559.6     3   5.1   8 M1+E2                   0.0629                   
+188AUS G  KC=0.0520 8$LC=0.00843 12$MC=0.00195 3                                
+188AUS G  NC=0.000485 7$OC=8.93E-5 13$PC=6.09E-6 9                              
+188AU cG M$A{-2}=-0.02 {I13}, A{-4}=+0.12 {I20}                                 
 188AU  L 4215.8+X  7                                                            
 188AU  G  480.9    3   5.9   9                                                  
-188AU CG           A2=+0.46 7, A4=-0.16 19                                      
-188AU  L 4385.2+X  6  (24+)                                                     
+188AU cG M$A{-2}=+0.46 {I7}, A{-4}=-0.16 {I19}                                  
+188AU  L 4385.2+X  6  (24+)                                                 C   
 188AU  G  258.4    5   3     1                                                  
-188AU CG RI$unresolved from 257.9. RI from GG                                   
-188AU  G  818.2    3   9.1   12                                             A   
-188AU CG           A2=+0.29 4, A4=0.00 14                                       
+188AU cG RI$unresolved from 257.9. I|g from |g|g                                
+188AU  G 818.2     3   9.1   12E2                      0.00861                  
+188AUS G  KC=0.00682 10$LC=0.001367 20$MC=0.000324 5                            
+188AUS G  NC=8.04E-5 12$OC=1.434E-5 21$PC=7.56E-7 11                            
+188AU cG M$A{-2}=+0.29 {I4}, A{-4}=0.00 {I14}                                   
 188AU  L 5325.2+X  12 (26+)                                                    ?
 188AU  G  940      1   3     LT                                                ?
                                                                                 
