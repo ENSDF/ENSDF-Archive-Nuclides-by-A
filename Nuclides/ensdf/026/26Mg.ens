@@ -1,4 +1,6 @@
  26MG    ADOPTED LEVELS, GAMMAS                                  16NDS    201604
+ 26MG  H TYP=ERR$AUT=M.S.BASUNIA$DAT=3-May-20171$COM=Added data from corrected  
+ 26MG2 H (A,A'G),22NE(A,N) dataset.                                             
  26MG  H TYP=FUL$AUT=M.S. Basunia and A.M. Hurst$CIT=NDS 134, 1 (2016)$         
  26MG2 H CUT=1-Feb-2016$                                                        
  26MG  Q  -4004.43  611093.09 4 14145.712-10614.8 1    2012WA38                 
@@ -1079,9 +1081,9 @@
  26MGX L XREF=R                                                                 
  26MG CL J$Spin assignment based on |h{+2} in 2012Ma14 ((N,G),(N,N):RES)        
  26MG  L 11310.57  4  (1-)             0.4 EV    2                          U   
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI(*)                                                             
  26MG  L 11326.15  6  (1-)             0.3 EV    2                              
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI(*)                                                             
  26MG  L 11328.20  7  (1-)             50 EV     20                         U   
  26MGX L XREF=R                                                                 
  26MG  L 11329.11   4                                                           
@@ -1098,16 +1100,16 @@
  26MG  L 11392.57  5  (5+)              240 EV   10                         U   
  26MGX L XREF=R                                                                 
  26MG  L 11441.08  6  4+               2.020 KEV 40                         U   
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI                                                                
  26MG  L 11457      2                                                           
  26MGX L XREF=HQ                                                                
  26MG  G  6555          100                                                     
  26MG  L 11465.62  8  (5-)              8.91 KEV 8                          U   
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI(11461)                                                         
  26MG  L 11500.09  5  (1-)              25 EV    10                         U   
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI                                                                
  26MG  L 11526.82  10 (3-)             3.00 KEV  10                         U   
- 26MGX L XREF=R                                                                 
+ 26MGX L XREF=RI                                                                
  26MG  L 11570      2                                                           
  26MGX L XREF=H                                                                 
  26MG  G  3098            10015                                             B   
@@ -1118,8 +1120,12 @@
  26MGX L XREF=R                                                                 
  26MG  L 11611      5                                                           
  26MGX L XREF=IQ(*)                                                             
+ 26MG  L 11630     2                                                            
+ 26MGX L XREF=I                                                                 
  26MG  L 11646      5                  3 KEV     LT                             
  26MGX L XREF=IQ(*)                                                             
+ 26MG  L 11749     10                                                           
+ 26MGX L XREF=I                                                                 
  26MG  L 11795     10                  3 KEV     LT                             
  26MGX L XREF=I                                                                 
  26MG  L 11827      2                  3 KEV     LT                             
@@ -3262,6 +3268,8 @@
  26MG2 L FLAG=C                                                                 
                                                                                 
  26MG    26MG(A,A'G),22NE(A,N)         1975NA06,1975WA10,1991HA0616NDS    201604
+ 26MG  H TYP=ERR$AUT=M.S.BASUNIA$DAT=3-May-20171$COM=Added data from 2001Ja15   
+ 26MG2 H (22NE(A,N)).                                                           
  26MG  H TYP=FUL$AUT=M.S. Basunia and A.M. Hurst$CIT=NDS 134, 1 (2016)$         
  26MG2 H CUT=1-Feb-2016$                                                        
  26MG C  Other references:                                                      
@@ -3270,7 +3278,7 @@
  26MG C  1979Ku13 - 22NE(|a,|g)                                                 
  26MG C  1989Wo09 - 22NE(|a,|g),(|a,n|g) - considered to be superseded by       
  26MG2C  1991Ha06.                                                              
- 26MG C  1993Gi04,1993Dr08,1991Dr01 - 22NE(|a,n)                                
+ 26MG C  1993Gi04,1993Dr08,1991Dr01,2001Ja15 - 22NE(|a,n)                       
  26MG C  1975Na06: 26MG(A,A'G), E=17.1 MeV; Measured EG, G-ray branching, |a|g  
  26MG2C  COIN, GG(THETA).                                                       
  26MG C  1975Wa10: 26MG(A,A'G), E=16 MeV; measured Eg, Ig, mean lifetime by     
@@ -3280,11 +3288,17 @@
  26MG CL E(A)$From Adopted Levels                                               
  26MG CL E(B)$Deduced using resonance energy E{-R}, listed in comments, and     
  26MG2CL QA=10614.8 1 (2012WA38).                                               
+ 26MG CL E(E)$Appears to be a doublet in 1991Ha06 of E{-R}(Lab)=988 keV {I5}    
+ 26MG2CL (1991Ha06) and corresponding excitation energy of 11451 keV {I5}.      
+ 26MG CL E(F)$Appears to be a doublet in 1991Ha06 of E{-R}(Lab)=1066 keV {I5}   
+ 26MG2CL (1991Ha06) and corresponding excitation energy of 11517 keV {I5}.      
  26MG CL J(C)$Natural parity (1975Na06)                                         
  26MG CL J(D)$Possible unnatural parity (1975Na06)                              
- 26MG CL T$From 1975Wa10                                                        
+ 26MG CL T         LABEL=|G                                                     
+ 26MG CL T$From 1975Wa10, except otherwise noted                                
  26MG CL S         LABEL=|w|g                                                   
- 26MG CL S$Resonance strength in units of eV (1991Ha06).                        
+ 26MG CL S$From 1991Ha06, except otherwise noted. Resonance strength in units   
+ 26MG2CL of eV.                                                                 
  26MG  L 0.0                                                                    
  26MG  L 1808.74   4                                                        A   
  26MG2 L FLAG=C                                                                 
@@ -3329,24 +3343,51 @@
  26MG  L 9109      3                                                        C   
  26MG  L 11142     6                                                        B  ?
  26MG CL $E{-R} (Lab)=(623 keV {I6}) (1991Dr01). The existence of this resonance
- 26MG2CL is considered doubtful by 1991Ha06.                                    
- 26MG  L 11317     3                        3 KEV LT             8.2E-5     B   
+ 26MG2CL is considered doubtful by 1991Ha06.  Other: E{-R} (Lab)=635 keV {I10}  
+ 26MG3CL (2001Ja15) and level energy 11152 keV {I10}.                           
+ 26MG CL $|w|g <60 neV (2001Ja15)                                               
+ 26MG  L 11317     3                     0.25 KEV 17             8.2E-5     B   
  26MG CL $E{-R} (Lab)=830 keV {I3} (1991Ha06) - Separate yields are given for   
- 26MG2CL n{-0}, n{-1}, and n{-2} groups.                                        
- 26MG CL $Also |w|g=2.4E-4 ev {I8} (1993Gi04)                                   
- 26MG  L 11451     5                        3 KEV LT             2.5E-4   7 B   
- 26MG CL $E{-R} (Lab)=988 keV {I5} (1991Ha06)                                   
- 26MG  L 11517     5                        3 KEV LT             0.0016   4 B   
- 26MG CL $E{-R} (Lab)=1066 keV {I5} (1991Ha06)                                  
+ 26MG2CL n{-0}, n{-1}, and n{-2} groups. Other: E{-R} (Lab)=832 keV {I2}        
+ 26MG3CL (2001Ja15) and level energy 11319 keV {I2}.                            
+ 26MG CL $Also |w|g=2.4E-4 ev {I8} (1993Gi04), 1.18E-4 eV {I11} (C.M.)          
+ 26MG2CL (2001Ja15).                                                            
+ 26MG CL $|G (Lab) from 2001Ja15                                                
+ 26MG  L 11441     2                      2.1 KEV 9             3.4E-5    4 B   
+ 26MG2 L FLAG=E                                                                 
+ 26MG CL $E{-R} (Lab)=976 keV {I2} (2001Ja15)                                   
+ 26MG CL $|G (Lab), |w|g (C.M.) from 2001Ja15                                   
+ 26MG  L 11461     2                      9.3 KEV 25            4.8E-5    10B   
+ 26MG2 L FLAG=E                                                                 
+ 26MG CL $E{-R} (Lab)=1000 keV {I2} (2001Ja15)                                  
+ 26MG CL $|G (Lab), |w|g (C.M.) from 2001Ja15                                   
+ 26MG  L 11506     2                   12.7 KEV  25             3.5E-4    6 B   
+ 26MG2 L FLAG=F                                                                 
+ 26MG CL $E{-R} (Lab)=1053 keV {I2} (2001Ja15)                                  
+ 26MG CL $|G (Lab), |w|g (C.M.) from 2001Ja15                                   
+ 26MG  L 11526     2                   1.8 KEV   9              8.3E-4    7 B   
+ 26MG2 L FLAG=F                                                                 
+ 26MG CL $E{-R} (Lab)=1077 keV {I2} (2001Ja15)                                  
+ 26MG CL $|G (Lab), |w|g (C.M.) from 2001Ja15                                   
  26MG  L 11611     5                        3 KEV LT             0.0049   12B   
  26MG CL $E{-R} (Lab)=1178 keV {I5} (1991Ha06)                                  
+ 26MG  L 11630     2                   13.5 KEV  17             0.0085    10B   
+ 26MG CL $E{-R} (Lab)=1200 keV {I2} (2001Ja15)                                  
+ 26MG CL $|G (Lab), |w|g (C.M.) from 2001Ja15                                   
  26MG  L 11646     5                        3 KEV LT             0.0048   12B   
  26MG CL $E{-R} (Lab)=1219 keV {I5} (1991Ha06)                                  
- 26MG  L 11795     10                       3 KEV LT             0.015    4 B   
- 26MG CL $E{-R} (Lab)=1395 keV {I10} (1991Ha06)                                 
- 26MG  L 11827     2                        3 KEV LT             0.61     9 B   
+ 26MG  L 11749     10                  64 KEV    8              0.060     9 B   
+ 26MG CL $E{-R} (Lab)=1340 keV {I10} (2001Ja15)                                 
+ 26MG CL $|G (Lab)=63.5 keV {I85}, |w|g (C.M.) from 2001Ja15                    
+ 26MG  L 11795     10                  25 KEV    3              0.015     4 B   
+ 26MG CL $E{-R} (Lab)=1395 keV {I10} (1991Ha06). Other: E{-R} (Lab)=1385 keV    
+ 26MG3CL {I4} (2001Ja15) and level energy 11787 keV {I4}.                       
+ 26MG CL $|G (Lab)=24.5 keV {I34}, |w|g (C.M.)=0.050 eV {I7} (2001Ja15)         
+ 26MG  L 11827     2                   1.10 KEV  25              0.61     9 B   
  26MG CL $E{-R} (Lab)=1433 keV {I2} (1991Ha06) - Separate yields are given for  
- 26MG2CL n{-0}, n{-1}, and n{-2} groups.                                        
+ 26MG2CL n{-0}, n{-1}, and n{-2} groups.  Other: E{-R} (Lab)=1434 keV           
+ 26MG3CL {I2} (2001Ja15) and level energy 11828 keV {I2}.                       
+ 26MG CL $|G (Lab) from 2001Ja15. Also |w|g (C.M.)=1.067 eV {I42} (2001Ja15)    
  26MG  L 11890     2                        3 KEV LT             0.30     6 B   
  26MG CL $E{-R} (Lab)=1507 keV {I2} (1991Ha06) - Separate yields are given for  
  26MG2CL n{-0}, n{-1}, and n{-2} groups.                                        
