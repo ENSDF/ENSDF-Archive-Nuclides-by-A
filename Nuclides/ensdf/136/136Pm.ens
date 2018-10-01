@@ -1,897 +1,1060 @@
-136PM    ADOPTED LEVELS, GAMMAS                                  02NDS    200206
-136PM  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 95, 837 (2002)$CUT=1-Feb-2002$       
-136PM  Q -4.37E3   8 9.22E3  102.26E3  8 1.61E3  10    2012WA38                 
-136PM CQ Note: Current evaluation has used the following Q record               
-136PM  Q -4520     SY 9160   SY 2438   SY 1606   SY    1995AU04                 
-136PM CQ           DQ-=451, DSN=384, DSP=292, DQA=285                           
-136PM CQ $Mass Excess=-71351 200 (2000BE42); Q(|b{+-})=-4545 210, SN=9140 321,  
-136PM2CQ SP=2417 202 from mass excess values listed in 2000BE42                 
-136PM C  2000BE42: mass measurement using Penning-^Trap method and local mass   
-136PM2C  adjustment                                                             
-136PM C  Theory: 1996LI13, 1996PR12, 1996SU14, 1994TA06                         
+136PM    ADOPTED LEVELS, GAMMAS                                  NDS18    201810
+136PM  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 152, 331 (2018)$CUT=1-Apr-2018$     
+136PM  Q -4.36E+3  7  9.19E+310 2.25E+37  1.63E+3 7    2017WA10                 
+136PM CQ $S(2N)=2.057E+4 9,  S(2P)=7.22E+3 7,  Q(ECP)=2.48E+3 7 (2017WA10)      
+136PM cL E$From least-squares fit to E|g, by evaluator, assuming |D(E|g)=1 keV  
+136PM2cL when no uncertainty available.                                         
+136PM CL BAND(A)$|ph{-11/2}|nh{-11/2}, |a=0                                     
+136PM CL BAND(a)$|ph{-11/2}|nh{-11/2}, |a=1                                     
+136PM CL BAND(B)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=0         
+136PM CL BAND(b)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=1         
+136PM CL BAND(C)$|nh11/2~#|p5/2[413] configuration. Assignment by 1987Be50.     
+136PM2CL The |nh11/2~#|p1/2[550] configuration is also possible, which would    
+136PM3CL result in a positive parity band.                                      
+136PM CL BAND(D)$HIGHLY-DEFORMED BAND #1. Q(intrinsic)=5.2 {I3}.                
+136PM2CL Configuration=|ph{-11/2}|ni{-13/2}.                                    
+136PM CL BAND(E)$HIGHLY-DEFORMED BAND #2. Q(intrinsic)=5.2 {I4}.                
+136PM2CL Configuration=|ph{-11/2}|ni{-13/2}.                                    
+136PM CL BAND(F)$HIGHLY-DEFORMED BAND #3. Q(intrinsic)=5.7 {I6}.                
+136PM2CL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}.                            
+136PM CL BAND(G)$HIGHLY-DEFORMED BAND #4. Q(intrinsic)=5.7 {I6}.                
+136PM2CL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}.                            
+136PM cL E(Z)$In a recent Penning-Trap experiment (2000Be42) the isomers could  
+136PM2cL not be resolved and their energy difference is still unknown.          
+136PM cG E,RI$From (HI,xn|g), except where noted.                               
+136PM cG M$From |g(|q) and R(DCO) in (HI,xn|g), except where noted. Stretched   
+136PM2cG Q transitions assigned to rotational bands are assumed E2 in           
+136PM3cG character.                                                             
+136PM cG E(A),RI(a)$From {+136}Sm |e decay                                      
+136PM cG M(d)$D from |g(|q) and R(DCO) in (HI,xn|g), M1 from assignment to      
+136PM2cG rotational band                                                        
 136PM  XA136SM EC DECAY                                                         
 136PM  XB(HI,XNG)                                                               
 136PM  XC(HI,XNG):HIGHLY DEFORMED                                               
-136PM cL E$From least-squares fit to E|g's, assuming                            
-136PM2cL |D(E|g)=1 keV when unknown                                             
-136PM CL J$The assignments for the levels seen in EC decay are based on LOGFT   
-136PM2CL values and G multipolarities. Those seen in (HI,XNG) studies are       
-136PM3CL based on G(THETA) and systematics of neighboring nuclei.               
-136PM CL BAND(A)$|ph{-11/2}|nh{-11/2}, |a=0                                     
-136PM CL BAND(a)$|ph{-11/2}|nh{-11/2}, |a=1                                     
-136PM CL BAND(B)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=0         
-136PM CL BAND(b)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=1         
-136PM CL BAND(C)$PI=- Band                                                      
-136PM CL BAND(D)$ HIGHLY-DEFORMED BAND #1.                                      
-136PM2cL Q(intrinsic)=5.2 {I3}.                                                 
-136PM3cL Configuration=|ph{-11/2}|ni{-13/2}.                                    
-136PM CL BAND(E)$ HIGHLY-DEFORMED BAND #2.                                      
-136PM2cL Q(intrinsic)=5.2 {I4}.                                                 
-136PM3cL Configuration=|ph{-11/2}|ni{-13/2}.                                    
-136PM CL BAND(F)$ HIGHLY-DEFORMED BAND #3.                                      
-136PM2cL Q(intrinsic)=5.7 {I6}.                                                 
-136PM3cL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}.                            
-136PM CL BAND(G)$ HIGHLY-DEFORMED BAND #4.                                      
-136PM2cL Q(intrinsic)=5.7 {I6}.                                                 
-136PM3cL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}.                            
-136PM CL E(Z)$In a recent Penning-^Trap experiment (2000BE42) the isomers could 
-136PM2CL not be resolved and their energy difference is still unknown.          
 136PM PN                                                                     6  
-136PM  L X            (2+)             47 S      2                           M1 
+136PM  L X            (2)               300 S     50                        ZM1 
+136PMX L XREF=A                                                                 
+136PM2 L %EC+%B+=100                                                            
+136PM cL J$2+ is suggested by 1989Vi04 based on observation of large            
+136PM2cL population of 2+ and 3+ levels in |e+|b{++} decay to {+136}Nd; (2-,3)  
+136PM3cL is suggested by 1988Ke03 based on observed feeding to 4+ levels and    
+136PM4cL 2+ levels in |e+|b{++} decay to {+136}Nd.  Since log| {Ift} values     
+136PM5cL were not extracted, these assignments should be considered very        
+136PM6cL tentative. The J=2 assignment is favored, assuming a spin difference   
+136PM7cL of 3 or larger is necessary to produce the existence of two |b         
+136PM8cL decaying levels.                                                       
+136PM cL T$from 1988Ke03 using 489|g(t) and 862|g(t); note that 1988Ke03 state  
+136PM2cL that their value is poorly defined due to the short (75 s) collection  
+136PM3cL time.  Other: 1989Vi04 give 30 s<T{-1/2}<150 s  with lower limit       
+136PM4cL based on 374|g(t) and upper limit from estimated allowed |b            
+136PM5cL transitions to 2+ and 3+ levels in {+136}Nd.                           
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM CL J$following the suggestion of 1989VI04, who observed a large           
-136PM2CL population of 2+ and 4+ levels in EC+B+ decay; since LOGFT values      
-136PM3CL were not extracted, there is little actual support for this assignment.
-136PM CL T$from 1988KE04. 1989VI04: 30 S<T<150 S based on 374G(T) and estimated 
-136PM2CL allowed B transitions to 2+ and 3+ levels in 136ND.                    
-136PM3 L %EC+%B+=100                                                            
-136PM4 L XREF=A$FLAG=Z                                                          
-136PM  L Y           (5-)              107 S     6                           M2 
+136PM  L Y            (5-)              107 S     6                         CM2 
+136PMX L XREF=B                                                                 
+136PMF L FLAG=Z                                                                 
+136PM2 L %EC+%B+=100                                                            
+136PM cL J$level not seen in |e decay of {+136}Sm g.s. It decays with log|      
+136PM2cL {Ift} of |?6.2 and |?6.5 to 6+ and 4+ states in {+136}Nd,              
+136PM3cL respectively. Tentative negative parity from the assignment to the     
+136PM4cL |nh11/2~#|p5/2[413] configuration by 1987Be50. The                     
+136PM5cL |nh11/2~#|p1/2[550] configuration is also possible, which would        
+136PM6cL change the parity of the band to positive.                             
+136PM cL T$from |g(t) in {+136}Pm |b{++} decay (1973PaZV)                       
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM CL J$level not seen in EC decay of 0+ 136SM. It decays with LOGFT of      
-136PM2CL AP 6.2 and AP 6.5 to 6+ and 4+ states in 136ND, respectively, which    
-136PM3CL support the (5-) assignment from the (HI,XNG) dataset.                 
-136PM4CL It, however, decays to a (5-) state with LOGFT                         
-136PM5CL of AP 6.2, which would suggest a different value of JPI.               
-136PM CL T$from G(T) in 136PM B+ decay (1973PAZV)                               
-136PM3 L %EC+%B+=100                                                            
-136PM4 L XREF=B$FLAG=CZ                                                         
-136PM  L     70.0+Y 6 (8+)                                                  A   
-136PM3 L XREF=B                                                                 
-136PM  L   114.42+X13 1+                                                        
-136PM3 L XREF=A                                                                 
-136PM CL J         allowed decay of 0+ parent.                                  
-136PM  G 114.4     2 100.0                                                      
-136PM  L   123.35+X19 (3+)                                                      
-136PM3 L XREF=A                                                                 
-136PM CL J$from estimated limit on LOGFT for branch from 0+ parent. 163G from   
-136PM2CL (1+) is E2                                                             
-136PM  G 123.4     3    100                                                     
-136PM  L    169.2+Y 5 (9+)                                                  a   
-136PM3 L XREF=B                                                                 
-136PM  G      99.2 2    100                                                     
-136PM  L   199.11+Y20(6-)                                                   C   
-136PM3 L XREF=B                                                                 
-136PM  G 199.1     2    100                                                     
-136PM  L    221.1+X 4                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 221.2     5    100                                                     
-136PM  L   286.90+X15(1+)                                                       
-136PM3 L XREF=A                                                                 
-136PM CL J         possible allowed decay of 0+ parent.                         
-136PM  G 163.3     4     12.525(E2)                     0.406                   
-136PMS G KC=0.280 9$LC=0.098 3$MC=0.0221 7$NC+=0.00602 18                       
-136PM  G 172.4     3       19 5                                                 
-136PM  G 286.8     2      10025                                                 
-136PM  L   299.30+X21                                                           
-136PM2 L XREF=A                                                                 
-136PM  G 185.0     3       9525                                                 
-136PM  G 299.3     4    100.0AP                                                 
-136PM  L   306.51+X20(+)                                                        
-136PM3 L XREF=A                                                                 
-136PM CL J$(E2) G to (2+)                                                       
-136PM  G 183.2     3      10024                                                 
-136PM  G 192.0     4    1.0E2 5                                                 
-136PM  G 306.6     4       7615(E2)                     0.0510                  
-136PMS G KC=0.0402 12$LC=0.0085 3$MC=0.00186 6$NC+=0.00050 2                    
-136PM  L    315.3+X 3                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 192.0     4    100.0AP                                                 
-136PM  G 200.7     5       7010                                                 
-136PM  L    337.0+Y 5 (10+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G     167.8 2  100                                                       
-136PM  G     267                                                                
-136PM  L   422.45+X19                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 116.1     4       2813                                                 
-136PM  G 299.3     4    50.00AP                                                 
-136PM  G 422.6     3      10025                                                 
-136PM  L   427.95+X18                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 128.8     5      4.616                                                 
-136PM  G 140.6     3    7.692AP                                                 
-136PM  G 206.9     5       12 4(E1)                     0.0373                  
-136PMS G KC=0.0318 10$LC=0.00435 13$MC=0.00092 3$NC+=0.00025 1                  
-136PM  G 313.6     2      10023                                                 
-136PM  L    445.8+Y 4 (7-)                                                  C   
-136PM2 L XREF=B                                                                 
+136PM  L 27.3+Y    2  (7-)                                                      
+136PMX L XREF=B                                                                 
+136PM cL J$proposed in (HI,xn|g) (2008Ri05) based on systematics of N=77 and    
+136PM2cL N=75 odd-odd nuclei                                                    
+136PM  L 70.0+Y    6  (8+)              1.5 US    1                         A   
+136PMX L XREF=B                                                                 
+136PM cL T$from implant-|g(t) in (HI,xn|g) using the 42.7|g                     
+136PM cL J$from systematics of the |ph{-11/2}|nh{-11/2} band in doubly-odd      
+136PM2cL La, Pr, Pm and Eu nuclei (1996Li13)                                    
+136PM  G 42.7      2  100       (E1)                                            
+136PM cG M$M2, and higher multipolarities are excluded based on comparison to   
+136PM2cG RUL. Systematics of odd-odd N=77 nuclei exhibit J|p=8+ isomers         
+136PM3cG decaying by E1 transitions. Similarly in the N=73 odd-odd nucleus      
+136PM4cG {+134}Pm, the long-lived |ms isomer decays by an E1 transition         
+136PM5cG (2008Ri05).                                                            
+136PM  L 114.42+X  13 1+                                                        
+136PMX L XREF=A                                                                 
+136PM cL J$allowed decay from 0+ parent                                         
+136PM  G 114.4     2  100                                                       
+136PMF G FLAG=A                                                                 
+136PM  L 123.35+X  19                                                           
+136PMX L XREF=A                                                                 
+136PM  G 123.4     3  100                                                       
+136PMF G FLAG=A                                                                 
+136PM  L 169.2+Y   5  (9+)                                                  a   
+136PMX L XREF=B                                                                 
+136PM cL J$D 99.2|g to (8+), band assignment                                    
+136PM  G 99.2      2  100       (M1)                                            
+136PMF G FLAG=d                                                                 
+136PM  L 199.11+Y  20 (6-)                                                  C   
+136PMX L XREF=B                                                                 
+136PM cL J$199|g to (5-); band assignment                                       
+136PM  G 199.1     2  100                                                       
+136PM  L 221.1+X   4                                                            
+136PMX L XREF=A                                                                 
+136PM  G 221.2     5  100                                                       
+136PMF G FLAG=A                                                                 
+136PM  L 286.90+X  15 (1+)                                                      
+136PMX L XREF=A                                                                 
+136PM cL J$possible allowed decay of 0+ parent.                                 
+136PM  G 163.3     4  12.5   25                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 172.4     3  19     5                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 286.8     2  100    25                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 299.30+X  21                                                           
+136PMX L XREF=A                                                                 
+136PM  G 185.0     3  32     8                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 299.3     4  100    17                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 306.51+X  20                                                           
+136PMX L XREF=A                                                                 
+136PM  G 183.2     3  100    24                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 192.0     4  86     19                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 306.6     4  76     15                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 315.3+X   3                                                            
+136PMX L XREF=A                                                                 
+136PM  G 192.0     4  100    22                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 200.7     5  78     11                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 337.0+Y   5  (10+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$D 168|g to (9+); band assignment                                     
+136PM  G 167.8     2  100       (M1)                                            
+136PMF G FLAG=d                                                                 
+136PM  G 267                                                                    
+136PM  L 422.45+X  19                                                           
+136PMX L XREF=A                                                                 
+136PM  G 116.1     4  46     21                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 299.3     4  83     AP                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 422.6     3  100    13                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 427.95+X  18                                                           
+136PMX L XREF=A                                                                 
+136PM  G 128.8     5  4.6    16                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 140.6     3  8      AP                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 206.9     5  12     4                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 313.6     2  100    23                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 445.8+Y   4  (7-)                                                  C   
+136PMX L XREF=B                                                                 
+136PM cL J$247|g to (6-), 446|g to (5-); band assignment                        
 136PM  G 247       1                                                            
 136PM  G 446       1                                                            
-136PM  L   485.30+X16                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 170.0     5      4.3 8                                                 
-136PM  G 186.1     4      4.3 8                                                 
-136PM  G 371.0     5       13 4                                                 
-136PM  G 485.3     2      10022                                                 
-136PM  L   563.23+X22                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 134.9     4       52 8                                                 
-136PM  G 141.4     4       4419                                                 
-136PM  G 276.3     5       30 8                                                 
-136PM  G 448.7     3      10012                                                 
-136PM  L    622.4+Y 5 (11+)                                                 a   
-136PM2 L XREF=B                                                                 
-136PM  G     285.4 2  100    8                                                  
-136PM  G     452.9 7  6.5    19                                                 
-136PM  L    732.1+Y 3(8-)                                                   C   
-136PM2 L XREF=B                                                                 
+136PM  L 485.30+X  16                                                           
+136PMX L XREF=A                                                                 
+136PM  G 170.0     5  4.3    8                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 186.1     4  4.3    8                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 371.0     5  13     4                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 485.3     2  100    22                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 563.23+X  22                                                           
+136PMX L XREF=A                                                                 
+136PM  G 134.9     4  52     8                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 141.4     4  44     19                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 276.3     5  30     8                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 448.7     3  100    12                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 622.4+Y   5  (11+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$285|g to (10+); band assignment                                      
+136PM  G 285.4     2  100    8  (M1)                                            
+136PM  G 452.9     7  6.5    19                                                 
+136PM  L 732.1+Y   3  (8-)                                                  C   
+136PMX L XREF=B                                                                 
+136PM cL J$286|g to (7-), 533|g to (6-); band assignment                        
 136PM  G 286.3     2                                                            
 136PM  G 533.0     2                                                            
-136PM  L   802.45+X24(+)                                                        
-136PM3 L XREF=A                                                                 
-136PM CL J$(E2) G to (2+)                                                       
-136PM  G 380.0     3       29 5                                                 
-136PM  G 515.6     5      5.715(E2)                     0.0114                  
-136PMS G KC=0.0094 3$LC=0.00155 5                                               
-136PM  G 802.4     4    1.0E2 3                                                 
-136PM  L   862.13+X20                                                           
-136PM3 L XREF=A                                                                 
-136PM  G 377.0     4       17 4                                                 
-136PM  G 555.5     4       12 3(E2)                                             
-136PMS G CC=0.0094$KC=0.00774 24$LC=0.00125 4                                   
-136PM  G 747.7     2      10014                                                 
-136PM  L    914.2+Y 5 (12+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G     291.8 2  100    6                                                  
-136PM  G     577.2 3  41     3                                                  
-136PM  L    927.7+Y 8 (11+)                                                 b   
-136PM2 L XREF=B                                                                 
-136PM  G       591                                                              
-136PM  G    759                                                                 
-136PM  L   1057.5+Y 5(9-)                                                   C   
-136PM2 L XREF=B                                                                 
+136PM  L 802.45+X  24                                                           
+136PMX L XREF=A                                                                 
+136PM  G 380.0     3  29     5                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 515.6     5  5.7    15                                                 
+136PMF G FLAG=Aa                                                                
+136PM  G 802.4     4  1.0E2  3                                                  
+136PMF G FLAG=Aa                                                                
+136PM  L 862.13+X  20                                                           
+136PMX L XREF=A                                                                 
+136PM  G 377.0     4  17     4                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 555.5     4  12     3                                                  
+136PMF G FLAG=Aa                                                                
+136PM  G 747.7     2  100    14                                                 
+136PMF G FLAG=Aa                                                                
+136PM  L 914.2+Y   5  (12+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$D 292|g to (11+); band assignment                                    
+136PM  G 291.8     2  100    6  (M1)                                            
+136PM  G 577.2     3  41     3                                                  
+136PM  L 927.7+Y   8  (11+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$591|g to (10+), 759|g to (9+); band assignment                       
+136PM  G 591                                                                    
+136PM  G 759                                                                    
+136PM  L 1057.5+Y  5  (9-)                                                  C   
+136PMX L XREF=B                                                                 
+136PM cL J$325|g to (8-), 612|g to (7-); band assignment                        
 136PM  G 325                                                                   ?
-136PM  G 611.7     3 100     20                                                 
-136PM  L   1215.7+Y 8 (12+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       288                                                              
-136PM  G       593                                                              
-136PM  G       878                                                             ?
-136PM  L   1322.7+Y 5 (13+)                                                 a   
-136PM2 L XREF=B                                                                 
-136PM  G     408.5 2  100    10                                                 
-136PM  G     700.3 2  40     5                                                  
-136PM  L   1352.6+Y 4(10-)                                                  C   
-136PM2 L XREF=B                                                                 
+136PM  G 611.7     3  100                                                       
+136PM  L 1215.7+Y  8  (12+)                                                 B   
+136PMX L XREF=B                                                                 
+136PM cL J$M1 593|g to (11+), (E2) 878|g to (10+); band assignment              
+136PM  G 288                                                                    
+136PM  G 593                    M1                                              
+136PM cG M$from R(DCO) and |g(lin pol) in (HI,xn|g)                             
+136PM  G 878                    (E2)                                            
+136PM cG M$Q from R(DCO) in (HI,xn|g), E2 from |D|p=no from level scheme        
+136PM  L 1322.7+Y  5  (13+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$(E2) 700|g to (11+); band assignment                                 
+136PM  G 408.5     2  100    10                                                 
+136PM  G 700.3     2  40     5  (E2)                                            
+136PM cG M$Q from R(DCO) in (HI,xn|g), E2 from assumed band structure           
+136PM  L 1352.6+Y  4  (10-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$295|g to (9-), 620.5|g to (8-); band assignment                      
 136PM  G 295       1                                                           ?
-136PM  G 620.5     2  100    17                                                 
-136PM  L   1579.9+Y 7 (13+)                                                 b   
-136PM2 L XREF=B                                                                 
-136PM  G       364                                                              
-136PM  G       653                                                              
-136PM  G    665                                                                 
-136PM  L   1679.1+Y 5 (14+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G     356.4 2  96     8                                                  
-136PM  G     764.9 2  100    12                                                 
-136PM  L   1783.3+Y11(11-)                                                  C  ?
-136PM2 L XREF=B                                                                 
+136PM  G 620.5     2  100                                                       
+136PM  L 1579.9+Y  7  (13+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$M1 364|g to (12+), 653|g to (11+); band assignment                   
+136PM  G 364                    M1                                              
+136PM cG M$from R(DCO) and |g(lin pol) in (HI,xn|g)                             
+136PM  G 653                                                                    
+136PM  G 665                                                                    
+136PM  L 1679.1+Y  5  (14+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$(M1) 356|g to (13+), 765|g to (12+); band assignment                 
+136PM  G 356.4     2  96     8  (M1)                                            
+136PMF G FLAG=d                                                                 
+136PM  G 764.9     2  100    12                                                 
+136PM  L 1783.3+Y  11 (11-)                                                 C  ?
+136PMX L XREF=B                                                                 
+136PM cL J$430|g to (10-), 725|g to (9-); band assignment                       
 136PM  G 430       1                                                           ?
 136PM  G 725       1                                                           ?
-136PM  L   2006.0+Y 8 (14+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       426                                                              
-136PM  G       683                                                              
-136PM  G       790                                                             ?
-136PM  G      1092                                                             ?
-136PM  L   2049.9+Y 4(12-)                                                  C   
-136PM2 L XREF=B                                                                 
+136PM  L 2006.0+Y  8  (14+)                                                 B   
+136PMX L XREF=B                                                                 
+136PM cL J$M1 683|g to (13+), 790|g to (12+); band assignment                   
+136PM  G 426                                                                    
+136PM  G 683                    M1                                              
+136PM cG M$from R(DCO) and |g(lin pol) in (HI,xn|g)                             
+136PM  G 790                                                                    
+136PM  G 1092                                                                  ?
+136PM  L 2049.9+Y  4  (12-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$(E2) 697|g to (10-); band assignment                                 
 136PM  G 268       1                                                           ?
-136PM  G 697.3     2 89      12                                                 
-136PM  G 1135.7    2 100     23                                                 
-136PM  L   2157.5+Y 5 (15+)                                                 a   
-136PM2 L XREF=B                                                                 
-136PM  G     478.2 3  63     13                                                 
-136PM  G     834.8 3  100    19                                                 
-136PM  L   2239.3+Y 5(13-)                                                  C   
-136PM2 L XREF=B                                                                 
-136PM  G 189.3     2 100     12                                                 
+136PM  G 697.3     2  89     12 (E2)                                            
+136PM cG M$Q from R(DCO) in (HI,xn|g), E2 from assumed band structure           
+136PM  G 1135.7    2  100    23 (E1)                                            
+136PMF G FLAG=d                                                                 
+136PM cG M$D from |g(|q) in (HI,xn|g), |D|p=yes from level scheme               
+136PM  L 2157.5+Y  5  (15+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$478|g to (14+), 835|g to (13+); band assignment                      
+136PM  G 478.2     3  63     13                                                 
+136PM  G 834.8     3  100    19                                                 
+136PM  L 2239.3+Y  5  (13-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$189|g to (12-), 456|g to (11-); band assignment                      
+136PM  G 189.3     2  100    12                                                 
 136PM  G 456       1                                                            
-136PM  G 916.6     2 53      12                                                 
-136PM  L   2430.1+Y 7 (15+)                                                 b   
-136PM2 L XREF=B                                                                 
-136PM  G       424                                                              
-136PM  G       751                                                              
-136PM  G       850                                                              
-136PM  G      1108                                                              
-136PM  L   2450.5+Y 5(14-)                                                  C   
-136PM2 L XREF=B                                                                 
-136PM  G 211.3     2 100                                                        
-136PM  L   2575.4+Y 5 (16+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G     417.7 4                                                            
-136PM  G     896.5 3  100    14                                                 
-136PM  L   2696.2+Y 6(15-)                                                  C   
-136PM2 L XREF=B                                                                 
+136PM  G 916.6     2  53     12 (E1)                                            
+136PM cG M$D from |g(|q) in (HI,xn|g), |D|p=yes from level scheme               
+136PM  L 2430.1+Y  7  (15+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$424|g to (14+), 850|g to (13+); band assignment                      
+136PM  G 424                                                                    
+136PM  G 751                                                                    
+136PM  G 850                                                                    
+136PM  G 1108                                                                   
+136PM  L 2450.5+Y  5  (14-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$211|g to (13-); band assignment                                      
+136PM  G 211.3     2  100       (M1)                                            
+136PMF G FLAG=d                                                                 
+136PM  L 2575.4+Y  5  (16+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$418|g to (15+), 896.5|g to (14+); band assignment                    
+136PM  G 417.7     4                                                            
+136PM  G 896.5     3  100                                                       
+136PM  L 2696.2+Y  6  (15-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$246|g to (14-); band assignment                                      
 136PM  G 245.6     2  100                                                       
-136PM  L   2889.1+Y 9 (16+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       459                                                              
-136PM  G       883                                                              
-136PM  L   2997.0+Y 6(16-)                                                  C   
-136PM2 L XREF=B                                                                 
-136PM  G 300.8     2 100                                                        
-136PM  L   3081.4+Y 8 (17+)                                                 a   
-136PM2 L XREF=B                                                                 
-136PM  G       506                                                              
-136PM  G       924                                                              
-136PM  L   3324.0+Y10 (17+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       435                                                              
-136PM  G       894                                                              
-136PM  L   3350.4+Y 6(17-)                                                  C   
-136PM2 L XREF=B                                                                 
-136PM  G 353.4     2 100                                                        
-136PM  L   3550.5+Y 9 (18+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G       469                                                              
-136PM  G       975                                                              
-136PM  L   3724.3+Y11 (18+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       400                                                              
-136PM  G       835                                                              
-136PM  L   3748.8+Y 7(18-)                                                  C   
-136PM2 L XREF=B                                                                 
-136PM  G 398.4     2 100                                                        
-136PM  L   4006.2+Y10 (19+)                                                 a   
-136PM2 L XREF=B                                                                 
-136PM  G       456                                                              
-136PM  G       925                                                              
-136PM  L   4158.6+Y12 (19+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       434                                                              
-136PM  G       835                                                              
-136PM  L 4215+Y      (19-)                                                  C  ?
-136PM2 L XREF=B                                                                 
+136PM  L 2889.1+Y  9  (16+)                                                 B   
+136PMX L XREF=B                                                                 
+136PM cL J$459|g to (15+), 883|g to (14+); band assignment                      
+136PM  G 459                                                                    
+136PM  G 883                                                                    
+136PM  L 2997.0+Y  6  (16-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$301|g to (15-); band assignment                                      
+136PM  G 300.8     2  100                                                       
+136PM  L 3081.4+Y  8  (17+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$506|g to (16+), 924|g to (15+); band assignment                      
+136PM  G 506                                                                    
+136PM  G 924                                                                    
+136PM  L 3324.0+Y  10 (17+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$435|g to (16+), 894|g to (15+); band assignment                      
+136PM  G 435                                                                    
+136PM  G 894                                                                    
+136PM  L 3350.4+Y  6  (17-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$353|g to (16-); band assignment                                      
+136PM  G 353.4     2  100                                                       
+136PM  L 3550.5+Y  9  (18+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$469|g to (17+), 975|g to (16+); band assignment                      
+136PM  G 469                                                                    
+136PM  G 975                                                                    
+136PM  L 3724.3+Y  11 (18+)                                                 B   
+136PMX L XREF=B                                                                 
+136PM cL J$400|g to (17+), 835|g to (16+); band assignment                      
+136PM  G 400                                                                    
+136PM  G 835                                                                    
+136PM  L 3748.8+Y  7  (18-)                                                 C   
+136PMX L XREF=B                                                                 
+136PM cL J$398|g to (17-); band assignment                                      
+136PM  G 398.4     2  100                                                       
+136PM  L 4006.2+Y  10 (19+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$456|g to (18+), 925|g to (17+); band assignment                      
+136PM  G 456                                                                    
+136PM  G 925                                                                    
+136PM  L 4158.6+Y  12 (19+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$434|g to (18+), 835|g to (17+); band assignment                      
+136PM  G 434                                                                    
+136PM  G 835                                                                    
+136PM  L 4215+Y       (19-)                                                 C  ?
+136PMX L XREF=B                                                                 
+136PM cL J$468|g to (18-); band assignment                                      
 136PM  G 468       1                                                           ?
-136PM  L   4448.1+Y11 (20+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G       442                                                              
-136PM  G       897                                                              
-136PM  L   4539.5+Y13 (20+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       381                                                              
-136PM  G       815                                                              
-136PM  L   4885.7+Y13 (21+)                                                 A   
-136PM2 L XREF=B                                                                 
-136PM  G       437                                                              
-136PM  G       880                                                              
-136PM  L   4942.5+Y14 (21+)                                                 B   
-136PM2 L XREF=B                                                                 
-136PM  G       403                                                              
-136PM  G       784                                                              
-136PM  L          V  J                                                      D   
+136PM  L 4448.1+Y  11 (20+)                                                 A   
+136PMX L XREF=B                                                                 
+136PM cL J$442|g to (19+), 897|g to (18+); band assignment                      
+136PM  G 442                                                                    
+136PM  G 897                                                                    
+136PM  L 4539.5+Y  13 (20+)                                                 B   
+136PMX L XREF=B                                                                 
+136PM cL J$381|g to (19+), 815|g to (18+); band assignment                      
+136PM  G 381                                                                    
+136PM  G 815                                                                    
+136PM  L 4885.7+Y  13 (21+)                                                 a   
+136PMX L XREF=B                                                                 
+136PM cL J$437|g to (20+), 880|g to (19+); band assignment                      
+136PM  G 437                                                                    
+136PM  G 880                                                                    
+136PM  L 4942.5+Y  14 (21+)                                                 b   
+136PMX L XREF=B                                                                 
+136PM cL J$403|g to (20+), 784|g to (19+); band assignment                      
+136PM  G 403                                                                    
+136PM  G 784                                                                    
+136PM  L V            J                                                     D   
+136PMX L XREF=C                                                                 
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM3 L XREF=C                                                                 
-136PM  L    533.0+V10J+2                                                    D   
-136PM3 L XREF=C                                                                 
-136PM  G       533                                                              
-136PM  L   1136.0+V15J+4                                                    D   
-136PM3 L XREF=C                                                                 
-136PM  G       603                                                              
-136PM  L   1799.0+V18J+6                                                    D   
-136PM3 L XREF=C                                                                 
-136PM  G       663                                                              
-136PM  L   2541.0+V20J+8                                                    D   
-136PM3 L XREF=C                                                                 
-136PM  G       742                                                              
-136PM  L   3368.0+V23J+10                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G       827                                                              
-136PM  L   4282.0+V25J+12                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G       914                                                              
-136PM  L     5282+V 3J+14                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1000                                                              
-136PM  L     6367+V 3J+16                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1085                                                              
-136PM  L     7535+V 3J+18                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1168                                                              
-136PM  L     8786+V 4J+20                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1251                                                              
-136PM  L    10116+V 4J+22                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1330                                                              
-136PM  L    11513+V 4J+24                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1397                                                              
-136PM  L    12955+V 4J+26                                                   D   
-136PM3 L XREF=C                                                                 
-136PM  G      1442                                                              
-136PM  L          W  J1                                                     E   
+136PM  L 533.0+V   10 J+2                                                   D   
+136PMX L XREF=C                                                                 
+136PM  G 533          100                                                       
+136PM  L 1136.0+V  15 J+4                                                   D   
+136PMX L XREF=C                                                                 
+136PM  G 603          100                                                       
+136PM  L 1799.0+V  18 J+6                                                   D   
+136PMX L XREF=C                                                                 
+136PM  G 663          100                                                       
+136PM  L 2541.0+V  20 J+8                                                   D   
+136PMX L XREF=C                                                                 
+136PM  G 742          100                                                       
+136PM  L 3368.0+V  23 J+10                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 827          100                                                       
+136PM  L 4282.0+V  25 J+12                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 914          100                                                       
+136PM  L 5282+V    3  J+14                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1000         100                                                       
+136PM  L 6367+V    3  J+16                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1085         100                                                       
+136PM  L 7535+V    3  J+18                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1168         100                                                       
+136PM  L 8786+V    4  J+20                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1251         100                                                       
+136PM  L 10116+V   4  J+22                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1330         100                                                       
+136PM  L 11513+V   4  J+24                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1397         100                                                       
+136PM  L 12955+V   4  J+26                                                  D   
+136PMX L XREF=C                                                                 
+136PM  G 1442         100                                                       
+136PM  L W            J1                                                    E   
+136PMX L XREF=C                                                                 
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM3 L XREF=C                                                                 
-136PM  L    675.0+W10J1+2                                                   E   
-136PM3 L XREF=C                                                                 
-136PM  G       675                                                              
-136PM  L   1386.0+W15J1+4                                                   E   
-136PM3 L XREF=C                                                                 
-136PM  G       711                                                              
-136PM  L   2161.0+W18J1+6                                                   E   
-136PM3 L XREF=C                                                                 
-136PM  G       775                                                              
-136PM  L   3019.0+W20J1+8                                                   E   
-136PM3 L XREF=C                                                                 
-136PM  G       858                                                              
-136PM  L   3957.0+W23J1+10                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G       938                                                              
-136PM  L   4974.0+W25J1+12                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G      1017                                                              
-136PM  L     6066+W 3J1+14                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G      1092                                                              
-136PM  L     7232+W 3J1+16                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G      1166                                                              
-136PM  L     8469+W 3J1+18                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G      1237                                                              
-136PM  L     9779+W 4J1+20                                                  E   
-136PM3 L XREF=C                                                                 
-136PM  G      1310                                                              
-136PM  L          Z  J2                                                     F   
+136PM  L 675.0+W   10 J1+2                                                  E   
+136PMX L XREF=C                                                                 
+136PM  G 675          100                                                       
+136PM  L 1386.0+W  15 J1+4                                                  E   
+136PMX L XREF=C                                                                 
+136PM  G 711          100                                                       
+136PM  L 2161.0+W  18 J1+6                                                  E   
+136PMX L XREF=C                                                                 
+136PM  G 775          100                                                       
+136PM  L 3019.0+W  20 J1+8                                                  E   
+136PMX L XREF=C                                                                 
+136PM  G 858          100                                                       
+136PM  L 3957.0+W  23 J1+10                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 938          100                                                       
+136PM  L 4974.0+W  25 J1+12                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 1017         100                                                       
+136PM  L 6066+W    3  J1+14                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 1092         100                                                       
+136PM  L 7232+W    3  J1+16                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 1166         100                                                       
+136PM  L 8469+W    3  J1+18                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 1237         100                                                       
+136PM  L 9779+W    4  J1+20                                                 E   
+136PMX L XREF=C                                                                 
+136PM  G 1310         100                                                       
+136PM  L Z            J2                                                    F   
+136PMX L XREF=C                                                                 
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM3 L XREF=C                                                                 
-136PM  L    679.0+Z10J2+2                                                   F   
-136PM3 L XREF=C                                                                 
-136PM  G       679                                                              
-136PM  L   1436.0+Z15J2+4                                                   F   
-136PM3 L XREF=C                                                                 
-136PM  G       757                                                              
-136PM  L   2263.0+Z18J2+6                                                   F   
-136PM3 L XREF=C                                                                 
-136PM  G       827                                                              
-136PM  L   3155.0+Z20J2+8                                                   F   
-136PM3 L XREF=C                                                                 
-136PM  G       892                                                              
-136PM  L   4112.0+Z23J2+10                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G       957                                                              
-136PM  L   5138.0+Z25J2+12                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1026                                                              
-136PM  L     6231+Z 3J2+14                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1093                                                              
-136PM  L     7391+Z 3J2+16                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1160                                                              
-136PM  L     8617+Z 3J2+18                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1226                                                              
-136PM  L     9909+Z 4J2+20                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1292                                                              
-136PM  L    11274+Z 4J2+22                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1365                                                              
-136PM  L    12720+Z 4J2+24                                                  F   
-136PM3 L XREF=C                                                                 
-136PM  G      1446                                                              
-136PM  L          U  J3                                                     G   
+136PM  L 679.0+Z   10 J2+2                                                  F   
+136PMX L XREF=C                                                                 
+136PM  G 679          100                                                       
+136PM  L 1436.0+Z  15 J2+4                                                  F   
+136PMX L XREF=C                                                                 
+136PM  G 757          100                                                       
+136PM  L 2263.0+Z  18 J2+6                                                  F   
+136PMX L XREF=C                                                                 
+136PM  G 827          100                                                       
+136PM  L 3155.0+Z  20 J2+8                                                  F   
+136PMX L XREF=C                                                                 
+136PM  G 892          100                                                       
+136PM  L 4112.0+Z  23 J2+10                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 957          100                                                       
+136PM  L 5138.0+Z  25 J2+12                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1026         100                                                       
+136PM  L 6231+Z    3  J2+14                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1093         100                                                       
+136PM  L 7391+Z    3  J2+16                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1160         100                                                       
+136PM  L 8617+Z    3  J2+18                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1226         100                                                       
+136PM  L 9909+Z    4  J2+20                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1292         100                                                       
+136PM  L 11274+Z   4  J2+22                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1365         100                                                       
+136PM  L 12720+Z   4  J2+24                                                 F   
+136PMX L XREF=C                                                                 
+136PM  G 1446         100                                                       
+136PM  L U            J3                                                    G   
+136PMX L XREF=C                                                                 
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM3 L XREF=C                                                                 
-136PM  L     41.0+U15J3                                                     G   
-136PM3 L XREF=C                                                                 
-136PM  L    753.0+U10J3+2                                                   G   
-136PM3 L XREF=C                                                                 
-136PM  G       712                                                              
-136PM  G       753                                                              
-136PM  L   1551.0+U15J3+4                                                   G   
-136PM3 L XREF=C                                                                 
-136PM  G       798                                                              
-136PM  L   2418.0+U18J3+6                                                   G   
-136PM3 L XREF=C                                                                 
-136PM  G       867                                                              
-136PM  L   3353.0+U20J3+8                                                   G   
-136PM3 L XREF=C                                                                 
-136PM  G       935                                                              
-136PM  L   4352.0+U23J3+10                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G       999                                                              
-136PM  L   5421.0+U25J3+12                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1069                                                              
-136PM  L     6557+U 3J3+14                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1136                                                              
-136PM  L     7759+U 3J3+16                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1202                                                              
-136PM  L     9027+U 3J3+18                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1268                                                              
-136PM  L    10368+U 4J3+20                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1341                                                              
-136PM  L    11787+U 4J3+22                                                  G   
-136PM3 L XREF=C                                                                 
-136PM  G      1419                                                              
+136PM  L 41.0+U    15 J3                                                    G   
+136PMX L XREF=C                                                                 
+136PM  L 753.0+U   10 J3+2                                                  G   
+136PMX L XREF=C                                                                 
+136PM  G 712                                                                    
+136PM  G 753                                                                    
+136PM  L 1551.0+U  15 J3+4                                                  G   
+136PMX L XREF=C                                                                 
+136PM  G 798          100                                                       
+136PM  L 2418.0+U  18 J3+6                                                  G   
+136PMX L XREF=C                                                                 
+136PM  G 867          100                                                       
+136PM  L 3353.0+U  20 J3+8                                                  G   
+136PMX L XREF=C                                                                 
+136PM  G 935          100                                                       
+136PM  L 4352.0+U  23 J3+10                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 999          100                                                       
+136PM  L 5421.0+U  25 J3+12                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1069         100                                                       
+136PM  L 6557+U    3  J3+14                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1136         100                                                       
+136PM  L 7759+U    3  J3+16                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1202         100                                                       
+136PM  L 9027+U    3  J3+18                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1268         100                                                       
+136PM  L 10368+U   4  J3+20                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1341         100                                                       
+136PM  L 11787+U   4  J3+22                                                 G   
+136PMX L XREF=C                                                                 
+136PM  G 1419         100                                                       
                                                                                 
-136PM    136SM EC DECAY                1989VI04                  02NDS    200206
-136PM  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 95, 837 (2002)$CUT=1-Feb-2002$       
-136PM C  1989VI04: from 92MO(46TI,xnyp) E=192 MEV. Measured G, XK, XG, GG, G+-  
-136PM C  1988KE03: measured G, GG, XG, G(T). T1/2(136PM)=47 S 2. All the G's    
-136PM2C  seen by 1988KE04 are also seen by 1989VI04.                            
-136PM C  1982AL07: produced by W,TA(P,X) EP=1 MEV. Mass separator. Measured     
-136PM2C  G's, XK's, G(T), X(T)                                                  
-136PM CE $The IB values were not measured, most G rays have unknown             
-136PM2CE multipolarities and the energy of the levels are not known. As a       
-136PM3CE consequence, the LOGFT values can be very uncertain.                   
-136PM CE TI,LOGFT,IB,IE$Calculated assuming x=0, no side-feeding, and G         
-136PM2CE multipolarities=[M1,E2] when unknown.                                  
-136PM CL J,T$From adopted levels                                                
-136SM  P 0.0         0+                47 S      2              4.5E+3     5    
-136PM  N 0.36      4           1.0       1.0                                    
-136PM CN NR$from SUMOF I(G+CE)(to 47-s isomer)=100.                             
-136PM PN                                                                     3  
-136PM  G 90.0      4 1.7     5                                                  
-136PM  G 91.1      5 0.6     2                                                  
-136PM  G 100.2     5 0.8     2                                                  
-136PM  G 135.5     5 0.2     2                                                  
-136PM  G 270.4     4 1.8     5                                                  
-136PM  G 350.5     3 2.1     5                                                  
-136PM  G 1260.0    5 2       AP                                                 
-136PM  L X            (2+)             47 S      2                           M  
+136PM    136SM EC DECAY                1989VI04                  NDS18    201810
+136PM  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 152, 331 (2018)$CUT=1-Apr-2018$     
+136PM c  1989Vi04: {+136}Sm activity from {+92}Mo({+46}Ti,2p) with              
+136PM2c  E({+92}Mo)=192 MeV followed by mass separation. Measured E|g, I|g, K|  
+136PM3c  x ray, X|g, |g|g, |b|g, |g{+|+}, |g(t) using Si(Au) |DE-E telescope,   
+136PM4c  thin planar HPGe x-ray detector, thick plastic scintillator and        
+136PM5c  n-type Ge detector.                                                    
+136PM c  1988Ke03: {+136}Sm activity from {+92}Mo({+46}Ti,2p) with              
+136PM2c  E({+92}Mo)=170 MeV followed by mass separation. Measured E|g, I|g,     
+136PM3c  |g|g, x-rays using a Ge(Li) detector and Ge-|g-X detector.  Measured   
+136PM4c  |g, |g|g, X|g, |g(t). T{-1/2}({+136}Pm)=47 s {I2}. All the |g's seen   
+136PM5c  by 1988Ke03 are also seen by 1989Vi04.                                 
+136PM c  1982Al07: {+136}Sm activity from W,Ta(p,X) with E(p)=1 MeV followed    
+136PM2c  by mass separation. Measured E|g, I|g, K| x ray, |g(t), X(t) using     
+136PM3c  HPGe, Ge(Li) and Si(Li) detectors.                                     
+136PM c  As the isomer excitation energy is unknown, |g rays have unknown       
+136PM2c  multipolarities and there is a large gap between the highest observed  
+136PM3c  level (862 keV+x) and the decay Q value of over 4 MeV, the decay       
+136PM4c  scheme is considered incomplete and no attempt is made to derive a     
+136PM5c  normalization or |b feeding intensities.                               
+136PM cL E$From a least-squares fit to E|g, by evaluator.                       
+136PM cL J,T$From the Adopted Levels                                            
+136PM cG E,RI$From 1989Vi04, except where noted. I|g values from 1988Ke03 are   
+136PM2cG included in the comments.                                              
+136PM cG M$From the Adopted Gammas.                                             
+136PM cG E(a)$1988Ke03 report a 350.0 {I2} transition with I|g=1.4 {I1} which   
+136PM2cG they place as a single transition depopulating a level at 464.5+x.     
+136PM cG E(b)$From 1988Ke03.  The 369|g and 455|g are placed by 1988Ke03 as     
+136PM2cG depopulating levels at 862+x and 569+x, respectively. As these         
+136PM3cG placements were not confirmed by 1989Vi04, there are not adopted here. 
+136SM  P 0.0          0+                47 S      2              4360     70    
+136PM  N                        1.0       1.0                                   
+136PM PN                                                                     5  
+136PM  G 90.0      4  1.7    5                                                  
+136PM  G 91.1      5  0.6    2                                                  
+136PM  G 100.2     5  0.8    2                                                  
+136PM  G 135.5     5  0.2    2                                                  
+136PM  G 270.4     4  1.8    5                                                  
+136PM  G 350.5     3  2.1    5                                                  
+136PMX G FLAG=a                                                                 
+136PM  G 368.7     3  1.1    1                                                  
+136PMX G FLAG=b                                                                 
+136PM  G 454.9     2  1.2    1                                                  
+136PMX G FLAG=b                                                                 
+136PM  G 1260.0    5  2      AP                                                 
+136PM  L X            (2)               300 S     50                         M1 
 136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-136PM  E                 1   LT   0.6  LT   6.1  GT             2         LT    
-136PMS E EAV=1.58E3 24$CK=0.23 9$CL=0.033 13$CM+=0.010 4                        
-136PM  L   114.42+X131+                                                         
-136PM  E                47   13   20   9    4.5   3             67        13    
-136PMS E EAV=1.53E3 24$CK=0.25 10$CL=0.036 14$CM+=0.010 4                       
-136PM  G 114.4     2 100     10                          1.24 17             C  
-136PM  L   123.35+X19(3+)                                                       
-136PM  E                1.3  7    0.6  4    6.0   4             1.9       9     
-136PMS E EAV=1.52E3 24$CK=0.25 10$CL=0.036 14$CM+=0.010 4                       
-136PM  G 123.4     3 6       1                           0.97 11             C  
-136PM  L    221.1+X 4                                                           
-136PM  G 221.2     5 1.5     5                                                  
-136PM  L   286.90+X15(1+)                                                       
-136PM  E                3.3  11   1.6  8    5.6   3             4.9       13    
-136PMS E EAV=1.45E3 24$CK=0.28 11$CL=0.040 15$CM+=0.011 5                       
-136PM  G 163.3     4 1.5     3 (E2)                     0.406                C  
-136PM  G 172.4     3 2.3     5                                               C  
-136PM  G 286.8     2 12      3                                               C  
-136PM  L   299.30+X21                                                           
-136PM  E                1.6  5    0.8  4    5.9   3             2.4       5     
-136PMS E EAV=1.44E3 24$CK=0.28 11$CL=0.040 15$CM+=0.011 5                       
-136PM  G 185.0     3 1.9     5                                               C  
-136PM  G 299.3     4 6       1                                              @C  
-136PM  L   306.51+X20(+)                                                        
-136PM  E                0.6  3    0.3  2    6.3   4             0.9       4     
-136PMS E EAV=1.44E3 24$CK=0.28 11$CL=0.040 15$CM+=0.012 5                       
-136PM  G 183.2     3 2.1     5                                               C  
-136PM  G 192.0     4 1.8     4                                              @C  
-136PM  G 306.6     4 1.6     3 (E2)                     0.0510                  
-136PM  L    315.3+X 3                                                           
-136PM  E                0.3  1    0.1  1    6.6   3             0.4       1     
-136PMS E EAV=1.43E3 24$CK=0.28 11$CL=0.040 15$CM+=0.012 5                       
-136PM  G 192.0     4 0.9     2                                              @C  
-136PM  G 200.7     5 0.7     1                                               C  
-136PM  L   422.45+X19                                                           
-136PM  E                0.5  3    0.3  2    6.3   4             0.8       4     
-136PMS E EAV=1.38E3 24$CK=0.30 11$CL=0.043 16$CM+=0.012 5                       
-136PM  G 116.1     4 1.1     5                                               C  
-136PM  G 299.3     4 2       AP                                             @C  
-136PM  G 422.6     3 2.4     3                                                  
-136PM  L   427.95+X18                                                           
-136PM  E                3.4  12   1.9  10   5.4   3             5.3       13    
-136PMS E EAV=1.38E3 24$CK=0.31 11$CL=0.043 16$CM+=0.012 5                       
-136PM  G 128.8     5 0.6     2                                               C  
-136PM  G 140.6     3 1       AP                                                 
-136PM  G 206.9     5 1.5     5 (E1)                     0.0373               C  
-136PM  G 313.6     2 13      3                                               C  
-136PM  L   485.30+X16                                                           
-136PM  E                3.3  12   1.9  10   5.4   3             5.2       13    
-136PMS E EAV=1.36E3 24$CK=0.32 12$CL=0.045 17$CM+=0.013 5                       
-136PM  G 170.0     5 0.6     1                                                  
-136PM  G 186.1     4 0.6     1                                               C  
-136PM  G 371.0     5 1.8     5                                               C  
-136PM  G 485.3     2 14      3                                               C  
-136PM  L   563.23+X22                                                           
-136PM  E                1.3  5    0.9  4    5.8   3             2.2       4     
-136PMS E EAV=1.32E3 24$CK=0.33 12$CL=0.047 17$CM+=0.014 5                       
-136PM  G 134.9     4 1.4     2                                               C  
-136PM  G 141.4     4 1.2     5                                               C  
-136PM  G 276.3     5 0.8     2                                                  
-136PM  G 448.7     3 2.7     3                                               C  
-136PM  L   802.45+X24(+)                                                        
-136PM  E                1.8  9    1.6  8    5.5   3             3.4       9     
-136PMS E EAV=1.21E3 23$CK=0.39 14$CL=0.055 19$CM+=0.016 6                       
-136PM  G 380.0     3 2.0     3                                                  
-136PM  G 515.6     5 0.4     1 (E2)                     0.0114                  
-136PM  G 802.4     4 7       2                                                  
-136PM  L   862.13+X20                                                           
-136PM  E                3.6  17   3.3  17   5.1   3             6.9       11    
-136PMS E EAV=1.18E3 23$CK=0.40 14$CL=0.057 20$CM+=0.016 6                       
-136PM  G 377.0     4 2.5     5                                               C  
-136PM  G 555.5     4 1.8     4 (E2)                                             
-136PM  G 747.7     2 15      2                                               C  
+136PM  L 114.42+X  13 1+                                                        
+136PM  G 114.4     2  100    10                                              C  
+136PM  L 123.35+X  19                                                           
+136PM  G 123.4     3  6      1                                               C  
+136PM  L 221.1+X   4                                                            
+136PM  G 221.2     5  1.5    5                                                  
+136PM  L 286.90+X  15 (1+)                                                      
+136PM  G 163.3     4  1.5    3                                               C  
+136PM  G 172.4     3  2.3    5                                               C  
+136PM cG RI$other: 2.7 {I1} (1988Ke03)                                          
+136PM  G 286.8     2  12     3                                               C  
+136PM cG RI$other: 13 {I3} (1988Ke03)                                           
+136PM  L 299.30+X  21                                                           
+136PM  G 185.0     3  1.9    5                                               C  
+136PM cG RI$other: 4.1 {I2} (1988Ke03)                                          
+136PM  G 299.3     4  6      1                                              @C  
+136PM  L 306.51+X  20                                                           
+136PM  G 183.2     3  2.1    5                                               C  
+136PM  G 192.0     4  1.8    4                                              @C  
+136PM cG RI$other: 0.9 {I1} for 192.6 {I2} transition placed as soley           
+136PM2cG depopulating the 307+x level (1988Ke03)                                
+136PM  G 306.6     4  1.6    3                                                  
+136PM  L 315.3+X   3                                                            
+136PM  G 192.0     4  0.9    2                                              @C  
+136PM  G 200.7     5  0.7    1                                               C  
+136PM cG RI$other: 0.9 {I1} (1988Ke03)                                          
+136PM  L 422.45+X  19                                                           
+136PM  G 116.1     4  1.1    5                                               C  
+136PM  G 299.3     4  2      AP                                             @C  
+136PM  G 422.6     3  2.4    3                                                  
+136PM  L 427.95+X  18                                                           
+136PM  G 128.8     5  0.6    2                                               C  
+136PM cG RI$other: 0.3 {I1} (1988Ke03)                                          
+136PM  G 140.6     3  1      AP                                                 
+136PM cG RI$other: 0.5 {I1} (1988Ke03)                                          
+136PM  G 206.9     5  1.5    5                                               C  
+136PM  G 313.6     2  13     3                                               C  
+136PM cG RI$other: 12.6 {I2} (1988Ke03)                                         
+136PM  L 485.30+X  16                                                           
+136PM  G 170.0     5  0.6    1                                                  
+136PM  G 186.1     4  0.6    1                                               C  
+136PM  G 371.0     5  1.8    5                                               C  
+136PM cG RI$other: 3.2 {I2} (1988Ke03)                                          
+136PM  G 485.3     2  14     3                                               C  
+136PM cG RI$other: 1.2 {I4} (1988Ke03)                                          
+136PM  L 563.23+X  22                                                           
+136PM  G 134.9     4  1.4    2                                               C  
+136PM cG RI$other: 0.5 {I1} (1988Ke03)                                          
+136PM  G 141.4     4  1.2    5                                               C  
+136PM cG RI$other: 0.5 {I1} (1988Ke03)                                          
+136PM  G 276.3     5  0.8    2                                                  
+136PM  G 448.7     3  2.7    3                                               C  
+136PM cG RI$other: 2.2 {I1} (1988Ke03)                                          
+136PM  L 802.45+X  24                                                           
+136PM  G 380.0     3  2.0    3                                                  
+136PM cG RI$other: 3.2 {I2} for a 379.4|g which 1988Ke03 place as depopulating  
+136PM2cG a level at 493.9+x                                                     
+136PM  G 515.6     5  0.4    1                                                  
+136PM cG RI$other: 2.1 {I3} (1988Ke03)                                          
+136PM  G 802.4     4  7      2                                                  
+136PM  L 862.13+X  20                                                           
+136PM  G 377.0     4  2.5    5                                               C  
+136PM cG RI$other: 1.7 {I1} (1988Ke03)                                          
+136PM  G 434.5     2  0.7    1                                                 ?
+136PM cG E,RI$from 1988Ke03, |g not observed by 1989Vi04.                       
+136PM  G 555.5     4  1.8    4                                                  
+136PM  G 747.7     2  15     2                                               C  
+136PM cG RI$other: 2.7 {I11} (1988Ke03)                                         
                                                                                 
-136PM    (HI,XNG)                      2001HA47,2001HE15,1987BE5002NDS    200206
-136PM  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 95, 837 (2002)$CUT=1-Feb-2002$       
-136PM C  2001HA47: 105PD(35CL,2P2NG), E=173 MeV, Gammasphere array (97          
-136PM2C  Compton-suppressed Ge detectors) in                                    
-136PM2C  coincidence with light-charged particles from Microball array.         
-136PM C  2001HE15: 116SN(24MG,P3NG), E=130, 135 MeV. Measured G, GG(THETA).     
-136PM2C  Yrast ball array: 18 Ge + 3 ^LEPS + 4 Clover detectors.                
-136PM C  2001ST04: same reaction and setup as 2001HE15                          
-136PM C  1987BE50: 114CD(27AL,5NG), E=131, 134 MeV; 116SN(24MG,P3NG), E=133 MeV.
-136PM2C  Measured G(THETA), GG, CE, Compton-suppressed Ge detectors.            
-136PM C  High-spin states in 136PM have received considerable attention lately. 
-136PM2C  2001HA47, 2001HE15 and 2001ST04 report only the positive parity        
-136PM3C  states, providing very limited G-ray information. These works agree    
-136PM4C  well in the spin assignments. We adopt the more extensive level scheme 
-136PM5C  from 2001HA47 for the simple reason that they used a much larger       
-136PM6C  number of Ge detectors. The negative parity states were reported only  
-136PM7C  by 1987BE50, who also provided a detailed G-ray information.           
-136PM cL E$From least-squares fit to E|g's, assuming                            
-136PM2cL |D(E|g)=1 keV when unknown                                             
-136PM CL J$From 2001HA47, unless noted otherwise, based on G(THETA) and         
-136PM3CL systematics of nearby nuclei.                                          
+136PM    (HI,XNG)                      2001HA47,2001HE15,1987BE50NDS18    201810
+136PM  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 152, 331 (2018)$CUT=1-Apr-2018$     
+136PM c  2008Ri05: {+92}Mo({+54}Fe,X|g) with E({+54}Fe)=315 MeV. Measured E|g,  
+136PM2c  I|g, |g|g, |g(t), recoil-|g coincidences using the gas-filled recoil   
+136PM3c  separator, RITU, with prompt |g rays detected in the JUROGAM array     
+136PM4c  consisting of 43 Compton-suppressed HPGe detectors and delayed |g      
+136PM5c  rays detected in the GREAT focal plane array using a segmented         
+136PM6c  planar-Ge detector.  Deduced T{-1/2} of (8-) isomeric level. Subset    
+136PM7c  of results presented in 2007CuZZ.                                      
+136PM c  2001Ha47: {+105}Pd({+35}Cl,2p2n|g) with E({+35}Cl)=173 MeV. Measured   
+136PM2c  E|g, I|g, |g|g(|q) using the Gammasphere array consisting of 97        
+136PM3c  Compton-suppressed HPGe detectors and charged-particle-|g              
+136PM4c  coincidences using the Microball array.                                
+136PM c  2001He15: {+116}Sn({+24}Mg,p3n|g) with E({+24}Mg)=130 and 135 MeV.     
+136PM2c  Measured E|g, I|g, |g|g, |g|g(|q) and |g(lin pol) using the Yrast      
+136PM3c  ball array consisting of 18 coaxial Ge, 3 LEPS, and 4 Clover HPGe      
+136PM4c  detectors.                                                             
+136PM c  2001St04: {+116}Sn({+24}Mg,p3n|g) with E({+24}Mg)=130 MeV. Measured    
+136PM2c  E|g, I|g, |g|g using the Yrast ball array consisting of 28             
+136PM3c  Compton-suppressed Ge detectors including 5 segmented Clover           
+136PM4c  detectors.                                                             
+136PM c  1987Be50: {+114}Cd({+27}Al,5n|g) with E({+27}Al)=131 and 134 MeV;      
+136PM2c  {+116}Sn({+24}Mg,p3n|g) with E({+24}Mg)=133 MeV. Measured E|g, I|g,    
+136PM3c  |g|g, |g(|q) using four Compton-suppressed Ge detectors.               
+136PM c  2001Ha47, 2001He15 and 2001St04 report only the positive parity        
+136PM2c  states, providing very limited |g-ray information. These works agree   
+136PM3c  well in their spin assignments. We adopt the more extensive level      
+136PM4c  scheme from 2001Ha47 for the simple reason that they used a much       
+136PM5c  larger number of Ge detectors and have extended the chiral doublet     
+136PM6c  band to higher excitation energy. The negative parity states were      
+136PM7c  reported only by 1987Be50, who also provided detailed |g-ray           
+136PM8c  information.                                                           
+136PM cL E$From least-squares fit to E|g's, by evaluator, assuming |D(E|g)=1    
+136PM2cL keV when unknown                                                       
+136PM cL J$From 2001Ha47, except where noted, based on |g(|q) and systematics   
+136PM2cL of nearby nuclei.                                                      
 136PM CL BAND(A)$|ph{-11/2}|nh{-11/2}, |a=0                                     
 136PM CL BAND(a)$|ph{-11/2}|nh{-11/2}, |a=1                                     
 136PM CL BAND(B)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=0         
 136PM CL BAND(b)$Chiral doublet structure of |ph{-11/2}|nh{-11/2}, |a=1         
-136PM CL BAND(C)$PI=- Band                                                      
-136PM CL J(N)$From 1987BE50, from G(THETA) and G intensity pattern.  In         
-136PM2CL 1987BE50, the lowest positive parity state is assigned a JPI=(7+),     
-136PM3CL in the following papers, however, it is given a value of (8+)          
-136PM CL E(Z)$2001ST04 tentatively assigned a 437 keV G depopulating this level,
-136PM3CL 2001HA47 report 2 G's: 459 keV and 883 keV                             
-136PM CG E(M),RI(L) $From 1987BE50                                              
-136PM CG E(O)$Observed by 2001HA47 only                                         
-136PM CG E(P)$Observed by 2001HE15 only                                         
-136PM CG E$From 2001HA47, unless noted otherwise                                
+136PM cL BAND(C)$Negative Parity Band                                           
+136PM cL J(N)$From 1987Be50, from |g(|q) and |g intensity pattern. In           
+136PM2cL 1987Be50, the lowest positive parity state is assigned a J|p=(7+), in  
+136PM3cL subsequent papers, however, it is given a value of (8+)                
+136PM cL E(Z)$2001St04 tentatively assigned a 437 keV |g depopulating this      
+136PM2cL level, 2001Ha47 report 2 |g's: 459 keV and 883 keV                     
+136PM cG E(M),RI(L)$From 1987Be50                                               
+136PM cG E(O)$Observed by 2001Ha47 only                                         
+136PM cG E(P)$Observed by 2001He15 only                                         
+136PM cG E$From 2001Ha47, except where noted.                                   
+136PM cL J$From the Adopted Levels                                              
 136PM PN                                                                     5  
-136PM  L Y           (5-)                                                   C   
-136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+136PM  L Y            (5-)                                                  C   
 136PMF L FLAG=N                                                                 
-136PM  L     70.0+Y 6 (8+)                                                  A   
-136PM  L    169.2+Y 5 (9+)                                                  a   
-136PM  G      99.2 2  51     2                                                  
+136PM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+136PM  L 27.3+Y    2  (7-)                                                      
+136PM cL J$as proposed by 2008Ri05 based on systematics of N=77 and N=75        
+136PM2cL odd-odd nuclei                                                         
+136PM  L 70.0+Y    6  (8+)              1.5 US    1                         A   
+136PM cL T$from implant-|g(t) using the 42.7|g (2008Ri05)                       
+136PM  G 42.7      2            (E1)                                            
+136PM cG RI$delayed intensity=3.0% {I3} of the total delayed |g|g projection    
+136PM2cG spectrum                                                               
+136PM cG E$from 2008Ri05                                                        
+136PM cG M$M2, M3, and E3 character are excluded based on comparison to RUL.    
+136PM2cG Systematics of odd-odd N=77 nuclei finds J|p=8+ isomers decaying by    
+136PM3cG E1 transitions.  Similarly, in the N=73 odd-odd nucleus {+134}Pm, the  
+136PM4cG long-lived |ms isomer decays by an E1 transition (2008Ri05).           
+136PM  L 169.2+Y   5  (9+)                                                  a   
+136PM  G 99.2      2  51     2  D                                               
 136PMF G FLAG=ML                                                                
-136PM  L   199.11+Y20(6-)                                                   C   
-136PM2 L FLAG=N                                                                 
+136PM cG M$A{-2}=-0.26 {I5}, A{-4}=-0.01 {I7} (1987Be50)                        
+136PM  L 199.11+Y  20 (6-)                                                  C   
+136PMF L FLAG=N                                                                 
 136PM  G 199.1     2                                                            
-136PM3 G FLAG=M                                                                 
-136PM  L    337.0+Y 5 (10+)                                                 A   
-136PM  G     167.8 2  100    2                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     267                                                                
-136PMF G FLAG=O                                                                 
-136PM  L    445.8+Y 4 (7-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 247       1                                                            
-136PM3 G FLAG=M                                                                 
-136PM  G 446       1                                                            
-136PM3 G FLAG=M                                                                 
-136PM  L    622.4+Y 5 (11+)                                                 a   
-136PM  G     285.4 2  108    8                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     452.9 7  7      2                                                  
-136PMF G FLAG=ML                                                                
-136PM  L    732.1+Y 3(8-)                                                   C   
-136PM2 L FLAG=N                                                                 
-136PM  G 286.3     2                                                            
-136PM3 G FLAG=M                                                                 
-136PM  G 533.0     2                                                            
-136PM3 G FLAG=M                                                                 
-136PM  L    914.2+Y 5 (12+)                                                 A   
-136PM  G     291.8 2  73     4                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     577.2 3  30     2                                                  
-136PMF G FLAG=ML                                                                
-136PM  L    927.7+Y 8 (11+)                                                 b   
-136PM  G       591                                                              
-136PM  G    759                                                                 
-136PM  L   1057.5+Y 5(9-)                                                   C   
-136PM2 L FLAG=A                                                                 
-136PM  G 325                                                                   ?
-136PM3 G FLAG=M                                                                 
-136PM  G 611.7     3 5       1                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   1215.7+Y 8 (12+)                                                 B   
-136PM  G       288                                                              
-136PM  G       593                                                              
-136PM  G       878                                                              
-136PM  L   1322.7+Y 5 (13+)                                                 a   
-136PM  G     408.5 2  40     4                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     700.3 2  16     2                                                  
-136PMF G FLAG=ML                                                                
-136PM  L   1352.6+Y 4(10-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 295       1                                                           ?
-136PM3 G FLAG=M                                                                 
-136PM  G 620.5     2 6       1                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   1579.9+Y 7 (13+)                                                 b   
-136PM  G       364                                                              
-136PM  G       653                                                              
-136PM  G    665                                                                 
-136PM  L   1679.1+Y 5 (14+)                                                 A   
-136PM  G     356.4 2  24     2                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     764.9 2  25     3                                                  
-136PMF G FLAG=ML                                                                
-136PM  L   1783.2+Y11(11-)                                                  C  ?
-136PM2 L FLAG=N                                                                 
-136PM  G 430       1                                                           ?
-136PM3 G FLAG=M                                                                 
-136PM  G 725       1                                                           ?
-136PM3 G FLAG=M                                                                 
-136PM  L   2006.0+Y 8 (14+)                                                 B   
-136PM  G       426                                                              
-136PM  G       683                                                              
-136PM  G       790                                                              
-136PM  G      1092                                                             ?
-136PM3 G FLAG=P                                                                 
-136PM  L   2049.9+Y 4(12-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 268       1                                                           ?
-136PM3 G FLAG=M                                                                 
-136PM  G 697.3     2 8       1                                                  
-136PM3 G FLAG=ML                                                                
-136PM  G 1135.7    2 9       2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   2157.5+Y 5 (15+)                                                 a   
-136PM  G     478.2 3  10     2                                                  
-136PMF G FLAG=ML                                                                
-136PM  G     834.8 3  16     3                                                  
-136PMF G FLAG=ML                                                                
-136PM  L   2239.2+Y 5(13-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 189.3     2 17      2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  G 456       1                                                            
-136PM3 G FLAG=M                                                                 
-136PM  G 916.6     2 9       2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   2430.1+Y 7 (15+)                                                 b   
-136PM  G       424                                                              
-136PM  G       751                                                              
-136PM3 G FLAG=P                                                                 
-136PM  G       850                                                              
-136PM  G      1108                                                              
-136PM3 G FLAG=P                                                                 
-136PM  L   2450.6+Y 5(14-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 211.3     2 23      2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   2575.4+Y 5 (16+)                                                 A   
-136PM  G     417.7 4                                                            
 136PMF G FLAG=M                                                                 
-136PM  G     896.5 3  15     2                                                  
+136PM  L 337.0+Y   5  (10+)                                                 A   
+136PM  G 167.8     2  100    2  D                                               
 136PMF G FLAG=ML                                                                
-136PM  L   2696.2+Y 6(15-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 245.6     2 30      3                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   2889.1+Y 9 (16+)                                                 B   
-136PM3 L FLAG=Z                                                                 
-136PM  G       459                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       883                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   2997.0+Y 6(16-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 300.8     2 16      2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   3081.4+Y 8 (17+)                                                 a   
-136PM  G       506                                                              
-136PM  G       924                                                              
-136PM  L   3324.0+Y10 (17+)                                                 B   
-136PM  G       435                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       894                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   3350.4+Y 6(17-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 353.4     2 15      2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   3550.5+Y 9 (18+)                                                 A   
-136PM  G       469                                                              
-136PM  G       975                                                              
-136PM  L   3724.3+Y11 (18+)                                                 B   
-136PM  G       400                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       835                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   3748.8+Y 7(18-)                                                  C   
-136PM2 L FLAG=N                                                                 
-136PM  G 398.4     2 3       2                                                  
-136PM3 G FLAG=ML                                                                
-136PM  L   4006.2+Y10 (19+)                                                 a   
-136PM  G       456                                                              
-136PM  G       925                                                              
-136PM  L   4158.6+Y12 (19+)                                                 B   
-136PM  G       434                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       835                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L 4215+Y      (19-)                                                  C  ?
-136PM2 L FLAG=N                                                                 
+136PM cG M$A{-2}=-0.34 {I5}, A{-4}=0.06 {I8} (1987Be50)                         
+136PM  G 267                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 445.8+Y   4  (7-)                                                  C   
+136PMF L FLAG=N                                                                 
+136PM  G 247       1                                                            
+136PMF G FLAG=M                                                                 
+136PM  G 446       1                                                            
+136PMF G FLAG=M                                                                 
+136PM  L 622.4+Y   5  (11+)                                                 a   
+136PM  G 285.4     2  108    8  (D)                                             
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.1 {I4} (1987Be50)                                           
+136PM  G 452.9     7  7      2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 732.1+Y   3  (8-)                                                  C   
+136PMF L FLAG=N                                                                 
+136PM  G 286.3     2                                                            
+136PMF G FLAG=M                                                                 
+136PM  G 533.0     2                                                            
+136PMF G FLAG=M                                                                 
+136PM  L 914.2+Y   5  (12+)                                                 A   
+136PM  G 291.8     2  73     4  D                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.4 {I1} (1987Be50)                                           
+136PM  G 577.2     3  30     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 927.7+Y   8  (11+)                                                 b   
+136PM  G 591                                                                    
+136PM  G 759                                                                    
+136PM  L 1057.5+Y  5  (9-)                                                  C   
+136PM  G 325                                                                   ?
+136PMF G FLAG=M                                                                 
+136PM  G 611.7     3  5      1                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 1215.7+Y  8  (12+)                                                 B   
+136PM  G 288                                                                    
+136PM  G 593                    M1                                              
+136PM cG M$D from R(DCO)=0.63 {I3} (2001Ha47), M1 from POL=-0.01 {I12}          
+136PM2cG (2001He15).                                                            
+136PM  G 878                    Q                                               
+136PM cG M$R(DCO)=1.13 {I28} (2001Ha47).                                        
+136PM  L 1322.7+Y  5  (13+)                                                 a   
+136PM  G 408.5     2  40     4                                                  
+136PMF G FLAG=ML                                                                
+136PM  G 700.3     2  16     2  Q                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=+0.45 {I15}, A{-4}=0.14 {I18} (1987Be50)                       
+136PM  L 1352.6+Y  4  (10-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 295       1                                                           ?
+136PMF G FLAG=M                                                                 
+136PM  G 620.5     2  6      1                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 1579.9+Y  7  (13+)                                                 b   
+136PM  G 364                    M1                                              
+136PM cG M$D from DCO in 2001He15 (no details provided), M1 from POL=-0.08      
+136PM2cG {I16} (2001He15).                                                      
+136PM  G 653                                                                    
+136PM  G 665                                                                    
+136PM  L 1679.1+Y  5  (14+)                                                 A   
+136PM  G 356.4     2  24     2  D                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.2 {I1} (1987Be50)                                           
+136PM  G 764.9     2  25     3                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 1783.2+Y  11 (11-)                                                 C  ?
+136PMF L FLAG=N                                                                 
+136PM  G 430       1                                                           ?
+136PMF G FLAG=M                                                                 
+136PM  G 725       1                                                           ?
+136PMF G FLAG=M                                                                 
+136PM  L 2006.0+Y  8  (14+)                                                 B   
+136PM  G 426                                                                    
+136PM  G 683                    M1                                              
+136PM cG M$D from DCO in 2001He15 (no details provided), M1 from POL=-0.18      
+136PM2cG {I22} (2001He15).                                                      
+136PM  G 790                                                                    
+136PM  G 1092                                                                  ?
+136PMF G FLAG=P                                                                 
+136PM  L 2049.9+Y  4  (12-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 268       1                                                           ?
+136PMF G FLAG=M                                                                 
+136PM  G 697.3     2  8      1  Q                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=0.45 {I26}, A{-4}=0.07 {I26} (1987Be50)                        
+136PM  G 1135.7    2  9      2  D                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.15 {I20}, A{-4}=0.23 {I30} (1987Be50)                       
+136PM  L 2157.5+Y  5  (15+)                                                 a   
+136PM  G 478.2     3  10     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  G 834.8     3  16     3                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 2239.2+Y  5  (13-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 189.3     2  17     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  G 456       1                                                            
+136PMF G FLAG=M                                                                 
+136PM  G 916.6     2  9      2  D                                               
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.16 {I30}, A{-4}=-0.05 {I40} (1987Be50)                      
+136PM  L 2430.1+Y  7  (15+)                                                 b   
+136PM  G 424                                                                    
+136PM  G 751                                                                    
+136PMF G FLAG=P                                                                 
+136PM  G 850                                                                    
+136PM  G 1108                                                                   
+136PMF G FLAG=P                                                                 
+136PM  L 2450.6+Y  5  (14-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 211.3     2  23     2  (D)                                             
+136PMF G FLAG=ML                                                                
+136PM cG M$A{-2}=-0.4 {I8}, A{-4}=-0.5 {I1} (1987Be50)                          
+136PM  L 2575.4+Y  5  (16+)                                                 A   
+136PM  G 417.7     4                                                            
+136PMF G FLAG=M                                                                 
+136PM  G 896.5     3  15     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 2696.2+Y  6  (15-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 245.6     2  30     3                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 2889.1+Y  9  (16+)                                                 B   
+136PMF L FLAG=Z                                                                 
+136PM  G 459                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 883                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 2997.0+Y  6  (16-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 300.8     2  16     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 3081.4+Y  8  (17+)                                                 a   
+136PM  G 506                                                                    
+136PM  G 924                                                                    
+136PM  L 3324.0+Y  10 (17+)                                                 b   
+136PM  G 435                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 894                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 3350.4+Y  6  (17-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 353.4     2  15     2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 3550.5+Y  9  (18+)                                                 A   
+136PM  G 469                                                                    
+136PM  G 975                                                                    
+136PM  L 3724.3+Y  11 (18+)                                                 B   
+136PM  G 400                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 835                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 3748.8+Y  7  (18-)                                                 C   
+136PMF L FLAG=N                                                                 
+136PM  G 398.4     2  3      2                                                  
+136PMF G FLAG=ML                                                                
+136PM  L 4006.2+Y  10 (19+)                                                 a   
+136PM  G 456                                                                    
+136PM  G 925                                                                    
+136PM  L 4158.6+Y  12 (19+)                                                 b   
+136PM  G 434                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 835                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 4215+Y       (19-)                                                 C  ?
+136PMF L FLAG=N                                                                 
 136PM  G 468       1                                                           ?
-136PM3 G FLAG=M                                                                 
-136PM  L   4448.1+Y11 (20+)                                                 A   
-136PM  G       442                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       897                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   4539.5+Y13 (20+)                                                 B   
-136PM  G       381                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       815                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   4885.7+Y13 (21+)                                                 A   
-136PM  G       437                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       880                                                              
-136PM3 G FLAG=O                                                                 
-136PM  L   4942.5+Y14 (21+)                                                 B   
-136PM  G       403                                                              
-136PM3 G FLAG=O                                                                 
-136PM  G       784                                                              
-136PM3 G FLAG=O                                                                 
+136PMF G FLAG=M                                                                 
+136PM  L 4448.1+Y  11 (20+)                                                 A   
+136PM  G 442                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 897                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 4539.5+Y  13 (20+)                                                 B   
+136PM  G 381                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 815                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 4885.7+Y  13 (21+)                                                 a   
+136PM  G 437                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 880                                                                    
+136PMF G FLAG=O                                                                 
+136PM  L 4942.5+Y  14 (21+)                                                 b   
+136PM  G 403                                                                    
+136PMF G FLAG=O                                                                 
+136PM  G 784                                                                    
+136PMF G FLAG=O                                                                 
                                                                                 
-136PM    (HI,XNG):HIGHLY DEFORMED      2000PF01                  02NDS    200206
-136PM  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 95, 837 (2002)$CUT=1-Feb-2002$       
-136PM C  2000PF01: 105PD(35CL,2P2NG),                                           
-136PM2c  E= 173, 180 MeV, measured  E|g and |g|g using GAMMASPHERE              
-136PM2c  array of 57 (thin target experiment) and 97 (backed target experiment) 
-136PM3c  Compton-suppressed HPGe detectors, coupled with the MICROBALL array.   
-136PM4c  Deduced transition quadrupole moments from lifetime measurements.      
-136PM CG $Several low-energy 136PM G's were observed in coincidence with each   
-136PM2CG of 4 rotational bands: 167.8 keV, 199.1 keV, 285.4 keV and 291.8 keV.  
-136PM CG E(A)$This transition was seen in the thick target data and can be      
-136PM2CG assigned to the decay of Band 1 to the normally deformed states        
-136PM C  1993RI02: earlier work, updated by 2000PF01                            
-136PM CL J$Members of highly deformed rotational bands, based on the G energies 
-136PM2CL and intensity pattern                                                  
-136PM CL BAND(A)$ HIGHLY-DEFORMED BAND #1.                                      
-136PM2cL Q(intrinsic)=5.2 {I3}.                                                 
-136PM3cL Configuration=|ph{-11/2}|ni{-13/2}.                                    
-136PM4cL Population intensity=9% of the reaction channel.                       
-136PM CL BAND(B)$ HIGHLY-DEFORMED BAND #2.                                      
-136PM2cL Q(intrinsic)=5.2 {I4}.                                                 
-136PM3cL Configuration=|ph{-11/2}|ni{-13/2}. Band #1 and band #2 are            
-136PM4cL probably signature partners.                                           
-136PM5cL Population intensity=3% of the reaction channel.                       
-136PM6CL This band may feed the lower members of band #1.                       
-136PM CL BAND(C)$ HIGHLY-DEFORMED BAND #3.                                      
-136PM2cL Q(intrinsic)=5.7 {I6}.                                                 
-136PM3cL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}.                            
-136PM4cL Population intensity=3% of the reaction channel.                       
-136PM CL BAND(D)$ HIGHLY-DEFORMED BAND #4.                                      
-136PM2cL Q(intrinsic)=5.7 {I6}.                                                 
-136PM3cL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}. Band #3 and band #4 are    
-136PM4cL probably signature partners.                                           
-136PM5cL Population intensity=2% of the reaction channel.                       
-136PM  G 818                                                                A   
-136PM  L          V  J                                                      A   
-136PM  L      533+V  J+2                                                    A   
-136PM  G       533                                                              
-136PM  L     1136+V  J+4                                                    A   
-136PM  G       603                                                              
-136PM  L     1799+V  J+6                                                    A   
-136PM  G       663                                                              
-136PM  L     2541+V  J+8                                                    A   
-136PM  G       742                                                              
-136PM  L     3368+V  J+10                                                   A   
-136PM  G       827                                                              
-136PM  L     4282+V  J+12                                                   A   
-136PM  G       914                                                              
-136PM  L     5282+V  J+14                                                   A   
-136PM  G      1000                                                              
-136PM  L     6367+V  J+16                                                   A   
-136PM  G      1085                                                              
-136PM  L     7535+V  J+18                                                   A   
-136PM  G      1168                                                              
-136PM  L     8786+V  J+20                                                   A   
-136PM  G      1251                                                              
-136PM  L    10116+V  J+22                                                   A   
-136PM  G      1330                                                              
-136PM  L    11513+V  J+24                                                   A   
-136PM  G      1397                                                              
-136PM  L    12955+V  J+26                                                   A   
-136PM  G      1442                                                              
-136PM  L          W  J1                                                     B   
-136PM  L      675+W  J1+2                                                   B   
-136PM  G       675                                                              
-136PM  L     1386+W  J1+4                                                   B   
-136PM  G       711                                                              
-136PM  L     2161+W  J1+6                                                   B   
-136PM  G       775                                                              
-136PM  L     3019+W  J1+8                                                   B   
-136PM  G       858                                                              
-136PM  L     3957+W  J1+10                                                  B   
-136PM  G       938                                                              
-136PM  L     4974+W  J1+12                                                  B   
-136PM  G      1017                                                              
-136PM  L     6066+W  J1+14                                                  B   
-136PM  G      1092                                                              
-136PM  L     7232+W  J1+16                                                  B   
-136PM  G      1166                                                              
-136PM  L     8469+W  J1+18                                                  B   
-136PM  G      1237                                                              
-136PM  L     9779+W  J1+20                                                  B   
-136PM  G      1310                                                              
-136PM  L          Z  J2                                                     C   
-136PM  L      679+Z  J2+2                                                   C   
-136PM  G       679                                                              
-136PM  L     1436+Z  J2+4                                                   C   
-136PM  G       757                                                              
-136PM  L     2263+Z  J2+6                                                   C   
-136PM  G       827                                                              
-136PM  L     3155+Z  J2+8                                                   C   
-136PM  G       892                                                              
-136PM  L     4112+Z  J2+10                                                  C   
-136PM  G       957                                                              
-136PM  L     5138+Z  J2+12                                                  C   
-136PM  G      1026                                                              
-136PM  L     6231+Z  J2+14                                                  C   
-136PM  G      1093                                                              
-136PM  L     7391+Z  J2+16                                                  C   
-136PM  G      1160                                                              
-136PM  L     8617+Z  J2+18                                                  C   
-136PM  G      1226                                                              
-136PM  L     9909+Z  J2+20                                                  C   
-136PM  G      1292                                                              
-136PM  L    11274+Z  J2+22                                                  C   
-136PM  G      1365                                                              
-136PM  L    12720+Z  J2+24                                                  C   
-136PM  G      1446                                                              
-136PM  L          U  J3                                                     D   
-136PM  L      41+U   J3                                                     D   
-136PM  L     753+U   J3+2                                                   D   
-136PM  G       712                                                              
-136PM  G       753                                                              
-136PM  L     1551+U  J3+4                                                   D   
-136PM  G       798                                                              
-136PM  L     2418+U  J3+6                                                   D   
-136PM  G       867                                                              
-136PM  L     3353+U  J3+8                                                   D   
-136PM  G       935                                                              
-136PM  L     4352+U  J3+10                                                  D   
-136PM  G       999                                                              
-136PM  L     5421+U  J3+12                                                  D   
-136PM  G      1069                                                              
-136PM  L     6557+U  J3+14                                                  D   
-136PM  G      1136                                                              
-136PM  L     7759+U  J3+16                                                  D   
-136PM  G      1202                                                              
-136PM  L     9027+U  J3+18                                                  D   
-136PM  G      1268                                                              
-136PM  L    10368+U  J3+20                                                  D   
-136PM  G      1341                                                              
-136PM  L    11787+U  J3+22                                                  D   
-136PM  G      1419                                                              
+136PM    (HI,XNG):HIGHLY DEFORMED      2000PF01,1993RI02         NDS18    201810
+136PM  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 152, 331 (2018)$CUT=1-Apr-2018$     
+136PM c  2000Pf01: {+105}Pd({+35}Cl,2p2n|g) with E({+35}Cl)= 173 and 180 MeV.   
+136PM2c  Measured  E|g and |g|g using Gammasphere array of 57 (thin target      
+136PM3c  experiment) and 97 (backed target experiment) Compton-suppressed HPGe  
+136PM4c  detectors, coupled with the MICROBALL array. Deduced transition        
+136PM5c  quadrupole moments from lifetime measurements. Confirmed highly        
+136PM6c  deformed band seen in 1993Ri02 and identified three additional         
+136PM7c  highly-deformed structures.  Summary of results presented in 2002La09. 
+136PM c  1993Ri02: {+106}Pd({+34}S,p3n|g) with E({+34}S)=165 MeV. Measured      
+136PM2c  E|g, |g|g coincidences using 18 Compton-suppressed Ge detectors and    
+136PM3c  52 NaI elements of the Spin Spectrometer, coupled with the Washington  
+136PM4c  University Dwarf Ball for charge particle-|g coincidences. Also        
+136PM5c  {+108}Pd({+32}S,p3n|g) with E({+32}S)=145 MeV. Measured E|g, |g|g      
+136PM6c  coincidences using 9 Compton-suppressed Ge detectors plus a            
+136PM7c  28-element BGO sum energy/multiplicity ball.                           
+136PM cG $Several {+136}Pm |g's from the decay of low-spin, normal deformed     
+136PM2cG bands were observed in coincidence with each of 4 rotational bands:    
+136PM3cG 167.8 keV, 199.1 keV, 285.4 keV and 291.8 keV.                         
+136PM cG E(A)$Observed as a stopped transition in the thick target data and     
+136PM2cG assigned to the decay of Band 1 to the normally deformed states        
+136PM cG E(a)$2000Pf01 assign transition as member of Band 1, whereas 1993Ri02  
+136PM2cG identify a 533|g as the yrast (8-) to (6-) transition in {+136}Pm.     
+136PM cL E$From E|g.                                                            
+136PM cL J$Members of highly deformed rotational bands, based on the |g         
+136PM2cL energies and intensity pattern                                         
+136PM CL BAND(A)$HIGHLY-DEFORMED BAND #1. Q(intrinsic)=5.2 {I3}.                
+136PM2CL Configuration=|ph{-11/2}|ni{-13/2}. Population intensity=9% of the     
+136PM3CL reaction channel.                                                      
+136PM CL BAND(B)$HIGHLY-DEFORMED BAND #2. Q(intrinsic)=5.2 {I4}.                
+136PM2CL Configuration=|ph{-11/2}|ni{-13/2}. Band #1 and band #2 are probably   
+136PM3CL signature partners. Population intensity=3% of the reaction channel.   
+136PM4CL This band may feed the lower members of band #1.                       
+136PM CL BAND(C)$HIGHLY-DEFORMED BAND #3. Q(intrinsic)=5.7 {I6}.                
+136PM2CL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}. Population intensity=3%    
+136PM3CL of the reaction channel.                                               
+136PM CL BAND(D)$HIGHLY-DEFORMED BAND #4. Q(intrinsic)=5.7 {I6}.                
+136PM2CL Configuration=|p(d{-5/2}g{-7/2})|ni{-13/2}. Band #3 and band #4 are    
+136PM3CL probably signature partners. Population intensity=2% of the reaction   
+136PM4CL channel.                                                               
+136PM  G 818                                                                    
+136PMX G FLAG=A                                                                 
+136PM  L V            J                                                     A   
+136PM  L 533+V        J+2                                                   A   
+136PM  G 533                                                                    
+136PMF G FLAG=a                                                                 
+136PM  L 1136+V       J+4                                                   A   
+136PM  G 603                                                                    
+136PM  L 1799+V       J+6                                                   A   
+136PM  G 663                                                                    
+136PM  L 2541+V       J+8                                                   A   
+136PM  G 742                                                                    
+136PM  L 3368+V       J+10                                                  A   
+136PM  G 827                                                                    
+136PM  L 4282+V       J+12                                                  A   
+136PM  G 914                                                                    
+136PM  L 5282+V       J+14                                                  A   
+136PM  G 1000                                                                   
+136PM  L 6367+V       J+16                                                  A   
+136PM  G 1085                                                                   
+136PM  L 7535+V       J+18                                                  A   
+136PM  G 1168                                                                   
+136PM  L 8786+V       J+20                                                  A   
+136PM  G 1251                                                                   
+136PM  L 10116+V      J+22                                                  A   
+136PM  G 1330                                                                   
+136PM  L 11513+V      J+24                                                  A   
+136PM  G 1397                                                                   
+136PM  L 12955+V      J+26                                                  A   
+136PM  G 1442                                                                   
+136PM  L W            J1                                                    B   
+136PM  L 675+W        J1+2                                                  B   
+136PM  G 675                                                                    
+136PM  L 1386+W       J1+4                                                  B   
+136PM  G 711                                                                    
+136PM  L 2161+W       J1+6                                                  B   
+136PM  G 775                                                                    
+136PM  L 3019+W       J1+8                                                  B   
+136PM  G 858                                                                    
+136PM  L 3957+W       J1+10                                                 B   
+136PM  G 938                                                                    
+136PM  L 4974+W       J1+12                                                 B   
+136PM  G 1017                                                                   
+136PM  L 6066+W       J1+14                                                 B   
+136PM  G 1092                                                                   
+136PM  L 7232+W       J1+16                                                 B   
+136PM  G 1166                                                                   
+136PM  L 8469+W       J1+18                                                 B   
+136PM  G 1237                                                                   
+136PM  L 9779+W       J1+20                                                 B   
+136PM  G 1310                                                                   
+136PM  L Z            J2                                                    C   
+136PM  L 679+Z        J2+2                                                  C   
+136PM  G 679                                                                    
+136PM  L 1436+Z       J2+4                                                  C   
+136PM  G 757                                                                    
+136PM  L 2263+Z       J2+6                                                  C   
+136PM  G 827                                                                    
+136PM  L 3155+Z       J2+8                                                  C   
+136PM  G 892                                                                    
+136PM  L 4112+Z       J2+10                                                 C   
+136PM  G 957                                                                    
+136PM  L 5138+Z       J2+12                                                 C   
+136PM  G 1026                                                                   
+136PM  L 6231+Z       J2+14                                                 C   
+136PM  G 1093                                                                   
+136PM  L 7391+Z       J2+16                                                 C   
+136PM  G 1160                                                                   
+136PM  L 8617+Z       J2+18                                                 C   
+136PM  G 1226                                                                   
+136PM  L 9909+Z       J2+20                                                 C   
+136PM  G 1292                                                                   
+136PM  L 11274+Z      J2+22                                                 C   
+136PM  G 1365                                                                   
+136PM  L 12720+Z      J2+24                                                 C   
+136PM  G 1446                                                                   
+136PM  L U            J3                                                    D   
+136PM  L 41+U         J3                                                    D   
+136PM  L 753+U        J3+2                                                  D   
+136PM  G 712                                                                    
+136PM  G 753                                                                    
+136PM  L 1551+U       J3+4                                                  D   
+136PM  G 798                                                                    
+136PM  L 2418+U       J3+6                                                  D   
+136PM  G 867                                                                    
+136PM  L 3353+U       J3+8                                                  D   
+136PM  G 935                                                                    
+136PM  L 4352+U       J3+10                                                 D   
+136PM  G 999                                                                    
+136PM  L 5421+U       J3+12                                                 D   
+136PM  G 1069                                                                   
+136PM  L 6557+U       J3+14                                                 D   
+136PM  G 1136                                                                   
+136PM  L 7759+U       J3+16                                                 D   
+136PM  G 1202                                                                   
+136PM  L 9027+U       J3+18                                                 D   
+136PM  G 1268                                                                   
+136PM  L 10368+U      J3+20                                                 D   
+136PM  G 1341                                                                   
+136PM  L 11787+U      J3+22                                                 D   
+136PM  G 1419                                                                   
                                                                                 
