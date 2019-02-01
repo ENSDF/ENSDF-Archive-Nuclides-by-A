@@ -1,210 +1,459 @@
-140XE    ADOPTED LEVELS, GAMMAS                                  07NDS    200707
-140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 108,1287 (2007)$CUT=1-Feb-2006$            
-140XE  Q 4064      9 5413    4 1.182E4 3 -986    4     2012WA38                 
-140XE CQ Note: Current evaluation has used the following Q record               
-140XE  Q 4060      605420    6011440   70 -990   80    2003AU03                 
+140XE    ADOPTED LEVELS, GAMMAS                                  18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
+140XE  Q 4064      9 5413    3 11804    5 -986   3     2017WA10                 
 140XE c  Fission yields: 2005Ga25, 2005Ga50, 2004Ga60, 2004GaZV,                
 140XE2c  2004GaZZ, 2004GaZY, 2003Ga21, 2003St03, 2002Ib01,                      
 140XE3c  2000Lh02, 2000Ka02, 2000JoZZ, 2000Ga60, 1998Ph04.                      
 140XE c  Angular momenta of {+252}Cf fission fragments: 2005Ja12                
-140XE  XA140I B- DECAY                                                          
-140XE  XB252CF SF DECAY                                                         
-140XE  XC235U(N,FG),238U(N,FG) E=3 MEV                                          
-140XE CL BAND(A)$3- OCTUPOLE BAND                                               
-140XE CL BAND(B)$GS BAND                                                        
-140XE CL BAND(C)$BAND C                                                         
-140XE CL BAND(D)$BAND ^D                                                        
-140XE cL J$From membership in band, except as noted                             
-140XE cL J(G)$Even-even nucleus                                                 
 140XE cG $See {+140}I |b- for unplaced |g's                                     
-140XE cG E$Precise values from {+140}I |b{+-} decay, others from {+252}SF decay 
-140XE cG RI$From SF decay                                                       
+140XE cG E$From {+248}Cm decay unless noted otherwise                           
+140XE CG RI$From 140I B- DECAY unless noted otherwise                           
+140XE cG M,MR$Unless noted otherwise, from {+248}Cm decay                       
+140XE2cG from measured |g|g(|q) (2016Ur01 and 2003Ur02) and polarization        
+140XE2cG measurements (2003Ur02) combined with extra level scheme or theoretical
+140XE2cG arguments.                                                             
+140XE CG E(c)$From 140I B- DECAY                                                
+140XE CG RI(a)$From 252CF SF decay                                              
+140XE CG M(f),MR(g)$From 252CF SF decay from |g|g(|q)                           
+140XE CG E(e),RI(d)$From 248CM SF decay                                         
+140XE cL $Disagreement comment (reproduced from {+252}Cf SF decay dataset):     
+140XE2cL Although there is a general good agreement in between the              
+140XE2cL experimental work of 2016Ur01 ({+248}Cm SF decay), 2016Hu10, and       
+140XE2cL 2017Na15 ({+252}Cf SF decay; 2017Na15, same group of authors as        
+140XE2cL 2016Ur01) there is disagreement                                        
+140XE2cL as concern the parity of band D leading to quite different             
+140XE2cL theoretical interpretations. Thus while 2016Ur01 argue for the |g      
+140XE2cL collectivity of band C and D (with |p=+ assigned for band C and no     
+140XE2cL parity assigned for band D), 2016Hu10 later argue for s=|+1 doublet    
+140XE2cL octupole bands based essentially on assigned |p=- for band D.          
+140XE2cL This indeed is based on tentative (E1) assignments for all five        
+140XE2cL |DJ=1 transitions linking band D to C. However 2017Na15 based on the   
+140XE2cL relatively high quadrupole mixing ratio of 821|g, one of these |DJ=1   
+140XE2cL transitions, concluded that this is rather a (M1+E2) transition        
+140XE2cL which qualifies band D as |p=+, which contradicts the interpretation   
+140XE2cL of 2016Hu10 and sustains that of 2016Ur01. However 2017Na15 did not    
+140XE2cL report measurement on any of the other four (E1) linking transitions.  
+140XE2cL Based on these experimental findings the evaluator adopts no parity    
+140XE2cL for band D and no E1 or M1 character for the linking transitions       
+140XE2cL before more extensive and precise measurements are going to be         
+140XE2cL published.                                                             
+140XE cL E$From least-squares fit to E|g's;                                     
+140XE2cL |h{+2}(norm)=2.1 is slightly higher than |h{+2}(critical)=1.7          
+140XE cL J$Based on measured multipolarities and other arguments of which       
+140XE2cL most often membership in band is tacitly applied                       
+140XE CL BAND(A)$Yrast band.                                                    
+140XE CL BAND(B)$3- octupole band.                                              
+140XE CL BAND(C)$Positive band based on 3+                                      
+140XE CL BAND(D)$Band based on J=(4).                                           
+140XE2cL Assigned as band referring to the work of 2016Ur01 by 2017Na15         
+140XE2cL ({+252}Cf Decay) in a discussion about its nature in contradiction     
+140XE2cL with 2016Hu10 ((see the disagreement comment);                         
+140XE2cL no parity was adopted because of opposite assignments of 2016Hu10      
+140XE2cL (|p=-) and 2017Na15 (|p=+)                                             
+140XE CL BAND(E)$band based on J=6+                                             
+140XE  XA140I B- DECAY                                                          
+140XE  XF248CM SF DECAY                                                         
+140XE  XB252CF SF DECAY                                                         
+140XE  XD235U(N,FG) E=THERMAL                                                   
+140XE  XC235U(N,FG),238U(N,FG) E=3 MEV                                          
+140XE  XECOULOMB EXCITATION                                                     
+140XE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+140XE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
+140XE2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
 140XE PN                                                                     6  
-140XE  L        0.0  0+                13.60 S   10                         B   
-140XEX L XREF=ABC                                                               
-140XEF L FLAG=G                                                                 
+140XE  L        0.0  0+                13.60 S   10                         A   
+140XEX L XREF=ABCDEF                                                            
 140XE cL T$from 1969Ca03. Others: 15.4 s {I3} (1974Gr29), 14.3 s {I13}          
 140XE2cL (1968Al06), 13.70 s {I15} (1966Ar08), 13.33 s {I27} (1965Pa14)         
 140XE2 L %B-=100                                                                
-140XE  L 376.658   15 2+               70.5 PS   22                         B   
-140XEX L XREF=ABC                                                               
-140XE cL T$from |b- decay (1999Li18). Other: 0.113 ns {I5} (1980ChZM)           
+140XE CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.8566 FM 125 (2013AN02)             
+140XE  L 376.658   15 2+               70.5 PS   20                         A   
+140XEX L XREF=ABCDEF                                                            
+140XE cL T$weighted average of 70.5 ps {I22} (|b- decay (1999Li18))             
+140XE2cL and 70.7 ps {I49} (|g|g(t) (2016Il01), {+235}U(n,F|g) E=thermal).      
+140XE2cL Others: 68.6 ps {I125} (using {+241}Pu(n,F|g) reaction also            
+140XE2cL from 2016Il01), 70 ps {I14} (2007Kr19, Coulex), 113 ps {I5}            
+140XE2cL (1980ChZM, |g(t) in {+252}Cf SF decay)                                 
+140XE cL $2016Il01 deduce g factor=0.56 {I19} using their lifetime and measured 
+140XE2cL g|t from 2009Go09, as compared to g factor=0.35 {I12} in 2009Go09      
 140XE cL J$E2 |g to g.s.                                                        
-140XE  G 376.657   15   100    E2                      0.0205                   
-140XES G KC=0.01714 24$LC=0.00270 4$MC=0.000555 8$NC+=0.0001263 18              
-140XES G NC=0.0001131 16$OC=1.326E-5 19                                         
+140XE2 L MOMM1=1.1 3                                                            
+140XE cL MOMM1$based on 2009Go09 measured g factor                              
+140XE2cL by the method of correlation attenuations in randomly oriented magnetic
+140XE2cL fields (IPAC) ({+252}Cf SF decay dataset). The value g=0.35 {I12}      
+140XE2CL reported by 2009Go09 was based on T1/2=0.113 NS 5 (1980ChZM) from which
+140XE2CL 2011STZZ deduced MOMM1=0.7 2. Based on the adopted T1/2=70.5 PS 20     
+140XE2CL one gets G=0.56 19 (also deduced by 2016Il01 in {+235}U(n,F|g)         
+140XE2CL E=thermal) which gives the MOMM1 value adopted here                    
+140XE  G 376.657   15 100      E2                      0.0205                   
+140XEF G FLAG=c                                                                 
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
-140XEB G BE2W=24.0 8                                                            
-140XE  L 834.289   25 4+               16 PS     3                          B   
-140XEX L XREF=ABC                                                               
-140XE cL T$from |b- decay (1999Li18)                                            
+140XEB G BE2W=24.0 7                                                            
+140XES G  KC=0.01714 24$LC=0.00270 4$MC=0.000555 8                              
+140XES G  NC=0.0001131 16$OC=1.326E-5 19                                        
+140XE  L 834.295   24 4+               14.2 PS   23                         A   
+140XEX L XREF=ABCDEF                                                            
 140XE cL J$E2 |g to 2+                                                          
+140XE cL T$weighted average of 16 ps {I3} (|b- decay (1999Li18)) and 11.8 ps    
+140XE2cL {I35} ((|g|g(t) (2016Il01), {+235}U(n,F|g) E=thermal).                 
 140XE  G 457.630   19   100    E2                      0.01154                  
-140XES G KC=0.00973 14$LC=0.001444 21$MC=0.000296 5$NC+=6.77E-5 10              
-140XES G NC=6.05E-5 9$OC=7.21E-6 10                                             
+140XEF G FLAG=c                                                                 
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
-140XEB G BE2W=40 8                                                              
-140XE  L     1304.3 6                                                       C   
-140XEX L XREF=B                                                                 
-140XE  G      927.7 8   100                                                     
-140XE  L 1416.78   216+                8.6 PS    LT                         B   
-140XEX L XREF=AB                                                                
-140XE cL T$from |b- decay (1999Li18)                                            
+140XEB G BE2W=45 +9-6                                                           
+140XES G  KC=0.00973 14$LC=0.001444 21$MC=0.000296 5                            
+140XES G  NC=6.05E-5 9$OC=7.21E-6 10                                            
+140XE  L 1304.41    6  3+                                                   C   
+140XEX L XREF=BF                                                                
+140XE cL J$M1+E2 |g's to 2+ and 4+                                              
+140XE  G 470.10    9 70      1 M1+E2     -0.11   2     0.01295                  
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.01118 16$LC=0.001417 20$MC=0.000287 4                            
+140XES G  NC=5.94E-5 9$OC=7.46E-6 11                                            
+140XE  G 927.90    9 100     3 M1+E2     +0.65   15    0.002357                 
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.00204 6$LC=0.000255 7$MC=5.15E-5 14                              
+140XES G  NC=1.07E-5 3$OC=1.34E-6 4                                             
+140XE  L 1416.67    56+                8.6 PS    LT                         A   
+140XEX L XREF=ABDF                                                              
 140XE cL J$E2 |g to 4+                                                          
-140XE  G 582.4     6    100    E2                      0.00593                  
-140XES G KC=0.00505 8$LC=0.000707 11$MC=0.0001442 21$NC+=3.32E-5 5              
-140XES G NC=2.96E-5 5$OC=3.58E-6 6                                              
+140XE cL T$from |b- decay (1999Li18)                                            
+140XE  G 582.44    5    100    E2                      0.00593                  
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
-140XEB G BE2W>22                                                                
-140XE  L     1513.1 63-                7.7 PS    LT                             
-140XEX L XREF=AB                                                                
+140XEB G BE2W>22.6                                                              
+140XES G  KC=0.00505 7$LC=0.000707 10$MC=0.0001442 21                           
+140XES G  NC=2.96E-5 5$OC=3.58E-6 5                                             
+140XE  L 1443.0     3                                                           
+140XEX L XREF=F                                                                 
+140XE  G 1066.3    3 100                                                        
+140XEF G FLAG=d                                                                 
+140XE  L 1512.86   203-                7.7 PS    LT                         B   
+140XEX L XREF=ABF                                                               
 140XE cL T$from |b- decay (1999Li18)                                            
 140XE cL J$|DJ=1 D |g to 2+; E2 |g from 5-                                      
-140XE  G 678.7       39      5 [E1]                    1.49E-3                  
-140XES G KC=0.001293 19$LC=0.0001582 23$MC=3.19E-5 5$NC+=7.40E-6 11             
-140XES G NC=6.58E-6 10$OC=8.21E-7 12                                            
-140XEB G BE1W>2.9E-5                                                            
-140XE  G 1136.7      100     11[E1]                    5.48E-4                  
-140XES G KC=0.000469 7$LC=5.64E-5 8$MC=1.135E-5 16$NC+=1.144E-5 16              
-140XES G NC=2.35E-6 4$OC=2.95E-7 5$IPC=8.80E-6 13                               
-140XEB G BE1W>1.6E-5                                                            
-140XE  L     1572.6 3                                                       C   
-140XEX L XREF=B                                                                 
-140XE  G      156.2 6       6 1                                                 
-140XE  G      268.5 8       7 1                                                 
-140XE  G      738.6 6     100 2                                                 
-140XE  L    1725.5318                                                       D   
-140XEX L XREF=B                                                                 
-140XE  G 308.9     2    67.50                                                   
-140XE  G 891.2     2    100.0                                                   
-140XE  L 1771.5     35-                11 PS     3                          A   
-140XEX L XREF=AB                                                                
-140XE cL T$from |b- decay (1999Li18)                                            
+140XE  G 678.6        39     5 (E1)                    1.49E-3                  
+140XEB G BE1W>2.43E-5                                                           
+140XEF G FLAG=c                                                                 
+140XES G  KC=0.001294 19$LC=0.0001583 23$MC=3.19E-5 5                           
+140XES G  NC=6.59E-6 10$OC=8.22E-7 12                                           
+140XE  G 1136.7      100     11(E1)                    5.48E-4                  
+140XEB G BE1W>1.48E-5                                                           
+140XEF G FLAG=c                                                                 
+140XES G  KC=0.000469 7$LC=5.64E-5 8$MC=1.135E-5 16                             
+140XES G  NC=2.35E-6 4$OC=2.95E-7 5$IPC=8.80E-6 13                              
+140XE  L 1572.94    5  5+                                                   C   
+140XEX L XREF=BDF                                                               
+140XE cL J$E2 |g to 3+                                                          
+140XE  G 156.3     1 4.0     3 M1+E2                   0.31   8                 
+140XEF G FLAG=af                                                                
+140XES G  KC=0.24 5$LC=0.049 23$MC=0.0103 49                                    
+140XES G  NC=0.00207 96$OC=2.31E-4 93                                           
+140XE  G 268.60    6  11.3   6 E2                      0.0599                   
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0489 7$LC=0.00877 13$MC=0.00182 3                                
+140XES G  NC=0.000368 6$OC=4.18E-5 6                                            
+140XE  G 738.64    5  100    2 M1+E2     +0.51   4     0.004117                 
+140XEF G FLAG=afg                                                               
+140XES G  KC=0.00355 6$LC=0.000448 7$MC=9.06E-5 14                              
+140XES G  NC=1.87E-5 3$OC=2.35E-6 4                                             
+140XE  L 1725.70    5 6+                                                    E   
+140XEX L XREF=BF                                                                
+140XE cL J$stretch E2 |g to 4+                                                  
+140XE  G 309.10    5    70   2 M1+E2     +0.48   4     0.0378                   
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.0323 5$LC=0.00438 7$MC=0.000892 14                               
+140XES G  NC=0.000184 3$OC=2.26E-5 4                                            
+140XE  G 891.20    7    100  2 E2                      0.00209                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00180 3$LC=0.000234 4$MC=4.75E-5 7                               
+140XES G  NC=9.79E-6 14$OC=1.210E-6 17                                          
+140XE  L 1771.33    5 5-               11 PS     3                          B   
+140XEX L XREF=ABDF                                                              
 140XE cL J$E1 |g to 6+; E1 |g to 4+                                             
-140XE  G 258.6       3.7     5 E2                      0.0678                   
-140XES G KC=0.0552 8$LC=0.01008 15$MC=0.00209 3$NC+=0.000471 7                  
-140XES G NC=0.000423 6$OC=4.79E-5 7                                             
-140XE cG M$deduced in SF decay: E2,M2 for this |g, M2 excluded by non-observance
-140XE2cG of T{-1/2}>10 ns for the octupole band; alternatively, E2,M2 from      
-140XE2cG SF decay, and M1,E2 from |b- decay                                     
-140XEB G BE2W=34 11                                                             
+140XE cL T$from |b- decay (1999Li18)                                            
+140XE  G 258.5     2 7.1     10E2                      0.0679                   
+140XEF G FLAG=af                                                                
+140XEB G BE2W=64 +38-22                                                         
+140XES G  KC=0.0552 8$LC=0.01010 15$MC=0.00210 3                                
+140XES G  NC=0.000424 6$OC=4.80E-5 7                                            
 140XE  G 355.0       6.9     5 E1                      0.00676                  
-140XES G KC=0.00585 9$LC=0.000731 11$MC=0.0001474 21$NC+=3.41E-5 5              
-140XES G NC=3.04E-5 5$OC=3.75E-6 6                                              
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
-140XEB G BE1W=3.2E-5 10                                                         
-140XE  G 937.4          100  6 E1                      7.74E-4                  
-140XES G KC=0.000673 10$LC=8.14E-5 12$MC=1.639E-5 23$NC+=3.81E-6 6              
-140XES G NC=3.39E-6 5$OC=4.24E-7 6                                              
+140XEB G BE1W=3.1E-5 +16-9                                                      
+140XES G  KC=0.00585 9$LC=0.000731 11$MC=0.0001474 21                           
+140XES G  NC=3.04E-5 5$OC=3.75E-6 6                                             
+140XE  G 937.03    5    100  2 E1                      7.75E-4                  
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
-140XEB G BE1W=2.5E-5 7                                                          
-140XE  L    1953.9721                                                       C   
-140XEX L XREF=B                                                                 
-140XE  G 228.5     2    13.25                                                   
-140XE  G 381.4     2   100.00                                                   
-140XE  G 536.9     2    42.17                                                   
-140XE  L 1983.04   248+                                                     B   
-140XEX L XREF=B                                                                 
-140XE cL J$|DJ=2 rotational band with definite J|p                              
-140XE  G 566.3     2    100    [E2]                    0.00639                  
-140XES G KC=0.00544 8$LC=0.000766 11$MC=0.0001562 22$NC+=3.59E-5 5              
-140XES G NC=3.21E-5 5$OC=3.87E-6 6                                              
-140XE  L 2184.32   25 7-                                                    A   
-140XEX L XREF=B                                                                 
+140XEB G BE1W=2.4E-5 +10-6                                                      
+140XES G  KC=0.000673 10$LC=8.15E-5 12$MC=1.640E-5 23                           
+140XES G  NC=3.39E-6 5$OC=4.25E-7 6                                             
+140XE  L 1954.38    5 7+                                                    C   
+140XEX L XREF=BDF                                                               
+140XE cL J$E2 |g to 5+                                                          
+140XE  G 228.70    7    16.9 14(E2)                    0.1021                   
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0821 12$LC=0.01597 23$MC=0.00333 5                               
+140XES G  NC=0.000671 10$OC=7.50E-5 11                                          
+140XE  G 381.48    5   100   4 E2                      0.0197                   
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.01650 24$LC=0.00259 4$MC=0.000532 8                              
+140XES G  NC=0.0001084 16$OC=1.273E-5 18                                        
+140XE  G 537.70    5    48   1 (M1(+E2))               0.0083 10                
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0071 9$LC=0.00095 7$MC=0.000193 12                               
+140XES G  NC=4.0E-5 3$OC=4.9E-6 5                                               
+140XE  L 1983.33    6 8+                                                    A   
+140XEX L XREF=BDF                                                               
+140XE cL J$E2 |g to 6+                                                          
+140XE  G 566.64    5    100    E2                      0.00638                  
+140XEF G FLAG=ag                                                                
+140XES G  KC=0.00543 8$LC=0.000764 11$MC=0.0001560 22                           
+140XES G  NC=3.20E-5 5$OC=3.87E-6 6                                             
+140XE  L 2184.53    6 7-                                                    B   
+140XEX L XREF=BDF                                                               
 140XE cL J$E2 |g to 5-; E1 |g to 6+; |g to 8+                                   
-140XE  G 201.3     2    57.14  [E1]                    0.0303                   
-140XES G KC=0.0261 4$LC=0.00333 5$MC=0.000671 10$NC+=0.0001544 22               
-140XES G NC=0.0001376 20$OC=1.675E-5 24                                         
-140XE  G 412.9     2    16.67  E2                      0.01557                  
-140XES G KC=0.01307 19$LC=0.00200 3$MC=0.000410 6$NC+=9.36E-5 14                
-140XES G NC=8.37E-5 12$OC=9.90E-6 14                                            
+140XE  G 413.20    7    19.6 14E2                      0.01554                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.01304 19$LC=0.00199 3$MC=0.000409 6                              
+140XES G  NC=8.35E-5 12$OC=9.87E-6 14                                           
 140XE cG M$deduced in SF decay: E2,M2 for this |g, M2 excluded by non-observance
 140XE2cG of T{-1/2}>10 ns for the octupole band                                 
-140XE  G 767.6     2    100.0  E1                      1.15E-3                  
-140XES G KC=0.001000 14$LC=0.0001219 17$MC=2.45E-5 4$NC+=5.71E-6 8              
-140XES G NC=5.07E-6 8$OC=6.34E-7 9                                              
-140XE cG $|DJ=1, E1 from angular correlation and polarization in SF decay       
-140XE2cG (2003Ur02)                                                             
-140XE  L 2255.80   22                                                       D   
+140XE  G 767.92    5    100.0 2 E1                     1.15E-3                  
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.000999 14$LC=0.0001218 17$MC=2.45E-5 4                           
+140XES G  NC=5.07E-6 7$OC=6.33E-7 9                                             
+140XE  L 2256.51    6 8+                                                    E   
+140XEX L XREF=BF                                                                
+140XE  G 273.24    6    29   1 (M1+E2)                 0.0543 25                
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0455 10$LC=0.0070 13$MC=0.0014 3                                 
+140XES G  NC=0.00029 6$OC=3.5E-5 5                                              
+140XE  G 302.22    9    23   1 (M1+E2)                 0.0404 8                 
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0340 7$LC=0.0051 7$MC=0.00104 15                                 
+140XES G  NC=0.00021 3$OC=2.55E-5 23                                            
+140XE  G 530.55    12   71   2 (E2)                    0.00762                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00647 9$LC=0.000925 13$MC=0.000189 3                             
+140XES G  NC=3.87E-5 6$OC=4.66E-6 7                                             
+140XE  G 839.79    7    100  2 E2                      0.00240                  
+140XEF G FL=1416.67                                                             
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.00206 3$LC=0.000270 4$MC=5.48E-5 8                               
+140XES G  NC=1.130E-5 16$OC=1.393E-6 20                                         
+140XE  L 2282.1     8 (4)                                                   D   
 140XEX L XREF=B                                                                 
-140XE  G      272.8 7                                                           
-140XE  G 301.8     2    19.23                                                   
-140XE  G 530.3     2    25.00                                                   
-140XE  G 839.0     2    100.0                                                   
-140XE  L 2588.2     3                                                       C   
+140XE cL J$|DJ=1 D |g to 3+                                                     
+140XE  G 769.1       100     10 D(+Q)                                           
+140XEF G FLAG=eaf                                                               
+140XE cG M$(M1+E2) not adopted (see general disagreement comment)               
+140XE  G 977.8       71      6 D                                                
+140XEF G FLAG=eaf                                                               
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 2488.9     7 (6)                                                   D   
 140XEX L XREF=B                                                                 
-140XE  G 605.3     2    93.18                                                   
-140XE  G 634.1     2    100.0                                                   
-140XE  L     2589.9 3 10+                                                   B   
-140XEX L XREF=B                                                                 
-140XE cL J$|DJ=2 rotational band with definite J|p                              
-140XE  G 606.9     2    100    [E2]                    0.00533                  
-140XES G KC=0.00454 7$LC=0.000630 9$MC=0.0001284 18$NC+=2.96E-5 5               
-140XES G NC=2.64E-5 4$OC=3.20E-6 5                                              
-140XE  L     2735.9 3 9-                                                    A   
-140XEX L XREF=B                                                                 
-140XE cL J$E1 |g to 10+ and membership in band                                  
-140XE  G 551.7     2    100.0  [E2]                    0.00686                  
-140XES G KC=0.00582 9$LC=0.000825 12$MC=0.0001685 24$NC+=3.87E-5 6              
-140XES G NC=3.46E-5 5$OC=4.17E-6 6                                              
-140XE  G 752.7     2    42.86  E1                      1.20E-3                  
-140XES G KC=0.001041 15$LC=0.0001270 18$MC=2.56E-5 4$NC+=5.94E-6 9              
-140XES G NC=5.28E-6 8$OC=6.60E-7 10                                             
-140XE cG $|DJ=1, E1 from angular correlation and polarization in SF decay       
-140XE  L     2774.6 5                                                       D   
-140XEX L XREF=B                                                                 
-140XE  G      820.7 5   100                                                     
-140XE  L     2932.6 3                                                           
-140XEX L XREF=B                                                                 
-140XE  G 949.6     2    100.0                                                   
-140XE  L 3158.0     4                                                       C   
-140XEX L XREF=B                                                                 
-140XE  G 383.9                                                                  
-140XE  G 569.8     2                                                            
-140XE  L 3246.1     3 11-                                                   A   
-140XEX L XREF=B                                                                 
-140XE cL J$|DJ=2 rotational band with definite J|p                              
-140XE  G 313.5     2    25.42                                                   
-140XEF G FL=2932.6                                                              
-140XE  G 510.1     2    100.0  [E2]                    0.00849                  
-140XES G KC=0.00719 11$LC=0.001038 15$MC=0.000212 3$NC+=4.87E-5 7               
-140XES G NC=4.35E-5 7$OC=5.22E-6 8                                              
-140XE  G 655.8                 [E1]                    1.60E-3                  
-140XES G KC=0.001392 20$LC=0.0001705 24$MC=3.43E-5 5$NC+=7.98E-6 12             
-140XES G NC=7.09E-6 10$OC=8.84E-7 13                                            
-140XE  L     3269.2 4(12+)                                                  B   
-140XEX L XREF=B                                                                 
-140XE  G     679.3 2    100                                                     
-140XEX G FL=2589.9                                                              
-140XE  L     3282.2 8                                                           
-140XEX L XREF=B                                                                 
-140XE  G      692.1                                                             
-140XE  G      694.1                                                             
-140XE  L 3727.9     4                                                       C   
-140XEX L XREF=B                                                                 
-140XE  G     569.9 2    100                                                     
-140XE  L 3811.7     4(13-)                                                  A   
-140XEX L XREF=B                                                                 
-140XE  G 543.3                                                                  
-140XE  G     565.6 2    100                                                     
-140XE  L 3997.3     5(14+)                                                  B   
-140XEX L XREF=B                                                                 
-140XE  G     728.1 2    100                                                     
-140XE  L 4432.0     4(15)                                                   A   
-140XEX L XREF=B                                                                 
-140XE  G    620.3   2   100                                                     
-140XE  L     4743.9 5(16+)                                                  B   
-140XEX L XREF=B                                                                 
-140XE  G     746.6 2    100                                                     
-140XE  L 5164.6     5(17)                                                   A   
-140XEX L XREF=B                                                                 
-140XE  G 732.6     2    100.0                                                   
-140XE  L     5503.6 5(18+)                                                  B   
-140XEX L XREF=B                                                                 
-140XE  G 759.7     2    100.0                                                   
+140XE cL J$(E2) |g to (4) and |DJ=1 |g to 5+                                    
+140XE  G 206.7       26      LT(E2)                    0.1437                  ?
+140XEF G FLAG=eaf                                                               
+140XES G  KC=0.1142 16$LC=0.0235 4$MC=0.00492 7                                 
+140XES G  NC=0.000990 14$OC=0.0001093 16                                        
+140XE  G 717.7       34      5  D(+Q)                                           
+140XEF G FLAG=eaf                                                               
+140XE cG M$(M1+E2) not adopted (see general disagreement comment)               
+140XE  G 915.9       100     5  D                                               
+140XEF G FLAG=eaf                                                               
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 2588.86    7  9+                                                   C   
+140XEX L XREF=BF                                                                
+140XE cL J$E2 |g to 7+                                                          
+140XE  G 605.0     3    71    6(M1+E2)                 0.0062 9                 
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.0053 8$LC=0.00070 7$MC=0.000141 12                               
+140XES G  NC=2.9E-5 3$OC=3.6E-6 4                                               
+140XE  G 634.50    5    100   2E2                      0.00475                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00405 6$LC=0.000557 8$MC=0.0001135 16                            
+140XES G  NC=2.33E-5 4$OC=2.84E-6 4                                             
+140XE  L 2590.59    7 10+                                                   A   
+140XEX L XREF=BDF                                                               
+140XE cL J$E2 |g to 8+                                                          
+140XE  G 607.25    5    100    E2                      0.00532                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00453 7$LC=0.000629 9$MC=0.0001282 18                            
+140XES G  NC=2.63E-5 4$OC=3.19E-6 5                                             
+140XE  L 2736.12    6 9-                                                    B   
+140XEX L XREF=BDF                                                               
+140XE cL J$E1(+M2) |g to 8+                                                     
+140XE  G 479.55    8 30.8    13(E1)                    0.00325                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00281 4$LC=0.000348 5$MC=7.02E-5 10                              
+140XES G  NC=1.447E-5 21$OC=1.80E-6 3                                           
+140XE  G 551.64    5    100  5 [E2]                    0.00686                  
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.00583 9$LC=0.000826 12$MC=0.0001685 24                           
+140XES G  NC=3.46E-5 5$OC=4.17E-6 6                                             
+140XE  G 752.85    8    77   2 E1(+M2)   +0.007  14    1.20E-32                 
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.001041 15$LC=0.0001270 19$MC=2.56E-5 4                           
+140XES G  NC=5.28E-6 8$OC=6.60E-7 10                                            
+140XE  L 2775.07    9 (8)                                                   D   
+140XEX L XREF=BF                                                                
+140XE cL J$D(+Q) |g to 7+                                                       
+140XE  G 286.4           8   LT(E2)                    0.0486                  ?
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0399 6$LC=0.00695 10$MC=0.001440 21                              
+140XES G  NC=0.000292 4$OC=3.34E-5 5                                            
+140XE  G 820.67     7   100     D(+Q)                                           
+140XEF G FLAG=a                                                                 
+140XE cG M,MR$contradictorily assigned in {+252}Cf decay dataset as             
+140XE2cG (M1+E2) with |d=+0.21 {I11} or or +3.9 {I15} (2017Na15), and           
+140XE2cG (E1) (2016Hu10), neither of which being adopted here (see general      
+140XE2cG disagreement comment)                                                  
+140XE  L 2933.11    8                                                           
+140XEX L XREF=BF                                                                
+140XE  G 197.8     2 33      11                                                 
+140XEF G FL=2736.12                                                             
+140XEF G FLAG=d                                                                 
+140XE cG E$poor fit (E|g differs by |DE(levels) by more than 4|s)               
+140XE  G 949.70    6 100     11                                                 
+140XEF G FLAG=d                                                                 
+140XE  L 2965.63   11  10+                                                  E   
+140XEX L XREF=BF                                                                
+140XE cL J$E2 |g to 8+                                                          
+140XE  G 376.8     2 100     7 (M1)                    0.0226                   
+140XEF G FL=2588.86                                                             
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0195 3$LC=0.00249 4$MC=0.000505 7                                
+140XES G  NC=0.0001045 15$OC=1.311E-5 19                                        
+140XE  G 709.40    15 34     LT(E2)                    0.00359                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00307 5$LC=0.000414 6$MC=8.41E-5 12                              
+140XES G  NC=1.731E-5 25$OC=2.12E-6 3                                           
+140XE  G 981.9     2  34     LTE2                      1.69E-3                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.001453 21$LC=0.000187 3$MC=3.78E-5 6                             
+140XES G  NC=7.80E-6 11$OC=9.67E-7 14                                           
+140XE  L 3159.61   15 (10)                                                  D   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (8)                                                       
+140XE  G 384.45    15 20     1 (E2)                    0.0193                   
+140XEF G FLAG=af                                                                
+140XES G  KC=0.01613 23$LC=0.00252 4$MC=0.000518 8                              
+140XES G  NC=0.0001057 15$OC=1.241E-5 18                                        
+140XE  G 570.6       100     3  D                                               
+140XEF G FL=2588.86                                                             
+140XEF G FLAG=af                                                                
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 3246.41    8 11-                                                   B   
+140XEX L XREF=BF                                                                
+140XE cL J$E2 |g to 9-                                                          
+140XE  G 280.92    21 10     1 (E1)                    0.01235                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.01067 15$LC=0.001345 19$MC=0.000271 4                            
+140XES G  NC=5.58E-5 8$OC=6.85E-6 10                                            
+140XE  G 313.3     2  10     1                                                  
+140XEF G FL=2933.11                                                             
+140XEF G FLAG=a                                                                 
+140XE  G 510.30    6  100    3 E2                      0.00848                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00719 10$LC=0.001037 15$MC=0.000212 3                            
+140XES G  NC=4.34E-5 6$OC=5.21E-6 8                                             
+140XE  G 655.3     3   3     LT(E1)                    1.61E-3                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.001394 20$LC=0.0001708 24$MC=3.44E-5 5                           
+140XES G  NC=7.10E-6 10$OC=8.86E-7 13                                           
+140XE  L 3269.72    9 12+                                                   A   
+140XEX L XREF=BDF                                                               
+140XE cL J$E2 |g to 10+                                                         
+140XE  G 679.11    5    100    E2                      0.00400                  
+140XEX G FL=2590.59                                                             
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00342 5$LC=0.000464 7$MC=9.44E-5 14                              
+140XES G  NC=1.94E-5 3$OC=2.37E-6 4                                             
+140XE  L 3283.12    8 (11+)                                                 C   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to 9+                                                        
+140XE  G 350.0     4 13      6                                                  
+140XEF G FLAG=a                                                                 
+140XE  G 692.6     1 81      13(M1+E2)                 0.0044 7                 
+140XEF G FL=2590.59                                                             
+140XEF G FLAG=af                                                                
+140XES G  KC=0.0038 6$LC=0.00049 6$MC=0.000100 11                               
+140XES G  NC=2.06E-5 23$OC=2.6E-6 4                                             
+140XE  G 694.26    6 100     13(E2)                    0.00378                  
+140XEF G FL=2588.86                                                             
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00324 5$LC=0.000438 7$MC=8.91E-5 13                              
+140XES G  NC=1.83E-5 3$OC=2.24E-6 4                                             
+140XE  L 3704.3     4                                                       E   
+140XEX L XREF=F                                                                 
+140XE  G 738.7     3 100                                                        
+140XE  L 3729.68   12 (12)                                                  D   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (10)                                                      
+140XE  G 446.6     1  100    9  D                                               
+140XEF G FLAG=af                                                                
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  G 569.9     2  57     11(E2)                    0.00629                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00535 8$LC=0.000752 11$MC=0.0001534 22                           
+140XES G  NC=3.15E-5 5$OC=3.80E-6 6                                             
+140XE  L 3812.67   11(13-)                                                  B   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to 11-                                                       
+140XE  G 543.0     3  8      4                                                  
+140XEF G FLAG=d                                                                 
+140XE  G 566.25    7  100    12(E2)                    0.00639                  
+140XEF G FLAG=af                                                                
+140XES G  KC=0.00544 8$LC=0.000766 11$MC=0.0001563 22                           
+140XES G  NC=3.21E-5 5$OC=3.87E-6 6                                             
+140XE  L 3997.97   11 14+                                                   A   
+140XEX L XREF=BF                                                                
+140XE cL J$E2 |g to 12+                                                         
+140XE  G 728.25    6  100      E2                      0.00337                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00288 4$LC=0.000387 6$MC=7.86E-5 11                              
+140XES G  NC=1.617E-5 23$OC=1.98E-6 3                                           
+140XE  L 4125.67   12 (13+)                                                 C   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (11+)                                                     
+140XE  G 842.6     1 100     7 (E2)                    0.00238                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00205 3$LC=0.000268 4$MC=5.44E-5 8                               
+140XES G  NC=1.121E-5 16$OC=1.382E-6 20                                         
+140XE  G 855.5     3 27      4 (M1+E2)                 0.0027 4                 
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.0023 4$LC=0.00029 4$MC=5.9E-5 8                                  
+140XES G  NC=1.23E-5 15$OC=1.54E-6 21                                           
+140XE  L 4433.87   15(15-)                                                  B   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (13-)                                                     
+140XE  G 621.2     1    100    (E2)                    0.00501                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00428 6$LC=0.000591 9$MC=0.0001203 17                            
+140XES G  NC=2.47E-5 4$OC=3.00E-6 5                                             
+140XE  L 4744.57   23(16+)                                                  A   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to 14+                                                       
+140XE  G 746.6     2    100    (E2)                    0.00317                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00272 4$LC=0.000363 5$MC=7.37E-5 11                              
+140XES G  NC=1.517E-5 22$OC=1.86E-6 3                                           
+140XE  L 5166.67   17(17-)                                                  B   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (15-)                                                     
+140XE  G 732.80    8    100    (E2)                    0.00331                  
+140XEF G FLAG=f                                                                 
+140XES G  KC=0.00284 4$LC=0.000380 6$MC=7.73E-5 11                              
+140XES G  NC=1.591E-5 23$OC=1.95E-6 3                                           
+140XE  L 5504.8     4(18+)                                                  A   
+140XEX L XREF=BF                                                                
+140XE cL J$(E2) |g to (16+)                                                     
+140XE  G 760.22    24   100    (E2)                    0.00303                  
+140XEF G FLAG=a                                                                 
+140XES G  KC=0.00260 4$LC=0.000346 5$MC=7.03E-5 10                              
+140XES G  NC=1.449E-5 21$OC=1.778E-6 25                                         
                                                                                 
-140XE    140I B- DECAY                 1999LI18                  07NDS    200707
-140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 108,1287 (2007)$CUT=1-Feb-2006$            
+140XE    140I B- DECAY                 1999LI18                  18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140XE c  1999Li18:                                                              
 140XE c  Activity: n-induced fission product, mass separated, doubly-charged    
 140XE2c  beam.                                                                  
@@ -214,31 +463,32 @@
 140XE c  Measured: |g (1985RoZR,1971Kr22), delayed neutrons (1980Al15,1975Is03, 
 140XE2c  1974Kr21,1973To16).                                                    
 140XE c  Others: 1976Ah01, 1970Wi16, 1970HeZH, 1969ScZY                         
-140XE CL BAND(a)$GS BAND                                                        
-140XE CL BAND(b)$3- OCTUPOLE BAND                                               
-140XE cL J$From Adopted Levels (same values as from 1999Li18)                   
-140XE cL T$From 1999Li18, except where noted                                    
-140XE cL T(C)$From Adopted Levels                                               
 140XE cB E$av E|b=2610 from analysis of 1982Al01                                
 140XE cB $1999Li18 observed significant |b{+-} from {+140}I g.s. to {+140}Xe    
 140XE2cB 2+, 4+, and 6+ levels (see comment in {+140}I Adopted Levels). They    
 140XE2cB also stated that the relatively strong |b{+-} transitions observed to  
 140XE2cB the 3- and 5- states are thus of the allowed Gamow-Teller type         
-140XE cB $The decay scheme is incomplete                                        
+140XE cB $The decay scheme is incomplete, reason for which limits were adopted  
+140XE2CB for the IB- and LOGFT values                                           
+140XE CG E,RI$FROM 1999LI18, except where noted                                 
 140XE cG E(A)$Transition feeding 376 level; used as gate in the half-life       
 140XE2cG determination                                                          
 140XE cG E(B)$Transition feeding 678 level used as gate in the half-life        
 140XE2cG determination                                                          
-140XE cG $B(E2)|_(W.u.): Some of the B(E2)|_(W.u.) differ from, but are         
-140XE2cG consistent with, the values in adopted dataset                         
-140I   P 0.0         (4-)              0.86 S    4              8720      SY    
-140I  cP QP$|DQ(g.s.)=210 based on syst (2003Au03)                              
+140XE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+140XE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
+140XE2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140XE cL J$From Adopted Levels                                                  
+140XE cL T$From 1999Li18 using fast timing method, except where noted           
+140XE cL T(C)$From Adopted Levels                                               
+140XE CL BAND(a)$GS BAND                                                        
+140XE CL BAND(b)$3- OCTUPOLE BAND                                               
+140I   P 0.0         (4-)              0.86 S    4              9380      12    
 140I  cP E,J,T$from {+140}I Adopted Levels                                      
 140I  cP J$deduced by 1999Li18 (see comment in {+140}I Adopted Levels)          
-140XE  N 0.9979    11          1.0       1.0                                    
-140XE PN                                                                     3  
-140XE cN NR$I(|g+ce)(376|g)=100%. The normalization resulted from a slightly    
-140XE2cN different |a value used here, compared to the one in 1999Li18          
+140XE  N 1.00                      1.00                                         
+140XE PN                                                                     4  
+140XE cN NR$I(|g+ce)(376|g)=100%.                                               
 140XE  G 927                                                                A   
 140XE  G 998                                                                B   
 140XE  G 1049                                                               B   
@@ -250,245 +500,597 @@
 140XE  L 0.0         0+                13.60 S   10                         C   
 140XE2 L %B-=100                                                                
 140XEF L FLAG=a                                                                 
-140XE  L 376.658   152+                70.5 PS   22                         a   
+140XE  L 376.658   152+                70.5 PS   20                         a   
+140XEF L FLAG=C                                                                 
 140XE cL J$same in 1999Li18 (E2 |g to 0+)                                       
-140XE  B             27      LT             8.1  GT                          1U 
-140XES B EAV=3.74E3 10                                                          
-140XE  G 376.657   1598.2    1 E2                      0.0205                   
+140XE cL T$70.5 ps {I22} in 1999Li18                                            
+140XE  B             27      LT             8.3  GT                          1U 
+140XES B EAV=4048.9 57                                                          
+140XE  G 376.657   1598.0    1 E2                      0.0205                   
 140XE2 G EKC=0.018 1 (1999Li18)                                                 
-140XES G KC=0.01714 24$LC=0.00270 4$MC=0.000555 8$NC+=0.0001263 18              
-140XES G NC=0.0001131 16$OC=1.326E-5 19                                         
+140XE CG RI$98.2 1 (1999LI18) ADJUSTED FOR A SLIGHTLY DIFFERENT TOTAL CONVERSION
+140XE2CG COEFFICIENT VALUE                                                      
 140XE cG E$from 1979Bo26. Others: 377.1 {I4} (1971Kr22), 377.1 (1985RoZR)       
 140XE cG M$|a(K)exp slightly favors E2                                          
-140XEB G BE2W=24.9 8 (1999Li18)                                                 
-140XE  L 834.288   254+                15.8 PS   34                         a   
+140XES G  KC=0.01714 24$LC=0.00270 4$MC=0.000555 8                              
+140XES G  NC=0.0001131 16$OC=1.326E-5 19                                        
+140XE  L 834.288   254+                14.2 PS   23                         a   
+140XEF L FLAG=C                                                                 
 140XE cL J$same in 1999Li18 (E2 |g to 2+)                                       
-140XE  B             39      LT             5.6  GT                             
-140XES B EAV=3532 99                                                            
+140XE cL T$15.8 ps {I34} in 1999Li18                                            
+140XE  B             39      LT             5.7  GT                             
+140XES B EAV=3841.0 57                                                          
 140XE  G 457.630   1968      4 E2                      0.01154                  
 140XE2 G EKC=0.0085 5 (1999Li18)                                                
-140XES G KC=0.00973 14$LC=0.001444 21$MC=0.000296 5$NC+=6.77E-5 10              
-140XES G NC=6.05E-5 9$OC=7.21E-6 10                                             
 140XE cG E$from 1979Bo26. Others: 457.7 {I2} (1985RoZR,1971Kr22)                
 140XE cG M$from |a(K)exp; the theoretical |a(K) values are mistakenly listed    
 140XE2cG in Table 1 of 1999Li18 - should be interchanged                        
-140XEB G BE2W=40 9 (1999Li18)                                                   
+140XES G  KC=0.00973 14$LC=0.001444 21$MC=0.000296 5                            
+140XES G  NC=6.05E-5 9$OC=7.21E-6 10                                            
 140XE  L 1416.7     86+                8.6 PS    LT                         a   
 140XE cL J$same in 1999Li18 (E2 |g to 4+)                                       
-140XE  B             8.0     LT             8.2  GT                          1U 
-140XES B EAV=3.24E3 10                                                          
+140XE  B             8.0     LT             8.5  GT                          1U 
+140XES B EAV=3555.1 57                                                          
 140XE  G 582.4       9.3     6 E2                      0.00593                  
 140XE2 G EKC=0.0046 14 (1999Li18)                                               
-140XES G KC=0.00505 7$LC=0.000707 10$MC=0.0001442 21$NC+=3.32E-5 5              
-140XES G NC=2.96E-5 5$OC=3.58E-6 5                                              
 140XE cG M$from a(K)exp                                                         
-140XEB G BE2W>19.7 (1999Li18)                                                   
+140XES G  KC=0.00505 7$LC=0.000707 10$MC=0.0001442 21                           
+140XES G  NC=2.96E-5 5$OC=3.58E-6 5                                             
 140XE  L 1513.2     73-                7.7 PS    LT                         b   
 140XE cL J$3-,4- based on 1999Li18 data (M1,E2 |g from 5-); 3- from 1999Li18    
 140XE2cL (but no arguments to exclude M1 |g from 5-)                            
-140XE  B             5.4     LT             6.3  GT                             
-140XES B EAV=3213 99                                                            
-140XE  G 678.7       1.7     2 [E1]                    1.49E-3                  
-140XES G KC=0.001293 19$LC=0.0001582 23$MC=3.19E-5 5$NC+=7.40E-6 11             
-140XES G NC=6.58E-6 10$OC=8.21E-7 12                                            
-140XEB G BE1W>2.91E-5 (1999Li18)                                                
-140XE  G 1136.7      4.4     5 [E1]                    5.48E-4                  
-140XES G KC=0.000469 7$LC=5.64E-5 8$MC=1.135E-5 16$NC+=1.144E-5 16              
-140XES G NC=2.35E-6 4$OC=2.95E-7 5$IPC=8.80E-6 13                               
-140XEB G BE1W>1.58E-5 (1999Li18)                                                
+140XE  B             5.4     LT             6.4  GT                             
+140XES B EAV=3522.8 57                                                          
+140XE  G 678.7       1.7     2 (E1)                    1.49E-3                  
+140XES G  KC=0.001293 19$LC=0.0001582 23$MC=3.19E-5 5                           
+140XES G  NC=6.58E-6 10$OC=8.21E-7 12                                           
+140XE  G 1136.7      4.4     5 (E1)                    5.48E-4                  
+140XES G  KC=0.000469 7$LC=5.64E-5 8$MC=1.135E-5 16                             
+140XES G  NC=2.35E-6 4$OC=2.95E-7 5$IPC=8.80E-6 13                              
 140XE  L 1771.7     75-                11.4 PS   29                         b   
 140XE cL J$same in 1999Li18 (E1 |g's to 4+ and 6+)                              
-140XE  B             20.9    LT             5.6  GT                             
-140XES B EAV=3091 99                                                            
-140XE  G 258.6       0.7     1 [E2]                    0.0678                   
+140XE  B             20.9    LT             5.8  GT                             
+140XES B EAV=3401.5 57                                                          
+140XE  G 258.6       0.7     1  E2                     0.0678                   
 140XE2 G EKC=0.078 7 (1999Li18)                                                 
-140XES G KC=0.0552 8$LC=0.01008 15$MC=0.00209 3$NC+=0.000471 7                  
-140XES G NC=0.000423 6$OC=4.79E-5 7                                             
 140XE cG M$M1,E2 from |a(K)exp; |g from 5- to 3-                                
-140XEB G BE2W=37 10 (1999Li18)                                                  
+140XES G  KC=0.0552 8$LC=0.01008 15$MC=0.00209 3                                
+140XES G  NC=0.000423 6$OC=4.79E-5 7                                            
 140XE  G 355.0       1.3     1 E1                      0.00676                  
 140XE2 G EKC LT 0.007 (1999Li18)                                                
-140XES G KC=0.00585 9$LC=0.000731 11$MC=0.0001474 21$NC+=3.41E-5 5              
-140XES G NC=3.04E-5 5$OC=3.75E-6 6                                              
 140XE cG M$from a(K)exp                                                         
-140XEB G BE1W=3.1E-5 8 (1999Li18)                                               
+140XES G  KC=0.00585 9$LC=0.000731 11$MC=0.0001474 21                           
+140XES G  NC=3.04E-5 5$OC=3.75E-6 6                                             
 140XE  G 937.4       18.8    11E1                      7.74E-4                  
 140XE2 G EKC=0.00057 20 (1999Li18)                                              
-140XES G KC=0.000673 10$LC=8.14E-5 12$MC=1.639E-5 23$NC+=3.81E-6 6              
-140XES G NC=3.39E-6 5$OC=4.24E-7 6                                              
 140XE cG M$from a(K)exp                                                         
-140XEB G BE1W=2.4E-5 6 (1999Li18)                                               
+140XES G  KC=0.000673 10$LC=8.14E-5 12$MC=1.639E-5 23                           
+140XES G  NC=3.39E-6 5$OC=4.24E-7 6                                             
                                                                                 
-140XE    252CF SF DECAY                1997HA64                  07NDS    200707
-140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 108,1287 (2007)$CUT=1-Feb-2006$            
-252CF  P 0            0+               2.645 Y   8                              
-252CF cP $From 2005Ni22                                                         
-140XE c  Includes {+248}Cm SF decay (see 1999Ak02 for {+248}Cm parent)          
+140XE    248CM SF DECAY                2016UR01,2003UR02,1996BE0618NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
+140XE c  2016Ur01 and 2003Ur02 compiled for XUNDL compilation by J. Chen (NSCL, 
+140XE2c  MSU) and B. Singh (McMaster) respectively                              
+140XE c  2016Ur01: the {+248}Cm source was made of potassium chloride mixed with
+140XE2c  5 mg of curium oxide. Prompt |g rays following spontaneous fission of  
+140XE3c  {+248}Cm were detected with the EUROGAM2 array in Strasbourg,          
+140XE4c  consisting of 52 large Ge detectors including 24 four-crystal CLOVER   
+140XE5c  detectors and X rays and low-energy |g rays were detected with four    
+140XE6c  LEPS detectors. Measured E|g, I|g, |g|g-coin, |g|g|g-coin, |g|g(|q).   
+140XE7c  Deduced levels, J, |p, bands, mixing ratios. Comparisons with          
+140XE8c  shell-model calculations.                                              
 140XE c  2003Ur02: {+248}Cm SF decay, EUROGAM2 with 4 LEPs and 52 Compton       
 140XE2c  suppressed Ge detectors, including 24 clover detectors used as Compton 
 140XE3c  polarimeters. Measured E|g, I|g, |g|g|g, |g|g(|q), polarization.       
 140XE4c  Observed coincidence with transition in {+102-106}Mo.                  
-140XE c  1997Ha64: {+252}Cf SF decay, measured |g|g|g, x|g|g. Studied correlated
-140XE2c  pairs with no n emission and in ternary fission. Level scheme given in 
-140XE3c  1997Ha64 apparently based on earlier results (1993Bu12,1992Zh42)       
-140XE c  1996Be06: {+248}Cm SF decay: EUROGAM with 5 LEPs, 45 Compton suppressed
+140XE c  1996Be06: {+248}Cm SF decay, EUROGAM with 5 LEPs, 45 Compton suppressed
 140XE2c  Ge detectors. Measured |g|g|g, x|g|g. Observed coincidence with        
 140XE3c  transition in {+106}Mo.                                                
-140XE c  1993Bu12,1992Zh42: {+252}Cf SF decay, measured |g, |g|g                
-140XE c  1980ChZM: {+254}Cf SF decay, measured |g, |g(t)                        
-140XE c  1971Ch44: {+252}Cf SF decay, measured |g                               
-140XE cL E$From 1997Ha64, except where noted                                    
-140XE cL E(E)$From 1996Be06                                                     
-140XE cL E(F)$From 2003Ur02                                                     
-140XE CL BAND(A)$3- OCTUPOLE BAND (1996BE06,1997HA64,2003UR02)                  
-140XE CL BAND(B)$GS BAND (1996BE06,1997HA64,2003UR02)                           
-140XE CL BAND(C)$BAND C (1996BE06,1997HA64)                                     
-140XE CL BAND(D)$BAND ^D (1996BE06,1997HA64)                                    
-140XE cL J$From 2003Ur02, except as noted                                       
-140XE cL J(J)$From 1997Ha64                                                     
-140XE cL T(I)$From 1980ChZM                                                     
+140XE c  Most data and level scheme is from 2016Ur01 (updating results from     
+140XE2c  previous articles                                                      
+140XE c  Unless otherwise specified data are from 2016Ur01                      
+140XE c  There is disagreement as concerns the nature of some bands in this set 
+140XE2c  of SF decay data and the other set of SF decay data (see the           
+140XE2c  disagreement argument in {+252}Cf decay dataset)                       
+140XE c  $No possible normalization to absolute values of {+248}Cm SF decay     
+140XE cG E,RI$From 2016Ur01                                                     
+140XE cG M,MR$From measured |g|g(|q) (2016Ur01 and 2003Ur02) and polarization   
+140XE2cG (2003Ur02) combined with extra level scheme or theoretical arguments.  
+140XE2cG When no polarization information is available |DJ=2 transitions were   
+140XE2cG adopted as E2 while |DJ=1 transitions were adopted tentatively as (M1) 
+140XE2cG or (E1) depending on other arguments. Some stronger quadrupole         
+140XE2cG admixtures on dipole transitions can be adopted as M1+E2               
+140XE cG $Quoted values of A{-2} and A{-4} are determined from a spectrum being 
+140XE2cG a sum of |g spectra gated on lines in the cascade below the line of    
+140XE3cG interest (2016Ur01), unless otherwise noted.                           
+140XE cL E$From a least-squares fit to |g-ray energies.                         
+140XE cL J$As given in 2016Ur01, based on measured |g|g(|q).                    
+140XE cL J(X)$Levels not observed here but in {+252}Cf decay dataset as part    
+140XE2cL of band D (see the disagreement comment in the respective dataset)     
+140XE CL BAND(A)$Yrast band.                                                    
+140XE CL BAND(B)$3- octupole band.                                              
+140XE CL BAND(C)$Positive band based on 3+                                      
+140XE CL BAND(D)$Band based on J=(4).                                           
+140XE2cL Assigned as band referring to the work of 2016Ur01 by 2017Na15         
+140XE2cL ({+252}Cf Decay) in a discussion about its nature in contradiction     
+140XE2cL with 2016Hu10 ((see the disagreement comment in {+252}Cf Decay         
+140XE2cL dataset); no parity was adopted because of opposite assignments.       
+140XE2cL Only the energies of the last three levels                             
+140XE2cL and their decaying |g's were observed in this dataset by 2016Ur01.     
+140XE2cL All other data (all spins and first two level energies) are from       
+140XE2cL {+252}Cf Decay.                                                        
+140XE CL BAND(E)$band based on J=6+                                             
+248CM  P 0            0+               3.40E5 Y  4                              
+140XE PN                                                                     5  
+140XE  L 0.0          0+                                                    A   
+140XE  L 376.66     5 2+                                                    A   
+140XE  G 376.66    5 100     3 E2                                               
+140XE cG $A{-2}=+0.104 {I2}, A{-4}=+0.012 {I3}                                  
+140XE  L 834.46     7 4+                                                    A   
+140XE  G 457.78    5 87      3 E2                                               
+140XE cG $A{-2}=+0.104 {I5}, A{-4}=+0.007 {I7}.                                 
+140XE  L 1304.53    8 3+                                                    C   
+140XE  G 470.10    9 0.9     2 M1+E2     -0.11   2                              
+140XE cG $A{-2}=-0.045 {I13}, A{-4}=+0.003 {I22}                                
+140XE  G 927.90    9 2.6     2 M1+E2     +0.65   15                             
+140XE cG $A{-2}=+0.254 {I23}, A{-4}=+0.058 {I43} for 927.9|g-376.7|g cascade    
+140XExcG (2016Ur01).                                                            
+140XE  L 1416.83    8 6+                                                    A   
+140XE  G 582.44    5 54      2 E2                                               
+140XE cG $A{-2}=+0.103 {I5}, A{-4}=+0.022 {I8}. Other: A{-2}=+0.104 {I6},       
+140XE2cG A{-4}=+0.015 {I9} for 582.4|g-457.8|g cascade (2016Ur01)               
+140XE  L 1443.0     3                                                           
+140XE  G 1066.3    3 0.2     1                                                  
+140XE  L 1513.12   14 3-                                                    B   
+140XE  G 1136.52   15 1.2    2  (E1)                                            
+140XE cG M$|DJ=1 from |g|g(|q) (2003Ur02) adopted as (E1) as interband |D|p=yes 
+140XE2cG transition                                                             
+140XE cG $(1136)(377)(|q): A{-2}=-{ 0.11 {I2}}, A{-4}=-{ 0.06 {I4}} (2003Ur02)  
+140XE  L 1573.10    8 5+                                                    C   
+140XE  G 156.3     1 0.32    5                                                  
+140XE  G 268.60    6 0.9     1                                                  
+140XE  G 738.64    5 10.6    5 M1+E2     +0.51   2                              
+140XE cG $A{-2}=+0.189 {I5}, A{-4}=-0.017 {I8}. Other: A{-2}=+0.125 {I8},       
+140XE2cG A{-4}=-0.010 {I11} for 738.6|g-381.5|g cascade (2016Ur01)              
+140XE cG MR$also +50 {I2}                                                       
+140XE  L 1725.86    8 6+                                                    E   
+140XE  G 309.10    5 4.0     2 M1+E2     +0.48    4                             
+140XE cG $A{-2}=+0.204 {I5}, A{-4}=-0.012 {I8}                                  
+140XE  G 891.20    7 3.2     2                                                  
+140XE cG $A{-2}=+0.100 {I35}, A{-4}=+0.065 {I58}                                
+140XE  L 1771.50    8 5-                                                    B   
+140XE  G 258.5     2 0.2     1                                                  
+140XE  G 937.03    5 3.7     2 E1(+M2)   +0.02    2                             
+140XE cG $A{-2}=-0.062 {I14}, A{-4}=-0.005 {I23}                                
+140XE cG $(937)(413)(|q): A{-2}=-{ 0.05 {I2}}, A{-4}=-{ 0.07 {I3}},             
+140XE2cG $(937)(sum)(|q): A{-2}=-{ 0.10 {I3}}, A{-4}=+{ 0.02 {I4}} (2003Ur02)   
+140XE  L 1954.55    8 7+                                                    C   
+140XE  G 228.70    7 0.9     1                                                  
+140XE  G 381.48    5 8.2     4 E2                                               
+140XE cG $A{-2}=+0.126 {I5}, A{-4}=-0.009 {I8} for 381.5|g-738.6|g cascade      
+140XExcG (2016Ur01)                                                             
+140XE  G 537.70    5 4.1     2                                                  
+140XE  L 1983.48    9 8+                                                    A   
+140XE  G 566.64    5 35      1                                                  
+140XE cG $A{-2}=+0.100 {I4}, A{-4}=+0.017 {I7}                                  
+140XE  L 2184.70    8 7-                                                    B   
+140XE  G 413.20    7 1.5     1                                                  
+140XE  G 459.0     2 0.3     1                                                  
+140XE  G 767.92    5 5.0     2 E1(+M2)   +0.01    2                             
+140XE cG $A{-2}=-0.065 {I9}, A{-4}=-0.008 {I16}                                 
+140XE cG $(768)(552)(|q): A{-2}=-{ 0.04 {I3}}, A{-4}=-{ 0.02 {I1}},             
+140XE2cG (768)(sum)(|q): A{-2}=-{ 0.07 {I3}}, A{-4}=+{ 0.01 {I1}},              
+140XE3cG POL=+{ 0.08 {I4}} (2003Ur02)                                           
+140XE  L 2256.66    9 (8+)                                                  E   
+140XE  G 273.24    6 1.2     1                                                  
+140XE  G 302.22    9 0.5     1                                                  
+140XE  G 530.55    12 1.1    2                                                  
+140XE  G 839.79    7 1.5     2                                                  
+140XE  L 2282.2    14 (4)                                                   D  ?
+140XEF L FLAG=X                                                                 
+140XE  L 2489.2    15 (6)                                                   D  ?
+140XEF L FLAG=X                                                                 
+140XE  L 2589.06    9 9+                                                    C   
+140XE  G 332.5     2 0.2     1                                                  
+140XE  G 606.0     3 3       1                                                  
+140XE  G 634.50    5 5.9     4 E2                                               
+140XE cG $A{-2}=+0.099 {I13}, A{-4}=+0.037 {I22} for 634.5|g-381.5|g cascade    
+140XExcG (2016Ur01)                                                             
+140XE  L 2590.74    9 10+                                                   A   
+140XE  G 607.25    5 18      1                                                  
+140XE cG $A{-2}=+0.060 {I4}, A{-4}=+0.043 {I8}                                  
+140XE  L 2736.29    9 9-                                                    B   
+140XE  G 479.55    8 2.0     2                                                  
+140XE  G 551.64    5 5.1     3                                                  
+140XE  G 752.85    5 2.6     2 E1(+M2)   +0.007  14                             
+140XE cG $A{-2}=-0.066 {I11}, A{-4}=+0.016 {I17}                                
+140XE cG $(753)(510)(|q): A{-2}=-{ 0.07 {I2}}, A{-4}=-{ 0.01 {I3}},             
+140XE2cG (753)(sum)(|q): A{-2}=-{ 0.13 {I2}}, A{-4}=-{ 0.02 {I1}},              
+140XE3cG POL=+{ 0.16 {I8}} (2003Ur02)                                           
+140XE  L 2775.23   10  (8)                                                  D   
+140XE  G 820.68    7 1.6     2  D+Q                                             
+140XE cG M,MR$contradictorily assigned in {+252}Cf decay dataset as             
+140XE2cG (M1+E2) with |d=+0.21 {I11} or or +3.9 {I15} (2017Na15), and           
+140XE2cG (E1) (2016Hu10), neither of which being adopted here (see general      
+140XE2cG disagreement comment)                                                  
+140XE  L 2933.26   10 10                                                        
+140XE  G 197.8     2 0.3     1                                                  
+140XEF G FL=2736.29                                                             
+140XE cG E$poor fit.                                                            
+140XE  G 949.70    6 0.9     1                                                  
+140XE  L 2965.80   13 (10+)                                                 E   
+140XE  G 376.8     2 0.3     1                                                  
+140XE  G 709.40    15 0.7    2                                                  
+140XE  G 981.9     2 0.31    5                                                  
+140XE  L 3159.68   12 (10)                                                  D   
+140XE  G 384.45    15 0.3    1                                                  
+140XE  G 570.55    10 1.5    2                                                  
+140XE  L 3246.58   10 11-                                                   B   
+140XE  G 280.92    21 0.4    2                                                  
+140XE  G 313.3     2 0.3     1                                                  
+140XE  G 510.30    6 5.5     5                                                  
+140XE  G 655.3     3 0.7     1                                                  
+140XE cG $(656)(sum)(|q): A{-2}=-{ 0.11 {I3}}, A{-4}=+{ 0.01 {I4}} (2003Ur02)   
+140XE  L 3269.87   11 12+                                                   A   
+140XE  G 679.11    5 6.7     3                                                  
+140XE cG $A{-2}=+0.091 {I10}, A{-4}=-0.012 {I16}                                
+140XE  L 3283.30   10                                                       C   
+140XE  G 350.0     4 0.2     1                                                  
+140XE  G 692.6     1 1.3     2                                                  
+140XE  G 694.26    6 1.6     2                                                  
+140XE  L 3704.5     4                                                       E   
+140XE  G 738.7     3 0.2     1                                                  
+140XE  L 3729.83   13 (12)                                                  D   
+140XE  G 446.6     1 0.5     1                                                  
+140XE  G 569.9     2 0.3     2                                                  
+140XE  L 3812.83   12 (13-)                                                 B   
+140XE  G 543.0     3 0.2     1                                                  
+140XE  G 566.25    7 2.4     3                                                  
+140XE  L 3998.12   12 (14+)                                                 A   
+140XE  G 728.25    6 1.6     2 E2                                               
+140XE cG $A{-2}=+0.064 {I14}, A{-4}=-0.119 {I24}                                
+140XE  L 4125.85   14                                                       C   
+140XE  G 842.6     1 0.4     1                                                  
+140XE  G 855.5     3 0.2     1                                                  
+140XE  L 4434.04   16                                                       B   
+140XE  G 621.2     1 1.7     2                                                  
+140XE  L 4745.25   15 (16+)                                                 A   
+140XE  G 747.13    9 0.32    5                                                  
+140XE  L 5166.84   18                                                       B   
+140XE  G 732.80    8 0.9     1                                                  
+140XE  L 5505.5     3 (18+)                                                 A   
+140XE  G 760.22    24 0.17   4                                                  
+                                                                                
+140XE    252CF SF DECAY                2016HU10,1997HA64         18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
+140XE c  2016Hu10 and 2017Na15 compiled for XUNDL compilation by J. Chen        
+140XE2c  (NSCL, MSU)                                                            
+140XE c  2017Na15: A {+252}Cf source of 100 |mCi activity and 3 |mCi fission    
+140XE2c  activity was sandwiched between two 15 mg/cm{+2} Fe foils and placed at
+140XE3c  the center of the Gammasphere array of 101 Compton suppressed Ge       
+140XE4c  detectors for |g-ray detection. Measured E|g, I|g, |g|g-coin,          
+140XE5c  |g|g|g-coin, |g|g(|q). Deduced |g-ray multipolarities, mixing ratios.  
+140XE c  2016Hu10: The experiment was carried out at LBNL using a {+252}Cf      
+140XE2c  source sandwiched between two Fe foils of thickness of 10 mg/cm{+2}. |g
+140XE3c  rays were detected with the Gammasphere array of 101 Compton-suppressed
+140XE4c  Ge detectors. Measured E|g, I|g, |g|g-coin, |g|g|g-coin, |g|g(|q).     
+140XE5c  Deduced levels, J, |p, bands, |g-ray mixing ratios. Systematics of     
+140XE6c  neighboring nuclei. Comparisons with theoretical calculations.         
+140XE c  2010SmZZ: measured {+140}Xe-|g angular correlations                    
+140XE2c  for low-lying states using Gammasphere array (and Euroball for other   
+140XE2c  nuclides)                                                              
+140XE c  2009Go09: measured g factor of the first 2+ state                      
+140XE2c  by the method of correlation attenuations in randomly oriented magnetic
+140XE2c  fields (IPAC) using the Gammasphere array.                             
+140XE c  2005Ja12: measured angular momenta of ternary {+252}Cf fission         
+140XE2c  fragments                                                              
+140XE c  1997Ha64: measured |g|g|g, x|g|g. Studied correlated                   
+140XE2c  pairs with no n emission and in ternary fission. Level scheme given in 
+140XE3c  1997Ha64 apparently based on earlier results (1993Bu12,1992Zh42)       
+140XE c  1993Bu12,1992Zh42: measured |g, |g|g                                   
+140XE c  1980ChZM: measured |g, |g(t)                                           
+140XE c  1976Wo04: measured {+140}Xe-|g angular correlations                    
+140XE2c  for low-lying states using Ge(Li) detector                             
+140XE c  1971Ch44:  measured |g                                                 
 140XE cG $The data from {+252}Cf SF allow normalization of the relative I|g's   
 140XE2cG to per 100 parent decays.                                              
-140XE2cG Fewer relative I|g's were reported for {+248}Cm SF (with no possible   
-140XE2cG normalization to absolute values).                                     
-140XE cG $Normalization multiplier, 0.00046(7), to per 100 decays of {+252}Cf   
-140XE2cG parent: 0.0150(23) (per 100 {+252}Cf fissions, see footnote            
-140XE2cG 'I(377|g)...') \|*\ 0.03092(8) ({+252}Cf %SF, 2005Ni22)                
-140XE cG E$From 1997Ha64, except as noted                                       
-140XE cG E(E)$From 1996Be06                                                     
-140XE cG E(F)$From 2003Ur02                                                     
-140XE cG RI$Relative values for {+252}Cf SF (1997Ha64). For comparison, listed  
-140XE2cG in Comments are the relative I|g({+248}Cm SF)'s (1996Be06),            
-140XE2cG multiplied by 0.87 (ratio of I(457|g) from {+252}Cf to {+248}Cm)       
-140XE cG RI$I(377|g)=1.5, I(458|g)=1.29, with 15% uncertainty (|g/100 fissions) 
-140XExcG (1971Ch44)                                                             
-140XE cG RI(K)$I|g measured only in {+248}Cm SF, converted to {+252}Cf SF       
-140XE2cG (see 1996Be06, Table 1)                                                
-140XE cG M(G)$|DJ=1 transition from |g|g(|q) (2003Ur02)                         
-140XE cG M(g)$|DJ=1, E1 transition from |g|g(|q) and linear polarization        
-140XE2cG (2003Ur02)                                                             
-140XE cG M(h)$From 2003Ur02: this |g from 5- to daughter, and stretched D |g    
-140XE3cG from daughter to 2+, gives J=3 for daughter, thus E2,M2 for this |g;   
-140XE3cG M2 excluded by non-observance of T{-1/2}>10 ns for the octupole band   
-140XE3cG levels                                                                 
-140XE cG M(H)$From 2003Ur02: this |g from 7- to daughter, and stretched D |g    
-140XE3cG from daughter to 4+, gives J=5 for daughter, thus E2,M2 for this |g;   
-140XE3cG M2 excluded by non-observance of T{-1/2}>10 ns for the octupole band   
-140XE3cG levels                                                                 
+140XE cG $Normalization multiplier: 0.00046 {I7}, from %I(377|g)=1.5 {I15%}     
+140XE2cG (1971Ch44) multiplied by %SF({+252}Cf)=3.092 {I8} (2005Ni22)           
+140XE cG M$As given in 2016Hu10 based on measured |g|g(|q), band structures and 
+140XE2cG assignments in 2016Ur01. |DJ=2 transitions were adopted as E2          
+140XE2cG (in some situations tentatively as considered by 2016Hu10) while       
+140XE2cG |DJ=1 transitions were adopted tentatively as (M1) or (E1) depending on
+140XE2cG other arguments. Some stronger quadrupole admixtures on dipole         
+140XE2cG transitions can qualify as M1+E2 (unless they are tentative in         
+140XE2cG 2016Hu10)                                                              
+140XE cG MR$Deduced by 2016Hu10 based on measured |g|g(|q) unless otherwise     
+140XE2cG noted                                                                  
+140XE cL $Disagreement comment:                                                 
+140XE2cL Although there is a general good agreement in between the              
+140XE2cL experimental work of 2016Ur01 (see {+248}Cm SF decay), 2016Hu10, and   
+140XE2cL 2017Na15 (same group of authors as 2016Ur01) there is disagreement     
+140XE2cL as concern the parity of band D leading to quite different             
+140XE2cL theoretical interpretations. Thus while 2016Ur01 argue for the |g      
+140XE2cL collectivity of band C and D (with |p=+ assigned for band C and no     
+140XE2cL parity assigned for band D), 2016Hu10 later argue for s=|+1 doublet    
+140XE2cL octupole bands based essentially on assigned |p=- for band D.          
+140XE2cL This indeed is based on tentative (E1) assignments for all five        
+140XE2cL |DJ=1 transitions linking band D to C. However 2017Na15 based on the   
+140XE2cL relatively high quadrupole mixing ratio of 821|g, one of these |DJ=1   
+140XE2cL transitions, concluded that this is rather a (M1+E2) transition        
+140XE2cL which qualifies band D as |p=+, which contradicts the interpretation   
+140XE2cL of 2016Hu10 and sustains that of 2016Ur01. However 2017Na15 did not    
+140XE2cL report measurement on any of the other four (E1) linking transitions.  
+140XE2cL Based on these experimental findings the evaluator adopts no parity    
+140XE2cL for band D and no E1 or M1 character for the linking transitions       
+140XE2cL before more extensive and precise measurements are going to be         
+140XE2cL published.                                                             
+140XE cL E$From a least-squares fit to |g-ray energies.                         
+140XE cL J$As given in 2016Hu10 from deduced |g-ray multipolarities and         
+140XE2cL assignments in 2016Ur01                                                
+140XE cL T(I)$From 1999Li18 (adopted value)                                     
+140XE CL BAND(A)$Yrast band                                                     
+140XE CL BAND(B)$2, 3- octupole band                                            
+140XE CL BAND(C)$Positive band based on 3+                                      
+140XE CL BAND(D)$Band based on J=(4).                                           
+140XE2cL Parity not assigned (see the disagreement comment)                     
+140XE CL BAND(E)$Based on 6+.                                                   
+252CF  P 0.0          0+               2.645 Y   8                              
+252CF cP E,J,T,QP$From 2005Ni22                                                 
 140XE  N 0.0150    23          0.03092 8                                        
 140XE PN  0.00046   7                                                        4  
-140XE  L 0.0         0+                                                     B   
-140XE  L 376.7       2+                0.113 NS  5                          I   
-140XE  G 376.7     2 100                                                        
-140XE  L 834.1       4+                                                     B   
-140XE  G 457.4     2 87                                                         
-140XE cG RI$compare to I|g({+248}Cm)=87                                         
-140XE  L    1304.3                                                          C   
-140XEF L FLAG=E                                                                 
-140XE  G      927.7                                                         E   
-140XE  L 1416.6      6+                                                     B   
-140XE  G 582.3     2 59                                                         
-140XE cG RI$compare to I|g({+248}Cm)=53                                         
-140XE  L 1513.0      3-                                                     A   
-140XEF L FLAG=F                                                                 
-140XE  G 1136.4                D                                            F   
-140XEF G FLAG=G                                                                 
-140XE cG $(1136)(377)(|q): A{-2}=-{ 0.11 {I2}}, A{-4}=-{ 0.06 {I4}} (2003Ur02)  
-140XE  L 1572.4                                                             C   
-140XE  G      156.2  0.73    15                                             E   
-140XEF G FLAG=K                                                                 
-140XE  G      268.5  0.88    15                                             E   
-140XEF G FLAG=K                                                                 
-140XE  G 738.3     2 13.0    3                                                  
-140XE cG RI$compare to I|g({+248}Cm)=12                                         
-140XE  L 1725.3                                                             D   
-140XE  G 308.9     2 2.7                                                        
-140XE  G 891.2     2 4.0                                                        
-140XE  L 1771.3      5-                                                     A   
-140XE  G 258.4                 E2                                           F   
-140XEF G FLAG=h                                                                 
-140XE  G 937.2     2 5.3       D                                            G   
-140XE cG $(937)(413)(|q): A{-2}=-{ 0.05 {I2}}, A{-4}=-{ 0.07 {I3}}              
-140XE cG $(937)(sum)(|q): A{-2}=-{ 0.10 {I3}}, A{-4}=+{ 0.02 {I4}}              
-140XE  L 1953.8                                                             C   
-140XE  G 228.5     2 1.1                                                        
-140XE  G 381.4     2 8.3                                                        
-140XE cG RI$compare to I|g({+248}Cm)=9.6                                        
-140XE  G 536.9     2 3.5                                                        
-140XE  L 1983.0      8+                                                     B   
-140XE  G 566.3     2 42                                                         
-140XE cG RI$compare to I|g({+248}Cm)=33                                         
-140XE  L 2184.2      7-                                                     A   
-140XE  G 201.3     2 2.4                                                        
-140XE  G 412.9     2 0.7       E2                                               
-140XEF G FLAG=H                                                                 
-140XE  G 767.6     2 4.2       E1                                           g   
-140XE cG RI$compare to I|g({+248}Cm)=5.2                                        
-140XE cG $(768)(552)(|q): A{-2}=-{ 0.04 {I3}}, A{-4}=-{ 0.02 {I1}} (2003Ur02)   
-140XE cG $(768)(sum)(|q): A{-2}=-{ 0.07 {I3}}, A{-4}=+{ 0.01 {I1}} (2003Ur02)   
-140XE cG $POL=+{ 0.08 {I4}} (2003Ur02)                                          
-140XE  L 2255.6                                                             D   
-140XE  G      272.7                                                         E   
-140XE  G 301.8     2 1.0                                                        
-140XE  G 530.3     2 1.3                                                        
-140XE  G 839.0     2 5.2                                                        
-140XE  L 2587.9                                                             C   
-140XE  G 605.3     2 4.1                                                        
-140XE  G 634.1     2 4.4                                                        
-140XE  L 2589.8      10+                                                    B   
-140XE  G 606.9     2 18                                                         
-140XE cG RI$compare to I|g({+248}Cm)=16                                         
-140XE  L 2735.9      9-                                                     A   
-140XE  G 551.7     2 4.2                                                        
-140XE  G 752.7     2 1.8       E1                                           g   
-140XE cG RI$compare to I|g({+248}Cm)=2.6                                        
-140XE cG $(753)(510)(|q): A{-2}=-{ 0.07 {I2}}, A{-4}=-{ 0.01 {I3}} (2003Ur02)   
-140XE cG $(753)(sum)(|q): A{-2}=-{ 0.13 {I2}}, A{-4}=-{ 0.02 {I1}} (2003Ur02)   
-140XE cG $POL=+{ 0.16 {I8}} (2003Ur02)                                          
-140XE  L    2775.1                                                          D   
-140XEF L FLAG=E                                                                 
-140XE  G      820.7                                                         E   
-140XE  L 2932.5                                                                 
-140XE  G 949.6     2 1.7                                                        
-140XE  L 3157.7                                                             C   
-140XE  G      383.9                                                         E   
-140XE  G 569.8     2                                                            
-140XE  L 3246.0      11-                                                    A   
-140XE  G 313.5     2 1.5                                                        
-140XE  G 510.1     2 5.9                                                        
-140XE  G 655.8                 D                                            F   
-140XE cG $(656)(sum)(|q): A{-2}=-{ 0.11 {I3}}, A{-4}=+{ 0.01 {I4}} (2003Ur02)   
-140XEF G FLAG=G                                                                 
-140XE  L 3269.1      (12+)                                                  B   
-140XE  G 679.3     2 11                                                         
-140XE cG RI$compare to I|g({+248}Cm)=9                                          
-140XE  L    3282.7                                                              
-140XEF L FLAG=E                                                                 
-140XE  G      692.1                                                         E   
-140XE  G      694.1                                                         E   
-140XE  L 3727.6                                                             C   
-140XE  G 569.9     2                                                            
-140XE  L 3811.6      (13-)                                                  A   
-140XE  G 543.3                                                              F   
-140XE  G 565.6     2 5.0                                                        
-140XE  L 3997.2      (14+)                                                  B   
-140XE  G 728.1     2 2.7                                                        
-140XE  L 4431.9      (15)                                                   A   
-140XEF L FLAG=J                                                                 
-140XE  G 620.3     2 4.5                                                        
-140XE  L 4743.8      (16+)                                                  B   
-140XE  G 746.6     2 0.9                                                        
-140XE  L 5164.5      (17)                                                   A   
-140XEF L FLAG=J                                                                 
-140XE  G 732.6     2 3.1                                                        
-140XE  L 5503.5      (18+)                                                  B   
-140XE  G 759.7     2 0.9                                                        
+140XE  L 0.0          0+                                                    A   
+140XE  L 376.7     10 2+               70.5 PS   22                         A   
+140XE2 L G=0.56 19                                                              
+140XEF L FLAG=I                                                                 
+140XE CL $G FACTOR MEASURED BY 2009GO09 BASED ON T1/2=0.113 NS 5 (1980ChZM) IS  
+140XE2CL G=0.35 12 (2009Go09). IF THE ADOPTED T1/2=70.5 PS 22 IS USED ONE       
+140XE2CL OBTAINS THE G=0.56 19 WHICH IS ADOPTED HERE                            
+140XE  G 376.7       100.0     E2                                               
+140XE cG RI$%I(377|g)=1.5 with 15% uncertainty (per 100 fissions of {+252}Cf)   
+140XExcG (1971Ch44)                                                             
+140XE cG $({+140}Xe fragment)(377)(|q): A{-2}=+0.61 {I11}, A{-4}=-0.24 {I12}    
+140XE2cG (1976Wo04)                                                             
+140XE cG $({+140}Xe fragment)(377)(|q): A{-2}=+0.077 {I15} (2010SmZZ)           
+140XE  L 834.4     13 4+                                                    A   
+140XE  G 457.7       87.1    13E2                                               
+140XE cG RI$%I(458|g)=1.29 with 15% uncertainty (per 100 fissions of {+252}Cf)  
+140XExcG (1971Ch44)                                                             
+140XE CG $A2=+0.104 5, A4=+0.000 7 for 457.8-376.7 cascade (2017Na15)           
+140XE cG $attenuated (458)(377)(|q): A{-2}=+0.095 {I4}, A{-4}=+0.010            
+140XExcG {I6} (2009Go09)                                                        
+140XE cG $({+140}Xe fragment)(457)(|q): A{-2}=+0.46 {I12}, A{-4}=+0.07 {I15}    
+140XE2cG (1976Wo04)                                                             
+140XE cG $({+140}Xe fragment)(457)(|q): A{-2}=+0.111 {I14} (2010SmZZ)           
+140XE  L 1304.4    13 3+                                                    C   
+140XE  G 470.0       2.73    4 (M1)                                             
+140XE  G 927.7       3.88    10M1+E2     +0.55    9                             
+140XE cG MR$or +1.3 {I2} (2016Hu10; +0.66 {I20} (2017Na17)                      
+140XE cG $A{-2}=+0.203 {I22}, A{-4}=-0.070 {I34} for 927.7-376.7 cascade        
+140XE2cG (2016Hu10)                                                             
+140XE CG $A2=+0.254 20, A4=+0.003 29 for 927.9-376.7 cascade (2017Na17)         
+140XE  L 1416.9    14 6+                                                    A   
+140XE  G 582.5       52.5    8 E2                                               
+140XE CG $A2=+0.093 3, A4=+0.004 6 (2017Na15)                                   
+140XE  L 1513.1    13 3-                                                    B   
+140XE  G 1136.4      1.67    7 (E1)                                             
+140XE  L 1573.1    13 5+                                                    C   
+140XE  G 156.1       0.48    4 (M1+E2)                                          
+140XE  G 268.6       1.37    7 E2                                               
+140XE  G 738.6       12.1    2 M1+E2     +0.51    4                             
+140XE cG $A{-2}=+0.203 {I8}, A{-4}=+0.003 {I13} for 738.6-457.7 cascade,        
+140XE cG $A{-2}=+0.189 {I5}, A{-4}=-0.017 {I8} for 738.6-sum cascade,           
+140XE2cG A{-2}=+0.128 {I11}, A{-4}=-0.003 {I17} for 381.6-738.6 cascade         
+140XE2cG (2016Hu10)                                                             
+140XE CG $A2=+0.117 11, A4=-0.007 16 for 738.6-457.8 cascade (2017Na15)         
+140XE cG MR$or +3.0 {I3} for 381.6-738.6 cascade, +0.53 {I3} or                 
+140XE2cG +1.6 {I1} for 3|s on A{-4} (2016Hu10); +0.48 {I4} or +3.4 {I4}         
+140XE2cG (2017Na15)                                                             
+140XE  L 1725.7    14 6+                                                    E   
+140XE  G 308.8       2.92    6 (M1+E2)   +0.43    8                             
+140XE cG $A{-2}=+0.064 {I23}, A{-4}=-0.005 {I36} for 308.8-582.5 cascade        
+140XE cG MR$or -1.5 {I2} (2016Hu10, for 2|s on A{-4})                           
+140XE  G 891.3       4.16    7 E2                                               
+140XE cG $A{-2}=+0.117 {I25}, A{-4}=-0.014 {I39} for 891.3-457.7 cascade        
+140XE2cG (2016Hu10)                                                             
+140XE CG $A2=+0.092 17, A4=+0.007 23 for 891.2-sum cascade (2017Na15)           
+140XE cG M$2016Hu10 give (M1/E2) in Table I, however this is in disagreement    
+140XE2cG with the 891|g corresponding to a 6+ to 4+ transition and              
+140XE3cG the angular correlations results. 2017Na15 gives E2 with |d(Q/D)=0     
+140XE  L 1771.7    13 5-                                                    B   
+140XE  G 258.7       0.37    5 E2                                               
+140XE  G 937.4       5.24    8 (E1)                                             
+140XE  L 1954.6    14 7+                                                    C   
+140XE  G 228.9       1.07    9 (E2)                                             
+140XE  G 381.6       6.35    26E2                                               
+140XE cG MR$or 1.3 {I2} (2016Hu10)                                              
+140XE cG $A{-2}=+0.128 {I11}, A{-4}=-0.003 {I17} for 381.6-738.6 cascade        
+140XE2cG (2016Hu10)                                                             
+140XE CG $A2=+0.117 11, A4=-0.007 16 for 381.5-738.6 cascade (2017Na15)         
+140XE  G 537.7       3.03    6 (M1(+E2))                                        
+140XE cG $A{-2}=-0.066 {I34}, A{-4}=+0.019 {I53} for 537.7-582.5 cascade;       
+140XE2cG A{-2}=-0.086 {I23}, A{-4}=+0.002 {I35} for 537.7-457.7 cascade         
+140XE2cG (2016Hu10)                                                             
+140XE cG MR$0 or +18 for 1.5|s on A{-4} for 537.7-582.5 cascade;                
+140XE2cG 0 or +40 for 1.5|s for 537.7-457.7 cascade (2016Hu10)                  
+140XE  L 1983.5    15 8+                                                    A   
+140XE  G 566.6       35.6    5 E2                                               
+140XE CG $A2=+0.101 6, A4=+0.023 9 for 566.6-sum cascade (2017Na15)             
+140XE  L 2184.7    14 7-                                                    B   
+140XE  G 412.9       1.00    7 E2                                               
+140XE  G 459.0       0.73    5 (E1)                                             
+140XE  G 767.8       5.11    10(E1)                                             
+140XE CG $A2=-0.072 9, A4=-0.030 19 for 767.9-sum cascade (2017Na15)            
+140XE cG MR$0.00 {II3} (2017Na15)                                               
+140XE  L 2256.6    14 8+                                                    E   
+140XE  G 273.1       0.94    3 (M1+E2)                                          
+140XE  G 302.0       0.74    4 (M1+E2)                                          
+140XE  G 530.9       2.29    5 (E2)                                             
+140XE  G 839.7       3.21    8 E2                                               
+140XE cG $A{-2}=+0.116 {I32}, A{-4}=+0.003 {I49} for 839.7-582.5 cascade        
+140XE cG M$2016Hu10 give (M1/E2) in Table I, however this is in disagreement    
+140XE2cG with the 840|g corresponding to a 8+ to 6+ transition and              
+140XE3cG the angular correlations results                                       
+140XE  L 2282.2    14 (4)                                                   D   
+140XE  G 769.1       0.49    5  D(+Q)                                           
+140XE cG M$(M1+E2) not adopted (see general disagreement comment)               
+140XE  G 977.8       0.35    3  D                                               
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 2489.2    15 (6)                                                   D   
+140XE  G 206.7       0.1     LT(E2)                                            ?
+140XE  G 717.7       0.13    2  D(+Q)                                           
+140XE cG M$(M1+E2) not adopted (see general disagreement comment)               
+140XE  G 915.9       0.38    2  D                                               
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 2589.1    15 9+                                                    C   
+140XE  G 605.6       3.32    30(M1+E2)                                          
+140XE  G 634.5       4.70    10E2                                               
+140XE cG $A{-2}=+0.094 {I17}, A{-4}=+0.008 {I27} for 634.5-381.0 cascade        
+140XE  L 2590.7    16 10+                                                   A   
+140XE  G 607.2       16.9    2 E2                                               
+140XE  L 2736.3    15 9-                                                    B   
+140XE  G 479.7       1.68    7 (E1)                                             
+140XE  G 551.6       5.46    26E2                                               
+140XE  G 752.8       4.24    10(E1)                                             
+140XE  L 2775.3    16 (8)                                                   D   
+140XE  G 286.4       0.1     LT (E2)                                           ?
+140XE  G 820.7       1.21    6   D                                              
+140XE cG M,MR$(M1+E2) with |d=+0.21 {I11} or or +3.9 {I15} (2017Na15),          
+140XE2cG (E1) (2016Hu10), neither of which being adopted here (see general      
+140XE2cG disagreement comment)                                                  
+140XE CG $A2=+0.057 60, A4=+0.038 93 820.8-3815 cascade (2017Na15)              
+140XE  L 2933.2    16                                                           
+140XE  G 949.7       1.47    6                                                  
+140XE  L 2965.5    15 (10+)                                                 E   
+140XE  G 376.4       0.29    2 (M1)                                             
+140XEF G FL=2589.1                                                              
+140XE  G 708.9       0.1     LT(E2)                                             
+140XE  G 982.0       0.1     LTE2                                               
+140XE cG M$2016Hu10 give (M1/E2) in Table I, however this is in disagreement    
+140XE2cG with the 982|g corresponding to a (10+) to 8+ transition               
+140XE  L 3159.7    16 (10)                                                  D   
+140XE  G 384.4       0.36    2 (E2)                                             
+140XE  G 570.6       1.78    5  D                                               
+140XEF G FL=2589.1                                                              
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  L 3246.6    16 11-                                                   B   
+140XE  G 281.1       0.34    4 (E1)                                             
+140XE  G 313.4       0.70    3                                                  
+140XE  G 510.3       3.46    11 E2                                              
+140XE  G 655.9       0.1     LT (E1)                                           ?
+140XEF G FL=2590.7                                                              
+140XE  L 3269.8    18 12+                                                   A   
+140XE  G 679.1       7.25    11E2                                               
+140XEF G FL=2590.7                                                              
+140XE  L 3283.2    16 (11+)                                                 C   
+140XE  G 692.5       1.36    5 (M1+E2)                                          
+140XEF G FL=2590.7                                                              
+140XE  G 694.1       1.61    6 (E2)                                             
+140XEF G FL=2589.1                                                              
+140XE  L 3730.2    17 (12)                                                  D   
+140XE  G 447.0       0.25    5  D                                               
+140XE cG M$(E1) not adopted (see general disagreement comment)                  
+140XE  G 570.5       0.44    4 (E2)                                             
+140XE  L 3812.9    19 (13-)                                                 B   
+140XE  G 566.3       2.11    9 (E2)                                             
+140XE  L 3997.9    21 14+                                                   A   
+140XE  G 728.1       1.85    6 E2                                               
+140XE cG $A{-2}=+0.118 {I27}, A{-4}=+0.001 {I41} for 728.1-679.1 cascade        
+140XE  L 4125.6    18 (13+)                                                 C   
+140XE  G 842.4       0.55    4 (E2)                                             
+140XE  G 855.8       0.15    2 (M1+E2)                                          
+140XE  L 4433.4    21 (15-)                                                 B   
+140XE  G 620.5       1.12    6 (E2)                                             
+140XE  L 4744.7    23 (16+)                                                 A   
+140XE  G 746.8       0.76    3 (E2)                                             
+140XE  L 5166.2    23 (17-)                                                 B   
+140XE  G 732.8       0.84    5 (E2)                                             
+140XE  L 5504.4    25 (18+)                                                 A   
+140XE  G 759.7       0.34    2 (E2)                                             
                                                                                 
-140XE    235U(N,FG),238U(N,FG) E=3 MEV 1988FIZV                  07NDS    200707
-140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 108,1287 (2007)$CUT=1-Feb-2006$            
-140XE cL J         Adopted values                                               
+140XE    COULOMB EXCITATION            2007KR19                  18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
+140XE d  Compiled (unevaluated) dataset from 2007Kr19                           
+140XE d  Compiled by S. Geraedts and B. Singh (McMaster); Jan 28, 2007          
+140XE c  Beam={+140}Xe, target={+96}Mo                                          
+140XE c  E=2.84 MeV/nucleon beam provided by LINAC accelerator at               
+140XE2c  REX-ISOLDE facility at CERN. Measured E|g's using MINIBALL array       
+140XE3c  of eight segmented HPGe detectors. Kinematics determined with          
+140XE4c  double-sided silicon strip detector.                                   
+140XE  L 0.0          0+                                                        
+140XE  L 376.7        2+               70 PS     14                             
+140XE2 L BE2=0.52 10 (2007Kr19)                                                 
+140XE cL $ Results for B(E2)|^ are preliminary as stated by 2007Kr19            
+140XE cL T$from B(E2)|^ value                                                   
+140XE  G 376.7                                          0.0205                  
+140XE  L 834.3        4+                                                        
+140XE  G 457.6                                                                  
+                                                                                
+140XE    235U(N,FG) E=THERMAL          2012MU08,2016IL01         18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
+140XE c  Includes {+241}Pu(n,F|g) reaction (2016Il01)                           
+140XE c  2016Il01 compiled for XUNDL compilation by B. Singh (McMaster)         
+140XE c  2012Mu08 compiled for XUNDL compilation by                             
+140XE2c  E. Thiagalingam and B. Singh (McMaster)                                
+140XE c  2016Il01: E=thermal or cold high-flux neutrons from ILL-Grenoble       
+140XE2c  reactor. Measured E|g, level lifetimes by |g|g(t) using EXILL array of 
+140XE3c  eight HPGe EXOGAM clover detectors and FATIMA array of 16 LaBr{-3}(Ce) 
+140XE4c  fast scintillation detectors. The time spectra were analyzed by        
+140XE5c  generalized centroid difference method. Deduced quadrupole behavior.   
+140XE6c  Comparison with shell-model calculations.                              
+140XE c  2012Mu08: E=thermal neutrons from the Canada India Research Utility    
+140XE2c  Services (CIRUS) reactor facility, Bhabha Atomic Research Center       
+140XE2c  (BARC), Mumbai.                                                        
+140XE3c  Target|?5.1 gm/cm{+3} UAl{-3} (17% enriched {+235}U). Gamma rays were  
+140XE4c  detected by two clover HPGe detectors equipped with anti-Compton       
+140XE5c  shields, in coincidence mode. Measured E|g, I|g, |g|g-coin. Deduced    
+140XE6c  levels, J, |p, isotopic yield, angular momentum distribution.          
+140XE cG RI$ 2012Mu08 mention uncertainties of 5% to 25% depending on the       
+140XE2cG |g-ray intensity.                                                      
+140XE2cG The following uncertainties for intensities were adopted : 5% for      
+140XE2cG |g rays with I|g|>50, 15% for I|g=20-50, and 25% for I|g<20            
+140XE cL J$ From the Adopted Levels                                             
+140XE CL BAND(A)$ GS band                                                       
+140XE CL BAND(B)$ Band based on 5-                                              
+140XE PN                                                                     5  
+140XE  L 0.0          0+                                                    A   
+140XE  L 377          2+               70.7 PS   49                         A   
+140XE cL T$from 2016Il01, from gate on 582 transition in Ge detectors           
+140XE2cL and on 377 transition in LaBr{-3}(Ce) detector. Corresponding          
+140XE2cL T{-1/2}=68.6 ps {I125} using {+241}Pu(n,F|g) reaction also             
+140XE2cL from 2016Il01                                                          
+140XE cL $2016Il01 deduce g factor=0.56 {I19} using their lifetime and measured 
+140XE2cL g|t from 2009Go09, as compared to g factor=0.35 {I12} in 2009Go09      
+140XE  G 377          100    GT                                                 
+140XE  L 835          4+                11.8 PS  35                         A   
+140XE cL T$from 2016Il01, from gate on 377 transition in Ge detectors and on    
+140XE2cL 582 transition in LaBr{-3}(Ce) detector.                               
+140XE  G 458          100    5                                                  
+140XE  L 1417         6+                                                    A   
+140XE  G 582          59     3                                                  
+140XE  L 1573                                                                   
+140XE  G 738                                                                    
+140XE  L 1772         5-                                                    B   
+140XE  G 937                                                                    
+140XE  L 1955                                                                   
+140XE  G 382                                                                    
+140XE  L 1984         8+                                                    A   
+140XE  G 567          42     6                                                  
+140XE  L 2184         7-                                                    B   
+140XE  G 412                                                                    
+140XE  G 767                                                                    
+140XE  L 2591         10+                                                   A   
+140XE  G 607          27     4                                                  
+140XE  L 2735         9-                                                    B   
+140XE  G 551                                                                    
+140XE  L 3270         (12+)                                                 A   
+140XE  G 679          21     3                                                  
+                                                                                
+140XE    235U(N,FG),238U(N,FG) E=3 MEV 1988FIZV                  18NDS    201812
+140XE  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140XE cG E,RI      I|g/100 fissions from {+238}U(n,F|g). I(376.6|g)=2.2 {I4},   
 140XE2cG I(457.6|g)=2.5 {I5} (|g/100 fissions) in {+235}U(n,F|g)                
+140XE cL J         Adopted values                                               
 140XE  N                                                                        
 140XE PN                                                                     5  
 140XE  L 0.0         0+                                                         
