@@ -1,23 +1,598 @@
- 19C     ADOPTED LEVELS                                          95NP     199607
- 19C   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
- 19C 2 H CUT=31-OCT-1994$                                                       
- 19C   Q 1.656E4   105.8E2   102.672E4 20-1.98E4 SY    2012WA38                 
- 19C  CQ Note: Current evaluation has used the following Q record               
- 19C   Q 1697E+1   1116E+1   112678E+1 81              1993AU05                 
- 19C  C  19C has been observed in the 0.8 GEV proton bombarment of              
- 19C 2C  thorium (1986Vi09, 1988Wo09) and in the fragmentation of 66 MEV/a argon
- 19C 3C  ions (1987Gi05) and in 44 MEV/a 22NE on 181TA. The mass excess adopted 
- 19C 4C  by 1993Au05 is 32.23 (11) MEV. See also 1986Vi09, 1987Gi05, 1988Wo09,  
- 19C 5C  1991Or01. 19C is stable with respect to decay into 18C + n by 0.16 MEV 
- 19C 6C  and into 17C + 2n by 4.35 MEV. The half-life was measured to be 30     
- 19C 7C  (10) MS 1988DUZT and 45.5 (4.0) MS (1994RaZW). The total reaction cross
- 19C 8C  section for 19C on CU has been measured by 1989Sa10. See also 1987DuZU 
- 19C 9C  and the review of exotic light nuclei of 1989De52. HARTREE FOCK        
- 19C 0C  calculations by 1987Sa15 predicted ground state properties and spectra 
- 19C AC  of 19C and other exotic light nuclei. A shell model study is presented 
- 19C BC  in 1992Wa22. Microscopic predictions of B- decay half lives are        
- 19C CC  discussed in 1990St08. The relative yields of carbon isotopes produced 
- 19C DC  in the fragmentation of 84KR are calculated in 1987Sn01. See also the  
- 19C EC  study by 1992La13 of the influence of separation energy on the radius  
- 19C FC  of neutron rich nuclei.                                                
+ 19C     ADOPTED LEVELS, GAMMAS                                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C   Q 1.656E4   10580     902.667E4 23-1.984E419    2017WA10                 
+ 19C  c  The mass excess adopted by (2012Wa38) is 32.41 MeV {I10}. See also     
+ 19C 2c  1986Vi09, 1987Gi05, 1988Wo09, 1991Or01.                                
+ 19C  c  {BHalo nucleus:}                                                       
+ 19C  c  The {+19}C nucleus has been suggested as a 1-neutron halo nucleus      
+ 19C 2c  based on measurements of various reaction cross sections and momentum  
+ 19C 3c  distributions of breakup products. See discussions in:                 
+ 19C  c  1989Sa10: E({+19}C)=45.12 MeV/nucleon, Cu target, |s{-reaction}=2.7    
+ 19C 2c  b {I15}.                                                               
+ 19C  c  1995Ba28: E({+19}C)|?77.2 MeV/nucleon, Be target, FWHM({+18}C          
+ 19C 2c  parallel momentum dist){-lab}=44 MeV/c {I6}.                           
+ 19C  c  1996Ma25: E({+19}C)=30.3 MeV/nucleon, Ta target, |s{-1n}=2.5 b {I4},   
+ 19C 2c  |s{-charge changing}=0.595 b {I10}, FWHM(n angular momentum dist)=42   
+ 19C 3c  MeV/c.                                                                 
+ 19C  c  1998Ba28: E({+19}C)|?88 MeV/nucleon, Be and Ta targets,                
+ 19C 2c  |s(Be){-1n}=105 mb {I17} and FWHM({+18}C parallel momentum dist)=42    
+ 19C 3c  MeV/c {I4}. |s(Ta){-1n}=1.1 b {I4} and FWHM({+18}C parallel momentum   
+ 19C 4c  dist)=41 MeV/c {I3}.                                                   
+ 19C  c  1998Ba87: E({+19}C)|?910 MeV/nucleon, carbon target, FWHM({+18}C       
+ 19C 2c  parallel momentum dist)=69 MeV/c {I3}. See (1999Sm01) who suggest the  
+ 19C 3c  momentum distributions at different energies are affected by the       
+ 19C 4c  low-lying excited state.                                               
+ 19C  c  2001Co06: E({+19}C)|?910 MeV/nucleon, C and Pb targets,                
+ 19C 2c  |s(C){-1n}=233 mb {I51} and |s(Pb){-1n}=1967 mb {I334}. Evaluated      
+ 19C 3c  relationship between S{-1n} and the S{-1n} separation energy.          
+ 19C 4c  See also (2000Co31).                                                   
+ 19C  c  2001Oz03: E({+19}C)=960 MeV/nucleon, carbon target,                    
+ 19C 2c  |s{-interaction}=1231 mb {I28}, analyzed relation of |s{-i} to         
+ 19C 3c  effective matter radius.                                               
+ 19C  c  2009Na39: E({+19}C)=240 MeV/nucleon, carbon and lead targets,          
+ 19C 2c  |s(C){-1n}=132 mb {I4} and |s(Pb){-1n}=969 mb {I34}. Deduced           
+ 19C 3c  |s{-1n}(Coulomb)=690 mb 70.                                            
+ 19C  c  2016To10: E=307 MeV/nucleon, carbon target,                            
+ 19C 2c  |s{-interaction}=1.125|+0.025(stat)|+0.013(sys) b; find                
+ 19C 3c  R{+matter}{-rms}=3.10{++0.05}{--0.03} fm.                              
+ 19C  c  2001Ma08, 2001Ma21: E({+19}C)|?50 MeV/nucleon, {+9}Be target           
+ 19C 2c  surrounded by 11 NaI detectors, |s{-1n}=264 mb {I80} on {+9}Be,        
+ 19C 3c  |s{-1n}=1.35 b {I18} on Au. Deduced (56 {I9})% of 1n-removal events    
+ 19C 4c  populate {+18}C{-g.s.} and measured a narrow {+18}C{-g.s.} parallel    
+ 19C 5c  momentum distribution by gateing on events not in coincidence with |g  
+ 19C 6c  rays. By considering the relationship between the parallel momentum    
+ 19C 7c  distribution width and S{-n} they deduce S{-n}|?650 keV {I150}. Their  
+ 19C 8c  analysis is found consistent only if J|p({+19}C)=1/2+.                 
+ 19C  c  2010Ta04: E({+19}C)=40 MeV/nucleon, {+1}H liquid hydrogen target,      
+ 19C 2c  |s{-R}=754 mb {I22}, using the transmission method.                    
+ 19C  c  Analyses of the {+19}C nuclear halo properties are given in:           
+ 19C 2c  (1995Gu07, 1998Ri02, 1999Sm01, 2000Ka36, 2002Ka34, 2005Na09, 2013Lu02);
+ 19C 3c  discussion on mainly heavy carbon nuclide halos is given in            
+ 19C 3c  (2000Be58, 2009Ch45, 2011Fo18); and broader discussion on halo nuclei  
+ 19C 4c  including {+19}C (1992La13, 1996Sh13, 1999La04, 2000Gu04,              
+ 19C 5c  2000Oz03, 2001Le21, 2001Lo20, 2003Li24, 2003Li31, 2004Ne16, 2010Gu15,  
+ 19C 6c  2011Al11, 2013Sh05, 2013Sh17, 2015Ha20, 2016Ya05).                     
+ 19C 5c  See also (1997Or03)                                                    
+ 19C  c  {BTheoretical analysis:}                                               
+ 19C  c  General theoretical analysis of the {+19}C structure properties        
+ 19C 2c  is given in (2000Ba24, 2008Ka39, 2014La02);                            
+ 19C 3c  analysis of the carbon isotopes is given in                            
+ 19C 4c  (1996Re19, 1997Ka25, 1998Sh16, 2000De35, 2003Sa50, 2003Su09, 2003Th06, 
+ 19C 5c  2004Su23, 2004Ta31, 2006Le33, 2006Ta28, 2007Ma53, 2007Sa50, 2009Um05); 
+ 19C 6c  and broader analyses of light nuclear properties including {+19}C      
+ 19C 7c  are given in                                                           
+ 19C 8c  (1987Sa15, 1993Po11, 1996Su24, 1997Ba54, 1997Ho04, 2002Gu10, 2002Ka73, 
+ 19C 9c  2002Me12, 2003Le34, 2004La24, 2004Sa58, 2004Th11, 2005Sa63, 2006Ko02,  
+ 19C ac  2007Do20, 2010Co05, 2012Yu07, 2013Sh05, 2014Ja14, 2015Sh21).           
+ 19C   XA1H(19C,P'G)                                                            
+ 19C   XB1H(19C,18CN)                                                           
+ 19C   XC1H(19C,X)                                                              
+ 19C   XD1H(20C,19CG)                                                           
+ 19C   XE9BE(20N,19CG)                                                          
+ 19C   XF9BE(22N,19C)                                                           
+ 19C   XG9BE(40AR,19C)                                                          
+ 19C   XR9BE(48CA,19C)                                                          
+ 19C   XH12C(19C,X)                                                             
+ 19C   XI12C(22NE,19C)                                                          
+ 19C   XJ12C(25NE,19CG)                                                         
+ 19C   XK19B B- DECAY                                                           
+ 19C   XL181TA(48CA,19C)                                                        
+ 19C   XM181TA(40AR,19C)                                                        
+ 19C   XN208PB(19C,19C)                                                         
+ 19C   XOTH(P,19C)                                                              
+ 19C   XPU(P,19C)                                                               
+ 19C   XQ241PU(N,F) E=THERMAL                                                   
+ 19C  CL DICT$1H(19C,18CN)={+1}H({+19}C,{+18}Cn)                                
+ 19C  PN                                                                     6  
+ 19C   L 0           (1/2+)            46.3 MS   40                             
+ 19C X L XREF=ABCDEFGHIJLMNOPQR                                                 
+ 19C 2 L %B-=100 $ %B-N=47 3 $ %B-2N=7 3                                        
+ 19C  cL T$from the weighted average of 49 ms {I4} (1988Du09: see also          
+ 19C 2cL preliminary value 30 ms {I10} in 1988DuZT), 45.5 ms {I40} (1995Oz02)   
+ 19C 3cL and 44.1 ms {I42} (Reeder et al., Int. Conf. on Nucl. Data for Science 
+ 19C 4cL and Technology, May 9-13, 1994, Gatlinburg, Tennessee: see also 44 ms  
+ 19C 5cL {I4} in the unpublished private communications of (2008ReZZ)/(1995ReZZ)
+ 19C 6cL and 45.5 ms {I40} (1994RaZW)). Also see 46.2 ms {I40} in (2015Bi05).   
+ 19C  cL J$from analysis of breakup fragment momentum distributions in          
+ 19C 2cL 2001Ma08.                                                              
+ 19C  cL $Decay: Studies of the |b-delayed neutron emission have been carried   
+ 19C 2cL out in (1991Re02: |b{+-}n=|b{-1n}+2(|b{-2n})+3(|b{-3n})...=(53         
+ 19C 3cL {I26})%), (1995ReZZ/2008ReZZ: |b{+-}n=(66 {I9})%), and (1988Du09:      
+ 19C 4cL |b{-1n}=(47 {I3})% and |b{-2n}=(7 {I3})%. Analysis of |b-|g            
+ 19C 5cL coincidences indicate the |b{-1n} decay populates                      
+ 19C 6cL {+19}N*(6400,6508,7025), which subsequently neutron decay to           
+ 19C 7cL {+18}B*(115,587) see (1995Oz02). There is evidence for additional      
+ 19C 8cL branches that |b-2n decay to {+17}B with |b-2n=(7 {I3})% (1988Du09).   
+ 19C   L 209       2 (3/2+)            1.34 NS   10                             
+ 19C 2 L XREF=ADEJ                                                              
+ 19C  cL E$from (2015Wh02). See also 2005El07: 197 keV {I6}, 2015Va09: 198 keV  
+ 19C 2cL {I10}, and 2008St18: 201 keV {I15}.                                    
+ 19C  cL T$Analysis of the spectra using lineshape and recoil-distance          
+ 19C 2cL techniques indicate T{-mean}=198 ns {I10} and 190 ns {I10} values,     
+ 19C 3cL respectively (2015Wh02). Additional systematic uncertainties give final
+ 19C 4cL uncertainties of T{-mean}=198 ns {I12} and 190 ns {I13} for the two    
+ 19C 5cL methods, respectively. The authors give a recommended value            
+ 19C 6cL T{-mean}=194 ns {I15}.                                                 
+ 19C  cL J$from 2015Wh02, based on the B(M1) value; E2 components are excluded  
+ 19C 2cL and neglected.                                                         
+ 19C   G 209       2 100       M1                                               
+ 19C 2 G BM1=0.00321 25 (2015Wh02) $ BM1W=0.00179 14 (2015Wh02)                 
+ 19C   L 282       5                                                           ?
+ 19C 2 L XREF=A                                                                 
+ 19C  cL E$from E|g=72 keV {I4} to E{-x}=209 keV {I2}                           
+ 19C  cL $The J|p of this state had initially been suggested as 5/2+            
+ 19C 2cL based on expectations from shell model analysis. In this case          
+ 19C 3cL |b{-2}=0.29 {I3}; deduced from integrated experimental cross section   
+ 19C 4cL for this state from 0|'-1.7|' and distorted wave analysis (2005El07).  
+ 19C 5cL However, subsequent observations and discussion in                     
+ 19C 6cL (2011Oz01, 2012Ko38, 2013Th06) support the notion that the             
+ 19C 7cL first J|p=5/2+ state must be unbound.                                  
+ 19C  cL $Cross section: 4.2 mb {I5} in (p,p')                                  
+ 19C   G 72        4 100                                                        
+ 19C   L 653       95(5/2+)            100 KEV   LT                             
+ 19C 2 L XREF=F                                                                 
+ 19C 3 L %N AP 100                                                              
+ 19C  cL E$deduced from E({+18}C+n)=76 keV {I14} and S(n)=577 keV {I94}         
+ 19C   L 1.46E3    10 5/2+             0.29 MEV  2                              
+ 19C 2 L XREF=B                                                                 
+ 19C 3 L %N AP 100                                                              
+ 19C  cL E$deduced from E({+18}C+n)=880 keV {I10} and S(n)=577 keV {I94}        
+                                                                                
+ 19C     19B B- DECAY                  1998Yo06,2003YO02         ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1998Yo06: A beam of {+19}B was produced by fragmentation of a 95 MeV/A 
+ 19C 2c  {+40}Ar beam on a {+181}Ta target. {+19}B was selected using the RIKEN 
+ 19C 3c  Projectile-fragment Separator (RIPS) and was implanted into a 12 mm    
+ 19C 4c  thick plastic scintillator stopper. The |b-decays were observed during 
+ 19C 5c  the 100 ms beam-off period. The active stopper detected |b-rays and a  
+ 19C 6c  neutron detector array, consisting of 14 liquid scintillation counters 
+ 19C 7c  covering about 80% of 4|p detected delayed neutrons. The efficiency of 
+ 19C 8c  the neutron array was 30% by comparison of a measurement of |b-delayed 
+ 19C 9c  neutrons of {+15}B, which has a known delayed neutron emission         
+ 19C ac  probability of 100%.                                                   
+ 19C  c  A preliminary value of T{-1/2}=3.3 ms {I2} was deduced from the        
+ 19C 2c  least-squares fits to the data, and P{-n}=125% {I32} was determined    
+ 19C 3c  from the ratio of the number of detected neutrons to that of |b-rays.  
+ 19C 4c  P{-n} is more than 100% which implies the existence of significant     
+ 19C 5c  multineutron emissions in the decay, reflecting its large Q{-|b} value 
+ 19C 6c  (26.5 MeV) compared with the multineutron separation energies of       
+ 19C 7c  daughter nucleus {+19}C (S{-1n}=160 keV, S{-2n}=4.4 MeV,.....).        
+ 19C  c  2003Yo02: The authors reevaluated the preliminary values T{-1/2} and   
+ 19C 2c  P{-n} reported in 1998Yo06. The new experiment was performed using     
+ 19C 3c  RIPS at RIKEN Accelerator Research Facility as was in 1998Yo06. A beam 
+ 19C 4c  of {+19}B was produced by the projectile-fragmentation reaction of a   
+ 19C 5c  95 MeV/{Iu} {+40}Ar beam on a 670 mg/cm{+2} {+nat}Ta target. The values
+ 19C 6c  of T{-1/2} and P{-{Ii}n} were determined by fitting a set of decay     
+ 19C 7c  curves altogether to remove possible complication and inconsistency.   
+ 19C 8c  The method of maximum likelihood was applied for deducing T{-1/2} and  
+ 19C 9c  P{-{Ii}n}. The neutron detection efficiencies were treated carefully,  
+ 19C ac  the total detection efficiencies of direct and scattered neutrons are  
+ 19C bc  31.5 % {I3} and 4.7% {I+2}{I-6}, respectively. The new values of       
+ 19C cc  T{-1/2}=2.92 ms {I13}, P{-1n}=71.8% {I+83}{I-91} and P{-2n}=16.0%      
+ 19C dc  {I+56}{I-48} were determined with a better precision. P{-3n} was not   
+ 19C ec  determined because of the limited statistics. In the text it is unclear
+ 19C fc  if the 1998Yo06 "preliminary" data are included in the 2003Yo02        
+ 19C gc  analysis; we assume that it is and use the 2003Yo02 result to avoid    
+ 19C hc  possible data correlations.                                            
+ 19C  c  1999Re16: A low statistics determination of T{-1/2}=4.5 ms {I15} was   
+ 19C 2c  given.                                                                 
+ 19C  c  In Summary, the decay to {+19}C levels is not measured. Only the       
+ 19C 2c  P{-1n}=71.8% {I+83}{I-91} to {+18}C and P{-2n}=16.0%                   
+ 19C 3c  {I+56}{I-48} to {+17}C were determined.                                
+ 19B   P 0           (3/2-)            2.92 MS   13             26.37E3   41    
+ 19B  CP T$from 2003Yo02.                                                       
+ 19B  CP QP$from 2012Wa38.                                                      
+ 19C   N 1          1          1                                                
+ 19C  CL J,T$From Adopted levels dataset in ENSDF database.                     
+ 19C   L 581+X                                                                  
+ 19C  cL E$group of neutron-decaying levels above                               
+ 19C 2cL S(n)({+19}C)=581 keV                                                   
+ 19C   B                71.8 91            4.74   7                             
+ 19C S B EAV=1.258E4 21                                                         
+ 19C  cB IB$total |b{+-}n decay branch                                          
+ 19C 2cB |b{+-}{-1n}=71.8% {I+83}{I-91}.                                        
+ 19C   L 4763+Y                                                                 
+ 19C  cL E$group of 2 neutron-decaying levels above                             
+ 19C 2cL S(2n)({+19}C)=4763 keV                                                 
+ 19C   B                16.0 56            5.02  16                             
+ 19C S B EAV=1.052E4 21                                                         
+ 19C  cB IB$total |b{+-}2n decay branch                                         
+ 19C 2cB |b{+-}{-2n}=16.0% {I+56}{I-48}.                                        
+                                                                                
+ 19C     1H(20C,19CG)                  2015VA09                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2015Va09:                                                              
+ 19C 2c  The authors studied the low-lying structure of {+19}C using the        
+ 19C 3c  {+1}H({+20}C,{+19}C) reaction to populate levels that de-excited via   
+ 19C 4c  |g-ray transitions. A single transition was observed and compared with 
+ 19C 5c  theoretical estimates suggesting decay from a J|p=3/2+ state to the    
+ 19C 6c  1/2+ ground state.                                                     
+ 19C  c  A cocktail beam that included a {+20}C component was produced by       
+ 19C 2c  fragmenting a E({+40}Ar)=63 MeV/nucleon beam in a 0.2 mm thick {+181}Ta
+ 19C 3c  target. The beam was purified in the RIKEN/RIPS fragment separator and 
+ 19C 4c  transported to a 190 mg/cm{+2} liquid hydrogen target. The beam, which 
+ 19C 5c  was identified via time-of-flight (ToF) using a thin plastic           
+ 19C 6c  scintillator that was near the target, had an energy of around 50      
+ 19C 7c  MeV/nucleon at the center of the target. The heavy ejectiles within    
+ 19C 8c  |q{-lab}<6.5|' were identified using |DE vs. E and |DE vs ToF analysis.
+ 19C 9c  De-excitation |g-rays in coincidence with {+19}C ejectiles were        
+ 19C ac  detected using the 160 DALI2 NaI scintillators arranged in a ball-like 
+ 19C bc  configuration that covered angles between |q{-lab}=15|'-160|'. A       
+ 19C cc  GEANT4 simulation indicated 54% efficiency at 200 keV.                 
+ 19C  c  The Doppler corrected spectrum indicated a transition corresponding to 
+ 19C 2c  E{-|g}=198 keV {I10}, which agrees with prior observations. The cross  
+ 19C 3c  section |s=4.54 mb {I76} was deduced. This cross section is in line    
+ 19C 4c  with expectations from direct feeding of a J|p=3/2+ state in the       
+ 19C 5c  one-neutron removal reaction, but it is not in agreement with          
+ 19C 6c  expectations if the reaction would feed a bound J|p=5/2+ state that    
+ 19C 7c  cascades through the 3/2+ state (yielding an order of magnitude higher 
+ 19C 8c  predicted cross section).                                              
+ 19C  c  Further discussion focuses on the high degree of certainty for         
+ 19C 2c  excluding a higher-lying bound J|p=5/2+ state in {+19}C.               
+ 19C  PN                                                                     7  
+ 19C   L 0            1/2+                                                      
+ 19C  cL J$from 2001Ma08                                                        
+ 19C   L 198       10 3/2+                                                      
+ 19C   G 198       10 100                                                       
+                                                                                
+ 19C     1H(19C,X)                     2011YA13                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  Charge changing cross sections and total reaction cross sections for   
+ 19C 2c  40 MeV/nucleon {+19}C+{+1}H reactions were measured at the RIKEN/RIPS  
+ 19C 3c  facility. The |s{-R}=754 mb {I22} was measured, along with various     
+ 19C 4c  cross sections to specific elements.                                   
+ 19C   L 0                                                                      
+                                                                                
+ 19C     1H(19C,18CN)                  2008SA03                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2008Sa03:                                                              
+ 19C  c  Beam={+19}C, target=liquid hydrogen                                    
+ 19C  c  A E=70 MeV/nucleon {+19}C beam was produced at the RIKEN/RIPS facility 
+ 19C 2c  by fragmenting a 110 MeV/nucleon {+22}Ne in a thick target. The beam   
+ 19C 3c  impinged on a 3 cm diameter cryogenic hydrogen target with 120         
+ 19C 4c  mg/cm{+2} areal density. The |g-rays from reactions in the target were 
+ 19C 5c  detected using 48 NaI(Tl) scintillators while charged particles were   
+ 19C 6c  detected with a plastic counter hodoscope. Neutrons, from {+19}C       
+ 19C 7c  breakup, were detected using a neutron hodoscope consisting of two     
+ 19C 8c  walls of plastic scintillator array.                                   
+ 19C  c  The inclusive {+18}C+n and exclusive {+18}C+n+|g[{+18}C*(2+)=1.58 MeV] 
+ 19C 2c  spectra were analyzed. A resonance at E(rel)=0.88 MeV {I1} with |G=290 
+ 19C 3c  keV {I20} was observed in the inclusive spectrum, but absent in the    
+ 19C 4c  exclusive |g-ray coincidence events; evidence the state decays to      
+ 19C 5c  {+18}C{-g.s.}. In addition, the angular distribution of the            
+ 19C 6c  resonance was analyzed and compared with DWBA calculations.            
+ 19C  c  See analysis in (2016La20), which suggests strong dynamic excitation   
+ 19C 2c  of the {+18}C core is required to find agreement in |s magnitude for   
+ 19C 3c  the J|p=5/2+ (E{-x}|?1.46 MeV) state. See also (2011Cr02).             
+ 19C  c  2011Oz01:                                                              
+ 19C 2c  The cross section for 1-n removal from 40 MeV/nucleon {+19}C on        
+ 19C 3c  protons in a liquid hydrogen target (204 mg/cm{+2}) was measured at    
+ 19C 4c  the RIKEN/RIPS facility along with the parallel momentum               
+ 19C 5c  distribution of {+18}C fragments. In addition, the                     
+ 19C 6c  160 NaI(Tl) element DALI2 array surrounded the reaction                
+ 19C 7c  target and measured deexcitation |g-rays correlated with breakup       
+ 19C 8c  fragments. The cross section |s{-1n}=101 mb {I11} is measured along    
+ 19C 9c  with a {+18}C fragment parallel momentum distribution width of FWHM=83 
+ 19C ac  MeV/c {I12}.                                                           
+ 19C  cL E$Excitation energy=resonance energy+S(n)+excitation energy of the     
+ 19C 2cL daughter nucleus {+18}C                                                
+ 19C  cL J(A)$From comparison of |s(|q) distributions with DWBA calculations    
+ 19C 2cL for {+19}C(p,p') reaction.                                             
+ 19C  CL S$LABEL=|s (mb)                                                        
+ 19C  cL S$Experimental cross-sections                                          
+ 19C  CL T$LABEL=|G (MeV)                                                       
+ 19C  CL DICT$1H(19C,18CN)={+1}H({+19}C,{+18}Cn)                                
+ 19C   L 0            1/2+                                                      
+ 19C   L 1.46E3    10 5/2+             0.29 MEV  2              8.6       4 A   
+ 19C  cL $Resonance energy(c.m.)=880 keV {I10} (g.s. in {+18}C)                 
+ 19C  cL J$from DWBA analysis of angular distribution.                          
+                                                                                
+ 19C     1H(19C,P'G)                   2005EL07                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  Beam={+19}C, target=liquid H{-2}                                       
+ 19C  c  2005El07:                                                              
+ 19C 2c  A beam of 49.4 MeV/nucleon {+19}C ions, produced in fragmentation of a 
+ 19C 3c  110 MeV/nucleon {+22}Ne beam on a {+9}Be target at the RIKEN/RIPS      
+ 19C 4c  facility, was momentum and mass analyzed before impinging in a 3 cm    
+ 19C 5c  diameter cryogenic hydrogen target that had an areal density of 190    
+ 19C 6c  mg/cm{+2}.                                                             
+ 19C  c  The scattered {+19}C particles were detected in a |DE-|DE-|DE-E        
+ 19C 2c  telescope that covered |q<1.7|', while |g-rays were detected using the 
+ 19C 3c  DALI2 array of 158 NaI(Tl) scintillators. E|g, I|g, |g|g, particle-|g  
+ 19C 4c  coin were measured.                                                    
+ 19C  cG E$Quoted uncertainties are from statistical error and Doppler          
+ 19C 2cG correction.                                                            
+ 19C  cG E,RI$From 2005El07                                                     
+ 19C  cG $Neither of the observed transitions in {+19}C from 2005El07           
+ 19C 2cG corresponds to a 5/2|)1/2 |g ray as it would imply a long lifetime for 
+ 19C 3cG each level and would make the observation of the transitions impossible
+ 19C 4cG with the setup described above.                                        
+ 19C  cL J$Tentative assignments to excited states based upon systematics of    
+ 19C 2cL transition strengths combined with considerations of g.s. configuration
+ 19C 3cL and half-lives of the excited states.                                  
+ 19C  c  2005Ka26:                                                              
+ 19C 2c  The authors searched for evidence of an isomeric state with E{-x}<300  
+ 19C 3c  keV and T{-1/2}<500 ns, as predicted by shell model calculations.      
+ 19C  c  A coctail beam, including {+19}C and {+17}B, was produced by           
+ 19C 2c  fragmenting a {+22}Ne beam on a {+9}Be target at RIKEN. Beam particles 
+ 19C 3c  were identified from analysis of |DE, time-of-flight and beam rigidity.
+ 19C 4c  The beam impinged on a liquid hydrogen target that was surrounded by   
+ 19C 5c  NaI |g-ray detectors; results for prompt transitions are reported in   
+ 19C 6c  (2005El07). After the target, the beam was stopped in a |DE-|DE-|DE-E  
+ 19C 7c  telescope that was surrounded by thin plastic scintillators (for       
+ 19C 8c  identification of |b decay events) and an array of segmented HPGe      
+ 19C 9c  clover detectors that were intended to observed delayed de-excitations 
+ 19C ac  from isomeric states populated in the reaction. Several transitions    
+ 19C dc  related to |b-decay of daughters and granddaughters were identified.   
+ 19C ec  No definitive evidence in support of an isomeric state was found.      
+ 19C  c  The authors commented on the level of confidence for non-observation   
+ 19C 2c  over various transition energy ranges, and over various lifetime       
+ 19C 3c  ranges. Finally, various combinations of J|p values were considered    
+ 19C 4c  for the ground state and a supposed isomeric state.                    
+ 19C  c  See also analysis in (2008Ka39).                                       
+ 19C  PN                                                                     5  
+ 19C  cL E$From 2005El07                                                        
+ 19C   L 0.0         1/2+                                                       
+ 19C  cL $Configuration=d{-5/2}{+4}~#s{-1/2} (2001Ma08).                        
+ 19C   L 197       6 (3/2+)                                                    ?
+ 19C  cL $Configuration of state suggested as mixture of d{-5/2}{+5},           
+ 19C 2cL d{-5/2}{+5}~#s{-1/2}{+2} and d{-5/2}{+4}~#s{-1/2} configurations       
+ 19C 3cL (2001Ma08).                                                            
+ 19C   G 197       6 89      12                                                 
+ 19C  cG E$Assignment to (1/2+) state based upon retarded feature of the        
+ 19C 2cG 3/2|)1/2 transition and the prompt nature of the observed |g rays.     
+ 19C 3cG (2005El07)                                                             
+ 19C   L 269       8 (5/2+)                                                    ?
+ 19C  cL $|b{-2}=0.29 {I3}; deduced from integrated experimental cross section  
+ 19C 2cL for this state from 0|'-1.7|' and distorted wave analysis (2005El07).  
+ 19C  cL $Cross section: 4.2 mb {I5} in (p,p')                                  
+ 19C   G 72        4 100     13                                                 
+                                                                                
+ 19C     9BE(20N,19CG)                 2015WH02                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2015Wh02: The authors studied the magnetic response of the halo        
+ 19C 2c  nucleus {+19}C by measuring the lifetime of the first excited state    
+ 19C 3c  and deducing the B(M1) transition strength.                            
+ 19C  c  A beam of E({+20}N)=74 MeV/nucleon ions (|Dp/p=2%), produced by        
+ 19C 2c  fragmentation of {+22}Ne in a thick {+9}Be target at the NSCL,         
+ 19C 3c  impinged on a 370 mg/cm{+2} {+9}Be target that sometimes induced single
+ 19C 4c  proton knock-out reactions populating {+19}C*(209). The heavy {+19}C   
+ 19C 5c  recoil was detected using the S800 focal plane detectors, while        
+ 19C 6c  de-excitation |g-rays were detected using seven elements of the GRETINA
+ 19C 7c  array. The Doppler-shift of the de-excitation |g-rays was measured in  
+ 19C 8c  two configurations: first with only the {+9}Be reaction target         
+ 19C 9c  (v/c=0.36) located 13 cm upstream with respect to the center of the    
+ 19C ac  array and second with the reaction target at 15.5 cm upstream with     
+ 19C bc  respect to the center of the array and a 1527 mg/cm{+2} thick Ta       
+ 19C cc  degrader located 5 cm downstream from the reaction target (v/c=0.32).  
+ 19C dc  In this arrangement, the GRETINA detectors were located at             
+ 19C ec  |q{-lab}=40|' and |q{-lab}=65|'.                                       
+ 19C  PN                                                                     7  
+ 19C   L 0           1/2+                                                       
+ 19C  cL J$from 2001Ma08                                                        
+ 19C   L 209       2 (3/2+)            1.34 NS   10                             
+ 19C  cL T$Analysis of the spectra using lineshape and recoil-distance          
+ 19C 2cL techniques indicate T{-mean}=198 ns {I10} and 190 ns {I10} values,     
+ 19C 3cL respectively (2015Wh02). Additional systematic uncertainties give final
+ 19C 4cL uncertainties of T{-mean}=198 ns {I12} and 190 ns {I13} for the two    
+ 19C 5cL methods, respectively. The authors give a recommended value            
+ 19C 6cL T{-mean}=194 ns {I15}.                                                 
+ 19C  cL J$from 2015Wh02, based on the B(M1) value; E2 components are excluded  
+ 19C 2cL and neglected.                                                         
+ 19C   G 209       2 100       M1                                               
+ 19C 2 G BM1=0.00321 25 (2015Wh02) $ BM1W=0.00179 14 (2015Wh02)                 
+                                                                                
+ 19C     9BE(22N,19C)                  2013TH06                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1995Oz02:                                                              
+ 19C 2c  {+9}Be({+22}N,{+19}C) was used to produce {+19}C. The beam was         
+ 19C 3c  implanted in a plastic scintillator and |b-delayed neutrons were       
+ 19C 4c  measured corresponding to three neutron decay transitions.             
+ 19C 5c  Analysis of the decay rate gives the lifetime T{-1/2}=45.5 ms {I40}.   
+ 19C 6c  In total, eight neutron groups were observed in the neutron            
+ 19C 5c  energy spectrum, three from {+19}C and five from {+19}N delayed        
+ 19C 6c  neutrons and other beam contaminants. The total P{-1n}=(47 {I3})%.     
+ 19C 7c  Shell model calculations used by the authors predict J|p=1/2+, but     
+ 19C 8c  3/2+ and 5/2+ states were predicted nearby and could not be ruled out. 
+ 19C  c  2013Th06:                                                              
+ 19C 2c  Neutron decay spectroscopy was used to analyze the {+18}C+n pairs      
+ 19C 4c  produced when a {+22}N beam was fragmented on a target.                
+ 19C  c  A beam of 68 MeV/nucleon {+22}N ions, produced by fragmenting a        
+ 19C 2c  {+48}Ca beam on a thick {+9}Be target at the NSCL, impinged on a 481   
+ 19C 3c  mg/cm{+2} {+9}Be reaction target. The resulting {+18}C+n products were 
+ 19C 4c  momentum analyzed using both a large-gap superconducting dipole magnet 
+ 19C 5c  and the MoNA array.                                                    
+ 19C  c  A single resonance is observed with E{-rel}=76 keV {I14} and |G|<100   
+ 19C 2c  keV; this corresponds to E{-x}=653 keV {I95}. The width was dominated  
+ 19C 3c  by the |?100 keV experimental resolution.                              
+ 19C  c  Significant discussion on the spin-parity of the state is given.       
+ 19C 2c  Results from prior measurements are given as support for assuming      
+ 19C 3c  J|p=5/2+ (2011Oz01,2012Ko38), and for removing the previously suggested
+ 19C 4c  J|p=5/2+ assignment from the E{-x}=270 keV resonance reported in       
+ 19C 5c  (2005El07). Particular comments are given to explain                   
+ 19C 6c  the present lack of sensitivity to the E{-x}=1.46 MeV, J|p=5/2 state   
+ 19C 7c  observed in 2008Sa03.                                                  
+ 19C  CL T$LABEL=WIDTH                                                          
+ 19C   L 0           (1/2+,3/2+)       45.5 MS   40                             
+ 19C  cL J$from shell model predictions (1995Oz02)                              
+ 19C   L 653       95(5/2+)            100 KEV   LT                             
+ 19C  cL E$deduced from E({+18}C+n)=76 keV {I14} and S(n)=577 keV {I94}         
+ 19C 2cL (from http://amdc.in2p3.fr/masstables/Ame2003/rct2.mas03). Rounded     
+ 19C 3cL value of S(n) is 580 keV {I90} in published 2012Wa38                   
+                                                                                
+ 19C     9BE(40AR,19C)                 2000OZ01,2012KW02         ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2000Oz01:                                                              
+ 19C 2c  Production yields for fragmentation of 1 GeV/nucleon {+40}Ar           
+ 19C 3c  projectiles on a berylium target were measured. Cross sections of      
+ 19C 4c  roughly 1.00|*10{+-7} b were deduced                                   
+ 19C  c  2012Kw02:                                                              
+ 19C 2c  Production yields for fragmentation of 120 MeV/nucleon {+40}Ar         
+ 19C 3c  projectiles on berylium, nickel and tantalum targets were measured.    
+ 19C 4c  Cross sections of roughly 2|*10{+-5} mb were deduced.                  
+ 19C  c  See also 2002Ji08.                                                     
+ 19C   L 0                                                                      
+                                                                                
+ 19C     9BE(48CA,19C)                 1981St23                  ENSDF    201903
+ 19C   H TYP=FUL$AUT=J. Kelley, C.G. Sheu$CUT=23-March-2017$CIT=ENSDF$          
+ 19C  c  1981St23: Production yields for fragmentation of 213 GeV/nucleon       
+ 19C 2c  {+48}Ca projectiles on a berylium target were measured at the Bevalac  
+ 19C 3c  using a 0|' magnetic spectrometer. The neutron-rich                    
+ 19C 4c  fragments were focused on a stack of Lexan plastic track detectors;    
+ 19C 5c  analysis of the tracks provided the range, charge and                  
+ 19C 6c  magnetic deflection of the produced isotopes. A charge resolution      
+ 19C 7c  of 0.2  was obtained along with a mass resolution of approximately     
+ 19C 8c  |<0.2 u.                                                               
+ 19C  c  The analysis showed clear indications of {+18}C, {+19}C, {+20}C.       
+ 19C 2c  Ambiguous results on {+21}C are found.                                 
+ 19C 3c  This work is credited with the discover of {+20}C and {+27}F.          
+ 19C 4c  For {+19}C, the cross section of roughly 0.8 |mb was deduced.          
+ 19C   L 0                                                                      
+                                                                                
+ 19C     12C(25NE,19CG)                2004ST10,2008ST18         ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2004St10,2004ST29,2008ST18:                                            
+ 19C 2c  The authors populated {+19}C using a cocktail beam of neutron-rich     
+ 19C 3c  nuclides [{+25}Ne, {+26}Ne, {+27}Na, {+28}Na, {+29}Mg, and {+30}Mg]    
+ 19C 4c  that were produced by fragmenting an initial 77.5 MeV/nucleon {+36}S   
+ 19C 5c  beam at the GANIL/SISSI beamline. The cocktail beam was selected using 
+ 19C 6c  the ALPHA spectrometer and focused on a carbon target that was coupled 
+ 19C 7c  to a plastic scintillator.                                             
+ 19C  c  E|g, |g|g, |g(fragment) coincidences were measured using 74 BaF{-2}    
+ 19C 2c  detectors that surrounded the target with 4|p and the SPEG             
+ 19C 3c  spectrometer. The {+19}C were identified using time-of-flight, energy  
+ 19C 4c  loss and focal-plane position information. A single |g-ray transition  
+ 19C 6c  is observed. Results are compared with shell-model calculations for    
+ 19C 7c  analysis of J|p values.                                                
+ 19C  c  All data are from 2008St18                                             
+ 19C   L 0           (1/2+)                                                     
+ 19C  cL J$from Adopted Levels of {+19}C in ENSDF database                      
+ 19C   L 201       15(3/2+)                                                     
+ 19C  cL J$3/2+ or 5/2+ from shell-model predictions; the latter would require  
+ 19C 2cL 201|g to be E2 and corresponding half-life|?1 |ms for 201 level        
+ 19C   G 201       15                                                           
+                                                                                
+ 19C     12C(22NE,19C)                 1988DU09                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1988Du09:                                                              
+ 19C 2c  {+19}C was produced by fragmentation of a 60 MeV/n {+22}Ne             
+ 19C 2c  beam impinging on either a tantalum or a carbon target and was selected
+ 19C 3c  using the LISE spectrometer. The {+19}C ions were implanted into a     
+ 19C 4c  7 mm thick plastic scintillator. Following the decay,                  
+ 19C 5c  |b-particles were                                                      
+ 19C 4c  detected by a plastic scintillator while the delayed neutrons          
+ 19C 5c  were detected through the Gd(n,|g) reaction in a 4|p neutron ball      
+ 19C 5c  that surrounded the implantation target. T{-1/2}=49 ms                 
+ 19C 6c  {I4}, P{-0n}=0.46 {I3}, P{-1n}=0.47 {I3} and P{-2n}=0.07 {I2} were     
+ 19C 7c  measured.                                                              
+ 19C   L 0                             49 MS     4                              
+                                                                                
+ 19C     12C(19C,X)                    2012KO38                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  2012Ko38:                                                              
+ 19C 2c  The cross section for 1-n removal from 243 MeV/nucleon {+19}C on a     
+ 19C 3c  carbon target was measured at the RIKEN/ZDS (zero degree spectrometer),
+ 19C 4c  along with the parallel momentum distribution of {+18}C fragments. The 
+ 19C 5c  |s=163 mb {I12} is deduced. The discussion analyzes the momentum       
+ 19C 6c  distribution shape by assuming various {+18}C states are populated in  
+ 19C 7c  the breakup, and is consistent consistent with J|p=1/2+ for the        
+ 19C 8c  ground state                                                           
+ 19C   L 0           (1/2+)                                                     
+                                                                                
+ 19C     181TA(40AR,19C)               1987GI05                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1987Gi05:                                                              
+ 19C 2c  The authors measured the masses of several nuclides, produced in the   
+ 19C 3c  fragmentation of 60 MeV/nucleon {+40}Ar ions on a 350 mg/cm{+2}        
+ 19C 4c  {+nat}Ta target at GANIL, by measuring their time-of-flight over a     
+ 19C 5c  roughly 80 meter flight path. The nuclides were detected and identified
+ 19C 6c  in the SPEG spectrometer focal plane. A mass resolution near 5|*10{+-4}
+ 19C 7c  was achieved.                                                          
+ 19C  c  The mass excess |DM=32.95 MeV {I42} was deduced.                       
+ 19C   L 0                                                                      
+                                                                                
+ 19C     181TA(48CA,19C)               1991Or01                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1991Or01:                                                              
+ 19C 2c  The authors measured the masses of several nuclides, produced in the   
+ 19C 3c  fragmentation of 55 MeV/nucleon {+48}Ca ions on a 330 mg/cm{+2}        
+ 19C 4c  {+nat}Ta target at GANIL, by measuring their time-of-flight over a     
+ 19C 5c  roughly 80 meter flight path. The nuclides were detected and identified
+ 19C 6c  in the SPEG spectrometer focal plane. A mass resolution near 3|*10{+-4}
+ 19C 7c  was achieved.                                                          
+ 19C  c  The mass excess |DM=33.07 MeV {I24} was deduced.                       
+ 19C   L 0                                                                      
+                                                                                
+ 19C     208PB(19C,19C)                1999NA27                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1999Na27:                                                              
+ 19C 2c  The Coulomb dissociation of 67 MeV/nucleon {+19}C on {+208}Pb was      
+ 19C 3c  measured in a study of the low-lying E1 strength distribution at the   
+ 19C 4c  RIKEN/RIPS facility. Complete kinematics of the {+18}C+n dissociation  
+ 19C 5c  products were measured and analyzed. The Coulomb dissociation cross    
+ 19C 6c  section 1.19 b {I11} was deduced after subtraction the nuclear         
+ 19C 7c  component (obtained from a {+12}C target) from the total cross section 
+ 19C 8c  obtained with the Pb target. This corresponds to an E1 atrength of     
+ 19C 9c  0.71 e{+2}fm{+2}. Analysis of the {+18}C+n distributions indicates     
+ 19C ac  S{-n}=530 keV {I130}, and gives a clear indication of J|p=1/2+ for the 
+ 19C bc  ground state (compared to 5/2+ suggested in other analyses).           
+ 19C  c  See also analysis in (2000Ba24, 2004Su23, 2004Ta31, 2005Na09).         
+ 19C   L 0           1/2+                                                       
+                                                                                
+ 19C     241PU(N,F) E=THERMAL          1999KO26                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1999Ko26:                                                              
+ 19C 2c  Light fission products, including {+11}Li, {+14}Be and {+19}C, were    
+ 19C 3c  identified and characterized in neutron induced fission events on      
+ 19C 4c  {+241}Pu.                                                              
+ 19C  CL S$LABEL=|s(yield).                                                     
+ 19C   L 0                                                      0.0014          
+                                                                                
+ 19C     TH(P,19C)                     1988WO09                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1986Vi09, 1988Wo09:                                                    
+ 19C 2c  Mass measurements of several neutron-rich light nuclei were carried    
+ 19C 3c  out using an improved fitting technique for deducing nuclear mass      
+ 19C 4c  values from measurements of time-of-flight (ToF) through the LANL/TOFI 
+ 19C 5c  spectrometer; the ToF through the spectrometer depends on the          
+ 19C 6c  mass-to-charge ratio and is independent of ion velocity.               
+ 19C  c  The rare isotope species were produced by proton spallation reactions  
+ 19C 2c  on a Th target. Typical flight times of 500 ns, with timing            
+ 19C 3c  uncertainties near 180 ps yielded typical mass-to-charge resolutions   
+ 19C 4c  of 3.6|*10{+-4} from analysis of multiple runs that involved multiple  
+ 19C 5c  charge states.                                                         
+ 19C  c  A mass excess of 32.77 MeV {I12} was deduced in (1988Wo09), which      
+ 19C 2c  compares with 32.30 MeV {I24} which was previously deduced in          
+ 19C 3c  (1986Vi09).                                                            
+ 19C  c  1991Re02, 1991ReZZ, 2008ReZZ:                                          
+ 19C 2c  Spallation products from 800 MeV proton bombardment of a {+232}Th      
+ 19C 3c  target were captured by a transport line with a mass-to-charge         
+ 19C 4c  filter and transfered to the TOFI spectrometer at LAMPF. The           
+ 19C 5c  beamline was separately tuned to transport a number of different       
+ 19C 6c  nuclides. The ions were implanted in a Si detector, and identification 
+ 19C 7c  by standard techniques was implemented. The |b-delayed neutrons were   
+ 19C 8c  detected in a polyethylene moderated {+3}He counter; half-lifes        
+ 19C 9c  and |b-delayed neutron probabilities were deduced from analysis of     
+ 19C ac  of the number of implanted ions (per beam pulse) and the rate of       
+ 19C bc  |b-delayed neutrons detected in the zero-threshold counter.            
+ 19C cc  The |b-delayed neutron probabilities=                                  
+ 19C dc  \|b{+-}n=|b{-1n}+2(|b{-2n})+3(|b{-3n})...=(1991Re02: (53 {I26})%),     
+ 19C ec  (1995ReZZ/2008ReZZ: (66 {I9})%) were deduced.                          
+ 19C  c  Lifetimes of T{-1/2}=44.1 ms {I42}                                     
+ 19C 2c  (Reeder et al., Int. Conf. on Nucl. Data for Science                   
+ 19C 3c  and Technology, May 9-13, 1994, Gatlinburg, Tennessee: and 44 ms       
+ 19C 4c  {I4} in the unpublished private communications of (2008ReZZ)/(1995ReZZ)
+ 19C 5c  were deduced.                                                          
+ 19C   L 0                             44.1 MS   42                             
+                                                                                
+ 19C     U(P,19C)                      1974BO05                  ENSDF    201903
+ 19C   H TYP=UPD$AUT=J.H. Kelley, G.C. Sheu$CUT=23-March-2017$CIT=ENSDF$        
+ 19C  c  1974Bo05:                                                              
+ 19C 2c  Spallation yield cross sections, on a uranium target, were measured at 
+ 19C 3c  the Bevatron using 4.8 GeV protons. Reaction products were identified  
+ 19C 4c  using |DE, E and time-of-flight determinations. A production cross     
+ 19C 5c  section of |?5 |mb was measured. This result confirmed a the earlier   
+ 19C 6c  first observation of {+19}C by Raisbeck et al. that had been published 
+ 19C 7c  only as a conference proceedings.                                      
+ 19C   L  0                                                                     
                                                                                 
