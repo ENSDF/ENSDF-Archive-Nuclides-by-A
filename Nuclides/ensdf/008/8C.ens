@@ -1,58 +1,103 @@
-  8C     ADOPTED LEVELS                                          04NP     200505
-  8C   H TYP=UPD$AUT=J.H. Kelley, J.L. Godwin, C.G. Sheu$                       
-  8C 2 H CIT=ENSDF$                                                             
-  8C 3 H CUT=31-Mar-2004$                                                       
-  8C 4 H COM=Using 2004Ti06, and references cited therein, updated data sets    
-  8C 5 H to generally conform with ENSDF policies and proceedures$              
-  8C   H TYP=FUL$AUT=D.R. Tilley, J.H. Kelley, J.L. Godwin, D.J Millener et al.$
-  8C 2 H CIT=NP A745, 155 (2004)$CUT=31-Mar-2004$                               
-  8C   Q                       -1.0E2  4               2012WA38                 
-  8C  CQ Note: Current evaluation has used the following Q record               
-  8C   Q                       65      74                                       
-  8C  C  THE ATOMIC MASS EXCESS OF 8C IS 35094 KEV 23 (2003AU03);               
-  8C 2C  WIDTH(C.M.)=230 KEV 50 [JPI=0+; ^T=2]: SEE (1979AJ01). 8C IS STABLE    
-  8C 3C  WITH RESPECT TO 7B+P (Q=-0.07 MEV) AND UNSTABLE WITH RESPECT TO        
-  8C 4C  6BE+2P (Q=2.14),5LI+3P (Q=1.55) AND 4HE+4P (Q=3.51). AT E(3HE)=76 MEV  
-  8C 5C  THE DIFFERENTIAL CROSS SECTION FOR FORMATION OF 8C{-GS} IN THE         
-  8C 6C  14N(3HE,9LI) REACTION IS AP 5 NB/SR AT THETA{-LAB}=10 DEG. THE         
-  8C 7C  12C(A,8HE)8C REACTION HAS BEEN STUDIED AT E{-ALPHA}=156 MEV:           
-  8C 8C  DSIGMA/DOMEGA AP 20 NB/SR AT THETA{-LAB}=20 DEG: SEE (1979AJ01).       
-  8C 9C  SEE ALSO (1985AN28) AND (1987BL18, 1987SA15, 1988CO15, 1996GR21,       
-  8C 0C  1996KA14, 1996SU24, 1997BA54, 1997PO12, 1998WI10, 1999HA61, 2000WI09,  
-  8C aC  2001CO21, 2003BA99).                                                   
-  8C   XA12C(A,8HE)                                                             
-  8C   XB14N(3HE,9LI)                                                           
-  8C   L 0.0         0+                230 KEV   50                             
-  8C 2 L %P=100 $ %A=? $ ISPIN=2 $XREF=AB                                       
-  8C  CL WIDTH     FROM 12C(A,8HE) (1976TR01);                                  
-  8C 2CL OTHER VALUES FROM 12C(A,8HE) WIDTH=0.22 MEV +8-14 (1974RO17), AND      
-  8C 3CL 14N(3HE,9LI) WIDTH=290 KEV 80 (1976RO04).                              
+  8C     ADOPTED LEVELS                                          ENSDF    201903
+  8C   H TYP=UPD$AUT=J.E. Purcell, C.G. Sheu$CUT=13-Aug-2018$CIT=ENSDF$         
+  8C   Q                       -100    30              2017WA10                 
+  8C  c  The atomic mass excess of {+8}C is given as 35064 keV {I18} in         
+  8C 2c  (2017Wa10).                                                            
+  8C 3c  Using this mass excess value, the binding energy of {+8}C is 24.812    
+  8C 4c  MeV {I18}. In some of the theoretical articles referenced below, this  
+  8C 5c  is the quantity that is calculated. Sometimes the binding energy is    
+  8C 6c  given relative to the {+4}He+4p threshold which is 3.483 MeV {I18}.    
+  8C 7c  {+8}C is unstable with respect to single proton decay, Q=98 keV, 2     
+  8C 8c  proton decay, Q=2111 keV, 3 proton decay, Q=1517 keV and 4 proton      
+  8C 9c  decay, Q=3483 keV. Results reported in (2010Ch42) indicate that {+8}C  
+  8C ac  decays by emitting two pairs of                                        
+  8C bc  protons-{+8}C|){+6}Be+2p|)({+4}He+2p)+2p.                              
+  8C cc  Also see (2011ChZW). For theoretical studies that include {+8}C see    
+  8C dc  (1974Ir04, 1987Bl18, 1987Sa15, 1988Co15, 1996Gr21, 1996Su24, 1997Ba54, 
+  8C ec  1997Po12, 1998Wi10, 1999Ha61, 2000Wi09, 2001Co21, 2002Ba90, 2003Ba99,  
+  8C fc  2006Sa29, 2006Wi07, 2007Ma79, 2009Ba41, 2011ChZW, 2012My02, 2012My04,  
+  8C gc  2014Eb02, 2014Mi17, 2014My03). IMME studies including A=8 are reported 
+  8C hc  in (1974Ro17, 1976Tr01, 1984An18, 1998Br09, 2011Ch53, 2013La29).       
+  8C ic  Calculations of the {+8}C rms radii are reported in (2017Ka45).        
+  8C   XA9BE(9C,8C)                                                             
+  8C   XB12C(A,8HE)                                                             
+  8C   XC14N(3HE,9LI)                                                           
+  8C  CL T$LABEL=WIDTH                                                          
+  8C   L 0           0+                130 KEV   50                             
+  8C 2 L %2P=100 $ ISPIN=2 $ XREF=+                                             
+  8C  cL T$from {+9}Be({+9}C,{+8}C) (2011Ch32); other values from               
+  8C 2cL {+12}C(|a,{+8}He) |G=0.22 MeV {I+8-14} (1974Ro17),                     
+  8C 3cL {+14}N({+3}He,{+9}Li) |G=290 keV {I80} (1976Ro04), {+12}C(|a,{+8}He):  
+  8C 4cL either |G=230 keV {I50} from a Gaussian shaped fit or |G=183 keV {I56} 
+  8C 5cL from a Breit-Wigner shaped fit (1976Tr01). The higher statistics in    
+  8C 6cL (2011Ch32) compared to the earlier results leads to the choice of      
+  8C 7cL |G=130 keV {I50}.                                                      
                                                                                 
-  8C     12C(A,8HE)                    1974RO17,1976TR01         04NP     200505
-  8C   H TYP=UPD$AUT=J.H. Kelley, J.L. Godwin, C.G. Sheu$                       
-  8C 2 H CIT=ENSDF$                                                             
-  8C 3 H CUT=31-Mar-2004$                                                       
-  8C 4 H COM=Using 2004Ti06, and references cited therein, updated data sets    
-  8C 5 H to generally conform with ENSDF policies and proceedures$              
-  8C   H TYP=FUL$AUT=D.R. Tilley, J.H. Kelley, J.L. Godwin, D.J Millener et al.$
-  8C 2 H CIT=NP A745, 155 (2004)$CUT=31-Mar-2004$                               
-  8C  C  1974RO17: C(ALPHA,8HE) E=156 MEV, MEASURED Q, SIGMA. 8C DEDUCED MASS   
-  8C 2C  EXCESS.                                                                
-  8C  C  1976TR01: 12C(ALPHA,8HE) E=123.5 MEV, MEASURED SIGMA(8HE). DEDUCED     
-  8C 2C  COEFFICIENTS OF ISOBARIC MULTIPLET MASS EQUATION FOR A=8 QUINTET. 8C   
-  8C 3C  DEDUCED MASS EXCESS =35.10 MEV 3.                                      
-  8C   L 0.0                           230 KEV   50                             
-  8C  CL WIDTH     FROM (1976TR01), OTHER VALUE WIDTH=0.22 MEV +8-14 (1974RO17) 
+  8C     9BE(9C,8C)                    2010CH42,2011CH32         ENSDF    201903
+  8C   H TYP=UPD$AUT=J.E. Purcell, C.G. Sheu$CUT=13-Aug-2018$CIT=ENSDF$         
+  8C  c  2010Ch42: The authors measured the multiproton decay properties of     
+  8C 2c  {+8}C by measuring the complete kinematics of remnant |a+4p decay      
+  8C 3c  products. The proton correlations indicate that the decay follows a    
+  8C 4c  {+8}C|){+6}Be+2p|)|a+2p+2p multi-step path. A beam of 70 MeV/nucleon   
+  8C 5c  {+9}C was produced by fragmentation of a {+16}O beam at the NSCL. The  
+  8C 6c  {+9}C beam impinged on a {+9}Be target and short lived unbound nuclei  
+  8C 7c  produced in the reactions were studied by reconstruction of the of the 
+  8C 8c  breakup particle kinematics. The proton-proton pairing correlations    
+  8C 9c  indicate that 92% {I5} of events proceed through the 2p+{+6}Be{-g.s.}  
+  8C ac  decay channel. Combined with results on {+6}Be, this indicates a       
+  8C bc  {+8}C|){+6}Be+2p|)|a+2p+2p decay path. Data on {+8}B* decay is         
+  8C cc  consistent with 2p decay from {+8}B*(10.61 MeV) which is the IAS of    
+  8C dc  {+8}C{-g.s.}.                                                          
+  8C  c  2011Ch32: The authors impinged a 70 MeV/nucleon {+9}C beam on a thick  
+  8C 2c  {+9}Be target and detected ejected reaction products with a large area 
+  8C 3c  position sensitive |DE-E array. Reconstruction of the complete         
+  8C 4c  kinematics permitted an analysis of excitation energies, decay         
+  8C 5c  pathways and associated branching ratios for several nuclei. A beam of 
+  8C 5c  150 MeV/nucleon {+16}O ions was fragmented in a thick {+9}Be target to 
+  8C 6c  produce a 70 MeV/nucleon {+9}C beam in the NSCL A 1900 fragment        
+  8C 7c  separator. The {+9}C beam impinged on a 1mm thick {+9}Be target and    
+  8C 8c  reaction products were detected in 14 position sensitive |DE-E elements
+  8C 9c  of the HiRA array. The coincident reaction products were analyzed via  
+  8C ac  kinematic energy reconstruction to evaluate excitation energies and    
+  8C bc  decay paths. The authors obtained the {+8}C mass excess                
+  8C cc  |DM({+8}C)=35.030 MeV {I30} and the widh |G=130 keV {I50}.             
+  8C  CL T$LABEL=WIDTH                                                          
+  8C   L 0                             130 KEV   50                             
+  8C  cL $Obtained mass excess 35.030 MeV.                                      
                                                                                 
-  8C     14N(3HE,9LI)                  1976RO04                  04NP     200505
-  8C   H TYP=UPD$AUT=J.H. Kelley, J.L. Godwin, C.G. Sheu$                       
-  8C 2 H CIT=ENSDF$                                                             
-  8C 3 H CUT=31-Mar-2004$                                                       
-  8C 4 H COM=Using 2004Ti06, and references cited therein, updated data sets    
-  8C 5 H to generally conform with ENSDF policies and proceedures$              
-  8C   H TYP=FUL$AUT=D.R. Tilley, J.H. Kelley, J.L. Godwin, D.J Millener et al.$
-  8C 2 H CIT=NP A745, 155 (2004)$CUT=31-Mar-2004$                               
-  8C  C  1976RO04: 14N(3HE,9LI) E=76 MEV, MEASURED SIGMA(THETA), Q. 8C DEDUCED  
-  8C 2C  MASS EXCESS=35.06 MEV 5, WIDTH.                                        
-  8C   L 0.0                           290 KEV   80                             
+  8C     12C(A,8HE)                    1974RO17,1976TR01         ENSDF    201903
+  8C   H TYP=UPD$AUT=J.E. Purcell, C.G. Sheu$CUT=13-Aug-2018$CIT=ENSDF$         
+  8C  c  1974Ro17: E=156 MeV, measured Q of {+8}He spectrum, |s, deduced {+8}C  
+  8C 2c  mass excess and width. This is the article in which {+8}C is first     
+  8C 3c  recognized (2012Th01). The differential cross section was found to be  
+  8C 4c  about 20 nb/sr at |q{-lab}=2|'. The mass excess of {+8}C was found to  
+  8C 5c  be |DM({+8}C)=35.30 MeV {I20}. As indicated above, {+8}C decays by     
+  8C 6c  proton emission. Assuming a Gaussian line shape, the width of observed 
+  8C 7c  {+8}C state is found to be |G=0.22 MeV {I+8-14}.                       
+  8C  c  Since the {+8}He                                                       
+  8C 2c  spectrum is the observed quantity in this experiment, a change in the  
+  8C 3c  measured mass of {+8}He would lead to a change in the mass of {+8}C.   
+  8C 4c  In (1974Ce05) a more accurate value of the mass defect of {+8}He led   
+  8C 5c  to a revision of the measured mass defect of {+8}C, |DM({+8}C)=35.38   
+  8C 6c  MeV {I17}.                                                             
+  8C  c  1976Tr01: E=123.5 MeV, measured |s, deduced mass excess and width. The 
+  8C 2c  mass excess of {+8}C was found to be |DM({+8}C)=35.10 MeV {I3}. The    
+  8C 3c  width was found to be |G=230 keV {I50} assuming a Gaussian fit and 183 
+  8C 4c  keV {I56} assuming a Breit-Wigner fit. An IMME study of A=8 nuclei is  
+  8C 5c  reported in this article.                                              
+  8C  CL T$LABEL=WIDTH                                                          
+  8C   L 0                             230 KEV   50                             
+  8C  cL T$from (1976Tr01), other value |G=0.22 MeV {I+8-14} (1974Ro17).        
+                                                                                
+  8C     14N(3HE,9LI)                  1976RO04                  ENSDF    201903
+  8C  c  1976Ro04: The {+3}He beam with energy E=76 MeV from the MSU cyclotron  
+  8C 2c  collided with a target of either a solid melamine (C{-3}N{-6}H{-6}) or 
+  8C 3c  N{-2} gas and the {+9}Li spectrum was observed. Measured laboratory    
+  8C 4c  cross sections with approximately 40% uncertainties are d|s/d|w=3 nb/sr
+  8C 5c  and 5 nb/sr at |q{-lab}=8|' and 10|'. The authors determined that the  
+  8C 6c  mass excess of {+8}C to be |DM({+8}C)=35.06 MeV {I5}. Assuming a       
+  8C 7c  Gaussian shape for the line shape, the width was found to be |G=290    
+  8C 8c  keV {I80}.                                                             
+  8C  CL T$LABEL=WIDTH                                                          
+  8C   L 0                             290 KEV   80                             
                                                                                 
