@@ -1,459 +1,651 @@
- 90RB    ADOPTED LEVELS, GAMMAS                                  97NDS    199801
- 90RB  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 82, 379 (1997)$CUT=1-May-1997$           
- 90RB  Q 6584      7 5724    9 10118   7 -6157   8     2012WA38                 
- 90RB CQ Note: Current evaluation has used the following Q record               
- 90RB  Q 6587      8  5716   10 9919   52              1995AU04                 
+ 90RB    ADOPTED LEVELS, GAMMAS                                  20NDS    202005
+ 90RB  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
+ 90RB2 H CUT=1-Mar-2020$                                                        
+ 90RB  Q 6584      7 5723    8 10118   7 -6157    7    2017WA10                 
+ 90RB cQ $S(2n)=12898 {I8}; S(2p)=23226 {I7} (2017Wa10)                         
+ 90RB cG E,RI$From {+90}Kr |b{+-} decay.                                        
+ 90RB cG E(C),RI(C)$From {+235}U(n,F|g).                                        
+ 90RB cL E$From least-squares fit to adopted |g-ray data.                       
+ 90RB cL T$From |g|g(t) in {+235}U(n,F|g), except where noted.                  
+ 90RB D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
  90RB  XA90KR B- DECAY                                                          
  90RB  XB90RB IT DECAY (258 S)                                                  
- 90RB CL E         From least-squares fit to adopted G-ray data.                
- 90RB CG E         From 90KR B- decay.                                          
- 90RB CG RI        Relative photon branching ratio from measured IG in          
- 90RB2CG 90KR B- decay.                                                         
- 90RB CG M,MR      From 90KR B- decay.                                          
- 90RB  L 0           0-                158 S     5                              
- 90RBX L XREF=AB                                                                
+ 90RB  XC235U(N,FG)                                                             
+ 90RB  L 0            0-                158 S     5                             
+ 90RBX L XREF=ABC                                                               
  90RB2 L %B-=100                                                                
- 90RB CL J         J=0 from atomic-beam measurement (1979Ek02).                 
- 90RB2CL PI from 90RB(GS) B- decay with LOGF1UT=8.42 6 to 90SR(832)             
- 90RB2CL 2+ state.                                                              
- 90RB CL T         Weighted average of 153 S 3 (1969Ca03) and 162 S 3           
- 90RB2CL (1977Hu03), both from G(t) with mass separated sources and GELI.       
- 90RB  L 106.90    3 3-                258 S     4                           M  
- 90RBX L XREF=AB                                                                
- 90RB2 L %B-=97.4 4$%IT=2.6 4                                                   
- 90RB CL %IT       From measured IG, CC and normalization (1981Ta05),           
- 90RB2CL see 90RB B- decay (258 S).                                             
- 90RB CL J         J=3 from atomic-beam measurement (1979Ek02). (M3) G to 0-.   
- 90RB CL T         Weighted average of 258 S 5 (1967Am01) and 258 S 4           
- 90RB2CL (1977Hu03), both from G(t) with mass separated sources and GELI.       
- 90RB2 L MOMM1=1.61598 64 (1981TH04,1989RA17)                                   
- 90RB CL MOMM1     Atomic-beam laser fluorescence technique.                    
- 90RB  G  106.92   15 100      (M3)                     10.87                   
- 90RBS G KC=8.79 $LC=1.732 $MC=0.298 $NC+=0.0429                                
- 90RB2 G BM3W=0.0087 14                                                         
- 90RB CG M         M3 from adopted spins and EKC/ELC ratio of 6.2 12 (1979Du04).
- 90RB  L 121.79    3 1-                                                         
+ 90RB cL J$J=0 from atomic-beam measurement (1979Ek02). |p from {+90}Rb(g.s.)   
+ 90RB2cL |b{+-} decay with log| {If{+1u}t}=8.42 {I6} to {+90}Sr(832) 2+ state.  
+ 90RB cL T$weighted average of 153 s {I3} (1969Ca03) and 162 s {I3}             
+ 90RB2cL (1977Hu03), both from |g(t) with mass separated sources and Ge(Li).    
+ 90RB  L 106.90    3  3-                258 S     4                             
+ 90RBX L XREF=ABC                                                               
+ 90RB2 L %B-=97.5 4$%IT=2.5 4$MOMM1=1.6160 6 (1981Th04) $                       
+ 90RB3 L MOME2=+0.25 7 (1981TH04,2016ST14)                                      
+ 90RB cL %IT$from measured I|g, |a and normalization (1981Ta05), see {+90}Rb    
+ 90RB2cL |b{+-} decay (258 s).                                                  
+ 90RB cL J$J=3 from atomic-beam measurement (1979Ek02); M3 106.9|g to 0-.       
+ 90RB cL T$weighted average of 258 s {I5} (1967Am01) and 258 s {I4}             
+ 90RB2cL (1977Hu03), both from |g(t) with mass separated sources and Ge(Li).    
+ 90RB cL MOMM1$from atomic-beam laser spectroscopy (1981Th04). Other: 1.612     
+ 90RB2cL {I5} (atomic-beam magnetic resonance, 1979Ek02)                        
+ 90RB cL MOME2$from atomic-beam laser spectroscopy (1981Th04,2016St14).         
+ 90RB2cL Measured value given in 1981Th04 is 0.20 {I5}, evaluated to +0.25      
+ 90RB3cL {I7} by 2016St14.                                                      
+ 90RB  G 106.92    15 100       M3                      10.76                   
+ 90RBS G KC=8.72 14$LC=1.72 3$MC=0.294 5$NC=0.0314 5$OC=0.001041 16             
+ 90RBB G BM3W=0.0085 15                                                         
+ 90RB cG M$from |a(K)exp/|a(L)exp=6.2 {I12} in {+90}Kr |b{+-} decay and level   
+ 90RB2cG scheme requirement of |DJ=3.                                           
+ 90RB  L 121.79    3  (1-)                                                      
  90RBX L XREF=A                                                                 
- 90RB CL J         121.82G is M1.                                               
- 90RB  G  121.82   3  100      (M1)                     0.0846                  
- 90RBS G KC=0.0747 $LC=0.00836 $MC=0.00139 $NC+=0.00020                         
- 90RB  L 227.83    3 2-                                                         
+ 90RB cL J$(M1) 121.8|g to 0-                                                   
+ 90RB  G 121.82    3  100       (M1)                    0.0844                  
+ 90RBS G KC=0.0744 11$LC=0.00838 12$MC=0.001386 20$NC=0.0001564 22$             
+ 90RBS G OC=6.64E-6 10                                                          
+ 90RB cG M,MR$from |a(K)exp in {+90}Kr |b{+-} decay                             
+ 90RB  L 162.72    18 4-                7 NS      LT                            
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$M1+E2 55.8|g to 3-                                                   
+ 90RB cL $Configuration=|pp{-3/2}{+-1}~#|n(d{-5/2}{+3}) or less likely          
+ 90RB2cL |pf{-5/2}{+-1}~#|n(d{-5/2}{+3})                                        
+ 90RB  G 55.8      1  100       M1+E2     0.298  25     1.35  10                
+ 90RBS G KC=1.12 8$LC=0.191 19$MC=0.032 3$NC=0.0033 3$OC=9.0E-5 6               
+ 90RB cG M,MR$from |a(exp) in {+235}U(n,F|g)                                    
+ 90RB  L 227.83    3  (2-)                                                      
  90RBX L XREF=A                                                                 
- 90RB CL J         106.05G to 1- and 120.92G to 3- are M1+E2.                   
- 90RB  G  106.05   3  12.8   8 (M1+E2)   0.5     2       0.26  9                
- 90RBS G KC=0.22  8 $LC=0.030 12 $MC=0.0050 19 $NC+=0.00067 24                  
- 90RB  G  120.92   3  100    7 (M1+E2)   0.5     2       0.17  6                
- 90RBS G KC=0.14  5 $LC=0.019  7 $MC=0.0031 11 $NC+=0.00042 14                  
- 90RB  G  227.76   8  3.6    4 [E2]                     0.0486                  
- 90RBS G KC=0.0418 $LC=0.00508 $NC+=0.00012                                     
+ 90RB cL J$(M1+E2) 106.05|g to (1-) and (M1+E2) 120.92|g to 3-                  
+ 90RB  G 106.05    3  12.8   8  (M1+E2)   0.5    2      0.255 85                
+ 90RBS G KC=0.220 72$LC=0.030 12$MC=0.0049 19$NC=5.3E-4 20$OC=1.78E-5 53        
+ 90RB cG M,MR$from |a(K)exp in {+90}Kr |b{+-} decay                             
+ 90RB  G 120.92    3  100    7  (M1+E2)   0.5    2      0.165 52                
+ 90RBS G KC=0.143 44$LC=0.0187 66$MC=0.0031 11$NC=3.3E-4 12$OC=1.18E-5 33       
+ 90RB cG M,MR$from |a(K)exp in {+90}Kr |b{+-} decay                             
+ 90RB  G 227.76    8  3.6    4  [E2]                    0.0478                  
+ 90RBS G KC=0.0418 6$LC=0.00510 8$MC=0.000840 12$NC=9.16E-5 13$OC=3.40E-6 5     
  90RB  L 242.19    3                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  242.19   3  100                                                       
+ 90RB  G 242.19    3  100                                                       
  90RB  L 356.23    3                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  234.44   3  100    5                                                  
- 90RB  G  249.32   3  52     5                                                  
- 90RB  G  356.00   20 4.0    15                                                 
+ 90RB  G 234.44    3  100    5                                                  
+ 90RB  G 249.32    3  52     5                                                  
+ 90RB  G 356.00    20 4.0    15                                                 
  90RB  L 536.91    6                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  180.66   15 26     14                                                 
- 90RB  G  309.07   9  92     8                                                  
- 90RB  G  429.93   14 100    21                                                 
+ 90RB  G 180.66    15 26     14                                                 
+ 90RB  G 309.07    9  92     8                                                  
+ 90RB  G 429.93    14 100    21                                                 
  90RB  L 614.42    4                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  386.48   9  10.7   10                                                 
- 90RB  G  492.63   5  100    3                                                  
- 90RB  G  508.0    3  5.2    16                                                 
- 90RB  G  614.38   9  17.4   13                                                 
+ 90RB  G 386.48    9  10.7   10                                                 
+ 90RB  G 492.63    5  100    3                                                  
+ 90RB  G 508.0     3  5.2    16                                                 
+ 90RB  G 614.38    9  17.4   13                                                 
  90RB  L 661.28    3                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  305.10   18 0.18   4                                                  
- 90RB  G  419.12   5  1.04   4                                                  
- 90RB  G  433.47   5  4.24   13                                                 
- 90RB  G  539.49   4  100.0  23                                                 
- 90RB  G  554.37   5  16.5   4                                                  
- 90RB  G  661.23   5  1.08   4                                                  
+ 90RB  G 305.10    18 0.18   4                                                  
+ 90RB  G 419.12    5  1.04   4                                                  
+ 90RB  G 433.47    5  4.24   13                                                 
+ 90RB  G 539.49    4  100.0  23                                                 
+ 90RB  G 554.37    5  16.5   4                                                  
+ 90RB  G 661.23    5  1.08   4                                                  
  90RB  L 676.10    5                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  433.9    3  17     6                                                  
- 90RB  G  569.20   5  100    4                                                  
+ 90RB  G 433.9     3  17     6                                                  
+ 90RB  G 569.20    5  100    4                                                  
  90RB  L 712.46    8                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  470.34   8  100                                                       
+ 90RB  G 470.34    8  100                                                       
  90RB  L 740.87    5                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  498.59   12 14.0   11                                                 
- 90RB  G  619.08   5  100    3                                                  
+ 90RB  G 498.59    12 14.0   11                                                 
+ 90RB  G 619.08    5  100    3                                                  
  90RB  L 838.20    4                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  731.33   4  100                                                       
+ 90RB  G 731.33    4  100                                                       
  90RB  L 933.08    6                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  220.82   14 10     5                                                  
- 90RB  G  396.54   21 13     3                                                  
- 90RB  G  577.1    3  14     4                                                  
- 90RB  G  690.72   7  100    4                                                  
- 90RB  G  705.47   12 31     3                                                  
+ 90RB  G 220.82    14 10     5                                                  
+ 90RB  G 396.54    21 13     3                                                  
+ 90RB  G 577.1     3  14     4                                                  
+ 90RB  G 690.72    7  100    4                                                  
+ 90RB  G 705.47    12 31     3                                                  
  90RB  L 1102.19   6                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  565.19   8  100    8                                                  
- 90RB  G  745.8    4  30     10                                                 
- 90RB  G  980.29   11 91     8                                                  
+ 90RB  G 565.19    8  100    8                                                  
+ 90RB  G 745.8     4  30     10                                                 
+ 90RB  G 980.29    11 91     8                                                  
+ 90RB  L 1127.90   20 (5+)              7 NS      LT                            
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$|g|g(|q) for 965-56 cascade in {+235}U(n,F|g) gives 5 or 6; (M1+E2)  
+ 90RB2cL 365.1|g from 6(+) favors (5+)                                          
+ 90RB  G 965.2     1  100                                                       
+ 90RBF G FLAG=C                                                                 
+ 90RB cG MR$|d(Q/D)=+0.24 {I+21-28} or +3 {I+16-3} for J(1127.9 level)=5 from   
+ 90RB2cG |g|g(|q) in {+235}U(n,F|g)                                             
  90RB  L 1153.41   7                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  925.49   9  100    7                                                  
- 90RB  G  1031.2   3  28     7                                                  
+ 90RB  G 925.49    9  100    7                                                  
+ 90RB  G 1031.2    3  28     7                                                  
+ 90RB  L 1204.75   20 5                 7 NS      LT                            
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$from |g|g(|q) for the 1042-55.8 cascade in {+235}U(n,F|g); J=4 and   
+ 90RB2cL 6 are excluded by the |g|g(|q) analysis.                               
+ 90RB cL $Proposed configuration=|pf{-5/2}{+-1}~#|n(d{-5/2}{+3}) (2016Cz01)     
+ 90RB2cL which would result in J|p=5-                                           
+ 90RB  G 1042.0    1  100    4  D(+Q)     -0.08  +26-29                         
+ 90RBF G FLAG=C                                                                 
+ 90RB cG M,MR$from |g|g(|q) in {+235}U(n,F|g)                                   
  90RB  L 1400.6    4                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  739.0    10 40     14                                                 
- 90RB  G  1293.7   4  100    27                                                 
+ 90RB  G 739.0     10 40     14                                                 
+ 90RB  G 1293.7    4  100    27                                                 
  90RB  L 1462.97   16                                                           
  90RBX L XREF=A                                                                 
- 90RB  G  1341.31  22 100                                                       
+ 90RB  G 1341.31   22 100                                                       
+ 90RB  L 1492.98   21 6(+)              7 NS      LT                            
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$|g|g(|q) data for 365-965 cascade in {+235}U(n,F|g) are consistent   
+ 90RB2cL with 6->5->4 or 6->6->4 sequences and large |d(Q/D) value for the      
+ 90RB3cL 365|g in both spin sequences. This implies mult=M1+E2, and thus the    
+ 90RB4cL same parity for 1493 and 1128 levels. The |g|g(|q) data for the        
+ 90RB5cL 288-1042 cascade is consistent with J=5 or 6 for 1493 level. Absence   
+ 90RB6cL of transition to 163, 4- level suggests positive parity for J=6 for    
+ 90RB7cL the 1493 level                                                         
+ 90RB  G 288.2     1  100    16 D,D+Q                                           
+ 90RBF G FLAG=C                                                                 
+ 90RB cG M,MR$|d(Q/D)=+0.05 {I4} or +8.5 {I+48-22} for J(1492.98 level)=6 from  
+ 90RB2cG |g|g(|q) in {+235}U(n,F|g)                                             
+ 90RB cG M,MR$|d(Q/D)=+0.76 {I+13-11} or -3.5 {I+8-14} for J(1492.98 level)=5   
+ 90RB2cG from |g|g(|q) in {+235}U(n,F|g)                                        
+ 90RB  G 365.1     1  67     16 (M1+E2)                 0.007222                
+ 90RBF G FLAG=C                                                                 
+ 90RBS G KC=0.0063 19$LC=7.1E-4 23$MC=1.18E-4 38$NC=1.32E-5 41$OC=5.4E-7 15     
+ 90RB cG M$all |g|g(|q) solutions in {+235}U(n,F|g) lead to significant         
+ 90RB2cG quadrupole admixture suggestive of mult=(M1+E2) rather than (E1+M2)    
+ 90RB cG MR$|d(Q/D)=+0.47 {I+42-31} or +1.8 {I+26-17} for J(1127.9 level)=5     
+ 90RB2cG from |g|g(|q) in {+235}U(n,F|g)                                        
  90RB  L 1688.17   18                                                           
  90RBX L XREF=A                                                                 
- 90RB  G  585.86   20 76     12                                                 
- 90RB  G  947.6    4  88     30                                                 
- 90RB  G  1460.6   5  100    30                                                 
- 90RB  L 1780.01   3           1+                                               
+ 90RB  G 585.86    20 76     12                                                 
+ 90RB  G 947.6     4  88     30                                                 
+ 90RB  G 1460.6    5  100    30                                                 
+ 90RB  L 1703.67   23 (7,6)             7 NS      LT                            
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$|g|g(|q) in {+235}U(n,F|g) is consistent with J=6 or 7, but absence  
+ 90RB2cL of transitions to 1128, (5+) and 1204, 5 makes J=6 less likely         
+ 90RB  G 210.7     1  100                                                       
+ 90RBF G FLAG=C                                                                 
+ 90RB  L 1780.01   3  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=4.58 5.                    
- 90RB  G  626.49   8  0.73   5                                                  
- 90RB  G  677.69   7  0.98   5                                                  
- 90RB  G  941.86   5  3.43   9                                                  
- 90RB  G  1039.11  8  1.07   5                                                  
- 90RB  G  1103.92  7  0.88   5                                                  
- 90RB  G  1118.69  5  100.0  22                                                 
- 90RB  G  1165.56  6  2.12   8                                                  
- 90RB  G  1423.77  6  7.53   17                                                 
- 90RB  G  1537.85  5  24.8   5                                                  
- 90RB  G  1552.18  6  5.63   14                                                 
- 90RB  G  1658.18  6  3.40   9                                                  
- 90RB  G  1780.04  6  17.2   4                                                  
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=4.6                  
+ 90RB  G 626.49    8  0.73   5                                                  
+ 90RB  G 677.69    7  0.98   5                                                  
+ 90RB  G 941.86    5  3.43   9                                                  
+ 90RB  G 1039.11   8  1.07   5                                                  
+ 90RB  G 1103.92   7  0.88   5                                                  
+ 90RB  G 1118.69   5  100.0  22                                                 
+ 90RB  G 1165.56   6  2.12   8                                                  
+ 90RB  G 1423.77   6  7.53   17                                                 
+ 90RB  G 1537.85   5  24.8   5                                                  
+ 90RB  G 1552.18   6  5.63   14                                                 
+ 90RB  G 1658.18   6  3.40   9                                                  
+ 90RB  G 1780.04   6  17.2   4                                                  
  90RB  L 1901.63   12                                                           
  90RBX L XREF=A                                                                 
- 90RB  G  1240.34  11 100                                                       
- 90RB  L 2127.58   5           1+                                               
+ 90RB  G 1240.34   11 100                                                       
+ 90RB  L 2127.58   5  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=5.77 5.                    
- 90RB  G  1386.62  15 14.2   14                                                 
- 90RB  G  1466.26  15 17.9   14                                                 
- 90RB  G  1885.42  15 16.4   12                                                 
- 90RB  G  1899.61  16 13.9   12                                                 
- 90RB  G  2006.00  14 8.5    15                                                 
- 90RB  G  2127.52  7  100    4                                                  
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=5.78                 
+ 90RB  G 1386.62   15 14.2   14                                                 
+ 90RB  G 1466.26   15 17.9   14                                                 
+ 90RB  G 1885.42   15 16.4   12                                                 
+ 90RB  G 1899.61   16 13.9   12                                                 
+ 90RB  G 2006.00   14 8.5    15                                                 
+ 90RB  G 2127.52   7  100    4                                                  
  90RB  L 2271.34   9                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  1530.50  20 14     7                                                  
- 90RB  G  2149.51  10 100    5                                                  
+ 90RB  G 1530.50   20 14     7                                                  
+ 90RB  G 2149.51   10 100    5                                                  
  90RB  L 2433.59   19                                                           
  90RBX L XREF=A                                                                 
- 90RB  G  1692.6   5  69     18                                                 
- 90RB  G  1819.1   3  66     11                                                 
- 90RB  G  2191.5   3  100    11                                                 
- 90RB  G  2205.6   6  34     11                                                 
- 90RB  L 3083.07   7           1+                                               
+ 90RB  G 1692.6    5  69     18                                                 
+ 90RB  G 1819.1    3  66     11                                                 
+ 90RB  G 2191.5    3  100    11                                                 
+ 90RB  G 2205.6    6  34     11                                                 
+ 90RB  L 2500.4    4  (8+,7)                                                    
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$1007.1|g to 6(+)                                                     
+ 90RB  G 1007.1    5  100                                                       
+ 90RBF G FLAG=C                                                                 
+ 90RB  L 2686.96   25 (8,9)                                                     
+ 90RBX L XREF=C                                                                 
+ 90RB cL J$186.5|g to (8+,7), 983.3|g to (7,6)                                  
+ 90RB  G 186.5     3  33     13                                                 
+ 90RBF G FLAG=C                                                                 
+ 90RB  G 983.3     1  100    20                                                 
+ 90RBF G FLAG=C                                                                 
+ 90RB  L 3083.07   7  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=4.86 6.                    
- 90RB  G  1303.4   3  10.7   18                                                 
- 90RB  G  1620.22  22 17.4   18                                                 
- 90RB  G  1980.99  15 19.6   14                                                 
- 90RB  G  2421.5   8  5.8    18                                                 
- 90RB  G  2468.56  11 54     5                                                  
- 90RB  G  2726.68  11 100    4                                                  
- 90RB  G  2855.4   3  37     8                                                  
- 90RB  L 3093.74   12          1+                                               
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=4.9                  
+ 90RB  G 1303.4    3  10.7   18                                                 
+ 90RB  G 1620.22   22 17.4   18                                                 
+ 90RB  G 1980.99   15 19.6   14                                                 
+ 90RB  G 2421.5    8  5.8    18                                                 
+ 90RB  G 2468.56   11 54     5                                                  
+ 90RB  G 2726.68   11 100    4                                                  
+ 90RB  G 2855.4    3  37     8                                                  
+ 90RB  L 3093.74   12 1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=5.32 6.                    
- 90RB  G  2160.9   6  17     5                                                  
- 90RB  G  2352.7   4  47     9                                                  
- 90RB  G  2417.33  23 100    9                                                  
- 90RB  G  2432.78  21 80     9                                                  
- 90RB  G  2479.4   7  20     11                                                 
- 90RB  G  2865.73  21 98     9                                                  
- 90RB  L 3238.68   14          1+                                               
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=5.3                  
+ 90RB  G 2160.9    6  17     5                                                  
+ 90RB  G 2352.7    4  47     9                                                  
+ 90RB  G 2417.33   23 100    9                                                  
+ 90RB  G 2432.78   21 80     9                                                  
+ 90RB  G 2479.4    7  20     11                                                 
+ 90RB  G 2865.73   21 98     9                                                  
+ 90RB  L 3238.68   14 1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=5.68 9.                    
- 90RB  G  967.33   11 100    9                                                  
- 90RB  G  2497.6   15 7      4                                                  
- 90RB  G  3010.3   8  15     6                                                  
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=5.7                  
+ 90RB  G 967.33    11 100    9                                                  
+ 90RB  G 2497.6    15 7      4                                                  
+ 90RB  G 3010.3    8  15     6                                                  
+ 90RB  L 3401.3    3                                                            
+ 90RBX L XREF=C                                                                 
+ 90RB  G 714.6     2  100                                                       
+ 90RBF G FLAG=C                                                                 
  90RB  L 3475.6    4                                                            
  90RBX L XREF=A                                                                 
- 90RB  G  392.6    4  100    50                                                 
- 90RB  G  1695.2   19 55     32                                                 
- 90RB  L 3625.2    4           1+                                               
+ 90RB  G 392.6     4  100    50                                                 
+ 90RB  G 1695.2    19 55     32                                                 
+ 90RB  L 3518.2    4                                                            
+ 90RBX L XREF=C                                                                 
+ 90RB  G 117.2     2  1.0E+2 3                                                  
+ 90RB  G 830.7     3  6.E+1  3                                                  
+ 90RB  L 3625.2    4  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=5.27 13.                   
- 90RB  G  2948.8   5  59     30                                                 
- 90RB  G  3269.0   4  100    18                                                 
- 90RB  L 3703.98   20          1+                                               
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=5.3                  
+ 90RB  G 2948.8    5  59     30                                                 
+ 90RB  G 3269.0    4  100    18                                                 
+ 90RB  L 3633.8    6                                                            
+ 90RBX L XREF=C                                                                 
+ 90RB  G 1133.4    4  100    3                                                  
+ 90RBF G FLAG=C                                                                 
+ 90RB  L 3703.98   20 1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=4.90 13.                   
- 90RB  G  465.28   19 100    17                                                 
- 90RB  G  621.3    9  56     39                                                 
- 90RB  G  2770.9   4  83     17                                                 
- 90RB  L 3878.6    3           1+                                               
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=4.9                  
+ 90RB  G 465.28    19 100    17                                                 
+ 90RB  G 621.3     9  6.E+1  4                                                  
+ 90RB  G 2770.9    4  83     17                                                 
+ 90RB  L 3878.6    3  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=4.84 14.                   
- 90RB  G  1751.0   3  100    20                                                 
- 90RB  G  3217.1   21 19     15                                                 
- 90RB  L 3881.3    3           1+                                               
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=4.9                  
+ 90RB  G 1751.0    3  100    20                                                 
+ 90RB  G 3217.1    21 19     15                                                 
+ 90RB  L 3881.3    3  1+                                                        
  90RBX L XREF=A                                                                 
- 90RB CL J         B- decay from 90KR(GS) with LOGFT=4.50 12.                   
- 90RB  G  3205.1   6  31     8                                                  
- 90RB  G  3344.3   3  100    14                                                 
+ 90RB cL J$|b{+-} decay from {+90}Kr(g.s.) with log| {Ift}=4.5                  
+ 90RB  G 3205.1    6  31     8                                                  
+ 90RB  G 3344.3    3  100    14                                                 
                                                                                 
- 90RB    90KR B- DECAY                 1979DU04                  97NDS    199801
- 90RB  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 82, 379 (1997)$CUT=1-May-1997$           
- 90RB C  Activity from 235U(N,F), mass separation.                              
- 90RB2C  Measured EG, IG, CE, GG coin. Magnetic spectrometer, GELI (1979Du04).  
- 90RB C  Measured IG, IB. GELI, 4PI plastic scintillators (1976Wo05).           
- 90RB C  For a discussion of the differences between decay schemes of 1979Du04  
- 90RB2C  and 1970Ma11, see 1979Du04.                                            
- 90RB C  Measured EG, IG(T) from n induced fission. Anti-Compton and curved     
- 90RB2C  crystal spectrometers. EG values given as comments include             
- 90RB3C  statistical and systematic uncertainties (1979Bo26).                   
- 90RB C  Others: 1962Wa34, 1970Ma11, 1974Gr29                                   
- 90RB C  All data are from 1979Du04, except as noted.                           
- 90RB CL J,T       See adopted levels.                                          
- 90RB CB IB        IB(g.s.) from 1976Wo05 from absolute B counting.             
- 90RB2CB IB for excited states obtained by TI imbalance at each level,          
- 90RB2CB assuming no B- feeding to 106.9 level from spin difference.            
- 90RB CG RI        Relative photon intensity.                                   
- 90RB CG E(A)      The 106-keV and 121-keV doublets were resolved by G and      
- 90RB2CG conversion electron measurements (1979Du04).                           
- 90RB  N 0.039     3           1.0       1.0                                    
+ 90RB    90KR B- DECAY                 1979DU04                  20NDS    202005
+ 90RB  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
+ 90RB2 H CUT=1-Mar-2020$                                                        
+ 90RB c  1979Du04: Activity from {+235}U(n,F) followed by mass separation.      
+ 90RB2c  Measured E|g, I|g, ce, |g|g coincidences. Magnetic spectrometer,       
+ 90RB3c  Ge(Li).                                                                
+ 90RB c  1979Bo26: High precision measurements of  E|g, I|g(t) following        
+ 90RB2c  n-induced fission. Anti-Compton and curved crystal spectrometers.      
+ 90RB c  1976Wo05: Activity from {+235}U(n,F). Measured I|g, I|b using Ge(Li)   
+ 90RB2c  detectors and plastic scintillators.                                   
+ 90RB c  Others: 1962Wa34, 1970Ma11, 1974Gr29                                   
+ 90RB c  All data are from 1979Du04, except as noted.                           
+ 90RB c  For a discussion of the differences between decay schemes of 1979Du04  
+ 90RB2c  and 1970Ma11, see 1979Du04.                                            
+ 90RB cB IB$Ground state feeding from 1976Wo05 from absolute |b counting. I|b   
+ 90RB2cB for excited states obtained by intensity imbalance at each level,      
+ 90RB3cB assuming no |b{+-} feeding to the 106.9 level with |DJ=3, |D|p=no.     
+ 90RB cG E,RI$From 1979Du04.                                                    
+ 90RB cG M,MR$From the Adopted Levels.  In cases were Adopted values originate  
+ 90RB2cG from this dataset, supporting evidence is given in the comments.       
+ 90RB cG E(A)$The 106-keV and 121-keV doublets were resolved by |g and          
+ 90RB2cG conversion electron measurements (1979Du04).                           
+ 90RB cG E$From a least-squares fit to E|g, by evaluators.                      
+ 90RB cL J,T$From the Adopted Levels.                                           
+ 90RB D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+ 90KR  P 0            0+                32.32 S   9              4405     7     
+ 90RB  N 0.039     3            1.0       1.0                                   
+ 90RB cN NR$from |S(I(|g+ce)(to g.s) + I(|g+ce)(to 106.9-keV isomer)) = 100 -   
+ 90RB2cN 29 % {I4}, where I|b(to g.s.)=29 % {I4} was measured by 1976Wo05.      
+ 90RB3cN Normalization factor of 0.047 {I3} given by 1976Wo05 is incorrect. It  
+ 90RB4cN was possibly deduced without including the sum of |g-ray transition    
+ 90RB5cN intensities to the 106.9-keV isomer. Current normalization of 0.039    
+ 90RB6cN {I3} deduced by evaluator agrees with normalization factor of 0.0389   
+ 90RB7cN {I27} from 1975Ko16.                                                   
  90RB PN                                                                     3  
- 90RB CN NR$from SUMOF RI(1 + ALPHA) (GS) + RI(1 + ALPHA) (isomer)=100 - 29 4%, 
- 90RB2CN where IB(GS)=29% 4 was measured by 1976Wo05. Normalization factor      
- 90RB3CN NR=0.047 3 given by 1976Wo05 is incorrect. It was possibly deduced     
- 90RB4CN without including the sum of G-ray transition intensities to the       
- 90RB5CN 106.9-KEV isomer. NR=0.039 3 deduced by evaluators agree with          
- 90RB6CN NR=0.0389 27 from 1975Ko16.                                            
- 90KR  P 0                   0+        32.32 S   9              4392      17    
- 90RB  G  476.10   11 3.4    3                                                  
- 90RB  G  658.1    5  0.8    3                                                  
- 90RB  G  1309.68  10 7.1    4                                                  
- 90RB  G  3256.2   12 0.53   22                                                 
- 90RB  G  3465.1   9  0.9    3                                                  
- 90RB  G  3855.3   4  3.1    3                                                  
- 90RB  G  4166.5   10 0.8    3                                                  
- 90RB  L 0           0-                158 S     5                              
- 90RB  B             29      4             5.91   7                             
- 90RBS B EAV=1935 15                                                            
- 90RB  L 106.90    3 3-                258 S     4                           M  
- 90RB  G  106.92   15 1.1    3 (M3)                     10.87               A   
- 90RBS G KC=8.79 $LC=1.732 $MC=0.298 $NC+=0.0429                                
- 90RB CG RI        Main depopulating intensity via 90RB B- decay (258 S).       
- 90RB CG M         EKC/ELC ratio of 6.2 12 (1979Du04) yields E2, M2 or M3.      
- 90RB  L 121.79    3 1-                                                         
- 90RB  B             1.5     LT             7.1  GT                             
- 90RBS B EAV=1877 15                                                            
- 90RB  G  121.82   3  910    30(M1)                     0.0846              AC  
- 90RBS G KC=0.0747 $LC=0.00836 $MC=0.00139 $NC+=0.00020                         
- 90RB CG M         From EKC=0.14 4 and J(90RB(GS))=0.                           
- 90RB CG E         121.837 4 (1979Bo26).                                        
- 90RB  L 227.83    3 2-                                                         
- 90RB  B             0.2     LT             8.0  GT                            ?
- 90RBS B EAV=1826 15                                                            
- 90RB  G  106.05   3  11.5   7 (M1+E2)   0.5     2       0.26  9            AC  
- 90RBS G KC=0.22  8 $LC=0.030 12 $MC=0.0050 19 $NC+=0.00067 24                  
- 90RB CG MR        From EKC=0.22 6                                              
- 90RB  G  120.92   3  90     6 (M1+E2)   0.5     2       0.17  6            AC  
- 90RBS G KC=0.14  5 $LC=0.019  7 $MC=0.0031 11 $NC+=0.00042 14                  
- 90RB CG M,MR      From EKC=0.15 4                                              
- 90RB  G  227.76   8  3.2    3 [E2]                     0.0486                  
- 90RBS G KC=0.0418 $LC=0.00508 $NC+=0.00012                                     
+ 90RB  G 476.10    11 3.4    3                                                  
+ 90RB  G 658.1     5  0.8    3                                                  
+ 90RB  G 1309.68   10 7.1    4                                                  
+ 90RB  G 3256.2    12 0.53   22                                                 
+ 90RB  G 3465.1    9  0.9    3                                                  
+ 90RB  G 3855.3    4  3.1    3                                                  
+ 90RB  G 4166.5    10 0.8    3                                                  
+ 90RB  L 0            0-                158 S     5                             
+ 90RB  B             29      4           5.92    6                              
+ 90RBS B EAV=1942.6 34                                                          
+ 90RB  L 106.90    3  3-                258 S     4                             
+ 90RB  G 106.92    15 1.1    3  M3                      10.76                   
+ 90RBF G FLAG=A                                                                 
+ 90RBS G KC=8.72 14$LC=1.72 3$MC=0.294 5$NC=0.0314 5$OC=0.001041 16             
+ 90RB cG RI$main depopulating intensity via {+90}Rb |b{+-} decay (258 s).       
+ 90RB cG $|a(K)exp/|a(L)exp=6.2 {I12} (1979Du04)                                
+ 90RB cG M$|a(K)exp/|a(L)exp yields E2, M2 or M3. From atomic beam              
+ 90RB2cG measurements, J of ground state is 0 and J of 106.9-keV isomer is 3,   
+ 90RB3cG resulting in M3 as only possible multipolarity.                        
+ 90RB  L 121.79    3  (1-)                                                      
+ 90RB  G 121.82    3  910    30 (M1)                    0.0844               C  
+ 90RBF G FLAG=A                                                                 
+ 90RBS G KC=0.0744 11$LC=0.00838 12$MC=0.001386 20$NC=0.0001564 22$             
+ 90RBS G OC=6.64E-6 10                                                          
+ 90RB cG M$|a(K)exp=0.14 {I4} (1979Du04)                                        
+ 90RB cG E$other: 121.837 {I4} (1979Bo26).                                      
+ 90RB  B             1.5     LT          7.1     GT                             
+ 90RBS B EAV=1884.0 34                                                          
+ 90RB  L 227.83    3  (2-)                                                      
+ 90RB  G 106.05    3  11.5   7  (M1+E2)   0.5    2      0.255 85             C  
+ 90RBF G FLAG=A                                                                 
+ 90RBS G KC=0.220 72$LC=0.030 12$MC=0.0049 19$NC=5.3E-4 20$OC=1.78E-5 53        
+ 90RB cG M,MR$|a(K)exp=0.22 {I6} (1979Du04)                                     
+ 90RB  G 120.92    3  90     6  (M1+E2)   0.5    2      0.165 52             C  
+ 90RBF G FLAG=A                                                                 
+ 90RBS G KC=0.143 44$LC=0.0187 66$MC=0.0031 11$NC=3.3E-4 12$OC=1.18E-5 33       
+ 90RB cG M,MR$|a(K)exp=0.15 {I4} (1979Du04)                                     
+ 90RB  G 227.76    8  3.2    3  [E2]                    0.0478                  
+ 90RBS G KC=0.0418 6$LC=0.00510 8$MC=0.000840 12$NC=9.16E-5 13$OC=3.40E-6 5     
+ 90RB  B             0.2     LT          8.0     GT                            ?
+ 90RBS B EAV=1833.1 34                                                          
  90RB  L 242.19    3                                                            
- 90RB  B                                                                       ?
- 90RB  G  242.19   3  255    8                                               C  
- 90RB CG E         242.248 20 (1979Bo26).                                       
+ 90RB  G 242.19    3  255    8                                               C  
+ 90RB cG E$other: 242.248 {I20} (1979Bo26).                                     
  90RB  L 356.23    3                                                            
- 90RB  B             0.29    LT             7.7  GT                            ?
- 90RBS B EAV=1764 15                                                            
- 90RB  G  234.44   3  68     3                                               C  
- 90RB CG E         234.477 42 (1979Bo26).                                       
- 90RB  G  249.32   3  35     3                                               C  
- 90RB  G  356.00   20 2.7    10                                              C  
+ 90RB  G 234.44    3  68     3                                               C  
+ 90RB cG E$other: 234.477 {I42} (1979Bo26).                                     
+ 90RB  G 249.32    3  35     3                                               C  
+ 90RB  G 356.00    20 2.7    10                                              C  
+ 90RB  B             0.29    LT          7.8     GT                            ?
+ 90RBS B EAV=1771.4 34                                                          
  90RB  L 536.91    6                                                            
- 90RB  B                                                                       ?
- 90RB  G  180.66   15 1.0    5                                               C  
- 90RB  G  309.07   9  3.5    3                                               C  
- 90RB  G  429.93   14 3.8    8                                                  
+ 90RB  G 180.66    15 1.0    5                                               C  
+ 90RB  G 309.07    9  3.5    3                                               C  
+ 90RB  G 429.93    14 3.8    8                                                  
  90RB  L 614.42    4                                                            
- 90RB  B             0.20    7             7.78  16                             
- 90RBS B EAV=1640 15                                                            
- 90RB  G  386.48   9  3.3    3                                                  
- 90RB  G  492.63   5  31.0   8                                               C  
- 90RB  G  508.0    3  1.6    5                                                  
- 90RB  G  614.38   9  5.4    4                                                  
+ 90RB  G 386.48    9  3.3    3                                                  
+ 90RB  G 492.63    5  31.0   8                                               C  
+ 90RB  G 508.0     3  1.6    5                                                  
+ 90RB  G 614.38    9  5.4    4                                                  
+ 90RB  B             0.20    7           7.79    16                             
+ 90RBS B EAV=1647.5 34                                                          
  90RB  L 661.28    3                                                            
- 90RB  B                                                                       ?
- 90RB  G  305.10   18 1.4    3                                               C  
- 90RB  G  419.12   5  8.2    3                                               C  
- 90RB  G  433.47   5  33.5   10                                              C  
- 90RB  G  539.49   4  790    18                                              C  
- 90RB CG E         539.631 20 (1979Bo26).                                       
- 90RB  G  554.37   5  130    3                                               C  
- 90RB CG E         554.339 18 (1979Bo26).                                       
- 90RB  G  661.23   5  8.5    3                                               C  
+ 90RB  G 305.10    18 1.4    3                                               C  
+ 90RB  G 419.12    5  8.2    3                                               C  
+ 90RB  G 433.47    5  33.5   10                                              C  
+ 90RB  G 539.49    4  790    18                                              C  
+ 90RB cG E$other: 539.631 {I20} (1979Bo26).                                     
+ 90RB  G 554.37    5  130    3                                               C  
+ 90RB cG E$other: 554.339 {I18} (1979Bo26).                                     
+ 90RB  G 661.23    5  8.5    3                                               C  
  90RB  L 676.10    5                                                            
- 90RB  B             0.10    5             8.05  22                             
- 90RBS B EAV=1611 15                                                            
- 90RB  G  433.9    3  2.6    8                                                  
- 90RB  G  569.20   5  15.5   5                                                  
+ 90RB  G 433.9     3  2.6    8                                                  
+ 90RB  G 569.20    5  15.5   5                                                  
+ 90RB  B             0.10    5           8.06    22                             
+ 90RBS B EAV=1617.9 34                                                          
  90RB  L 712.46    8                                                            
- 90RB  B             0.20    3             7.73   7                             
- 90RBS B EAV=1593 15                                                            
- 90RB  G  470.34   8  6.1    4                                               C  
+ 90RB  G 470.34    8  6.1    4                                               C  
+ 90RB  B             0.20    3           7.74    7                              
+ 90RBS B EAV=1600.5 34                                                          
  90RB  L 740.87    5                                                            
- 90RB  B             0.34    7             7.49   9                             
- 90RBS B EAV=1580 15                                                            
- 90RB  G  498.59   12 3.9    3                                               C  
- 90RB  G  619.08   5  27.8   8                                               C  
+ 90RB  G 498.59    12 3.9    3                                               C  
+ 90RB  G 619.08    5  27.8   8                                               C  
+ 90RB  B             0.34    7           7.50    9                              
+ 90RBS B EAV=1586.9 34                                                          
  90RB  L 838.20    4                                                            
- 90RB  B             0.15    6             7.79  18                             
- 90RBS B EAV=1533 15                                                            
- 90RB  G  731.33   4  38.1   10                                              C  
+ 90RB  G 731.33    4  38.1   10                                              C  
+ 90RB  B             0.15    6           7.80    18                             
+ 90RBS B EAV=1540.4 34                                                          
  90RB  L 933.08    6                                                            
- 90RB  B             0.58    6             7.15   5                             
- 90RBS B EAV=1488 15                                                            
- 90RB  G  220.82   14 1.0    5                                                  
- 90RB  G  396.54   21 1.3    3                                                  
- 90RB  G  577.1    3  1.4    4                                                  
- 90RB  G  690.72   7  10.2   4                                                  
- 90RB  G  705.47   12 3.2    3                                               C  
+ 90RB  G 220.82    14 1.0    5                                                  
+ 90RB  G 396.54    21 1.3    3                                                  
+ 90RB  G 577.1     3  1.4    4                                                  
+ 90RB  G 690.72    7  10.2   4                                                  
+ 90RB  G 705.47    12 3.2    3                                               C  
+ 90RB  B             0.58    6           7.16    5                              
+ 90RBS B EAV=1495.0 34                                                          
  90RB  L 1102.19   6                                                            
- 90RB  B                                                                       ?
- 90RB  G  565.19   8  5.3    4                                                  
- 90RB  G  745.8    4  1.6    5                                               C  
- 90RB  G  980.29   11 4.8    4                                               C  
+ 90RB  G 565.19    8  5.3    4                                                  
+ 90RB  G 745.8     4  1.6    5                                               C  
+ 90RB  G 980.29    11 4.8    4                                               C  
  90RB  L 1153.41   7                                                            
- 90RB  B                                                                       ?
- 90RB  G  925.49   9  5.7    4                                               C  
- 90RB  G  1031.2   3  1.6    4                                                  
+ 90RB  G 925.49    9  5.7    4                                               C  
+ 90RB  G 1031.2    3  1.6    4                                                  
  90RB  L 1400.6    4                                                            
- 90RB  B             0.082   19            7.73  11                             
- 90RBS B EAV=1265 15                                                            
- 90RB  G  739.0    10 0.6    2                                                  
- 90RB  G  1293.7   4  1.5    4                                                  
+ 90RB  G 739.0     10 0.6    2                                                  
+ 90RB  G 1293.7    4  1.5    4                                                  
+ 90RB  B             0.082   19          7.74    10                             
+ 90RBS B EAV=1272.3 34                                                          
  90RB  L 1462.97   16                                                           
- 90RB  B             0.029   LT             8.1  GT                            ?
- 90RBS B EAV=1236 15                                                            
- 90RB  G  1341.31  22 4.0    5                                               C  
+ 90RB  G 1341.31   22 4.0    5                                               C  
+ 90RB  B             0.029   LT          8.2     GT                            ?
+ 90RBS B EAV=1242.7 34                                                          
  90RB  L 1688.17   18                                                           
- 90RB  B             0.18    4             7.20  10                             
- 90RBS B EAV=1129 15                                                            
- 90RB  G  585.86   20 1.3    2                                                  
- 90RB  G  947.6    4  1.5    5                                                  
- 90RB  G  1460.6   5  1.7    5                                                  
- 90RB  L 1780.01   3 1+                                                         
- 90RB  B             65      6             4.58   5                             
- 90RBS B EAV=1086 15                                                            
- 90RB  G  626.49   8  7.3    5                                                  
- 90RB  G  677.69   7  9.8    5                                               C  
- 90RB  G  941.86   5  34.3   9                                               C  
- 90RB  G  1039.11  8  10.7   5                                               C  
- 90RB  G  1103.92  7  8.8    5                                                  
- 90RB  G  1118.69  5  1000   22                                              C  
- 90RB  G  1165.56  6  21.2   8                                               C  
- 90RB  G  1423.77  6  75.3   17                                              C  
- 90RB  G  1537.85  5  248    5                                               C  
- 90RB  G  1552.18  6  56.3   14                                              C  
- 90RB  G  1658.18  6  34.0   9                                               C  
- 90RB  G  1780.04  6  172    4                                                  
+ 90RB  G 585.86    20 1.3    2                                                  
+ 90RB  G 947.6     4  1.5    5                                                  
+ 90RB  G 1460.6    5  1.7    5                                                  
+ 90RB  B             0.18    4           7.21    10                             
+ 90RBS B EAV=1136.2 33                                                          
+ 90RB  L 1780.01   3  1+                                                        
+ 90RB  G 626.49    8  7.3    5                                                  
+ 90RB  G 677.69    7  9.8    5                                               C  
+ 90RB  G 941.86    5  34.3   9                                               C  
+ 90RB  G 1039.11   8  10.7   5                                               C  
+ 90RB  G 1103.92   7  8.8    5                                                  
+ 90RB  G 1118.69   5  1000   22                                              C  
+ 90RB  G 1165.56   6  21.2   8                                               C  
+ 90RB  G 1423.77   6  75.3   17                                              C  
+ 90RB  G 1537.85   5  248    5                                               C  
+ 90RB  G 1552.18   6  56.3   14                                              C  
+ 90RB  G 1658.18   6  34.0   9                                               C  
+ 90RB  G 1780.04   6  172    4                                                  
+ 90RB  B             65      6           4.59    4                              
+ 90RBS B EAV=1092.9 33                                                          
  90RB  L 1901.63   12                                                           
- 90RB  B             0.35    4             6.76   6                             
- 90RBS B EAV=1029 14                                                            
- 90RB  G  1240.34  11 9.0    6                                               C  
- 90RB  L 2127.58   5 1+                                                         
- 90RB  B             2.29    19            5.77   5                             
- 90RBS B EAV=923 14                                                             
- 90RB  G  1386.62  15 5.0    5                                               C  
- 90RB  G  1466.26  15 6.3    5                                               C  
- 90RB  G  1885.42  15 5.8    4                                               C  
- 90RB  G  1899.61  16 4.9    4                                               C  
- 90RB  G  2006.00  14 3.0    5                                               C  
- 90RB  G  2127.52  7  35.3   12                                                 
+ 90RB  G 1240.34   11 9.0    6                                               C  
+ 90RB  B             0.35    4           6.77    5                              
+ 90RBS B EAV=1035.7 33                                                          
+ 90RB  L 2127.58   5  1+                                                        
+ 90RB  G 1386.62   15 5.0    5                                               C  
+ 90RB  G 1466.26   15 6.3    5                                               C  
+ 90RB  G 1885.42   15 5.8    4                                               C  
+ 90RB  G 1899.61   16 4.9    4                                               C  
+ 90RB  G 2006.00   14 3.0    5                                               C  
+ 90RB  G 2127.52   7  35.3   12                                                 
+ 90RB  B             2.29    19          5.78    4                              
+ 90RBS B EAV=929.9 33                                                           
  90RB  L 2271.34   9                                                            
- 90RB  B             0.10    3             7.01  14                             
- 90RBS B EAV=856 14                                                             
- 90RB  G  1530.50  20 1.0    5                                               C  
- 90RB  G  2149.51  10 7.1    3                                               C  
+ 90RB  G 1530.50   20 1.0    5                                               C  
+ 90RB  G 2149.51   10 7.1    3                                               C  
+ 90RB  B             0.10    3           7.03    13                             
+ 90RBS B EAV=863.1 33                                                           
  90RB  L 2433.59   19                                                           
- 90RB  B             0.30    4             6.39   7                             
- 90RBS B EAV=781 14                                                             
- 90RB  G  1692.6   5  2.0    5                                               C  
- 90RB  G  1819.1   3  1.9    3                                               C  
- 90RB  G  2191.46  25 2.9    3                                               C  
- 90RB  G  2205.6   6  1.0    3                                               C  
- 90RB  L 3083.07   7 1+                                                         
- 90RB  B             2.07    19            4.86   6                             
- 90RBS B EAV=488 14                                                             
- 90RB  G  1303.36  24 2.4    4                                               C  
- 90RB  G  1620.22  22 3.9    4                                               C  
- 90RB  G  1980.99  15 4.4    3                                               C  
- 90RB  G  2421.5   8  1.3    4                                               C  
- 90RB  G  2468.56  11 12.0   10                                              C  
- 90RB  G  2726.68  11 22.4   9                                               C  
- 90RB  G  2855.4   3  8.3    16                                              C  
- 90RB  L 3093.74   121+                                                         
- 90RB  B             0.69    7             5.32   6                             
- 90RBS B EAV=484 14                                                             
- 90RB  G  2160.9   6 0.81    24                                                 
- 90RB  G  2352.7   4  2.3    4                                               C  
- 90RB  G  2417.33  23 4.9    4                                                  
- 90RB  G  2432.78  21 3.9    4                                               C  
- 90RB  G  2479.4   7  1.0    5                                               C  
- 90RB  G  2865.73  21 4.8    4                                               C  
- 90RB  L 3238.68   141+                                                         
- 90RB  B             0.19    3             5.68   9                             
- 90RBS B EAV=421 13                                                             
- 90RB  G  967.33   11 5.5    5                                                  
- 90RB  G  2497.6   15 0.4    2                                                  
- 90RB  G  3010.3   8  0.79   25                                              C  
+ 90RB  G 1692.6    5  2.0    5                                               C  
+ 90RB  G 1819.1    3  1.9    3                                               C  
+ 90RB  G 2191.46   25 2.9    3                                               C  
+ 90RB  G 2205.6    6  1.0    3                                               C  
+ 90RB  B             0.30    4           6.41    6                              
+ 90RBS B EAV=788.1 33                                                           
+ 90RB  L 3083.07   7  1+                                                        
+ 90RB  G 1303.36   24 2.4    4                                               C  
+ 90RB  G 1620.22   22 3.9    4                                               C  
+ 90RB  G 1980.99   15 4.4    3                                               C  
+ 90RB  G 2421.5    8  1.3    4                                               C  
+ 90RB  G 2468.56   11 12.0   10                                              C  
+ 90RB  G 2726.68   11 22.4   9                                               C  
+ 90RB  G 2855.4    3  8.3    16                                              C  
+ 90RB  B             2.07    19          4.87    4                              
+ 90RBS B EAV=495.0 31                                                           
+ 90RB  L 3093.74   12 1+                                                        
+ 90RB  G 2160.9    6  0.81   24                                                 
+ 90RB  G 2352.7    4  2.3    4                                               C  
+ 90RB  G 2417.33   23 4.9    4                                                  
+ 90RB  G 2432.78   21 3.9    4                                               C  
+ 90RB  G 2479.4    7  1.0    5                                               C  
+ 90RB  G 2865.73   21 4.8    4                                               C  
+ 90RB  B             0.69    7           5.34    5                              
+ 90RBS B EAV=490.3 31                                                           
+ 90RB  L 3238.68   14 1+                                                        
+ 90RB  G 967.33    11 5.5    5                                                  
+ 90RB  G 2497.6    15 0.4    2                                                  
+ 90RB  G 3010.3    8  0.79   25                                              C  
+ 90RB  B             0.19    3           5.70    7                              
+ 90RBS B EAV=427.2 31                                                           
  90RB  L 3475.6    4                                                            
- 90RB  B             0.036   15            6.02  19                             
- 90RBS B EAV=321 13                                                             
- 90RB  G  392.6    4  0.6    3                                               C  
- 90RB  G  1695.2   19 0.33   19                                                 
- 90RB  L 3625.2    4 1+                                                         
- 90RB  B             0.105   25            5.27  13                             
- 90RBS B EAV=260 12                                                             
- 90RB  G  2948.8   5  1.0    5                                                  
- 90RB  G  3269.0   4  1.7    3                                               C  
- 90RB  L 3703.98   201+                                                         
- 90RB  B             0.17    4             4.90  13                             
- 90RBS B EAV=228 12                                                             
- 90RB  G  465.28   19 1.8    3                                                  
- 90RB  G  621.3    9  1.0    7                                                  
- 90RB  G  2770.9   4  1.5    3                                                  
- 90RB  L 3878.6    3 1+                                                         
- 90RB  B             0.069   16            4.84  14                             
- 90RBS B EAV=162 12                                                             
- 90RB  G  1751.0   3  1.5    3                                                  
- 90RB  G  3217.1   21 0.28   22                                                 
- 90RB  L 3881.3    3 1+                                                         
- 90RB  B             0.148   22            4.50  12                             
- 90RBS B EAV=161 12                                                             
- 90RB  G  3205.1   6  0.89   22                                                 
- 90RB  G  3344.3   3  2.9    4                                                  
+ 90RB  G 392.6     4  0.6    3                                               C  
+ 90RB  G 1695.2    19 0.33   19                                                 
+ 90RB  B             0.036   15          6.05    19                             
+ 90RBS B EAV=326.8 30                                                           
+ 90RB  L 3625.2    4  1+                                                        
+ 90RB  G 2948.8    5  1.0    5                                                  
+ 90RB  G 3269.0    4  1.7    3                                               C  
+ 90RB  B             0.105   25          5.31    11                             
+ 90RBS B EAV=265.7 29                                                           
+ 90RB  L 3703.98   20 1+                                                        
+ 90RB  G 465.28    19 1.8    3                                                  
+ 90RB  G 621.3     9  1.0    7                                                  
+ 90RB  G 2770.9    4  1.5    3                                                  
+ 90RB  B             0.17    4           4.93    11                             
+ 90RBS B EAV=234.3 28                                                           
+ 90RB  L 3878.6    3  1+                                                        
+ 90RB  G 1751.0    3  1.5    3                                                  
+ 90RB  G 3217.1    21 0.28   22                                                 
+ 90RB  B             0.069   16          4.88    11                             
+ 90RBS B EAV=167.5 26                                                           
+ 90RB  L 3881.3    3  1+                                                        
+ 90RB  G 3205.1    6  0.89   22                                                 
+ 90RB  G 3344.3    3  2.9    4                                                  
+ 90RB  B             0.148   22          4.54    7                              
+ 90RBS B EAV=166.5 26                                                           
                                                                                 
- 90RB    90RB IT DECAY (258 S)         1981TA05                  97NDS    199802
- 90RB  H TYP=FMT$AUT=J. TULI$DAT=22-JUL-1999$COM=ADDED P RECORD$                
- 90RB  H TYP=FUL$AUT=E. BROWNE$CIT=NDS 82, 379 (1997)$CUT=1-May-1997$           
- 90RB  P 106.90    3 3-                258 S     4                              
- 90RB C  See also 90RB B- decay (258 S).                                        
- 90RB CG RI        Relative to 1000 for 831G with B- decay.                     
- 90RB  N   3.615     1          0.026  4                                        
+ 90RB    90RB IT DECAY (258 S)         1981TA05                  20NDS    202005
+ 90RB  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
+ 90RB2 H CUT=1-Mar-2020$                                                        
+ 90RB c  1981Ta05: From {+235}U(n,F). Mass separation of {+90}Rb. NaI and       
+ 90RB2c  Ge(Li). Measured E|g, I|g, |g|g coin, |g|g(|q). The 158-s and 258-s    
+ 90RB3c  {+90}Rb activities were distinguished by varying collection and        
+ 90RB4c  observation times.                                                     
+ 90RB c  See also {+90}Rb |b{+-} decay (258 s).                                 
+ 90RB cG RI$Relative to 1000 for 831 keV |g from {+90}Rb |b{+-} decay (258 s)   
+ 90RB cG M$From the Adopted Levels.                                             
+ 90RB cL E,J,T$From the Adopted Levels.                                         
+ 90RB D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+ 90RB  P 106.90    3  3-                258 S     4                             
+ 90RB  N 3.7       4            0.025  4                                        
+ 90RB cN NR$from |SI(|g + ce)(to g.s.)= 2.5 % {I4}                              
  90RB PN                                                                     3  
- 90RB CN NR$deduced by evaluators from SUMOF RI(1 + ALPHA) to GS of 90SR +      
- 90RB2CN SUMOF RI(1 + ALPHA) to GS of 90RB (158 S)=100%.                        
- 90RB CG M         From adopted levels.                                         
- 90RB  L 0           0-                158 S     5                              
- 90RB  L 106.90    3 3-                258 S     4                           M  
- 90RB2 L %IT=2.6 4$%B-=97.4 4                                                   
- 90RB CL $%IT deduced by evaluators from NR and RI(106.9G) (1+ALPHA).           
- 90RB  G  106.92   15   2.3  3 (M3)                     10.87   100             
- 90RB3 G K/T=0.741 $L/T=0.1460 $M/T=0.0251 $N/T=0.00361                         
+ 90RB  L 0            0-                158 S     5                             
+ 90RB  L 106.90    3  3-                258 S     4                             
+ 90RB2 L %IT=2.5 4$%B-=97.5 4                                                   
+ 90RB cL %IT,%B-$from the Adopted Levels.                                       
+ 90RB  G 106.92    15 2.3    3  M3                      10.76                   
+ 90RBS G KC=8.72 14$LC=1.72 3$MC=0.294 5$NC=0.0314 5$OC=0.001041 16             
+                                                                                
+ 90RB    235U(N,FG)                    2016CZ01                  20NDS    202005
+ 90RB  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
+ 90RB2 H CUT=1-Mar-2020$                                                        
+ 90RB c  2016Cz01: E(n)=cold neutrons from PF1B facility of the Institut        
+ 90RB2c  Laue-Langevin (ILL), Grenoble. Measured E|g, I|g, |g|g-coin,           
+ 90RB3c  |g|g(|q), |g|g(t), and |g|g|g-coincidences between transitions in      
+ 90RB4c  {+90}Rb and those in complementary fission fragments {+143}Cs and      
+ 90RB5c  {+144}Cs within a 200 ns time window using EXOGAM array.               
+ 90RB cL E$From least-squares fit to E|g, by evaluators, except where noted.    
+ 90RB cL E(B)$Proposed member of |pg{-9/2}~#|nd{-5/2}{+3} multiplet             
+ 90RB cL J$As proposed by 2016Cz01, based on angular correlation measurements,  
+ 90RB2cL yrast pattern of population of levels, decay characteristics, and      
+ 90RB3cL comparison with shell-model predictions.                               
+ 90RB cL T$From |g|g(t) (2016Cz01)                                              
+ 90RB cG M,MR$From |g|g(|q) in 2016Cz01, except where noted.                    
+ 90RB PN                                                                     5  
+ 90RB  G 880.3     1  4      2                                                  
+ 90RB  L 0.0          0-                                                        
+ 90RB cL $Configuration=|pp{-3/2}{+-1}~#|n(d{-5/2}{+3}){-3/2} (2016Cz01)        
+ 90RB  L 106.92    15 3-                                                        
+ 90RB cL E$from the Adopted Levels, held fixed in least-squares adjustment.     
+ 90RB cL $Configuration=|pp{-3/2}{+-1}~#|n(d{-5/2}{+3}) or                      
+ 90RB2cL |pf{-5/2}{+-1}~#|n(d{-5/2}{+3})                                        
+ 90RB  G 106.92    15                                                           
+ 90RB cG E$from the Adopted Gammas                                              
+ 90RB  L 162.72    18 4-                7 NS      LT                            
+ 90RB cL $Configuration=|pp{-3/2}{+-1}~#|n(d{-5/2}{+3}) or less likely          
+ 90RB2cL |pf{-5/2}{+-1}~#|n(d{-5/2}{+3})                                        
+ 90RB  G 55.8      1  90     9  M1+E2     0.298  25     1.35  10                
+ 90RBX G ECC=1.35 10 (2016Cz01)                                                 
+ 90RB cG ECC$deduced by 2016Cz01 from intensity balance.                        
+ 90RB cG M,MR$from |a(exp).                                                     
+ 90RB  L 1127.90   20 (5+)              7 NS      LT                        B   
+ 90RB cL J$|g|g(|q) for 965-56 cascade gives 5 or 6; 365.1 (M1+E2) |g from      
+ 90RB2cL 1493, 6(+) favors (5+)                                                 
+ 90RB  G 965.2     1  44     8                                                  
+ 90RB cG $(965|g)(56|g)(|q): A{-2}=+0.044 {I89}, A{-4}=+0.11 {I21}              
+ 90RB cG $|d(Q/D)=+0.24 {I+21-28} or +3 {I+16-3} for J(1127.9 level)=5          
+ 90RB cG $|d(O/Q)=0 for J(1127.9 level)=6                                       
+ 90RB  L 1204.75   20 5                 7 NS      LT                            
+ 90RB cL J$J=4 and 6 are not consistent with |g|g(|q) result for the 1042-55.8  
+ 90RB2cL cascade, with |d(55.8)=0.302 (2016Cz01)                                
+ 90RB cL $Proposed configuration=|pf{-5/2}{+-1}~#|n(d{-5/2}{+3}) would give     
+ 90RB2cL J|p=5-                                                                 
+ 90RB  G 1042.0    1  100    4  D(+Q)     -0.08  +26-29                         
+ 90RB cG $(1042|g)(56|g)(|q): A{-2}=-0.046 {I86}, A{-4}=+0.07 {I18}             
+ 90RB  L 1492.98   21 6(+)              7 NS      LT                        B   
+ 90RB cL J$|g|g(|q) data for 365-965 cascade are consistent with 6 ->5 ->4 or   
+ 90RB2cL 6 -> 6 ->4 sequences and large |d(Q/D) value for the 365|g in both     
+ 90RB3cL spin sequences. This implies mult=M1+E2, and thus the same parity for  
+ 90RB4cL 1493 and 1128 levels. The |g|g(|q) data for the 288-1042 cascade is    
+ 90RB5cL consistent with J=5 or 6 for 1493 level. Absence of transition to      
+ 90RB6cL 163, 4- level suggests positive parity for J=6 for the 1493 level      
+ 90RB  G 288.2     1  58     9  D,D+Q                                           
+ 90RB cG $(288|g)(1042|g)(|q): A{-2}=+0.038 {I26}, A{-4}=+0.007 {I56}           
+ 90RB cG $|d(Q/D)=+0.05 {I4} or +8.5 {I+48-22} for J(1492.98 level)=6.          
+ 90RB cG $|d(Q/D)=+0.76 {I+13-11} or -3.5 {I+8-14} for J(1492.98 level)=5       
+ 90RB  G 365.1     1  39     9  (M1+E2)                                         
+ 90RB cG M$all |g|g(|q) solutions lead to significant quadrupole admixture      
+ 90RB2cG suggestive of mult=(M1+E2) rather than (E1+M2)                         
+ 90RB cG $(365|g)(965|g)(|q): A{-2}=-0.059 {I48}, A{-4}=+0.01 {I10}             
+ 90RB cG $|d(Q/D)=+0.47 {I+42-31} or +1.8 {I+26-17} for J(1127.9 level)=5.      
+ 90RB cG $|d(Q/D)=+0.45 {I+18-16} or -1.46 {I+56-39} for J(1127.9 level)=6      
+ 90RB  L 1703.67   23 (7)               7 NS      LT                        B   
+ 90RB cL J$|g|g(|q) consistent with J=6 or 7, but absence of transitions to     
+ 90RB2cL 1128, (5+) and 1204, 5 makes J=6 less likely                           
+ 90RB  G 210.7     1  44     8                                                  
+ 90RB cG $(211|g)(288|g)(|q): A{-2}=+0.029 {I31}, A{-4}=+0.064 {I68}            
+ 90RB cG $|d(Q/D)=+0.01 {I+12-11} or +16 {I+|@-11} for J(1703.67 level)=7.      
+ 90RB cG $|d(Q/D)=+1.0 {I+11-4} or -4.4 {I+23-|@} for J(1703.67 level)=6        
+ 90RB cG $(211|g)(365|g)(|q): A{-2}=-0.036 {I30}, A{-4}=-0.018 {I64}            
+ 90RB cG $|d(Q/D)=+0.07 {I5} or +8.8 {I+54-25} for J(1703.67 level)=7 and       
+ 90RB2cG J(1127.9 level)=5.                                                     
+ 90RB cG $|d(Q/D)=+0.06 {I42} or +8.8 {I+48-24} for J(1703.67 level)=7 and      
+ 90RB2cG J(1127.9 level)=6.                                                     
+ 90RB cG $|d(Q/D)=+0.81 {I+15-12} or -2.9 {I+6-11} for J(1703.67 level)=6 and   
+ 90RB2cG J(1127.9 level)=5.                                                     
+ 90RB  L 2500.4    4  (7,8+)                                                    
+ 90RB cL J$(8+) is more likely if this is an yrast level                        
+ 90RB  G 1007.1    5  10     3                                                  
+ 90RB  L 2686.96   25 (8,9+)                                                    
+ 90RB  G 186.5     3  5      2                                                  
+ 90RB  G 983.3     1  15     3                                                  
+ 90RB  L 3401.3    3                                                            
+ 90RB  G 714.6     2  7      2                                                  
+ 90RB  L 3518.2    4                                                            
+ 90RB  G 117.2     2  7      2                                                  
+ 90RB  G 830.7     3  4      2                                                  
+ 90RB  L 3633.8    6                                                            
+ 90RB  G 1133.4    4  8      3                                                  
                                                                                 
