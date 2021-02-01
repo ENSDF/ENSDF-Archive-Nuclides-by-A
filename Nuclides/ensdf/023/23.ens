@@ -1,237 +1,98 @@
- 23      COMMENTS                                                07NDS    200703
- 23    H TYP=FUL$AUT=R.B. FIRESTONE$CIT=NDS 108, 1 (2007)$CUT=1-Feb-2006$       
- 23   C  TITL$Evaluation for A=23                                               
- 23   c  AUTH$R.B. FIRESTONE                                                    
+ 23      COMMENTS                                                21NDS    202101
+ 23    H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
+ 23  2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
+ 23   c  TITL$Nuclear Data Sheets for A=23                                      
+ 23   c  AUTH$M.S. Basunia{+#}                                                  
  23   c  INST$Nuclear Science Division                                          
  23  #c       Lawrence Berkeley National Laboratory                             
  23  #c       MS 88R0192                                                        
  23  #c       1 Cyclotron Road                                                  
  23  #c       Berkeley, California 94720                                        
- 23   c  ABST$This evaluation of A=23 has been updated from previous evaluations
- 23  2c  published in 1998En04, 1990En08, and 1978En02. Coverage includes       
- 23  3c  properties of adopted levels and |g rays, decay-scheme data (energies, 
- 23  4c  intensities and placement of radiations), and cross reference          
- 23  5c  entries.  The following tables continue the tradition of showing the   
- 23  6c  systematic relationships between levels in A=23.  These assignments are
- 23  7c  based on spectroscopic factors and energy differences where            
- 23  8c  |DE{-x}=E{-x}({+23}Mg)-E{-x}({+23}Na).                                 
- 23   C  CUT$February 1, 2006.                                                  
- 23   C  CIT$NDS 108, 1 (2007)                                                  
- 23   C  COMM$                                                                  
+ 23   c  AUTH$A. Chakraborty{+##}                                               
+ 23   c  INST$Department of Physics,                                            
+ 23  #c       Visva-Bharati University                                          
+ 23  #c       Santiniketan - 731 235, West Bengal, India                        
+ 23   c  ABST$Evaluated spectroscopic data and level schemes from               
+ 23  2c  radioactive decay and nuclear reaction studies are presented for       
+ 23  3c  {+23}N, {+23}O, {+23}F, {+23}Ne, {+23}Na, {+23}Mg, {+23}Al, and        
+ 23  4c  {+23}Si. This evaluation for A=23 supersedes the earlier one by        
+ 23  5c  R. B. Firestone (2007Fi02).                                            
+ 23  @c  Highlights of this evaluation are the following:                       
+ 23  @c  The recommended absolute |g-ray emission probability (%P|g) in the     
+ 23  2c  {+23}Ne |b- decay was reported with 3.0% systematic uncertainty in     
+ 23  3c  1986BrZQ. In 2007Fi02, the P|g for the most intense |g ray was         
+ 23  4c  recommended with 4% uncertainty. These uncertainties are               
+ 23  5c  comparable with the total excited state |b feeding uncertainty of 33   
+ 23  6c  {I1}, resulting from 100 - 67 {I1} (g.s. |b feeding) in {+23}Na        
+ 23  7c  (1963Ca06). In this evaluation, notes are added for relative and       
+ 23  8c  absolute |g-ray emission probabilities.                                
+ 23  @c  From new measurements 2020Kw01 constrain the spin of the 7788 keV      
+ 23  2c  level, the dominant resonance state for the {+22}Na(p,|g){+22}Mg       
+ 23  3c  reaction rate at stellar temperature, in {+23}Mg to (3/2+,5/2+).       
+ 23  4c  Earlier assignment was 7/2+.                                           
+ 23  @c  The {+23}Al |e decay scheme appears to be incomplete. Some of the      
+ 23  2c  latest reported data on the {+23}Al |e decay study in the literature   
+ 23  3c  need verification.                                                     
  23   c                                                                         
- 23  #t                      Properties of A=22 Mirror States (T=1/2)           
+ 23   c  CUT$All data received by June 1, 2020 have been evaluated. During this 
+ 23  2c  evaluation, the NSR database (2014Pr09) was used extensively.          
+ 23   c                                                                         
+ 23   c  COMM$The internal conversion coefficients (|a) presented in this       
+ 23  2c  evaluation have been calculated using the computer code BrIcc          
+ 23  3c  (2008Ki07) based on Band-Raman tables of conversion coefficients.  The 
+ 23  4c  tables on page 2 continue the tradition of showing the systematic      
+ 23  5c  relationships between levels in A=23.  These assignments are based on  
+ 23  6c  spectroscopic factors and energy differences where                     
+ 23  7c  |DE{-x}=E{-x}({+23}Mg)-E{-x}({+23}Na).                                 
+ 23   c  CIT$NDS 171, 1 (2021)                                                  
+ 23   c                                                                         
+ 23   c  ACKN$This evaluation benefits from earlier evaluations by R. B.        
+ 23  2c  Firestone (2007Fi02) and P. M. Endt (1998En04, 1990En08, 1978En02).    
+ 23  3c  Evaluators are thankful to the compilers of XUNDL datasets from        
+ 23  4c  references (compilers): 2017Ke01, 2016Ki03, 2015Su15, 2015Ma19,        
+ 23  5c  2015De33, 2014Ts04, 2013Ji13, 2013Je04, 2012Bo09, 2011Sa15, 2011Sa12,  
+ 23  6c  2011Ki26, 2011Ho05, 2011Ga18, 2011Ba27, 2010Sa26, 2010Lo05, 2009Ka14,  
+ 23  7c  2009Ic06, 2008Ga17, 2008Ga10, 2008Fr10, 2007Su05, 2007Sc32, 2007He30,  
+ 23  8c  2007El02, 2006Mi16, 2006Ia03 (B. Singh, J. Choquette, S. Geraedts, B.  
+ 23  9c  Karamy, J. Roediger, J. Chen, E. Thiagalingam, M. Birch, M. Mitchell,  
+ 23  ac  A. MacDonald (all from McMaster), F.G. Kondev (ANL), J.C. Batchelder   
+ 23  bc  (UC Berkeley), C. Smith and C.D. Nesaraja (ORNL)). The support         
+ 23  cc  of Ms. JoAnn Totans, NNDC, for providing secondary and other articles  
+ 23  dc  is deeply acknowledged. Finally, the evaluators are grateful to        
+ 23  ec  B. Singh for an in-depth review of the manuscript and for              
+ 23  fc  many useful comments and suggestions.                                  
+ 23   c                                                                         
+ 23   c  FUND$This work was supported by Office of Basic Energy Sciences, US    
+ 23  xc  Department of Energy, under contract DE-AC02-05CH11231.                
+ 23  @c  #  sbasunia@lbl.gov                                                    
+ 23  @c  ## anagha.chakraborty@visva-bharati.ac.in                              
+ 23   c                                                                         
+ 23   c                                                                         
+ 23  #t                      Properties of A=23 Mirror States (T=1/2)           
  23  #t        E({+23}Na)      J|p     E({+23}Mg)     J|p                |DE{-x}
  23  #t                                                                         
- 23  #t         0          3/2+      0        3/2+                  0           
- 23  #t       439.990 9    5/2+    450.71 15  5/2+                +10.72        
- 23  #t       2076.011 22  7/2+    2052.2 9   7/2+                -23.8         
- 23  #t       2390.732 13  1/2+    2359.0 14  1/2+                -31.7         
- 23  #t       2639.85 4    1/2-    2771 3     1/2-                +131          
- 23  #t       2703.500 25  9/2+    2714.7 10  9/2+,5/2+           +11.2         
- 23  #t       2982.060 19  3/2+    2908.1 20  (3/2,5/2)+          -74.0         
- 23  #t       3677.60 4    3/2-    3798 5     3/2-                +120          
- 23  #t       3848.069 22  5/2-    3973 5     5/2-                +125          
- 23  #t       3914.239 19  5/2+    3864 5     (3/2,5/2)+          -50           
- 23  #t       4429.64 8    1/2+    4353 6     1/2+                -77           
- 23  #t       4774.61 5    7/2+    4685 6     (1/2,3/2,5/2,9/2)+  -90           
- 23  #t       5378.57 11   5/2+    5287 6     (3/2,5/2)+          -92           
- 23  #t       5534.0 3     11/2+   5453.2 16                      -80.8         
- 23  #t       5741.75 10   5/2+    5656 7     5/2+                -86           
- 23  #t       5766.03 7    3/2+    5711 8     (1/2,3/2,5/2,9/2)+  -55           
- 23  #t       5776 6               5691 8     (1/2,3/2,5/2,9/2)+  -85           
- 23  #t       5926.81 12   7/2+    5932 6                         +5            
- 23  #t       5964.42 12   3/2-    5984 6     (1/2,3/2)-          +20           
- 23  #t       6042.19 4    7/2-    6125 6                         +83           
- 23  #t                                                                         
+ 23  #t        0.0         3/2+     0.0       3/2+                  0           
+ 23  #t       440.2 4      5/2+    450.70 15  5/2+                +10.5         
+ 23  #t       2076.2 4     7/2+    2051.6 4   7/2+                -24.6         
+ 23  #t       2390.9 3     1/2+    2357.0 7   1/2+                -33.9         
+ 23  #t       2640.5 6     1/2-    2771.2 7   1/2-                +130.7        
+ 23  #t       2703.8 5     9/2+    2714.5 5   9/2+                +10.7         
+ 23  #t       2982.0 5     3/2+    2905.2 7   (3/2)+              -76.8         
+ 23  #t       3677.9 5     3/2-    3794.1 4   3/2-                +116.2        
+ 23  #t       3847.9 5     5/2-    3971.7 6   5/2-                +123.8        
+ 23  #t       3914.6 4     5/2+    3860.6 7   3/2+,5/2+           -54.1         
+ 23  #t       4429.63 16   1/2+    4356.4 20  1/2+                -76.6         
+ 23  #t       4775.2 5     7/2+    4681.5 7   (7/2)+              -93.7         
+ 23  #t       5378.56 15   5/2+    5287.5 8   3/2+,5/2+           -91.1         
+ 23  #t       5534.2 6     11/2+   5453.7 6   (11/2)+             -80.5         
+ 23  #t       5741.0 15    5/2+    5658 4     5/2+                -85           
+ 23  #t       5965.9 9     3/2-    5992.8 9   1/2-,3/2-           +26.9         
+ 23  #t       6041.9 6     7/2-    6129.3 7   (7/2-)              +87.4         
+ 23  #t    -------------------------------------------------------------------- 
  23  #t                      Isospin Quadruplet States (T=3/2) in A=23          
  23  #t     J|p        E({+23}Ne)      E({+23}Na)       E({+23}Mg)    E({+23}Al)
  23  #t                                                                         
- 23  #t     5/2+         0         7891.19 15   7802.2 14    0                  
- 23  #t     1/2+      1016.95      8663.8 5                550 20               
- 23  #t                                                                         
-                                                                                
- 23      REFERENCES                                              07NDS    200703
- 23    R 1933GR03 Phys.Rev. 44, 935 (1933)                                      
- 23    R 1933JO04 Phys.Rev. 43, 761 (1933)                                      
- 23    R 1934EL02 Phys.Rev. 46, 583 (1934)                                      
- 23    R 1934RA01 Phys.Rev. 46, 707 (1934)                                      
- 23    R 1957PE12 JOUR PHRVA 105 647                                            
- 23    R 1959KU79 JOUR PHYSA 25 600                                             
- 23    R 1960FR04 JOUR PHRVA 120 1436                                           
- 23    R 1963AR05 JOUR AFYSA 23 301                                             
- 23    R 1963CA06 JOUR PHRVA 132 2239                                           
- 23    R 1964PA08 JOUR NUPHA 54 497                                             
- 23    R 1965GO03 JOUR NUPHA 62 410                                             
- 23    R 1965LA10 JOUR NUPHA 69 384                                             
- 23    R 1966FO02 JOUR PHRVA 141 1018                                           
- 23    R 1966JA05 JOUR NUPHA 76 79                                              
- 23    R 1966SK01 JOUR NUPHA 81 370                                             
- 23    R 1967DA09 JOUR NUPAB A97 337                                            
- 23    R 1967DU02 JOUR NUPAB A99 465                                            
- 23    R 1967DU04 JOUR PHRVA 160 925                                            
- 23    R 1967HA17 JOUR NUPAB A98 330                                            
- 23    R 1967LU04 JOUR NUPAB A95 591                                            
- 23    R 1967MO27 JOUR CHDBA 265 1054                                           
- 23    R 1967MU13 JOUR NUPAB A98 97                                             
- 23    R 1967RI04 JOUR NUPAB A100 683                                           
- 23    R 1967WA15 JOUR NUPAB A102 537                                           
- 23    R 1968BL02 JOUR NUPAB A107 253                                           
- 23    R 1968DU03 JOUR NUPAB A116 489                                           
- 23    R 1968DU08 JOUR PHRVA 175 1413                                           
- 23    R 1968GO05 JOUR NUPAB A109 417                                           
- 23    R 1968GO10 JOUR NUPAB A115 113                                           
- 23    R 1968KE11 JOUR PHRVA 176 1302                                           
- 23    R 1968KO11 JOUR PHRVA 172 1078                                           
- 23    R 1968MO03 JOUR NUPAB A107 236                                           
- 23    R 1968NE08 JOUR IANFA 32 2016                                            
- 23    R 1968SO07 JOUR NUPAB A121 181                                           
- 23    R 1969BO30 JOUR NUPAB A136 265                                           
- 23    R 1969CH21 JOUR NUPAB A136 311                                           
- 23    R 1969HO08 JOUR NUPAB A131 435                                           
- 23    R 1969KA28 JOUR NUPAB A138 657                                           
- 23    R 1969NA02 JOUR ZEPYA 218 190                                            
- 23    R 1969PA22 JOUR ASJOA 157 367                                            
- 23    R 1969PO06 JOUR PHRVA 184 1130                                           
- 23    R 1969RU01 JOUR NUIMA 67 222                                             
- 23    R 1970EN04 JOUR PYLBB 33B 353                                            
- 23    R 1970HA02 JOUR NUPAB A140 333                                           
- 23    R 1970HO22 JOUR NUPAB A152 317                                           
- 23    R 1970MA15 JOUR NUPAB A146 99                                            
- 23    R 1970MA25 JOUR NUPAB A149 593                                           
- 23    R 1970MC18 JOUR NUPAB A151 295                                           
- 23    R 1970PO08 JOUR PRVCA C2 964                                             
- 23    R 1970SE14 JOUR PHSTB 2 169                                              
- 23    R 1970SH08 JOUR PYLBB 32B 473                                            
- 23    R 1971AR08 JOUR NUPAB A165 129                                           
- 23    R 1971BE34 JOUR ATKEA 17 145                                             
- 23    R 1971DA14 JOUR NUPAB A168 663                                           
- 23    R 1971DE05 JOUR PYLBB 34B 128                                            
- 23    R 1971DU07 JOUR ZEPYA 246 170                                            
- 23    R 1971EH01 JOUR ZENAA 26 590                                             
- 23    R 1971EN04 JOUR NUPAB A171 418                                           
- 23    R 1971IT02 JOUR JUPSA 31 961                                             
- 23    R 1971PH01 JOUR NUPAB A160 654                                           
- 23    R 1971PO11 JOUR PRVCA C4 2030                                            
- 23    R 1971SW04 JOUR NUPAB A167 201                                           
- 23    R 1972CH41 JOUR PHSTB 5 159                                              
- 23    R 1972DU02 JOUR JPAGB A5 L13                                             
- 23    R 1972DU05 JOUR JPAGB A5 302                                             
- 23    R 1972DU21 JOUR ZEPYA 255 97                                             
- 23    R 1972FR01 JOUR PRLTA 28 571                                             
- 23    R 1972FR10 JOUR PRVCA C6 846                                             
- 23    R 1972GO03 JOUR PRLTA 28 510                                             
- 23    R 1972LI02 JOUR NUPAB A180 1                                             
- 23    R 1972LU02 JOUR PRVCA C6 196                                             
- 23    R 1972NE18 JOUR PRVCA C6 2153                                            
- 23    R 1972SH07 JOUR NUPAB A188 461                                           
- 23    R 1973CH07 JOUR NUPAB A203 133                                           
- 23    R 1973ENVA JOUR NUPAB A214 1                                             
- 23    R 1973FR07 JOUR CJPHA 51 1155                                            
- 23    R 1973ME11 JOUR NUPAB A205 177                                           
- 23    R 1973WA26 JOUR PRVCA C8 1385                                            
- 23    R 1974AL03 JOUR PRVCA C9 991                                             
- 23    R 1974AZ01 JOUR PRVCA C9 1213                                            
- 23    R 1974CH35 JOUR PHSTB 10 65                                              
- 23    R 1974CH57 JOUR PHSTB 10 297                                             
- 23    R 1974GO17 JOUR PRVCA C10 756                                            
- 23    R 1974KE16 JOUR PRVCA C10 2613                                           
- 23    R 1974MA41 JOUR NUPAB A235 299                                           
- 23    R 1974PR12 JOUR PRVCA C10 1577                                           
- 23    R 1974SP03 JOUR PYLBB 49B 345                                            
- 23    R 1974VA01 JOUR PRLTA 32 687                                             
- 23    R 1974VO02 JOUR ZEPYA 266 37                                             
- 23    R 1974WOZA JOUR BAPSA 19 471,DF 12,Wong                                  
- 23    R 1975AN14 JOUR ZEPYA A274 227                                           
- 23    R 1975AN17 JOUR IANFA 39 1637                                            
- 23    R 1975AZ01 JOUR PRVCA C12 563                                            
- 23    R 1975CO10 JOUR PRLTA 35 265                                             
- 23    R 1975CO14 JOUR NUPAB A247 377                                           
- 23    R 1975DE33 JOUR PRVCA C12 1711                                           
- 23    R 1975GR25 JOUR PRVCA C12 887                                            
- 23    R 1975JO03 JOUR PRVCA C12 132                                            
- 23    R 1975KE07 JOUR PRLTA 35 710                                             
- 23    R 1976BA05 JOUR PRVCA C13 875                                            
- 23    R 1976BA53 JOUR PYLBB 65B 119                                            
- 23    R 1976GU05 JOUR PRVCA C13 691                                            
- 23    R 1976MO27 JOUR NUPAB A269 429                                           
- 23    R 1976SH03 JOUR NUPAB A257 45                                            
- 23    R 1977AZ01 JOUR PRVCA C15 1847                                           
- 23    R 1977EV02 JOUR ZPAAD A280 287                                           
- 23    R 1977KE02 JOUR PRLTA 38 337                                             
- 23    R 1977KE05 JOUR PRVCA C15 664                                            
- 23    R 1978EN02 JOUR NUPAB A310 1                                             
- 23    R 1978PO03 JOUR NUPAB A298 1                                             
- 23    R 1978TH01 JOUR PRVCA C17 576                                            
- 23    R 1979CL03 JOUR JPHGB G5 L33                                             
- 23    R 1979LU02 JOUR PRVCA C19 785                                            
- 23    R 1979MI15 JOUR PRVCA C20 2008                                           
- 23    R 1979SM02 JOUR NUPAB A318 111                                           
- 23    R 1980AN08 JOUR PRVCA C21 1648                                           
- 23    R 1981EN04 JOUR NUPAB 366 1                                              
- 23    R 1981GI04 JOUR NCIAA 62 49                                              
- 23    R 1981NA01 JOUR PRVCA 23 606                                             
- 23    R 1981ZY01 JOUR PRVCA 24 111                                             
- 23    R 1982GL07 JOUR ZPAAD 308 57                                             
- 23    R 1982MI10 JOUR PRVCA 26 1793                                            
- 23    R 1983GO21 JOUR NUPAB 408 372                                            
- 23    R 1984AL21 JOUR PYLBB 145 34                                             
- 23    R 1984FO12 JOUR PRVCA 30 527                                             
- 23    R 1984HA02 JOUR PRVCA 29 13                                              
- 23    R 1984VO02 JOUR PRVCA 29 409                                             
- 23    R 1985BA36 JOUR NUPAB 441 209                                            
- 23    R 1985EV01 JOUR PYLBB 153 25                                             
- 23    R 1985LA03 JOUR PYLBB 150 71                                             
- 23    R 1986LA17 JOUR NUPAB 455 149                                            
- 23    R 1986MI01 JOUR PRVCA 33 22                                              
- 23    R 1986PO13 JOUR EULEE 2 505                                              
- 23    R 1986PR05 JOUR ZPAAD 325 321                                            
- 23    R 1987DUZU CONF Rosseau Lake(Nuclei Far from Stability) Contrib,D1,Dufour
- 23    R 1988MA23 JOUR JPHGB 14 629                                             
- 23    R 1988WI18 JOUR NUPAB 484 90                                             
- 23    R 1989BA42 JOUR NUPAB 500 1                                              
- 23    R 1989GE09 JOUR FECAA 20 930                                             
- 23    R 1989GO01 JOUR PRVCA 39 8                                               
- 23    R 1989OR04 JOUR NUPAB 491 457                                            
- 23    R 1990CH41 JOUR PRVCA 42 2730                                            
- 23    R 1990EN08 JOUR NUPAB 521 1                                              
- 23    R 1990MU06 JOUR NUPAB 513 1                                              
- 23    R 1990PIZW REPT Daresbury 1989-1990 Annual,Appendix,P90,Pinder           
- 23    R 1990SE09 JOUR NUPAB 514 471                                            
- 23    R 1990TI02 JOUR PRVCA 42 581                                             
- 23    R 1991HO09 JOUR NUPAB 528 298                                            
- 23    R 1991PI09 JOUR NUPAB 533 25                                             
- 23    R 1993TE05 JOUR PRVCA 48 2775                                            
- 23    R 1994KU06 JOUR ZPAAD 348 59                                             
- 23    R 1995AU04 JOUR NUPAB 595 409                                            
- 23    R 1995TI08 JOUR PRVCA 52 R2298                                           
- 23    R 1996ST08 JOUR NUPAB 601 168                                            
- 23    R 1997BL04 JOUR ZPAAD 357 247                                            
- 23    R 1997CZ02 JOUR NUPAB 616 278c                                           
- 23    R 1998CZ01 JOUR NUPAB 628 537                                            
- 23    R 1998EN04 JOUR NUPAB 633 1                                              
- 23    R 1998JO20 JOUR NCIAA 111 1083                                           
- 23    R 1998YO06 JOUR JPGPE 24 1395                                            
- 23    R 2000PE28 JOUR PYLBB 492 1                                              
- 23    R 2001BA07 JOUR PRVCA 63 024307                                          
- 23    R 2001CA37 JOUR PRVCA 64 025802                                          
- 23    R 2002AZ01 JOUR NUPAB 704 37c                                            
- 23    R 2002AZ02 JOUR ZAANE 15 93                                              
- 23    R 2002HA03 JOUR PRVCA 65 015801                                          
- 23    R 2002KA20 JOUR PRLTA 88 142502                                          
- 23    R 2003AU03 JOUR NUPAB 729 337                                            
- 23    R 2003TO18 JOUR NUPAB 718 527c                                           
- 23    R 2004CO11 JOUR PRLTA 93 062501                                          
- 23    R 2004CO25 JOUR NUPAB 746 479c                                           
- 23    R 2004JE02 JOUR PRLTA 92 031101                                          
- 23    R 2004SA14 JOUR PRVCA 69 044603                                          
- 23    R 2004ST08 JOUR PRVCA 69 034312                                          
- 23    R 2004TH13 JOUR NUPAB 746 536c                                           
- 23    R 2005CO24 JOUR ZAANE 25 s01 343                                         
- 23    R 2005GE06 JOUR PRVCA 71 064319                                          
- 23    R 2005GO33 JOUR NUPAB 758 761c                                           
- 23    R 2005JE06 JOUR NUPAB 758 749c                                           
- 23    R 2005NO01 JOUR PYLBB 605 79                                             
- 23    R 2005REZY PC Z Revay,2005                                               
- 23    R 2005SH46 JOUR JPGPE 31 S1759                                           
- 23    R 2006MUZX BOOK Atlas of Neutron Resonances, 5ed., Elsevier              
+ 23  #t     5/2+        0.0        7891.2 3     7803.0 6    0.0                 
+ 23  #t     1/2+      1016.93 2    8665.0 18               550 20               
+ 23  #t    -------------------------------------------------------------------- 
                                                                                 
