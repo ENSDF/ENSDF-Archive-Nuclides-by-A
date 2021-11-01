@@ -1,479 +1,917 @@
-123BA    ADOPTED LEVELS, GAMMAS                                  04NDS    200410
-123BA  H TYP=FUL$AUT=S. Ohya$CIT=NDS 102, 547 (2004)$CUT=1-Nov-2003$            
+123BA    ADOPTED LEVELS, GAMMAS                                  21NDS    202105
+123BA  H TYP=FUL$AUT=Jun Chen$CIT=NDS 174, 1 (2021)$CUT=15-Apr-2021$            
+123BA  Q -7000     SY 9120   30 4800   40 715    16    2021WA16                 
+123BA cQ $|DQ(|b{+-})=200 (syst,2021Wa16)                                       
+123BA cQ $S(2n)=21050 {I140}, S(2p)=7752 {I16}, Q(|ep)=2411 {I16} (2021Wa16)    
 123BA  XA123LA EC DECAY                                                         
-123BA  XB(HI,XNG)                                                               
-123BA  Q -7.00E3   SY9.12E3  3 4.80E3  4 715     16    2012WA38                 
-123BA CQ Note: Current evaluation has used the following Q record               
-123BA  Q -6.95E+3  20 9117   30 4804   34 715    16    2003AU03                 
-123BA cQ Q-$values estimated from systematic trends (2003Au03)                  
-123BA C  Mass measurement: 2000BE42: Mass excess=-75659 {I13} keV; others:      
-123BA2C  -75.72 {I10} MeV (1996OS04).                                           
-123BA CL E$FROM 123LA EC DECAY WHEREVER POSSIBLE; ALSO FROM (HI,XNG)            
-123BA CG E$FROM 123LA EC DECAY WHEREVER POSSIBLE; ALSO FROM (HI,XNG)            
-123BA CL J$FROM G-RAY ANISOTROPIES AND ASSUMED ROTATIONAL BAND SEQUENCE OBSERVED
-123BA2CL IN 114SN(12C,3NG), AND SYSTEMATICS OF ODD-MASS Ba.                     
-123BA CG RI(Z)     MULTIPLY PLACED; UPPER LIMIT INTENSITY IS GIVEN.             
-123BA CG RI$ FROM 123LA EC DECAY AND 114SN(12C,3NG) (1979YO06)                  
-123BA CG M$FROM 123LA EC DECAY (1991II02), unless noted otherwise.              
-123BA CG M(S)$From (HI,XNG)                                                     
-123BA CL BAND(D)   7/2(523) BAND                                                
-123BA CL BAND(E)   5/2(402) BAND                                                
-123BA CL BAND(F)   1/2(411) BAND                                                
-123BA DL           E(LEVEL)(120.95, 153.61, 328.00, 397.49, 695.27, 790.89      
-123BA2DL LEVELS): BAND MEMBER BASED ON 1/2(411) Nilsson STATE                   
-123BA CL J(D)      MONOTONICALLY INCREASING J SEQUENCE (DJ=1) IS SUGGESTED BY   
-123BA2CL CASCADE OF COINCIDENT G'S FORMING A NORMAL BAND BASED ON               
-123BA3CL Nilsson ORBIT 7/2(523) IN 94MO(34S,2PNG) AND/OR 74SE(52CR,2PNG)        
-123BA CL J(E)      MONOTONICALLY INCREASING J SEQUENCE (DJ=1) IS SUGGESTED BY   
-123BA2CL CASCADE OF COINCIDENT G'S FORMING A NORMAL BAND BASED ON               
-123BA3CL Nilsson ORBIT 5/2(402) IN 94MO(34S,3PNG) AND/OR 74SE(52CR,2PNG)        
-123BA CL J(F)      MONOTONICALLY INCREASING J SEQUENCE (DJ=1) IS SUGGESTED BY   
-123BA2CL CASCADE OF COINCIDENT G'S FORMING A DECOUPLED BAND BASED ON            
-123BA3CL Nilsson ORBIT 1/2(411) IN 123LA B+ DECAY                               
+123BA  XB94MO(32S,2PNG),74SE(52CR,2PNG)                                         
+123BA  XC108CD(19F,3NPG)                                                        
+123BA  XD114SN(12C,3NG)                                                         
+123BA c  Mass measurement: mass excess=-75659 {I13} (2000Be42, 1997Be63).       
+123BA2c  Other: -75720 {I100} deduced by 1996Os04 from measured Q(|e)=5330      
+123BA3c  {I100} and known mass excess=-81053 {I12} for {+123}Cs                 
+123BA d  Production yields: 2015Al19                                            
+123BA c  Structure calculations: 2011Bh03, 1991Bu03, 1990Hs01, 1988Re06,        
+123BA2c  1987Al21, 1982Cu03, 1976Iv02                                           
+123BA cG E,RI$From ({+19}F,3np|g) up to 4765 level and from ({+32}S,2pn|g)      
+123BA2cG above that, unless otherwise noted.                                    
+123BA cG E(X,Y),RI(X,W)$From {+123}La |e decay                                  
+123BA cG M$From ({+19}F,3np|g) based on measured DCO ratios with |DJ=1 for D    
+123BA2cG |DJ=2 for Q, unless otherwise noted.                                   
+123BA cL $Band assignments are from ({+19}F,3np|g) (2016Ch30), unless otherwise 
+123BA2cL noted.                                                                 
+123BA cL E$From a least-squares fit to |g-ray energies.                         
+123BA cL BAND(A)$Band 1, configuration=|ns{-1/2}, |a=+1/2.                      
+123BA2cL Nilsson orbit=1/2[411] (1988Wy02)                                      
+123BA cL BAND(a)$Band 2, configuration=|ns{-1/2}, |a=-1/2.                      
+123BA2cL Nilsson orbit=1/2[411] (1988Wy02)                                      
+123BA cL BAND(B)$Band 3, configuration=|n(d{-5/2}+g{-7/2}), |a=-1/2.            
+123BA2cL Nilsson orbit=5/2[402] (1988Wy02)                                      
+123BA cL BAND(b)$Band 4, configuration=|n(d{-5/2}+g{-7/2}), |a=+1/2.            
+123BA2cL Nilsson orbit=5/2[402] (1988Wy02). Band assignments above (35/2-) are  
+123BA3cL from ({+32}S,2pn|g) (1988Wy02)                                         
+123BA cL BAND(C)$Band 5, configuration=|nh{-11/2}, |a=-1/2.                     
+123BA2cL Nilsson orbit=7/2[523] (1988Wy02). Band assignments above (33/2-) are  
+123BA3cL from ({+32}S,2pn|g) (1988Wy02)                                         
+123BA cL BAND(c)$Band 6, configuration=|nh{-11/2}, |a=+1/2.                     
+123BA2cL Nilsson orbit=7/2[523] (1988Wy02)                                      
 123BA PN                                                                     6  
-123BA  L 0.0         5/2(+)            2.7 M     4                          E   
-123BA2 L %EC+%B+=100$ MOMM1=-0.680 1$ MOME2=+1.49 12                            
-123BAX L XREF=AB                                                                
-123BA CL J$J FROM LASER SPECTROSCOPY ON ATOMIC BEAM (1983MU12). PI=+ FROM       
-123BA2CL SYSTEMATICS OF MOMM1 IN Te AND Xe                                      
-123BA CL           MOMM1, MOME2: FROM LASER SPECTROSCOPY ON ATOMIC BEAM,        
-123BA2CL VALUE RELATIVE TO 135,137BA (1988WE14). OTHERS:                        
-123BA3CL MOMM1=-0.687 18$ MOME2=+1.52 13 (1989RA17).                            
-123BA CL T$FROM 1975AR31. OTHER: 2.0 M (1962PR09).                              
-123BA  L      92.5010(7/2-)            40 NS     AP                         D   
-123BAX L XREF=AB                                                                
-123BA CL T$FROM (HI,XNG)                                                        
-123BA  G 92.5      1 100       [E1]                     0.284                C  
-123BA CG M$(D+Q) from (HI,XNG)                                                  
-123BA  L     120.95 8(1/2+)            0.83 US   6                          F   
-123BA CL J$From systematics of K=1/2+ band in odd-^A Ba isotope.                
-123BAX L XREF=A                                                                 
-123BA CL T$ FROM BG COIN (1991II02)                                             
-123BA  G 120.9     1 100       (E2)                     0.993                C  
-123BA CG M$E2 or M1+E2 FROM EKC. (E2) from DJ.                                  
+123BA  L 0.0         5/2(+)            2.4 M     4                          b   
+123BA2 L %EC+%B+=100                                                            
+123BA2 L MOMM1=-0.680 1$ MOME2=+1.49 12                                         
+123BAX L XREF=ABCD                                                              
+123BA cL $Configuration=5/2+[402]                                               
+123BA cL J$spin from laser spectroscopy on atomic beam (1983Mu12); parity from  
+123BA2cL systematics of magnetic moment in Te and Xe isotopes                   
+123BA cL T$weighted average of 2.7 min {I4} (1975Ar31) and 2.0 min {I5}         
+123BA2cL (1962Pr09)                                                             
+123BA cL MOMM1, MOME2$from laser spectroscopy on atomic beam; value relative    
+123BA2cL to {+135,137}Ba (1988We14). Other: |m=-0.687 {I18}, Q=1.52 {I13},      
+123BA3cL from 1983Mu12 using laser spectroscopy, relative to {+138}Ba.          
+123BA4cL See also 2014StZZ and 2016St14 compilations                            
+123BA cL $Isotope shift=603 MHz {I9} relative to {+138}Ba (1983Mu12)            
+123BA cL $Nuclear rms charge radius=4.8135 fm {I55} (2013An02)                  
+123BA  L 92.68     10(7/2-)            40 NS     AP                         C   
+123BAX L XREF=ABCD                                                              
+123BA cL $Configuration=7/2-[523]                                               
+123BA cL J$92.7|g |DJ=1, D to 5/2(+); band assignment                           
+123BA cL T$from |g(t) in ({+12}C,3n|g)                                          
+123BA  G 92.7      1 100        (E1)                    0.282                C  
+123BA cG E$weighted average of 92.5 {I3} from {+123}La |e decay, 92.5 {I2} from 
+123BA2cG ({+19}F,3np|g), and 92.7 {I1} from ({+12}C,3n|g)                       
+123BA cG M$D from |g|g(DCO) in ({+19}F,3np|g); (E1) from level scheme.          
+123BA2cG Other: (D+Q) from |g(|q) in ({+12}C,3n|g)                              
+123BA  L 120.98    23(1/2+)            0.83 US   6                          AM  
+123BAX L XREF=AC                                                                
+123BA2 L %IT=100                                                                
+123BA cL $Configuration=1/2+[411]                                               
+123BA cL J$systematics of K=1/2+ band in odd-A Ba isotope.                      
+123BA cL T$from |b|g(t) in {+123}La |e decay (1991Ii02)                         
+123BA  G 120.9     3 100       (E2)                     0.993               YC  
+123BA cG M$E2 or M1+E2 from ce data in {+123}La |e decay; (E2) from level scheme
 123BAB G BE2W=0.36 3                                                            
-123BA  L     153.61 7(3/2+)                                                 F   
+123BA  L 153.74    17(3/2+)                                                 a   
+123BAX L XREF=AC                                                                
+123BA cL J$153.6|g |DJ=1, M1 to 5/2(+); band assignment                         
+123BA  G 153.6     3 100       M1                                            C  
+123BA cG E$weighted average of 153.6 {I3} from {+123}La |e decay and 153.6 {I5} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA cG M$M1,E2 from ce data in {+123}La |e decay; D from |g|g(DCO) in         
+123BA2cG ({+19}F,3np|g)                                                         
+123BA  L 169.00    13(7/2+)                                                 B   
+123BAX L XREF=ABCD                                                              
+123BA cL J$169.0|g |DJ=1, D to 5/2(+); band assignment                          
+123BA  G 169.0     2 100       (M1)                                          C  
+123BA cG E$weighted average of 169.0 {I3} from {+123}La |e decay, 169.0 {I2}    
+123BA2cG from ({+19}F,3np|g), and 169.6 {I10} from ({+12}C,3n|g)                
+123BA cG M$D from |g|g(DCO) in ({+19}F,3np|g); (M1) from level scheme.          
+123BA  L 202.63    13(9/2-)                                                 c   
+123BAX L XREF=ABCD                                                              
+123BA cL J$110.0|g (D+Q) to (7/2-); band assignment                             
+123BA  G 110.0     1 100       (D+Q)                                         C  
+123BA cG E$weighted average of 109.8 {I3} from {+123}La |e decay, 109.8 {I2}    
+123BA2cG from ({+19}F,3np|g), and 110.0 {I1} from ({+12}C,3n|g)                 
+123BA cG M$(D+Q) from |g(|q) in ({+12}C,3n|g) and |g|g(DCO) in ({+19}F,3np|g)   
+123BA  L 328.06    16(5/2+)                                                 A   
+123BAX L XREF=AC                                                                
+123BA cL J$207.0|g |DJ=2, Q to (1/2+); band assignment                          
+123BA  G 159.0     3 12      1                                              XC  
+123BA  G 174.4     2 100     12 M1,E2                                       XC  
+123BA cG M$from ce data in {+123}La |e decay                                    
+123BA  G 207.0     3 62      8  Q                                           WC  
+123BA cG E$weighted average of 207.0 {I3} from {+123}La |e decay and 207.0 {I5} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA  G 328.0     3 27      3                                              XC  
+123BA  L 335.76    17(11/2-)                                                C   
+123BAX L XREF=ABCD                                                              
+123BA cL J$243.1|g |DJ=2, Q to (7/2-); band assignment                          
+123BA  G 133.2     2 100     7 (D+Q)                                         C  
+123BA cG E$weighted average of 133.2 {I3} from {+123}La |e decay, 133.3 {I2}    
+123BA2cG from ({+19}F,3np|g), and 133.3 {I10} from ({+12}C,3n|g)                
+123BA cG RI$other: 100 {I13} from {+123}La |e decay                             
+123BA  G 243.1     3 32      3 Q                                             C  
+123BA cG E$weighted average of 243.1 {I3} from {+123}La |e decay and 243.1 {I5} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA cG RI$also from {+123}La |e decay                                         
+123BA  L 374.23    17(9/2+)                                                 b   
+123BAX L XREF=ABCD                                                              
+123BA cL J$205.2|g (D+Q) to (7/2+); band assignment                             
+123BA  G 205.2     2 100     5 (D+Q)                                         C  
+123BA cG E$weighted average of 205.2 {I3} from {+123}La |e decay, 205.2 {I2}    
+123BA2cG from ({+19}F,3np|g), and 205.3 {I2} from ({+12}C,3n|g)                 
+123BA cG M$from |g(|q) in ({+12}C,3n|g) and |g|g(DCO) in ({+19}F,2np|g)         
+123BA cG RI$other: 100 {I8} from ({+12}C,3n|g)                                  
+123BA  G 374.3     3 48      6                                               C  
+123BA cG E$weighted average of 374.3 {I3} from {+123}La |e decay and 374.2 {I5} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA cG RI$unweighted average of 42 {I4} from {+123}La |e decay and 53.2 {I12} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA  L 397.48    15(7/2+)                                                 a   
+123BAX L XREF=AC                                                                
+123BA cL J$243.6|g M1,E2 to (3/2+), 228.5|g to (7/2+); band assignment          
+123BA  G 69.4      3 7.4     7                                              WC  
+123BA cG E$weighted average of 69.5 {I3} from {+123}La |e decay and 69.1 {I5}   
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA  G 228.5     1 6.4     6                                              XC  
+123BA  G 243.6     2 100     10(E2)                                         WC  
+123BA cG E$weighted average of 243.9 {I3} from {+123}La |e decay and 243.4 {I2} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA cG M$M1,E2 from ce data in {+123}La |e decay; (E2) from level scheme      
+123BA  L 460.9      4                                                           
 123BAX L XREF=A                                                                 
-123BA  G 153.6     1 100       M1,E2                                         C  
-123BA  L     169.01 6(7/2+)                                                 E   
-123BAX L XREF=AB                                                                
-123BA  G 169.0     1 100       [M1]                                          C  
-123BA  L     202.3212(9/2-)                                                 D   
-123BAX L XREF=AB                                                                
-123BA  G 109.8     1 100       M1,E2                                         C  
-123BA CG M$(D+Q) from (HI,XNG)                                                  
-123BA  L     328.00 6(5/2+)                                                 F   
+123BA cL J$(9/2+) proposed by 1991Ii02 in {+123}La |e decay                     
+123BA  G 368.2     3 100                                                    YC  
+123BA  L 482.30    23                                                           
 123BAX L XREF=A                                                                 
-123BA  G 159.0     1 12      1                                               C  
-123BA  G 174.4     1 100     10M1,E2                                         C  
-123BA  G 207.0     1 61      6                                               C  
-123BA  G 328.0     1 27      3                                               C  
-123BA  L     335.5212(11/2-)                                                D   
-123BAX L XREF=AB                                                                
-123BA  G 133.2     1 100     10                                              C  
-123BA  G 243.1     1 32      3                                               C  
-123BA  L     374.22 8(9/2+)                                                 E   
-123BAX L XREF=AB                                                                
-123BA  G 205.2     1 100     10(D+Q)                                        SC  
-123BA  G 374.3     1 42      4                                               C  
-123BA  L     397.49 7(7/2+)                                                 F   
+123BA  G 313.3     3 18      2                                              XC  
+123BA  G 482.3     3 100     8                                              XC  
+123BA  L 564.50    24                                                           
 123BAX L XREF=A                                                                 
-123BA  G 69.5      1 7.4     7                                               C  
-123BA  G 228.5     1 6.3     6                                               C  
-123BA  G 243.9     1 100     10(E2)                                          C  
-123BA CG M$M1,E2 FROM 123LA EC DECAY (1991II02). EVALUATOR ASSUMING (E2) FROM   
-123BA2CG SPIN VALUES                                                            
-123BA  L     460.7015(9/2+)                                                     
+123BA  G 361.9     3 100     9                                              XC  
+123BA  G 471.8     3 47      6                                              XC  
+123BA  L 582.57    18(13/2-)                                                c   
+123BAX L XREF=ABCD                                                              
+123BA cL J$246.8|g (D+Q) to (11/2-); band assignment                            
+123BA  G 246.8     2 100     6 (D+Q)                                         C  
+123BA cG E$weighted average of 246.7 {I3} from {+123}La |e decay, 246.7 {I2}    
+123BA2cG from ({+19}F,3np|g), and 247.0 {I3} from ({+12}C,3n|g)                 
+123BA cG RI$others: 100 {I8} from {+123}La |e decay, 100 {I14} from             
+123BA2cG ({+12}C,3n|g)                                                          
+123BA cG M$from |g(|q) in ({+12}C,3n|g) and |g|g(DCO) in ({+19}F,2np|g)         
+123BA  G 380.0     2 62      3                                               C  
+123BA cG E$weighted average of 380.0 {I3} from {+123}La |e decay, 380.0 {I2}    
+123BA2cG from ({+19}F,3np|g), and 380.1 {I10} from ({+12}C,3n|g)                
+123BA cG RI$weighted average of 71 {I8} from {+123}La |e decay and 61 {I3} from 
+123BA2cG ({+19}F,3np|g). Other: 123 {I24} from ({+12}C,3n|g) is in disagreement 
+123BA  L 612.15    19(11/2+)                                                B   
+123BAX L XREF=ABCD                                                              
+123BA cL J$443.1|g |DJ=2, Q to (7/2+), 238.0|g (D+Q) to (9/2+); band assignment 
+123BA  G 238.0     2 92      5 (D+Q)                                         C  
+123BA cG E$weighted average of 238.4 {I3} from {+123}La |e decay, 237.7 {I2}    
+123BA2cG from ({+19}F,3np|g), and 238.1 {I3} from ({+12}C,3n|g)                 
+123BA cG RI$weighted average of 86 {I10} from {+123}La |e decay and 94 {I5} from
+123BA2cG ({+19}F,3np|g)                                                         
+123BA cG M$from |g(|q) in ({+12}C,3n|g) and |g|g(DCO) in ({+19}F,2np|g)         
+123BA  G 409.6     5 48      11                                                 
+123BA  G 443.1     3 100     6  Q                                            C  
+123BA cG E$weighted average of 443.5 {I3} from {+123}La |e decay and 442.9 {I2} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA cG RI$other: 100 {I10} from {+123}La |e decay                             
+123BA  L 695.28    22(9/2+)                                                 A   
+123BAX L XREF=AC                                                                
+123BA cL J$297.8|g to (7/2+); band assignment                                   
+123BA  G 297.8     3 38      4                                              XC  
+123BA  G 367.2     3 100     9                                              WC  
+123BA cG E$weighted average of 367.2 {I3} from {+123}La |e decay and 367.2 {I5} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA  G 526.3     3 23      3                                              XC  
+123BA  L 721.42    21 (7/2-,9/2,11/2-)                                          
 123BAX L XREF=A                                                                 
-123BA  G 368.2     1 100                                                     C  
-123BA  L     482.30 8                                                           
+123BA cL J$628.6|g to (7/2-), 385.8|g to (11/2-)                                
+123BA  G 385.8     3 100     10                                             XC  
+123BA  G 518.8     3 69      7                                              XC  
+123BA  G 628.6     3 69      7                                              XC  
+123BA  L 756.75    22(15/2-)                                                C   
+123BAX L XREF=BCD                                                               
+123BA cL J$421.3|g |DJ=2, Q to (11/2-), 174.2|g (D+Q) to (13/2-); band          
+123BA2cL assignment                                                             
+123BA  G 174.2     2 22.2    16 (D+Q)                                           
+123BA cG E$weighted average of 174.2 {I2} from ({+19}F,3np|g) and 174.4 {I10}   
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA cG RI$other: |?20 in ({+12}C,3n|g)                                        
+123BA  G 421.3     8 100     5   Q                                              
+123BA  L 790.86    24(11/2+)                                                a   
+123BAX L XREF=AC                                                                
+123BA cL J$393.3|g |DJ=2, Q to (7/2+); band assignment                          
+123BA  G 393.3     2 100        Q                                            C  
+123BA cG E$weighted average of 393.4 {I3} from {+123}La |e decay and 393.3 {I2} 
+123BA2cG from ({+19}F,3np|g)                                                    
+123BA  L 799.45    24                                                           
 123BAX L XREF=A                                                                 
-123BA  G 313.3     1 18      2                                               C  
-123BA  G 482.3     1 100     10                                              C  
-123BA  L     564.2613                                                           
+123BA  G 596.9     3 100     10                                             XC  
+123BA  G 706.7     3 72      7                                              XC  
+123BA  L 877.70    22(13/2+)                                                b   
+123BAX L XREF=BC                                                                
+123BA cL J$503.4|g |DJ=2, Q to (9/2+), 265.7|g to (11/2+); band assignment      
+123BA  G 265.7     5  39     3                                                  
+123BA  G 503.4     2  100    6  Q                                               
+123BA  L 1091.0     3                                                           
 123BAX L XREF=A                                                                 
-123BA  G 361.9     1 100     10                                              C  
-123BA  G 471.8     1 47      5                                               C  
-123BA  L     582.2814(13/2-)                                                D   
-123BAX L XREF=AB                                                                
-123BA  G 246.7     1 100     10(D+Q)                                        SC  
-123BA  G 380.0     1 71      7                                              ZC  
-123BA  L     612.57 9(11/2+)                                                E   
-123BAX L XREF=AB                                                                
-123BA  G 238.4     1 86      9 (D+Q)                                        SC  
-123BA  G 443.5     1 100     10                                              C  
-123BA  L     695.27 8(9/2+)                                                 F   
-123BAX L XREF=A                                                                 
-123BA  G 297.8     1 38      4                                               C  
-123BA  G 367.2     1 100     10                                              C  
-123BA  G 526.3     1 23      2                                               C  
-123BA  L     721.1812                                                           
-123BAX L XREF=A                                                                 
-123BA  G 385.8     1 100     10                                              C  
-123BA  G 518.8     1 69      7                                               C  
-123BA  G 628.6     1 69      7                                               C  
-123BA  L      756.5 5(15/2-)                                                D   
+123BA  G 693.5     3 56      6                                              XC  
+123BA  G 937.3     3 100     10                                             XC  
+123BA  L 1136.73   23(17/2-)                                                c   
+123BAX L XREF=BCD                                                               
+123BA cL J$554.2|g (Q) to (13/2-), 380.0|g to (15/2-); band assignment          
+123BA  G 380.0     2 61      11                                                 
+123BA cG E$weighted average of 380.0 {I2} from ({+19}F,3np|g) and 380.1 {I10}   
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA cG RI$other: 123 {I24} from ({+12}C,3n|g) is in disagreement              
+123BA  G 554.2     2 100     7 (Q)                                              
+123BA cG E$weighted average of 554.2 {I2} from ({+19}F,3np|g) and 553.7 {I6}    
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA cG RI$other: 100 {I17} from ({+12}C,3n|g)                                 
+123BA  L 1171.90   22(15/2+)                                                B   
+123BAX L XREF=BC                                                                
+123BA cL J$589.4|g |DJ=2, Q to (11/2+), 294.1|g to (13/2+); band assignment     
+123BA  G 294.1     5 31.1    19                                                 
+123BA  G 559.8     2 100     6  Q                                               
+123BA  G 589.4     5 13      3                                                  
+123BA  L 1308.5     3 (15/2+)                                               a   
+123BAX L XREF=C                                                                 
+123BA cL J$517.6|g |DJ=2, Q to (11/2+); band assignment                         
+123BA  G 517.6     2 100         Q                                              
+123BA  L 1325.63   25(19/2-)                                                C   
+123BAX L XREF=BCD                                                               
+123BA cL J$568.9|g |DJ=2, Q to (15/2-), 188.9|g to (17/2-); band assignment     
+123BA  G 188.9     5 46      AP                                                 
+123BA cG E$weighted average of 188.9 {I5} from ({+19}F,3np|g) and 189.1 {I10}   
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA cG RI$from ({+12}C,3n|g)                                                  
+123BA  G 568.9     2 100     15 Q                                               
+123BA cG E$weighted average of 568.9 {I2} from ({+19}F,3np|g) and 569.0 {I6}    
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA cG RI$from ({+12}C,3n|g)                                                  
+123BA  L 1480.94   24(17/2+)                                                b   
+123BAX L XREF=BC                                                                
+123BA cL J$603.2|g |DJ=2, Q to (13/2+), 309.1|g to (15/2+); band assignment     
+123BA  G 309.1     5 26.5    21                                                 
+123BA  G 603.2     2 100     6  Q                                               
+123BA  L 1818.4     3(19/2+)                                                B   
+123BAX L XREF=BC                                                                
+123BA cL J$646.5|g |DJ=2, Q to (15/2+), 337.4|g to (17/2+); band assignment     
+123BA  G 337.4     5                                                            
+123BA  G 646.5     2 100     6  Q                                               
+123BA  L 1830.1     4(21/2-)                                                c   
+123BAX L XREF=BCD                                                               
+123BA cL J$694.7|g (Q) to (17/2-), 504.5|g to (19/2-); band assignment          
+123BA  G 504.5     5 72      7                                                  
+123BA  G 693.7     5 100     11 (Q)                                             
+123BA cG E$weighted average of 693.4 {I5} from ({+19}F,3np|g) and 694.7 {I10}   
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA  L 1926.0     4 (19/2+)                                               a   
+123BAX L XREF=C                                                                 
+123BA cL J$617.4|g |DJ=2, Q to (15/2+); band assignment                         
+123BA  G 617.4     2 100         Q                                              
+123BA  L 2018.1     3(23/2-)                                                C   
+123BAX L XREF=BCD                                                               
+123BA cL J$692.5|g |DJ=2, Q to (19/2-), 188.0|g to (21/2-); band assignment     
+123BA  G 188.0     5                                                            
+123BA  G 692.5     2 100     8  Q                                               
+123BA cG E$other: 694.7 {I10} for a doublet                                     
+123BA  L 2154.47   25(21/2+)                                                b   
+123BAX L XREF=BC                                                                
+123BA cL J$673.5|g |DJ=2, Q to (17/2+), 828.9|g to (19/2-); band assignment     
+123BA  G 336.1     5                                                            
+123BA  G 673.5     2  100    14 Q                                               
+123BA  G 828.9     5 24      7                                                  
+123BA  L 2515.9     4(23/2+)                                                B   
+123BAX L XREF=BC                                                                
+123BA cL J$697.8|g |DJ=2, Q to (19/2+), 686.1|g to (21/2-); band assignment     
+123BA  G 361.7     5                                                            
+123BA  G 686.1     5 32      10                                                 
+123BA  G 697.8     5 100     7  Q                                               
+123BA  L 2613.2     5 (23/2+)                                               a   
+123BAX L XREF=C                                                                 
+123BA cL J$686.7|g |DJ=2, Q to (19/2+); band assignment                         
+123BA  G 686.7     5 100        Q                                               
+123BA  L 2614.4     4(25/2-)                                                c   
+123BAX L XREF=BC                                                                
+123BA cL J$784.3|g to (21/2-); band assignment                                  
+123BA  G 596.3     5                                                            
+123BA  G 784.3     5 100     15                                                 
+123BA  L 2798.1     4(27/2-)                                                C   
+123BAX L XREF=BCD                                                               
+123BA cL J$780.0|g |DJ=2, Q to (23/2-), 183.7|g to (25/2-); band assignment     
+123BA  G 183.7     5                                                            
+123BAF G FL=2614.4                                                              
+123BA  G 780.0     2 100     8  Q                                               
+123BA cG E$weighted average of 780.0 {I2} from ({+19}F,3np|g) and 780.6 {I10}   
+123BA2cG from ({+12}C,3n|g)                                                     
+123BA  L 2863.9     3(25/2+)                                                b   
+123BAX L XREF=BC                                                                
+123BA cL J$709.4|g |DJ=2, Q to (21/2+), 854.8|g to (23/2-); band assignment     
+123BA  G 349                                                                    
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  G 709.4     2 97      6  Q                                               
+123BA  G 845.8     2 100     15                                                 
+123BA  L 3188.9     5 (27/2+)                                               B   
+123BAX L XREF=C                                                                 
+123BA cL J$673.4|g |DJ=2, Q to (23/2+), 575.2|g to (25/2-); band assignment     
+123BA  G 575.2     5 57      12                                                 
+123BAF G FL=2613.2                                                              
+123BA  G 673.4     5 100     17 Q                                               
+123BA  L 3242      1                                                           ?
 123BAX L XREF=B                                                                 
-123BA  G 174.4     8 19      5                                                  
-123BA  G 421.3     8 100     25                                                 
-123BA  L     790.8913(11/2+)                                                F   
-123BAX L XREF=A                                                                 
-123BA  G 393.4     1 100                                                     C  
-123BA  L     799.2113                                                           
-123BAX L XREF=A                                                                 
-123BA  G 596.9     1 100     10                                              C  
-123BA  G 706.7     1 72      7                                               C  
-123BA  L      878.3 7(13/2+)                                                E   
+123BA cL J$(27/2+) from proposed band structure in ({+32}S,2pn|g)               
+123BA  G 726                                                                   ?
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  L 3341.3     7 (27/2+)                                               a   
+123BAX L XREF=C                                                                 
+123BA cL J$728.1|g to (23/2+); band assignment                                  
+123BA  G 728.1     5 100                                                        
+123BAF G FL=2613.2                                                              
+123BA  L 3350.4     5(29/2-)                                                c   
+123BAX L XREF=BC                                                                
+123BA cL J$736.0|g to (25/2-), 552.3|g to (27/2-); band assignment              
+123BA  G 552.3     5                                                            
+123BA  G 736.0     5 100     12                                                 
+123BAF G FL=2614.4                                                              
+123BA  L 3582      1 (29/2+)                                                b  ?
 123BAX L XREF=B                                                                 
-123BA  G 266       1                                                            
-123BA  G 504       1                                                            
-123BA  L    1090.9510                                                           
-123BAX L XREF=A                                                                 
-123BA  G 693.5     1 56      6                                               C  
-123BA  G 937.3     1 100     10                                              C  
-123BA  L     1136.3 5(17/2-)                                                D   
+123BA cL E,J$band assignment from ({+32}S,2pn|g)                                
+123BA  G 718                                                                   ?
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  L 3591.7     6(31/2-)                                                C   
+123BAX L XREF=BC                                                                
+123BA cL J$793.4|g to (27/2-); band assignment                                  
+123BA  G 240                                                                   ?
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  G 793.4     5                                                            
+123BA  L 4000.6     7(33/2-)                                                c   
+123BAX L XREF=BC                                                                
+123BA cL J$650.4|g to (29/2-); band assignment                                  
+123BA  G 408                                                                   ?
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  G 650.4     5                                                            
+123BA  L 4360.7     7(35/2-)                                                C   
+123BAX L XREF=BC                                                                
+123BA cL J$768.9|g to (31/2-); band assignment                                  
+123BA  G 361                                                                   ?
+123BA cG E$from ({+32}S,2pn|g) only                                             
+123BA  G 768.9     5                                                            
+123BA  L 4763.1     9(37/2-)                                                c   
 123BAX L XREF=B                                                                 
-123BA  G 380.1     8 100     19                                             Z   
-123BA  G 553.7     6 81      14                                                 
-123BA  L     1172.8 8(15/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 402                                                                    
+123BA  G 763                                                                    
+123BA  L 5210.9    10(39/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 294       1                                                            
-123BA  G 560       1                                                            
-123BA  L     1325.4 7(19/2-)                                                D   
+123BA cL J$band assignment                                                      
+123BA  G 448                                                                    
+123BA  G 850                                                                    
+123BA  L 5672.0    11(41/2-)                                                c   
 123BAX L XREF=B                                                                 
-123BA  G 189.1     8 46      11                                                 
-123BA  G 569.0     6 100     15                                                 
-123BA  L     1483.4 9(17/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 461                                                                    
+123BA  G 909                                                                    
+123BA  L 6174.0    12(43/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 310       1                                                            
-123BA  G 604       1                                                            
-123BA  L     1820.210(19/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 502                                                                    
+123BA  G 963                                                                    
+123BA  L 6716.0    15(45/2-)                                                c   
 123BAX L XREF=B                                                                 
-123BA  G 337       1                                                            
-123BA  G 647       1                                                            
-123BA  L     1831.1 8(21/2-)                                                D   
+123BA cL J$band assignment                                                      
+123BA  G 1044                                                                   
+123BA  L 7243.0    16(47/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 505       1                                                            
-123BA  G 694.7     8                                                        *   
-123BA  L     2019.5 9(23/2-)                                                D   
+123BA cL J$band assignment                                                      
+123BA  G 1069                                                                   
+123BA  L 7880.0    18(49/2-)                                                c   
 123BAX L XREF=B                                                                 
-123BA  G 188       1                                                            
-123BA  G 694.7     8                                                        *   
-123BA  L     2107.311(21/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 1164                                                                   
+123BA  L 8400.0    19(51/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 287       1                                                            
-123BA  G 624       1                                                            
-123BA  L     2518.212(23/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 1157                                                                   
+123BA  L 9131      2 (53/2-)                                                c  ?
 123BAX L XREF=B                                                                 
-123BA  G 411       1                                                            
-123BA  G 698       1                                                            
-123BA  L     2616.610(25/2-)                                                D   
+123BA cL J$band assignment                                                      
+123BA  G 1251                                                                  ?
+123BA  L 9605.0    21(55/2-)                                                C  ?
 123BAX L XREF=B                                                                 
-123BA  G 597       1                                                            
-123BA  G 785       1                                                            
-123BA  L     2800.810(27/2-)                                                D   
+123BA cL J$band assignment                                                      
+123BA  G 1205                                                                  ?
+123BA  L 10839.0   24(59/2-)                                                C  ?
 123BAX L XREF=B                                                                 
-123BA  G 184       1                                                            
-123BA  G 781.6     8                                                            
-123BA  L     2817.213(25/2+)                                                E   
+123BA cL J$band assignment                                                      
+123BA  G 1234                                                                  ?
+123BA  L 12146      3(63/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 299       1                                                            
-123BA  G 710       1                                                            
-123BA  L 3243      1 (27/2+)                                                E  ?
+123BA cL J$band assignment                                                      
+123BA  G 1307                                                                   
+123BA  L 13549      3(67/2-)                                                C   
 123BAX L XREF=B                                                                 
-123BA  G 726       1                                                           ?
-123BA  L     3353.012(29/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 552       1                                                            
-123BA  G 736       1                                                            
-123BA  L 3534        (29/2+)                                                E  ?
-123BAX L XREF=B                                                                 
-123BA  G 718       1                                                           ?
-123BA  L     3594.112(31/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 240       1                                                            
-123BA  G 794       1                                                            
-123BA  L     4002.513(33/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 408       1                                                            
-123BA  G 650       1                                                            
-123BA  L     4363.314(35/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 361       1                                                            
-123BA  G 769       1                                                            
-123BA  L     4765.415(37/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 402       1                                                            
-123BA  G 763       1                                                            
-123BA  L     5213.415(39/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 448       1                                                            
-123BA  G 850       1                                                            
-123BA  L     5674.416(41/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 461       1                                                            
-123BA  G 909       1                                                            
-123BA  L     6176.417(43/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 502       1                                                            
-123BA  G 963       1                                                            
-123BA  L     6718.419(45/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1044      1                                                            
-123BA  L     7245.420(47/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1069      1                                                            
-123BA  L     7882.422(49/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1164      1                                                            
-123BA  L     8402.422(51/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1157      1                                                            
-123BA  L 9133        (53/2-)                                                D  ?
-123BAX L XREF=B                                                                 
-123BA  G 1251      1                                                           ?
-123BA  L     9607.424(55/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1205      1                                                            
-123BA  L      10841 3(59/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1234      1                                                            
-123BA  L      12148 3(63/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1307      1                                                            
-123BA  L      13551 3(67/2-)                                                D   
-123BAX L XREF=B                                                                 
-123BA  G 1403      1                                                            
+123BA cL J$band assignment                                                      
+123BA  G 1403                                                                   
                                                                                 
-123BA    123LA EC DECAY                1991II02                  04NDS    200410
-123BA  H TYP=ERR$AUT=J. TULI$DAT=16-Jul-2007$COM=Fixed typo in comment$         
-123BA  H TYP=FUL$AUT=S. Ohya$CIT=NDS 102, 547 (2004)$CUT=1-Nov-2003$            
-123BA C  1991II02: 92MO(35CL,2P2N) E=180 MEV, ON-LINE MS, Ge, SI(LI), MEASURED  
-123BA2C  EG, CE, GG COIN, BG COIN, T1/2.                                        
-123BA C  1978BO32: 96RU,98RU(32S,XNYP) E=190 MEV, ON-LINE MS, SEMI G.           
-123BA C  THE DECAY SCHEME IS THAT PROPOSED BY 1991II02 ON THE BASIS OF ENERGY   
-123BA2C  SUMS AND GG COIN. THE DECAY SCHEME IS INCOMPLETE: INTENSITY IMBALANCES 
-123BA3C  SUGGEST SIGNIFICANT FEEDING TO BOTH THE PROPOSED 1/2+, 120.9 LEVEL     
-123BA4C  AND THE 7/2-, 92.5 LEVEL.                                              
-123BA cL E         E(levels) are based on a least-squares fit to E|g's.         
-123BA CG E$From 1991II02, THE EVALUATOR ASSIGNED AN UNCERTAINTY OF 0.1 KEV.     
-123BA CG RI$THE EVALUATOR ASSIGNED AN UNCERTAINTY OF 10%.                       
-123BA CG M$FROM EKC.                                                            
-123BA cL J$From adopted levels.                                                 
-123BA CG E(H)$EG=635.9 IN 1991II02 WAS CORRECTED BY THE EVALUATOR.              
-123BA CG           I(XK)/IG(92.5G)=4.0 8 (1978BO32).                            
-123BA CG           NO NORMALIZATION CAN BE OBTAINED.                            
-123BA CL BAND(D)   7/2(523) BAND                                                
-123BA CL BAND(E)   5/2(402) BAND                                                
-123BA CL BAND(F)   1/2(411) BAND                                                
+123BA    123LA EC DECAY                1991II02                  21NDS    202105
+123BA  H TYP=FUL$AUT=Jun Chen$CIT=NDS 174, 1 (2021)$CUT=15-Apr-2021$            
+123BA DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
+123BA c  1991Ii02: {+123}La source was produced via {+92}Mo({+35}Cl,2p2n)       
+123BA2c  reaction with E=180 MeV {+35}Cl beam from the tandem accelerator       
+123BA3c  facility in the Japan Atomic Energy Research Institute. Reaction       
+123BA4c  products were mass-separated and implanted into an aluminum-coated     
+123BA5c  Mylar tape. |g rays were detected with HPGe detectors and electrons    
+123BA6c  were detected with Si(Li) detectors and a plastic scintillator.        
+123BA7c  Measured E|g, I|g, E(ce), I(ce), |g|g-coin, |b|g-coin, |b|g(t). Deduced
+123BA8c  levels, J, |p, band structures, T{-1/2}, conversion coefficients, |g-  
+123BA9c  ray multipolarities.                                                   
+123BA c  1978Bo32: {+123}La source was produced via {+96,98}Ru({+32}S,xnyp)     
+123BA2c  reaction with E=190 MeV {+32}S beam from the U-300 heavy-ion cyclotron 
+123BA3c  of the JINR Laboratory of Nuclear Reactions at Dubna. Reaction products
+123BA4c  were separated using the on-line BEMS-2 facility. |g and x rays        
+123BA5c  were detected with a high-resolution Ge(Li) spectrometer and electrons 
+123BA6c  were detected with a plastic |b-counter. Measured E|g, I|g, E(x ray),  
+123BA7c  I(x ray), (x ray)|b-coin.                                              
+123BA c  Other: 1992Ic02, 1988GeZR                                              
+123BA c  The decay scheme is as proposed by 1991Ii02 on the basis of energy     
+123BA2c  sums and |g|g-coin. The decay scheme is considered incomplete since    
+123BA3c  intensity imbalances suggest significant unobserved feedings to both   
+123BA4c  the proposed 120.9, 1/2+ level and the 92.5, 7/2- level                
+123BA cG E,RI$From 1991Ii02, unless otherwise noted. Uncertainties are not given
+123BA2cG in 1991Ii02 and the evaluator has assigned an uncertainty of 0.3 keV   
+123BA3cG for E|g and 10% for I|g.                                               
+123BA cG E(H)$E|g=635.9 in 1991Ii02 was corrected by the evaluator.             
+123BA cG M$From Adopted Gammas. Arguments from 1991Ii02 based on measured       
+123BA2cG |a{-K}(exp) are given under comments. Conversion coefficients are not  
+123BA3cG explicitly given in 1991Ii02.                                          
+123BA cL E$From a least-squares fit to |g-ray energies.                         
+123BA cL J$From Adopted Levels                                                  
+123BA cL BAND(F)$1/2[411] band (1991Ii02)                                       
 123BA  N                       1.0                                              
 123BA PN                                                                     5  
-123LA  P 0.0                           17 S      3              6.95E+3   20    
-123BA  L 0.0         5/2(+)            2.7 M     4                          E   
-123BA  L      92.5010(7/2-)                                                 D   
-123BA  G 92.5      1 230       [E1]                     0.284                C  
-123BAS G KC=0.2421 $LC=0.0330 $MC=0.00673 $NC+=0.00174                          
-123BA  L     120.95 8(1/2+)            0.83 US   6                          F   
-123BA CL T$ FROM BG COIN (1991II02)                                             
-123BA  G 120.9     1  72       (E2)                     0.993                C  
-123BAS G KC=0.680 $LC=0.2464 $MC=0.0531 $NC+=0.01366                            
-123BA CG M$E2 or M1+E2 FROM EKC. M1 mixing was estimated to be 0 or very small  
-123BA2CG on the basis of Weisskopt hindrance factor (1991II02).                 
-123BA  L     153.61 7(3/2+)                                                 F   
-123BA  G 153.6     1 100     10M1,E2                                         C  
-123BA  L     169.01 6(7/2+)                                                 E   
-123BA  G 169.0     1 59                                                      C  
-123BA  L     202.3212(9/2-)                                                 D   
-123BA  G 109.8     1 71      7                                               C  
-123BA  L     328.00 6(5/2+)                                                 F   
-123BA  G 159.0     1 3.1     3                                               C  
-123BA  G 174.4     1 26      3 M1,E2                                         C  
-123BA  G 207.0     1 16      2                                               C  
-123BA  G 328.0     1 7.1     7                                               C  
-123BA  L     335.5212(11/2-)                                                D   
-123BA  G 133.2     1 16      2                                               C  
-123BA  G 243.1     1 5.1     5                                               C  
-123BA  L     374.22 8(9/2+)                                                 E   
-123BA  G 205.2     1 13      1                                               C  
-123BA  G 374.3     1 5.4     5                                               C  
-123BA  L     397.49 7(7/2+)                                                 F   
-123BA  G 69.5      1 4.9     5                                               C  
-123BA  G 228.5     1 4.2     4                                               C  
-123BA  G 243.9     1 66      7 (E2)                                          C  
-123BA CG M$M1,E2 FROM 123LA EC DECAY. EVALUATOR ASSUMING (E2) FROM SPIN VALUES  
-123BA  L     460.7015(9/2+)                                                     
-123BA  G 368.2     1 27      3                                               C  
-123BA  L     482.30 8                                                           
-123BA  G 313.3     1 2.2     2                                               C  
-123BA  G 482.3     1 12      1                                               C  
-123BA  L     564.2613                                                           
-123BA  G 361.9     1 34      3                                               C  
-123BA  G 471.8     1 16      2                                               C  
-123BA  L     582.2714(13/2-)                                                D   
-123BA  G 246.7     1 2.4     2                                               C  
-123BA  G 380.0     1 1.7     2                                               C  
-123BA  L     612.57 9(11/2+)                                                E   
-123BA  G 238.4     1 2.5     3                                               C  
-123BA  G 443.5     1 2.9     3                                               C  
-123BA  L     695.27 8(9/2+)                                                 F   
-123BA  G 297.8     1 2.4     2                                               C  
-123BA  G 367.2     1 6.4     6                                               C  
-123BA  G 526.3     1 1.5     2                                               C  
-123BA  L     721.1812                                                           
-123BA  G 385.8     1 6.2     6                                               C  
-123BA  G 518.8     1 4.3     4                                               C  
-123BA  G 628.6     1 4.3     4                                               C  
-123BA  L     790.8913(11/2+)                                                F   
-123BA  G 393.4     1 5.6     6                                               C  
-123BA  L     799.2113                                                           
-123BA  G 596.9     1 6.9     7                                               C  
-123BA  G 706.7     1 5.0     5                                               C  
-123BA  L    1090.9510                                                           
-123BA  G 693.5     1 56      6                                              HC  
-123BA  G 937.3     1 100     10                                              C  
+123LA  P 0.0                           16.3 S    3              7000      SY    
+123LA cP T$weighted average of 16.3 s {I3} (1992Ic02, |g(t)), 16 s {I1}         
+123LA2cP (1988GeZR, |g(t)), and 17 s {I3} (1978Bo32, x-ray(t)); adopted in      
+123LA3cP Adopted Levels of {+123}La                                             
+123LA cP QP$From 2021Wa16 with |DQ(|e)=200 (syst)                               
+123BA  L 0.0         5/2(+)            2.4 M     4                              
+123BA cL T$from Adopted Levels                                                  
+123BA  L 92.5       3(7/2-)                                                     
+123BA  G 92.5      3 230     23(E1)                     0.282 5              C  
+123BAS G  KC=0.241 4$LC=0.0330 6$MC=0.00676 12                                  
+123BAS G  NC=0.001434 24$OC=0.000210 4$PC=1.239E-5 21                           
+123BA cG E$other: 93 {I1} from 1978Bo32                                         
+123BA cG $I|g(92.5|g)/I(K x-ray)=0.25 {I5} (1978Bo32).                          
+123BA  L 120.95    23(1/2+)            0.83 US   6                          F   
+123BA cL T$from |b|g(t) in 1991Ii02                                             
+123BA  G 120.9     3  72       (E2)                     0.984 17             C  
+123BAS G  KC=0.674 11$LC=0.244 5$MC=0.0531 10                                   
+123BAS G  NC=0.01106 20$OC=0.00148 3$PC=3.23E-5 5                               
+123BA cG M$E2 or M1+E2 from |a{-K}(exp); M1 mixing was estimated to be 0 or very
+123BA2cG small on the basis of Weisskopt hindrance factor for the measured      
+123BA3cG T{-1/2} (1991Ii02).                                                    
+123BA  L 153.61    21(3/2+)                                                 F   
+123BA  G 153.6     3 100     10M1                                            C  
+123BA cG M$M1,E2 from |a{-K}(exp)                                               
+123BA  L 169.01    17(7/2+)                                                     
+123BA  G 169.0     3 59        (M1)                                          C  
+123BA  L 202.3      4(9/2-)                                                     
+123BA  G 109.8     3 71      7 (D+Q)                                         C  
+123BA  L 328.00    18(5/2+)                                                 F   
+123BA  G 159.0     3 3.1     3                                               C  
+123BA  G 174.4     3 26      3 M1,E2                                         C  
+123BA cG M$from |a{-K}(exp)                                                     
+123BA  G 207.0     3 16      2 Q                                             C  
+123BA  G 328.0     3 7.1     7                                               C  
+123BA  L 335.5      4(11/2-)                                                    
+123BA  G 133.2     3 16      2 (D+Q)                                         C  
+123BA  G 243.1     3 5.1     5 Q                                             C  
+123BA  L 374.22    22(9/2+)                                                     
+123BA  G 205.2     3 13      1 (D+Q)                                         C  
+123BA  G 374.3     3 5.4     5                                               C  
+123BA  L 397.49    21(7/2+)                                                 F   
+123BA  G 69.5      3 4.9     5                                               C  
+123BA  G 228.5     3 4.2     4                                               C  
+123BA  G 243.9     3 66      7 (E2)                                          C  
+123BA cG M$M1,E2 from |a{-K}(exp); E2 required by level scheme                  
+123BA  L 460.7      5                                                           
+123BA cL J$(9/2+) proposed in 1991Ii02                                          
+123BA  G 368.2     3 27      3                                               C  
+123BA  L 482.30    23                                                           
+123BA  G 313.3     3 2.2     2                                               C  
+123BA  G 482.3     3 12      1                                               C  
+123BA  L 564.3      4                                                           
+123BA  G 361.9     3 34      3                                               C  
+123BA  G 471.8     3 16      2                                               C  
+123BA  L 582.3      4(13/2-)                                                    
+123BA  G 246.7     3 2.4     2  (D+Q)                                        C  
+123BA  G 380.0     3 1.7     2                                               C  
+123BA  L 612.6      3(11/2+)                                                    
+123BA  G 238.4     3 2.5     3  (D+Q)                                        C  
+123BA  G 443.5     3 2.9     3  Q                                            C  
+123BA  L 695.27    23(9/2+)                                                 F   
+123BA  G 297.8     3 2.4     2                                               C  
+123BA  G 367.2     3 6.4     6                                               C  
+123BA  G 526.3     3 1.5     2                                               C  
+123BA  L 721.2      4 (7/2-,9/2,11/2-)                                          
+123BA  G 385.8     3 6.2     6                                               C  
+123BA  G 518.8     3 4.3     4                                               C  
+123BA  G 628.6     3 4.3     4                                               C  
+123BA  L 790.9      4(11/2+)                                                F   
+123BA  G 393.4     3 5.6     6  Q                                            C  
+123BA  L 799.2      4                                                           
+123BA  G 596.9     3 6.9     7                                               C  
+123BA  G 706.7     3 5.0     5                                               C  
+123BA  L 1091.0     3                                                           
+123BA  G 693.5     3 56      6                                              HC  
+123BA  G 937.3     3 100     10                                              C  
                                                                                 
-123BA    (HI,XNG)                      1988WY02,1979YO06         04NDS    200410
-123BA  H TYP=FUL$AUT=S. Ohya$CIT=NDS 102, 547 (2004)$CUT=1-Nov-2003$            
-123BA C  THE DECAY SCHEME COMBINES DATA FROM THE FOLLOWING:                     
-123BA C  1988WY02: 94MO(32S,2PNG) E=150,155 MEV; 74SE(52CR,2PNG) E=290 MEV;     
-123BA2C  RECOIL SEPARATOR; MEASURED EG, GG COIN, DETECTED BY Ge DETECTOR        
-123BA3C  ARRAY.                                                                 
-123BA C  1979YO06: 114SN(12C,3NG), E=52-63 MEV; MEASURED EG, IG GE(LI)          
-123BA2C  GG, GG(t) COIN, G-RAY ANISOTROPIES.                                    
-123BA cL E         E(levels) are based on a least-squares fit to E|g's.         
-123BA CL BAND(D,I)   7/2(523) BAND.                                             
-123BA CL BAND(E)   5/2(402) BAND.                                               
-123BA CL J$FROM ADOPTED LEVELS                                                  
-123BA CG E$EG WITHOUT RI ARE FROM 1988WY02; UNCERTAINTIES ESTIMATED BY THE      
-123BA2CG EVALUATOR TO BE 1 KEV. EG WITH RI ARE FROM 1979YO06; UNCERTAINTIES     
-123BA3CG ESTIMATED BY THE EVALUATOR TO BE 0.1% FOR RESOLVED LINES AND 0.8 KEV   
-123BA4CG FOR COMPOSITE LINES.                                                   
-123BA cG M$A{-2} from 1979Yo06. Evaluator assumed (D+Q) for negative A{-2}      
-123BA2cG transition                                                             
-123BA CG RI$ARBITRARY UNITS, RELATIVE TO RI(110.0G)=100 IN 114SN(12C,3NG),      
-123BA2CG E(12C)=57 MEV (125 DEG VALUES) (1979YO06). UNCERTAINTIES ESTIMATED TO  
-123BA3CG BE 25% FOR COMPOSITE LINES. RI WERE NOT GIVEN BY 1988WY02.             
-123BA CG E(H)$AUTHORS' VALUE OF 674 IS A MISPRINT.                              
-123BA CL E(I)$ORDER OF 1205 AND 1234 G'S IS NOT FIRMLY ESTABLISHED. THIS        
-123BA2CL LEVEL ENERGY COULD BE 9637.1.                                          
+123BA    94MO(32S,2PNG),74SE(52CR,2PNG)1988WY02                  21NDS    202105
+123BA  H TYP=FUL$AUT=Jun Chen$CIT=NDS 174, 1 (2021)$CUT=15-Apr-2021$            
+123BA c  1988Wy02: two measurements were performed at the Daresbury Nuclear     
+123BA2c  Structure Facility: In the measurement of {+92}Mo({+34}S,2pn|g), E=150 
+123BA3c  and 155 MeV {+32}S beam was incident on a {+94}Mo target. |g rays were 
+123BA4c  detected with the TESSA3 spectrometer. Measured |g|g-coin. In the      
+123BA5c  measurement of {+74}Se({+52}Cr,p2n|g), E=290 MeV {+52}Cr beam was      
+123BA6c  incident on a {+74}Se target. Reaction products were separated using   
+123BA7c  the Daresbury Recoil Separator and |g rays were detected with an array 
+123BA8c  of Ge detectors. Measured E|g. Deduced levels, J, |p, band structures. 
+123BA9c  Comparisons with self-consistent cranking calculations.                
+123BA c  Other (HI,xn|g) studies:                                               
+123BA c  1987JaZV: {+95}Mo({+31}P,2np|g) E=121 MeV.                             
+123BA c  1974CoZI: {+110}Cd({+16}O,3n|g) E=52-66 MeV.                           
+123BA cG E$From 1988Wy02. Values are read from Fig 1, unless otherwise noted.   
+123BA cG E(X)$Transitions are indicated in Fig 1 of 1988Wy02 with no E|g values 
+123BA2cG given. Values are from level energy differences.                       
+123BA cG E(I)$Order of 1205|g and 1234|g is not firmly established (1988Wy02).  
+123BA cL E$From a least-squares fit to |g-ray energies, assuming |DE|g=1 keV.   
+123BA cL E(I)$Order of 1205|g and 1234|g is not firmly established (1988Wy02).  
+123BA cL E(Y)$In 1988Wy02, energies of the 2106 level and the levels at 2816 and
+123BA2cL 3534 above it in band 3 are based on a 674|g to 1482 level as labeled  
+123BA3cL in Figure 1, but the level-energy difference of 2106 and 1482 is 624.  
+123BA4cL In a recent measurement of {+108}Cd({+19}F,3np|g) by 2016Ch30, a       
+123BA5cL 673.5|g is observed to feed the 1482 level. So the evaluator considers 
+123BA6cL that the energies of the three levels above from 1988Wy02 are misprint 
+123BA7cL instead of the 674|g being considered as a misprint in the previous    
+123BA8cL evaluation by 2004Oh11 and their energies and some E|g values from     
+123BA9cL level-energy differences have been revised here accordingly.           
+123BA cL J$From Adopted Levels, unless otherwise noted                          
+123BA cL J(P)$Proposed by 1988Wy02 based on band assignment                     
+123BA cL BAND(D)$Band 1, configuration=7/2[523], |a=-1/2.                       
+123BA cL BAND(d)$Band 2, configuration=7/2[523], |a=+1/2.                       
+123BA cL BAND(E)$Band 3, configuration=5/2[402], |a=+1/2.                       
+123BA cL BAND(e)$Band 4, configuration=5/2[402], |a=-1/2.                       
+123BA  L 0            5/2(+)                                                E   
+123BA  L 93.0      10(7/2-)                                                 D   
+123BA  G 93                                                                 X   
+123BA  L 169.0      8(7/2+)                                                 e   
+123BA  G 169                                                                X   
+123BA  L 203.0     13(9/2-)                                                 d   
+123BA  G 110                                                                X   
+123BA  L 336.0     13(11/2-)                                                D   
+123BA  G 133                                                                X   
+123BA  G 243                                                                    
+123BA  L 374.0      8(9/2+)                                                 E   
+123BA  G 205                                                                X   
+123BA  G 374                                                                    
+123BA  L 583.0     14(13/2-)                                                d   
+123BA  G 247                                                                X   
+123BA  G 380                                                                    
+123BA  L 612.0     10(11/2+)                                                e   
+123BA  G 238                                                                X   
+123BA  G 443                                                                    
+123BA  L 757.0     15(15/2-)                                                D   
+123BA  G 174                                                                X   
+123BA  G 421                                                                    
+123BA  L 878.0     11(13/2+)                                                E   
+123BA  G 266                                                                X   
+123BA  G 504                                                                    
+123BA  L 1137.0    15(17/2-)                                                d   
+123BA  G 380                                                                X   
+123BA  G 554                                                                    
+123BA  L 1172.0    12(15/2+)                                                e   
+123BA  G 294                                                                X   
+123BA  G 560                                                                    
+123BA  L 1326.0    16(19/2-)                                                D   
+123BA  G 189                                                                X   
+123BA  G 569                                                                    
+123BA  L 1482.0    13(17/2+)                                                E   
+123BA  G 310                                                                X   
+123BA  G 604                                                                    
+123BA  L 1819.0    13(19/2+)                                                e   
+123BA  G 337                                                                X   
+123BA  G 647                                                                    
+123BA  L 1831.0    17(21/2-)                                                d   
+123BA  G 505                                                                X   
+123BA  G 694                                                                    
+123BA  L 2019.0    17(23/2-)                                                D   
+123BA  G 188                                                                X   
+123BA  G 693                                                                    
+123BA  L 2156.0    14(21/2+)                                                E   
+123BAF L FLAG=Y                                                                 
+123BA  G 337                                                                X   
+123BA  G 674                                                                    
+123BA  L 2517.0    15(23/2+)                                                e   
+123BA  G 361                                                                X   
+123BA  G 698                                                                    
+123BA  L 2616.0    18(25/2-)                                                d   
+123BA  G 597                                                                X   
+123BA  G 785                                                                    
+123BA  L 2799.9    18(27/2-)                                                D   
+123BA  G 184                                                                X   
+123BA  G 781                                                                    
+123BA  L 2866.0    16(25/2+)                                                E   
+123BAF L FLAG=Y                                                                 
+123BA  G 349                                                                X   
+123BA  G 710                                                                    
+123BA  L 3243.0    18(27/2+)                                                e  ?
+123BAF L FLAG=P                                                                 
+123BA  G 726                                                                   ?
+123BA  L 3352.3    19(29/2-)                                                d   
+123BA  G 552                                                                X   
+123BA  G 736                                                                    
+123BA  L 3584.0    19(29/2+)                                                E  ?
+123BAF L FLAG=Y                                                                 
+123BA  G 718                                                                   ?
+123BA  L 3593.4    20(31/2-)                                                D   
+123BA  G 240                                                                X   
+123BA  G 794                                                                    
+123BA  L 4001.7    20(33/2-)                                                d   
+123BA  G 408                                                                X   
+123BA  G 650                                                                    
+123BA  L 4362.6    21(35/2-)                                                D   
+123BA  G 361                                                                X   
+123BA  G 769                                                                    
+123BA  L 4764.6    21(37/2-)                                                d   
+123BA  G 402                                                                X   
+123BA  G 763                                                                    
+123BA  L 5212.6    22(39/2-)                                                D   
+123BA  G 448                                                                X   
+123BA  G 850                                                                    
+123BA  L 5673.6    22(41/2-)                                                d   
+123BA  G 461                                                                X   
+123BA  G 909                                                                    
+123BA  L 6175.6    23(43/2-)                                                D   
+123BA  G 502                                                                X   
+123BA  G 963                                                                    
+123BA  L 6717.6    24(45/2-)                                                d   
+123BA  G 1044                                                                   
+123BA  L 7244.6    25(47/2-)                                                D   
+123BA  G 1069                                                                   
+123BA  L 7882       3(49/2-)                                                d   
+123BA  G 1164                                                                   
+123BA  L 8402       3(51/2-)                                                D   
+123BA  G 1157                                                                   
+123BA  L 9133       3(53/2-)                                                d  ?
+123BA  G 1251                                                                  ?
+123BA  L 9607       3(55/2-)                                                D  ?
+123BAF L FLAG=I                                                                 
+123BA  G 1205                                                               I  ?
+123BA  L 10841      3(59/2-)                                                D  ?
+123BAF L FLAG=I                                                                 
+123BA  G 1234                                                               I  ?
+123BA  L 12148      4(63/2-)                                                D   
+123BA  G 1307                                                                   
+123BA  L 13551      4(67/2-)                                                D   
+123BA  G 1403                                                                   
+                                                                                
+123BA    108CD(19F,3NPG)               2016CH30                  21NDS    202105
+123BA  H TYP=FUL$AUT=Jun Chen$CIT=NDS 174, 1 (2021)$CUT=15-Apr-2021$            
+123BA c  2016Ch30: E=90 MeV {+19}F beam was produced from the HI-13 Tandem      
+123BA2c  Accelerator at the China Institute of Atomic Energy (CIAE). Target     
+123BA3c  was 1.1 mg/cm{+2} {+108}Cd on a 14 mg/cm{+2} lead. The |g rays         
+123BA4c  were detected with 11 Compton-suppressed HPGe detectors and two        
+123BA5c  planar HPGe detectors. Measured E|g, I|g, |g|g-coin, DCO ratios.       
+123BA6c  Deduced high-spin levels, J|p, bands, configurations, B(E1)/B(E2)      
+123BA7c  ratios, and octupole correlations. Potential-energy surface            
+123BA8c  calculations. Comparisons with relativistic mean-field model, and      
+123BA9c  cluster model calculations.                                            
+123BA cG $DCO values are from e-mail reply of Oct 25, 2016 from one of          
+123BA2cG authors of 2016Ch30, C. Xu.                                            
+123BA cG $The DCO ratios are for gates on |DJ=2, quadrupole transitions.        
+123BA2cG Expected DCO ratios are >1.0 for |DJ=2, quadrupole transitions and     
+123BA3cG <0.80 for |DJ=1, dipole transitions. Mult=D+Q is assumed by the        
+123BA4cG evaluator for DCO values between 0.8 and 1.0.                          
+123BA cG E,RI$From e-mail reply of Oct 25, 2016 from C. Xu.                     
+123BA2cG Energy uncertainty is stated by the authors as 0.2-0.5 keV and is      
+123BA3cG assigned here to be 0.2 keV for |g rays with I|g|>20, and 0.5 keV for  
+123BA4cG I|g<20                                                                 
+123BA cG RI(X)$Uncertainty of 1.18 in the data sent by e-mail reply seems a     
+123BA2cG misprint and is assumed to be 1.8 here                                 
+123BA cG M$From 2016Ch30 based on measured DCO ratios and the authors' statement
+123BA2cG on expected DCO values for |DJ=2 quadrupole and |DJ=1 dipole           
+123BA3cG transitions.                                                           
+123BA cG M(Y)$The DCO ratio is too large to be consistent with |DJ=1, dipole    
+123BA2cG transition. Perhaps the transition is heavily mixed with quadrupole    
+123BA3cG radiation.                                                             
+123BA cL E$From a least-squares fit to |g-ray energies                          
+123BA cL J$From 2016Ch30, based on measured |g(DCO) and band structures.        
+123BA2cL See Adopted Levels for adopted assignments.                            
+123BA cL BAND(A)$Band 1, configuration=|ns{-1/2}, |a=+1/2                       
+123BA cL BAND(a)$Band 2, configuration=|ns{-1/2}, |a=-1/2                       
+123BA cL BAND(B)$Band 3, configuration=|n(d{-5/2}+g{-7/2}), |a=-1/2             
+123BA cL BAND(b)$Band 4, configuration=|n(d{-5/2}+g{-7/2}), |a=+1/2             
+123BA cL BAND(C)$Band 5, configuration=|nh{-11/2}, |a=-1/2                      
+123BA cL BAND(c)$Band 6, configuration=|nh{-11/2}, |a=+1/2                      
 123BA PN                                                                     5  
-123BA  L 0.0         5/2(+)                                                 E   
-123BA  L      92.70 9(7/2-)            40 NS     AP                         D   
-123BA cL T$From beam-|g coin (1979Yo06)                                         
-123BA  G 92.70     9 102     8 (D+Q)                                            
+123BA  L 0.0          5/2+                                                  b   
+123BA  L 92.5      2  7/2-                                                  C   
+123BA  G 92.5      2  66.2   14 D                                               
+123BA2 G DCO=0.60 12                                                            
+123BA  L 120.9      9 1/2+                                                  A   
+123BA  L 153.6      5 3/2+                                                  a   
+123BA  G 153.6     5  9.4    6  D                                               
+123BA2 G DCO=0.77 11                                                            
+123BA  L 169.0     2  7/2+                                                  B   
+123BA  G 169.0     2  48.9   8  D                                               
+123BA2 G DCO=0.61 6                                                             
+123BA  L 202.3     2  9/2-                                                  c   
+123BA  G 109.8     2  54     4  (D+Q)                                           
+123BA2 G DCO=0.85 4                                                             
+123BA  L 327.9      8 5/2+                                                  A   
+123BA  G 207.0     5  8.2    6  Q                                               
+123BA2 G DCO=1.72 16                                                            
+123BA  L 335.6     3  11/2-                                                 C   
+123BA  G 133.3     2  60     4  (D+Q)                                       Y   
+123BA2 G DCO=0.94 5                                                             
+123BA  G 243.1     5  19.2   16 Q                                               
+123BA2 G DCO=1.04 8                                                             
+123BA  L 374.2     2  9/2+                                                  b   
+123BA  G 205.2     2  34.2   18 (D+Q)                                           
+123BA2 G DCO=0.88 6                                                             
+123BA  G 374.2     5  18.2   4                                                  
+123BA  L 397.0      6 7/2+                                                  a   
+123BA  G 69.1      5                                                            
+123BA  G 243.4     2  23.3   12                                                 
+123BA2 G DCO=0.94 6                                                             
+123BA cG M$(D+Q) assumed from DCO value but |DJ=2                               
+123BA  L 582.3     3  13/2-                                                 c   
+123BA  G 246.7     2  39.2   24 (D+Q)                                       Y   
+123BA2 G DCO=1.03 10                                                            
+123BA  G 380.0     2  24.1   12                                                 
+123BA  L 611.9     2  11/2+                                                 B   
+123BA  G 237.7     2  25.6   14 (D+Q)                                       Y   
+123BA2 G DCO=0.96 10                                                            
+123BA  G 409.6     5  13     3                                                  
+123BA  G 442.9     2  27.3   16 Q                                               
+123BA2 G DCO=1.34 11                                                            
+123BA  L 695.1      9 9/2+                                                  A   
+123BA  G 367.2     5                                                            
+123BA  L 756.5      3 15/2-                                                 C   
+123BA  G 174.2     2  21.3   15 (D+Q)                                       Y   
+123BA2 G DCO=0.99 7                                                             
+123BA  G 420.9     2  96     5  Q                                               
+123BA2 G DCO=1.43 6                                                             
+123BA  L 790.3      6 11/2+                                                 a   
+123BA  G 393.3     2  42     4  Q                                               
+123BA2 G DCO=1.57 10                                                            
+123BA  L 877.6     3  13/2+                                                 b   
+123BA  G 265.7     5  12.1   9                                                  
+123BA  G 503.4     2  30.7   18 Q                                               
+123BA2 G DCO=1.00 6                                                             
+123BA  L 1136.5     3 17/2-                                                 c   
+123BA  G 380.0     2  22     4                                                  
+123BA2 G DCO=1.29 10                                                            
+123BA cG M$DCO consistent with Q but |DJ=1                                      
+123BA  G 554.2     2  35.9   25 (Q)                                             
+123BA2 G DCO=0.96 8                                                             
+123BA  L 1171.7    3  15/2+                                                 B   
+123BA  G 294.1     5  14.6   9                                                  
+123BA  G 559.8     2  47     3  Q                                               
+123BA2 G DCO=1.03 4                                                             
+123BA  G 589.4     5  6.0    14                                                 
+123BA  L 1307.9     6 15/2+                                                 a   
+123BA  G 517.6     2  33.5   17  Q                                              
+123BA2 G DCO=1.20 8                                                             
+123BA  L 1325.4     3 19/2-                                                 C   
+123BA  G 188.9     5                                                            
+123BA  G 568.9     2  100       Q                                               
+123BA2 G DCO=1.14 5                                                             
+123BA  L 1480.8     3 17/2+                                                 b   
+123BA  G 309.1     5  8.8    7                                                  
+123BA  G 603.2     2  33.2   20 Q                                               
+123BA2 G DCO=1.24 7                                                             
+123BA  L 1818.2     3 19/2+                                                 B   
+123BA  G 337.4     5                                                            
+123BA  G 646.5     2  49     3  Q                                               
+123BA2 G DCO=1.90 13                                                            
+123BA  L 1829.9     4 21/2-                                                 c   
+123BA  G 504.5     5  11.8   12                                                 
+123BA  G 693.4     5  16.4   18 (Q)                                         X   
+123BA2 G DCO=0.96 6                                                             
+123BA  L 1925.3     7 19/2+                                                 a   
+123BA  G 617.4     2  25.7   14  Q                                              
+123BA2 G DCO=1.46 11                                                            
+123BA  L 2017.9     3 23/2-                                                 C   
+123BA  G 188.0     5                                                            
+123BA  G 692.5     2  80     6  Q                                               
+123BA2 G DCO=1.93 9                                                             
+123BA  L 2154.3     3 21/2+                                                 b   
+123BA  G 336.1     5                                                            
+123BA  G 673.5     2  35     5  Q                                               
+123BA2 G DCO=1.87 10                                                            
+123BA  G 828.9     5  8.5    24                                                 
+123BA  L 2516.0     4 23/2+                                                 B   
+123BA  G 361.7     5                                                            
+123BA  G 686.1     5  6.0    19                                                 
+123BA  G 697.8     5  18.7   13 Q                                               
+123BA2 G DCO=1.08 5                                                             
+123BA  L 2612.0     9 23/2+                                                 a   
+123BA  G 686.7     5  19.9   12 Q                                               
+123BA2 G DCO=1.42 13                                                            
+123BA  L 2614.2     4 25/2-                                                 c   
+123BA  G 596.3     5                                                            
+123BA  G 784.3     5  11.9   18                                                 
+123BA  L 2797.9     4 27/2-                                                 C   
+123BA  G 183.7     5                                                            
+123BAL G FL=2614.2                                                              
+123BA  G 780.0     2  48     4  Q                                               
+123BA2 G DCO=1.32 8                                                             
+123BA  L 2863.7     3 25/2+                                                 b   
+123BA  G 709.4     2  25.2   16 Q                                               
+123BA2 G DCO=1.58 10                                                            
+123BA  G 845.8     2  26     4                                                  
+123BA  L 3189.4     5 27/2+                                                 B   
+123BA  G 575.2     5  8.0    17                                                 
+123BAL G FL=2614.2                                                              
+123BA  G 673.4     5  14.1   24 Q                                               
+123BA2 G DCO=1.76 16                                                            
+123BA  L 3340.1    10 (27/2+)                                               a   
+123BA  G 728.1     5  8.2    7                                                  
+123BAL G FL=2612.0                                                              
+123BA  L 3350.2     5 29/2-                                                 c   
+123BA  G 552.3     5                                                            
+123BA  G 736.0     5  8.9    11                                                 
+123BAL G FL=2614.2                                                              
+123BA  L 3591.3     6 31/2-                                                 C   
+123BA  G 793.4     5                                                            
+123BA  L 4000.6     7 33/2-                                                 c   
+123BA  G 650.4     5                                                            
+123BA  L 4360.2     8 35/2-                                                 C   
+123BA  G 768.9     5                                                            
+                                                                                
+123BA    114SN(12C,3NG)                1979YO06                  21NDS    202105
+123BA  H TYP=FUL$AUT=Jun Chen$CIT=NDS 174, 1 (2021)$CUT=15-Apr-2021$            
+123BA c  1979Yo06: E=52-63 MeV {+12}C beams were produced from the Grenoble     
+123BA2c  variable-energy cyclotron. Target was metallic tin 66.5% enriched in   
+123BA3c  {+114}Sn. |g rays were detected with Ge(Li) detectors. Measured E|g,   
+123BA4c  I|g, |g|g-coin, |g(t), |g(|q). Deduced levels, J, |p, T{-1/2},         
+123BA5c  |g-ray multipolarities. Systematics of neighboring nuclei.             
+123BA cG E,RI$From 1979Yo06, relative to I(110|g)=100. Uncertainties for E|g    
+123BA2cG are not explicitly given in 1979Yo06 and are assigned to be 0.1% for   
+123BA3cG resolved lines according to authors' statement and 1 keV for unresolved
+123BA4cG composite line estimated by the evaluator.                             
+123BA cG M$From |g(|q) in 1979Yo06. The evaluator assumed (D+Q) for transitions 
+123BA2cG with negative A{-2} values given under comment; large positive A{-2}   
+123BA3cG values are consistent with |DJ=2 while |DJ=0 also possible.            
+123BA cL E$From a least-squares fit to |g-ray energies                          
+123BA cL J$From Adopted Levels. Assignments are supported by |g(|q) in 1979Yo06 
+123BA2cL where available.                                                       
+123BA PN                                                                     5  
+123BA  L 0.0         5/2(+)                                                     
+123BA  L 92.70     10(7/2-)            40 NS     AP                             
+123BA cL T$from |g(t) in 1979Yo06                                               
+123BA  G 92.7      1 102     8 (D+Q)                                            
 123BA cG M$A{-2}=-0.20 {I5}                                                     
-123BA  L      169.3 7(7/2+)                                                 E   
-123BA  G 169.6     8 30      8                                                  
-123BA  L     202.7014(9/2-)                                                 D   
-123BA  G 110.0     1 100       (D+Q)                                            
+123BA  L 169.6     10(7/2+)                                                     
+123BA  G 169.6     10 30     AP                                                 
+123BA  L 202.70    15(9/2-)                                                     
+123BA  G 110.0     1 100     8 (D+Q)                                            
 123BA cG M$A{-2}=-0.41 {I7}                                                     
-123BA  L     335.9917(11/2-)                                                D   
-123BA  G 133.3     1 81      20                                                 
+123BA  L 335.9      8(11/2-)                                                    
+123BA  G 133.3     10 81     AP                                                 
 123BA cG M$A{-2}=-0.45 {I10} for composite line                                 
-123BA  G 243       1                                                            
-123BA  L      374.5 7(9/2+)                                                 E   
+123BA  L 374.9     11(9/2+)                                                     
 123BA  G 205.3     2 28      4 (D+Q)                                            
 123BA cG M$A{-2}=-0.54 {I16}                                                    
-123BA  G 374       1                                                            
-123BA  L      583.0 3(13/2-)                                                D   
-123BA  G 247.0     2 30      4 (D+Q)                                            
+123BA  L 582.9      8(13/2-)                                                    
+123BA  G 247.0     3 30      4 (D+Q)                                            
 123BA cG M$A{-2}=-0.73{I8}                                                      
-123BA  G 380.1     8 37      7                                              &   
-123BA cG M$A{-2}=0.04 {I10} for composite line                                  
-123BA  L      612.6 7(11/2+)                                                E   
-123BA  G 238.1     2 14      3 (D+Q)                                            
+123BA  G 380.1     10 37     7                                              &   
+123BA cG M$A{-2}=+0.04 {I10} for composite line                                 
+123BA  L 613.0     11(11/2+)                                                    
+123BA  G 238.1     3 14      3 (D+Q)                                            
 123BA cG M$A{-2}=-0.31 {I9}                                                     
-123BA  G 443       1                                                            
-123BA  L      757.1 6(15/2-)                                                D   
-123BA  G 174.4     8 23      6                                                  
-123BA  G 421.3     8 118     30                                                 
-123BA cG M$A{-2}=0.29 {I6} for composite line                                   
-123BA  L      878.4 9(13/2+)                                                E   
-123BA  G 266       1                                                            
-123BA  G 504       1                                                            
-123BA  L     1136.9 6(17/2-)                                                D   
-123BA  G 380.1     8 37      7                                              &   
+123BA  L 757.0     10(15/2-)                                                    
+123BA  G 174.4     10 23     AP                                                 
+123BA  G 421.3     10 118    AP                                                 
+123BA cG M$A{-2}=+0.29 {I6} for composite line                                  
+123BA  L 1136.8     9(17/2-)                                                    
+123BA  G 380.1     10 37     7                                              &   
 123BA  G 553.7     6 30      5                                                  
-123BA cG M$A{-2}=0.21 {I7}                                                      
-123BA  L     1173.010(15/2+)                                                E   
-123BA  G 294       1                                                            
-123BA  G 560       1                                                            
-123BA  L     1326.0 7(19/2-)                                                D   
-123BA  G 189.1     8 33      8                                                  
-123BA  G 569.0     6 72      11                                                 
-123BA cG M$A{-2}=0.20 {I6}                                                      
-123BA  L     1483.511(17/2+)                                                E   
-123BA  G 310       1                                                            
-123BA  G 604       1                                                            
-123BA  L     1820.312(19/2+)                                                E   
-123BA  G 337       1                                                            
-123BA  G 647       1                                                            
-123BA  L     1831.8 8(21/2-)                                                D   
-123BA  G 505       1                                                            
-123BA  G 694.7     8 55      14                                             &   
-123BA cG M$A{-2}=0.28 {I2} for composite line                                   
-123BA  L     2020.2 9(23/2-)                                                D   
-123BA  G 188       1                                                            
-123BA  G 694.7     8 55      14                                             &   
-123BA  L     2107.413(21/2+)                                                E   
-123BA  G 287       1                                                            
-123BA  G 624       1                                                        H   
-123BA  L     2518.414(23/2+)                                                E   
-123BA  G 411       1                                                            
-123BA  G 698       1                                                            
-123BA  L     2617.310(25/2-)                                                D   
-123BA  G 597       1                                                            
-123BA  G 785       1                                                            
-123BA  L     2801.411(27/2-)                                                D   
-123BA  G 184       1                                                            
-123BA  G 781.6     8 34      9                                                  
-123BA  L     2817.415(25/2+)                                                E   
-123BA  G 299       1                                                            
-123BA  G 710       1                                                            
-123BA  L 3243      1 (27/2+)                                                E  ?
-123BA  G 726       1                                                           ?
-123BA  L     3353.612(29/2-)                                                D   
-123BA  G 552       1                                                            
-123BA  G 736       1                                                            
-123BA  L 3534        (29/2+)                                                E  ?
-123BA  G 718       1                                                           ?
-123BA  L     3594.813(31/2-)                                                D   
-123BA  G 240       1                                                            
-123BA  G 794       1                                                            
-123BA  L     4003.113(33/2-)                                                D   
-123BA  G 408       1                                                            
-123BA  G 650       1                                                            
-123BA  L     4364.014(35/2-)                                                D   
-123BA  G 361       1                                                            
-123BA  G 769       1                                                            
-123BA  L     4766.115(37/2-)                                                D   
-123BA  G 402       1                                                            
-123BA  G 763       1                                                            
-123BA  L     5214.016(39/2-)                                                D   
-123BA  G 448       1                                                            
-123BA  G 850       1                                                            
-123BA  L     5675.016(41/2-)                                                D   
-123BA  G 461       1                                                            
-123BA  G 909       1                                                            
-123BA  L     6177.017(43/2-)                                                D   
-123BA  G 502       1                                                            
-123BA  G 963       1                                                            
-123BA  L     6719.119(45/2-)                                                D   
-123BA  G 1044      1                                                            
-123BA  L     7246.120(47/2-)                                                D   
-123BA  G 1069      1                                                            
-123BA  L     7883.122(49/2-)                                                D   
-123BA  G 1164      1                                                            
-123BA  L     8403.122(51/2-)                                                D   
-123BA  G 1157      1                                                            
-123BA  L 9133        (53/2-)                                                D  ?
-123BA  G 1251      1                                                           ?
-123BA  L     9608.124(55/2-)                                                I   
-123BA  G 1205      1                                                            
-123BA  L      10842 3(59/2-)                                                D   
-123BA  G 1234      1                                                            
-123BA  L      12149 3(63/2-)                                                D   
-123BA  G 1307      1                                                            
-123BA  L      13552 3(67/2-)                                                D   
-123BA  G 1403      1                                                            
+123BA cG M$A{-2}=+0.21 {I7}                                                     
+123BA  L 1326.0    11(19/2-)                                                    
+123BA  G 189.1     10 33     AP                                                 
+123BA  G 569.0     6  72     11                                                 
+123BA cG M$A{-2}=+0.20 {I6}                                                     
+123BA  L 1831.5    14(21/2-)                                                    
+123BA  G 694.7     10 55     AP                                             &   
+123BA cG M$A{-2}=+0.28 {I2} for composite line                                  
+123BA  L 2020.7    15(23/2-)                                                    
+123BA  G 694.7     10 55     AP                                             &   
+123BA  L 2801.3    18(27/2-)                                                    
+123BA  G 780.6     10 34     AP                                                 
                                                                                 
