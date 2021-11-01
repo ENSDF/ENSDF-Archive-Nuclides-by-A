@@ -1,752 +1,1015 @@
-203BI    ADOPTED LEVELS, GAMMAS                                  05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI  Q -4213     168855    202873    144.11E3  3     2012WA38                 
-203BI CQ Note: Current evaluation has used the following Q record               
-203BI  Q -4230     30 8878   30 2895   23 4090   40    2003AU03                 
-203BI CG E,RI,MR$From 203PO EC DECAY, unless otherwise specified.               
-203BI CG E(w),RI(w)$From 203TL(3HE,3NG).                                        
-203BI CG E(x),RI(x)$From 203TL(A,4NG).                                          
-203BI CG E(y),RI(y)$From 198PT(11B,6NG).                                        
-203BI CG E(z),RI(z)$From 203BI IT DECAY.                                        
-203BI CL E$From a least-squares fit to EG, unless otherwise specified.          
-203BI CL E(Y)$From 198PT(11B,6NG).                                              
-203BI CL J$From deduced transition multipolarities in                           
-203BI2CL 203PO EC DECAY, 203TL(3HE,3NG) and  203TL(A,4NG), and multiple decay   
-203BI3CL branches. Specific details are given with each level.                  
-203BI CL E(A)$CONF=(P,H9/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(J)$CONF=(P,H9/2,+1)(NU{+-6}){-2+}                                    
-203BI CL E(K)$Admixture between CONF=(P,H9/2,+1)(NU{+-6}){-3+} and              
-203BI2CL CONF=(P,H9/2,+1)(NU{+-6}){-4+}                                         
-203BI CL E(B)$CONF=(P,F7/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(C)$CONF=(P,S1/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(D)$CONF=(P,D3/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(E)$CONF=(P,D5/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(F)$CONF=(P,I13/2,+1)(NU{+-6}){-0+}                                   
-203BI CL E(G)$CONF=((P,H9/2,+1)(N,F5/2,-1)(N,I13/2,-1)) (NU{+-4})               
-203BI CL E(H)$CONF=((P,H9/2,+1)(N,I13/2,-2,12+)) (NU{+-4})                      
+203BI    ADOPTED LEVELS, GAMMAS                                  21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI  Q -4214     148845    192873    13 4110   30    2021WA16                 
+203BI cL E$From a least-squares fit to E|g, unless otherwise stated             
+203BI cL E(Y)$From {+198}Pt({+11}B,6n|g).                                       
+203BI cL J$From deduced transition multipolarities in                           
+203BI2cL {+203}Po |e decay, {+203}Tl({+3}He,3n|g) and {+203}Tl(|a,4n|g), and    
+203BI3cL multiple decay branches. Specific details are given with each level.   
+203BI CL E(A)$Configuration=|p(h{-9/2}{++1})                                    
+203BI CL E(J)$Dominant configuration=|p(h{-9/2}{++1})~#2{++}                    
+203BI cL E(K)$Dominant configuration=|p(h{-9/2}{++1})~#4{++}                    
+203BI cL E(B)$Dominant configuration=|p(f{-7/2}{++1})                           
+203BI cL E(D)$Dominant configuration=|p(d{-3/2}{++1})                           
+203BI cL E(E)$Dominant configuration=|p(d{-5/2}{++1})                           
+203BI cL E(F)$Dominant configuration=|p(i{-13/2}{++1})                          
+203BI cL E(G)$Configuration=|p(h{-9/2}{++1})~#                                  
+203BI2cL |n(f{-5/2}{+-1},i{-13/2}{+-1}){-4{+-}}                                 
+203BI cL E(H)$Configuration=|p(h{-9/2}{++1})~#|n(i{-13/2}{+-2})                 
+203BI cG E,RI,MR$From {+203}Po |e decay, unless otherwise stated                
+203BI cG E(w),RI(w)$From {+203}Tl({+3}He,3n|g).                                 
+203BI cG E(x),RI(x)$From {+203}Tl(|a,4n|g).                                     
+203BI cG E(y),RI(y)$From {+198}Pt({+11}B,6n|g).                                 
+203BI cG RI(z)$From {+203}Bi IT decay.                                          
 203BI  XA203BI IT DECAY                                                         
 203BI  XB203PO EC DECAY                                                         
 203BI  XD207AT A DECAY                                                          
 203BI  XE203TL(3HE,3NG)                                                         
 203BI  XF203TL(A,4NG)                                                           
 203BI  XC198PT(11B,6NG)                                                         
+203BI DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+203BI PN                                                                     6  
 203BI  L 0            9/2-             11.76 H   5                          A   
-203BIX L XREF=ABCDEF                                                            
-203BI2 L %EC+%B+=100 $MOMM1=-0.67 7 (1996Ca02,1997Ki15)                         
-203BI2 L MOME2=+4.017 13 (1996Ca02,1997Ki15)                                    
-203BI CL J$atomic beam, MOMM1, favored A-DECAY from the 207AT GS (JPI=9/2-)     
-203BI CL T$From 1960St21. Others: 11.5 H 10 (1958Fr53), 12.3 H 7 (1956St05)     
-203BI2CL and 12 H 1 (1950Ne77)                                                  
-203BI CL MOMM1$using gas cell laser spectroscopy                                
-203BI2CL technique; Others: -0.68 6 (1989RA17)                                  
-203BI CL MOME2$using gas cell laser spectroscopy                                
-203BI2CL technique; Others: +4.62 3 (1989RA17)                                  
-203BI CL $DAVRSQ(203,209)=2.77 7 (1995Ca11).                                    
-203BI  L     883.3716 11/2-                                                 J   
+203BIX L XREF=ABDEF                                                             
+203BI2 L %EC+%B+=100 $MOME2=-0.93 7 $MOMM1=+3.999 13                            
+203BI cL J$atomic beam (1959Li50), |p from |m                                   
+203BI cL T$From 1960St21. Others: 11.5 h {I10} (1958Fr53), 12.3 h {I7}          
+203BI2cL (1956St05) and 12 h {I1} (1950Ne77)                                    
+203BI cL MOMM1$Recommended in 2019StZV. |m=+4.017 {I13} in 1996Ca02 using the   
+203BI2cL gas cell laser spectroscopy technique                                  
+203BI cL MOME2$using gas cell laser spectroscopy technique (2001Bi23,2016St14); 
+203BI2cL Others: -0.67 {I7} (1996Ca02) and -0.68 {I6} (1959Li50)                
+203BI cL $|d<r{+2}>(203,209)=2.77 {I7} in relative units (1995Ca11).            
+203BI  L 883.35    16 11/2-                                                 J   
 203BI2 L XREF=BEF                                                               
-203BI CL J$883.4G M1+E2 to 9/2-.                                                
-203BI  G 883.4     2  100       M1+E2    -0.2           0.0272              x   
-203BI CG M$From G(THETA), EKC and K/L in 203TL(A,4NG) and 203TL(3HE,3NG).       
-203BI CG MR$From 203TL(3HE,3NG)                                                 
-203BIS G KC=0.0222 7$LC=0.00374 12                                              
-203BI  L     893.51 9  5/2-                                                 J   
+203BI cL J$883.4|g M1+E2 to 9/2-;                                               
+203BI2cL no direct feeding in {+203}Po |e decay (J|p=5/2-)                      
+203BI  G 883.4     2  100      M1+E2     -0.2          0.0258               x   
+203BIS G  KC=0.0211 3$LC=0.00355 5$MC=0.000832 12                               
+203BIS G  NC=0.000213 3$OC=4.35E-5 6$PC=5.19E-6 8                               
+203BI cG M$|a(K)exp=0.018, A{-2}=-0.55 {I2} in {+203}Tl(|a,4n|g) and            
+203BI2cG |a(K)exp=0.021, K/L=4.8, A{-2}=-0.40 {I13}, A{-4}=0.04 {I20} in        
+203BI3cG {+203}Tl({+3}He,3n|g).                                                 
+203BI cG MR$From |g(|q) in {+203}Tl({+3}He,3n|g) (1982Lo14)                     
+203BI  L 893.54     8  5/2-                                                 J   
 203BI2 L XREF=ABE                                                               
-203BI CL J$893.5G E2 to 9/2-.                                                   
-203BI  G 893.5     1  100       E2                                              
-203BI CG M$EKC in 203PO EC DECAY; EKC and G(THETA) in 203TL(3HE,3NG)            
-203BIS G CC=0.0088$KC=0.00690 21$LC=0.00145 5                                   
-203BI  L     908.63 8  7/2-                                                 J   
+203BI cL J$893.5|g E2 to 9/2-;                                                  
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 893.5     1  100      E2                      0.00873                  
+203BIS G  KC=0.00684 10$LC=0.001434 20$MC=0.000345 5                            
+203BIS G  NC=8.80E-5 13$OC=1.758E-5 25$PC=1.93E-6 3                             
+203BI cG M$|a(K)exp=0.0076 {I20} in {+203}Po |e decay (1972Al25);               
+203BI2cG |a(K)exp=0.006, A{-2}=0.01 {I40}, A{-4}=0.04 {I60} in                  
+203BIxcG {+203}Tl({+3}He,3n|g) (1982Lo14)                                       
+203BI  L 908.73     7  7/2-                                                 J   
 203BI2 L XREF=ABE                                                               
-203BI CL J$908.6G M1+E2 to 9/2-                                                 
-203BI  G 908.6     1  100       M1+E2     0.5    1      0.022512                
-203BI CG M$EKC and K/L in 203PO EC DECAY; EKC, K/L and G(THETA) in              
-203BI2CG 203TL(3HE,3NG)                                                         
-203BIS G KC=0.0183 10$LC=0.00313 14                                             
-203BI  L     932.5017 13/2-                                                 J   
+203BI cL J$908.6|g M1+E2 to 9/2-                                                
+203BI  G 908.6     1  100      M1+E2     0.96    20    0.0169 19                
+203BIS G  KC=0.0137 16$LC=0.00242 23$MC=0.00057 6                               
+203BIS G  NC=0.000146 14$OC=3.0E-5 3$PC=3.5E-6 4                                
+203BI cG M,MR$|a(K)exp=0.017 {I2} (1972Al25), |a(K)exp=0.013 {I1}, K/L=5        
+203BI2cG (1969Al10) in {+203}Po |e decay; Other: |a(K)exp=0.013, K/L=6.5,       
+203BI3cG A{-2}=-0.07 {I10}, A{-4}=0.36 {I15} in {+203}Tl({+3}He,3n|g) (1982Lo14)
+203BI  L 932.53    18 13/2-                                                 J   
 203BI2 L XREF=EF                                                                
-203BI CL J$932.5G E2 to 9/2-                                                    
-203BI  G 932.5     2  100       E2                                          x   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG); G(THETA) in  203TL(A,4NG).  
-203BIS G CC=0.00811$KC=0.00637 20$LC=0.00131 4                                  
-203BI  L    1090.95 7  7/2-                                                 B   
+203BI cL J$932.5|g E2 to 9/2-;                                                  
+203BI2cL no direct feeding in {+203}Po |e decay (J|p=5/2-)                      
+203BI  G 932.5     2  100      E2                      0.00802              x   
+203BIS G  KC=0.00632 9$LC=0.001296 19$MC=0.000311 5                             
+203BIS G  NC=7.94E-5 12$OC=1.587E-5 23$PC=1.753E-6 25                           
+203BI cG M$|a(K)exp=0.0064, K/L|<6, A{-2}=0.25 {I32}, A{-4}=0.004 {I50} in      
+203BI2cG {+203}Tl({+3}He,3n|g) (1982Lo14);                                      
+203BI3cG A{-2}=+0.21 {I2} in  {+203}Tl(|a,4n|g) (1983Hu15)                      
+203BI  L 1090.99    7  7/2-                                                 B   
 203BI2 L XREF=BE                                                                
-203BI CL J$182.3G M1 to 7/2-; 197.4G M1+E2 to 5/2-; 1090.9G M1+E2 to 9/2-.      
-203BI  G 182.3     1  0.6    3  M1                       1.93                   
-203BI CG M$EKC in 203PO EC DECAY.                                               
-203BIS G KC=1.57 5$LC=0.274 9$MC=0.0644 20$NC+=0.0216 7                         
-203BI  G 197.4     2  2.9    9  M1+E2    -0.3            1.46                   
-203BI CG M$From EKC in 203PO EC DECAY; ELC and G(THETA) in  203TL(3HE,3NG).     
-203BI CG MR$From 203TL(3HE,3NG)                                                 
-203BIS G KC=1.17 4$LC=0.219 7$MC=0.0521 16$NC+=0.0174 6                         
-203BI  G 1090.9    1  100    6 M1(+E2)    0.1    AP     0.0161AP                
-203BI CG M$From EKC in 203PO EC DECAY; EKC and G(THETA) in  203TL(3HE,3NG).     
-203BI CG MR$From 203TL(3HE,3NG)                                                 
-203BIS G KC AP 0.0132$LC AP 0.00220                                             
-203BI  L    1098.1212 1/2+             305 MS    5                          CM  
+203BI cL J$197.4|g M1+E2 to 5/2-, 1090.9|g M1+E2 to 9/2-.                       
+203BI  G 182.3     1  0.6    3 M1                      1.85                     
+203BIS G  KC=1.506 22$LC=0.262 4$MC=0.0617 9                                    
+203BIS G  NC=0.01579 23$OC=0.00323 5$PC=0.000384 6                              
+203BI cG M$|a(K)exp in {+203}Po |e decay.                                       
+203BI  G 197.4     2  2.9    9 M1+E2     -0.3          1.396                    
+203BIS G  KC=1.120 16$LC=0.211 3$MC=0.0500 8                                    
+203BIS G  NC=0.01279 19$OC=0.00259 4$PC=0.000300 5                              
+203BI cG M$|a(K)exp=1.9 {I2} (1972Al25); |a(K)exp=1.8 {I3} (1969Al10) in        
+203BI2cG {+203}Po |e decay; |a(L)exp|<0.3, A{-2}=0.1 {I6}, A{-4}=-0.0 {I8} in   
+203BIxcG {+203}Tl({+3}He,3n|g) (1982Lo14).                                      
+203BI cG MR$From {+203}Tl({+3}He,3n|g) (1982Lo14)                               
+203BI  G 1090.9    1  100    6 M1+E2     0.51    22    0.0134 14                
+203BIS G  KC=0.0110 12$LC=0.00186 17$MC=0.00043 4                               
+203BIS G  NC=0.000111 10$OC=2.27E-5 21$PC=2.7E-6 3                              
+203BI cG M,MR$From a(K)exp=0.011 {I1} in {+203}Po |e decay (1969Al10).          
+203BI2cG Others:  |a(K)exp=0.0019 {I6} in {+203}Po |e decay (1972Al25) and      
+203BI3cG |a(K)exp=0.012, A{-2}=-0.041 {I16}, A{-4}=0.03 {I3} in                 
+203BIxcG {+203}Tl({+3}He,3n|g) (1982Lo14).                                      
+203BI  L 1098.21    9 1/2+             305 MS    5                           M  
 203BI2 L XREF=ABE                                                               
 203BI2 L %IT=100                                                                
-203BI CL J$189.5G E3 to 7/2-; 204.7G M2(+E3) to 5/2-;1098.1G to 9/2-            
-203BI CL T$Weighted average from values of 311 MS 13 (189.5G), 320 MS 50        
-203BI2CL (204.7G), 290 MS 30 (893.5G) and 304 MS 5 (908.6G) from G(T) in        
-203BI3CL 203BI IT DECAY (1984Lo16). Other: T1/2 GE 3 US in 203TL(3HE,3NG).      
-203BI  G 189.5     2  100    4  E3                       5.61               z   
-203BI CG M$EKC in 203PO EC DECAY; ELC in 203TL(3HE,3NG)                         
-203BIS G KC=0.469 14$LC=3.75 12$MC=1.04 4$NC+=0.350 11                          
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BIB G BE3W=0.0257 20                                                         
-203BI  G 204.7     5  12     4  E3(+M2)   3.0    +25-8   4.09 20            z   
-203BI CG M$EKC  and K/L in 203PO EC DECAY; ELC and G(THETA) in 203TL(3HE,3NG)   
-203BIS G KC=0.8 3$LC=2.39 8$MC=0.65 3$NC+=0.220 11                              
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BIB G BM2W=1.4E-8 +21-14$BE3W=0.0016 7                                       
-203BI  G 1098.1    5  0.75   LE [M4]                    0.122               z  ?
-203BIS G KC=0.091 3$LC=0.0231 7                                                 
-203BI DG CC        M4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 90NE01)                
-203BIB G BM4W=0.004 4                                                           
-203BI  L    1123.8810  9/2-                                                     
+203BI cL J$189.5|g E3 to 7/2-; 204.7|g M2(+E3) to 5/2-                          
+203BI cL T$Weighted average of 311 ms {I13} (189.5|g(t)), 320 ms {I50}          
+203BI2cL (204.7|g(t)), 290 ms {I30} (893.5|g(t)) and 304 ms {I5} (908.6|g(t))   
+203BI3cL in 1984Lo16.                                                           
+203BI cL CONF$Dominant (99.9%) configuration=|p(s{-1/2}{++1})                   
+203BI2cL with small admixtures of configuration=|p(f{-7/2}){++1})~#|n(3{+-})    
+203BI3cL and configuration=|p(h{-9/2}){++1}~#|n(5{+-}) (1984Lo16).              
+203BI  G 189.5     1  100    9 E3                      5.63                 z   
+203BIS G  KC=0.473 7$LC=3.79 6$MC=1.050 15                                      
+203BIS G  NC=0.270 4$OC=0.0501 8$PC=0.00397 6                                   
+203BI cG M$|a(K)exp=0.49 {I5} (1972Al25), |a(K)exp=0.47 {I4} (1969Al10) in      
+203BI2cG {+203}Po |e decay; |a(L)exp=3.2 in {+203}Tl({+3}He,3n|g) (1982Lo14).   
+203BIB G BE3W=0.0254 9                                                          
+203BI  G 204.7     1  13     4 M2+E3     3.4     4     4.04   8             z   
+203BIS G  KC=0.74 9$LC=2.43 5$MC=0.668 12                                       
+203BIS G  NC=0.171 3$OC=0.0320 6$PC=0.00260 4                                   
+203BI cG M,MR$|a(K)exp=0.8 {I3} (1972Al25), |a(K)exp=0.75 {I6}, K/L=0.3         
+203BI2cG (1969Al10) in {+203}Po |e decay. Other: A{-2}=0.2 {I8}, A{-4}=-0.0 {I2}
+203BI3cG and |a(L)exp=0.43, but the latter value is inconsistent with the       
+203BI4cG assigned multipolarity in {+203}Tl({+3}He,3n|g) (1982Lo14)             
+203BIB G BM2W=1.16E-8 +47-38 $BE3W=0.0018 5                                     
+203BI  G 1098.1    5  0.10   LE[M4]                    0.1210               z  ?
+203BIS G  KC=0.0905 13$LC=0.0230 4$MC=0.00570 8                                 
+203BIS G  NC=0.001471 21$OC=0.000297 5$PC=3.35E-5 5                             
+203BI  L 1123.72    8  (7/2)-                                                   
 203BI2 L XREF=BE                                                                
-203BI CL J$214.8G M1+E2 to 7/2-; 240.4G M1+E2 to 11/2-; 1123.9G M1+E2 to 9/2-   
-203BI  G 214.8     5  84     LE M1+E2                    0.8   5            w   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG)                              
-203BIS G KC=0.6 5$LC=0.165 8$MC=0.0408 3$NC+=0.0136                             
-203BI  G 240.4     5  29        M1+E2                    0.6   4            w   
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG)                                   
-203BIS G KC=0.4 3$LC=0.112 14$MC=0.0277 20$NC+=0.0092 7                         
-203BI  G 1123.9    1  100       M1+E2                   0.010  5                
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG)                                   
-203BIS G KC=0.008 4$LC=0.0015 6                                                 
-203BI  L    1231.2120  9/2-                                                     
-203BI2 L XREF=BE                                                                
-203BI CL J$140.2G M1+E2 to 7/2-; 348.2G M1+E2 to 11/2-                          
-203BI  G 140.2     2  75     8  M1+E2                    2.9  12            w   
-203BI CG M$ELC and G(THETA) in 203TL(3HE,3NG)                                   
-203BIS G KC=1.8 15$LC=0.79 22$MC=0.20 7$NC+=0.067 22                            
-203BI  G 348.2     5  100    10 M1+E2                    0.20 13            w   
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG)                                   
-203BIS G KC=0.16 11$LC=0.035 11$MC=0.0084 23$NC+=0.0028 8                       
-203BI  L    1247.7919 15/2-                                                 K   
+203BI cL J$214.8|g M1+E2 to 7/2-, 240.4|g (E2) to 11/2-;                        
+203BI2cL strong direct feeding in {+203}Po |e decay (J|p=5/2-).                 
+203BI3cL Note, that J|p=9/2- was assigned in {+203}Tl({+3}He,3n|g).             
+203BI  G 214.8     1  100    8 M1+E2     3.9     1     0.401  7                 
+203BIS G  KC=0.193 4$LC=0.1557 22$MC=0.0405 6                                   
+203BIS G  NC=0.01032 15$OC=0.00194 3$PC=0.0001653 24                            
+203BI cG M,MR$|a(K)exp=0.21 {I2} (1972Al25), |a(K)exp=0.18 {I2}, K/L=1.2        
+203BI2cG (1969Al10) in {+203}Po |e decay. Other: |a(K)exp|<0.43, K/L|?4.3,      
+203BI3cG A{-2}=0.06 {I40}, A{-4}=0.1 {I6} in {+203}Tl({+3}He,3n|g) (1982Lo14)   
+203BI  G 240.4     5  3.3    4 (E2)                    0.241                w   
+203BIS G  KC=0.1101 17$LC=0.0975 16$MC=0.0255 5                                 
+203BIS G  NC=0.00648 11$OC=0.001217 20$PC=0.0001027 17                          
+203BI cG RI$From I|g(240|g)/I|g(1124|g)=0.29 in {+203}Tl({+3}He,3n|g) (1982Lo14)
+203BI cG M$|a(K)exp=0.34 in {+203}Tl({+3}He,3n|g) (1982Lo14). Note, that value  
+203BI2cG is also consistent with Mult=M1+E2 with |d=1.24 {I+20-17}, but the     
+203BI3cG decay scheme requires Mult=E2                                          
+203BI  G 1123.9    1  11.2   12M1+E2     3.6     8     0.0062 4                 
+203BIS G  KC=0.0050 3$LC=0.00093 5$MC=0.000220 11                               
+203BIS G  NC=5.6E-5 3$OC=1.13E-5 6$PC=1.29E-6 8$IPC=4.05E-7 16                  
+203BI cG M$|a(K)exp=0.005. Other: A{-2}=0.2 {I7}, A{-4}=0.15 {I11}              
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1231.4     4  9/2-                                                     
+203BI2 L XREF=E                                                                 
+203BI cL J$140.2|g M1+E2 to 7/2-; 348.2|g M1+E2 to 11/2-                        
+203BI  G 140.2     5  75       M1(+E2)                 3.89   7             w   
+203BIS G  KC=3.16 6$LC=0.553 10$MC=0.1302 23                                    
+203BIS G  NC=0.0333 6$OC=0.00681 12$PC=0.000810 14                              
+203BI cG M$|a(L)exp=0.50, A{-2}=-0.02 {I9}, A{-4}=0.18 {I14}                    
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  G 348.2     5  100      M1(+E2)                 0.309                w   
+203BIS G  KC=0.252 4$LC=0.0435 7$MC=0.01020 15                                  
+203BIS G  NC=0.00261 4$OC=0.000533 8$PC=6.35E-5 10                              
+203BI cG M$|a(K)exp=0.04, A{-2}=-0.05 {I33}, A{-4}=0.3 {I4}                     
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1247.85   21 15/2-                                                 K   
 203BI2 L XREF=EF                                                                
-203BI CL J$315.3G M1+E2 to 13/2-; 364.4G to 11/2-.                              
-203BI  G 315.3     2  100    10 M1+E2    -0.07          0.421               x   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG); EKC and G(THETA) in         
-203BI2CG 203TL(A,4NG).                                                          
-203BI CG MR$From  203TL(3HE,3NG).                                               
-203BIS G KC=0.343 11$LC=0.0595 18$MC=0.0139 5$NC+=0.00465 14                    
-203BI  G 364.4     2  7      AP                                             w   
-203BI  L    1248.5524 13/2-                                                 K   
+203BI cL J$315.3|g M1+E2 to 13/2-; 364.4|g to 11/2-.                            
+203BI  G 315.3     2  100      M1+E2     -0.07         0.404                x   
+203BIS G  KC=0.329 5$LC=0.0569 8$MC=0.01337 19                                  
+203BIS G  NC=0.00342 5$OC=0.000699 10$PC=8.31E-5 12                             
+203BI cG M$|a(K)exp=0.37, K/L=5.3, A{-2}=-0.25 {I22}, A{-4}=-0.4 {I4} in        
+203BI2cG {+203}Tl({+3}He,3n|g) (1982Lo14); |a(K)exp=0.47, A{-2}=-0.37 {I1} in   
+203BI3cG {+203}Tl(|a,4n|g) (1983Hu15).                                          
+203BI cG MR$From {+203}Tl({+3}He,3n|g) (1982Lo14).                              
+203BI  G 364.4     5  7      AP                                             w   
+203BI  L 1248.53   21 13/2-                                                 K   
 203BI2 L XREF=EF                                                                
-203BI CL J$G(THETA) in (A,4NG), M1 to 11/2-                                     
-203BI  G 365.2     5  100    10 M1                      0.284               w   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG)                              
-203BIS G KC=0.231 7$LC=0.0399 12$MC=0.0093 3$NC+=0.00312 10                     
-203BI  G 1248.6    5  19     5  E2                                          w   
-203BI CG M$EKC, and G(THETA) in 203TL(3HE,3NG)                                  
-203BIS G CC=0.00463$KC=0.00372 12$LC=0.00068 2                                  
-203BI  L    1277.2117 (7/2,9/2)-                                                
-203BI2 L XREF=E                                                                 
-203BI CL J$186.5G (M1+E2) to 7/2-; 1277.5G (M1+E2) to 9/2-                      
-203BI  G 186.5     3  100    10 (M1+E2)                  1.2   7            w   
-203BI CG M$G(THETA) in 203TL(3HE,3NG)                                           
-203BIS G KC=0.8 7$LC=0.272 15$MC=0.068 8$NC+=0.0226 24                          
-203BI  G 1277.1    2   23    LE (M1+E2)                 0.008  4                
-203BI CG M$EKC in 203TL(3HE,3NG)                                                
-203BIS G KC=0.006 3$LC=0.0011 5                                                 
-203BI  L     1299.1 5 (7/2,9/2,11/2)-                                           
-203BI2 L XREF=E                                                                 
-203BI CL J$175.2G (M1+E2) to 9/2-.                                              
-203BI  G 175.2     5  100       (M1+E2)                  1.4   8            w   
-203BI CG M$G(THETA) in 203TL(3HE,3NG)                                           
-203BIS G KC=1.0 8$LC=0.34 4$MC=0.085 14$NC+=0.028 5                             
-203BI  L    1312.9311  3/2+            410 PS    30                         D   
+203BI cL J$|g(|q) in (|a,4n|g), M1 to 11/2-                                     
+203BI  G 365.2     2  100      M1                      0.272                    
+203BIS G  KC=0.222 4$LC=0.0382 6$MC=0.00896 13                                  
+203BIS G  NC=0.00229 4$OC=0.000468 7$PC=5.58E-5 8                               
+203BI cG E$From {+203}Tl(|a,4n|g)                                               
+203BI cG RI$From {+203}Tl({+3}He,3n|g)                                          
+203BI cG M$|a(K)exp=0.21, A{-2}=-0.26 {I2} in {+203}Tl(|a,4n|g) (1983Hu15).     
+203BI2cG |a(K)exp=0.26, K/L=6.5, A{-2}=-0.20 {I45}, A{-4}=0.1 {I6} in           
+203BI3cG  {+203}Tl({+3}He,3n|g) (1982Lo14)                                      
+203BI  G 1248.6    5  19       E2                      0.00459              w   
+203BIS G  KC=0.00369 6$LC=0.000675 10$MC=0.0001598 23                           
+203BIS G  NC=4.08E-5 6$OC=8.23E-6 12$PC=9.39E-7 14$IPC=8.61E-6 14               
+203BI cG M$|a(K)exp=0.004, A{-2}=0.60 {I11}, A{-4}=-0.14 {I16}                  
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1277.16   19 (7/2)-                                                    
 203BI2 L XREF=BE                                                                
-203BI CL J$214.8G M1+E2 to 1/2+; 419.3G E1 to 5/2-.                             
-203BI CL T$From 203PO EC (1986Be07)                                             
-203BI  G 214.8     1  100    8  M1+E2     3.6    +13-6   0.42  3                
-203BI CG M$EKC  and K/L in 203PO EC DECAY                                       
-203BI CG MR$From 203PO EC DECAY.                                                
-203BIS G KC=0.20 3$LC=0.158 1$MC=0.0411$NC+=0.0136                              
-203BIB G BM1W=0.00024 17$BE2W=25 4                                              
-203BI  G 419.3     1  16.9   15 E1                      0.0145                  
-203BIB G BE1W=6.9E-7 10                                                         
-203BI CG M$EKC in 203PO EC DECAY                                                
-203BIS G KC=0.0119 4$LC=0.00197 6$MC=0.00046 1$NC+=0.00015 1                    
-203BI  L    1352.83 8 (7/2-)                                                    
-203BI2 L XREF=BE                                                                
-203BI CL J$261.8G (M1+E2) to 7/2-; 1352.8G (M1+E2) to 9/2-                      
-203BI  G 261.8     1  84     AP (M1+E2)                  0.4   3                
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG)                              
-203BIS G KC=0.33 25$LC=0.085 15$MC=0.021 3$NC+=0.0069 9                         
-203BI  G 1352.9    1  100    12 (M1+E2)                                         
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG)                                   
-203BIS G CC=0.007 3$KC=0.0055 23$LC=0.0009 4                                    
-203BI  L     1408.8 6 13/2-                                                     
+203BI cL J$186.5|g M1(+E2) to 7/2-; 1277.5|g M1(+E2) to 9/2-;                   
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 186.5     5  100      M1(+E2)   1.5     LT    1.3    4             w   
+203BIS G  KC=1.0 5$LC=0.258 14$MC=0.064 6                                       
+203BIS G  NC=0.0162 15$OC=0.00320 18$PC=0.00033 3                               
+203BI cG M,MR$A{-2}=-0.21 {I34}, A{-4}=-0.4 {I5}, |a(L)exp=1.2, but the latter  
+203BI2cG value is too high for the proposed multipolarity,                      
+203BI3cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  G 1277.1    2   23      M1(+E2)   1.6     LT    0.0082 22                
+203BIS G  KC=0.0067 18$LC=0.0011 3$MC=0.00026 7                                 
+203BIS G  NC=6.7E-5 17$OC=1.4E-5 4$PC=1.6E-6 5$IPC=1.9E-5 4                     
+203BI cG M,MR$|a(K)exp=0.012 in {+203}Tl({+3}He,3n|g) (1982Lo14)                
+203BI  L 1298.9     5 (7/2,9/2,11/2)-                                           
 203BI2 L XREF=E                                                                 
-203BI CL J$161.0G M1(+E2) to 15/2-.                                             
-203BI  G  161.0    5   100      M1(+E2)                  1.9   9            w   
-203BI2 G FL=1247.79                                                             
-203BI CG M$From ELC and G(THETA) in 203TL(3HE,3NG).                             
-203BIS G KC=1.3 10$LC=0.47 8$MC=0.12 3$NC+=0.039 9                              
+203BI cL J$175.2|g M1(+E2) to 9/2-.                                             
+203BI  G 175.2     5  100      M1(+E2)                 2.07   4             w   
+203BIS G  KC=1.68 3$LC=0.294 5$MC=0.0690 12                                     
+203BIS G  NC=0.0177 3$OC=0.00361 6$PC=0.000430 7                                
+203BI cG M$A{-2}=-0.14 {I12}, A{-4}=-0.21 {I20}, |a(L)exp=1.0, but the latter   
+203BI2cG value is too high for the proposed multipolarity,                      
+203BI3cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1312.98    9  3/2+            410 PS    30                         D   
+203BI2 L XREF=BE                                                                
+203BI cL J$214.8|g M1+E2 to 1/2+; 419.3|g E1 to 5/2-.                           
+203BI cL T$From 175ce(K)-215ce(K)(|Dt) in {+203}Po |e decay (1986Be07)          
+203BI  G 214.8     1  100    8 M1+E2     3.6     +10-6 0.409  24                
+203BIS G  KC=0.201 24$LC=0.1558 23$MC=0.0405 6                                  
+203BIS G  NC=0.01032 15$OC=0.00194 3$PC=0.000166 4                              
+203BI CG M,MR$|a(K)exp=0.21 {I2} (1972Al25). Other: |a(K)exp=0.18 {I2},         
+203BI2cG K/L=1.2 (1969Al10) in {+203}Po |e decay                                
+203BIB G BM1W=2.5E-4 +10-9 $BE2W=25.1 21                                        
+203BI  G 419.3     1  16.9   15E1                      0.01439                  
+203BIB G BE1W=6.9E-7 +10-9                                                      
+203BIS G  KC=0.01183 17$LC=0.00196 3$MC=0.000457 7                              
+203BIS G  NC=0.0001160 17$OC=2.33E-5 4$PC=2.63E-6 4                             
+203BI cG M$|a(K)exp|<0.012. (1972Al25), |a(K)exp=0.008 {I5} (1969Al10)          
+203BI2cG in {+203}Po |e decay                                                   
+203BI  L 1352.85    8  7/2-                                                     
+203BI2 L XREF=BE                                                                
+203BI cL J$261.8|g M1+E2 to 7/2-; 1352.8|g M1  to 9/2-;                         
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 261.8     1  84     28M1+E2     1.6     3     0.32   5                 
+203BIS G  KC=0.22 5$LC=0.077 3$MC=0.0192 5                                      
+203BIS G  NC=0.00491 13$OC=0.00095 3$PC=9.2E-5 6                                
+203BI cG M,MR$|a(K)exp=1.53, K/L=2.7, A{-2}=-0.1 {I3}, A{-4}=-0.4 {I5} in       
+203BI2cG {+203}Tl({+3}He,3n|g) (1982Lo14)                                       
+203BI  G 1352.9    1  100    12M1                      0.00890                  
+203BIS G  KC=0.00728 11$LC=0.001205 17$MC=0.000282 4                            
+203BIS G  NC=7.20E-5 10$OC=1.473E-5 21$PC=1.764E-6 25$IPC=4.48E-5 7             
+203BI cG M$|a(K)exp=0.0022, A{-2}=0.08 {I2}, A{-4}=0.04 {I10} in                
+203BI2cG {+203}Tl({+3}He,3n|g) (1982Lo14)                                       
+203BI  L 1408.9     6 13/2-                                                     
+203BI2 L XREF=E                                                                 
+203BI cL J$161.0|g M1(+E2) to 15/2-.                                            
+203BI  G 161.0     5   100     M1(+E2)   -0.25         2.53   5             w   
+203BI2 G FL=1247.85                                                             
+203BIS G  KC=2.03 4$LC=0.383 7$MC=0.0909 16                                     
+203BIS G  NC=0.0232 4$OC=0.00471 8$PC=0.000545 10                               
+203BI cG M,MR$|a(L)exp|?0.36, A{-2}=-0.42 {I16}, A{-4}=-0.10 {I26}              
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
 203BI  L     1479.3 5 (5/2-,7/2-,9/2-)                                          
 203BI2 L XREF=E                                                                 
-203BI CL J$126.5G M1(+E2) to 7/2-.                                              
-203BI  G 126.5     5 100        M1(+E2)                  4.0  15            w   
-203BI CG M$From G(THETA) in 203TL(3HE,3NG).                                     
-203BIS G KC=2.4 20$LC=1.2 5$MC=0.30 12$NC+=0.10 4                               
-203BI  L     1484.1 6 (13/2)-                                                   
+203BI cL J$126.5|g M1(+E2) to 7/2-.                                             
+203BI  G 126.5     5 100       M1(+E2)                 5.21   10            w   
+203BIS G  KC=4.24 8$LC=0.743 14$MC=0.175 4                                      
+203BIS G  NC=0.0447 8$OC=0.00914 17$PC=0.001087 20                              
+203BI cG M$A{-2}=-0.14 {I3}, A{-4}=-0.3 {I4} in {+203}Tl({+3}He,3n|g) (1982Lo14)
+203BI  L 1483.4     6 (13/2)-                                                   
 203BI2 L XREF=E                                                                 
-203BI CL J$235.5G M1+E2 to 13/2-                                                
-203BI  G  235.5    5  100       M1+E2                    0.6   4            w   
-203BI2 G FL=1247.79                                                             
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG)                              
-203BIS G KC=0.4 4$LC=0.120 13$MC=0.0297 17$NC+=0.0099 6                         
-203BI  L    1488.1312  5/2+                                                 E   
+203BI cL J$235.5|g M1+E2 to 13/2-                                               
+203BI  G 235.5     5  100      M1(+E2)                 0.904  14            w   
+203BI2 G FL=1247.85                                                             
+203BIS G  KC=0.737 12$LC=0.1279 20$MC=0.0301 5                                  
+203BIS G  NC=0.00769 12$OC=0.001571 24$PC=0.000187 3                            
+203BI cG M$|a(K)exp=0.65, K/L|>1.3, A{-2}=-0.4 {I9}, A{-4}=-0.5 {I2}            
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1488.14   10  5/2+                                                 E   
 203BI2 L XREF=B                                                                 
-203BI CL J$175.2G M1 to 3/2+;389.9G E2 to 1/2+                                  
-203BI  G 175.2     1  100     9 M1                       2.16                   
-203BI CG M$EKC  and K/L in 203PO EC DECAY                                       
-203BIS G KC=1.76 6$LC=0.307 10$MC=0.0721 22$NC+=0.0242 8                        
-203BI  G 389.9     2  37     4  E2                      0.0582                  
-203BI CG M$EKC in 203PO EC DECAY                                                
-203BIS G KC=0.0368 11$LC=0.0160 5$MC=0.00406 13$NC+=0.00134 4                   
-203BI  L     1494.4 6 (15/2-)                                                   
+203BI cL J$175.2|g M1(+E2) to 3/2+; 389.9|g E2 to 1/2+                          
+203BI  G 175.2     1  100     9M1(+E2)   0.2     2     2.02   14                
+203BIS G  KC=1.63 15$LC=0.296 9$MC=0.070 3                                      
+203BIS G  NC=0.0179 8$OC=0.00365 12$PC=0.000427 9                               
+203BI cG M,MR$|a(K)exp=1.9 {I2} (1972Al25). Others: |a(K)exp=1.6 {I1}, K/L=5    
+203BI2cG (1969Al10). All data are from {+203}Po |e decay                        
+203BI  G 389.9     2  37     4 E2                      0.0575                   
+203BIS G  KC=0.0366 6$LC=0.01575 23$MC=0.00400 6                                
+203BIS G  NC=0.001020 15$OC=0.000196 3$PC=1.83E-5 3                             
+203BI cG M$|a(K)exp=0.048 {I11} (1972Al25). Others: |a(K)exp=0.034 {I11}        
+203BI2cG (1969Al10). All data from {+203}Po |e decay                            
+203BI  L 1494.5     6 (15/2-)                                                   
 203BI2 L XREF=E                                                                 
-203BI CL J$246.6G M1(+E2) to 15/2-                                              
-203BI  G 246.6     5  100       M1(+E2)                  0.5   3            w   
-203BI2 G FL=1247.79                                                             
-203BI CG M$EKC in 203TL(3HE,3NG)                                                
-203BIS G KC=0.4 3$LC=0.103 14$MC=0.0254 22$NC+=0.0084 8                         
-203BI  L    1499.0923 (17/2-)                                                   
+203BI cL J$246.6|g (M1) to 15/2-                                                
+203BI  G 246.6     5  100      (M1)                    0.796                w   
+203BI2 G FL=1247.85                                                             
+203BIS G  KC=0.649 10$LC=0.1125 17$MC=0.0264 4                                  
+203BIS G  NC=0.00676 11$OC=0.001382 21$PC=0.0001645 25                          
+203BI cG M$|a(K)exp|<1.1 in {+203}Tl({+3}He,3n|g) (1982Lo14)                    
+203BI  L 1499.04   24 (17/2-)                                                   
 203BI2 L XREF=EF                                                                
-203BI CL J$250.5G to 13/2-;251.4G to 15/2-.                                     
-203BI  G 250.5     2  100    20                         0.2142                  
+203BI cL J$250.5|g to 13/2-; 251.4|g to 15/2-.                                  
+203BI  G 250.5     2  100                               0.2142                  
+203BI cG E$From {+203}Tl(|a,4n|g)                                               
+203BI cG RI$From {+203}Tl({+3}He,3n|g)                                          
 203BIS G KC=0.1015 $LC=0.0838 $MC=0.02178 $NC+=0.00720                          
-203BI  G 251.4     2  34     7                          0.788                   
+203BI  G 251.4     2  35                                0.788                   
+203BI2 G FL=1247.85                                                             
+203BI cG E$From {+203}Tl(|a,4n|g)                                               
+203BI cG RI$From {+203}Tl({+3}He,3n|g)                                          
 203BIS G KC=0.642 $LC=0.1111 $MC=0.0261 $NC+=0.00872                            
 203BI  L     1561.1 6  13/2+                                                F   
 203BI2 L XREF=E                                                                 
-203BI CL J$677.7G E1 to 11/2-.                                                  
-203BI  G 677.7     5  100       E1                                          w   
-203BI CG M$EKC  and G(THETA) in 203TL(3HE,3NG)                                  
-203BIS G CC=0.00541$KC=0.00447 14$LC=0.00071 2                                  
-203BI  L     1575.5 6 (17/2-)                                                   
+203BI cL J$677.7|g E1 to 11/2-.                                                 
+203BI  G 677.7     5  100      E1                      0.00538              w   
+203BIS G  KC=0.00446 7$LC=0.000706 10$MC=0.0001640 23                           
+203BIS G  NC=4.17E-5 6$OC=8.44E-6 12$PC=9.77E-7 14                              
+203BI cG M$|a(K)exp=0.001, A{-2}=-0.16 {I42}, A{-4}=0.1 {I8}                    
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1575.6     6 (17/2)-                                                   
 203BI2 L XREF=E                                                                 
-203BI CL J$327.7G M1+E2 to 15/2-                                                
-203BI  G 327.7     5  100       M1+E2     -0.05         0.380               w   
-203BI2 G FL=1247.79                                                             
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG)                              
-203BI CG MR$From 203TL(3HE,3NG).                                                
-203BIS G KC=0.309 10$LC=0.0536 16$MC=0.0125 4$NC+=0.00418 13                    
-203BI  L    1609.9814 (5/2-)                                                    
+203BI cL J$327.7|g M1+E2 to 15/2-                                               
+203BI  G 327.7     5  100      M1(+E2)   -0.05         0.364  6             w   
+203BI2 G FL=1247.85                                                             
+203BIS G  KC=0.297 5$LC=0.0512 8$MC=0.01204 18                                  
+203BIS G  NC=0.00308 5$OC=0.000629 10$PC=7.49E-5 11                             
+203BI cG M,MR$|a(K)exp=0.4, K/L|>2, A{-2}=-0.23 {I25}, A{-4}=-0.02 {I38}        
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1609.82   13 (5/2)-                                                    
 203BI2 L XREF=BE                                                                
-203BI CL J$486.1G E2 to 9/2-                                                    
-203BI  G 486.1     1  100       E2                      0.0332                  
-203BI CG M$EKC in 203PO EC DECAY; EKC, K/L and G(THETA) in 203TL(3HE,3NG)       
-203BIS G KC=0.0229 7$LC=0.00771 24$MC=0.00193 6$NC+=0.00064 2                   
-203BI  L     1672.7 3  15/2-                                                    
+203BI cL J$486.1|g E2 to 9/2-;                                                  
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 486.1     1  100      E2                      0.0329                   
+203BIS G  KC=0.0228 4$LC=0.00761 11$MC=0.00191 3                                
+203BIS G  NC=0.000486 7$OC=9.43E-5 14$PC=9.24E-6 13                             
+203BI cG M$|a(K)exp=0.029 {I8} (1972Al25), |a(K)exp=0.022 {I6} (1969Al10)       
+203BI2cG in {+203}Po |e decay; |a(K)exp=0.01, A{-2}=0.12 {I14},                 
+203BI3cG A{-4}=-0.18 {I22} in {+203}Tl({+3}He,3n|g) (1982Lo14)                  
+203BI  L 1672.68   25  15/2-                                                    
 203BI2 L XREF=EF                                                                
-203BI CL J$424.2G M1+E2 to 13/2-.                                               
-203BI  G 424.2     2  100       M1+E2    +0.1           0.189               x   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG); EKC in 203TL(A,4NG).        
-203BI CG MR$From 203TL(3HE,3NG).                                                
-203BIS G KC=0.154 5$LC=0.0264 8$MC=0.00620 19$NC+=0.00207 7                     
-203BI  L     1714.4 5 (5/2-,7/2-)                                               
+203BI cL J$424.2|g M1(+E2) to 13/2-.                                            
+203BI  G 424.2     2  100      M1(+E2)   0.1           0.180                x   
+203BI2 G FL=1248.53                                                             
+203BIS G  KC=0.1473 21$LC=0.0253 4$MC=0.00594 9                                 
+203BIS G  NC=0.001518 22$OC=0.000310 5$PC=3.69E-5 6                             
+203BI cG M,MR$|a(K)exp=0.16, K/L=5.3, A{-2}=-0.27 {I40}, A{-4}=-0.1 {I7} in     
+203BI2cG {+203}Tl({+3}He,3n|g) (1982Lo14); Other: |a(K)exp=0.066 in             
+203BI3cG {+203}Tl(|a,4n|g) (1983Hu15).                                          
+203BI  L     1714.4 5 (9/2)-                                                    
 203BI2 L XREF=E                                                                 
-203BI CL J$361.6G M1+E2 to 7/2-.                                                
-203BI  G 361.6     5  100       M1+E2                    0.18 11            w   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG).                             
-203BIS G KC=0.14 10$LC=0.031 11$MC=0.0075 22$NC+=0.0025 8                       
+203BI cL J$361.6|g M1(+E2) to 7/2-;                                             
+203BI2cL non observation in {+203}Po |e decay (J|p=5/2-) would argue against    
+203BI3cL J|p=5/2- and 7/2-                                                      
+203BI  G 361.6     5  100      M1(+E2)                 0.279                w   
+203BIS G  K/T=0.1782 22$L/T=0.0306 5$M/T=0.00719 11                             
+203BIS G  N/T=0.00184 3$O/T=0.000376 6$P/T=4.48E-5 7                            
+203BIS G  KC=0.228 4$LC=0.0392 6$MC=0.00920 14                                  
+203BIS G  NC=0.00235 4$OC=0.000481 7$PC=5.73E-5 9                               
+203BI cG M$|a(K)exp=0.13, K/L=3.3, A{-2}=-0.07 {I11}, A{-4}=0.07 {I17}          
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14).                                   
 203BI  L     1892.6 6 13/2+                                                 G   
 203BI2 L XREF=E                                                                 
-203BI CL J$1009.2G E1 to 11/2-                                                  
-203BI  G 1009.2    5  100       E1                                          w   
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG).                                  
-203BIS G CC=0.00258$KC=0.00214 7$LC=0.00033 1                                   
-203BI  L    1903.5123 17/2+                                                 G   
+203BI cL J$1009.2|g E1 to 11/2-                                                 
+203BI  G 1009.2    5  100      E1                      0.00256              w   
+203BIS G  KC=0.00214 3$LC=0.000329 5$MC=7.60E-5 11                              
+203BIS G  NC=1.94E-5 3$OC=3.93E-6 6$PC=4.62E-7 7                                
+203BI cG M$|a(K)exp=0.0012, A{-2}=0.01 {I9}, A{-4}=0.08 {I14}                   
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 1903.52   23 17/2+                                                 G   
 203BI2 L XREF=EF                                                                
-203BI CL J$230.9G E1 to 15/2-; 328G to (17/2-); 404.5G E1 to 17/2-;             
-203BI2CL 655.6G E1 to 15/2-.                                                    
-203BI  G 230.9     3  13     2  E1                      0.0568              x   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG)                                     
-203BIS G KC=0.0462 14$LC=0.00815 25$MC=0.00191 6$NC+=0.00062 2                  
-203BI  G 328       1                                   0.02496              w  ?
-203BIS G KC=0.02043 $LC=0.00346 $MC=0.00081 $NC+=0.00026                        
-203BI  G 404.5     2  72     7  E1                      0.0156              x   
-203BI CG M$EKC, K/L and G(THETA) in 203TL(3HE,3NG); EKC and G(THETA) in         
-203BI2CG 203TL(A,4NG)                                                           
-203BIS G KC=0.0128 4$LC=0.00213 7$MC=0.00050 2$NC+=0.00016 1                    
-203BI  G 655.6     2  100    10 E1                                          x   
-203BI2 G FL=1247.79                                                             
-203BI CG M$EKC and G(THETA) in 203TL(3HE,3NG); EKC and G(THETA) in 203TL(A,4NG) 
-203BIS G CC=0.00577$KC=0.00476 15$LC=0.00076 2                                  
-203BI  L     1990.6 3 21/2+            90 NS     7                          G   
+203BI cL J$ 404.5|g E1 to 17/2-, 655.6|g E1 to 15/2-.                           
+203BI  G 230.9     2  11       E1                      0.0565               x   
+203BIS G  KC=0.0459 7$LC=0.00809 12$MC=0.00190 3                                
+203BIS G  NC=0.000481 7$OC=9.54E-5 14$PC=1.034E-5 15                            
+203BI cG M$|a(K)exp=0.05, A{-2}=-0.25 {I3} in {+203}Tl(|a,4n|g) (1983Hu15)      
+203BI  G 328       1                                                           ?
+203BI cG E$From {+203}Tl({+3}He,3n|g).                                          
+203BI  G 404.5     2  61       E1                      0.01556              x   
+203BIS G  KC=0.01279 18$LC=0.00212 3$MC=0.000495 7                              
+203BIS G  NC=0.0001258 18$OC=2.52E-5 4$PC=2.84E-6 4                             
+203BI cG M$|a(K)exp=0.04, K/L=5.0, A{-2}=-0.16 {I45}, A{-4}=-0.1 {I8}           
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14); |a(K)exp=0.034, A{-2}=-0.22 {I2}  
+203BI3cG in {+203}Tl(|a,4n|g) (1983Hu15)                                        
+203BI  G 655.6     2  100      E1                      0.00574              x   
+203BI2 G FL=1247.85                                                             
+203BIS G  KC=0.00476 7$LC=0.000755 11$MC=0.0001754 25                           
+203BIS G  NC=4.46E-5 7$OC=9.02E-6 13$PC=1.043E-6 15                             
+203BI cG M$|a(K)exp=0.005, A{-2}=-0.10 {I3}, A{-4}|?0 in {+203}Tl({+3}He,3n|g)  
+203BI2cG (1982Lo14); |a(K)exp=0.0047, A{-2}=-0.23 {I2}                          
+203BI3cG in {+203}Tl(|a,4n|g) (1983Hu15)                                        
+203BI  L     1990.6 3 21/2+            90 NS     7                          GM1 
 203BI2 L XREF=EF                                                                
-203BI CL J$87.1G E2 to 17/2+                                                    
-203BI CL T$Using G(T) spectra gated on 655.6 and 883.4 KEV G-rays in            
-203BI2CL 203TL(3HE,3NG); Other: 90 NS 26 in  203TL(A,4NG)                       
-203BI3CL using a two isomers fit to CEG(T) spectra.                             
-203BI CL MOMM1$ 2.793 42 from the G-FACTOR=0.266 4 in 203TL(A,4NG) deduced      
-203BI2CL using G(T) spectra produced by gating on                               
-203BI3CL 315G, 883G and 932G that occur in decay of both the 21/2+ isomer       
-203BI4CL and the 25/2+ isomer at 2042 KEV (1982Hu07).                           
-203BI  G 87.1      2  100        E2                     12.28               x   
-203BIS G LC=9.07 $MC=2.405 $NC+=0.801                                           
-203BIB G BE2W=1.33 12                                                           
-203BI CG M$L12/L3 in  203TL(A,4NG)                                              
+203BI3 L MOMM1=2.793 42 $                                                       
+203BI cL J$87.1|g E2 to 17/2+                                                   
+203BI cL T$Using 655.6|g(t) and 883.4|g(t) in {+203}Tl({+3}He,3n|g) (1982Lo14). 
+203BI2cL Other: 90 ns {I26} in {+203}Tl(|a,4n|g) (1978Hu02)                     
+203BI3cL using a two isomers fit to ce|g(t) spectra.                            
+203BI cL MOMM1$From  g-factor=0.266 {I4} in {+203}Tl(|a,4n|g)                   
+203BI2cL (1982Hu07,2014StZZ) deduced using |g(t) spectra produced by gating on  
+203BI3cL 315|g, 883|g and 932|g that occur in decay of both the 21/2+ isomer    
+203BI4cL and the 25/2+ isomer at 2042 keV.                                      
+203BI  G 87.1      2  100      E2                      12.07  22            x   
+203BIS G  LC=8.96 16$MC=2.38 5                                                  
+203BIS G  NC=0.605 11$OC=0.1112 20$PC=0.00848 15                                
+203BI cG M$L12/L3=1.22 {I6} (1983Hu15), L12/L3=1.4 {I2} (1978Hu02)              
+203BI2cG in {+203}Tl(|a,4n|g)                                                   
+203BIB G BE2W=1.35 +12-10                                                       
 203BI  L 2028.6    10                                                          ?
 203BI2 L XREF=E                                                                 
-203BI  G 125.0     10 100                                                   w  ?
-203BI  L     2041.5 6  25/2+           194 NS    30                         G   
+203BI  G 125       1  100                                                   w  ?
+203BI  L     2041.5 6  25/2+           194 NS    30                         GM2 
 203BI2 L XREF=F                                                                 
-203BI CL J$50.9G E2 to 21/2+                                                    
-203BI CL T$From 203TL(A,4NG)  using a two isomers fit to CEG(T) spectra.        
-203BI CL MOMM1$ 3.33 5 from the G-FACTOR=0.266 4 in 203TL(A,4NG).               
-203BI2CL See the comment for the 21/2+ level at 1991 KEV regarding              
-203BI3CL the G-FACTOR details.                                                  
-203BI  G 50.9      5  100       E2                      162.7               x   
-203BIS G LC=120.5 $MC=31.7 $NC+=10.53                                           
-203BI CG M$L12/L3 in  203TL(A,4NG)                                              
-203BIB G BE2W=0.74 13                                                           
-203BI  L     2088.1 6(21/2,23/2,25/2)+                                          
+203BI3 L MOMM1=3.33 5$                                                          
+203BI cL J$50.9|g E2 to 21/2+                                                   
+203BI cL T$From {+203}Tl(|a,4n|g) (1978Hu02) using a two isomers fit to         
+203BI2cL ce|g(t) spectra.                                                       
+203BI cL MOMM1$From g-factor=0.266 {I4} in {+203}Tl(|a,4n|g) (1982Hu07,2014StZZ)
+203BI  G 50.9      5  100      E2                      160    9             x   
+203BIS G  LC=119 6$MC=31.4 16                                                   
+203BIS G  NC=8.0 4$OC=1.46 8$PC=0.110 6                                         
+203BI cG M$L12/L3=1.1 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)                      
+203BIB G BE2W=0.75 +15-11                                                       
+203BI  L     2088.1 6(21/2+)                                                    
 203BI2 L XREF=E                                                                 
-203BI CL J$184.6G (E2) to 17/2+.                                                
-203BI  G 184.6     5  100       (M1,E2)                  1.2   7            w   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.9 7$LC=0.282 18$MC=0.070 9$NC+=0.023 3                            
-203BI  L    2135.8611 (3/2,5/2)+                                                
+203BI cL J$184.6|g (E2) to 17/2+.                                               
+203BI  G 184.6     5  100      (E2)                    0.596  11            w   
+203BIS G  KC=0.200 3$LC=0.295 6$MC=0.0776 15                                    
+203BIS G  NC=0.0197 4$OC=0.00368 7$PC=0.000298 6                                
+203BI cG M$|a(L)exp=0.33, A{-2}=0.19 {I35}, A{-4}=-0.2 {I5}                     
+203BI2cG in {+203}Tl({+3}He,3n|g) (1982Lo14)                                    
+203BI  L 2135.89   10 (3/2,5/2)+                                                
 203BI2 L XREF=B                                                                 
-203BI CL J$647.7G M1 to 5/2+; 822.9G (M1) to 3/2+; 1037.7G to 1/2+;             
-203BI2CL 1242.4G E1 to 5/2-                                                     
-203BI  G 647.7     1  44     4  M1                      0.0622                  
-203BI CG M$EKC in 203PO EC DECAY.                                               
-203BIS G KC=0.0508 16$LC=0.0086 3                                               
-203BI  G 822.9     1  51     4  (M1)                    0.0335                  
-203BI CG M$EKC in 203PO EC DECAY.                                               
-203BIS G KC=0.0274 9$LC=0.00461 14                                              
+203BI cL J$ 822.9|g M1(+E2) to 3/2+, 1037.7|g to 1/2+, 1242.4|g E1 to 5/2-;     
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 647.7     1  44     4 M1(+E2)   0.5     LT    0.055  5                 
+203BIS G  KC=0.045 4$LC=0.0077 5$MC=0.00181 12                                  
+203BIS G  NC=0.00046 3$OC=9.5E-5 7$PC=1.12E-5 8                                 
+203BI cG M,MR$|a(K)exp=0.051 {I8} (1972Al25). Other: |a(K)exp=0.04 {I1}         
+203BI2cG (1969Al10). All data are from {+203}Po |e decay.                       
+203BI  G 822.9     1  51     4 M1(+E2)   1.2     LT    0.025  7                 
+203BIS G  KC=0.021 6$LC=0.0036 8$MC=0.00085 18                                  
+203BIS G  NC=0.00022 5$OC=4.4E-5 10$PC=5.2E-6 12                                
+203BI cG M,MR$|a(K)exp=0.023 {I10} in {+203}Po |e decay (1972Al25).             
 203BI  G 1037.7    4  6.0    24                                                 
-203BI  G 1242.4    1  100    6  E1                                              
-203BI CG M$EKC in 203PO EC DECAY.                                               
-203BIS G CC=0.00179$KC=0.00149 5$LC=0.00023 1                                   
-203BI  L    2231.1312 (3/2,5/2+)                                                
+203BI  G 1242.4    1  100    6 E1                      0.00181                  
+203BIS G  KC=0.001484 21$LC=0.000225 4$MC=5.21E-5 8                             
+203BIS G  NC=1.326E-5 19$OC=2.70E-6 4$PC=3.20E-7 5$IPC=2.91E-5 4                
+203BI cG M$|a(K)exp=0.0019 {I6} in {+203}Po |e decay (1972Al25)                 
+203BI  L 2231.16   11 (3/2,5/2)+                                                
 203BI2 L XREF=B                                                                 
-203BI CL J$743.0G (M1) to 5/2+; 918.1G to 3/2+; 1133.1G to 1/2+; 1337.9G to 5/2-
-203BI  G 743.0     1  21     4  (M1)                    0.0436                  
-203BI CG M$EKC in 203PO EC DECAY.                                               
-203BIS G KC=0.0356 11$LC=0.00601 18                                             
+203BI cL J$743.0|g M1(+E2) to 5/2+, 1133.1|g to 1/2+;                           
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 743.0     1  21     4 M1(+E2)   1.9     LT    0.030  12                
+203BIS G  KC=0.024 10$LC=0.0044 14$MC=0.0010 3                                  
+203BIS G  NC=0.00026 8$OC=5.4E-5 17$PC=6.3E-6 22                                
+203BI cG M,MR$|a(K)exp=0.033 {I18} in {+203}Po |e decay (1972Al25)              
 203BI  G 918.1     1  28     4                                                  
 203BI  G 1133.1    2  19     4                                                  
 203BI  G 1337.9    2  100    8                                                  
-203BI  L 2287.01   13 (1/2+,3/2,5/2+)                                          ?
+203BI  L 2287.06   12 (3/2,5/2+)                                               ?
 203BI2 L XREF=B                                                                 
-203BI CL J$799.0G to 5/2+; 973.9G to 3/2+; 1188.7G to 1/2+                      
-203BI  G 799.0      1 100    18                                                ?
-203BI  G 973.9      2 82     18                                                ?
-203BI  G 1188.7     2 36     18                                                ?
-203BI  L 2566.66   14                                                          ?
+203BI cL J$799.0|g to 5/2+; 973.9|g to 3/2+; 1188.7|g to 1/2+;                  
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 799.0      1 100                                                       
+203BI  G 973.9      2 82     18                                                 
+203BI  G 1188.7     2 37     18                                                 
+203BI  L 2566.72   14 (3/2-,5/2,7/2)                                           ?
 203BI2 L XREF=B                                                                 
-203BI  G 1475.71   14 100    27                                                ?
-203BI  G 1658.02   14 82     22                                                ?
-203BI  G 1673.16   14 82     22                                                ?
-203BI  L 2689.38   11                                                          ?
+203BI cL J$1475.7|g to 7/2-, 1673.0|g to 5/2-;                                  
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 1475.7    2  100    27                                                 
+203BI  G 1658.1    2  82     22                                                 
+203BI  G 1673.0    3  82     22                                                 
+203BI  L 2689.45   10 (3/2-,5/2,7/2)                                           ?
 203BI2 L XREF=B                                                                 
-203BI  G 1201.6     4 33     17                                                ?
-203BI  G 1598.5     3 75     17                                                ?
-203BI  G 1780.7     1 100    17                                                ?
-203BI  G 1795.9     2 83     17                                                ?
-203BI  L     2731.0 7 27/2+                                                 G   
-203BI CL J$689.6G M1+E2 to 25/2+                                                
+203BI cL J$1201.6|g to 5/2+, 1780.7|g to 7/2-;                                  
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
+203BI  G 1201.6     4 33     17                                                 
+203BI  G 1598.5     3 75     17                                                 
+203BI  G 1780.7     1 100    17                                                 
+203BI  G 1795.9     2 83     17                                                 
+203BI  L 2731.0     6 27/2+                                                 G   
+203BI cL J$689.6|g M1+E2 to 25/2+                                               
 203BI2 L XREF=F                                                                 
-203BI  G 689.6     2  100       M1+E2                   0.034 19            x   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.027 16$LC=0.0050 23                                               
-203BI  L    2752.1316                                                           
+203BI  G 689.6     2  100      M1(+E2)                 0.0503               x   
+203BIS G  KC=0.0412 6$LC=0.00696 10$MC=0.001630 23                              
+203BIS G  NC=0.000417 6$OC=8.53E-5 12$PC=1.018E-5 15                            
+203BI cG M$|a(K)exp=0.037, A{-2}=-0.49 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)     
+203BI  L 2752.14   14  (3/2,5/2,7/2)                                            
 203BI2 L XREF=B                                                                 
+203BI cL J$1264.0|g to 5/2+;                                                    
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
 203BI  G 1264.0    1  100                                                       
-203BI  L     2855.3 7  27/2+                                                    
+203BI  L 2855.4     6  27/2+                                                    
 203BI2 L XREF=F                                                                 
-203BI CL J$813.7G M1 to 25/2+                                                   
-203BI  G 813.7     2  100       M1                      0.0345              x   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.0282 9$LC=0.00474 15                                              
+203BI cL J$813.7|g M1 to 25/2+                                                  
+203BI  G 813.7     2  100      M1                      0.0327               x   
+203BIS G  KC=0.0268 4$LC=0.00451 7$MC=0.001055 15                               
+203BIS G  NC=0.000270 4$OC=5.52E-5 8$PC=6.59E-6 10                              
+203BI cG M$|a(K)exp=0.027, A{-2}=-0.32 {I3} in {+203}Tl(|a,4n|g) (1983Hu15)     
 203BI  L     3032.2 7 29/2-            22.4 NS   9                          H   
 203BI2 L XREF=F                                                                 
-203BI CL J$176.7G and 301.3G  E1 to 27/2+                                       
-203BI CL T$From G(T) for 301G, 689G and 814G in 203TL(A,4NG) (1978Hu02).        
-203BI  G 176.7     2  65     7  E1                      0.109               x   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.088 3$LC=0.0161 5$MC=0.00378 12$NC+=0.00123 4                     
-203BIB G BE1W=5.9E-7 8                                                          
-203BI  G 301.3     2  100    10 E1                      0.0303              x   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.0248 8$LC=0.00423 13$MC=0.00099 3$NC+=0.00032 1                   
-203BIB G BE1W=1.83E-7 24                                                        
-203BI  L    3130.4817 (3/2,5/2+)                                                
+203BI cL J$301.3|g E1 to 27/2+                                                  
+203BI cL T$Weighted average of 19.1 ns {I20} (301|g(t)), 23.3 ns {I10}          
+203BI2cL (689|g(t)) and 22.0 ns {I20} (814|g(t)) in {+203}Tl(|a,4n|g) (1978Hu02)
+203BI  G 176.7     2  59     6 E1                      0.1084               x   
+203BIS G  KC=0.0875 13$LC=0.01599 23$MC=0.00377 6                               
+203BIS G  NC=0.000952 14$OC=0.000187 3$PC=1.99E-5 3                             
+203BI cG E$uncertainty estimated by the evaluator                               
+203BI cG M$|a(K)exp=0.08, A{-2}=-0.23 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)      
+203BIB G BE1W=5.6E-7 +6-5                                                       
+203BI  G 301.3     2  100    10E1                      0.0301               x   
+203BIS G  KC=0.0246 4$LC=0.00421 6$MC=0.000987 14                               
+203BIS G  NC=0.000250 4$OC=4.99E-5 7$PC=5.52E-6 8                               
+203BI cG E$uncertainty estimated by the evaluator                               
+203BI cG M$|a(K)exp=0.019, A{-2}=-0.23 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)     
+203BIB G BE1W=1.90E-7 13                                                        
+203BI  L 3130.52   17 (3/2,5/2+)                                                
 203BI2 L XREF=B                                                                 
-203BI CL J$1817.5G to 3/2+; 2032.5G to 1/2+;2236.9G to 5/2-.                    
+203BI cL J$1817.5|g to 3/2+; 2032.5|g to 1/2+; 2236.9|g to 5/2-;                
+203BI2cL direct feeding in {+203}Po |e decay (J|p=5/2-)                         
 203BI  G 1817.5     3 100    11                                                 
 203BI  G 2032.5     3 37     11                                                 
 203BI  G 2236.9     2 53     11                                                 
 203BI  L     3529.7 7 31/2-                                                 H   
-203BI2 L XREF=F                                                                 
-203BI CL J$497.5G M1 to 29/2-                                                   
-203BI  G 497.5     2  100       M1                      0.125               w   
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.102 3$LC=0.0173 6$MC=0.00407 13$NC+=0.00136 4                     
+203BI2 L XREF=CF                                                                
+203BI cL J$497.5|g M1 to 29/2-                                                  
+203BI  G 497.5     2  100      M1                      0.1188               w   
+203BIS G  KC=0.0971 14$LC=0.01656 24$MC=0.00388 6                               
+203BIS G  NC=0.000993 14$OC=0.000203 3$PC=2.42E-5 4                             
+203BI cG M$|a(K)exp=0.17, A{-2}=-0.46 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)      
 203BI  L   3529.7+X                                                         Y   
+203BI DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 203BI2 L XREF=C                                                                 
-203BI  L   3704.7+X                                                         Y   
+203BI  L 3704.7+X  10                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 175       1  100                                                   y   
 203BI  L     3826.0 7 33/2-                                                 H   
 203BI2 L XREF=F                                                                 
-203BI CL J$296.3G M1 to 31/2-                                                   
-203BI  G 296.3     2  100       M1                      0.501               w   
+203BI cL J$296.3|g M1 to 31/2-                                                  
+203BI  G 296.3     2  100      M1                      0.480                w   
 203BI2 G FL=3529.7                                                              
-203BI CG M$EKC and G(THETA) in 203TL(A,4NG).                                    
-203BIS G KC=0.408 13$LC=0.0706 22$MC=0.0166 5$NC+=0.00553 17                    
-203BI  L   3950.7+X                                                         Y   
+203BIS G  KC=0.392 6$LC=0.0676 10$MC=0.01589 23                                 
+203BIS G  NC=0.00406 6$OC=0.000831 12$PC=9.89E-5 14                             
+203BI cG M$|a(K)exp=0.41, A{-2}=-0.38 {I2} in {+203}Tl(|a,4n|g) (1983Hu15)      
+203BI  L 3950.7+X  15                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 246       1  100                                                   y   
-203BI  L   4288.7+X                                                         Y   
+203BI  L 4288.7+X  18                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 338       1  100                                                   y   
 203BI  L     4470.1 7 35/2-                                                     
 203BI2 L XREF=F                                                                 
-203BI CL J$644.1G M1 to 33/2-                                                   
-203BI  G 644.1     2  100       M1                      0.0631              w   
-203BI CG M$EKC in 203TL(A,4NG).                                                 
-203BIS G KC=0.0515 16$LC=0.0087 3                                               
+203BI cL J$644.1|g M1 to 33/2-                                                  
+203BI  G 644.1     2  100      M1                      0.0602               w   
+203BIS G  KC=0.0493 7$LC=0.00833 12$MC=0.00195 3                                
+203BIS G  NC=0.000499 7$OC=0.0001021 15$PC=1.219E-5 17                          
+203BI cG M$|a(K)exp=0.05 in {+203}Tl(|a,4n|g) (1983Hu15)                        
 203BI  L     4544.3 9 (37/2)-          4.13 NS   7                              
 203BI2 L XREF=F                                                                 
-203BI CL J$74.2G M1 to 35/2-                                                    
-203BI CL T$From G(T) for 296G, 498G and 644G in 203TL(A,4NG) (1978Hu02).        
-203BI  G  74.2     5  100       M1                       4.78                   
-203BIS G LC=3.64 $MC=0.854 $NC+=0.286                                           
-203BI CG M$L12/L3 in 203TL(A,4NG).                                              
-203BIB G BM1W=0.00226 9                                                         
-203BI  L   4730.7+X                                                         Y   
+203BI cL J$74.2|g M1 to 35/2-                                                   
+203BI cL T$Weighted average of 4.03 ns {I10} (296|g(t)), 4.21 ns {I10}          
+203BI2cL (498|g(t)) and 4.21 ns {I20} (644|g(t)) in {+203}Tl(|a,4n|g) (1978Hu02)
+203BI  G 74.2      5  100      M1                      4.55   11                
+203BIS G  LC=3.48 9$MC=0.819 20                                                 
+203BIS G  NC=0.209 5$OC=0.0428 11$PC=0.00509 13                                 
+203BI cG M$L12/L3>10 in {+203}Tl(|a,4n|g) (1983Hu15)                            
+203BIB G BM1W=0.00235 8                                                         
+203BI  L 4730.7+X  20                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 442       1                                                        y   
-203BI  L   5247.7+X                                                         Y   
+203BI  L 5247.7+X  23                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 517       1                                                        y   
-203BI  L   5824.7+X                                                         Y   
+203BI  L 5824.7+X  25                                                       Y   
 203BI2 L XREF=C                                                                 
 203BI  G 577       1                                                        y   
                                                                                 
-203BI    203BI IT DECAY                1984LO16                  05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI C  1984Lo16: produced using the 204PB(P,2N) reaction at E(P)=20 MEV; mass 
-203BI2C  separated source; detectors: HPGE; measured: EG, G(T); deduced:        
-203BI3C  T1/2, configurations.                                                  
-203BI CG E,RI$From 1984Lo16, unless otherwise specified.                        
-203BI CG M,MR$From adopted gammas.                                              
-203BI CL E$ From a least-squares fit to EG.                                     
-203BI CL J$ From adopted levels.                                                
-203BI  P 1098.1    3  1/2+             305 MS    5                              
-203BI  N 0.984                  1.0                                             
+203BI    203BI IT DECAY                1984LO16                  21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI c  1984Lo16: produced using the {+204}Pb(p,2n) reaction at E(p)=20 MeV;   
+203BI2c  mass separated source; detectors: HPGe; measured: E|g, |g(t); deduced: 
+203BI3c  T{-1/2}, configurations.                                               
+203BI cG E,RI,M,MR$From adopted gammas, unless otherwise stated                 
+203BI cG RI(a)$From intensity balance and |a                                    
+203BI cL E$From a least-squares fit to E|g.                                     
+203BI cL J$From adopted levels.                                                 
+203BI DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+203BI  P 1098.21   9  1/2+             305 MS    5                              
+203BI  N  0.137    12           1.0                                             
 203BI  L 0            9/2-                                                      
-203BI  L      893.5 4 5/2-                                                      
-203BI  G 893.5     5  10.0   3  E2                      0.0088                  
-203BIS G CC=0.0088$KC=0.00690 21$LC=0.00145 5                                   
-203BI  L     908.6120 7/2-                                                      
-203BI  G 908.6     2  90     3  M1+E2                   0.017  9                
-203BIS G KC=0.014 8$LC=0.0025 11                                                
-203BI  L     1098.1 3 1/2+             305 MS    5                           M  
-203BI CL T$Weighted average of 311 MS 13 (189.5G), 320 MS 50                    
-203BI2CL (204.7G), 290 MS 30 (893.5G) and 304 MS 5 (908.6G) from G(T) in        
-203BI3CL 1984Lo16.                                                              
-203BI CL CONF$Dominant (99.9%) CONF=(P,S1/2,-1)(NU{+-6}){-0+} with small        
-203BI2CL admixtures of CONF=(P,F7/2,+1)(NU{+-6}){-3-} and                       
-203BI3CL CONF=(P,H9/2,+1)(NU{+-6}){-5-} (1984Lo16).                             
-203BI  G 189.5     2  13.8   5   E3                      5.61                   
-203BI CG RI$ From intensity balance and CC                                      
-203BIS G KC=0.469 14$LC=3.75 12$MC=1.04 4$NC+=0.350 11                          
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BI  G 204.7     5  1.6     5 E3(+M2)   3.0    +25-8   4.09 20                
-203BI CG RI$ From intensity balance and CC                                      
-203BIS G KC=2.5 22$LC=1.9 6$MC=0.52 18$NC+=0.18 6                               
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BI  G 1098.1    5  0.1    LE [M4]                    0.122                  ?
-203BIS G KC=0.091 3$LC=0.0231 7                                                 
-203BI DG CC        M4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 90NE01)                
+203BI  L 893.48     9 5/2-                                                      
+203BI  G 893.5     1  65     20 E2                     0.00873              a   
+203BI2 G %IG=9.0 25$                                                            
+203BIS G  KC=0.00684 10$LC=0.001434 20$MC=0.000345 5                            
+203BIS G  NC=8.80E-5 13$OC=1.758E-5 25$PC=1.93E-6 3                             
+203BI  L 908.63     9 7/2-                                                      
+203BI  G 908.6     1  652    60M1+E2     0.96    20    0.0169 19            a   
+203BI2 G %IG=89.6 28$                                                           
+203BIS G  KC=0.0137 16$LC=0.00242 23$MC=0.00057 6                               
+203BIS G  NC=0.000146 14$OC=3.0E-5 3$PC=3.5E-6 4                                
+203BI  L 1098.15   10 1/2+             305 MS    5                           M  
+203BI cL T$Weighted average of 311 ms {I13} (189.5|g(t)), 320 ms {I50}          
+203BI2cL (204.7|g(t)), 290 ms {I30} (893.5|g(t)) and 304 ms {I5} (908.6|g(t))   
+203BI3cL in 1984Lo16.                                                           
+203BI cL CONF$Dominant (99.9%) configuration=|p(s{-1/2}{++1})                   
+203BI2cL with small admixtures of configuration=|p(f{-7/2}){++1})~#|n(3{+-})    
+203BI3cL and configuration=|p(h{-9/2}){++1}~#|n(5{+-}) (1984Lo16).              
+203BI  G 189.5     1  100    9 E3                      5.63                     
+203BI2 G %IG=13.7 4$                                                            
+203BIS G  KC=0.473 7$LC=3.79 6$MC=1.050 15                                      
+203BIS G  NC=0.270 4$OC=0.0501 8$PC=0.00397 6                                   
+203BI  G 204.7     1  13     4 M2+E3     3.4     4     4.04   8                 
+203BI2 G %IG=1.8 5$                                                             
+203BIS G  KC=0.74 9$LC=2.43 5$MC=0.668 12                                       
+203BIS G  NC=0.171 3$OC=0.0320 6$PC=0.00260 4                                   
+203BI  G 1098.1       0.1    LT[M4]                    0.1210                  ?
+203BI2 G %IG LE 0.0137$                                                         
+203BI CG RI$From 1984Lo16                                                       
+203BIS G  KC=0.0905 13$LC=0.0230 4$MC=0.00570 8                                 
+203BIS G  NC=0.001471 21$OC=0.000297 5$PC=3.35E-5 5                             
                                                                                 
-203BI    203PO EC DECAY                1972AL25                  05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI C  1972Al25: Mass separated source produced using 209BI(P,7N) reaction    
-203BI2C  E(P)=110 MEV; Detectors: GELI, SILI; Measured: G-ray singles; GG coin; 
-203BI3C  EKC, EG, IG.                                                           
-203BI C  Others: 1969Al10, 1969Ho37, 1970DaZM, 1970Jo26                         
-203BI C  1976Ko13 reports on EC decay of the JPI=13/2+ isomer in 203PO.         
+203BI    203PO EC DECAY                1972AL25                  21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI C  1972Al25: Mass separated source produced using {+209}Bi(p,7n) reaction 
+203BI2C  E(p)=110 MeV; Detectors: Ge(Li), Si(Li); Measured: |g-ray singles;     
+203BI3C  |g|g coin; |a(K)exp, E|g, I|g.                                         
+203BI C  Others: 1969Al10, 1969Ho37, 1970DaZM, 1970Jo26.                        
+203BI C  1976Ko13 reports on |e decay of the J|p=13/2+ isomer in {+203}Po.      
 203BI2C  However, the reported daughter levels and gammas are not associated    
-203BI3C  with 203BI, and hence, it is concluded by the evaluator that these     
+203BI3C  with {+203}Bi, and hence, it is concluded by the evaluator that these  
 203BI4C  results are unreliable.                                                
-203BI CG E,RI,MR$ From 1972Al25, unless otherwise specified.                    
-203BI CG M$From EKC in 1972Al25, unless otherwise specified. The normalization  
-203BI2CG was performed by using ELC(189.5G) equal to the                        
-203BI3CG theoretical value for a pure E3 transition.                            
-203BI CG E(Q)$ Week transitions tentatively assigned to 203BI (1972Al25).       
-203BI CG E(R),RI(R)$ Reported only by 1970Jo26. The assignment to 203BI is      
+203BI CG E,RI$From 1972Al25, unless otherwise stated                            
+203BI CG M,MR$From |a(K)exp and K/Lexp in 1972Al25 and 1969Al10, unless         
+203BI2CG otherwise stated.                                                      
+203BI CG E(Q)$Weak transitions tentatively assigned to {+203}Bi (1972Al25).     
+203BI CG E(R),RI(R)$Reported only by 1970Jo26. The assignment to {+203}Bi is    
 203BI2CG tentative.                                                             
-203BI CL E$From a least-squares fit to EG.                                      
-203BI CL J$From adopted levels                                                  
-203BI CL E(A)$CONF=(P,H9/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(F)$CONF=(P,H9/2,+1)(NU{+-6}){-2+}                                    
-203BI CL E(B)$CONF=(P,F7/2,+1)(NU{+-6}) {-0+}                                   
-203BI CL E(C)$CONF=(P,S1/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(D)$CONF=(P,D3/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(E)$CONF=(P,D5/2,-1)(NU{+-6}){-0+}                                    
-203PO  P 0            5/2-             36.7 M    5               4230     30    
-203BI  N 0.55      3            0.9989 2 1.0                                    
-203BI CN NR$Using SUMOF TI(to GS)=100% and by assuming that there is no direct  
-203BI2CN feeding to the G.S.                                                    
-203BI3CN The total energy realized in 203PO EC DECAY is calculated using        
-203BI4cN RADLST as                                                              
-203BI5CN 4105 KEV 186. Although the uncertainty is quite large, it is in        
-203BI6CN agreement with QP=4225 KEV 30.                                         
+203BI CL E$From a least-squares fit to E|g.                                     
+203BI CL J,T$From adopted levels, unless otherwise stated                       
+203BI CL E(A)$Configuration=|p(h{-9/2}{++1})                                    
+203BI CL E(F)$Configuration=|p(h{-9/2}{++1})~#2{++}                             
+203BI CL E(B)$Configuration=|p(f{-7/2}{++1})                                    
+203BI CL E(C)$Configuration=|p(s{-1/2}{++1})                                    
+203BI CL E(D)$Configuration=|p(d{-3/2}{++1})                                    
+203BI CL E(E)$Configuration=|p(d{-5/2}{++1})                                    
+203BI DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+203PO  P 0            5/2-             36.7 M    5               4214     14    
+203BI  N  0.550    10           0.9989 2 1.0                                    
+203BI CN NR$Using |SI(|g+ce)(to g.s.)=100% and by assuming that there is no     
+203BI2CN direct feeding to the g.s.                                             
 203BI PN                                 1.0                                    
+203BI  G 140.2     2  0.5    2                                              Q   
+203BI2 G %IG=0.28 11$                                                           
 203BI  G  336.9    4   8     3                                              R   
-203BI  G  443.4    3   0.5   2 (M1)                     0.169                   
-203BI CG M$EKC=0.10 6.                                                          
-203BIS G KC=0.138 5$LC=0.0236 7$MC=0.00554 17$NC+=0.00185 6                     
+203BI2 G %IG=4.4 16$                                                            
+203BI  G 443.4     3   0.5   2 (M1)                    0.1614                   
+203BI2 G %IG=0.27 11$                                                           
+203BIS G  KC=0.1319 19$LC=0.0226 4$MC=0.00529 8                                 
+203BIS G  NC=0.001354 20$OC=0.000277 4$PC=3.30E-5 5                             
+203BI CG M$|a(K)exp=0.10 {I6}.                                                  
 203BI  G  512.5    3   20    3                                              R   
+203BI2 G %IG=11.0 17$                                                           
 203BI  G  779.0    1   1.1   2                                                  
+203BI2 G %IG=0.60 11$                                                           
 203BI  G  955.3    4   0.6   1                                                  
+203BI2 G %IG=0.33 6$                                                            
 203BI  G 1026.4    4   18    4                                              R   
+203BI2 G %IG=9.9 22$                                                            
 203BI  G 1096.0    5   1.4   2                                                  
+203BI2 G %IG=0.77 11$                                                           
 203BI  G 1138.1    4  0.3    1                                              Q   
+203BI2 G %IG=0.16 5$                                                            
 203BI  G 1150.1    4  0.4    2                                              Q   
+203BI2 G %IG=0.22 11$                                                           
 203BI  G 1178.2    2  0.6    2                                                  
+203BI2 G %IG=0.33 11$                                                           
 203BI  G 1307.2    4  0.5    4                                              Q   
+203BI2 G %IG=0.27 22$                                                           
 203BI  G 1314.5    3  0.9    3                                                  
+203BI2 G %IG=0.49 16$                                                           
 203BI  G 1416.7    8  0.7    4                                              Q   
+203BI2 G %IG=0.38 22$                                                           
 203BI  G 1419.5    8  0.3    2                                              Q   
+203BI2 G %IG=0.16 11$                                                           
 203BI  G 1466.0    5  0.7    3                                              Q   
+203BI2 G %IG=0.38 16$                                                           
 203BI  G 1490.3    4  0.8    4                                              Q   
+203BI2 G %IG=0.44 22$                                                           
 203BI  G 1511.4    3  0.8    2                                                  
+203BI2 G %IG=0.44 11$                                                           
 203BI  G 1552.2    4  0.8    3                                                  
+203BI2 G %IG=0.44 16$                                                           
 203BI  G 1568.5    4  1.0    3                                                  
+203BI2 G %IG=0.55 17$                                                           
 203BI  G 1601.7    5  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 1615.3    6  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 1622.2    3  0.9    2                                                  
+203BI2 G %IG=0.49 11$                                                           
 203BI  G 1666.3    5  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 1716.2    6  0.6    2                                              Q   
+203BI2 G %IG=0.33 11$                                                           
 203BI  G 1758.3    4  0.2    2                                              Q   
+203BI2 G %IG=0.11 11$                                                           
 203BI  G 1804.9    4  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 1830.1    7  0.5    1                                              Q   
+203BI2 G %IG=0.27 6$                                                            
 203BI  G 1909.8    4  0.1    1                                              Q   
+203BI2 G %IG=0.05 5$                                                            
 203BI  G 1914.2    3  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 1930.8    5  1.6    4                                              Q   
+203BI2 G %IG=0.88 22$                                                           
 203BI  G 1936.2    6  0.3    1                                              Q   
+203BI2 G %IG=0.16 5$                                                            
 203BI  G 1960.4    5  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 1970.7    4  0.3    1                                              Q   
+203BI2 G %IG=0.16 5$                                                            
 203BI  G 1991.0    3  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 2029.5    3  1.0    2                                                  
+203BI2 G %IG=0.55 11$                                                           
 203BI  G 2086.8    3  0.4    2                                              Q   
+203BI2 G %IG=0.22 11$                                                           
 203BI  G 2189.4    7  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 2197.7    3  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 2373.7    3  0.4    2                                              Q   
+203BI2 G %IG=0.22 11$                                                           
 203BI  G 2477.7    6  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 2529.5    4  0.3    1                                              Q   
+203BI2 G %IG=0.16 5$                                                            
 203BI  G 2665.6    6  0.1    1                                              Q   
+203BI2 G %IG=0.05 5$                                                            
 203BI  G 2728.8    4  0.2    1                                              Q   
+203BI2 G %IG=0.11 5$                                                            
 203BI  G 2916.4    4  0.4    1                                              Q   
+203BI2 G %IG=0.22 6$                                                            
 203BI  G 2952.2    4  0.3    1                                              Q   
+203BI2 G %IG=0.16 5$                                                            
 203BI  L 0             9/2-                                                 A   
-203BI  E              0.0004 LT  0.001 LT  11.1  GT                             
-203BIS E EAV=1444 14$CK=0.592 5$CL=0.1079 8$CM+=0.0355 3                        
-203BI CE LOGFT$From syst of second-forbidden log ft values (1998Si17).          
-203BI  L      883.3 411/2-                                                  F   
-203BI  G 883.5     10 3.5    14                                                 
-203BI CG E,RI$ From 1969Ho37.                                                   
-203BI  L     893.50 8  5/2-                                                 F   
-203BI  E               0.38  19   2.8  14  7.51  22              3.2      16    
-203BIS E EAV=1046 14$CK=0.707 4$CL=0.1301 7$CM+=0.04281 22                      
-203BI  G  893.5    1  34     2  E2                                              
-203BI CG M$EKC=0.0076 20.                                                       
-203BIS G CC=0.0088$KC=0.00690 21$LC=0.00145 5                                   
-203BI  L     908.64 7  7/2-                                                 F   
-203BI  E                3.3  4    25   3   6.56   5              28       3     
-203BIS E EAV=1039 14$CK=0.709 4$CL=0.1304 7$CM+=0.04292 22                      
-203BI  G  908.6    1 100        M1+E2      0.5   1      0.022512                
-203BI CG M$EKC=0.017 2. Others: EKC=0.013 1, K/L=5 (1969Al10).                  
-203BI CG MR$From 1969Al10.                                                      
-203BIS G KC=0.0183 10$LC=0.00313 14                                             
-203BI  L    1090.95 7  7/2-                                                 B   
-203BI  E               1.36  24  13.1  23  6.78   8              14.5     25    
-203BIS E EAV=958 14$CK=0.728 3$CL=0.1342 6$CM+=0.04419 21                       
-203BI  G 182.3     1   0.2   1   M1                      1.93                   
-203BI CG M$EKC=1.9 2. Others: EKC=1.8 3 (1969Al10).                             
-203BIS G KC=1.57 5$LC=0.274 9$MC=0.0644 20$NC+=0.0216 7                         
-203BI  G 197.4     2   1.0   3   M1+E2    -0.3           1.54                   
-203BI CG M$EKC=1.5 5. Others: EKC=1.4 1 (1969Al10).                             
-203BI CG MR$From adopted levels.                                                
-203BIS G KC=1.26 4$LC=0.219 7$MC=0.0515 16$NC+=0.0172 6                         
-203BI  G 1090.9    1  35     2  M1(+E2)   0.1    AP     0.0162                  
-203BI CG M$EKC=0.0019 6. Others: EKC=0.011 1 (1969Al10).                        
-203BIS G KC=0.0133 4$LC=0.00222 7                                               
-203BI  L    1098.15 9  1/2+            305 MS     5                         CM  
-203BI CL T$From adopted levels.                                                 
-203BI  E                0.2  1     5   3    8.8   3              5        3  1U 
-203BIS E EAV=943 13$CK=0.7705 11$CL=0.1495 4$CM+=0.04964 13                     
-203BI  G 189.5     1   7.0   6   E3                      5.61                   
-203BI CG M$EKC=0.49 5. Others: EKC=0.47 4 (1969Al10).                           
-203BIS G KC=0.469 14$LC=3.75 12$MC=1.04 4$NC+=0.350 11                          
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BI  G 204.7     1   0.9   3   E3(+M2)  3.0    +25-8   4.09 20                
-203BI CG M$EKC=0.8 3. Others: EKC=0.75 6, K/L=0.3 (1969Al10).                   
-203BIS G KC=0.8 3$LC=2.39 8$MC=0.65 3$NC+=0.220 11                              
-203BI DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
-203BI  G 1098.1    5   0.05  LE  [M4]                   0.122                   
-203BI CG E,RI$From adopted gammas.                                              
-203BIS G KC=0.091 3$LC=0.0231 7                                                 
-203BI DG CC        M4 CC(THEORY)'S MULT. BY 0.975 5 (Cf. 90NE01)                
-203BI  L    1123.8810 9/2-                                                      
-203BI  G 214.8     5  2.4    LE  M1+E2                   0.8   5                
-203BI CG E,RI,M$From adopted gammas.                                            
-203BIS G KC=0.6 5$LC=0.165 8$MC=0.0408 3$NC+=0.0136                             
-203BI  G 240.4     5  0.85   15  M1+E2                   0.6   4                
-203BI CG E,RI,M$From adopted gammas.                                            
-203BIS G KC=0.4 3$LC=0.112 14$MC=0.0277 20$NC+=0.0092 7                         
-203BI  G 1123.9    1   2.9   3   M1+E2                  0.010  5                
-203BI CG M$From adopted gammas.                                                 
-203BIS G KC=0.008 4$LC=0.0015 6                                                 
-203BI  L    1231.1920 9/2-                                                      
-203BI  G  140.2    2  0.5    2   M1+E2                   2.9  12            Q   
-203BI CG M$From adopted gammas.                                                 
-203BIS G KC=1.8 15$LC=0.79 22$MC=0.20 7$NC+=0.067 22                            
-203BI  G  348.2    5  0.7    2   M1+E2                   0.20 13                
-203BI CG E,RI,M$From adopted gammas.                                            
-203BIS G KC=0.16 11$LC=0.035 11$MC=0.0084 23$NC+=0.0028 8                       
+203BI  L 883.39    1911/2-                                                  F   
+203BI  G 883.4     2  3.9    18                                                 
+203BI2 G %IG=2.1 10$                                                            
+203BI CG E$From adopted gammas. E|g=883.5 keV {I10} in 1969Ho37                 
+203BI CG RI$From I|g(883.4|g)/I|g(1091.9|g)=0.11 {I5} in 1969Ho37 and           
+203BI2CG I|g(1091.9|g)=35 {I2} in 1972Al25                                      
+203BI  L 893.54     8  5/2-                                                 F   
+203BI  E               0.40  19   3.0  14  7.47  21              3.4      16    
+203BIS E EAV=1038.6 67$CK=0.7090 17$CL=0.1304 4$CM+=0.04292 11                  
+203BI  G 893.5     1  34     2 E2                      0.00873                  
+203BI2 G %IG=18.7 9$                                                            
+203BIS G  KC=0.00684 10$LC=0.001434 20$MC=0.000345 5                            
+203BIS G  NC=8.80E-5 13$OC=1.758E-5 25$PC=1.93E-6 3                             
+203BI CG M$|a(K)exp=0.0076 {I20} (1972Al25).                                    
+203BI  L 908.72     7  7/2-                                                 F   
+203BI  E                1.0  3     8   3   7.05  15              9.0      30    
+203BIS E EAV=1031.8 67$CK=0.7106 17$CL=0.1308 4$CM+=0.04303 11                  
+203BI  G 908.6     1 100       M1+E2     0.96    20    0.0169 19                
+203BI2 G %IG=54.9 10$                                                           
+203BIS G  KC=0.0137 16$LC=0.00242 23$MC=0.00057 6                               
+203BIS G  NC=0.000146 14$OC=3.0E-5 3$PC=3.5E-6 4                                
+203BI CG M,MR$|a(K)exp=0.017 {I2} (1972Al25) and                                
+203BI2CG |a(K)exp=0.013 {I1}, K/L=5 (1969Al10).                                 
+203BI  L 1090.98    7  7/2-                                                 B   
+203BI  E               1.42  20  14.0  20  6.75   7              15.4     22    
+203BIS E EAV=951.3 67$CK=0.7292 15$CL=0.1345 3$CM+=0.04430 10                   
+203BI  G 182.3     1   0.2   1 M1                      1.85                     
+203BI2 G %IG=0.11 5$                                                            
+203BIS G  KC=1.506 22$LC=0.262 4$MC=0.0617 9                                    
+203BIS G  NC=0.01579 23$OC=0.00323 5$PC=0.000384 6                              
+203BI CG M$|a(K)exp=1.9 {I2} (1972Al25); |a(K)exp=1.8 {I3} (1969Al10).          
+203BI  G 197.4     2   1.0   3 M1+E2     -0.3          1.396                    
+203BI2 G %IG=0.55 17$                                                           
+203BIS G  KC=1.120 16$LC=0.211 3$MC=0.0500 8                                    
+203BIS G  NC=0.01279 19$OC=0.00259 4$PC=0.000300 5                              
+203BI CG M$|a(K)exp=1.5 {I5}(1972Al25);  |a(K)exp=1.4 {I1} (1969Al10).          
+203BI CG MR$From adopted gammas                                                 
+203BI  G 1090.9    1  35     2 M1+E2     0.51    22    0.0134 14                
+203BI2 G %IG=19.2 9$                                                            
+203BIS G  KC=0.0110 12$LC=0.00186 17$MC=0.00043 4                               
+203BIS G  NC=0.000111 10$OC=2.27E-5 21$PC=2.7E-6 3                              
+203BI CG M,MR$ from |a(K)exp=0.011 {I1} (1969Al10). Other:                      
+203BI2CG |a(K)exp=0.0019 {I6} (1972Al25)                                        
+203BI  L 1098.21    9  1/2+            305 MS     5                         CM  
+203BI  E                0.1  1     5   3    8.8   3              5        3  1U 
+203BIS E EAV=936.2 63$CK=0.7711 5$CL=0.14968 17$CM+=0.04970 6                   
+203BI  G 189.5     1   7.0   6 E3                      5.63                     
+203BI2 G %IG=3.84 34$                                                           
+203BIS G  KC=0.473 7$LC=3.79 6$MC=1.050 15                                      
+203BIS G  NC=0.270 4$OC=0.0501 8$PC=0.00397 6                                   
+203BI CG M$|a(K)exp=0.49 {I5} (1972Al25); |a(K)exp=0.47 {I4} (1969Al10).        
+203BI  G 204.7     1   0.9   3 M2+E3     3.4     4     4.04   8                 
+203BI2 G %IG=0.49 16$                                                           
+203BIS G  KC=0.74 9$LC=2.43 5$MC=0.668 12                                       
+203BIS G  NC=0.171 3$OC=0.0320 6$PC=0.00260 4                                   
+203BI CG M,MR$|a(K)exp=0.8 {I3} (1972Al25);                                     
+203BI2CG |a(K)exp=0.75 {I6}, K/L=0.3 (1969Al10).                                
+203BI  G 1098.1        0.007 LT[M4]                    0.1210                  ?
+203BI2 G %IG LT 0.00384$                                                        
+203BIS G  KC=0.0905 13$LC=0.0230 4$MC=0.00570 8                                 
+203BIS G  NC=0.001471 21$OC=0.000297 5$PC=3.35E-5 5                             
+203BI CG E,RI$From adopted gammas. Not seen in {+203}Po |e decay                
+203BI  L 1123.72    8 (7/2)-                                                    
+203BI  E               1.76  15  18.2  15  6.63   4             20.0      16    
+203BIS E EAV=936.9 67$CK=0.7323 15$CL=0.1352 3$CM+=0.04451 10                   
+203BI  G 214.8     1  26     2 M1+E2     3.9     1     0.401  7                 
+203BI2 G %IG=14.3 11$                                                           
+203BIS G  KC=0.193 4$LC=0.1557 22$MC=0.0405 6                                   
+203BIS G  NC=0.01032 15$OC=0.00194 3$PC=0.0001653 24                            
+203BI CG M,MR$|a(K)exp=0.21 {I2} (1972Al25);                                    
+203BI2CG |a(K)exp=0.18 {I2}, K/L=1.2 (1969Al10).                                
+203BI  G 240.4     5  0.85   9 (E2)                    0.241                    
+203BI2 G %IG=0.47 5$                                                            
+203BIS G  KC=0.1101 17$LC=0.0975 16$MC=0.0255 5                                 
+203BIS G  NC=0.00648 11$OC=0.001217 20$PC=0.0001027 17                          
+203BI cG E,RI,M$From adopted gammas.                                            
+203BI2cG E|g was not observed in {+203}Po |e decay                              
+203BI  G 1123.9    1   2.9   3 M1+E2     3.6     8     0.0062 4                 
+203BI2 G %IG=1.59 16$                                                           
+203BIS G  KC=0.0050 3$LC=0.00093 5$MC=0.000220 11                               
+203BIS G  NC=5.6E-5 3$OC=1.13E-5 6$PC=1.29E-6 8$IPC=4.05E-7 16                  
+203BI CG M,MR$From adopted gammas.                                              
 203BI  L    1277.1819 (7/2)-                                                    
-203BI  E               0.26  13   3.3  17  7.32  22              3.6      18    
-203BIS E EAV=876 14$CK=0.745 3$CL=0.1378 6$CM+=0.04538 19                       
-203BI  G  186.7    5  4.9    LE  (M1+E2)                 1.2   7                
-203BI CG E,RI,M$From adopted gammas.                                            
-203BIS G KC=0.8 7$LC=0.271 15$MC=0.067 8$NC+=0.0225 23                          
-203BI  G 1277.1    2  1.1    2   (M1+E2)                0.008  4                
-203BI CG $ Placement from 1982Lo14                                              
+203BI  E               0.26  12   3.4  16  7.31  20              3.7      17    
+203BIS E EAV=869.4 66$CK=0.7459 13$CL=0.1380 3$CM+=0.04548 9                    
+203BI  G 186.5     5  4.9    LEM1(+E2)   1.5     LT    1.3    4                 
+203BI2 G %IG LE 2.69$                                                           
+203BIS G  KC=1.0 5$LC=0.258 13$MC=0.063 6                                       
+203BIS G  NC=0.0162 15$OC=0.00318 18$PC=0.00033 3                               
+203BI cG E,RI,M,MR$From adopted gammas.                                         
+203BI2cG E|g was not observed in {+203}Po |e decay                              
+203BI  G 1277.1    2  1.1    2 M1(+E2)   1.6     LT    0.0082 22                
+203BI2 G %IG=0.60 11$                                                           
+203BIS G  KC=0.0067 18$LC=0.0011 3$MC=0.00026 7                                 
+203BIS G  NC=6.7E-5 17$OC=1.4E-5 4$PC=1.6E-6 5$IPC=1.9E-5 4                     
+203BI CG E$Placement from 1982Lo14                                              
+203BI CG M,MR$From adopted gammas.                                              
+203BI  L 1312.97    9 3/2+             410 PS    30                         D   
+203BI CL T$From 175ce(K)-215ce(K)(|Dt) in 1986Be07                              
+203BI  E               0.59  13   8.2  18  6.92  10              8.8      19    
+203BIS E EAV=853.6 66$CK=0.7488 13$CL=0.1387 3$CM+=0.04569 9                    
+203BI  G 214.8     1  26     2 M1+E2     3.6     +10-6 0.409  24                
+203BI2 G %IG=14.3 11$                                                           
+203BIS G  KC=0.201 24$LC=0.1558 23$MC=0.0405 6                                  
+203BIS G  NC=0.01032 15$OC=0.00194 3$PC=0.000166 4                              
+203BI CG M,MR$|a(K)exp=0.21 {I2}. Others: |a(K)exp=0.18 {I2}, K/L=1.2 (1969Al10)
+203BI  G 419.3     1   4.4   4 E1                      0.01439                  
+203BI2 G %IG=2.42 22$                                                           
+203BIS G  KC=0.01183 17$LC=0.00196 3$MC=0.000457 7                              
+203BIS G  NC=0.0001160 17$OC=2.33E-5 4$PC=2.63E-6 4                             
+203BI CG M$|a(K)exp|<0.012. Others: |a(K)exp=0.008 {I5} (1969Al10).             
+203BI  L 1352.84    8  7/2-                                                     
+203BI  E               0.18  4    2.7  6   7.39   9              2.9      6     
+203BIS E EAV=836.1 66$CK=0.7520 12$CL=0.1394 3$CM+=0.04592 9                    
+203BI  G 261.8     1   2.1   7 M1+E2     1.6     3     0.32   5                 
+203BI2 G %IG=1.2 4$                                                             
+203BIS G  KC=0.22 5$LC=0.077 3$MC=0.0192 5                                      
+203BIS G  NC=0.00491 13$OC=0.00095 3$PC=9.2E-5 6                                
+203BI CG M,MR$From adopted gammas.                                              
+203BI  G 1352.9    1  2.5    3 M1                      0.00890                  
+203BI2 G %IG=1.37 16$                                                           
+203BIS G  KC=0.00728 11$LC=0.001205 17$MC=0.000282 4                            
+203BIS G  NC=7.20E-5 10$OC=1.473E-5 21$PC=1.764E-6 25$IPC=4.48E-5 7             
 203BI CG M$From adopted gammas.                                                 
-203BIS G KC=0.006 3$LC=0.0011 5                                                 
-203BI  L    1312.93 9 3/2+             410 PS    30                         D   
-203BI CL T$From 1986Be07                                                        
-203BI  E               0.59  14   8.0  19  6.93  11              8.6      20    
-203BIS E EAV=861 14$CK=0.7475 25$CL=0.1384 6$CM+=0.04559 18                     
-203BI  G  214.8    1  26     2  M1+E2     3.6    +13-6   0.42  3                
-203BI CG M$EKC=0.21 2. Others: EKC=0.18 2, K/L=1.2 (1969Al10).                  
-203BIS G KC=0.20 3$LC=0.158 1$MC=0.0411$NC+=0.0136                              
-203BI  G  419.3    1   4.4   4  E1                      0.0145                  
-203BI CG M$EKC LE 0.012. Others: EKC=0.008 5 (1969Al10).                        
-203BIS G KC=0.0119 4$LC=0.00197 6$MC=0.00046 1$NC+=0.00015 1                    
-203BI  L    1352.83 8 (7/2-)                                                    
-203BI  E               0.19  5    2.8  7   7.38  11              3.0      7     
-203BIS E EAV=843 14$CK=0.7507 24$CL=0.1391 6$CM+=0.04583 18                     
-203BI  G  261.8    1   2.1   7  (M1+E2)                  0.4   3                
-203BI CG M$From adopted gammas.                                                 
-203BIS G KC=0.33 25$LC=0.085 15$MC=0.021 3$NC+=0.0069 9                         
-203BI  G 1352.9    1  2.5    3   (M1+E2)                                        
-203BI CG M$From adopted gammas.                                                 
-203BIS G CC=0.00398$KC=0.00322 10$LC=0.00058 2                                  
-203BI  L    1488.0910  5/2+                                                 E   
-203BI  E               0.31  5    5.7  9   7.03   8              6.0      10    
-203BIS E EAV=784 14$CK=0.7608 21$CL=0.1413 5$CM+=0.04658 17                     
-203BI  G 175.2     1   5.4   5   M1                      2.16                   
-203BI CG M$EKC=1.9 2. Others: EKC=1.6 1, K/L=5 (1969Al10).                      
-203BIS G KC=1.76 6$LC=0.307 10$MC=0.0721 22$NC+=0.0242 8                        
-203BI  G  389.9    2   2.0   2  E2                      0.0582                  
-203BI CG M$EKC=0.048 11. Others: EKC=0.034 11 (1969Al10).                       
-203BIS G KC=0.0368 11$LC=0.0160 5$MC=0.00406 13$NC+=0.00134 4                   
-203BI  L    1609.9814 (5/2-)                                                    
-203BI  E               0.089 10  2.07  20  7.42   5              2.16     21    
-203BIS E EAV=730 14$CK=0.7686 19$CL=0.1432 5$CM+=0.04721 15                     
-203BI  G 486.1     1  3.8    3  E2                      0.0332                  
-203BI CG $ Placement from 1982Lo14                                              
-203BI CG M$EKC=0.029 8. Others: EKC=0.022 6 (1969Al10).                         
-203BIS G KC=0.0229 7$LC=0.00771 24$MC=0.00193 6$NC+=0.00064 2                   
-203BI  L    2135.8410 (3/2,5/2)+                                                
-203BI  E               0.10  1    9.4  7   6.57   4              9.5      7     
-203BIS E EAV=500 14$CK=0.7902 7$CL=0.1494 3$CM+=0.04938 11                      
-203BI  G  647.7    1   3.7   3  M1                      0.0622                  
-203BI CG M$EKC=0.051 8. Others: EKC=0.04 1 (1969Al10).                          
-203BIS G KC=0.0508 16$LC=0.0086 3                                               
-203BI  G  822.9    1   4.3   3 (M1)                     0.0335                  
-203BI CG M$EKC=0.023 10.                                                        
-203BIS G KC=0.0274 9$LC=0.00461 14                                              
-203BI  G 1037.7    4   0.5   2                                                  
-203BI  G 1242.4    1  8.4    5  E1                                              
-203BI CG M$EKC=0.0019 6.                                                        
-203BIS G CC=0.00179$KC=0.00149 5$LC=0.00023 1                                   
-203BI  L    2231.1111 (3/2,5/2+)                                                
-203BI  E               0.039 5    4.9  4   6.81   4              4.9      4     
-203BIS E EAV=459 14$CK=0.7921 6$CL=0.1503 3$CM+=0.04970 10                      
-203BI  G  743.0    1   1.1   2 (M1)                     0.0436                  
-203BI CG M$EKC=0.033 18.                                                        
-203BIS G KC=0.0356 11$LC=0.00601 18                                             
-203BI  G  918.1    1   1.5   2                                                  
-203BI  G 1133.1    2  1.0    2                                                  
-203BI  G 1337.9    2  5.3    4                                                  
-203BI  L    2287.0112(1/2+,3/2,5/2+)                                           ?
-203BI  E              0.0085 17  1.31  21  7.35   7              1.32     21   ?
-203BIS E EAV=434 14$CK=0.7929 5$CL=0.1508 3$CM+=0.04988 10                      
-203BI  G  799.0    1   1.1   2                                                  
-203BI CG E$ From fig. 4 of 1972Al25                                             
+203BI  L 1488.14   10  5/2+                                                 E   
+203BI  E               0.28  5    5.3  10  7.05   8              5.6      10    
+203BIS E EAV=776.7 66$CK=0.7619 11$CL=0.14158 24$CM+=0.04667 8                  
+203BI  G 175.2     1   5.4   5 M1(+E2)   0.2     2     2.02   14                
+203BI2 G %IG=2.97 28$                                                           
+203BIS G  KC=1.63 15$LC=0.296 9$MC=0.070 3                                      
+203BIS G  NC=0.0179 8$OC=0.00365 12$PC=0.000427 9                               
+203BI CG M,MR$|a(K)exp=1.9 {I2}. Others: |a(K)exp=1.6 {I1}, K/L=5 (1969Al10).   
+203BI  G 389.9     2   2.0   2 E2                      0.0575                   
+203BI2 G %IG=1.10 11$                                                           
+203BIS G  KC=0.0366 6$LC=0.01575 23$MC=0.00400 6                                
+203BIS G  NC=0.001020 15$OC=0.000196 3$PC=1.83E-5 3                             
+203BI CG M$|a(K)exp=0.048 {I11}. Others: |a(K)exp=0.034 {I11} (1969Al10).       
+203BI  L 1609.82   13 (5/2)-                                                    
+203BI  E               0.086 8   2.07  17  7.42   4              2.16     18    
+203BIS E EAV=723.3 66$CK=0.7696 9$CL=0.14339 22$CM+=0.04729 8                   
+203BI  G 486.1     1  3.8    3 E2                      0.0329                   
+203BI2 G %IG=2.09 17$                                                           
+203BIS G  KC=0.0228 4$LC=0.00761 11$MC=0.00191 3                                
+203BIS G  NC=0.000486 7$OC=9.43E-5 14$PC=9.24E-6 13                             
+203BI CG E$Placement from 1982Lo14                                              
+203BI CG M$|a(K)exp=0.029 {I8}. Others: |a(K)exp=0.022 {I6} (1969Al10).         
+203BI  L 2135.88   10 (3/2,5/2)+                                                
+203BI  E               0.099 7    9.4  5   6.560 25              9.5      5     
+203BIS E EAV=493.3 66$CK=0.7906 4$CL=0.1495 2$CM+=0.04943 6                     
+203BI  G 647.7     1   3.7   3 M1(+E2)   0.5     LT    0.055  5                 
+203BI2 G %IG=2.03 17$                                                           
+203BIS G  KC=0.045 4$LC=0.0077 5$MC=0.00181 12                                  
+203BIS G  NC=0.00046 3$OC=9.5E-5 7$PC=1.12E-5 8                                 
+203BI cG M,MR$|a(K)exp=0.051 {I8}. Others: |a(K)exp=0.04 {I1} (1969Al10).       
+203BI  G 822.9     1   4.3   3 M1(+E2)   1.2     LT    0.025  7                 
+203BI2 G %IG=2.36 17$                                                           
+203BIS G  KC=0.021 6$LC=0.0036 8$MC=0.00085 18                                  
+203BIS G  NC=0.00022 5$OC=4.4E-5 10$PC=5.2E-6 12                                
+203BI CG M,MR$|a(K)exp=0.023 {I10}.                                             
+203BI  G 1037.7    4   0.5   2 [M1,E2]                 0.01748                  
+203BI2 G %IG=0.27 11$                                                           
+203BIS G  KC=0.01435 21$LC=0.00239 4$MC=0.000560 8                              
+203BIS G  NC=0.0001431 20$OC=2.93E-5 5$PC=3.50E-6 5                             
+203BI  G 1242.4    1  8.4    5 E1                      0.00181                  
+203BI2 G %IG=4.61 29$                                                           
+203BIS G  KC=0.001484 21$LC=0.000225 4$MC=5.21E-5 8                             
+203BIS G  NC=1.326E-5 19$OC=2.70E-6 4$PC=3.20E-7 5$IPC=2.91E-5 4                
+203BI CG M$|a(K)exp=0.0019 {I6}.                                                
+203BI  L 2231.16   11 (3/2,5/2)+                                                
+203BI  E               0.037 3    4.9  3   6.80   3              4.9      3     
+203BIS E EAV=451.6 66$CK=0.7923 3$CL=0.1504 2$CM+=0.04975 5                     
+203BI  G 743.0     1   1.1   2 M1(+E2)   1.9     LT    0.030  12                
+203BI2 G %IG=0.60 11$                                                           
+203BIS G  KC=0.024 10$LC=0.0044 14$MC=0.0010 3                                  
+203BIS G  NC=0.00026 8$OC=5.4E-5 17$PC=6.3E-6 22                                
+203BI CG M,MR$|a(K)exp=0.033 {I18}.                                             
+203BI  G 918.1     1   1.5   2 [M1,E2]                 0.0240                   
+203BI2 G %IG=0.82 11$                                                           
+203BIS G  KC=0.0197 3$LC=0.00329 5$MC=0.000770 11                               
+203BIS G  NC=0.000197 3$OC=4.03E-5 6$PC=4.81E-6 7                               
+203BI  G 1133.1    2  1.0    2 [M1,E2]                 0.01394                  
+203BI2 G %IG=0.55 11$                                                           
+203BIS G  KC=0.01145 16$LC=0.00191 3$MC=0.000446 7                              
+203BIS G  NC=0.0001139 16$OC=2.33E-5 4$PC=2.79E-6 4$IPC=1.031E-6 17             
+203BI  G 1337.9    2  5.3    4 [E1]                    1.63E-3                  
+203BI2 G %IG=2.91 23$                                                           
+203BIS G  KC=0.001306 19$LC=0.000198 3$MC=4.57E-5 7                             
+203BIS G  NC=1.163E-5 17$OC=2.37E-6 4$PC=2.81E-7 4$IPC=6.95E-5 10               
+203BI  L 2287.06   12(3/2,5/2+)                                                ?
+203BI  E              0.0080 11  1.31  16  7.35   6              1.32     16   ?
+203BIS E EAV=427.1 68$CK=0.7931 2$CL=0.1509 2$CM+=0.04994 5                     
+203BI  G  799.0    1   1.1   AP                                                 
+203BI2 G %IG AP 0.604$                                                          
+203BI CG E$From Figure 4 of 1972Al25                                            
+203BI CG RI$ Estimated by the evaluator from Figure 4 of 1972Al25, compared to  
+203BI2CG I|g(743.0|g)=1.1                                                       
 203BI  G  973.9    2   0.9   2                                                  
+203BI2 G %IG=0.49 11$                                                           
 203BI  G 1188.7    2  0.4    2                                              Q   
-203BI  L    2566.6714                                                          ?
-203BI  E              0.0026 7   1.59  25  7.13   7              1.59     25   ?
-203BIS E EAV=311 14$CK=0.7944$CL=0.1531 3$CM+=0.05078 10                        
+203BI2 G %IG=0.22 11$                                                           
+203BI  L 2566.72   14 (3/2-,5/2,7/2)                                           ?
+203BI  E              0.0024 4   1.59  23  7.12   7              1.59     23   ?
+203BIS E EAV=303.8 67$CK=0.7944$CL=0.1533 2$CM+=0.05083 5                       
 203BI  G 1475.7    2  1.1    3                                                  
+203BI2 G %IG=0.60 17$                                                           
 203BI  G 1658.1    2  0.9    2                                                  
+203BI2 G %IG=0.49 11$                                                           
 203BI  G 1673.0    3  0.9    2                                                  
-203BI  L    2689.3911                                                          ?
-203BI  E              0.0013 4   1.92  25  6.98   6              1.92     25   ?
-203BIS E EAV=256 14$CK=0.7939 3$CL=0.1542 3$CM+=0.05119 11                      
+203BI2 G %IG=0.49 11$                                                           
+203BI  L 2689.45   10  (3/2-,5/2,7/2)                                          ?
+203BI  E              0.0011821  1.92  23  6.97   6              1.92     23   ?
+203BIS E EAV=249.0 68$CK=0.7938 2$CL=0.1544 2$CM+=0.05125 6                     
 203BI  G 1201.6    4  0.4    2                                              Q   
+203BI2 G %IG=0.22 11$                                                           
 203BI  G 1598.5    3  0.9    2                                              Q   
+203BI2 G %IG=0.49 11$                                                           
 203BI  G 1780.7    1  1.2    2                                                  
+203BI2 G %IG=0.66 11$                                                           
 203BI  G 1795.9    2  1.0    2                                                  
-203BI  L    2752.0914                                                           
-203BI  E                         0.93  13  7.26   7              0.93     13   ?
-203BIS E CK=0.7934 3$CL=0.1548 3$CM+=0.05142 12                                 
+203BI2 G %IG=0.55 11$                                                           
+203BI  L 2752.14   14 (3/2,5/2,7/2)                                             
+203BI  E                         0.93  12  7.25   6              0.93     12    
+203BIS E CK=0.7932 2$CL=0.1549 2$CM+=0.05148 6                                  
 203BI  G 1264.0    1  1.7    2                                                  
-203BI  L    3130.4817 (3/2,5/2+)                                                
-203BI  E                         1.98  22  6.65   6              1.98     22   ?
-203BIS E CK=0.7872 8$CL=0.1595 6$CM+=0.05329 21                                 
+203BI2 G %IG=0.93 11$                                                           
+203BI  L 3130.52   17 (3/2,5/2+)                                                
+203BI  E                         1.98  20  6.64   5              1.98     20    
+203BIS E CK=0.7868 4$CL=0.1598 3$CM+=0.05340 11                                 
 203BI  G 1817.5    3  1.9    2                                                  
+203BI2 G %IG=1.04 11$                                                           
 203BI  G 2032.5    3  0.7    2                                                  
+203BI2 G %IG=0.38 11$                                                           
 203BI  G 2236.9    2  1.0    2                                                  
+203BI2 G %IG=0.55 11$                                                           
                                                                                 
-203BI    207AT A DECAY                                           05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI CA HF$Using R0(203BI)=1.457 6, weighted average from the neighboring      
-203BI2CA 204PO (N=120) and 202PB (N=120) even-even isotopes (1998Ak04).         
-207AT  P 0            9/2-             1.80 H    4               5872     3     
+203BI    207AT A DECAY                                           21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI cA HF$Using r{-0}({+203}Bi)=1.457 {I6}, weighted average from the         
+203BI2cA neighboring {+204}Po (r{-0}=1.476 {I5}) and {+202}Pb                   
+203BIxcA (r{-0}=1.4550 {I17}) even-even N=120 nuclei                            
+207AT  P 0            9/2-             1.81 H    3               5872     3     
+207AT cP E,J,T$From adopted levels for {+207}At (2011Ko04)                      
+207AT cP $Q(|a) from 2021Wa16                                                   
 203BI  N                        0.086  10                                       
-203BI CN BR$From syst of A-DECAY HF (1980Sc26). Other: %A AP 10% (1951Ba14)     
-203BI  L 0            9/2-                                                      
-203BI CL J$Favored A-DECAY from the 207AT GS (JPI=9/2-).                        
-203BI  A 5758      3  100        1.06  13                                       
-203BI CA E$Weighted average of 5752 KEV 8 (1963Ho18) and 5759 KEV 3 (1969Go23); 
-203BI2CA This value is recommended also by 1991Ry01.                            
-203BI CA $The measured 207AT A-DECAY anisotropies of A2=0.153 5, A4=-0.037 6    
-203BI2CA (1997Sc26 and 1996Sc35) yields a L=2/L=0 mixing ratio of               
-203BI3CA 0.077 3 and a L=4/L=0 mixing ratio of -0.023 4. Hence the decay        
-203BI2CA is interpreted as J to J (L=0) with a L=2 component of 0.17%           
+203BI cN BR$From adopted levels for {+207}At (2011Ko04)                         
+203BI cL E,J,T$From adopted levels                                              
+203BI  L 0            9/2-             11.76 H   5                              
+203BI  A 5758      3  100        1.07  13                                       
+203BI cA E$From 1991Ry01, based on 5752 keV {I8} (1963Ho18) and 5759 keV {I3}   
+203BI2cA (1969Go23)                                                             
+203BI cA $The measured {+207}At |a-decay anisotropies of A{-2}=0.153 {I5},      
+203BI2cA A{-4}=-0.037 {I6} (1997Sc26 and 1996Sc35) suggests a L=2/L=0 mixing    
+203BI3cA ratio of 0.077 {I3} and a L=4/L=0 mixing ratio of -0.023 {I4}. Hence,  
+203BI2cA the decay is interpreted as J to J (L=0) with a L=2 component of 0.17% 
                                                                                 
-203BI    198PT(11B,6NG)                1994Da17                  05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI C  E(11B)=74 MEV; Targets: isotopically enriched 198PT comprising of      
-203BI2C  three stacked foils with a combined thickness of AP 750 MG/CM2;        
-203BI3C  Detectors: ^TESSA3 array with 16 escape-suppressed GELI detectors,     
-203BI4C  surrounding a 50-element inner ball of bismuth germanate detectors.    
-203BI5C  Measured: EG, GG coin with a BGO threshold fold of 4.                  
-203BI CG E$ From 1994Da17. All G-rays are in coincidence with 813.7, 301.3 and  
-203BI2CG 497.5 KEV G-rays that are above the JPI=25/2+ isomer. The G-rays are   
-203BI3CG interpreted as M1 by the authors, but no experimental evidences are    
-203BI4CG presented.                                                             
-203BI CL E$From measured EG. The structure is interpreted as a DJ=1 band.       
+203BI    198PT(11B,6NG)                1994Da17                  21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI c  E({+11}B)=74 MeV; Targets: isotopically enriched {+198}Pt comprising of
+203BI2c  three stacked foils with a combined thickness of |?750 mg/cm{+2};      
+203BI3c  Detectors: TESSA3 array with 16 escape-suppressed Ge(Li) detectors,    
+203BI4c  surrounding a 50-element inner ball of bismuth germanate detectors.    
+203BI5c  Measured: E|g, |g|g coin with a BGO threshold fold of 4.               
+203BI cG E$From 1994Da17. All |g-rays are in coincidence with 813.7, 301.3 and  
+203BI2cG 497.5 keV |g-rays that are above the J|p=25/2+ isomer. The |g-rays are 
+203BI3cG interpreted as M1 by the authors, but no experimental evidences are    
+203BI4cG presented.                                                             
+203BI cL E$From measured E|g. The structure is interpreted as a |DJ=1 band.     
+203BI  L 3529.7                                                                 
 203BI  L 3529.7+X                                                               
-203BI CL E$From the observed coincidences between the in-band G rays and        
-203BI2CL 497.5G, depopulating the 31/2- level at 3529.7 KEV (1994Da17).         
+203BI cL E$From the observed coincidences between the in-band |g rays and       
+203BI2cL 497.5|g, depopulating the 31/2- level at 3529.7 keV (1994Da17).        
 203BI  L   3704.7+X                                                             
 203BI  G 175       1                                                            
 203BI  L   3950.7+X                                                             
@@ -760,250 +1023,253 @@
 203BI  L   5824.7+X                                                             
 203BI  G 577       1                                                            
                                                                                 
-203BI    203TL(3HE,3NG)                1982LO14                  05NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI C  E(3HE)=20-27 MEV, pulsed beam; Targets: isotopically enriched 203TL;   
-203BI2C  Detectors: GELI, intrinsic germanium detectors, SI(LI) detector;       
-203BI3C  Measured: excitation functions, EG, IG, G singles, GG coin, G(THETA),  
-203BI3C  G(T), CE; Deduced: level scheme, JPI, T1/2, EKC, ELC, K/L, transition  
-203BI4C  multipolarities                                                        
-203BI CG E,RI,MR$ From 1982Lo14.                                                
-203BI CG M$ Based on G(THETA), EKC, ELC, K/L and multiple decay branches in     
-203BI2CG 1982Lo14.Uncertainties in EKC and ELC range between 10% and 50%.       
-203BI CL E$From least-squares fit to EG by assuming |DE|g=0.5 KEV.              
-203BI CL J$ From deduced transition multipolarities and observed multiple       
-203BI2CL decay branches in 1982Lo14, unless otherwise specified.                
-203BI CL T$ From 1982Lo14.                                                      
-203BI CL E(A)$CONF=(P,H9/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(G)$CONF=(P,H9/2,+1)(NU{+-6}){-2+}                                    
-203BI CL E(H)$Admixture between CONF=(P,H9/2,+1)(NU{+-6}){-3+} and              
-203BI2CL CONF=(P,H9/2,+1)(NU{+-6}){-4+}                                         
-203BI CL E(B)$CONF=(P,F7/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(C)$CONF=(P,S1/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(D)$CONF=(P,D3/2,-1)(NU{+-6}){-0+}                                    
-203BI CL E(E)$CONF=(P,I13/2,+1)(NU{+-6}){-0+}                                   
-203BI CL E(F)$CONF=((P,H9/2,+1)(N,F5/2,-1)(N,I13/2,-1))(NU{+-4})                
+203BI    203TL(3HE,3NG)                1982LO14                  21NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI c  E({+3}He)=20-27 MeV, pulsed beam; Targets: isotopically enriched       
+203BI2c  {+203}Tl; Detectors: Ge(Li), intrinsic germanium detectors, Si(Li)     
+203BI3c  detector; Measured: excitation functions, E|g, I|g, |g singles, |g|g   
+203BI3c  coin, |g(|q), |g(t), ce; Deduced: level scheme, J|p, T{-1/2},          
+203BI4c  |a(K)exp, |a(L)exp, K/L, transition multipolarities                    
+203BI cG E,RI,MR$From 1982Lo14.                                                 
+203BI cG M$Based on |g(|q), |a(K)exp, |a(L)exp, K/L and multiple decay branches 
+203BI2cG in 1982Lo14. Uncertainties in |a(K)exp and |a(L)exp range between 10%  
+203BIxcG and 50%.                                                               
+203BI cL E$From least-squares fit to E|g by assuming |DE|g=0.5 keV.             
+203BI cL J,T$From 1982Lo14                                                      
+203BI cL E(A)$Configuration=|p(h{-9/2}{++1})                                    
+203BI cL E(G)$Configuration=|p(h{-9/2}{++1})~#2{++}                             
+203BI cL E(B)$Configuration=|p(f{-7/2}{++1})                                    
+203BI cL E(C)$Configuration=|p(s{-1/2}{++1})                                    
+203BI cL E(D)$Configuration=|p(d{-3/2}{++1})                                    
+203BI cL E(E)$Configuration=|p(i{-13/2}{++1})                                   
+203BI cL E(F)$Configuration=|p(h{-9/2}{++1})~#                                  
+203BI2cL |n(f{-5/2}{+-1},i{-13/2}{+-1}){-4{+-}}                                 
+203BI PN                                                                     5  
 203BI  L 0            9/2-                                                  A   
-203BI  L      883.3 3 11/2-                                                 G   
+203BI  L 883.3     3  11/2-                                                 G   
 203BI  G 883.4        79.5      M1+E2    -0.2                                   
-203BI CG M$ EKC=0.021, K/L=4.8, A2=-0.40 13, A4=0.04 20.                        
-203BI  L      893.6 4 5/2-                                                  G   
+203BI cG M$|a(K)exp=0.021, K/L=4.8, A{-2}=-0.40 {I13}, A{-4}=0.04 {I20}.        
+203BI  L 893.6     4  5/2-                                                  G   
 203BI  G 893.5        33        E2                                              
-203BI CG M$ EKC=0.006,  A2=0.01 40, A4=0.04 60.                                 
-203BI  L      908.7 4 7/2-                                                  G   
+203BI cG M$|a(K)exp=0.006, A{-2}=0.01 {I40}, A{-4}=0.04 {I60}.                  
+203BI  L 908.7     4  7/2-                                                  G   
 203BI  G 908.6        45.7      M1+E2                                           
-203BI CG M$ EKC=0.013, K/L=6.5, A2=-0.07 10, A4=0.36 15.                        
-203BI  L      932.4 4 13/2-                                                 G   
+203BI cG M$|a(K)exp=0.013, K/L=6.5, A{-2}=-0.07 {I10}, A{-4}=0.36 {I15}.        
+203BI  L 932.4     4  13/2-                                                 G   
 203BI  G 932.5        100       E2                                              
-203BI CG M$ EKC=0.0064, K/L LE 6, A2=0.25 32, A4=0.004 50.                      
-203BI  L     1091.0 3 7/2-                                                  B   
+203BI cG M$|a(K)exp=0.0064, K/L|<6, A{-2}=0.25 {I32}, A{-4}=0.004 {I50}.        
+203BI  L 1091.0    3  7/2-                                                  B   
 203BI  G 197.4        5.0       M1+E2    -0.3                                   
-203BI CG M$ ELC LE 0.3, A2=0.1 6, A4=-0.0 8.                                    
+203BI cG M$|a(L)exp|<0.3, A{-2}=0.1 {I6}, A{-4}=-0.0 {I8}.                      
 203BI  G 1090.9      25.9       M1(+E2)   0.1                                   
-203BI CG M$ EKC=0.012,  A2=-0.041 16, A4=0.03 3.                                
-203BI  L     1097.7 5 1/2+              3 US     GE                         C   
+203BI cG M$|a(K)exp=0.012, A{-2}=-0.041 {I16}, A{-4}=0.03 {I3}.                 
+203BI  L 1097.7    5  1/2+              3 US     GE                         CM  
 203BI  G 189.2        1.9       E3                                              
-203BI CG M$ ELC=3.2.                                                            
+203BI cG M$|a(L)exp=3.2.                                                        
 203BI  G 204.0        2.8                                                       
-203BI CG $A2=0.2 8, A4=-0.0 2; ELC=0.43, but the value is inconsistent with the 
-203BI2CG assigned multipolarity.                                                
-203BI  L     1123.7 4 9/2-                                                      
+203BI cG $A{-2}=0.2 {I8}, A{-4}=-0.0 {I2}; |a(L)exp=0.43, but the value is      
+203BI2cG inconsistent with the assigned multipolarity.                          
+203BI  L 1123.7    3  9/2-                                                      
 203BI  G 214.8        9.1    LE M1+E2                                           
-203BI CG M$ EKC LE 0.43, K/L AP 4.3, A2=0.06 40, A4=0.1 6.                      
+203BI cG M$|a(K)exp|<0.43, K/L|?4.3, A{-2}=0.06 {I40}, A{-4}=0.1 {I6}.          
 203BI  G 240.4        3.2       M1+E2                                           
-203BI CG M$ EKC=0.34, A2=-0.21 24, A4=-0.4 4.                                   
-203BI  G 1123.8       10.9      M1+E2                                           
-203BI CG M$ EKC=0.005, A2=0.2 7, A4=0.15 11.                                    
-203BI  L     1231.3 5 9/2-                                                      
+203BI cG M$|a(K)exp=0.34. Other: A{-2}=-0.21 {I24}, A{-4}=-0.4 {I4}.            
+203BI  G 1123.8       10.9      M1+E2    3.6     8                              
+203BI cG M,MR$|a(K)exp=0.005. Other: A{-2}=0.2 {I7}, A{-4}=0.15 {I11}.          
+203BI  L 1231.4    4  9/2-                                                      
 203BI  G 140.2        5.1       M1+E2                                           
-203BI CG M$ ELC=0.50, A2=-0.02 9, A4=0.18 14.                                   
+203BI cG M$|a(L)exp=0.50, A{-2}=-0.02 {I9}, A{-4}=0.18 {I14}.                   
 203BI  G 348.2        6.8       M1+E2                                           
-203BI CG M$ EKC=0.04, A2=-0.05 33, A4=0.3 4.                                    
-203BI  L     1247.8 4 15/2-                                                 H   
+203BI cG M$|a(K)exp=0.04, A{-2}=-0.05 {I33}, A{-4}=0.3 {I4}.                    
+203BI  L 1247.8    4  15/2-                                                     
 203BI  G 315.4        42.1      M1+E2    -0.07                                  
-203BI CG M$ EKC=0.37, K/L=5.3, A2=-0.25 22, A4=-0.4 4.                          
+203BI cG M$|a(K)exp=0.37, K/L=5.3, A{-2}=-0.25 {I22}, A{-4}=-0.4 {I4}.          
 203BI  G 364.4        3      AP                                                 
-203BI  L     1248.5 4 13/2-                                                 H   
+203BI  L 1248.5    4  13/2-                                                     
 203BI  G 365.2        27.0      M1                                              
-203BI CG M$ EKC=0.26, K/L=6.5, A2=-0.20 45, A4=0.1 6.                           
+203BI cG M$|a(K)exp=0.26, K/L=6.5, A{-2}=-0.20 {I45}, A{-4}=0.1 {I6}.           
+203BI cG MR$~~0                                                                 
 203BI  G 1248.6       5.2       E2                                              
-203BI CG M$ EKC=0.004, A2=0.60 11, A4=-0.14 16.                                 
-203BI  L     1277.6 4 (7/2,9/2)-                                                
+203BI cG M$|a(K)exp=0.004, A{-2}=0.60 {I11}, A{-4}=-0.14 {I16}.                 
+203BI  L 1277.6    4  (7/2-)                                                    
 203BI  G 186.7        17.7   LE (M1+E2)                                         
-203BI CG M$ A2=-0.21 34, A4=-0.4 5. ELC=1.2, but value too high for the         
-203BI2CG proposed multipolarity.                                                
-203BI  G 1277.5       4.0       (M1+E2)                                         
-203BI CG M$ EKC=0.012.                                                          
-203BI  L     1298.9 6 (7/2,9/2,11/2)-                                           
-203BI  G 175.2        4.3       (M1+E2)                                         
-203BI CG M$ A2=-0.14 12, A4=-0.21 20. ELC=1.0, but value too high for the       
-203BI2CG proposed multipolarity.                                                
-203BI  L     1313.2 6 3/2+                                                  D   
+203BI cG M$A{-2}=-0.21 {I34}, A{-4}=-0.4 {I5}. |a(L)exp=1.2, but value too high 
+203BI2cG for the proposed multipolarity.                                        
+203BI  G 1277.6       4.0       (M1+E2)                                         
+203BI cG M$|a(K)exp=0.012.                                                      
+203BI  L 1298.9    6                                                            
+203BI  G 175.2        4.3                                                       
+203BI cG M$A{-2}=-0.14 {I12}, A{-4}=-0.21 {I20}. |a(L)exp=1.0, but value too    
+203BI2cG high for the proposed multipolarity.                                   
+203BI  L 1313.2    6  3/2+                                                  D   
 203BI  G 419.6        2.0                                                       
-203BI CG E$ Shown as 416.6G in fig. 6 of 1982Lo14.                              
-203BI  L     1352.9 4 (7/2-)                                                    
+203BI cG E$Shown as 416.6|g in fig. 6 of 1982Lo14.                              
+203BI  L 1352.9    4   7/2-                                                     
 203BI  G 262.0        12     AP (M1+E2)                                         
-203BI CG M$ EKC=1.53, K/L=2.7, A2=-0.1 3, A4=-0.4 5.                            
+203BI cG M$|a(K)exp=1.53, K/L=2.7, A{-2}=-0.1 {I3}, A{-4}=-0.4 {I5}.            
 203BI  G 1352.9       14.0      (M1+E2)                                         
-203BI CG M$ EKC=0.0022, A2=0.08 2, A4=0.04 10.                                  
-203BI  L     1408.8 7 13/2-                                                     
-203BI  G 161.0        2.8       M1(+E2)                                         
+203BI cG M$|a(K)exp=0.0022, A{-2}=0.08 {I2}, A{-4}=0.04 {I10}.                  
+203BI  L 1408.8    6  13/2-                                                     
+203BI  G 161.0        2.8       M1(+E2)  -0.25                                  
 203BI2 G FL=1247.8                                                              
-203BI CG M$ ELC AP 0.36, A2=-0.42 16, A4=-0.10 26.                              
-203BI  L     1479.4 7(5/2-,7/2-,9/2-)                                           
+203BI cG M$|a(L)exp|?0.36, A{-2}=-0.42 {I16}, A{-4}=-0.10 {I26}.                
+203BI  L 1479.4    6 (5/2-,7/2-)                                                
 203BI  G 126.5        15.1   LE M1(+E2)                                         
-203BI CG M$ A2=-0.14 3, A4=-0.3 4.                                              
-203BI  L     1484.0 7(13/2-)                                                    
+203BI cG M$A{-2}=-0.14 {I3}, A{-4}=-0.3 {I4}.                                   
+203BI  L 1483.3    6 (13/2-)                                                    
 203BI  G 235.5        2.0       M1+E2                                           
 203BI2 G FL=1247.8                                                              
-203BI CG M$ EKC=0.65, K/L GE 1.3, A2=-0.4 9, A4=-0.5 2.                         
-203BI  L     1494.4 7 (15/2-)                                                   
+203BI cG M$|a(K)exp=0.65, K/L|>1.3, A{-2}=-0.4 {I9}, A{-4}=-0.5 {I2}.           
+203BI  L 1494.4    6  (15/2-)                                                   
 203BI  G 246.6        2.2       M1(+E2)                                         
 203BI2 G FL=1247.8                                                              
-203BI CG M$ EKC LE 1.1.                                                         
-203BI  L     1499.1 5 (17/2-)                                                   
+203BI cG M$|a(K)exp|<1.1.                                                       
+203BI  L 1499.1    5  17/2-                                                     
 203BI  G 250.5        8.3    AP                                                 
 203BI2 G FL=1248.5                                                              
 203BI  G 251.4        2.9    AP                                                 
 203BI2 G FL=1247.8                                                              
-203BI CG RI$ Using RI (250.5G + 251.4G)=11.2 and branching ratios from (A,4NG). 
-203BI  L     1561.0 6 13/2+                                                 E   
+203BI cG RI$Using I|g (250.5|g + 251.4|g)=11.2 and branching ratios from        
+203BIxcG (|a,4n|g).                                                             
+203BI  L 1561.0    6  13/2+                                                 E   
 203BI  G 677.7        12.9      E1                                              
-203BI CG M$ EKC=0.001, A2=-0.16 42, A4=0.1 8.                                   
-203BI  L     1575.5 7 (17/2-)                                                   
+203BI cG M$|a(K)exp=0.001, A{-2}=-0.16 {I42}, A{-4}=0.1 {I8}.                   
+203BI  L 1575.5    6  (17/2-)                                                   
 203BI  G 327.7        4.0       M1+E2    -0.05                                  
 203BI2 G FL=1247.8                                                              
-203BI CG M$ EKC=0.4, K/L GE 2, A2=-0.23 25, A4=-0.02 38.                        
-203BI  L     1609.9 6 (5/2-)                                                    
+203BI cG M$|a(K)exp=0.4, K/L|>2, A{-2}=-0.23 {I25}, A{-4}=-0.02 {I38}.          
+203BI  L 1609.9    6  (7/2-)                                                    
 203BI  G 486.2        3.8       E2                                              
-203BI CG M$ EKC=0.01, A2=0.12 14, A4=-0.18 22.                                  
-203BI  L     1672.7 5 15/2-                                                     
+203BI cG M$|a(K)exp=0.01, A{-2}=0.12 {I14}, A{-4}=-0.18 {I22}.                  
+203BI  L 1672.7    5  15/2-                                                     
 203BI  G 424.2        6.0       M1+E2    0.1                                    
 203BI2 G FL=1248.5                                                              
-203BI CG M$ EKC=0.16, K/L=5.3, A2=-0.27 40, A4=-0.1 7.                          
-203BI  L     1714.5 7 (5/2-,7/2-)                                               
+203BI cG M$|a(K)exp=0.16, K/L=5.3, A{-2}=-0.27 {I40}, A{-4}=-0.1 {I7}.          
+203BI  L 1714.5    6  (5/2-)                                                    
 203BI  G 361.6        4.5       M1+E2                                           
-203BI CG M$ EKC=0.13, K/L=3.3, A2=-0.07 11, A4=0.07 17.                         
-203BI  L     1892.5 6 13/2+                                                 F   
+203BI cG M$|a(K)exp=0.13, K/L=3.3, A{-2}=-0.07 {I11}, A{-4}=0.07 {I17}.         
+203BI  L 1892.5    6  13/2+                                                 F   
 203BI  G 1009.2       8.1       E1                                              
-203BI CG M$ EKC=0.0012, A2=0.01 9, A4=0.08 14.                                  
-203BI  L     1903.5 5 17/2+                                                 F   
-203BI  G 230.9        1.3                                                       
+203BI cG M$|a(K)exp=0.0012, A{-2}=0.01 {I9}, A{-4}=0.08 {I14}.                  
+203BI  L 1903.5    5  17/2+                                                 F   
+203BI  G 230.9        1.3       E1                                              
+203BI cG M$quoted in 1982Lo14 from 1978Lo12                                     
 203BI  G 328                                                                   ?
 203BI  G 404.5        12.5      E1                                              
-203BI CG M$ EKC=0.04, K/L=5.0, A2=-0.16 45, A4=-0.1 8.                          
+203BI cG M$|a(K)exp=0.04, K/L=5.0, A{-2}=-0.16 {I45}, A{-4}=-0.1 {I8}.          
 203BI  G 655.6        20.0      E1                                              
 203BI2 G FL=1247.8                                                              
-203BI CG M$ EKC=0.005, A2=-0.10 3, A4 AP 0.                                     
-203BI  L     1990.6 7 (21/2+)          90 NS     7                          F   
-203BI CL T$Using G(T) spectra gated on 655.6 and 883.4 KEV G-rays               
+203BI cG M$|a(K)exp=0.005, A{-2}=-0.10 {I3}, A{-4}|?0.                          
+203BI  L 1990.6    7  (21/2+)          90 NS     7                          F   
+203BI cL T$Using 655.6|g(t) and 883.4|g(t) in 1982Lo14                          
 203BI  G 87.1                                                                  S
-203BI  L     2028.5 7                                                          ?
-203BI  G 125.0                                                                  
-203BI  L     2088.1 7 (21/2,23/2,25/2)+                                         
-203BI  G 184.6        5.6    LE (M1,E2)                                         
-203BI CG M$ ELC=0.33, A2=0.19 35, A4=-0.2 5.                                    
+203BI  L 2028.5    7                                                           ?
+203BI  G 125.0                                                                 ?
+203BI  L 2088.1    7  (21/2+)                                                   
+203BI  G 184.6        5.6    LE (E2)                                            
+203BI cG M$|a(L)exp=0.33, A{-2}=0.19 {I35}, A{-4}=-0.2 {I5}.                    
                                                                                 
-203BI    203TL(A,4NG)                  1983HU15,1982Hu07,1978HU0205NDS    200507
-203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 105, 1 (2005)$CUT=1-Mar-2005$          
-203BI C  1983Hu15: E(A)=50 MEV; target: 87% enriched in 203TL and with          
-203BI2C  thickness between 0.6 and 6.0 MG/CM2; detectors: GE(LI) detectors,     
-203BI3C  SI(LI) electron spectrometer; measured: EG, RI, GG coin, G(THETA),     
-203BI4C  CE, CE-CE coin; deduced: level scheme, JPI, T1/2, transition           
-203BI5C  multipolarities and strength, electron conversion coefficients         
-203BI6C  and sub-shell ratios.                                                  
-203BI C  1982Hu07: E(A)=64 MEV, pulsed beam with 1 ns on and 4 US off;          
-203BI2C  Target: 86% enriched in 203TL; detectors: two GE(LI) detectors         
-203BI3C  placed at +/-135 DEG relative to the beam direction; measured:         
-203BI4C  G(THETA,H,T); deduced: T1/2, G-FACTOR.                                 
-203BI C  1978Hu02: E=46,50,55 MEV; detectors: two GE(LI) detectors;             
-203BI2C  measured: G, GG, G(THETA), G(T), I(CE)(T), EG, IG.                     
-203BI CG E$From 1983Hu15, unless otherwise specified.                           
-203BI CG RI$From E(A)=50 MEV measurements of 1978Hu02. DRI=5-20%.               
-203BI CG M$From G(THETA) and EKC in 1978Hu02, unless otherwise specified.       
-203BI2CG Uncertainties in EKC were estimated at a level of 20% (1978Hu02).      
-203BI CG M(b)$E2 admixtures are possible.                                       
-203BI CL E$From a least-squares fit to EG.                                      
-203BI CL J$From deduced transition multipolarities and multiple decay           
-203BI2CL branches, unless otherwise specified.                                  
-203BI CL E(A)$CONF=(P,H9/2,+1)(NU{+-6}){-0+}                                    
-203BI CL E(B)$CONF=(P,H9/2,+1)(NU{+-6}){-2+}                                    
-203BI CL E(C)$Admixture between CONF=(P,H9/2,+1)(NU{+-6}){-3+} and              
-203BI2CL CONF=(P,H9/2,+1)(NU{+-6}){-4+}                                         
-203BI CL E(E)$CONF=((P,H9/2,+1)(N,F5/2,-1)(N,I13/2,-1)) (NU{+-4}){-0+}          
-203BI CL E(F)$CONF=((P,H9/2,+1)(N,I13/2,-2,12+)) (NU{+-4}){-0+}                 
-203BI  G 149.4     2  1.2                                                       
-203BI CG E$Reported in 1978Hu02, but not confirmed in 1983Hu15.                 
-203BI  G 502.1     2  3.9       M1+E2                                           
-203BI CG E$Reported in 1978Hu02, but not confirmed in 1983Hu15.                 
-203BI CG M$ EKC=0.04.                                                           
+203BI    203TL(A,4NG)                  1983HU15,1982Hu07,1978HU0221NDS    202109
+203BI  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 177, 509, 2021$CUT=4-Jul-2021$         
+203BI c  1983Hu15: E(|a)=50 MeV; target: 87% enriched in {+203}Tl and with      
+203BI2c  thickness between 0.6 and 6.0 mg/cm{+2}; detectors: Ge(Li) detectors,  
+203BI3c  Si(Li) electron spectrometer; measured: E|g, I|g, |g|g coin, |g(|q),   
+203BI4c  ce, ce-ce coin; deduced: level scheme, J|p, T{-1/2}, transition        
+203BI5c  multipolarities and strength, electron conversion coefficients         
+203BI6c  and sub-shell ratios.                                                  
+203BI c  1982Hu07: E(|a)=64 MeV, pulsed beam with 1 ns on and 4 |ms off;        
+203BI2c  Target: 86% enriched in {+203}Tl; detectors: two Ge(Li) detectors      
+203BI3c  placed at +/-135|' relative to the beam direction; measured:           
+203BI4c  |g(|q,H,t); deduced: T{-1/2}, g-factor.                                
+203BI c  1978Hu02: E=46,50,55 MeV; detectors: two Ge(Li) detectors;             
+203BI2c  measured: |g, |g|g, |g(|q), |g(t), I(ce)(t), E|g, I|g.                 
+203BI cG E,RI,M$From 1983Hu15. |DI|g=3-20%. Mult. from |g(|q) and |a(K)exp.     
+203BI2cG in 1983Hu15 and 1978Hu02. |D|a(K)exp=20% (1978Hu02).                   
+203BI cG M(b)$E2 admixtures are possible.                                       
+203BI cL E$From a least-squares fit to E|g.                                     
+203BI cL J$From 1983Hu15                                                        
+203BI cL E(A)$Configuration=|p(h{-9/2}{++1})                                    
+203BI cL E(B)$Configuration=|p(h{-9/2}{++1})~#2{++}                             
+203BI cL E(C)$Dominant configuration=|p(h{-9/2}{++1})~#4{++}                    
+203BI cL E(E)$Configuration=|p(h{-9/2}{++1})~#                                  
+203BI2cL |n(f{-5/2}{+-1},i{-13/2}{+-1})                                         
+203BI cL E(F)$Configuration=|p(h{-9/2}{++1})~#|n(i{-13/2}{+-2})                 
+203BI PN                                                                     5  
+203BI  G 149.4     2                                                            
+203BI cG E$Reported in 1978Hu02, but not confirmed in 1983Hu15.                 
+203BI  G 502.1     2            M1+E2                                           
+203BI cG E$Reported in 1978Hu02, but not confirmed in 1983Hu15.                 
+203BI cG M$|a(K)exp=0.04.                                                       
 203BI  L 0            9/2-                                                  A   
-203BI CL J$From adopted levels.                                                 
+203BI cL J$From adopted levels.                                                 
 203BI  L     883.391811/2-                                                  B   
-203BI  G 883.4     2  59.8      M1+E2                                           
-203BI CG M$ EKC=0.018, A2=-0.55 2                                               
+203BI  G 883.4     2  45.9      M1+E2                                           
+203BI cG M$|a(K)exp=0.018, A{-2}=-0.55 {I2}                                     
 203BI  L     932.5218 13/2-                                                 B   
 203BI  G 932.5     2  100       E2                                              
-203BI CG M$ A2=+0.21 2                                                          
+203BI cG M$A{-2}=+0.21 {I2}                                                     
 203BI  L    1247.8323 15/2-                                                 C   
-203BI  G 315.3     2  73.7      M1                                          b   
-203BI CG M$ EKC=0.47, A2=-0.37 1                                                
+203BI  G 315.3     2  69.8      M1                                          b   
+203BI cG M$|a(K)exp=0.47, A{-2}=-0.37 {I1}                                      
 203BI  L    1248.5723 13/2-                                                 C   
-203BI  G 365.2     2  41.4      M1                                          b   
-203BI CG M$ EKC=0.21, A2=-0.26 2                                                
-203BI  L    1499.1224 (17/2-)                                                   
-203BI CL J$From adopted levels.                                                 
-203BI  G 250.5     2  21.5                                                      
-203BI  G 251.4     2   7.4                                                      
+203BI  G 365.2     2  35.1      M1                                          b   
+203BI cG M$|a(K)exp=0.21, A{-2}=-0.26 {I2}                                      
+203BI  L    1499.1224  17/2-                                                    
+203BI  G 250.5     2  24.6                                                      
+203BI cG RI$Doublet. The intensity is undivided                                 
+203BI  G 251.4     2  24.6                                                      
+203BI cG RI$Doublet. The intensity is undivided                                 
 203BI  L     1672.7 3  15/2-                                                    
-203BI  G 424.2     2  8.3       M1+E2                                           
+203BI  G 424.2     2  5.9       M1+E2                                           
 203BI2 G FL=1248.57                                                             
-203BI CG M$ EKC=0.066                                                           
+203BI cG M$|a(K)exp=0.066                                                       
 203BI  L    1903.5625 17/2+                                                 E   
-203BI  G 230.9     2  8.4       E1                                              
-203BI CG M$ EKC=0.05, A2=-0.25 3                                                
-203BI  G 404.5     2  47.7      E1                                              
-203BI CG M$ EKC=0.034, A2=-0.22 2                                               
-203BI  G 655.6     2  66.3      E1                                              
+203BI  G 230.9     2  7.1       E1                                              
+203BI cG M$|a(K)exp=0.05, A{-2}=-0.25 {I3}                                      
+203BI  G 404.5     2  41.0      E1                                              
+203BI cG M$|a(K)exp=0.034, A{-2}=-0.22 {I2}                                     
+203BI  G 655.6     2  67.0      E1                                              
 203BI2 G FL=1247.83                                                             
-203BI CG M$ EKC=0.0047, A2=-0.23 2                                              
+203BI cG M$|a(K)exp=0.0047, A{-2}=-0.23 {I2}                                    
 203BI  L     1990.7 4 21/2+            90 NS     26                         E   
-203BI CL T$From 1978Hu02  using a two isomers fit to CEG(T) spectra.            
-203BI CL $G-FACTOR=0.266 4 using G(T) spectra produced by gating on             
-203BI2CL 315G, 883G and 932G that occur in decay of both the 21/2+ isomer       
-203BI3CL and the 25/2+ isomer at 2042 KEV (1982Hu07).                           
+203BI cL T$From 1978Hu02 using a two isomers fit to ce|g(t) spectra.            
+203BI cL $g-factor=0.266 {I4} using |g(t) spectra produced by gating on         
+203BI2cL 315|g, 883|g and 932|g that occur in decay of both the 21/2+ isomer    
+203BI3cL and the 25/2+ isomer at 2042 keV (1982Hu07).                           
 203BI  G 87.1      2             E2                                             
-203BI CG M$ L12/L3=1.22 6 (1983Hu15); L12/L3=1.4 2 (1978Hu02)                   
-203BI  L     2041.611  25/2+           194 NS    30                         E   
-203BI CL T$From 1978Hu02  using a two isomers fit to CEG(T) spectra.            
-203BI CL $See the comment for the 21/2+ level at 1991 KEV regarding             
-203BI2CL the G-FACTOR details.                                                  
+203BI cG M$L12/L3=1.22 {I6} (1983Hu15); L12/L3=1.4 {I2} (1978Hu02)              
+203BI  L     2041.611  25/2+           194 NS    30                         EM  
+203BI cL T$From 1978Hu02 using a two isomers fit to ce|g(t) spectra.            
+203BI cL $See the comment for the 21/2+ level at 1991 keV regarding             
+203BI2cL the g-factor details.                                                  
 203BI  G 50.9                   E2                                              
-203BI CG M$ L12/L3=1.1 2 (1983Hu15)                                             
+203BI cG M$L12/L3=1.1 {I2} (1983Hu15)                                           
 203BI  L     2731.011  27/2+                                                E   
-203BI  G 689.6     2  31.2      M1+E2                                           
-203BI CG M$ EKC=0.037, A2=-0.49 2                                               
+203BI  G 689.6     2  30.4      M1+E2                                           
+203BI cG M$|a(K)exp=0.037, A{-2}=-0.49 {I2}                                     
 203BI  L     2855.411  27/2+                                                    
-203BI  G 813.7     2  14.9      M1                                          b   
-203BI CG M$ EKC=0.027, A2=-0.32 3                                               
-203BI  L     3032.211  29/2-           22.4 NS   9                          F   
-203BI CL T$From G(T) for 301G, 689G and 814G in 1978Hu02.                       
-203BI  G 176.7     2  17.3      E1                                              
-203BI CG M$ EKC=0.08, A2=-0.23 2                                                
-203BI  G 301.3     2  26.6      E1                                              
-203BI CG M$ EKC=0.019, A2=-0.23 2                                               
+203BI  G 813.7     2  12.8      M1                                          b   
+203BI cG M$|a(K)exp=0.027, A{-2}=-0.32 {I3}                                     
+203BI  L     3032.211  29/2-           22.4 NS   8                          F   
+203BI cL T$Weighted average of 19.1 ns {I20} (301|g(t)), 23.3 ns {I10}          
+203BI2cL (689|g(t)) and 22.0 ns {I20} (814|g(t)) in 1978Hu02.                   
+203BI  G 176.7     2  16.0      E1                                              
+203BI cG M$|a(K)exp=0.08, A{-2}=-0.23 {I2}                                      
+203BI  G 301.3     2  27.1      E1                                              
+203BI cG M$|a(K)exp=0.019, A{-2}=-0.23 {I2}                                     
 203BI  L     3529.711  31/2-                                                F   
-203BI  G 497.5     2  25.3      M1                                          b   
-203BI CG M$ EKC=0.17, A2=-0.46 2                                                
+203BI  G 497.5     2  26.8      M1                                          b   
+203BI cG M$|a(K)exp=0.17, A{-2}=-0.46 {I2}                                      
 203BI  L     3826.011  33/2-                                                F   
-203BI  G 296.3     2  14.3      M1                                          b   
-203BI CG M$ EKC=0.41, A2=-0.38 2                                                
+203BI  G 296.3     2  14.0      M1                                          b   
+203BI cG M$|a(K)exp=0.41, A{-2}=-0.38 {I2}                                      
 203BI  L     4470.112  35/2-                                                    
-203BI  G 644.1     2  8.3      M1                                           b   
-203BI CG M$ EKC=0.05                                                            
+203BI  G 644.1     2  7.0      M1                                           b   
+203BI cG M$|a(K)exp=0.05                                                        
 203BI  L     4544.315 (37/2-)          4.13 NS   7                              
-203BI CL T$From G(T) for 296G, 498G and 644G in 1978Hu02.                       
+203BI cL T$Weighted average of 4.03 ns {I10} (296|g(t)), 4.21 ns {I10}          
+203BI2cL (498|g(t)) and 4.21 ns {I20} (644|g(t)) in 1978Hu02.                   
 203BI  G 74.2                   M1                                              
 203BI2 G FLAG=b                                                                 
-203BI CG M$ L12/L3 GT 10 (1983Hu15).                                            
+203BI cG M$L12/L3>10 (1983Hu15).                                                
                                                                                 
