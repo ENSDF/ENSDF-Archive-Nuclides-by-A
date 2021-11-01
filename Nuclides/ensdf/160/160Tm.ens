@@ -1,8 +1,7 @@
-160TM    ADOPTED LEVELS, GAMMAS                                  05NDS    200509
-160TM  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 105, 557 (2005)$CUT=1-Jun-2005$        
-160TM  Q -2.14E3   4 7.80E3  5 3.03E3  4 2.75E3  7     2012WA38                 
-160TM CQ Note: Current evaluation has used the following Q record               
-160TM  Q   -2130   40  7800  40  3020  30  2630  60    2003AU03                 
+160TM    ADOPTED LEVELS, GAMMAS                                  21NDS    202108
+160TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 176, 1 (2021)$CUT=1-May-2021$              
+160TM  Q -2140     30 7800   40 3030   30 2810   50    2021WA16                 
+160TM cQ $S(2n)=17740 {I40}, S(2p)=8690 {I40} (2021Wa16)                        
 160TM D  DATA SET UPDATED (OCTOBER, 2004) BY CW REICH TO INCLUDE NEW Q VALUES,  
 160TM2D   REVISED LOGFT VALUES, A rms CHARGE RADIUS, JPI VALUE FOR 99 LEVEL,    
 160TM3D   RELATED COMMENTS, AND COMMENTS ABOUT THEORETICAL STUDIES.             
@@ -13,737 +12,1200 @@
 160TM D  TO MAKE RULER WORK PROPERLY, WE HAD TO DELETE THE 'AP' SYMBOLS         
 160TM D  ASSOCIATED WITH RI AND TI FOR THE 41-KEV GAMMA AS WELL AS THE VALUE    
 160TM D  OF TI ITSELF. THEN THE PROGRAM RAN OK.                                 
-160TM C  1989No02, WITHIN THE FRAMEWORK OF A TWO-QUASIPARTICLE-PLUS-ROTOR       
-160TM2C   MODEL, PRESENT CALCULATIONS OF THE ENERGIES AND REDUCED TRANSITION    
-160TM3C   PROBABILITIES OF THE LOW-LYING STATES OF 160TM (AND 162TM). IN THIS   
-160TM4C   STUDY, THE NONDIAGONAL MATRIX ELEMENTS OF THE RESIDUAL p-n            
-160TM5C   INTERACTION WERE INCLUDED.                                            
-160TM C  For a discussion  of the systematic features of signature inversion in 
-160TM2C  the (|p h{-11/2})(|n i{-13/2}) bands in nuclides in the mass region    
-160TM3C  ^A AP 160, see 2001Ri19. For other discussions, including theoretical  
-160TM4C   calculations, see 1995Li40, 1997Zh13, 2000Xu01, 2001Kv02, 2001Zh16    
-160TM5C   and 2003Ya19.                                                         
-160TM CG           The adopted GAMMA-ray properties, where more than simply an  
-160TM2CG  EG value is given, have been taken from the 160YB EC decay. Other EG  
-160TM3CG  values are from the heavy-ion-induced reaction studies.               
-160TM CG E(R),RI   From 160YB EC decay                                          
-160TM CG M,MR      From CE data in 160YB EC decay                               
-160TM CG E(D)      Existence of this transition is questionable (1989An08, in   
-160TM2CG (37CL,5NG))                                                            
-160TM CL J(BC)     Spin assignment based on considerations of band structure,   
-160TM2CL theoretical predictions and studies of yrast bands in other            
-160TM3CL doubly-odd deformed nuclei.                                            
-160TM CL J(DE)     Spin assignment based on band-structure and nuclear-model    
-160TM2CL considerations. Measured G-FACTORS for some of the intraband           
-160TM3CL transitions provide evidence for the listed configuration and, hence,  
-160TM4CL that PI=+.                                                             
-160TM CL BAND(A)   KPI=1- BAND. CONF=(|p 1/2[411] - |n 3/2[521]).               
-160TM2CL No band parameters are listed, since only two members of the band      
-160TM3CL are known and a sizeable A2 term may be present.                       
-160TM CL BAND(B)   YRAST BAND, SIGNATURE=0. CONF=(|p 7/2[523] + |n 5/2[642]).   
-160TM2CL By analogy with the situation in 162TM, this is the most likely        
-160TM3CL NILSSON-orbital composition. At higher spins, the classification       
-160TM4CL according to spherical shell-model structure, namely                   
-160TM5CL ((PI h{-11/2})(NU i{-13/2})) as given by the authors, might be more    
-160TM6CL appropriate.                                                           
-160TM CL BAND(C)   YRAST BAND, SIGNATURE=1. CONF=(|p 7/2[523] + |n 5/2[642]).   
-160TM2CL See comment on the signature-0 portion of this band.                   
-160TM CL BAND(D)   SIDE BAND, SIGNATURE=0. CONF=(|p 7/2[523] + |n 3/2[521]).    
-160TM2CL In the spherical shell-model notation, the band can be described as    
-160TM3CL ((PI h{-11/2})(NU h{-9/2})).                                           
-160TM CL BAND(E)   SIDE BAND, SIGNATURE=1. CONF=(|p 7/2[523] + |n 3/2[521]).    
-160TM2CL See comment on the signature-0 portion of this band.                   
+160TM c  For a discussion of the systematic features of signature inversion in  
+160TM2c  the (|p h{-11/2})(|n i{-13/2}) bands in nuclides in the mass region    
+160TM3c  A|?160, see 2001Ri19 and 2011Ku12. For other discussions, including    
+160TM4c  theoretical calculations, see 1995Li40, 1997Zh13, 2000Xu01, 2001Kv02,  
+160TM5c  2001Zh16, 2003Ya19, and 2010Zh14.                                      
+160TM cG           The adopted |g-ray properties, where more than simply an     
+160TM2cG E|g value is given, have been taken from the {+160}Yb |e decay. Other  
+160TM3cG E|g values are from the heavy-ion-induced reaction studies.            
+160TM cG E$From from (HI,xn|g) dataset, unless mentioned otherwise.             
+160TM cG RI$From {+160}Yb |e decay, unless mentioned otherwise                  
+160TM cG M,MR$From ce data in {+160}Yb |e decay, unless mentioned otherwise     
+160TM cG $The (Q) values adopted in the table based on DCO (2008Su08) can be    
+160TM2cG considered (E2) for fast transitions from (HI,xn|g) reactions.         
+160TM2cG However because no evidence of the DCO measurements was provided by    
+160TM2cG authors the evaluator conservatively kept the (Q) assignment           
+160TM cG E(R)$From {+160}Yb |e decay                                            
+160TM cL E$From a least-squares fit of                                          
+160TM2cL the |g-ray energies. Where no uncertainties are available for the E|g  
+160TM3cL values, a value of 1 keV was assigned for this calculation.            
+160TM cL J(Aa)     Spin assignment based on considerations of band structure,   
+160TM2cL theoretical predictions and studies of yrast bands in other            
+160TM3cL doubly-odd deformed nuclei.                                            
+160TM cL J(Bb)     Spin assignment based on band-structure and nuclear-model    
+160TM2cL considerations. Measured g-factors for some of the intraband           
+160TM3cL transitions provide evidence for the listed configuration and, hence,  
+160TM4cL that |p=+.                                                             
+160TM CL BAND(A)$YRAST BAND, SIGNATURE=0.                                       
+160TM2CL CONF=(|p 7/2[523] + |n 5/2[642]).                                      
+160TM2cL By analogy with the situation in {+162}Tm, this is the most likely     
+160TM3cL Nilsson-orbital composition. At higher spins, the classification       
+160TM4cL according to spherical shell-model structure, namely                   
+160TM5cL |ph{-11/2}~#|ni{-13/2}, as given by the authors, might be more         
+160TM6cL appropriate.                                                           
+160TM CL BAND(a)$YRAST BAND, SIGNATURE=1.                                       
+160TM2CL CONF=(|p 7/2[523] + |n 5/2[642]).                                      
+160TM2cL See comment on the signature-0 portion of this band.                   
+160TM CL BAND(B)$SIDE BAND 1, SIGNATURE=0.                                      
+160TM2CL CONF=(|p 7/2[523] + |n 3/2[521]).                                      
+160TM2cL In the spherical shell-model notation, the band can be described as    
+160TM3cL |ph{-11/2}~#|nh{-9/2}.                                                 
+160TM CL BAND(b)$SIDE BAND 1, SIGNATURE=1.                                      
+160TM2CL CONF=(|p 7/2[523] + |n 3/2[521]).                                      
+160TM2cL See comment on the signature-0 portion of this band.                   
+160TM CL BAND(c)$SIDE BAND 2, SIGNATURE=1.                                      
+160TM2cL |pg{-7/2}~#|nh{-9/2}~#|ni{-13/2}{+2}                                   
+160TM CL BAND(C)$SIDE BAND 2, SIGNATURE=0.                                      
+160TM2cL |pg{-7/2}~#|nh{-9/2}~#|ni{-13/2}{+2}                                   
+160TM CL BAND(D)$SIDE BAND 3, SIGNATURE=0.                                      
+160TM2cL |pd{-3/2}~#|ni{-13/2}.                                                 
+160TM2cL 10% of the intensity of band A. Tentative J|p values assigned by       
+160TM2cL 2008Su08 in (HI,xn|g) dataset based on theory arguments and systematics
+160TM CL BAND(E)$KPI=1- BAND.                                                   
+160TM2CL CONF=(|p 1/2[411] - |n 3/2[521]).                                      
+160TM2cL No band parameters are listed, since only two members of the band      
+160TM3cL are known and a sizeable A{-2} term may be present.                    
+160TM CL BAND(F)$ Triaxial SD band.                                             
+160TM2cL Population intensity |? 1% of the channel populating {+160}Tm.         
+160TM3cL Comparisons with model calculations gives deformation parameters:      
+160TM4cL |e{-2}|?0.39 and |g|?20|'. Proposed configuration=[|p6(21),|n(22)5],   
+160TM5cL implying |p[h{-11/2}{+6},(h{-9/2}f{-7/2}){+2},(i{-13/2}){+1}];         
+160TM6cL and |n[(N{-osc}=4){+2},(h{-11/2}){+2},(i{-13/2}){+5}]                  
 160TM  XX160TM IT DECAY (74.5 S)                                                
 160TM  XY160YB EC DECAY (4.8 M)                                                 
-160TM  XZ128TE(37CL,5NG),152SM(14N,6NG)                                         
-160TM  L 0.0          1-               9.4 M     3                          A   
+160TM  XZ(HI,XNG)                                                               
+160TM  XT128TE(37CL,5NG):TSD                                                    
+160TM DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+160TM PN                                                                     6  
+160TM  L 0.0          1-               9.4 M     3                          E   
 160TM2 L %EC+%B+=100$ MOMM1=+0.156 18 $ MOME2=+0.582 44 $ XREF=XY $             
-160TM CL J         atomic beam (1971Ek01). PI=- from E1 G from 1+ level at      
-160TM2CL 215.84 KEV.                                                            
-160TM CL T         average of 9.2 M 4 (1970De13) and 9.5 min 4 (1975St12)       
-160TM CL MOMM1     from 1989Al27, resonance ionization mass spectroscopy.       
-160TM2CL  2001StZZ report MOMM1=+0.16 2.                                        
-160TM CL MOME2     from 1989Al27, resonance ionization mass spectroscopy.       
-160TM2CL  2001StZZ LIST MOME2=+0.58 4.                                          
-160TM CL           DAVRSQ(160TM-169TM)=-0.741 FM**2 4 (1987Mi31,1988Al04).      
-160TM2CL Earlier work (1986Al32) by this collaboration reported -0.726 FM**2 4  
-160TM3CL for the value of this quantity. Both studies employed resonant         
-160TM4CL photoionization, via lasers, of a beam of mass-separated atoms.        
-160TM5CL IN AN EVALUATION OF NUCLEAR rms CHARGE RADII, 2004An14 REPORT          
-160TM4CL <r{+2}>{+1/2}=5.151 FM 6.                                              
-160TM  L 42.10      5 2-               1.6 NS    3                          A   
-160TM2 L XREF=XY                                                                
-160TM CL T         from delayed GCE in EC decay (1978Ad03)                      
-160TM CL J         42G to GS is M1+E2. Level energy and large BE2 of this G     
-160TM2CL transition suggest that this level is the 2- member of the GS band.    
-160TM  G   42.02   10     100   M1+E2    0.31    3     18     2             RC  
-160TMB G BM1W=0.0089 20$BE2W=2.4E+2 7                                           
-160TM  L  70       20 5                  74.5 S  15                          M  
-160TM2 L %EC+%B+=15 5$ %IT=85 5 $ XREF=X $                                      
-160TM CL $The values for %EC+%B+ and %IT are those of 1983Si20, from analysis of
-160TM2CL the decay of the 264.1 G in 160ER (emitted following the decays of     
-160TM3CL both this level and the 160TM g.s.)                                    
-160TM CL J         LOGFT=6.4 (LOGF1UT=8.2) to 4+ and                            
-160TM2CL LOGFT=6.5 (LOGF1UT=8.2) to 6+. Since the side band populated in        
-160TM3CL the heavy-ion reactions probably has KPI=5+, it is tempting to identify
-160TM4CL this state as the head of this band. If this is correct, then JPI      
-160TM5CL would be 5+ for this state, with CONF=(|p 7/2[523] + |n 3/2[521]).     
-160TM7CL Note that, from in-beam G studies, 1990TeZX show a 161.8 level having  
-160TM8CL JPI=5+ on their proposed level scheme which could be this bandhead,    
-160TM9CL but no information is given to support either the energy or the JPI    
-160TMKCL assignment of this level. Note also that, if the EC+B+ branching to    
-160TMSCL the 3+, 987 level in 160ER is nonzero, a 5+ assignment to this         
-160TMNCL (the 70 20) level is ruled out.                                        
-160TM CL T         G(T), from EC decay (1983Si20)                               
-160TM  L 99.43      4 1+                                                        
+160TM cL J         atomic beam (1971Ek01). |p=- from E1 |g from 1+ level at     
+160TM2cL 215.84 keV.                                                            
+160TM cL T         average of 9.2 min {I4} (1970De13) and 9.5 min 4 (1975St12)  
+160TM cL MOMM1     from 1989Al27, resonance ionization mass spectroscopy.       
+160TM2cL 2014StZZ report |m=+0.16 {I2}.                                         
+160TM cL MOME2     from 1989Al27, resonance ionization mass spectroscopy.       
+160TM2cL 2016St14 list Q=+0.58 {I4}.                                            
+160TM cL           |D<r{+2}>({+160}Tm-{+169}Tm)=-0.783 fm{+2} {I4} (adopted by  
+160TM2cL 2013An02), -0.741 fm{+2} {I4} (1987Mi31,1988Al04). Earlier work        
+160TM3cL (1986Al32) by this collaboration reported -0.726 fm{+2} {I4} for the   
+160TM4cL value of this quantity. Both studies employed resonant photoionization,
+160TM5cL via lasers, of a beam of mass-separated atoms. In an evaluation of     
+160TM6cL nuclear rms charge radii, 2013An02 report <r{+2}>{+1/2}=5.1504 fm      
+160TM7cL {I55}.                                                                 
+160TM  L 42.11      5 2-               1.6 NS    3                          E   
+160TM2 L XREF=XYZ                                                               
+160TM cL T         from delayed |gce in |e decay (1978Ad03)                     
+160TM cL J         42|g to g.s. is M1+E2. Level energy and large B(E2) of this  
+160TM2cL |g transition suggest that this level is the 2- member of the g.s.     
+160TMxcL band.                                                                  
+160TM  G 42.02     10     100  M1+E2     0.31    3     17.1   20            RC  
+160TMS G  LC=13.2 16$MC=3.1 4                                                   
+160TMS G  NC=0.71 9$OC=0.088 10$PC=0.00185 4                                    
+160TMB G BM1W=0.0094 21$BE2W=2.5E+2 8                                           
+160TM  L 70        20 5                  74.5 S  15                          M  
+160TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+160TM2 L %EC+%B+=15 5$ %IT=85 5 $ XREF=XZ $                                     
+160TM cL $The values for %|e+%|b{++} and %IT are those of 1983Si20, from        
+160TM2cL analysis of the decay of the 264.1 |g in {+160}Er (emitted following   
+160TM3cL the decays of both this level and the {+160}Tm g.s.)                   
+160TM cL E$70.9 {I15} (HI dataset) if presumably measured 28.85|g to 42 level   
+160TM2cL would be confirmed                                                     
+160TM cL E$70 {I20} estimated by 2005Re18 from the absence of K x rays and of   
+160TM2cL a ce transition with                                                   
+160TM2cL E(ce)<35 keV that suggests that E|g<50 keV for any transition in the   
+160TM3cL IT decay. The isomer must lie above the 42 level since, if it were to  
+160TM4cL lie below this level, the decay would have to take place to the g.s.,  
+160TM5cL and the implied B(E4)(W.u.) or B(M4)(W.u.) value would greatly exceed  
+160TM6cL RUL. The most probable mode for the IT decay is to the 42 level. With  
+160TM7cL the energy of the deexciting |g restricted to between                  
+160TM8cL |?8 keV (L x rays are observed) and |?50 keV, the energy of the        
+160TM8cL isomer is estimated to lie somewhere between |?50 and |?90 keV.        
+160TM9cL 1983Si20 conclude that the isomeric state is located within 100 keV    
+160TMKcL above the g.s. 70.9 {I15} if the presumably measured 28.85|g to 42     
+160TMKcL level in the HI dataset would be confirmed.                            
+160TM cL J         log| {Ift}=6.4 (log| {If{+1u}t}=8.2) to 4+ and               
+160TM2cL log| {Ift}=6.5 (log| {If{+1u}t}=8.2) to 6+. Since the side band        
+160TM3cL populated in the heavy-ion reactions probably has K|p=5+, it is        
+160TM4cL tempting to identify this state as the head of this band. If this is   
+160TM5cL correct, then J|p would be 5+ for this state, with configuration=(|p   
+160TM7cL 7/2[523] + |n 3/2[521]). Note that, from in-beam |g studies, 1990TeZX  
+160TM8cL show a 161.8 level having J|p=5+ on their proposed level scheme which  
+160TM9cL could be this bandhead, but no information is given to support either  
+160TMKcL the energy or the J|p assignment of this level. Note also that, if the 
+160TMScL |e+|b{++} branching to the 3+, 987 level in {+160}Er is nonzero, a 5+  
+160TMNcL assignment to this level is ruled out.                                 
+160TM cL T         |g(t), from IT decay (1983Si20)                              
+160TM  G 28.85        100                                                      ?
+160TM cG E$value given with two decimals but with no unc in (HI,xn|g) dataset   
+160TM2cG (2008Lu17 and 2008Su08). Because of missing information it is not clear
+160TM2cG how this transition was measured, reason for which its existence is    
+160TM2cG questioned by evaluator                                                
+160TM  L 99.43      4 1(-)                                                      
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.75 FOR THE EC+B+ TRANSITION FROM 0+. (E1) G from 1+  
-160TM2CL  SUGGESTS |p=- AND J=0,1,2, BUT THE EVALUATOR HAS ADOPTED THE ARGUMENT 
-160TM3CL  FROM LOGFT.                                                           
-160TM  G  99.46     5     100  [M1]                      3.23               RC  
+160TM cL J$log| {Ift}=5.8 for the |e+|b{++} transition from 0+ implies J=1 with 
+160TM2cL |D|p=no more likely (but |D|p=yes not excluded).                       
+160TM2cL (E1) |g from 1+ implies |p=(-) and J=0,1,2.                            
+160TM2cL If |p=+ is adopted then 99.5|g would be E1 that would give negative    
+160TM2cL |e+|b{++} feeding to 99.4 level; therefore the evaluator has adopted   
+160TM2cL |p=(-)                                                                 
+160TM3cL the argument from log| {Ift}.                                          
+160TM  G 99.46     5      100  [M1]                    3.15                 RC  
+160TMS G  KC=2.64 4$LC=0.400 6$MC=0.0891 13                                     
+160TMS G  NC=0.0208 3$OC=0.00300 5$PC=0.0001620 23                              
+160TM  L 123.5      8 (6-,7)                                                    
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g from (8-) and |g to (5)                                           
+160TM  G 53.7         100                                                       
 160TM  L 140.33     4 0+,1+,2+                                                  
 160TM2 L XREF=Y                                                                 
-160TM CL J         E1 transition to g.s. CONF=(|p 1/2[411] - |n 5/2[642]) seems 
-160TM2CL reasonable, based on expected systematics of odd-neutron states. If    
-160TM3CL this is correct, then JPI is most probably 2+.                         
-160TM  G   98.24    5    12.6 9[E1]                     0.353               R   
-160TM  G  140.35    5     100 5E1                       0.137               R   
-160TM  L 174.38     5 1+               17 NS     1                              
+160TM cL J         E1 transition to g.s. Configuration=(|p 1/2[411] - |n        
+160TM2cL 5/2[642]) seems reasonable, based on expected systematics of           
+160TM3cL odd-neutron states. If this is correct, then J|p is most probably 2+.  
+160TM  G 98.24     5     12.6 9[E1]                    0.350                R   
+160TMS G  KC=0.289 4$LC=0.0470 7$MC=0.01048 15                                  
+160TMS G  NC=0.00240 4$OC=0.000318 5$PC=1.287E-5 18                             
+160TM  G 140.35    5      100 5E1                      0.1360               R   
+160TMS G  KC=0.1135 16$LC=0.01759 25$MC=0.00391 6                               
+160TMS G  NC=0.000901 13$OC=0.0001219 18$PC=5.31E-6 8                           
+160TM  L 149.9      7 (6-,7)                                                    
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g from (8-) and |g to (5)                                           
+160TM  G 79.8         100                                                       
+160TM  L 156.3      8 (6)                                                       
+160TM2 L XREF=Z                                                                 
+160TM cL J$|DJ=1 |g to J=5 in (HI,xn|g)                                         
+160TM  G 86.3                  (D)                                              
+160TM cG M$|DJ=1, (D) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  L 168.4      8 (6)                                                       
+160TM2 L XREF=Z                                                                 
+160TM cL J$|DJ=1, |g to J=5 in (HI,xn|g)                                        
+160TM  G 97.8         100      (D)                                              
+160TM cG M$|DJ=1, (D) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  L 174.38     6 1+               17 NS     1                              
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.30 FROM 0+. E1 transitions to 1- and 2- states.      
-160TM CL T         from delayed GCE (1978Ad03) in EC decay                      
-160TM  G   34.18   10      22 4 M1                     12.1                 R   
+160TM cL J         log| {Ift}=5.3 from 0+. E1 transitions to 1- and 2- states.  
+160TM cL T         from delayed |gce (1978Ad03) in |e decay                     
+160TM  G 34.18     10      22 4M1                      11.69  20            R   
 160TMB G BM1W=0.0014 4                                                          
-160TM  G  132.23    5     100 5 E1                     0.161                RC  
-160TMB G BE1W=1.15E-6 16                                                        
-160TM  G  174.40   10      9411 E1                     0.0772               RC  
-160TMB G BE1W=4.7E-7 8                                                          
+160TMS G  LC=9.11 15$MC=2.03 4                                                  
+160TMS G  NC=0.475 8$OC=0.0682 12$PC=0.00368 6                                  
+160TM  G 132.23    5      100 5E1                      0.1593               RC  
+160TMS G  KC=0.1328 19$LC=0.0207 3$MC=0.00461 7                                 
+160TMS G  NC=0.001061 15$OC=0.0001430 20$PC=6.16E-6 9                           
+160TMB G BE1W=1.18E-6 16                                                        
+160TM  G 174.40    10      9411E1                      0.0767               RC  
+160TMS G  KC=0.0643 9$LC=0.00975 14$MC=0.00217 3                                
+160TMS G  NC=0.000500 7$OC=6.84E-5 10$PC=3.09E-6 5                              
+160TMB G BE1W=4.8E-7 9                                                          
 160TM  L 215.84     4 1+               0.65 NS   15                             
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=4.24 indicates allowed unhindered EC+B+ transition     
-160TM2CL from 0+ parent, giving uniquely JPI=1+. This also establishes          
-160TM3CL CONF=(|p 7/2[523] - |n 5/2[523]) for this state.                       
-160TM CL T         from centroid shift in delayed GG in EC decay (1978Ad03).    
-160TM  G   41.46         0.4 AP(M1+E2)   0.65    GE    94     48               S
-160TMB G BM1W LE 0.0014 $ BE2W GE 23                                            
-160TM  G  116.44    5    1.9616(E1)                    0.225                RC  
+160TM cL J         log| {Ift}=4.2 indicates allowed unhindered |e+|b{++}        
+160TM2cL transition from 0+ parent, giving uniquely J|p=1+. This also           
+160TM3cL establishes configuration=(|p 7/2[523] - |n 5/2[523]) for this state.  
+160TM cL T         from centroid shift in delayed |g|g in |e decay (1978Ad03).  
+160TM  G 41.46           0.4 AP(M1+E2)   0.65    GE    92     46               S
+160TMB G BM1W LE 0.0014 $ BE2W LE 540                                           
+160TM cG BE2W$upper limit calculated if pure E2 |g (|a=137.5 {I20});            
+160TM2cG |> 23 if calculated with |d |> 0.65                                    
+160TMS G  LC=70 36$MC=17.1 87                                                   
+160TMS G  NC=3.9 20$OC=0.44 22$PC=9.4E-4 62                                     
+160TM  G 116.44    5     1.9616(E1)                    0.223                RC  
 160TMB G BE1W=2.2E-6 6                                                          
-160TM  G  173.74    6     100 4 E1                     0.0779               RC  
+160TMS G  KC=0.185 3$LC=0.0294 5$MC=0.00654 10                                  
+160TMS G  NC=0.001504 22$OC=0.000201 3$PC=8.45E-6 12                            
+160TM  G 173.74    6      100 4E1                      0.0775               RC  
 160TMB G BE1W=3.4E-5 9                                                          
-160TM  G  215.78    6    48.020 E1                     0.0443               RC  
+160TMS G  KC=0.0649 10$LC=0.00985 14$MC=0.00219 3                               
+160TMS G  NC=0.000505 7$OC=6.90E-5 10$PC=3.12E-6 5                              
+160TM  G 215.78    6     48.020E1                      0.0441               RC  
 160TMB G BE1W=8.5E-6 22                                                         
-160TM  L 494.49    14 1+                                                        
+160TMS G  KC=0.0370 6$LC=0.00553 8$MC=0.001226 18                               
+160TMS G  NC=0.000284 4$OC=3.91E-5 6$PC=1.83E-6 3                               
+160TM  L 244.0     13 (7+)                                                  b   
+160TM2 L XREF=Z                                                                 
+160TM cL $A level previously adopted by 2005Re18 (from 1989An08) of energy      
+160TM2cL 76.0+Y (with Y undetermined), with J=7+, and decaying by a 76.0|g could
+160TM2cL tentatively be associated with this level, which is also decaying by a 
+160TM2cL close-lying 76.0|g                                                     
+160TM cL J$(7,8) from |g to J=(6); (7+) postulated by 2008Su08 in (HI,xn|g)     
+160TM2cL dataset                                                                
+160TM  G 75.6         100                                                       
+160TM  L 244.4      8 (6-,7)                                                    
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g from (8-) and |g to (5)                                           
+160TM  G 174.3        100                                                       
+160TM  L 261.2      7 (7)                                                       
+160TM2 L XREF=Z                                                                 
+160TM cL J$|DJ=2, (Q) |g to J=(5)                                               
+160TM  G 110.8                                                                  
+160TM  G 191.8                 (Q)                                              
+160TM cG M$|DJ=2, (Q) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  L 341.9     16 (8+)                                                  B   
+160TM2 L XREF=Z                                                                 
+160TM cL $A level previously adopted by 2005Re18 (from 1989An08) of energy      
+160TM2cL 98.2+X (with X undetermined), with J=(8), T{-1/2} |? 200 ns (from      
+160TM2cL |g|g(t) in 1986Dr06)), and decaying by a 98.2|g could tentatively be   
+160TM2cL associated with this level, which is also decaying by a close-lying    
+160TM2cL 97.9|g (however the feeding patterns of 98.2+X and this level are      
+160TM2cL different)                                                             
+160TM cL J$(8,9) from |g to J=(7+); (8+) postulated by 2008Su08 in (HI,xn|g)    
+160TM2cL dataset                                                                
+160TM  G 97.9         100                                                       
+160TMF G FL=244.0                                                               
+160TM  L 390.0      6 (8-)                                                      
+160TM2 L XREF=Z                                                                 
+160TM cL J$|DJ=2, (Q) |g to J=(6); |p=(-) postulated by 2008Su08 in (HI,xn|g)   
+160TM2cL dataset from nuclear structure arguments                               
+160TM  G 128.9                 (D)                                              
+160TM cG M$|DJ=1, (D) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  G 145.5                                                                  
+160TMF G FL=244.4                                                               
+160TM  G 221.1                 (Q)                                              
+160TM cG M$|DJ=2, (Q) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  G 233.7                 (Q)                                              
+160TM cG M$|DJ=2, (Q) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  G 240.5                                                                  
+160TM  G 266.6                                                                  
+160TM  L 443.4     10 (9-)                                                  a   
+160TM2 L XREF=Z                                                                 
+160TM cL J$(9,10) from |g to J=(8-); (9-) postulated by 2008Su08 in (HI,xn|g)   
+160TM2cL dataset                                                                
+160TM  G 53.7         100                                                       
+160TM  L 483.9     18 (9+)                                                  b   
+160TM2 L XREF=Z                                                                 
+160TM cL J$(9,10) from |g to J=(8+); (9+) postulated by 2008Su08 in (HI,xn|g)   
+160TM  G 142.0        100                                                       
+160TM  L 494.49    15 1+                                                        
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.70 from 0+ parent                                    
+160TM cL J         log| {Ift}=5.7 from 0+ parent                                
 160TM  G  320.00   15     100 9                                             R   
 160TM  G  354.6     3      32 6                                             R   
-160TM  L 543.36    13                                                           
+160TM  L 522.7     10 (10-)                                                 A   
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g's to (8-) and (9-) and band structure                             
+160TM  G 79.3                                                                   
+160TM  G 132.4                                                                  
+160TM  L 543.35    13 (1,2,3)+                                                  
 160TM2 L XREF=Y                                                                 
+160TM cL J$(M1,E2) |g to 1+                                                     
 160TM  G  327.60   15     100                                               RC  
-160TM  L 547.38    11 1+                                                        
+160TM  L 547.38    12 1+                                                        
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.33 from 0+ parent                                    
+160TM cL J         log| {Ift}=5.3  from 0+ parent                               
 160TM  G 373.00    10     100                                               RC  
 160TM  L 605.37    13 1+                                                        
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.16 from 0+ parent                                    
-160TM  G   62.05   10       9 3[M1,E2]                    17   5            RC  
+160TM cL J         log| {Ift}=5.2 from 0+ parent                                
+160TM  G 62.05     10       9 3(M1,E2)                 16.6   45            RC  
+160TMS G  KC=6.0 42$LC=8.2 66$MC=2.0 17                                         
+160TMS G  NC=0.45 37$OC=0.053 41$PC=3.8E-4 26                                   
+160TM cG M$based on intensity balance at 543 level                              
 160TM  G  389.45   15     100                                               RC  
+160TM  L 605.9     11 (11-)                                                 a   
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g's to (9-) and (10-) and band structure                            
+160TM  G 83.3                                                                   
+160TM  G 162.7                                                                  
+160TM  L 654.6     18 (10+)                                                 B   
+160TM2 L XREF=Z                                                                 
+160TM cL J$|g's to (8+) and (9+) and band structure                             
+160TM  G 170.6                                                                  
+160TM  G 312.8                                                                  
+160TM  L 782.6     12 (12-)                                                 A   
+160TM2 L XREF=Z                                                                 
+160TM cL J$|DJ=2, (Q) |g to (10-) and band structure                            
+160TM  G 176.6                                                                  
+160TMF G FL=605.9                                                               
+160TM  G 259.6                 (Q)                                              
+160TM cG M$|DJ=2, (Q) transition in (HI,xn|g) (2008Su08, DCO)                   
 160TM  L 797.96    21 1+                                                        
 160TM2 L XREF=Y                                                                 
-160TM CL J         LOGFT=5.69 from 0+ parent                                    
+160TM cL J         log| {Ift}=5.7 from 0+ parent                                
 160TM  G  582.12   20     100                                               R   
-160TM  L    0.0+X                                                               
+160TM  L 864.8     19 (11+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM CL E         the position of this level relative to the 160TM GS has not  
-160TM2CL yet been established.                                                  
-160TM  L   98.2+X      (8)               200 NS  AP                             
+160TM cL J$|g's to (9+) and (10+) and band structure                            
+160TM  G 210.3                                                                  
+160TM  G 380.8                                                                  
+160TM  L 935.5     13 (13-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM CL J         fed by dipole transition with |DJ=1 from (9-) level.         
-160TM2CL Consideration of this level as a rotational-band member indicates      
-160TM3CL that J=(8) is more likely than J=(10).                                 
-160TM CL T         from GG(T) in (HI,XNG) (1986Dr06)                            
-160TM  G   98.2                                                                 
-160TM  L  234.0+X                                                               
+160TM cL J$|g's to (11-) and (12-) and band structure                           
+160TM  G 152.6                                                                  
+160TM  G 330.0                                                                  
+160TMF G FL=605.9                                                               
+160TM  L 1093.7    19 (12+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  234.0                                                                 
-160TM  L  319.5+X      (9-)                                                 C   
+160TM cL J$|g's to (10+) and (11+) and band structure                           
+160TM  G 228.6                                                                  
+160TM  G 439.2                                                                  
+160TM  L 1181.1    14 (14-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G   85.5                                                                 
-160TM  G  221.3                  D                                              
-160TM CG M         from measured A2 and A4 values in (14N,6NG) (1986Dr06)       
-160TM  L  403.1+X     (10-)                                                 B   
+160TM cL J$|g's to (12-) and (13-) and band structure                           
+160TM  G 245.7                                                                  
+160TM  G 398.4                                                                  
+160TM  L 1358.2    20 (13+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G   83.6                                                                 
-160TM  L  482.1+X     (11-)                                                 C   
+160TM cL J$|g's to (11+) and (12+) and band structure                           
+160TM  G 264.3                                                                  
+160TM  G 493.5                                                                  
+160TM  L 1405.0    15 (15-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G   79.0                                                                 
-160TM  L  658.9+X     (12-)                                                 B   
+160TM cL J$|g's to (13-) and (14-) and band structure                           
+160TM  G 223.8                                                                  
+160TM  G 469.6                                                                  
+160TM  L 1631.6    21 (14+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  176.7                                                                 
-160TM  G  255.6                                                                ?
-160TM3 G FLAG=D                                                                 
-160TM  L  811.5+X     (13-)                                                 C   
+160TM cL J$|g's to (12+) and (13+) and band structure                           
+160TM  G 273.2                                                                  
+160TM  G 538.1                                                                  
+160TM  L 1695.1    15 (16-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  152.8                                                                 
-160TM  G  329.5                                                                 
-160TM  L 1057.3+X     (14-)                                                 B   
+160TM cL J$|g's to (14-) and (15-) and band structure                           
+160TM  G 289.8                                                                  
+160TM  G 513.9                                                                  
+160TM  L 1796.1    22 (14+)                                                     
 160TM2 L XREF=Z                                                                 
-160TM  G  245.8                                                                 
-160TM  G  398.3                                                                 
-160TM  L 1281.3+X     (15-)                                                 C   
+160TM cL J$|g to (13+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 437.9        100                                                       
+160TM  L 1938.0    21 (15+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  224.0                                                                 
-160TM  G  469.9                                                                 
-160TM  L 1571.7+X     (16-)                                                 B   
+160TM cL J$|g's to (13+) and (14+) and band structure                           
+160TM  G 306.3                                                                  
+160TM  G 579.9                                                                  
+160TM  L 1984.4    16 (17-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  290.5                                                                 
-160TM  G  514.3                                                                 
-160TM  L 1861.6+X     (17-)                                                 C   
+160TM cL J$|g's to (15-) and (16-) and band structure                           
+160TM  G 289.8                                                                  
+160TM  G 579.8                                                                  
+160TM  L 2054.4    22 (15+)                                                     
 160TM2 L XREF=Z                                                                 
-160TM  G  289.7                                                                 
-160TM  G  580.3                                                                 
-160TM  L 2178.8+X     (18-)                                                 B   
+160TM cL J$|g to (13+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 696.2        100                                                       
+160TM  L 2242.3    21 (16+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  317.3                                                                 
-160TM  G  607.2                                                                 
-160TM  L 2523.5+X     (19-)                                                 C   
+160TM cL J$|g's to (14+) and (15+) and band structure                           
+160TM  G 304.6                                                                  
+160TM  G 610.7                                                                  
+160TM  L 2301.6    16 (18-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  344.8                                                                 
-160TM  G  661.8                                                                 
-160TM  L 2854.0+X     (20-)                                                 B   
+160TM cL J$|g's to (16-) and (17-) and band structure                           
+160TM  G 316.8                                                                  
+160TM  G 606.7                                                                  
+160TM  L 2320.1    22 (16+)                                                     
 160TM2 L XREF=Z                                                                 
-160TM  G  330.5                                                                 
-160TM  G  675.2                                                                 
-160TM  L 3234.6+X     (21-)                                                 C   
+160TM cL J$|g to (14+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 688.5        100                                                       
+160TM  L 2497.9    17 (18-)                                                 C   
 160TM2 L XREF=Z                                                                 
-160TM  G  380.6                                                                 
-160TM  G  711.0                                                                 
-160TM  L 3565.5+X     (22-)                                                 B   
+160TM cL J$|g to (16-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 801.9        100                                                       
+160TM  L 2570.1    22 (17+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  331.0                                                                 
-160TM  G  711.5                                                                 
-160TM  L 3959.0+X     (23-)                                                 C   
+160TM cL J$|g's to (15+) and (16+) and band structure                           
+160TM  G 327.7                                                                  
+160TM  G 631.4                                                                  
+160TM  L 2616.2    22 (17+)                                                     
 160TM2 L XREF=Z                                                                 
-160TM  G  393.6                                                                 
-160TM  G  724.3                                                                 
-160TM  L 4289.0+X     (24-)                                                 B   
+160TM cL J$|g to (15+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 678.5        100                                                       
+160TM  L 2646.0    17 (19-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  330.0                                                                 
-160TM  G  723.5                                                                 
-160TM  L 4692.1+X     (25-)                                                 C   
+160TM cL J$|g's to (17-) and (18-) and band structure                           
+160TM  G 344.3                                                                  
+160TM  G 662.2                                                                  
+160TM  L 2688.5    17 (19-)                                                 c   
 160TM2 L XREF=Z                                                                 
-160TM  G  403                                                                   
-160TM  G  733                                                                   
-160TM  L 5034+X       (26-)                                                 B   
+160TM cL J$|g to (17-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 704.5        100                                                       
+160TM  L 2813.8    22 (18+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  342                                                                   
-160TM  G  745.4                                                                 
-160TM  L 5460+X       (27-)                                                 C   
+160TM cL J$|g's to (16+) and (17+) and band structure                           
+160TM  G 197.4                                                                  
+160TM  G 243.6                                                                  
+160TM  G 571.7                                                                  
+160TM  L 2908.2    17 (20-)                                                 C   
 160TM2 L XREF=Z                                                                 
-160TM  G  768                                                                   
-160TM  L 5826+X       (28-)                                                 B   
+160TM cL J$|g's to (18-) and (19-) and band structure                           
+160TM  G 220.0                                                                  
+160TM  G 263.3                                                                  
+160TM  G 409.4                                                                  
+160TM  G 606.1                                                                  
+160TM  L 2909.4    22 (18+)                                                     
 160TM2 L XREF=Z                                                                 
-160TM  G  791.7                                                                 
-160TM  L 6288+X       (29-)                                                 C   
+160TM cL J$|g's to (16+) and (17+) and band structure                           
+160TM  G 339.2                                                                  
+160TM  G 589.3                                                                  
+160TM  G 667.2                                                                  
+160TM  L 2976.2    17 (20-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  828                                                                   
-160TM  L 6678+X       (30-)                                                 B   
+160TM cL J$|g's to (18-) and (19-) and band structure                           
+160TM  G 329.8                                                                  
+160TM  G 675.0                                                                  
+160TM  L 3051.1    22 (19+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  852                                                                   
-160TM  L 7184+X       (31-)                                                 C   
+160TM cL J$|g's to (17+) and (18+) and band structure                           
+160TM  G 237.7                                                                  
+160TM  G 435.3                                                                  
+160TMF G FL=2616.2                                                              
+160TM cG E$ 453.3 in figure 1 of 2008Su08 seems a type error                    
+160TM  G 480.6                                                                  
+160TM  L 3159.5    17 (21-)                                                 c   
 160TM2 L XREF=Z                                                                 
-160TM  G  896                                                                   
-160TM  L 7595+X       (32-)                                                 B   
+160TM cL J$|g's to (19-) and (20-) and band structure                           
+160TM  G 251.2                                                                  
+160TMF G FL=2908.2                                                              
+160TM  G 471.3                                                                  
+160TM  G 513.5                                                                  
+160TM  L 3313.7    23 (20+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  917                                                                   
-160TM  L 8164+X       (33-)                                                 C  ?
+160TM cL J$|g's to (18+) and (19+) and band structure                           
+160TM  G 262.9                                                                  
+160TM  G 499.6                                                                  
+160TM  L 3357.0    18 (21-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  980                                                                  ?
-160TM  L 8635+X       (34-)                                                 B   
+160TM cL J$|g's to (19-) and (20-) and band structure                           
+160TM  G 380.6                                                                  
+160TM  G 711.0                                                                  
+160TM  L 3412.6    18 (22-)                                                 C   
 160TM2 L XREF=Z                                                                 
-160TM  G 1040                                                                   
-160TM  L    0.0+Y                                                               
+160TM cL J$|g's to (20-) and (21-) and band structure                           
+160TM  G 253.2                                                                  
+160TM  G 504.2                                                                  
+160TMF G FL=2908.2                                                              
+160TM  L 3596.4    23 (21+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM CL E         the energy of this level relative to the 160TM GS has not    
-160TM2CL been determined. It appears to be fed only in the decay of the side    
-160TM3CL band and may thus be a member of that band. If so, it is probably      
-160TM4CL not the bandhead, the 74.5-s isomer at AP 70 KEV being a more          
-160TM5CL likely candidate. Consequently, the value of y is expected to be       
-160TM6CL larger than 70 KEV by some tens of KEV.                                
-160TM  L   76.0+Y      (7+)                                                 E   
+160TM cL J$|g's to (19+) and (20+) and band structure                           
+160TM  G 282.7                                                                  
+160TM  G 545.4                                                                  
+160TM  L 3687.2    18 (22-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G   76.0                                                                 
-160TM  L  174.2+Y      (8+)                                                 D   
+160TM cL J$|g's to (20-) and (21-) and band structure                           
+160TM  G 330.1                                                                  
+160TM  G 711.2                                                                  
+160TM  L 3722.0    18 (23-)                                                 c   
 160TM2 L XREF=Z                                                                 
-160TM  G   98.2                                                                 
-160TM  L  316.3+Y      (9+)                                                 E   
+160TM cL J$|g's to (21-) and (22-) and band structure                           
+160TM  G 309.3                                                                  
+160TM  G 562.4                                                                  
+160TM  L 3910.9    24 (22+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  142.1                                                                 
-160TM  G  240.3                                                                ?
-160TM3 G FLAG=D                                                                 
-160TM  L  487.0+Y     (10+)                                                 D   
+160TM cL J$|g's to (20+) and (21+) and band structure                           
+160TM  G 314.4                                                                  
+160TM  G 597.1                                                                  
+160TM  L 4027.8    19 (24-)                                                 C   
 160TM2 L XREF=Z                                                                 
-160TM  G  170.7                                                                 
-160TM  G  312.8                                                                 
-160TM  L  697.5+Y     (11+)                                                 E   
+160TM cL J$|g's to (22-) and (23-) and band structure                           
+160TM  G 305.9                                                                  
+160TM  G 615.4                                                                  
+160TM  L 4080.4    19 (23-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  210.6                                                                 
-160TM  G  381.2                                                                 
-160TM  L  926.7+Y     (12+)                                                 D   
+160TM cL J$|g's to (21-) and (22-) and band structure                           
+160TM  G 393.5                                                                  
+160TM  G 723.3                                                                  
+160TM  L 4249.2    24 (23+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  229.2                                                                 
-160TM  G  439.7                                                                 
-160TM  L 1191.5+Y     (13+)                                                 E   
+160TM cL J$|g's to (21+) and (22+) and band structure                           
+160TM  G 338.5                                                                  
+160TM  G 652.8                                                                  
+160TM  L 4381.1    19 (25-)                                                 c   
 160TM2 L XREF=Z                                                                 
-160TM  G  264.9                                                                 
-160TM  G  494.0                                                                 
-160TM  L 1465.4+Y     (14+)                                                 D   
+160TM cL J$|g's to (23-) and (24-) and band structure                           
+160TM  G 353.5                                                                  
+160TM  G 658.8                                                                  
+160TM  L 4410.2    20 (24-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  273.9                                                                 
-160TM  G  538.6                                                                 
-160TM  L 1772.4+Y     (15+)                                                 E   
+160TM cL J$|g's to (22-) and (23-) and band structure                           
+160TM  G 329.7                                                                  
+160TM  G 722.8                                                                  
+160TM  L 4610.2    25 (24+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  307.0                                                                 
-160TM  G  580.9                                                                 
-160TM  L 2076.6+Y     (16+)                                                 D   
+160TM cL J$|g's to (22+) and (23+) and band structure                           
+160TM  G 361.3                                                                  
+160TM  G 699.0                                                                  
+160TM  L 4748.6    20 (26-)                                                 C   
 160TM2 L XREF=Z                                                                 
-160TM  G  304.4                                                                 
-160TM  G  611.2                                                                 
-160TM  L 2404.7+Y     (17+)                                                 E   
+160TM cL J$|g's to (24-) and (25-) and band structure                           
+160TM  G 367.4                                                                  
+160TM  G 721.0                                                                  
+160TM  L 4811.3    20 (25-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  328.4                                                                 
-160TM  G  632.3                                                                 
-160TM  L 2450.9+Y     (17+)                                                     
+160TM cL J$|g's to (23-) and (23-) and band structure                           
+160TM  G 401.0                                                                  
+160TM  G 731.2                                                                  
+160TM  L 4823.3    22 (25-)                                                     
 160TM2 L XREF=Z                                                                 
-160TM CL J         fed by G transition from (19+) level and deexcites to (15+)  
-160TM2CL level                                                                  
-160TM  G  678.3                                                                 
-160TM  L 2648.7+Y     (18+)                                                 D   
+160TM cL J$(Q) |g to (23-) and band structure                                   
+160TM  G 742.9        100      (Q)                                              
+160TM cG M$|DJ=2, (Q) transition in (HI,xn|g) (2008Su08, DCO)                   
+160TM  L 5005       3 (25+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  197.8                                                                 
-160TM  G  244.1                                                                 
-160TM  G  571.8                                                                 
-160TM  L 2744.0+Y     (18+)                                                     
+160TM cL J$|g to (23+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 756.2        100                                                       
+160TM  L 5137.0    22 (27-)                                                 c   
 160TM2 L XREF=Z                                                                 
-160TM CL J         deexcites via G transitions to (16+) and (17+) levels, but   
-160TM2CL not to levels with JPI=(14+) or (15+).                                 
-160TM  G  339.2                                                                 
-160TM  G  667.5                                                                 
-160TM  L 2886.1+Y     (19+)                                                 E   
+160TM cL J$|g to (25-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 755.9        100                                                       
+160TM  L 5154.2    21 (26-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  237.5                                                                 
-160TM  G  435.0                                                                 
-160TM  G  481.5                                                                 
-160TM  L 3148.8+Y     (20+)                                                 D   
+160TM cL J$|g's to (24-) and (25-) and band structure                           
+160TM  G 342.5                                                                  
+160TM  G 743.9                                                                  
+160TM  L 5410       3 (26+)                                                 B   
 160TM2 L XREF=Z                                                                 
-160TM  G  262.8                                                                 
-160TM  G  500.0                                                                 
-160TM  L 3431.7+Y     (21+)                                                 E   
+160TM cL J$|g to (24+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 799.5        100                                                       
+160TM  L 5580.3    21 (27-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  283.0                                                                 
-160TM  G  545.6                                                                 
-160TM  L 3746.3+Y     (22+)                                                 D   
+160TM cL J$|g's to (25-) and (26-) and band structure                           
+160TM  G 425.0                                                                  
+160TM  G 769.4                                                                  
+160TM  L 5847       3 (27+)                                                 b   
 160TM2 L XREF=Z                                                                 
-160TM  G  314.7                                                                 
-160TM  G  597.4                                                                 
-160TM  L 4085.0+Y     (23+)                                                 E   
+160TM cL J$|g to (25+); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 841.8        100                                                       
+160TM  L 5945.3    22 (28-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  338.7                                                                 
-160TM  G  653.3                                                                 
-160TM  L 4445.8+Y     (24+)                                                 D   
+160TM cL J$|g's to (26-) and (27-) and band structure                           
+160TM  G 364.4                                                                  
+160TM  G 791.8                                                                  
+160TM  L 6408.7    23 (29-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  360.8                                                                 
-160TM  G  699.5                                                                 
-160TM  L 4841+Y       (25+)                                                 E   
+160TM cL J$|g to (27-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 828.4        100                                                       
+160TM  L 6797.1    24 (30-)                                                 A   
 160TM2 L XREF=Z                                                                 
-160TM  G  756                                                                   
-160TM  L 5245+Y       (26+)                                                 D   
+160TM cL J$|g to (28-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 851.8        100                                                       
+160TM  L 7302       3 (31-)                                                 a   
 160TM2 L XREF=Z                                                                 
-160TM  G  799                                                                   
-160TM  L 5684+Y       (27+)                                                 E   
+160TM cL J$|g to (29-); postulated by 2008Su08 in (HI,xn|g) dataset             
+160TM2cL (based on level scheme arguments)                                      
+160TM  G 893.4        100                                                       
+160TM  L X            (8+)                                                  D   
+160TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 160TM2 L XREF=Z                                                                 
-160TM  G  843                                                                   
-160TM  L 6135+Y       (28+)                                                 D   
+160TM  L 234.4+X   10 (10+)                                                 D   
 160TM2 L XREF=Z                                                                 
-160TM  G  890                                                                   
-160TM  L 6606+Y       (29+)                                                 E   
+160TM  G 234.4        100                                                       
+160TMF G FL=X                                                                   
+160TM  L 599.0+X   15 (12+)                                                 D   
 160TM2 L XREF=Z                                                                 
-160TM  G  922                                                                   
-160TM  L 7112+Y       (30+)                                                 D  ?
+160TM  G 364.6        100                                                       
+160TM  L 1067.8+X  18 (14+)                                                 D   
 160TM2 L XREF=Z                                                                 
-160TM  G  977                                                                  ?
-160TM  L 7596+Y       (31+)                                                 E  ?
+160TM  G 468.8        100                                                       
+160TM  L 1624.4+X  20 (16+)                                                 D   
 160TM2 L XREF=Z                                                                 
-160TM  G  990                                                                  ?
+160TM  G 556.6        100                                                       
+160TM  L 2268.7+X  23 (18+)                                                 D   
+160TM2 L XREF=Z                                                                 
+160TM  G 644.3        100                                                       
+160TM  L 2973.4+X  25 (20+)                                                 D   
+160TM2 L XREF=Z                                                                 
+160TM  G 704.7        100                                                       
+160TM  L Y               J                                                  F   
+160TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+160TM2 L XREF=Z                                                                 
+160TM  L 680.0+Y   10    J+2                                                F   
+160TM2 L XREF=T                                                                 
+160TM  G 680          100                                                       
+160TM  L 1412.0+Y  15    J+4                                                F   
+160TM2 L XREF=T                                                                 
+160TM  G 732          100                                                       
+160TM  L 2196.0+Y  18    J+6                                                F   
+160TM2 L XREF=T                                                                 
+160TM  G 784          100                                                       
+160TM  L 3032.0+Y  20    J+8                                                F   
+160TM2 L XREF=T                                                                 
+160TM  G 836          100                                                       
+160TM  L 3916.0+Y  23    J+10                                               F   
+160TM2 L XREF=T                                                                 
+160TM  G 884          100                                                       
+160TM  L 4856.0+Y  25    J+12                                               F   
+160TM2 L XREF=T                                                                 
+160TM  G 940          100                                                       
+160TM  L 5847+Y     3    J+14                                               F   
+160TM2 L XREF=T                                                                 
+160TM  G 991          100                                                       
+160TM  L 6896+Y     3    J+16                                               F   
+160TM2 L XREF=T                                                                 
+160TM  G 1049         100                                                       
                                                                                 
-160TM    160TM IT DECAY (74.5 S)       1983SI20                  05NDS    200509
-160TM  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 105, 557 (2005)$CUT=1-Jun-2005$        
+160TM    160TM IT DECAY (74.5 S)       1983SI20                  21NDS    202108
+160TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 176, 1 (2021)$CUT=1-May-2021$              
 160TM D  DATA SET PREPARED BY CWR (6/96) DURING RESPONSE TO REFEREE'S           
 160TM2D   COMMENTS ON A=160 EVALUATION.                                         
-160TM C  The source was produced in the 164ER(P,5N) reaction with EP=57 MEV.    
-160TM2C  The G radiation was studied using three high-resolution ^Ge detectors, 
-160TM3C  two to measure |g singles, GG, and time-sequential data and one to     
-160TM4C  measure |g singles and time-sequential data for x rays and low-energy  
-160TM5C  |g rays. The internal-conversion electron spectrum was measured using  
-160TM6C  a mini-orange spectrometer and a cooled SILI detector. Authors report  
-160TM7C  EG, IG, GG, G(T), ECE, ICE.                                            
-160TM C  The decay scheme is that worked up by the evaluator, based on the      
-160TM2C  information given in 1983Si20. This information has been supplemented  
-160TM3C  with other considerations, especially those regarding permissible      
-160TM4C  ranges for |g-ray transition rates as embodied in RUL.                 
-160TM CG           Neither of the two listed G rays was observed by 1983Si20.   
-160TM2CG The 42 G and its properties are well established from the 160YB EC     
-160TM3CG decay. Its presence in the IT DECAY has been inferred by the           
-160TM4CG evaluator, since, from RUL, it is quite unlikely that the isomeric     
-160TM5CG state would deexcite directly to the GS (via an E4 or M4 |g). It is    
-160TM6CG more likely that the deexcitation takes place (via an E3 or M3 |g)     
-160TM7CG to the 42 level, in which case the 42 G is produced.                   
-160TM CL J         From adopted values                                          
+160TM c  The source was produced in the {+164}Er(p,5n) reaction with E(p)=57    
+160TM2c  MeV. The |g radiation was studied using three high-resolution Ge       
+160TM3c  detectors, two to measure |g singles, |g|g, and time-sequential data   
+160TM4c  and one to measure |g singles and time-sequential data for x rays and  
+160TM5c  low-energy |g rays. The internal-conversion electron spectrum was      
+160TM6c  measured using a mini-orange spectrometer and a cooled Si(Li)          
+160TM7c  detector. Authors report E|g, I|g, |g|g, |g(t), E(ce), Ice.            
+160TM c  The decay scheme is that worked up by the evaluator, based on the      
+160TM2c  information given in 1983Si20. This information has been supplemented  
+160TM3c  with other considerations, especially those regarding permissible      
+160TM4c  ranges for |g-ray transition rates as embodied in RUL.                 
+160TM cG $Neither of the two listed |g rays was directly observed by 1983Si20   
+160TM3cG but observed in the {+160}Yb |e and presumably in (HI,xn|g) as well.   
+160TM2cG The 42|g and its properties are well established from the {+160}Yb |e  
+160TM3cG decay. Its presence in the IT decay has been inferred by the           
+160TM4cG evaluator, since, from RUL, it is quite unlikely that the isomeric     
+160TM5cG state would deexcite directly to the g.s. (via an E4 or M4 |g). It is  
+160TM6cG more likely that the deexcitation takes place (via an E3 or M3 |g)     
+160TM7cG to the 42 level, which decays through the 42|g.                        
+160TM cL E,J,T     From adopted values                                          
 160TM  P  70       20 5                  74.5 S  15                             
 160TM  N 1.00         1.00      0.85   5                                        
 160TM PN                                                                     3  
-160TM CN BR        1983Si20 estimate %IT=85 5 from the intensities of the 74-s  
-160TM2CN and 9.4-min components of the 264-KEV GAMMA ray measured at the        
-160TM3CN beginning of the counting period, assuming that the production cross   
-160TM4CN sections in the (P,5N) reaction for the 160TM GS and the 74.5-s        
-160TM5CN isomer are comparable.                                                 
+160TM cN BR        1983Si20 estimate %IT=85 {I5} from the intensities of the    
+160TM2cN 74-s and 9.4-min components of the 264-keV |g ray measured at the      
+160TM3cN beginning of the counting period, assuming that the production cross   
+160TM4cN sections in the (p,5n) reaction for the {+160}Tm g.s. and the 74.5-s   
+160TM5cN isomer are comparable.                                                 
 160TM  L 0.0          1-                 9.4 M    3                             
-160TM  L  42.10     5 2-                                                        
-160TM  G   42.02   10    5.3  5 M1+E2    0.31    3     18     2  100           S
+160TM  L  42.11     5 2-                                                        
+160TM  G   42.02   10    5.5  6 M1+E2    0.31    3     17.1   20 100            
 160TMS G LC=13.4 15 $ MC=3.2 4                                                  
 160TM  L  70       20 5                  74.5 S  15                          M1 
-160TM CL E         the absence of K x rays and of a CE transition with          
-160TM2CL E(CE) LT 35 KEV suggests that EG LT 50 KEV for any transition in the   
-160TM3CL IT DECAY. The isomer must lie above the 42 level since, if it were to  
-160TM4CL lie below this level, the decay would have to take place to the GS,    
-160TM5CL and the implied BE4W or BM4W value would greatly exceed RUL. The       
-160TM6CL most probable mode for the IT DECAY is to the 42 level. With the       
-160TM7CL energy of the deexciting G restricted to between                       
-160TM8CL AP 8 KEV (L x rays are observed) and AP 50 KEV, the energy of the      
-160TM8CL isomer is estimated to lie somewhere between AP 50 and AP 90 KEV.      
-160TM9CL 1983Si20 conclude that the isomeric state is located within 100 KEV    
-160TMKCL above the G.S.                                                         
-160TM  G   28      20                                            100           S
-160TM CG E         computed from the level-energy difference                    
-160TM CG M         from the level scheme, this transition can be either E3      
-160TM2CG or M3                                                                  
+160TM cL T$|g(t) (1983Si20)                                                     
+160TM  G   28.85                                                 100           ?
+160TM cG E$from adopted gammas. It is given with with two decimals but with no  
+160TM2cG unc in (HI,xn|g) dataset (2008Lu17 and 2008Su08). Because of missing   
+160TM2cG information it is not clear how this transition was measured, reason   
+160TM2cG for which its existence is questioned by evaluator. Previously 28      
+160TM2cG {I20} was computed by 2005Re18 from the level-energy difference of     
+160TM2cG parent level at 70 {I20} and the daughter level at 42.                 
+160TM cG M         from the level scheme, this transition can be either E3      
+160TM2cG or M3                                                                  
                                                                                 
-160TM    160YB EC DECAY (4.8 M)        1978AD03                  05NDS    200509
-160TM  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 105, 557 (2005)$CUT=1-Jun-2005$        
+160TM    160YB EC DECAY (4.8 M)        1978AD03                  21NDS    202108
+160TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 176, 1 (2021)$CUT=1-May-2021$              
 160TM D  DATA SET UPDATED (OCTOBER, 2004) BY CW REICH TO INCLUDE NEW QP VALUE,  
 160TM2D   RECALCULATED LOGFT VALUES, JPI VALUE, AND RELATED COMMENTS.           
-160TM C  Source produced in 660-MEV proton spallation of TA and Hf targets      
-160TM2C  followed by mass separation. Measured EG, IG, ECE, ICE, prompt         
-160TM3C  and delayed GG, GCE. Plastic, GE(LI) detectors, magnetic lens B        
-160TM4C  spectrometer.                                                          
-160TM CG M         From relative RI and ICE values, normalized so that          
-160TM2CG L1C+L2C=8.8 for the 42 GAMMA. Mult(42G) is based on the CC deduced     
-160TM3CG from an intensity balance at the 42 level and is confirmed by the      
-160TM4CG L1:L2:L3 ratio.                                                        
-160TM CG E(A)      Assignment to 160YB decay uncertain.                         
-160TM CG RI        I(XKA1)=129 9, relative to RI(173.7G)=100                    
-160TM CL J         From adopted values                                          
-160YB  P 0.0          0+               4.8 M      2             2130      40    
-160TM  N      0.42  3   0.42  31.0       1.0                                    
-160TM PN                                                                     4  
-160TM CN NR        Listed value was calculated by the evaluator assuming a GS   
-160TM2CN EC+B+ branch of 1.5% 15. This value was deduced from the requirement   
-160TM3CN that LOGFT for the first-forbidden EC+B+ transition to the GS be       
-160TM4CN GE 5.9, which implies that this intensity be LE 3%. 1978Ad03 report an 
-160TM5CN upper limit of AP 25% for this direct GS feeding, inferred from their  
-160TM6CN measured XK intensity and the intensity balance in 160TM.              
+160TM c  Source produced in 660-MeV proton spallation of Ta and Hf targets      
+160TM2c  followed by mass separation. Measured E|g, I|g, E(ce), Ice, prompt     
+160TM3c  and delayed |g|g, |gce. Plastic, Ge(Li) detectors, magnetic lens |b    
+160TM4c  spectrometer.                                                          
+160TM cG M         From relative I|g and Ice values, normalized so that         
+160TM2cG |a(L1)+|a(L2)=8.8 for the 42 |g.                                       
+160TM cG E(A)      Assignment to {+160}Yb decay uncertain.                      
+160TM cG RI        I(K|a{-1}| x ray)=129 {I9}, relative to I|g(173.7|g)=100     
+160TM cL E$From least-squares fit to E|g data                                   
+160TM cL J         From Adopted Levels                                          
+160TM DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+160TM DG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
+160TM2DG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+160YB  P 0.0          0+               4.8 M      2             2140      30    
+160YB cP QP$From 2021Wa16                                                       
+160TM  N     0.43   4 0.43    4    1.00                                         
+160TM PN                                                                     3  
+160TM cN NR        Listed value was calculated by the evaluator assuming a g.s. 
+160TM2cN |e+|b{++} branch of 1.5% {I15}. This value was deduced from the        
+160TM3cN requirement that log| {Ift} for the first-forbidden |e+|b{++}          
+160TM4cN transition to the g.s. be |>5.9, which implies that this intensity be  
+160TM5cN |<3%. 1978Ad03 report an upper limit of |?25% for this direct g.s.     
+160TM6cN feeding, inferred from their measured K| x ray intensity and the       
+160TMxcN intensity balance in {+160}Tm.                                         
 160TM  G   94.29    7  0.92   8                                                 
+160TM2 G %IG=0.39  5                                                            
 160TM  G  155.76    7  1.7    2                                                 
+160TM2 G %IG=0.73 11                                                            
 160TM  G  278.0     3  1.0    2                                             A   
+160TM2 G %IG=0.43 10                                                            
 160TM  G  356.9     5  0.74  20                                             A   
+160TM2 G %IG=0.32  9                                                            
 160TM  G  366.2     3  1.05  25                                             A   
+160TM2 G %IG=0.45 12                                                            
 160TM  G  386.30   20  3.0    3                                                 
+160TM2 G %IG=1.28 17                                                            
 160TM  G  395.16   25  1.61  23                                                 
+160TM2 G %IG=0.69 12                                                            
 160TM  G  429.0     4  1.2    3                                             A   
+160TM2 G %IG=0.51 14                                                            
 160TM  G  465.2     4  1.4    3                                             A   
+160TM2 G %IG=0.60 14                                                            
 160TM  G  563.1     3  1.8    4                                                 
+160TM2 G %IG=0.77 18                                                            
 160TM  G  588.7     3  1.50  35                                             A   
-160TM  L 0.0          1-               9.2 M     4                              
-160TM CL T         from 1970De13 and 1970DeZF                                   
+160TM2 G %IG=0.64 16                                                            
+160TM  L 0.0          1-               9.4 M     3                              
+160TM cL T$adopted value; 9.2 min {I4} from 1970De13 and 1970DeZF (this dataset)
 160TM  E               0.05  5    1.4  14   6.1   5                   1.5 15    
-160TMS E EAV=508 18 $CK=0.800 4 $CL=0.1263 7 $CM+=0.03796 21                    
+160TMS E EAV=513 14$CK=0.799 3$CL=0.1262 5$CM+=0.03791 16                       
 160TM  L 42.10      5 2-               1.6 NS    3                              
-160TM CL T         delayed GCE                                                  
-160TM  G   42.02   10  7.3    6 M1+E2    0.31    3     18     2              C  
-160TMS G LC=13.4 15 $ MC=3.2 4                                                  
-160TM  L 99.43      4 1+                                                        
-160TM  E               0.070 13   2.6  3   5.75   6                   2.7  3    
-160TMS E EAV=465 18 $CK=0.808 3 $CL=0.1278 6 $CM+=0.03843 18                    
-160TM  G  99.46     5  2.1    1[M1]                      3.23                C  
-160TMS G KC=2.70$LC=0.409$MC=0.091$NC+=0.0265                                   
+160TM cL T         delayed |gce (1978Ad03)                                      
+160TM  G 42.02     10  7.3    6M1+E2     0.31    3     17.1   20             C  
+160TM2 G %IG=3.12 24                                                            
+160TMS G  LC=13.2 16$MC=3.1 4                                                   
+160TMS G  NC=0.71 9$OC=0.088 10$PC=0.00185 4                                    
+160TM cG M,MR$based on |a deduced from intensity balance at 42 level            
+160TM3cG and relative ce intensity ratios L1:L2:L3=33:31:30 (1978Ad03)          
+160TM  L 99.43      4 1(-)                                                      
+160TM  E               0.072 13   2.6  4   5.76   7                   2.7  4    
+160TMS E EAV=469 14$CK=0.8072 22$CL=0.1277 5$CM+=0.03838 14                     
+160TM  G 99.46     5   2.1    1[M1]                    3.15                  C  
+160TM2 G %IG=0.90  9                                                            
+160TMS G  KC=2.64 4$LC=0.400 6$MC=0.0891 13                                     
+160TMS G  NC=0.0208 3$OC=0.00300 5$PC=0.0001620 23                              
 160TM  L 140.33     4 0+,1+,2+                                                  
-160TM  G   98.24    5  2.8    2[E1]                     0.353                   
-160TMS G KC=0.292$LC=0.0474$MC=0.0105$NC+=0.00294                               
-160TM  G  140.35    5 22.2   10E1                       0.137                   
-160TMS G KC=0.114$LC=0.0177$MC=0.00392$NC+=0.00110                              
+160TM  G 98.24     5   2.8    2[E1]                    0.350                    
+160TM2 G %IG=1.20 13                                                            
+160TMS G  KC=0.289 4$LC=0.0470 7$MC=0.01048 15                                  
+160TMS G  NC=0.00240 4$OC=0.000318 5$PC=1.287E-5 18                             
+160TM  G 140.35    5  22.2   10E1                      0.1360                   
+160TM2 G %IG=9.5  9                                                             
+160TMS G  KC=0.1135 16$LC=0.01759 25$MC=0.00391 6                               
+160TMS G  NC=0.000901 13$OC=0.0001219 18$PC=5.31E-6 8                           
+160TM cG $I{-ce(K)}<2.5 (1978Ad03)                                              
 160TM  L 174.38     5 1+                17 NS    1                              
-160TM CL T         delayed GCE                                                  
-160TM  E                0.1  1     7   3   5.30  19                   7    3    
-160TMS E EAV=432 18 $CK=0.8127 25 $CL=0.1288 6 $CM+=0.03874 17                  
-160TM  G   34.18   10  3.1    5 M1                     12.1                     
-160TMS G LC=9.346 $ MC=2.083                                                    
-160TM  G  132.23    5 14.0    7 E1                      0.161                C  
-160TMS G KC=0.134$LC=0.0208$MC=0.00461$NC+=0.00130                              
-160TM  G  174.40   10 13.2   15 E1                      0.0772               C  
-160TMS G KC=0.0646$LC=0.0098$MC=0.00217$NC+=0.00061                             
+160TM cL T         delayed |gce (1978Ad03)                                      
+160TM  E                0.1  1     7   3   5.31  19                   7    3    
+160TMS E EAV=436 14$CK=0.8121 19$CL=0.1287 4$CM+=0.03870 13                     
+160TM  G 34.18     10  3.1    5M1                      11.69  20                
+160TM2 G %IG=1.33 21                                                            
+160TMS G  LC=9.11 15$MC=2.03 4                                                  
+160TMS G  NC=0.475 8$OC=0.0682 12$PC=0.00368 6                                  
+160TM  G 132.23    5  14.0    7E1                      0.1593                C  
+160TM2 G %IG=6.0  6                                                             
+160TMS G  KC=0.1328 19$LC=0.0207 3$MC=0.00461 7                                 
+160TMS G  NC=0.001061 15$OC=0.0001430 20$PC=6.16E-6 9                           
+160TM cG $I{-ce(K)}<1.8 (1978Ad03)                                              
+160TM  G 174.40    10 13.2   15E1                      0.0767                C  
+160TM2 G %IG=5.6  8                                                             
+160TMS G  KC=0.0643 9$LC=0.00975 14$MC=0.00217 3                                
+160TMS G  NC=0.000500 7$OC=6.84E-5 10$PC=3.09E-6 5                              
 160TM  L 215.84     4 1+               0.65 NS    15                            
-160TM CL T         deduced from centroid shift in delayed GG                    
-160TM  E                1.3  2    77   6   4.24   5                  78    6    
-160TMS E EAV=413 18 $CK=0.8149 22 $CL=0.1293 5 $CM+=0.03889 16                  
-160TM  G   41.46    7  0.4   AP(M1+E2)   0.65    GE    94     48  40      AP   S
-160TMS G LC=71 36 $ MC=17 9                                                     
-160TM CG E         from level-energy difference                                 
-160TM CG M,MR,RI   1978Ad03 have deduced TI AP 40 based upon analysis of their  
-160TM2CG coincidence results. From this and their measured I(CEL1) they         
-160TM3CG deduced an E2 component of GE 30%.                                     
-160TM  G  116.44    5  1.96  16(E1)                     0.225                C  
-160TMS G KC=0.187$LC=0.0295$MC=0.00654$NC+=0.00184                              
-160TM  G  173.74    6100      4 E1                      0.0779               C  
-160TMS G KC=0.0652$LC=0.0099$MC=0.00219$NC+=0.00061                             
-160TM  G  215.78    6 48      2 E1                      0.0443               C  
-160TMS G KC=0.0372$LC=0.00554$MC=0.00123$NC+=0.00034                            
+160TM cL T         deduced from centroid shift in delayed |g|g (1978Ad03)       
+160TM  E                1.4  2    79   8   4.23   5                  80    8    
+160TMS E EAV=418 14$CK=0.8144 17$CL=0.1292 4$CM+=0.03886 12                     
+160TM  G 41.46     7   0.4   AP(M1+E2)   0.65    GE    92     46  40      AP   S
+160TM2 G %IG=0.17  8                                                            
+160TMS G  L/T=0.76 26$M/T=0.18 12                                               
+160TMS G  N/T=0.042 29$O/T=0.0048 34$P/T=1.02E-5 84                             
+160TMS G  LC=70 36$MC=17.1 87                                                   
+160TMS G  NC=3.9 20$OC=0.44 22$PC=9.4E-4 62                                     
+160TM cG E         from level-energy difference                                 
+160TM cG M,MR,RI   1978Ad03 have deduced I(|g+ce)|?40 based upon analysis of    
+160TM2cG their coincidence results. From this and their measured I(ce(L1)) they 
+160TM3cG deduced an E2 component of |>30%.                                      
+160TM cG $I{-ce(L1)}<3 (1978Ad03)                                               
+160TM  G 116.44    5   1.96  16(E1)                    0.223                 C  
+160TM2 G %IG=0.84 10                                                            
+160TMS G  KC=0.185 3$LC=0.0294 5$MC=0.00654 10                                  
+160TMS G  NC=0.001504 22$OC=0.000201 3$PC=8.45E-6 12                            
+160TM  G 173.74    6 100      4E1                      0.0775                C  
+160TM2 G %IG=43  4                                                              
+160TMS G  KC=0.0649 10$LC=0.00985 14$MC=0.00219 3                               
+160TMS G  NC=0.000505 7$OC=6.90E-5 10$PC=3.12E-6 5                              
+160TM  G 215.78    6  48      2E1                      0.0441                C  
+160TM2 G %IG=20.5 18                                                            
+160TMS G  KC=0.0370 6$LC=0.00553 8$MC=0.001226 18                               
+160TMS G  NC=0.000284 4$OC=3.91E-5 6$PC=1.83E-6 3                               
+160TM cG $I{-ce(K)}<1.5 (1978Ad03)                                              
 160TM  L 494.49    14 1+                                                        
-160TM  E              0.0080 24   1.9  2   5.70   6                   1.9  2    
-160TMS E EAV=291 18 $CK=0.8240 $CL=0.1320 4 $CM+=0.03975 11                     
+160TM  E              0.0087 20  1.93  24  5.70   6                  1.94 24    
+160TMS E EAV=295 14$CK=0.8239 6$CL=0.13190 24$CM+=0.03972 8                     
 160TM  G  320.00   15  3.4    3                                                 
+160TM2 G %IG=1.45 18                                                            
 160TM  G  354.6     3  1.1    2                                                 
-160TM  L 543.36    13                                                           
+160TM2 G %IG=0.47 10                                                            
+160TM  L 543.36    13 (1,2,3)+                                                  
 160TM  G  327.60   15  5.6    4                                              C  
+160TM2 G %IG=2.4  3                                                             
 160TM  L 547.38    11 1+                                                        
-160TM  E               0.013 4    4.2  4   5.33   5                   4.2  4    
-160TMS E EAV=268 18 $CK=0.8248 $CL=0.1324 3 $CM+=0.03988 10                     
+160TM  E               0.014 3    4.3  5   5.32   6                   4.3  5    
+160TMS E EAV=272 14$CK=0.8247 4$CL=0.13230 23$CM+=0.03985 8                     
 160TM  G 373.00    10 10.0    5                                              C  
+160TM2 G %IG=4.3  4                                                             
 160TM  L 605.37    13 1+                                                        
-160TM  E               0.011 5    5.7  15  5.16  12                   5.7 15    
-160TMS E EAV=242 18 $CK=0.8253 $CL=0.1328 3 $CM+=0.04002 10                     
-160TM  G   62.05   10  0.46  15[M1,E2]                    17   5             C  
-160TMS G KC=6 5$LC=8 7$MC=2.0 17$NC+=0.5 5                                      
+160TM  E               0.012 5    5.7  16  5.17  13                   5.7 16    
+160TMS E EAV=246 14$CK=0.8252 3$CL=0.13271 21$CM+=0.03999 8                     
+160TM  G 62.05     10  0.46  15(M1,E2)                 16.6   45             C  
+160TM2 G %IG=0.20  7                                                            
+160TMS G  KC=6.0 42$LC=8.2 66$MC=2.0 17                                         
+160TMS G  NC=0.45 37$OC=0.053 41$PC=3.8E-4 26                                   
+160TM cG M$if E1 intensity at 543 level cannot be balanced                      
 160TM  G  389.45   15  5.2    3                                              C  
+160TM2 G %IG=2.22  4                                                            
 160TM  L 797.96    21 1+                                                        
-160TM  E                         1.26  19  5.69   8                   1.2619    
-160TMS E  CK=0.8252 $CL=0.1341 3 $CM+=0.04047 10                                
+160TM  E                         1.29  21  5.69   8                  1.29 21    
+160TMS E CK=0.8253 2$CL=0.13401 21$CM+=0.04044 8                                
 160TM  G  582.12   20  3.0    4                                                 
+160TM2 G %IG=1.28 22                                                            
                                                                                 
-160TM    128TE(37CL,5NG),152SM(14N,6NG)1989AN08,1986DR06,1990TEZX05NDS    200509
-160TM  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 105, 557 (2005)$CUT=1-Jun-2005$        
+160TM    128TE(37CL,5NG):TSD           2008TE07                  21NDS    202108
+160TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 176, 1 (2021)$CUT=1-May-2021$              
+160TM c  Compiled for XUNDL database by S. Geraedts and B. Singh (McMaster)     
+160TM c  2008Te07: E=170 MeV beam provided by ATLAS facility at Argonne.        
+160TM2c  Measured E|g, I|g, |g|g using GAMMASPHERE array. Comparisons           
+160TM3c  with cranked-shell model calculations.                                 
+160TM c  All |g rays in this band were detected in coincidence with             
+160TM2c  |g's in the normal deformed yrast band in {+160}Tm                     
+160TM cL E$ From E|g's, assuming 1 keV uncertainty for each |g ray              
+160TM CL BAND(A)$ Triaxial SD band.                                             
+160TM2cL Population intensity|?1% of the channel populating {+160}Tm.           
+160TM3cL Comparisons with model calculations gives deformation parameters:      
+160TM4cL |e{-2}|?0.39 and |g|?20|'. Proposed configuration=[|p6(21),|n(22)5],   
+160TM5cL implying |p[h{-11/2}{+6},(h{-9/2}f{-7/2}){+2},(i{-13/2}){+1}];         
+160TM6cL and |n[(N{-osc}=4){+2},(h{-11/2}){+2},(i{-13/2}){+5}]                  
+160TM  L X               J                                                  A   
+160TM  L 680.0+X   10    J+2                                                A   
+160TM  G 680                                                                    
+160TM  L 1412.0+X  15    J+4                                                A   
+160TM  G 732                                                                    
+160TM  L 2196.0+X  18    J+6                                                A   
+160TM  G 784                                                                    
+160TM  L 3032.0+X  20    J+8                                                A   
+160TM  G 836                                                                    
+160TM  L 3916.0+X  23    J+10                                               A   
+160TM  G 884                                                                    
+160TM  L 4856.0+X  25    J+12                                               A   
+160TM  G 940                                                                    
+160TM  L 5847+X     3    J+14                                               A   
+160TM  G 991                                                                    
+160TM  L 6896+X     3    J+16                                               A   
+160TM  G 1049                                                                   
+                                                                                
+160TM    (HI,XNG)                      2008SU08,1989AN08,1986DR0621NDS    202108
+160TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 176, 1 (2021)$CUT=1-May-2021$              
 160TM D  DATA SET UPDATED (JULY, 2004) BY CW REICH TO INCLUDE COMMENTS          
-160TM2D   REGARDING CALCULATIONS AND DISCUSSION OF SIGNATURE INVERSION.         
-160TM C  1989An08: 128TE(37CL,5N), E(37CL)=167 MEV. Enriched (98% 128TE)        
-160TM2C  ^Pb-backed metallic target. Four coaxial Ge detectors and a            
-160TM3C  multiplicity filter of 12 NaI(Tl) detectors. Measured EG, GG, GG(T),   
-160TM4C  G(THETA).                                                              
-160TM C  1990TeZX: 128TE(37CL,5N), E(37CL)=170 MEV. Unbacked targets were used. 
-160TM2C  GAMMA-ray coincidences were recorded using the ^TESSA 3 array of 16    
-160TM3C  escape-suppressed ^Ge detectors and the 50-element ^BGO inner ball.    
-160TM4C  The four previously identified band sequences were extended to higher  
-160TM5C  spins.                                                                 
-160TM C  1986Dr06: 152SM(14N,6N), E(14N)=80,96,107,120 MEV. Enriched (98% 152SM)
-160TM2C  targets. A variety of Ge and GELI detectors was used. Measured EG,     
-160TM3C  GG, G(T), GG(T), G(THETA) at THETA=18,35,55,70,90 DEG. From A2 and     
-160TM4C  A4 values (measured but not given), authors identify stretched E2 and  
-160TM5C  dipole (plus quadrupole) transitions.                                  
-160TM C  The level scheme is that shown by 1989An08, as extended by 1990TeZX. It
-160TM2C  does not disagree in any essential respect with that of 1986Dr06, but  
-160TM3C  it is considerably more detailed.                                      
-160TM C  2001Kv02 discuss signature inversion in 160Tm and 162Tm using a        
-160TM2C   two-quasiparticle-phonon model. For a discussion  of the systematic   
-160TM3C   features of signature inversion in the (|p h{-11/2})(|n i{-13/2})     
-160TM4C   bands in nuclides in the mass region ^A AP 160, see 2001Ri19. For     
-160TM5C   other discussions, including theoretical calculations, see 1995Li40,  
-160TM6C   1997ZH13, 2000Xu01, 2001Zh16 and 2003Ya19.                            
-160TM CG E $From 1989An08, unless otherwise indicated. None of the papers       
-160TM2CG reports uncertainties for the EG values. 1986Dr06, however, indicate   
-160TM3CG that the errors are AP 0.1 KEV for strong, well-resolved peaks and can 
-160TM4CG be as large as 0.3 KEV for weak or poorly-resolved ones.               
-160TM CG RI        No RI values are reported.                                   
-160TM CG E(B)$From 1986Dr06                                                     
-160TM CG E(D)$Existence of this transition is questionable (1986Dr06,1989An08)  
-160TM CG M(E)      From measured A2 and A4 values (1986Dr06)                    
-160TM CG E(Z)      Existence of this transition is questionable (1989An08). EG  
-160TM2CG is from 1990TeZX.                                                      
-160TM CG E(Q)      From 1990TeZX                                                
-160TM CL E         In the earlier studies, the positions of the bands relative  
-160TM2CL to the 160TM GS were not established. In addition, the bandheads       
-160TM3CL were not reported in these studies. In their level scheme, however,    
-160TM4CL 1990TeZX show the two positive-parity bands terminating on a 161.8     
-160TM5CL level having JPI=5+. The basis for this identification is not given.   
-160TM6CL From this observation, y>x and, possibly, y-x=161.8 (see the comment   
-160TM7CL on the energy of the 0.0+y level).                                     
-160TM CL J         Deduced by authors from consideration of band structure,     
-160TM2CL alignments and crossing frequencies, and model-dependent arguments.    
-160TM CL T(F)      From GG(T) in 152SM(14N,6NG) (1986Dr06)                      
-160TM CL BAND(B)   YRAST BAND, SIGNATURE=0. CONF=(|p 7/2[523] + |n 5/2[642]).   
-160TM2CL By analogy with the situation in 162TM, this is the most likely        
-160TM3CL NILSSON-orbital composition. At higher spins, the classification       
-160TM4CL according to spherical shell-model structure, namely                   
-160TM5CL ((PI h{-11/2})(NU i{-13/2})) as given by many authors, might be more   
-160TM6CL appropriate.                                                           
-160TM CL BAND(C)   YRAST BAND, SIGNATURE=1. CONF=(|p 7/2[523] + |n 5/2[642]).   
-160TM2CL See comment on the signature=0 portion of this band.                   
-160TM CL BAND(D)   SIDE BAND, SIGNATURE=0. CONF=(|p 7/2[523] + |n 3/2[521]).    
-160TM2CL In the spherical shell-model notation, the band can be described       
-160TM3CL as ((PI h{-11/2})(NU h{-9/2})). The |n orbital is that of the 159ER    
-160TM4CL G.S. The |p orbital is assigned based on Q{-0} to ^g ratios deduced    
-160TM5CL from branching ratios (1989An08), consistent with alignment and energy 
-160TM6CL staggering in neighboring nuclides.                                    
-160TM CL BAND(E)   SIDE BAND, SIGNATURE=1. CONF=(|p 7/2[523] + |n 3/2[521]).    
-160TM2CL See comment on the signature=0 portion of this band.                   
-160TM  L    0.0+X                                                               
-160TM  L   98.2+X      (8)               200 NS  AP                         F   
-160TM  G   98.2                                                                 
-160TM  L  234.0+X                                                               
-160TM  G  234.0                                                                 
-160TM  L  319.5+X      9-                                                   C   
-160TM  G   85.5                                                                 
-160TM  G  221.3                  D                                          E   
-160TM  L  403.1+X     10-                                                   B   
-160TM  G   83.6                                                                 
-160TM  L  482.1+X     11-                                                   C   
-160TM  G   79.0                                                                 
-160TM  L  658.9+X     12-                                                   B   
-160TM  G  176.7                                                                 
-160TM  G  255.6                                                             B  ?
-160TM3 G  FLAG=D                                                                
-160TM  L  811.6+X     13-                                                   C   
-160TM  G  152.8                                                                 
-160TM  G  329.5                                                                 
-160TM  L 1057.3+X     14-                                                   B   
-160TM  G  245.8                                                                 
-160TM  G  398.3                                                                 
-160TM  L 1281.3+X     15-                                                   C   
-160TM  G  224.0                                                                 
-160TM  G  469.9                                                                 
-160TM  L 1571.7+X     16-                                                   B   
-160TM  G  290.5                                                                 
-160TM  G  514.3                                                                 
-160TM  L 1861.6+X     17-                                                   C   
-160TM  G  289.7                                                                 
-160TM  G  580.3                                                                 
-160TM  L 2178.8+X     18-                                                   B   
-160TM  G  317.3                                                                 
-160TM  G  607.2                                                                 
-160TM  L 2523.5+X     19-                                                   C   
-160TM  G  344.8                                                                 
-160TM  G  661.8                                                                 
-160TM  L 2854.0+X     20-                                                   B   
-160TM  G  330.5                                                                 
-160TM  G  675.2                                                                 
-160TM  L 3234.6+X     21-                                                   C   
-160TM  G  380.6                                                                 
-160TM  G  711.0                                                                 
-160TM  L 3565.5+X     22-                                                   B   
-160TM  G  331.0                                                                 
-160TM  G  711.5                                                                 
-160TM  L 3959.0+X     23-                                                   C   
-160TM  G  393.6                                                                 
-160TM  G  724.3                                                                 
-160TM  L 4289.0+X     24-                                                   B   
-160TM  G  330.0                                                                 
-160TM  G  723.5                                                                 
-160TM  L 4692.1+X     25-                                                   C   
-160TM  G  403                                                               Q   
-160TM  G  733                                                               Q   
-160TM  L 5034+X       26-                                                   B   
-160TM  G  342                                                               Q   
-160TM  G  745.4                                                                 
-160TM  L 5460+X       27-                                                   C   
-160TM  G  768                                                               Q   
-160TM  L 5826+X       28-                                                   B   
-160TM  G  791.7                                                                 
-160TM  L 6288+X       29-                                                   C   
-160TM  G  828                                                               Q   
-160TM  L 6678+X       30-                                                   B   
-160TM  G  852                                                               Q   
-160TM  L 7184+X       31-                                                   C   
-160TM  G  896                                                               Q   
-160TM  L 7595+X       32-                                                   B   
-160TM  G  917                                                               Q   
-160TM  L 8164+X       33-                                                   C  ?
-160TM  G  980                                                               Q  ?
-160TM  L 8635+X       34-                                                   B   
-160TM  G 1040                                                               Q   
-160TM  L    0.0+Y                                                               
-160TM CL E         1990TeZX place this level at 161.8+x in 160TM, but show no   
-160TM2CL deexciting G's.                                                        
-160TM CL J         1990TeZX assign JPI=5+ to this level, but give no basis for  
-160TM2CL such an assignment.                                                    
-160TM  L   76.0+Y      7+                                                   E   
-160TM  G   76.0                                                                 
-160TM  L  174.2+Y      8+                                                   D   
-160TM  G   98.2                                                                 
-160TM  L  316.3+Y      9+                                                   E   
-160TM  G  142.1                                                                 
-160TM  G  240.3                                                             Z  ?
-160TM  L  487.0+Y     10+                                                   D   
-160TM  G  170.7                                                                 
-160TM  G  312.8                                                                 
-160TM  L  697.5+Y     11+                                                   E   
-160TM  G  210.6                                                                 
-160TM  G  381.2                                                                 
-160TM  L  926.7+Y     12+                                                   D   
-160TM  G  229.2                                                                 
-160TM  G  439.7                                                                 
-160TM  L 1191.5+Y     13+                                                   E   
-160TM  G  264.9                                                                 
-160TM  G  494.0                                                                 
-160TM  L 1465.4+Y     14+                                                   D   
-160TM  G  273.9                                                                 
-160TM  G  538.6                                                                 
-160TM  L 1772.4+Y     15+                                                   E   
-160TM  G  307.0                                                                 
-160TM  G  580.9                                                                 
-160TM  L 2076.6+Y     16+                                                   D   
-160TM  G  304.4                                                                 
-160TM  G  611.2                                                                 
-160TM  L 2404.7+Y     17+                                                   E   
-160TM  G  328.4                                                                 
-160TM  G  632.3                                                                 
-160TM  L 2450.9+Y     17+                                                       
-160TM  G  678.3                                                                 
-160TM  L 2648.7+Y     18+                                                   D   
-160TM  G  197.8                                                                 
-160TM  G  244.1                                                                 
-160TM  G  571.8                                                                 
-160TM  L 2744.0+Y     18+                                                       
-160TM  G  339.2                                                                 
-160TM  G  667.5                                                                 
-160TM  L 2886.1+Y     19+                                                   E   
-160TM  G  237.5                                                                 
-160TM  G  435.0                                                                 
-160TM  G  481.5                                                                 
-160TM  L 3148.8+Y     20+                                                   D   
-160TM  G  262.8                                                                 
-160TM  G  500.0                                                                 
-160TM  L 3431.7+Y     21+                                                   E   
-160TM  G  283.0                                                                 
-160TM  G  545.6                                                                 
-160TM  L 3746.3+Y     22+                                                   D   
-160TM  G  314.7                                                                 
-160TM  G  597.4                                                                 
-160TM  L 4085.0+Y     23+                                                   E   
-160TM  G  338.7                                                                 
-160TM  G  653.3                                                                 
-160TM  L 4445.8+Y     24+                                                   D   
-160TM  G  360.8                                                                 
-160TM  G  699.5                                                                 
-160TM  L 4841+Y       25+                                                   E   
-160TM  G  756                                                               Q   
-160TM  L 5245+Y       26+                                                   D   
-160TM  G  799                                                               Q   
-160TM  L 5684+Y       27+                                                   E   
-160TM  G  843                                                               Q   
-160TM  L 6135+Y       28+                                                   D   
-160TM  G  890                                                               Q   
-160TM  L 6606+Y       29+                                                   E   
-160TM  G  922                                                               Q   
-160TM  L 7112+Y       30+                                                   D  ?
-160TM  G  977                                                               Q  ?
-160TM  L 7596+Y       31+                                                   E  ?
-160TM  G  990                                                               Q  ?
+160TM2D  REGARDING CALCULATIONS AND DISCUSSION OF SIGNATURE INVERSION.          
+160TM c  Inludes the reactions: {+128}Te({+37}Cl,5n|g), {+130}Re({+35}Cl,5n|g), 
+160TM2c  {+146}Nd({+19}F,5n|g), {+152}Sm({+14}N,6n|g)                           
+160TM c  XUNDL compilations: 2008Su08 and 2008Te07, compiled by S. Geraedts     
+160TM2c  and B. Singh (McMaster); 2005La32 compiled by B. Singh (McMaster)      
+160TM c  2008Su08, 2008Lu17: {+146}Nd({+19}F,5n|g), E({+19}F)=102 MeV; beam     
+160TM2c  provided by                                                            
+160TM2c  the HI-13 tandem accelerator at CIAE. Measured E|g, I|g, |g|g-coin,    
+160TM2c  DCO ratios using twelve HPGe detectors.                                
+160TM c  2008Te07: {+128}Te({+37}Cl,5n|g), E({+37}Cl)=170 MeV beam provided     
+160TM2c  by ATLAS facility at Argonne. Measured E|g, I|g, |g|g using GAMMASPHERE
+160TM3c  array. Comparisons with cranked-shell model calculations.              
+160TM c  2005La32: {+130}Re({+35}Cl,5n|g) E({+35}Cl)=170 MeV. Measured E|g, I|g,
+160TM2c  |g|g using Euroball detector array and an inner BGO ball.              
+160TM c  1990TeZX: {+128}Te({+37}Cl,5n), E({+37}Cl)=170 MeV. Unbacked targets   
+160TM2c  were used. |g-ray coincidences were recorded using the TESSA 3 array   
+160TM3c  of 16 escape-suppressed Ge detectors and the 50-element BGO inner ball.
+160TM4c  The four previously identified band sequences were extended to higher  
+160TM5c  spins.                                                                 
+160TM c  1989An08: {+128}Te({+37}Cl,5n), E({+37}Cl)=167 MeV. Enriched (98%      
+160TM2c  {+128}Te) Pb-backed metallic target. Four coaxial Ge detectors and a   
+160TM3c  multiplicity filter of 12 NaI(Tl) detectors. Measured E|g, |g|g,       
+160TM4c  |g|g(t), |g(|q).                                                       
+160TM c  1986Dr06: {+152}Sm({+14}N,6n), E({+14}N)=80,96,107,120 MeV. Enriched   
+160TM2c  (98% {+152}Sm) targets. A variety of Ge and Ge(Li) detectors was used. 
+160TM3c  Measured E|g, |g|g, |g(t), |g|g(t), |g(|q) at |q=18,35,55,70,90|'.     
+160TM4c  From A{-2} and A{-4} values (measured but not given), authors identify 
+160TM5c  stretched E2 and dipole (plus quadrupole) transitions.                 
+160TM c  2001Kv02 discuss signature inversion in {+160}Tm and {+162}Tm using a  
+160TM2c  two-quasiparticle-phonon model. For a discussion of the systematic     
+160TM3c  features of signature inversion in the (|p h{-11/2})(|n i{-13/2})      
+160TM4c  bands in nuclides in the mass region A|?160, see 2001Ri19. For         
+160TM5c  other discussions, including theoretical calculations, see 1995Li40,   
+160TM6c  1997Zh13, 2000Xu01, 2001Zh16 and 2003Ya19.                             
+160TM c  The level scheme is from 2008Su08 and 2008Te07 (same group) who        
+160TM2c  connected the first six bands to the g.s. (which in the previous       
+160TM2c  papers were not connected - so called hanging bands)                   
+160TM cL J$Above 400 keV J|p values for bands A,a and B,b were deduced mainly   
+160TM2cL by 1989An08 from considerations of band structure, alignments and      
+160TM2cL crossing frequencies, and model-dependent arguments, and taken over by 
+160TM2cL 2008Lu17 and 2008Su08. Below 400 keV, J|p values are from 2008Lu17 (and
+160TM2cL 2008Su08) that mention also the extra use of multipolarities based on  
+160TM2cL DCO-ratio measurements (with no given values as evidence).             
+160TM2cL J|p values for bands C and c are from 2008Lu17 while J|p values for    
+160TM2cL band D are from 2008Su08.                                              
+160TM CL BAND(A)$YRAST BAND, SIGNATURE=0.                                       
+160TM2CL CONF=(|p 7/2[523] + |n 5/2[642]).                                      
+160TM2cL By analogy with the situation in {+162}Tm, this is the most likely     
+160TM3cL Nilsson-orbital composition. At higher spins, the classification       
+160TM4cL according to spherical shell-model structure, namely                   
+160TM5cL |ph{-11/2}~#|ni{-13/2}, as given by the authors, might be more         
+160TM6cL appropriate.                                                           
+160TM CL BAND(a)$YRAST BAND, SIGNATURE=1.                                       
+160TM2CL CONF=(|p 7/2[523] + |n 5/2[642]).                                      
+160TM2cL See comment on the signature-0 portion of this band.                   
+160TM CL BAND(B)$SIDE BAND 1, SIGNATURE=0.                                      
+160TM2CL CONF=(|p 7/2[523] + |n 3/2[521]).                                      
+160TM2cL In the spherical shell-model notation, the band can be described as    
+160TM3cL |ph{-11/2}~#|nh{-9/2}.                                                 
+160TM CL BAND(b)$SIDE BAND 1, SIGNATURE=1.                                      
+160TM2CL CONF=(|p 7/2[523] + |n 3/2[521]).                                      
+160TM2cL See comment on the signature-0 portion of this band.                   
+160TM CL BAND(c)$SIDE BAND 2, SIGNATURE=1.                                      
+160TM2cL |pg{-7/2}~#|nh{-9/2}~#|ni{-13/2}{+2},                                  
+160TM2cL assigned to {+160}Tm by 2008Lu17                                       
+160TM CL BAND(C)$SIDE BAND 2, SIGNATURE=0.                                      
+160TM2cL |pg{-7/2}~#|nh{-9/2}~#|ni{-13/2}{+2},                                  
+160TM2cL assigned to {+160}Tm by 2008Lu17                                       
+160TM CL BAND(D)$|pd{-3/2}~#|ni{-13/2}, |a=0.                                   
+160TM2cL Assigned to {+160}Tm by 2008Su08 based on population intensity, the    
+160TM2cL decoupled feature, highly alignment properties, delayed band crossing  
+160TM2cL frequency, and systematic analyses. 10% of the intensity of band A     
+160TM cL E$ From least-squares fit to E|g's, assuming an                        
+160TM2cL uncertainty of 1.0 keV                                                 
+160TM cL T$From Adopted Levels                                                  
+160TM  L 0.0          1-               9.4 M     3                              
+160TM cL J$adopted value                                                        
+160TM  L 42.0      10 (2-)                                                      
+160TM  G 42.02                                                                  
+160TM  L 70.9      15 (5)              74.5 S    15                          M  
+160TM  G 28.85                                                                 ?
+160TM cG E$value given with two decimals but with no unc by 2008Lu17 and        
+160TM2cG 2008Su08. Because of missing information it is not clear how this      
+160TM2cG transition was measured, reason for which its existence is questioned  
+160TM2cG by evaluator                                                           
+160TM  L 124.4     16 (6)                                                       
+160TM  G 53.7                                                                   
+160TM  L 150.8     16 (6)                                                       
+160TM  G 79.8                                                                   
+160TM  L 157.2     16 (6)                                                       
+160TM  G 86.3                  (D)                                              
+160TM cG M$|DJ=1, D transition quoted by 2008Su08 as obtained from DCO ratio    
+160TM2cG value around 0.5                                                       
+160TM  L 169.2     16 (6)                                                       
+160TM  G 97.8                  (D)                                              
+160TM cG M$|DJ=1, D transition quoted by 2008Su08 as obtained from DCO ratio    
+160TM2cG value around 0.5                                                       
+160TM  L 244.6     19 (7+)                                                  b   
+160TM cL $A level previously adopted by 2005Re18 (from 1989An08) of energy      
+160TM2cL 76.0+Y (with Y undetermined), with J=7+, and decaying by a 76.0|g could
+160TM2cL tentatively be associated with this level, which is also decaying by a 
+160TM2cL close-lying 76.0|g                                                     
+160TM  G 75.6                                                                   
+160TM  L 245.3     16 (7)                                                       
+160TM  G 174.3                                                                  
+160TM  L 262.1     16 (7)                                                       
+160TM  G 110.8                                                                  
+160TM  G 191.8                 (Q)                                              
+160TM cG M$|DJ=2, Q transition quoted by 2008Su08 as obtained by DCO (with      
+160TM2cG no evidence)                                                           
+160TM  L 342.4     20 (8+)                                                  B   
+160TM cL $A level previously adopted by 2005Re18 (from 1989An08) of energy      
+160TM2cL 98.2+X (with X undetermined), with J=(8), T{-1/2} |? 200 ns (from      
+160TM2cL |g|g(t) in 1986Dr06)), and decaying by a 98.2|g could tentatively be   
+160TM2cL associated with this level, which is also decaying by a close-lying    
+160TM2cL 97.9|g (however the feeding patterns of 98.2+X and this level are      
+160TM2cL different)                                                             
+160TM  G 97.9                                                                   
+160TMF G FL=244.6                                                               
+160TM  L 390.9     16 (8-)                                                      
+160TM  G 128.9                 (D)                                              
+160TM cG M$|DJ=1, D transition quoted by 2008Su08 as obtained by DCO (with      
+160TM2cG no evidence)                                                           
+160TM  G 145.5                                                                  
+160TMF G FL=245.3                                                               
+160TM  G 221.1                 (Q)                                              
+160TM cG M$|DJ=2, Q transition quoted by 2008Su08 as obtained from DCO ratio    
+160TM2cG value around 1.0                                                       
+160TM  G 233.7                 (Q)                                              
+160TM cG M$|DJ=2, Q transition quoted by 2008Su08 as obtained from DCO ratio    
+160TM2cG value around 1.0                                                       
+160TM  G 240.5                                                                  
+160TM  G 266.6                                                                  
+160TM  L 444.4     17 (9-)                                                  a   
+160TM  G 53.7                                                                   
+160TM  L 484.5     21 (9+)                                                  b   
+160TM  G 142.0                                                                  
+160TM  L 523.6     17 (10-)                                                 A   
+160TM  G 79.3                                                                   
+160TM  G 132.4                                                                  
+160TM  L 606.9     18 (11-)                                                 a   
+160TM  G 83.3                                                                   
+160TM  G 162.7                                                                  
+160TM  L 655.0     21 (10+)                                                 B   
+160TM  G 170.6                                                                  
+160TM  G 312.8                                                                  
+160TM  L 783.6     18 (12-)                                                 A   
+160TM  G 176.6                                                                  
+160TM  G 259.6                 (Q)                                              
+160TM cG M$|DJ=2, Q transition quoted by 2008Su08 as obtained by DCO (with      
+160TM2cG no evidence)                                                           
+160TM  L 865.3     21 (11+)                                                 b   
+160TM  G 210.3                                                                  
+160TM  G 380.8                                                                  
+160TM  L 936.5     19 (13-)                                                 a   
+160TM  G 152.6                                                                  
+160TM  G 330.0                                                                  
+160TM  L 1094.1    21 (12+)                                                 B   
+160TM  G 228.6                                                                  
+160TM  G 439.2                                                                  
+160TM  L 1182.2    19 (14-)                                                 A   
+160TM  G 245.7                                                                  
+160TM  G 398.4                                                                  
+160TM  L 1358.6    21 (13+)                                                 b   
+160TM  G 264.3                                                                  
+160TM  G 493.5                                                                  
+160TM  L 1406.1    19 (15-)                                                 a   
+160TM  G 223.8                                                                  
+160TM  G 469.6                                                                  
+160TM  L 1632.0    21 (14+)                                                 B   
+160TM  G 273.2                                                                  
+160TM  G 538.1                                                                  
+160TM  L 1696.2    20 (16-)                                                 A   
+160TM  G 289.8                                                                  
+160TM  G 513.9                                                                  
+160TM  L 1796.5    23 (14+)                                                     
+160TM  G 437.9                                                                  
+160TM  L 1938.4    21 (15+)                                                 b   
+160TM  G 306.3                                                                  
+160TM  G 579.9                                                                  
+160TM  L 1985.6    20 (17-)                                                 a   
+160TM  G 289.8                                                                  
+160TM  G 579.8                                                                  
+160TM  L 2054.8    23 (15+)                                                     
+160TM  G 696.2                                                                  
+160TM  L 2242.7    21 (16+)                                                 B   
+160TM  G 304.6                                                                  
+160TM  G 610.7                                                                  
+160TM  L 2302.8    20 (18-)                                                 A   
+160TM  G 316.8                                                                  
+160TM  G 606.7                                                                  
+160TM  L 2320.5    22 (16+)                                                     
+160TM  G 688.5                                                                  
+160TM  L 2499.0    21 (18-)                                                 C   
+160TM  G 801.9                                                                  
+160TM  L 2570.4    21 (17+)                                                 b   
+160TM  G 327.7                                                                  
+160TM  G 631.4                                                                  
+160TM  L 2616.6    22 (17+)                                                     
+160TM  G 678.5                                                                  
+160TM  L 2647.2    20 (19-)                                                 a   
+160TM  G 344.3                                                                  
+160TM  G 662.2                                                                  
+160TM  L 2689.7    21 (19-)                                                 c   
+160TM  G 704.5                                                                  
+160TM  L 2814.1    22 (18+)                                                 B   
+160TM  G 197.4                                                                  
+160TM  G 243.6                                                                  
+160TM  G 571.7                                                                  
+160TM  L 2909.4    20 (20-)                                                 C   
+160TM  G 220.0                                                                  
+160TM  G 263.3                                                                  
+160TM  G 409.4                                                                  
+160TM  G 606.1                                                                  
+160TM  L 2909.7    21 (18+)                                                     
+160TM  G 339.2                                                                  
+160TM  G 589.3                                                                  
+160TM  G 667.2                                                                  
+160TM  L 2977.4    21 (20-)                                                 A   
+160TM  G 329.8                                                                  
+160TM  G 675.0                                                                  
+160TM  L 3051.5    22 (19+)                                                 b   
+160TM  G 237.7                                                                  
+160TM  G 435.3                                                                  
+160TMF G FL=2616.6                                                              
+160TM cG E$ 453.3 in figure 1 of 2008Su08 seems a type error                    
+160TM  G 480.6                                                                  
+160TM  L 3160.8    20 (21-)                                                 c   
+160TM  G 251.2                                                                  
+160TMF G FL=2909.4                                                              
+160TM  G 471.3                                                                  
+160TM  G 513.5                                                                  
+160TM  L 3314.1    23 (20+)                                                 B   
+160TM  G 262.9                                                                  
+160TM  G 499.6                                                                  
+160TM  L 3358.2    21 (21-)                                                 a   
+160TM  G 380.6                                                                  
+160TM  G 711.0                                                                  
+160TM  L 3413.8    21 (22-)                                                 C   
+160TM  G 253.2                                                                  
+160TM  G 504.2                                                                  
+160TMF G FL=2909.4                                                              
+160TM  L 3596.8    23 (21+)                                                 b   
+160TM  G 282.7                                                                  
+160TM  G 545.4                                                                  
+160TM  L 3688.4    22 (22-)                                                 A   
+160TM  G 330.1                                                                  
+160TM  G 711.2                                                                  
+160TM  L 3723.2    21 (23-)                                                 c   
+160TM  G 309.3                                                                  
+160TM  G 562.4                                                                  
+160TM  L 3911.2    24 (22+)                                                 B   
+160TM  G 314.4                                                                  
+160TM  G 597.1                                                                  
+160TM  L 4029.0    22 (24-)                                                 C   
+160TM  G 305.9                                                                  
+160TM  G 615.4                                                                  
+160TM  L 4081.6    22 (23-)                                                 a   
+160TM  G 393.5                                                                  
+160TM  G 723.3                                                                  
+160TM  L 4249.5    24 (23+)                                                 b   
+160TM  G 338.5                                                                  
+160TM  G 652.8                                                                  
+160TM  L 4382.3    22 (25-)                                                 c   
+160TM  G 353.5                                                                  
+160TM  G 658.8                                                                  
+160TM  L 4411.3    23 (24-)                                                 A   
+160TM  G 329.7                                                                  
+160TM  G 722.8                                                                  
+160TM  L 4610.5    25 (24+)                                                 B   
+160TM  G 361.3                                                                  
+160TM  G 699.0                                                                  
+160TM  L 4749.9    23 (26-)                                                 C   
+160TM  G 367.4                                                                  
+160TM  G 721.0                                                                  
+160TM  L 4812.5    23 (25-)                                                 a   
+160TM  G 401.0                                                                  
+160TM  G 731.2                                                                  
+160TM  L 4824.5    25 (25-)                                                     
+160TM  G 742.9                 (Q)                                              
+160TM cG M$|DJ=2, Q transition quoted by 2008Su08 as obtained by DCO (with      
+160TM2cG no evidence) and intensity balance ratio                               
+160TM  L 5006       3 (25+)                                                 b   
+160TM  G 756.2                                                                  
+160TM  L 5138.2    25 (27-)                                                 c   
+160TM  G 755.9                                                                  
+160TM  L 5155.4    24 (26-)                                                 A   
+160TM  G 342.5                                                                  
+160TM  G 743.9                                                                  
+160TM  L 5410       3 (26+)                                                 B   
+160TM  G 799.5                                                                  
+160TM  L 5581.5    24 (27-)                                                 a   
+160TM  G 425.0                                                                  
+160TM cG E$ E|g deviates by >3|s from the fit giving reduced |h{+2}=1.8,        
+160TM2cG compared to critical |h{+2}=1.6. Uncertainty of 1 keV is assigned      
+160TM3cG which gives |h{+2}=1.3                                                 
+160TM  G 769.4                                                                  
+160TM  L 5848       3 (27+)                                                 b   
+160TM  G 841.8                                                                  
+160TM  L 5946.5    25 (28-)                                                 A   
+160TM  G 364.4                                                                  
+160TM  G 791.8                                                                  
+160TM  L 6410       3 (29-)                                                 a   
+160TM  G 828.4                                                                  
+160TM  L 6798       3 (30-)                                                 A   
+160TM  G 851.8                                                                  
+160TM  L 7303       3 (31-)                                                 a   
+160TM  G 893.4                                                                  
+160TM  L X            (8+)                                                  D   
+160TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+160TM  L 234.4+X   10 (10+)                                                 D   
+160TM  G 234.4                                                                  
+160TMF G FL=X                                                                   
+160TM  L 599.0+X   15 (12+)                                                 D   
+160TM  G 364.6                                                                  
+160TM  L 1067.8+X  18 (14+)                                                 D   
+160TM  G 468.8                                                                  
+160TM  L 1624.4+X  20 (16+)                                                 D   
+160TM  G 556.6                                                                  
+160TM  L 2268.7+X  23 (18+)                                                 D   
+160TM  G 644.3                                                                  
+160TM  L 2973.4+X  25 (20+)                                                 D   
+160TM  G 704.7                                                                  
                                                                                 
