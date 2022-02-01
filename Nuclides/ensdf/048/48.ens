@@ -1,426 +1,60 @@
- 48      COMMENTS                                                06NDS    200607
- 48    H TYP=FUL$AUT=T. W. Burrows$CIT=NDS 107, 1747 (2006)$CUT=14-Apr-2006$    
+ 48      COMMENTS                                                22NDS    202201
+ 48    H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48   C  TITL$NUCLEAR DATA SHEETS FOR A=48                                      
- 48   c  AUTH$T. W. Burrows                                                     
- 48   c  INST$National Nuclear Data Center                                      
- 48  #c       Brookhaven National Laboratory                                    
- 48  #c       Upton, NY  11973-5000                                             
- 48  #c       e-mail: burrows@bnl.gov                                           
- 48   C  ABST$The 1995 Interim Evaluation for A=48 (LITERATURE CUTOFF DATE      
- 48  2C  OF June 16, 1995) HAS BEEN REVISED USING EXPERIMENTAL DECAY AND        
- 48  3C  REACTION DATA RECEIVED BY April 14, 2006.                              
- 48   C  CUT$April 14, 2006; ALL REFERENCES ENTERED INTO THE Nuclear Science    
- 48  2C  References File AND PAPERS AND PRIVATE COMMUNICATIONS RECEIVED BY THIS 
- 48  3C  DATE WERE CONSIDERED.                                                  
- 48   C  FUND$THIS WORK WAS PERFORMED UNDER THE AUSPICES OF THE ^U.S. Department
- 48  2C  of Energy, Contract No. ^DE-^AC02-98^CH10886.                          
- 48   c  COMM$                                                                  
- 48  @c  {UAbbreviations not defined in Nuclear Data Sheets Symbols and         
- 48  2c  abbreviations:}                                                        
- 48  #c    CCBA Coupled-channel Born approximation                              
- 48  #c    IV     Isovector                                                     
- 48  #c    TF     Transient field integral perturbed angular correlation        
- 48  @c  {UExperimental methods:} except as noted, the following types of       
- 48  2c  particles were detected with the methods indicated:                    
- 48  #c  Charged particles: magnetic spectrometer with emulsions                
- 48  #c  Photons: Ge(Li)                                                        
- 48  @c  {UI|b{+-},I|b{++},I|e,I(|e+|b{++}):} from intensity balancing at each  
- 48  2c  level and theoretical |e/|b{++} ratios, except as noted.               
- 48  @c  {UInternal conversion and electron-positron pair formation             
- 48  2c  coefficients and E0 electronic form factors:} calculated by evaluator  
- 48  3c  using the program BrIcc 2.0a (2005KiZT) based on adopted |g properties,
- 48  4c  except as noted. Internal conversion coefficients were calculated using
- 48  5c  a "Frozen Orbitals" approximation (2002Ra45). Total conversion         
- 48  6c  coefficients for E|g|>1100 keV contain a contribution from the internal
- 48  7c  electron-positron pair formation.                                      
- 48  @c  {UNeutron-induced reactions:} only data relevant to nuclear structure  
- 48  2c  have been included here. See the bibliography CINDA and its            
- 48  3c  supplements and 1988McZT for neutron-induced reaction data.            
- 48  @c  {UReduced transition probabilities:} calculated by evaluator based on  
- 48  2c  adopted level and |g properties.                                       
- 48  @c  {UWeighted averages:} Internal uncertainties are used for weighted     
- 48  2c  averages except as noted.                                              
- 48   c  ACKN$The evaluator thanks Boris Pritychenko for his assistance in      
- 48  2c  evaluating {+48}Ca 2|b- decay, the reviewer for his many useful        
- 48  3c  comments, the staff of the National Nuclear Data Center for their      
- 48  4c  assistance in preparing this evaluation, and M. Lee, G. Reed, and B.   
- 48  5c  Singh for their working in compiling relevant data into XUNDL.         
- 48   C  CIT$NDS 107, 1747 (2006)                                               
-                                                                                
- 48      REFERENCES                                              06NDS    200607
- 48    R 1940WA01 JOUR PHRVA 57 163                                             
- 48    R 1942SM01 JOUR PHRVA 61 578                                             
- 48    R 1945HI04 JOUR PHRVA 67 313                                             
- 48    R 1956TE26 JOUR PHRVA 104 967                                            
- 48    R 1956VA06 JOUR PHYSA 22 194                                             
- 48    R 1957VA08 JOUR PHYSA 23 753                                             
- 48    R 1958KN36 JOUR PPSOA 71 194                                             
- 48    R 1959AL95 JOUR IANFA 23 223                                             
- 48    R 1959BL31 JOUR PHRVA 115 928                                            
- 48    R 1959PO64 JOUR PHRVA 115 989                                            
- 48    R 1960AN07 JOUR NUPHA 19 400                                             
- 48    R 1961DU03 JOUR NUPHA 23 537                                             
- 48    R 1963AK02 JOUR IANFA 27 865                                             
- 48    R 1963AK03 JOUR ZETFA 45 1778                                            
- 48    R 1963BA22 JOUR PHRVA 130 312                                            
- 48    R 1963HI02 JOUR PHRVA 129 2227                                           
- 48    R 1964BJ01 JOUR NUPHA 51 641                                             
- 48    R 1964BO22 JOUR NUPHA 57 403                                             
- 48    R 1964KA19 JOUR PHRVA 135 B389                                           
- 48    R 1965BA07 JOUR PHRVA 138 B597                                           
- 48    R 1965BE09 JOUR PHLTA 14 323                                             
- 48    R 1965CH16 JOUR PHRVA 140 B212                                           
- 48    R 1965PE16 JOUR PHRVA 140 B1479                                          
- 48    R 1965RO09 JOUR NUPHA 74 281                                             
- 48    R 1966DO06 JOUR NUPHA 81 390                                             
- 48    R 1966MA31 JOUR PHRVA 150 906                                            
- 48    R 1966RE06 JOUR BAPSA 11 82,EA14,Redi                                    
- 48    R 1966VA14 JOUR NUPHA 84 380                                             
- 48    R 1967AF03 JOUR YAFIA 6 219                                              
- 48    R 1967AU02 JOUR NUPAB A94 427                                            
- 48    R 1967BJ06 JOUR NUPAB A139 710                                           
- 48    R 1967BR13 JOUR NUPAB A97 353                                            
- 48    R 1967HI03 JOUR NUPAB A92 422                                            
- 48    R 1967KO01 JOUR NUPAB A90 558                                            
- 48    R 1967KO10 JOUR NUPAB A102 129                                           
- 48    R 1967LI13 JOUR PHRVA 163 1170                                           
- 48    R 1967MC07 JOUR NUPAB A99 6                                              
- 48    R 1967MC08 JOUR NUPAB A99 17                                             
- 48    R 1967RE06 JOUR BAPSA 12 474,AH5,Redi                                    
- 48    R 1967SC03 JOUR PRLTA 18 174                                             
- 48    R 1968BE23 JOUR NUPAB A115 79                                            
- 48    R 1968DO03 JOUR NUPAB A109 649                                           
- 48    R 1968DO06 JOUR NUPAB A112 385                                           
- 48    R 1968HA31 JOUR NUPAB A118 41                                            
- 48    R 1968LU06 JOUR NUPAB A116 112                                           
- 48    R 1968MC10 JOUR PHRVA 171 1254                                           
- 48    R 1968MO20 JOUR NUPAB A119 550                                           
- 48    R 1968VI04 JOUR NCIBA 57B 453                                            
- 48    R 1968WE01 JOUR NUPAB A106 570                                           
- 48    R 1968WI02 JOUR PHRVA 166 1121                                           
- 48    R 1969BR04 JOUR NUPAB A129 417                                           
- 48    R 1969EI03 JOUR PHRVA 188 1815                                           
- 48    R 1969KA10 JOUR PHRVA 180 971                                            
- 48    R 1969LU04 JOUR PHRVA 187 1479                                           
- 48    R 1969MO09 JOUR NUPAB A130 209                                           
- 48    R 1969RA16 JOUR JINCA 31 1883                                            
- 48    R 1969SH03 JOUR PRLTA 22 1124                                            
- 48    R 1969TE03 JOUR NUPAB A127 438                                           
- 48    R 1969TE06 JOUR PHRVA 187 1403                                           
- 48    R 1970BA61 JOUR NUPAB A158 337                                           
- 48    R 1970BE39 JOUR PRVCA C2 1037                                            
- 48    R 1970BR07 JOUR NUPAB A146 597                                           
- 48    R 1970CE02 JOUR PRLTA 24 1128                                            
- 48    R 1970FE06 JOUR NUPAB A155 161                                           
- 48    R 1970HA24 JOUR NUPAB A150 417                                           
- 48    R 1970HI01 JOUR NUPAB A142 369                                           
- 48    R 1970MIZQ JOUR BAPSA 15 1358,DF11,Milner                                
- 48    R 1970OH01 JOUR PRVCA C1 496                                             
- 48    R 1970OH04 JOUR PRVCA C2 1725                                            
- 48    R 1970RA50 JOUR NDTSB 4 351                                              
- 48    R 1971BO13 JOUR NUPAB A163 571                                           
- 48    R 1971BR52 JOUR PYLBB 37B 58                                             
- 48    R 1971CA19 JOUR PRVCA C4 130                                             
- 48    R 1971CA36 JOUR NCLTA 2 537                                              
- 48    R 1971DE29 JOUR NUPAB A174 37                                            
- 48    R 1971DO18 JOUR PYLBB 37B 173                                            
- 48    R 1971HE08 JOUR NUPAB A164 353                                           
- 48    R 1971MO39 JOUR PYLBB 37B 491                                            
- 48    R 1971PI05 JOUR NUPAB A174 627                                           
- 48    R 1971RO27 JOUR NUPAB A176 193                                           
- 48    R 1972BB14 JOUR IANFA 36 2105                                            
- 48    R 1972EM01 JOUR NSENA 48 319                                             
- 48    R 1972FL01 JOUR PRVCA C5 1356                                            
- 48    R 1972FL02 JOUR PRVCA C5 1365                                            
- 48    R 1972GR27 JOUR PRVCA C6 944                                             
- 48    R 1972KO43 JOUR NUPAB A197 568                                           
- 48    R 1972LE05 JOUR YAFIA 15 10                                              
- 48    R 1972LE19 JOUR NUPAB A190 597                                           
- 48    R 1972LI12 JOUR PYLBB 38B 475                                            
- 48    R 1972RI06 JOUR PRVCA C5 814                                             
- 48    R 1972RI07 JOUR PRVCA C5 821                                             
- 48    R 1972SH27 JOUR NUPAB A197 17                                            
- 48    R 1972TA23 JOUR NUPAB A195 57                                            
- 48    R 1972THZF BOOK Springer Tracts in Modern Physics,Vol65,P1,Theissen      
- 48    R 1972WAYY THESIS Univ Minnesota,R Wallen,DABBB 33B 2274,1/11/73         
- 48    R 1972WAYZ REPT AECL-4314,P9,12/15/72                                    
- 48    R 1972WAZG REPT COO-1265-126,P49,R Wallen,11/6/72                        
- 48    R 1973BA02 JOUR PRVCA C7 190                                             
- 48    R 1973BA13 JOUR APNYA 76 437                                             
- 48    R 1973BA33 JOUR NUPAB A209 373                                           
- 48    R 1973EV02 JOUR NUPAB A207 379                                           
- 48    R 1973FI15 JOUR PANUA 6 119                                              
- 48    R 1973GA21 JOUR NUPAB A215 314                                           
- 48    R 1973HU08 JOUR NCIAA 15A 501                                            
- 48    R 1973JA18 JOUR PRVCA C8 1796                                            
- 48    R 1973KU10 JOUR NUPAB A210 531                                           
- 48    R 1973SAYI REPT MSUCL 72/73 Prog,P103                                    
- 48    R 1973SAZF CONF Munich(Nucl Phys),Vol1 P209                              
- 48    R 1973SM12 JOUR PRVCA C8 2232                                            
- 48    R 1974BA05 JOUR PRVCA C9 790                                             
- 48    R 1974BA74 JOUR NUPAB A233 409                                           
- 48    R 1974BR04 JOUR PRVCA C9 1033                                            
- 48    R 1974DI08 JOUR NSENA 54 191                                             
- 48    R 1974EV02 JOUR NUPAB A230 109                                           
- 48    R 1974GA17 JOUR NUPAB A222 579                                           
- 48    R 1974HA33 JOUR PRLTA 33 105                                             
- 48    R 1974HA55 JOUR PRVCA C10 1829                                           
- 48    R 1974HA66 JOUR NUPAB A236 405                                           
- 48    R 1974KA24 JOUR PRVCA C10 620                                            
- 48    R 1974ME15 JOUR YAFIA 19 473                                             
- 48    R 1974MO13 JOUR NUPAB A226 506                                           
- 48    R 1974SAZV JOUR BAPSA 19 546,HF5,Samuelson                               
- 48    R 1974TA15 JOUR NUPAB A232 99                                            
- 48    R 1974TS01 JOUR PRVCA C10 838                                            
- 48    R 1974WH07 JOUR PYLBB 51B 451                                            
- 48    R 1975AL05 JOUR NUPAB A243 269                                           
- 48    R 1975AL23 JOUR ZEPYA A273 405                                           
- 48    R 1975AR16 JOUR NUPAB A247 238                                           
- 48    R 1975AS07 JOUR NUPAB A255 360                                           
- 48    R 1975BA41 JOUR NUPAB A250 79                                            
- 48    R 1975BA64 JOUR NUPAB A253 461                                           
- 48    R 1975BR07 JOUR PRVCA C11 1122                                           
- 48    R 1975FO12 JOUR NUPAB A252 343                                           
- 48    R 1975HA04 JOUR NUPAB A238 253                                           
- 48    R 1975HA24 JOUR IANFA 39 51                                              
- 48    R 1975HA45 JOUR NUPAB A254 221                                           
- 48    R 1975MA13 JOUR PRVCA C11 1141                                           
- 48    R 1975MO26 JOUR PYLBB 58B 286                                            
- 48    R 1975MU08 JOUR PYLBB 57B 44                                             
- 48    R 1975TA04 JOUR NUIMA 123 73                                             
- 48    R 1975TA16 JOUR PRVCA C12 2125                                           
- 48    R 1976BEXG REPT MSUCL 74/76 Annual,P79,Bentley                           
- 48    R 1976FO22 JOUR NCIAA 34A 321                                            
- 48    R 1976FU06 JOUR JPCRB 5 835                                              
- 48    R 1976MO26 JOUR PYLBB 64B 140                                            
- 48    R 1976RA03 JOUR PRVCA C13 631                                            
- 48    R 1976RI01 JOUR NUPAB A256 152                                           
- 48    R 1977BOYN CONF Tokyo(Nucl Struct),Proc,Vol1,P241,Bolotin                
- 48    R 1977CA14 JOUR CHDBA 284 65                                             
- 48    R 1977FU03 JOUR NUPAB A284 329                                           
- 48    R 1977LO06 JOUR PRVCA C15 2245                                           
- 48    R 1977MO06 JOUR PRVCA C16 167                                            
- 48    R 1977SA03 JOUR PRVCA C15 821                                            
- 48    R 1978BE01 JOUR NDSBA 23 1                                               
- 48    R 1978DE17 JOUR NUPAB A302 41                                            
- 48    R 1978DEYT REPT SUNI-55,p21,de Villiers                                  
- 48    R 1978GR02 JOUR NUPAB A295 319                                           
- 48    R 1978KO27 JOUR NUPAB A309 329                                           
- 48    R 1978KU16 JOUR RNCUA 31 1                                               
- 48    R 1978LI13 JOUR NUPAB A302 214                                           
- 48    R 1978MOZZ CONF Florence(Medium-Light Nuclei) Proc,P468,Morando          
- 48    R 1978TA17 JOUR CJPHA 56 1402                                            
- 48    R 1978TA23 JOUR NUPAB A311 38                                            
- 48    R 1978WE14 JOUR NUPAB A308 222                                           
- 48    R 1979BA15 JOUR NUPAB A318 317                                           
- 48    R 1979DA16 JOUR PRVCA C20 1946                                           
- 48    R 1979EK03 JOUR JPHGB G5 803                                             
- 48    R 1979EN04 JOUR ADNDA 23 547                                             
- 48    R 1979ES04 JOUR PRVCA C19 2224                                           
- 48    R 1979GL07 JOUR ZPAAD A293 57                                            
- 48    R 1979GR01 JOUR NUIMA 159 465                                            
- 48    R 1979GR09 JOUR PYLBB 84B 296                                            
- 48    R 1979HA45 JOUR NUPAB A327 193                                           
- 48    R 1979PRZU REPT JUL-Spez-36,P69,Probst                                   
- 48    R 1980AN19 JOUR PRLTA 45 699                                             
- 48    R 1980BU11 JOUR HYIND 8 59                                               
- 48    R 1980CU06 JOUR PRVCA C21 1799                                           
- 48    R 1980GA04 JOUR NUPAB A334 248                                           
- 48    R 1980MA40 JOUR PRVCA 22 2449                                            
- 48    R 1980ST17 JOUR PYLBB 95 23                                              
- 48    R 1981BE26 JOUR NUPAB 363 35                                             
- 48    R 1981BO26 JOUR PRVCA 24 598                                             
- 48    R 1981CA10 JOUR JPHGB 7 1539                                             
- 48    R 1981HUZT CONF Helsingor Vol2,P378,CERN-81-09,Huck                      
- 48    R 1981MUZQ BOOK Neutron Cross Sections, Vol1,Part A, Academic Press      
- 48    R 1981SH19 JOUR HYIND 9 65                                               
- 48    R 1981WA08 JOUR PRVCA 23 2373                                            
- 48    R 1981YO04 JOUR PRVCA 23 1997                                            
- 48    R 1982BE14 JOUR PRVCA 25 2100                                            
- 48    R 1982CA04 JOUR PYLBB 109 419                                            
- 48    R 1982FU02 JOUR PRVCA 25 678                                             
- 48    R 1982HU10 JOUR PRVCA 26 993                                             
- 48    R 1982RE03 JOUR PRVCA 25 1915                                            
- 48    R 1983CR01 JOUR PYLBB 127 322                                            
- 48    R 1983MO06 JOUR JPHGB 9 755                                              
- 48    R 1983RAZR THESIS J Rachidi,Univ Louis Pasteur,Strasbourg                
- 48    R 1983SA29 JOUR PYLBB 130 152                                            
- 48    R 1983ST09 JOUR NUPAB 404 413                                            
- 48    R 1983ZU03 JOUR PYLBB 129 384                                            
- 48    R 1984BO02 JOUR PRVCA 29 182                                             
- 48    R 1984BU34 JOUR IANFA 48 1914                                            
- 48    R 1984CL04 JOUR JPHGB 10 917                                             
- 48    R 1984DE19 JOUR PRVCA 30 242                                             
- 48    R 1984HA22 JOUR NUPAB 419 45                                             
- 48    R 1984HA60 JOUR PPNPD 12 409                                             
- 48    R 1984RU06 JOUR NUPAB 419 439                                            
- 48    R 1984SE10 JOUR PRVCA 29 1703                                            
- 48    R 1985AJ03 JOUR PRVCA 32 756                                             
- 48    R 1985AL14 JOUR NDSBA 45 57                                              
- 48    R 1985AL17 JOUR PRVCA 32 1358                                            
- 48    R 1985AN06 JOUR PRVCA 31 1147                                            
- 48    R 1985HA08 JOUR NUPAB 436 236                                            
- 48    R 1985SE14 JOUR PYLBB 158 23                                             
- 48    R 1985WA14 JOUR PRVCA 31 1896                                            
- 48    R 1985WI06 JOUR PRVCA 31 1699                                            
- 48    R 1986AL05 JOUR PRVCA 33 2169                                            
- 48    R 1986AN23 JOUR PRVCA 34 422                                             
- 48    R 1986BR03 JOUR PRVCA 33 1235                                            
- 48    R 1986CO03 JOUR PYLBB 168 331                                            
- 48    R 1986WA19 JOUR PRVCA 34 136                                             
- 48    R 1987BA14 JOUR PRVCA 35 1425                                            
- 48    R 1987KA45 JOUR PYLBB 199 336                                            
- 48    R 1987NA16 JOUR PYLBB 195 316                                            
- 48    R 1987OA01 JOUR PRVCA 35 1392                                            
- 48    R 1987PO04 JOUR ZPAAD 327 17                                             
- 48    R 1987RA19 JOUR HYIND 34 61                                              
- 48    R 1987SA05 JOUR PYLBB 185 316                                            
- 48    R 1987SE07 JOUR NUPAB 467 93                                             
- 48    R 1987WU01 JOUR PRLTA 58 1312                                            
- 48    R 1988FU01 JOUR PRVCA 37 45                                              
- 48    R 1988GE06 JOUR IANFA 52 26                                              
- 48    R 1988GU03 JOUR YAFIA 47 42                                              
- 48    R 1988MCZT BOOK Neutron Cross Sections,Vol2,Academic Press,New York      
- 48    R 1988OA01 JOUR PRVCA 37 866                                             
- 48    R 1988RA28 JOUR NCIAA 100 427                                            
- 48    R 1989BA05 JOUR PYLBB 216 257                                            
- 48    R 1989BHZY REPT TUNL-XXVIII,P66,Bhat                                     
- 48    R 1989CO01 JOUR JPGPE 15 321                                             
- 48    R 1989GE05 JOUR YAFIA 49 1217                                            
- 48    R 1989GE09 JOUR FECAA 20 930                                             
- 48    R 1989GU17 JOUR NUPAB 501 95                                             
- 48    R 1989HI05 JOUR PRVCA 39 1286                                            
- 48    R 1989VA09 JOUR NUPAB 496 305                                            
- 48    R 1989WI13 JOUR NUPAB 499 367                                            
- 48    R 1990AL19 JOUR NUPAB 514 49                                             
- 48    R 1990BA14 JOUR PYLBB 237 337                                            
- 48    R 1990CA06 JOUR PYLBB 235 239                                            
- 48    R 1990DE20 JOUR NUPAB 513 29                                             
- 48    R 1990FIZZ REPT LBL-26024,Firestone                                      
- 48    R 1990GU09 JOUR ZPAAD 336 159                                            
- 48    R 1990KAZH REPT OULNS 1989 Annual,P39,Kato                               
- 48    R 1990KAZJ REPT RCNP Osaka 1989 Annual,P57,Kato                          
- 48    R 1990LE03 JOUR ZPAAD 335 117                                            
- 48    R 1990ME15 JOUR FZKAA 22 153                                             
- 48    R 1990WI08 JOUR PRVCA 41 2698                                            
- 48    R 1990WU03 JOUR PRVCA 41 2666                                            
- 48    R 1991BA26 JOUR PRVCA 44 93                                              
- 48    R 1991BR06 JOUR PRVCA 43 R1513                                           
- 48    R 1991BR20 JOUR NUPAB 530 571                                            
- 48    R 1991CA30 JOUR PRVCA 44 2358                                            
- 48    R 1991RA22 JOUR PRVCA 44 2484                                            
- 48    R 1991SAZQ REPT OULNS 1990 Annual,P44,Sano                               
- 48    R 1991SZ03 JOUR NUPAB 528 203                                            
- 48    R 1991WI03 JOUR PRVCA 43 766                                             
- 48    R 1991YO05 JOUR PYLBB 265 53                                             
- 48    R 1992CAZX CONF Ottawa(Nucl Struct High Ang Mom) Contrib,P10,Cameron     
- 48    R 1992CR01 JOUR PRVCA 45 R492                                            
- 48    R 1992RA06 JOUR PYLBB 279 207                                            
- 48    R 1992VA06 JOUR PRVCA 45 1628                                            
- 48    R 1993BEZL CONF Bernkastel-Kues(Nuclei Far from Stability) Proc,P683,Belg
- 48    R 1993BU04 JOUR NDSBA 68 1                                               
- 48    R 1993CA36 JOUR PYLBB 319 58                                             
- 48    R 1993CR01 JOUR PRVCA 47 2690                                            
- 48    R 1993KO57 JOUR BRSPE 57 1604                                            
- 48    R 1993LEZY JOUR BAPSA 38 926,B6 2,Lee                                    
- 48    R 1993MO36 JOUR IMPEE 2 507                                              
- 48    R 1994CA04 JOUR PRVCA 49 1347                                            
- 48    R 1994FE05 JOUR PRVCA 49 2068                                            
- 48    R 1994HA03 JOUR PRVCA 49 1031                                            
- 48    R 1994RA29 JOUR NCIAA 107 1441                                           
- 48    R 1995BU23 JOUR NDSBA 76 191                                             
- 48    R 1995KA58 JOUR BRSPE 59 1944                                            
- 48    R 1995LA22 JOUR PRVCA 52 3066                                            
- 48    R 1996BA80 JOUR PRLTA 77 5186                                            
- 48    R 1996BB01 JOUR NPBSE 48 213                                             
- 48    R 1996BE51 JOUR NUPAB 607 43                                             
- 48    R 1996CA38 JOUR PYLBB 387 266                                            
- 48    R 1996CO14 JOUR PRVCA 54 1240                                            
- 48    R 1996FA09 JOUR NUPAB 602 167                                            
- 48    R 1996FA14 JOUR PRVCA 54 1249                                            
- 48    R 1996IS04 JOUR YAFIA 59,No 7,1157                                       
- 48    R 1996LE03 JOUR ZPAAD 354 117                                            
- 48    R 1997JO08 JOUR PRVCA 56 900                                             
- 48    R 1997LI15 JOUR PRVCA 56 250                                             
- 48    R 1997OR04 JOUR PRVCA 55 2407                                            
- 48    R 1997PL01 JOUR PRVCA 56 263                                             
- 48    R 1998BR28 JOUR APHPF 7 113                                              
- 48    R 1998BR34 JOUR NUPAB 642 387                                            
- 48    R 1998LE43 JOUR NCIAA 111 739                                            
- 48    R 1998SU19 JOUR PRPLC 300 123                                            
- 48    R 1999AI02 JOUR PRVCA 60 034614                                          
- 48    R 1999AU05 JOUR EULEE 46 577                                             
- 48    R 1999BR40 JOUR PRVCA 60 041305                                          
- 48    R 1999OT02 JOUR PRVCA 59 3429                                            
- 48    R 1999ST12 JOUR NUPAB 649 85c                                            
- 48    R 1999VO03 JOUR PRLTA 82 1105                                            
- 48    R 1999VO11 JOUR NUPAB 649 77c                                            
- 48    R 2000BL01 JOUR PRLTA 84 1116                                            
- 48    R 2000BLZZ CONF Lund(PINGST 2000) Proc,P2,Blank                          
- 48    R 2000BR44 JOUR YAFIA 63,No 7,1292                                       
- 48    R 2000BR63 JOUR PYLBB 495 63                                             
- 48    R 2000BRZU CONF Lund(PINGST 2000) Proc,P70,Brandolini                    
- 48    R 2000ER01 JOUR PRLTA 84 416                                             
- 48    R 2000ER06 JOUR PRVCA 62 024305                                          
- 48    R 2000HA34 JOUR PRLTA 85 274                                             
- 48    R 2000HUZZ CONF St Petersburg,P184,Hubert                                
- 48    R 2000OGZW REPT OULNS 1999 Annual,P16,Ogawa                              
- 48    R 2000OGZX REPT RCNP 1999 Annual,P34,Ogawa                               
- 48    R 2000RI02 JOUR NUPAB 666-667 278c                                       
- 48    R 2000RI09 JOUR PPNPD 44 3                                               
- 48    R 2000ST24 JOUR PRLTA 85 2913                                            
- 48    R 2000VO15 JOUR PRVCA 62 034307                                          
- 48    R 2000ZI04 JOUR PPNPD 44 39                                              
- 48    R 2001BA66 JOUR NUPAB 690 272c                                           
- 48    R 2001BR35 JOUR APOBB 32 2577                                            
- 48    R 2001GI02 JOUR NUPAB 685 127c                                           
- 48    R 2001LE37 JOUR APOBB 32 2499                                            
- 48    R 2001RA27 JOUR ADNDA 78 1                                               
- 48    R 2001STZZ PREPRINT Stone,2/12/2001                                      
- 48    R 2001TH09 JOUR JPGPE 27 1405                                            
- 48    R 2002AF05 JOUR JPGPE 28 223                                             
- 48    R 2002BA33 JOUR NUPAB 700 17                                             
- 48    R 2002BR42 JOUR PRVCA 66 024304                                          
- 48    R 2002CH28 JOUR NUPAB 701 433c                                           
- 48    R 2002HA13 JOUR PRVCA 65 034301                                          
- 48    R 2002ISZY CONF Moscow,P210,Ishkhanov                                    
- 48    R 2002ME28 JOUR APHPF 16 65                                              
- 48    R 2002PF03 JOUR NIMAE 493 155                                            
- 48    R 2002RA15 JOUR NIMAE 481 253                                            
- 48    R 2002RA45 JOUR PRVCA 66 044312                                          
- 48    R 2003AU02 JOUR NUPAB 729 3                                              
- 48    R 2003AU03 JOUR NUPAB 729 337                                            
- 48    R 2003BA99 JOUR PRVCA 68 054602                                          
- 48    R 2003BR07 JOUR PRVCA 67 041304                                          
- 48    R 2003CHZS PREPRINT Choi,12/2003                                         
- 48    R 2003GR22 JOUR NUPAB 722 424c                                           
- 48    R 2003GR24 JOUR PRVCA 68 054005                                          
- 48    R 2003JE06 JOUR PRVCA 68 047302                                          
- 48    R 2004BB14 JOUR PRAMC 63 1047                                            
- 48    R 2004BR42 JOUR PRVCA 70 034302                                          
- 48    R 2004GR20 JOUR PYLBB 594 252                                            
- 48    R 2004HA51 JOUR PRLTA 93 192501                                          
- 48    R 2004ISZX REPT CNS-REP-64,P27,Ishii                                     
- 48    R 2004LEZY REPT MLL 2003 Annual,P9,Leske                                 
- 48    R 2004OG01 JOUR NUPAB 730 215                                            
- 48    R 2004PF02 JOUR NUPAB 738 101                                            
- 48    R 2004RA26 JOUR PRVCA 70 054302                                          
- 48    R 2004ST05 JOUR PYLBB 586 27                                             
- 48    R 2005BL31 JOUR ZAANE 25 s01 169                                         
- 48    R 2005CHZY CONF Argonne(Nuclei at the Limits),P199,Chandler              
- 48    R 2005DO20 JOUR PRVCA 72 054315                                          
- 48    R 2005GI15 JOUR JPGPE 31 S1509                                           
- 48    R 2005KI02 JOUR ADNDA 89 77                                              
- 48    R 2005KIZT REPT ANU-P/1684,Kibedi                                        
- 48    R 2005MA81 JOUR JPGPE 31 S1421                                           
- 48    R 2005PF01 JOUR APOBB 36 1399                                            
- 48    R 2005ST24 JOUR ADNDA 90 75                                              
- 48    R 2005TRZZ CONF Santa Fe (Nucl Data for Sci and Technol) Proc,Vol1,P261  
- 48    R 2005ZD02 JOUR APHYE 23 249                                             
- 48    R 2005ZI04 JOUR PPNPD 55 408                                             
- 48    R 2006BAZZ PREPRINT nucl-ex/0602009,2/8/2006                             
- 48    R 2006FR03 JOUR PPNPD 57 217                                             
- 48    R 2006GU02 JOUR PRVCA 73 014616                                          
- 48    R 2006RA03 JOUR ADNDA 92 207                                             
- 48    R 2006RO09 JOUR NUPAB 767 13                                             
+ 48   c  AUTH$JUN CHEN                                                          
+ 48   c  INST$National Superconducting Cyclotron Laboratory                     
+ 48  #c       Michigan State University                                         
+ 48  #c       East Lansing, Michigan 48824, USA                                 
+ 48   c  ABST$Experimental nuclear structure data from various reactions and    
+ 48  2c  decays are compiled and evaluated for all known nuclides with mass     
+ 48  3c  number A=48 (S, Cl, Ar, K, Ca, Sc, Ti, V, Cr, Mn, Fe, Co, Ni). For each
+ 48  4c  nuclide, detailed evaluated nuclear structure information is presented 
+ 48  5c  for each individual reaction and decay, and the best values combining  
+ 48  6c  all available data are recommended for spectroscopic properties, such  
+ 48  7c  as level energies, half-lives, |g-ray energies and intensities, decay  
+ 48  8c  radiations. No excited states have been identified in {+48}S, {+48}Cl, 
+ 48  9c  {+48}Co and {+48}Ni, among which the first three even have no measured 
+ 48  Ac  ground-state half-lives and decay modes. For {+48}Fe, a level scheme   
+ 48  Bc  with a sequence of excited states was established for the first time   
+ 48  Cc  from a recent one-neutron removal measurement by 2021Ya33. Data for    
+ 48  Dc  excited states in {+48}Ar, {+48}K and {+48}Mn remain limited; no decay 
+ 48  Ec  scheme has been measured for {+48}Ar and {+48}K yet, while the decay   
+ 48  Fc  scheme for {+48}Ni is incomplete due to unobserved levels. {+48}Ti is  
+ 48  Gc  the most studied nuclide through various reactions and decays, followed
+ 48  Hc  by {+48}V, {+40}Ca, {+48}Sc, and {+48}Cr, among which no decay event to
+ 48  Ic  {+48}Sc has been observed and the decay schemes for {+48}V and {+48}Cr 
+ 48  Jc  are considered as incomplete. This work supersedes the previous full   
+ 48  Kc  evaluations of A=48: 2006Bu08, 1993Bu04, 1985Al14, 1978Be01.           
+ 48   c  CUT$Literature available up to November 30, 2021 has been consulted.   
+ 48  2c  The main bibliographic source was the NSR database (2014Pr09) at the   
+ 48  3c  Brookhaven laboratory webpage: www.nndc.bnl.gov/nsr/                   
+ 48   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+ 48  2c  is carried out through a suite of computer codes available at IAEA-NDS 
+ 48  3c  web page. The direct feedings to excited states in |b{+-} and |e       
+ 48  4c  decays have generally been computed from I(|g+ce) intensity balances   
+ 48  5c  at each level; the associated log| {Ift} values are calculated using   
+ 48  6c  the LOGFT code. Theoretical total conversion coefficients are          
+ 48  7c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
+ 48  8c  an implicit uncertainty of 1.4% when not stated. Q values and particle 
+ 48  9c  separation energies have been adopted from 2021Wa16 (AME2020). Static  
+ 48  Ac  magnetic dipole moments are taken from 2019StZV (long-lived states)    
+ 48  BC  and 2020StZV (short-lived states) evaluations, and static electric     
+ 48  Cc  quadrupole moments from 2021StZZ and 2016St14 evaluations, when        
+ 48  Dc  available in these publications. Nuclear rms charge radii have been    
+ 48  Ec  adopted from 2013An02 evaluation. Quoted values of calculated neutron  
+ 48  Fc  emission probabilities and halflives are from 2019Mo01 and 2016Ma12.   
+ 48  Gc  In cases where weighted averaging procedures have been used, the       
+ 48  Hc  assigned uncertainty in the result is generally not lower than the     
+ 48  Ic  lowest uncertainty amongst the data points used in the procedure.      
+ 48   c  ACKN$First of all, the author expresses his appreciation to all the    
+ 48  2c  evaluators of earlier evaluations that have provided invaluable        
+ 48  3c  resources for this work. The author is thankful to C. Nesaraja (ORNL)  
+ 48  4c  for a critical reading and detailed review of this manuscript. The     
+ 48  5c  author is also grateful to all the compilers of XUNDL datasets that    
+ 48  6c  have been used in this work, and extends his gratitude to Dr. E.A.     
+ 48  7c  McCutchan (NNDC, BNL) for the final editorial review.                  
+ 48   c  CIT$NDS 179, 1 (2022)                                                  
+ 48   c  PERM$Contacts: chenj@nscl.msu.edu                                      
+ 48   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
+ 48  2c  Science, U.S. Department of Energy, under contract No. DE-SC0016948.   
                                                                                 
