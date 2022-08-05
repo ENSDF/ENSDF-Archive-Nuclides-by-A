@@ -1,492 +1,61 @@
- 31      COMMENTS                                                13NDS    201303
- 31    H TYP=FUL$AUT=CHRISTIAN OUELLET AND BALRAJ SINGH$CIT=NDS 114, 209 (2013)$
- 31  2 H CUT=15-Feb-2013$                                                       
- 31   C  TITL$NUCLEAR DATA SHEETS FOR A=31                                      
- 31   c  AUTH$CHRISTIAN OUELLET AND BALRAJ SINGH                                
- 31   c  INST$Department of Physics and Astronomy, McMaster University          
- 31  #c       Hamilton, Ontario, L8S 4M1, Canada                                
- 31   c  ABST$Nuclear spectroscopic information for the known nuclides of mass  
- 31  2c  31 (F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar) has been evaluated. A useful  
- 31  3c  source of many of the Adopted Levels for {+31}P and {+31}S is presented
- 31  4c  in Endt's evaluations (1998En04,1990En08,1978En02,1973EnVA), however   
- 31  5c  all the adopted properties of levels and gamma rays have been          
- 31  6c  re-evaluated in this work. The data sets for reactions and decays,     
- 31  7c  including all available gamma-ray data, are based mostly on the        
- 31  8c  original literature.                                                   
- 31  @c  The {+31}Mg nuclide is a prime candidate for the study of              
- 31  2c  'island-of-inversion' as its ground state and first excited state      
- 31  3c  can only be explained by intruder orbitals in a deformed shell-model   
- 31  4c  approach. {+31}S is of importance in astrophysics rp-process           
- 31  5c  as a possible 'bottleneck' nuclide. There are no data available for    
- 31  6c  excited states in {+31}F, {+31}Ne and {+31}Ar. No gamma transitions    
- 31  7c  are known in {+31}Cl. For {+31}Na, only one excited state is known.    
- 31  8c  The radioactive decay characteristics of {+31}F and {+31}Ne isotopes   
- 31  9c  have not yet been investigated. The {+31}S and {+31}Mg nuclei are      
- 31  Ac  currently being pursued intensively by various experimental groups,    
- 31  Bc  including recent work by Nuclear Astrophysics group at McMaster, the   
- 31  Cc  results of which will soon become available.                           
- 31   c  CUT$Literature available up to February 15, 2013 has been consulted.   
+ 31      COMMENTS                                                22NDS    202208
+ 31    H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
+ 31  2 H CUT=24-Jun-2022$                                                       
+ 31   C  TITL$Nuclear Structure and Decay data for A=31 isobars                 
+ 31   c  AUTH$Jun Chen{+1} and Balraj Singh{+2}                                 
+ 31   c  INST${+1}National Superconducting Cyclotron Laboratory                 
+ 31  2c       Michigan State University,                                        
+ 31  3c       East Lansing, Michigan 48824, USA.                                
+ 31  #c       {+2}Department of Physics and Astronomy,                          
+ 31  2c       McMaster University,                                              
+ 31  3c       Hamilton, Ontario L8S 4M1, Canada.                                
+ 31   c  ABST$Experimental nuclear spectroscopic data are evaluated for 11      
+ 31  2c  known nuclides of mass 31 (F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar, K).    
+ 31  3c  Detailed evaluated information is presented for each reaction and      
+ 31  4c  decay experiment. Combining all the available data, recommended values 
+ 31  5c  are provided for energies, spins and parities, and half-lives of       
+ 31  6c  levels, with energies, branching ratios and multipolarities of |g      
+ 31  7c  radiations, and characteristics of |b and |a radiations in radioactive 
+ 31  8c  decays. {+31}P is the most extensively studied one among all nuclides  
+ 31  9c  via various reactions and decays, followed by {+31}S, {+31}Si, {+31}Mg 
+ 31  Ac  and {+31}Al. Information for excited states in {+31}Ne, {+31}Na,       
+ 31  Bc  {+31}Cl, {+31}Ar and {+31}K are limited; no excited states have yet    
+ 31  Cc  been identified in {+31}F, even its ground-state half-life is unknown. 
+ 31  Dc  Significant new data have become available for the structure of {+31}S,
+ 31  Ec  with its relevance to astrophysical applications.                      
+ 31  Fc  This work supersedes the earlier evaluation of A=31 by 2013Ou01,       
+ 31  Gc  with literature cutoff date of Feb 15, 2013.                           
+ 31   c  CUT$Literature available up to June 24, 2022 has been consulted,       
+ 31  2c  with the help of the primary bibliographic source, the NSR database    
+ 31  3c  (2011Pr03) available at Brookhaven National Laboratory web page:       
+ 31  4c  www.nndc.bnl.gov/nsr/                                                  
  31   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
- 31  2c  is carried out through computer codes available at NNDC, BNL website:  
- 31  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 31  4c  states in |b{+-} and |e decays have generally been computed from       
- 31  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 31  6c  values are calculated using LOGFT code. The Q values have been adopted 
- 31  7c  from 2012Wa38, unless otherwise stated.                                
- 31   c  ACKN$ The evaluators are grateful to Coral Baglin (LBNL) for a detailed
- 31  2c  review of this work and many constructive comments. We thank           
- 31  3c  Chris Wrede (MSU), Livius Trache and Antti Saastamoinen (Texas A&M),   
- 31  4c  and Maria Borge (IEM, CSIC, Madrid) for consultations on structure of  
- 31  5c  {+31}S and {+31}Cl; Kiana Setoodehnia for help with resonance data in  
- 31  6c  {+31}P and {+31}S adopted levels, and McMaster undergraduate students: 
- 31  7c  M. Birch, J. Choquette, S. Geraedts, M. Mitchell, J. Roediger and      
- 31  8c  E. Thiagalingam for several compiled datasets available in XUNDL       
- 31  9c  database used in the current work. We are grateful to                  
- 31  Ac  Elizabeth McCutchan (BNL) for a detailed editorial review with many    
- 31  Bc  useful comments and last-minute corrections.                           
- 31   c  FUND$ Research supported by the Office of Science, Office of           
- 31  2c  Nuclear Physics, Department of Energy of the United States, and by the 
- 31  3c  Natural Sciences and Engineering Research Council (NSERC) of Canada.   
- 31   C  CIT$NDS 114, 209 (2013)                                                
-                                                                                
- 31      REFERENCES                                              13NDS    201303
- 31    R 1933AS01 Phys.Rev. 44, 919 (1933)                                      
- 31    R 1934FE01 JOUR PRLAA 146 483                                            
- 31    R 1941EL03 JOUR PHRVA 60 489                                             
- 31    R 1941WH02 JOUR PHRVA 59 63                                              
- 31    R 1948PO09 JOUR PHRVA 73 1112                                            
- 31    R 1949BI07 JOUR PHRVA 75 1326A                                           
- 31    R 1949CR31 JOUR CJREA 27A 156                                            
- 31    R 1949GI28 JOUR PHRVA 75 1014                                            
- 31    R 1949MC17 JOUR PHRVA 75 542                                             
- 31    R 1950LU01 JOUR HPACA 23 561                                             
- 31    R 1951BO56 JOUR PHRVA 84 1059                                            
- 31    R 1951SH33 JOUR PHRVA 82 651                                             
- 31    R 1952DE25 JOUR PHYSA 18 1151                                            
- 31    R 1952HA30 JOUR CJPHA 30 257                                             
- 31    R 1952KA06 JOUR PHRVA 85 938                                             
- 31    R 1952MO12 JOUR PHRVA 85 501                                             
- 31    R 1954BR12 JOUR CJPHA 32 223                                             
- 31    R 1954FL41 JOUR PHRVA 94 1392                                            
- 31    R 1954HU30 JOUR PHRVA 95 611A                                            
- 31    R 1954LY42 JOUR PHRVA 93 501                                             
- 31    R 1954TY33 JOUR PHRVA 96 773                                             
- 31    R 1954WA37 REPT ORNL-1775                                                
- 31    R 1955FA45 JOUR NUCIA 2 1110                                             
- 31    R 1955GL22 JOUR PHRVA 98 1251                                            
- 31    R 1958BR98 JOUR PPSOA 72 1115                                            
- 31    R 1958GU09 REPT Inst.Interuniv.Sci.Nuc.(Bruxelles), Mono.No.2            
- 31    R 1958MI85 JOUR NUPHA 7 296                                              
- 31    R 1959KU79 JOUR PHYSA 25 600                                             
- 31    R 1960BO23 JOUR NUPHA 19 426                                             
- 31    R 1960BR17 JOUR NUPHA 19 164                                             
- 31    R 1960LE07 CONF Gatlinburg(Reactions between Complex Nuclei) Proc,P112,Le
- 31    R 1960LI05 JOUR ZEPYA 158 111                                            
- 31    R 1960TA14 JOUR PHRVA 119 272                                            
- 31    R 1960WA04 JOUR PHRVA 117 1297                                           
- 31    R 1961HA29 JOUR BAPSA 6 440,P8,Harris                                    
- 31    R 1961HIZZ PC S Hinds                                                    
- 31    R 1962BO17 JOUR NUPHA 35 472                                             
- 31    R 1962HA33 JOUR PHRVA 128 338                                            
- 31    R 1962VA33 JOUR ZETFA 43 2038                                            
- 31    R 1963BA23 JOUR RSINA 34 238                                             
- 31    R 1963HA25 JOUR PHRVA 131 787                                            
- 31    R 1963LE16 JOUR PHRVA 132 1205                                           
- 31    R 1963MU14 JOUR JUPSA 18 599                                             
- 31    R 1963NE05 JOUR PHRVA 129 1723                                           
- 31    R 1963VA37 JOUR ZETFA 45 1385                                            
- 31    R 1964BO22 JOUR NUPHA 57 403                                             
- 31    R 1964CO18 JOUR NUPHA 54 253                                             
- 31    R 1964HA03 JOUR BAPSA 9 78,HC8,Harris                                    
- 31    R 1964MI06 JOUR NUPHA 51 77                                              
- 31    R 1964TU01 JOUR ZETFA 46 10                                              
- 31    R 1964VA11 JOUR PHYSA 30 59                                              
- 31    R 1965CRZZ THESIS G M Crawley,Princeton University                       
- 31    R 1965DA06 JOUR AUJPA 18 389                                             
- 31    R 1965HI09 JOUR PHRVA 140 B549                                           
- 31    R 1965KO03 JOUR NUPHA 62 615                                             
- 31    R 1965KU05 JOUR PHYSA 31 1069                                            
- 31    R 1965WE05 JOUR NUPHA 71 586                                             
- 31    R 1966AJ01 JOUR PHRVA 143 853                                            
- 31    R 1966AN01 JOUR NUPHA 77 401                                             
- 31    R 1966BE26 JOUR ZENAA 21 980                                             
- 31    R 1966CU03 JOUR BAPSA 11 351,EB3,Curtis                                  
- 31    R 1966FO10 JOUR PHRVA 151 927                                            
- 31    R 1966GR26 JOUR PHNOA 2 No 1,7                                           
- 31    R 1966HA13 JOUR PHRVA 143 800                                            
- 31    R 1966HA20 JOUR PHRVA 145 866                                            
- 31    R 1966HO02 JOUR NUPHA 76 248                                             
- 31    R 1966LI02 JOUR NUPHA 75 481                                             
- 31    R 1966LU04 JOUR PHRVA 145 887                                            
- 31    R 1966SK01 JOUR NUPHA 81 370                                             
- 31    R 1966VA04 JOUR NSENA 24 87                                              
- 31    R 1966VA07 JOUR PHYSA 32 513                                             
- 31    R 1966VA08 JOUR PHYSA 32 529                                             
- 31    R 1966WA07 JOUR PHYSA 32 954                                             
- 31    R 1967AN09 JOUR IANFA 31 320                                             
- 31    R 1967BO12 JOUR NUPAB A99 337                                            
- 31    R 1967HI09 JOUR ZEPYA 202 236                                            
- 31    R 1967RO17 JOUR JOPQA 28 637                                             
- 31    R 1967WA25 JOUR PHYSA 36 61                                              
- 31    R 1967WI10 JOUR PHRVA 162 1027                                           
- 31    R 1968AN24 JOUR IANFA 32 1754                                            
- 31    R 1968AN25 JOUR IANFA 32 2023                                            
- 31    R 1968AN27 JOUR IANFA 32 2031                                            
- 31    R 1968AR03 JOUR PHRVA 165 1194                                           
- 31    R 1968BO12 JOUR BAPSA 13 721,KG3                                         
- 31    R 1968BO13 JOUR NUPAB A112 231                                           
- 31    R 1968CR01 JOUR NUPAB A107 347                                           
- 31    R 1968EN03 JOUR NUCUA 6 1071                                             
- 31    R 1968GI04 JOUR NUPAB A114 416                                           
- 31    R 1968GO29 JOUR YAFIA 7 1168                                             
- 31    R 1968HO06 JOUR NUPAB A109 393                                           
- 31    R 1968KO11 JOUR PHRVA 172 1078                                           
- 31    R 1968RE04 JOUR NSENA 32 46                                              
- 31    R 1968RO14 JOUR PHRVA 174 1320                                           
- 31    R 1968WA03 JOUR NUPAB A110 81                                            
- 31    R 1968WE07 JOUR PHRVA 170 979                                            
- 31    R 1968WI01 JOUR NUPAB A108 49                                            
- 31    R 1968WO01 JOUR NUPAB A107 332                                           
- 31    R 1969AU03 JOUR PRLTA 23 537                                             
- 31    R 1969CU01 JOUR PYLBB 28B 480                                            
- 31    R 1969HI09 JOUR OSAWA 105 364                                            
- 31    R 1969KA22 JOUR NUPAB A136 286                                           
- 31    R 1969KL08 JOUR PRLTA 23 652                                             
- 31    R 1969MO03 JOUR NUPAB A124 440                                           
- 31    R 1969RA20 JOUR PHRVA 183 918                                            
- 31    R 1969SE11 JOUR JCPSA 51 4978                                            
- 31    R 1969ST14 JOUR NUPAB A137 585                                           
- 31    R 1969WI02 JOUR NUPAB A124 165                                           
- 31    R 1969WO01 JOUR NUPAB A124 273                                           
- 31    R 1970AN21 JOUR NUPAB A156 74                                            
- 31    R 1970BE48 JOUR NUPAB A157 520                                           
- 31    R 1970GR15 JOUR NUPAB A149 1                                             
- 31    R 1970LU07 JOUR PRVCA C2 981                                             
- 31    R 1970MC18 JOUR NUPAB A151 295                                           
- 31    R 1970MO01 JOUR NUPAB A140 97                                            
- 31    R 1970MO08 JOUR NUPAB A145 423                                           
- 31    R 1970RO33 JOUR JOPQA 31 933                                             
- 31    R 1970SH08 JOUR PYLBB 32B 473                                            
- 31    R 1970SP02 JOUR NUPAB A145 449                                           
- 31    R 1970VA12 JOUR NUPAB A147 225                                           
- 31    R 1970WH04 JOUR PRVCA C1 1455                                            
- 31    R 1970WO01 JOUR NUPAB A140 319                                           
- 31    R 1970WO03 JOUR PRVCA C1 601                                             
- 31    R 1970WOZW THESIS A C Wolff, Utrecht State Univ, 7/2/71                  
- 31    R 1971DE05 JOUR PYLBB 34B 128                                            
- 31    R 1971DE34 JOUR NUPAB A176 97                                            
- 31    R 1971EN02 JOUR NUPAB A162 295                                           
- 31    R 1971GO18 JOUR PRVCA C4 1800                                            
- 31    R 1971MA58 JOUR NUPAB A177 205                                           
- 31    R 1971SIYF THESIS B B P Sinha,Univ Mass,DABBB 32B 4142                   
- 31    R 1971THZL REPT FRNC-TH-81, C Thibault-Philippe,9/28/71                  
- 31    R 1972ARZD THESIS R G Arnold,Boston Univ,DABBB 33B 1723                  
- 31    R 1972BB01 JOUR NUPAB A198 449                                           
- 31    R 1972BH01 JOUR PRVCA C5 111                                             
- 31    R 1972DZ01 JOUR PRVCA C5 1304                                            
- 31    R 1972DZ13 JOUR YAFIA 15 1093                                            
- 31    R 1972ES04 JOUR IANFA 36 140                                             
- 31    R 1972KL04 JOUR PRLTA 29 1254                                            
- 31    R 1972RIZJ THESIS C Rignaud,FRNC-TH-337                                  
- 31    R 1972SH07 JOUR NUPAB A188 461                                           
- 31    R 1972SI38 JOUR PRVCA C6 1657                                            
- 31    R 1972SI44 JOUR NCLTA 5 1011                                             
- 31    R 1973BA31 JOUR PRVCA C8 120                                             
- 31    R 1973BEYE REPT FRNC-TH-443                                              
- 31    R 1973DE38 JOUR PRVCA C8 1542                                            
- 31    R 1973ENVA JOUR NUPAB A214 1                                             
- 31    R 1973GO22 JOUR PRVCA C7 2409                                            
- 31    R 1973GO42 JOUR IANFA 37 1721                                            
- 31    R 1973KE09 JOUR NUPAB A208 525                                           
- 31    R 1973LE14 JOUR PRVCA C8 678                                             
- 31    R 1973LE16 JOUR PRVCA C8 819                                             
- 31    R 1973SCWZ THESIS D Schwalm,Univ Heidelberg                              
- 31    R 1974AL03 JOUR PRVCA C9 991                                             
- 31    R 1974HO28 JOUR PRVCA C10 1671                                           
- 31    R 1974RO31 JOUR PRVCA C10 1181                                           
- 31    R 1974TE02 JOUR YAFIA 19 11                                              
- 31    R 1974TS01 JOUR PRVCA C10 838                                            
- 31    R 1974TW01 JOUR JPAGB A7 1410                                            
- 31    R 1974UZ01 JOUR NUPAB A230 253                                           
- 31    R 1974VE06 JOUR NUPAB A227 513                                           
- 31    R 1975BA22 JOUR NUPAB A244 341                                           
- 31    R 1975BO36 JOUR NUPAB A252 62                                            
- 31    R 1975CA18 JOUR NUPAB A249 29                                            
- 31    R 1975DA02 JOUR NUPAB A240 253                                           
- 31    R 1975DAYO THESIS S K Data,N.Carolina Univ.Chapel Hill,DABBB 36B 297     
- 31    R 1975DE31 JOUR NUPAB A254 45                                            
- 31    R 1975IN03 JOUR NCIAA 26A 211                                            
- 31    R 1975KA10 JOUR PHSTB 11 79                                              
- 31    R 1975KL03 JOUR NUPAB A241 299                                           
- 31    R 1975NA09 JOUR NUPAB A246 323                                           
- 31    R 1975OUZY THESIS D A Outlaw,N.Carolina State,Raleigh,DABBB 35B 5581     
- 31    R 1975PL03 JOUR IANFA 39 606                                             
- 31    R 1975TH08 JOUR PRVCA C12 644                                            
- 31    R 1975TS01 JOUR NUPAB A242 345                                           
- 31    R 1976DE03 JOUR PRVCA C13 164                                            
- 31    R 1976MA51 JOUR PRVCA C14 2174                                           
- 31    R 1976MI16 JOUR PRVCA C14 2335                                           
- 31    R 1976NA18 JOUR PRLTA 37 1129                                            
- 31    R 1976OU01 JOUR NUPAB A269 99                                            
- 31    R 1976UZ01 JOUR NUPAB A267 217                                           
- 31    R 1976UZ02 JOUR NUPAB A267 237                                           
- 31    R 1976WE21 JOUR PRVCA C14 610                                            
- 31    R 1977AZ01 JOUR PRVCA C15 1847                                           
- 31    R 1977BU11 JOUR PRLTA 38 1380                                            
- 31    R 1977CAZD THESIS C P Cameron,Duke Univ.DABBB 38 3747,                   
- 31    R 1977EN02 JOUR ADNDA 19 23                                              
- 31    R 1977HA29 JOUR PRLTA 39 792                                             
- 31    R 1977KU04 JOUR PRLTA 38 817                                             
- 31    R 1977PE03 JOUR PRVCA C15 573                                            
- 31    R 1977PL03 JOUR IANFA 41 190                                             
- 31    R 1977SC36 JOUR NUPAB A293 425                                           
- 31    R 1977TH11 JOUR NUPAB A290 14                                            
- 31    R 1977TR02 JOUR NUPAB A282 269                                           
- 31    R 1978AL17 JOUR NUPAB A304 85                                            
- 31    R 1978EN02 JOUR NUPAB A310 1                                             
- 31    R 1978HU12 JOUR PRVCA C18 2342                                           
- 31    R 1978SA33 JOUR FZKSA 10 53                                              
- 31    R 1978VA15 JOUR YAFIA 28 590                                             
- 31    R 1978WO01 JOUR PRVCA C17 66                                             
- 31    R 1979DE02 JOUR PRVCA C19 164                                            
- 31    R 1979ES05 JOUR NUPAB A325 269                                           
- 31    R 1979FO02 JOUR NUPAB A313 397                                           
- 31    R 1979HO27 JOUR NUPAB A330 429                                           
- 31    R 1979ME12 JOUR PRVCA C20 2130                                           
- 31    R 1979NA07 JOUR PRVCA C19 2146                                           
- 31    R 1979PO01 JOUR JPHGB G5 575                                             
- 31    R 1979SY01 JOUR PRLTA 42 40                                              
- 31    R 1979WE10 JOUR PRLTA 43 1859                                            
- 31    R 1980AL16 JOUR JPHGB G6 731                                             
- 31    R 1980BU05 JOUR IANFA 44 143                                             
- 31    R 1980CA16 JOUR PRVCA 22 397                                             
- 31    R 1980DE26 JOUR PYLBB 94 307                                             
- 31    R 1980FA07 JOUR PRVCA C21 844                                            
- 31    R 1980HUZX JOUR DABBB 40 3235,Hugg                                       
- 31    R 1980KU04 JOUR NUPAB A334 336                                           
- 31    R 1980LA12 JOUR NUPAB A341 159                                           
- 31    R 1980WI13 JOUR PRVCA 22 1696                                            
- 31    R 1980WIZQ JOUR DABBB 41 248,Wilson                                      
- 31    R 1981BA27 JOUR NUPAB 364 62                                             
- 31    R 1981PA11 JOUR PYLBB 103 297                                            
- 31    R 1981THZV CONF Helsingor Vol2,P365,Thibault                             
- 31    R 1981ZIZW CONF Helsingor Vol1,P327,Ziegert                              
- 31    R 1982AL28 JOUR PRVCA 26 789                                             
- 31    R 1982AY01 JOUR PYLBB 110 437                                            
- 31    R 1982CH09 JOUR PRVCA 25 1751                                            
- 31    R 1982HO06 JOUR NUPAB 379 22                                             
- 31    R 1982MU08 JOUR PRLTA 49 455                                             
- 31    R 1982TO05 JOUR PRVCA 25 2756                                            
- 31    R 1982VE13 JOUR NUPAB 390 285                                            
- 31    R 1983AY02 JOUR PHSTB T5 193                                             
- 31    R 1983CH50 JOUR IANFA 47 2143                                            
- 31    R 1983DE04 JOUR NUPAB 394 378                                            
- 31    R 1983GL07 JOUR JOPQA 44 957                                             
- 31    R 1983HA12 JOUR PRVCA 28 24                                              
- 31    R 1983OS01 JOUR PRVCA 27 650                                             
- 31    R 1983WA25 JOUR JPHGB 9 1417                                             
- 31    R 1984GU19 JOUR NUPAB 426 37                                             
- 31    R 1984JA14 JOUR NUPAB 426 1                                              
- 31    R 1984LA03 JOUR NUPAB 414 151                                            
- 31    R 1984MC12 JOUR NUPAB 431 344                                            
- 31    R 1984MI14 JOUR NUPAB 430 189                                            
- 31    R 1985AY02 JOUR PRVCA 32 1700                                            
- 31    R 1985BJ01 JOUR NUPAB 443 283                                            
- 31    R 1985BR05 JOUR NUPAB 436 125                                            
- 31    R 1985KI07 JOUR JRNCD 89 123                                             
- 31    R 1986AR22 JOUR YAFIA 44 1124                                            
- 31    R 1986CAZR JOUR DABBB 47,2038,Cao                                        
- 31    R 1986DA18 JOUR NUPAB 458 475                                            
- 31    R 1986DU07 JOUR ZPAAD 324 487                                            
- 31    R 1986HA24 JOUR NUPAB 455 494                                            
- 31    R 1986LA17 JOUR NUPAB 455 149                                            
- 31    R 1987BEZO REPT IPN 1986 Annual,PE14,Berrier-Ronsin                      
- 31    R 1987BO36 JOUR NUPAB 473 331                                            
- 31    R 1987CA05 JOUR PRVCA 35 625                                             
- 31    R 1987DA03 JOUR JPHGB 13 375                                             
- 31    R 1987DA16 JOUR NUPAB 468 357                                            
- 31    R 1987GI05 JOUR PYLBB 192 39                                             
- 31    R 1987PE09 JOUR NUPAB 467 215                                            
- 31    R 1988BH09 JOUR PRVCA 38 1537                                            
- 31    R 1988KR11 JOUR PRVCA 37 2529                                            
- 31    R 1988VA06 JOUR NUPAB 480 77                                             
- 31    R 1988WO02 JOUR NUPAB 476 392                                            
- 31    R 1988ZA04 JOUR IANFA 52 923                                             
- 31    R 1989AB05 JOUR JRNCD 135 1                                              
- 31    R 1989GE09 JOUR FECAA 20 930                                             
- 31    R 1989RA17 JOUR ADNDA 42 189                                             
- 31    R 1989RE02 JOUR NIMAE 276 228                                            
- 31    R 1989VO05 JOUR NUPAB 496 15                                             
- 31    R 1990BO15 JOUR NIMBE 47 133                                             
- 31    R 1990BO24 JOUR NUPAB 515 21                                             
- 31    R 1990EN08 JOUR NUPAB 521 1                                              
- 31    R 1990GU02 JOUR PRVCA 41 937                                             
- 31    R 1990IS02 JOUR PRVCA 41 1272                                            
- 31    R 1990VE04 JOUR PRVCA 41 1956                                            
- 31    R 1991BH02 JOUR NUPAB 526 36                                             
- 31    R 1991BO32 JOUR NUPAB 531 353                                            
- 31    R 1991LI12 JOUR NIMAE 300 293                                            
- 31    R 1991MI18 JOUR PRVCA 44 1995                                            
- 31    R 1991OR01 JOUR PYLBB 258 29                                             
- 31    R 1991WA13 JOUR JUPSA 60 114                                             
- 31    R 1991ZH24 JOUR PYLBB 260 285                                            
- 31    R 1992BA01 JOUR PRVCA 45 69                                              
- 31    R 1992RA19 JOUR PRVCA 46 972                                             
- 31    R 1992WE08 JOUR NUPAB 547 519                                            
- 31    R 1993KL02 JOUR PRVCA 47 2502                                            
- 31    R 1993KO49 JOUR ARISE 44 1209                                            
- 31    R 1993MC05 JOUR PRVCA 48 1434                                            
- 31    R 1993SC16 JOUR ZPAAD 345 265                                            
- 31    R 1994SI19 JOUR JPGPE 20 1789                                            
- 31    R 1995REZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P587,Reeder  
- 31    R 1995SU18 JOUR PRLTA 75 3241                                            
- 31    R 1996KE08 JOUR HYIND 97/98 543                                          
- 31    R 1996OG01 JOUR PRVCA 54 1098                                            
- 31    R 1996SA34 JOUR PRVCA 54 R2802                                           
- 31    R 1997AI02 JOUR NUPAB 617 510                                            
- 31    R 1997HA11 JOUR NUPAB 616 29c                                            
- 31    R 1997MO25 JOUR ADNDA 66 131                                             
- 31    R 1997SA14 JOUR NUPAB 616 311c                                           
- 31    R 1997SU04 JOUR NUPAB 616 286c                                           
- 31    R 1997TA22 JOUR PYLBB 409 64                                             
- 31    R 1997WE01 JOUR PRVCA 55 2773                                            
- 31    R 1998AX01 JOUR NUPAB 628 345                                            
- 31    R 1998AX02 JOUR NUPAB 634 475                                            
- 31    R 1998EN04 JOUR NUPAB 633 1                                              
- 31    R 1998KA52 JOUR BRSPE 62 39                                              
- 31    R 1998MU06 JOUR NUPAB 630 394c                                           
- 31    R 1998NOZW CONF Bellaire(Exotic Nuclei and Atomic Masses) Proc,P359,Notan
- 31    R 1998NOZZ REPT RIKEN-97,P74,Notani                                      
- 31    R 1998SU07 JOUR NUPAB 630 661                                            
- 31    R 1999DL01 JOUR JPGPE 25 859                                             
- 31    R 1999FY01 JOUR PRVCA 59 2275                                            
- 31    R 1999GO23 JOUR PRVCA 60 055501                                          
- 31    R 1999SA06 JOUR PYLBB 448 180                                            
- 31    R 1999SA16 JOUR NIMBE 152 12                                             
- 31    R 1999SE01 JOUR PRVCA 59 789                                             
- 31    R 1999TH09 JOUR PYLBB 467 194                                            
- 31    R 1999VE09 JOUR NUPAB 655 415                                            
- 31    R 1999YOZW REPT RIKEN-98,P78,Yoneda                                      
- 31    R 2000BO59 JOUR HYIND 129 97                                             
- 31    R 2000FY01 JOUR NUPAB 677 38                                             
- 31    R 2000GE20 JOUR HYIND 129 271                                            
- 31    R 2000KE09 JOUR ZAANE 8 31                                               
- 31    R 2000PI01 JOUR NUPAB 662 112                                            
- 31    R 2001KA69 JOUR BRSPE 65 725                                             
- 31    R 2001NE03 JOUR NUPAB 682 214c                                           
- 31    R 2001NE16 JOUR HYIND 136/137 171                                        
- 31    R 2001NU02 JOUR PRVCA 64 054313                                          
- 31    R 2001PA02 JOUR PRVCA 63 024311                                          
- 31    R 2001PE14 JOUR YAFIA 64,No 6,1197                                       
- 31    R 2001PI01 JOUR NUPAB 680 108c                                           
- 31    R 2001PR01 JOUR PRVCA 63 011305                                          
- 31    R 2002BE70 JOUR NUPAB 709 453                                            
- 31    R 2002BO22 JOUR PYLBB 537 45                                             
- 31    R 2002BO29 JOUR NUPAB 701 373c                                           
- 31    R 2002BO49 JOUR PRVCA 66 054601                                          
- 31    R 2002FY01 JOUR NUPAB 701 394c                                           
- 31    R 2002LU19 JOUR FECLA 115 86                                             
- 31    R 2002NO11 JOUR PYLBB 542 49                                             
- 31    R 2002NU02 JOUR NUPAB 701 410c                                           
- 31    R 2002PR12 JOUR PRVCA 66 024325                                          
- 31    R 2002RA16 JOUR NIMAE 481 464                                            
- 31    R 2002VO17 JOUR BRSPE 66 40                                              
- 31    R 2003AU03 JOUR NUPAB 729 337                                            
- 31    R 2003LU11 JOUR YAFIA 66 1687                                            
- 31    R 2004AN14 JOUR ADNDA 87 185                                             
- 31    R 2004GA15 JOUR PRVCA 69 034311                                          
- 31    R 2004GR08 JOUR NUPAB 734 369                                            
- 31    R 2004LU19 JOUR YAFIA 67 1654                                            
- 31    R 2004SC43 JOUR NUPAB 746 96c                                            
- 31    R 2004VO22 JOUR BRSPE 68 218                                             
- 31    R 2005AN15 JOUR CHPLB 411 111                                            
- 31    R 2005DEZZ CONF Argonne(Nuclei at the Limits),P205,Della Vedova          
- 31    R 2005GA54 JOUR ZAANE 25 s01 251                                         
- 31    R 2005JE07 JOUR PRVCA 72 031303                                          
- 31    R 2005KA46 JOUR ZAANE 25 s01 129                                         
- 31    R 2005KO41 JOUR ZAANE 25 s01 193                                         
- 31    R 2005KO50 JOUR HYIND 162 109                                            
- 31    R 2005MA86 JOUR PRVCA 72 044314                                          
- 31    R 2005MA96 JOUR ZAANE 25 s01 105                                         
- 31    R 2005NE01 JOUR PRLTA 94 022501                                          
- 31    R 2005SC27 JOUR ZAANE 25 s01 397                                         
- 31    R 2005UE01 JOUR PYLBB 615 186                                            
- 31    R 2005VO24 JOUR BRSPE 69 1802                                            
- 31    R 2006EL03 JOUR PRVCA 73 044314                                          
- 31    R 2006FUZX REPT CNS-REP-69,P19,Fukui                                     
- 31    R 2006GA04 JOUR NUPAB 766 52                                             
- 31    R 2006HI18 JOUR PYLBB 643 257                                            
- 31    R 2006IO02 JOUR PRVCA 73 024310                                          
- 31    R 2006JE03 JOUR PRVCA 73 065802                                          
- 31    R 2006JE06 JOUR ZAANE 27 s01 117                                         
- 31    R 2006KA11 JOUR ZAANE 27 67                                              
- 31    R 2006KH08 JOUR NUPAB 780 1                                              
- 31    R 2006KO55 JOUR HYIND 171 167                                            
- 31    R 2006LU09 JOUR ZAANE 28 129                                             
- 31    R 2006MUZX BOOK Atlas of Neutron Resonances, 5ed., Elsevier              
- 31    R 2006RE19 JOUR IMSPF 251 125                                            
- 31    R 2006TR02 JOUR PRVCA 73 054303                                          
- 31    R 2006VO19 JOUR VKSGA 721 n.1(29) P56                                    
- 31    R 2007CHZX REPT IAEA-STI/PUB/1263,Choi                                   
- 31    R 2007DOZX CONF Lisbon (PROCON 2007),Proc.P187,Dominguez-Reyes           
- 31    R 2007JU03 JOUR PYLBB 649 43                                             
- 31    R 2007KA68 JOUR HYIND 180 61                                             
- 31    R 2007KI08 JOUR PRVCA 75 041302                                          
- 31    R 2007MA04 JOUR PRVCA 75 017302                                          
- 31    R 2007MA48 JOUR PRVCA 76 015803                                          
- 31    R 2007UE02 JOUR ZSTNE 150 185                                            
- 31    R 2007WR01 JOUR PRVCA 76 052802                                          
- 31    R 2008BH08 JOUR PRVCA 77 065503                                          
- 31    R 2008KA47 JOUR VKSGA 794 n.1(37) P73                                    
- 31    R 2008KO05 JOUR PRVCA 77 034307                                          
- 31    R 2008NA28 JOUR NIMBE 266 4612                                           
- 31    R 2008PA27 JOUR PRVCA 78 024301                                          
- 31    R 2008RE16 JOUR PRLTA 100 093002                                         
- 31    R 2008REZZ PC P L Reeder,9/8/2008                                        
- 31    R 2008RI07 JOUR PRVCA 78 064302                                          
- 31    R 2008TE02 JOUR PRVCA 77 014316                                          
- 31    R 2008TR04 JOUR PRVCA 77 034310                                          
- 31    R 2009DE25 JOUR PYLBB 678 344                                            
- 31    R 2009KA37 JOUR BRSPE 73 1506                                            
- 31    R 2009KW02 JOUR PRVCA 80 051302                                          
- 31    R 2009MI12 JOUR PRVCA 79 054306                                          
- 31    R 2009NA03 JOUR PRVCA 79 027301                                          
- 31    R 2009NA39 JOUR PRLTA 103 262501                                         
- 31    R 2009WR02 JOUR PRVCA 79 045803                                          
- 31    R 2009WR03 JOUR PRVCA 79 045808                                          
- 31    R 2009YO05 JOUR PRVCA 79 054303                                          
- 31    R 2010DO03 JOUR NIMAE 613 218                                            
- 31    R 2010DO05 JOUR PRVCA 81 041305                                          
- 31    R 2010FA04 JOUR PRVCA 81 041302                                          
- 31    R 2010GU19 JOUR PRVCA 82 057601                                          
- 31    R 2010HA05 JOUR PRVCA 81 021304                                          
- 31    R 2010HA07 JOUR JPGPE 37 055102                                          
- 31    R 2010HO03 JOUR PRVCA 81 024606                                          
- 31    R 2010KA30 JOUR PRVCA 82 052501                                          
- 31    R 2010TA16 JOUR NUPAB 834 412c                                           
- 31    R 2010YO08 JOUR HYIND 196 53                                             
- 31    R 2011FU11 JOUR PRVCA 84 037603                                          
- 31    R 2011NE14 JOUR PRVCA 84 064310                                          
- 31    R 2011PA14 JOUR PRVCA 83 045806                                          
- 31    R 2011SAZM THESIS A Saastamoinen,Unv. of Jyvaskyla                       
- 31    R 2011SAZN CONF Bordeaux (PROCON 2011),Proc.P71,Saastamoinen             
- 31    R 2011SE05 JOUR PYLBB 700 181                                            
- 31    R 2011SR02 JOUR IMPEE 20 637                                             
- 31    R 2011STZZ REPT INDC(NDS)-0594,Stone                                     
- 31    R 2011UR01 JOUR PRVCA 83 041303                                          
- 31    R 2012AU07 JOUR CPCHC 36 1157                                            
- 31    R 2012BA38 JOUR ZAANE 48 113                                             
- 31    R 2012BA54 JOUR ZAANE 48 155                                             
- 31    R 2012DO07 JOUR PRLTA 108 262502                                         
- 31    R 2012GA45 JOUR PRLTA 109 202503                                         
- 31    R 2012KI17 JOUR PTPSA 196 176                                            
- 31    R 2012KW02 JOUR PRVCA 86 014612                                          
- 31    R 2012MI01 JOUR PRLTA 108 052503                                         
- 31    R 2012SU09 JOUR PRVCA 85 064613                                          
- 31    R 2012TA02 JOUR PYLBB 707 357                                            
- 31    R 2012TR08 JOUR JPCSD 337 012058                                         
- 31    R 2012UR06 JOUR PRVCA 86 044613                                          
- 31    R 2012WA38 JOUR CPCHC 36 1603                                            
- 31    R 2012YO01 JOUR PRLTA 108 042504                                         
- 31    R 2012ZH06 JOUR PRVCA 85 024621                                          
+ 31  2c  is carried out through a suite of computer codes such as GTOL and      
+ 31  3c  Java-RULER available at IAEA-NDS web page. The direct feedings to      
+ 31  4c  excited states in |b{+-} and |e decays have generally been computed    
+ 31  5c  from I(|g+ce) intensity balances at each level; the associated         
+ 31  6c  log {Ift} values are calculated using the LOGFT code. Theoretical total
+ 31  7c  conversion coefficients are calculated using the BrIcc code (2008Ki07) 
+ 31  8c  for frozen-orbit option with an implicit uncertainty of 1.4% when not  
+ 31  9c  stated. Q values and particle separation energies have been adopted    
+ 31  Ac  from 2021Wa16 (AME2020). Static magnetic dipole moments are taken from 
+ 31  BC  2019StZV (long-lived states) and 2020StZV (short-lived states)         
+ 31  Cc  evaluations, and static electric quadrupole moments from 2021StZZ      
+ 31  Dc  evaluation, when available in these publications. Nuclear rms charge   
+ 31  Ec  radii have been adopted from 2013An02 evaluation. In cases where       
+ 31  Fc  weighted averaging procedures have been used, the assigned uncertainty 
+ 31  Gc  in the result is generally not lower than the lowest uncertainty       
+ 31  Hc  amongst the data points used in the procedure                          
+ 31   c  ACKN$Earlier evaluations (2013Ou01,1998En04,1990En08), and compilations
+ 31  2c  in the XUNDL database provided valuable resources for the present work.
+ 31  3c  The evaluators are grateful to Elizabeth McCutchan (NNDC, BNL) for     
+ 31  4c  detailed review at different stages of this work, and to the personnel 
+ 31  5c  at the National Nuclear Data Center (NNDC) at Brookhaven National      
+ 31  6c  Laboratory for facilitating this work.                                 
+ 31   c  CIT$NDS 184, 29 (2022)                                                 
+ 31   c  PERM$Contacts: chenj@nscl.msu.edu and balraj@mcmaster.ca               
+ 31   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
+ 31  2c  Science, U.S. Department of Energy, J. Chen's work through             
+ 31  3c  DE-SC0016948 grant at Michigan State University, and B. Singh's work   
+ 31  4c  partly through a contract from Brookhaven National Laboratory.         
                                                                                 
