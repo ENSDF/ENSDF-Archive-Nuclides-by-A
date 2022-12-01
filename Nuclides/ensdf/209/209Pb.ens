@@ -33,7 +33,7 @@
 209PB  Xb9BE(208PB,8BE)                                                         
 209PB cG E,RI$From {+209}Tl |b-decay, unless otherwise noted.                   
 209PB cG E(G),RI(G)$From (d,p|g)                                                
-209PB CG E(h),RI(h)$From (HI,XNG)                                               
+209PB cG E(h),RI(h)$From (HI,xn|g)                                              
 209PB cG M$Based on conversion coefficients deduced from relative intensities of
 209PB2cG K x-rays or K-conversion lines and |g-rays in {+209}Tl |b{+-} decay    
 209PB3cG (2000Gr35).                                                            
@@ -117,8 +117,8 @@
 209PB2cL configuration=|n(2g{-9/2}){++1}~#3{+-} (J=15/2-) strength is contained 
 209PB3cL mainly in the 1423 and 3052 levels                                     
 209PB DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-209PB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.00 FOR E2/M1,                 
-209PB2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+209PB cG MR$If no value given it was assumed |d=0.00 for E2/M1,                 
+209PB2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 209PB PN                                                                     6  
 209PB  L 0            9/2+             3.234 H    7                             
 209PBX L XREF=-(UVX)                                                            
@@ -154,16 +154,18 @@
 209PBX L XREF=CDIJKLOPQRT(*)YZH                                                 
 209PB cL J$L(pol d,p)=7 and L+1/2 transfer from analyzing power fits.           
 209PB cL T$from p(644|g)(t) in (d,p|g) (1967El05)                               
-209PB CL $CONF=|n(1j{-15/2}){++1} with |n(2g{-9/2}){++1}~#3{+-} admixtures      
+209PB cL $configuration=|n(1j{-15/2}){++1} with |n(2g{-9/2}){++1}~#3{+-}        
+209PBxcL admixtures                                                             
 209PB  G 643.5     2  11      1[M2]                    0.1491                   
 209PBS G  KC=0.1180 17$LC=0.0236 4$MC=0.00567 8                                 
 209PBS G  NC=0.001446 21$OC=0.000287 4$PC=2.99E-5 5                             
-209PB cG E,RI$From (HI,XNG) (2014Al07). Other: E|g=644 2 and I|g=11 2 in (D,PG) 
+209PB cG E,RI$From (HI,xn|g) (2014Al07). Other: E|g=644 {I2} and I|g=11 {I2} in 
+209PBxcG (d,p|g)                                                                
 209PBB G BM2W=0.57 14                                                           
 209PB  G 1422.7    1  100     7[E3]                    0.00716              h   
 209PBS G  KC=0.00559 8$LC=0.001179 17$MC=0.000284 4                             
 209PBS G  NC=7.20E-5 10$OC=1.409E-5 20$PC=1.375E-6 20$IPC=1.763E-5 25           
-209PB cG E,RI$ Other: E|g=1423 1 and I|g=100 2 in (d,p|g)                       
+209PB cG E,RI$ Other: E|g=1423 {I1} and I|g=100 {I2} in (d,p|g)                 
 209PBB G BE3W=26 7                                                              
 209PB  L 1567.086  20 5/2+             0.33 PS    9                             
 209PBX L XREF=ACDEIJKMNOPT(*)YHb                                                
@@ -259,7 +261,7 @@
 209PBS G  KC=0.001441 21$LC=0.000232 4$MC=5.40E-5 8                             
 209PBS G  NC=1.370E-5 20$OC=2.74E-6 4$PC=2.96E-7 5$IPC=0.000780 11              
 209PB DG $2491 1 from (D,PG)                                                    
-209PB cG E$2489 keV 2 in 9BE(208PB,8BE) (2014Al07)                              
+209PB cG E$2489 keV 2 in {+9}Be({+208}Pb,{+8}Be) (2014Al07)                     
 209PB  L 2524.93   21(1/2,3/2)                                                  
 209PB cL J$direct feeding in {+209}Tl |b{+-} decay from J|p=1/2+                
 209PBX L XREF=A                                                                 
@@ -275,8 +277,8 @@
 209PB  G 970.5     5  100      [M1]                    0.0192                   
 209PBS G  KC=0.01580 23$LC=0.00261 4$MC=0.000608 9                              
 209PBS G  NC=0.0001545 22$OC=3.08E-5 5$PC=3.32E-6 5                             
-209PB cG E$from (n,|g) thermal; Others: 969.4 {I5} from 9BE(208PB,8BE) and      
-209PB2cG 970 {I1} from (d,p|g)                                                  
+209PB cG E$from (n,|g) thermal; Others: 969.4 {I5} from {+9}Be({+208}Pb,{+8}Be) 
+209PB2cG and 970 {I1} from (d,p|g)                                              
 209PBB G BM1W=0.39 12                                                           
 209PB  L 2563       5 5/2-,7/2-                                             L   
 209PBX L XREF=Y                                                                 
@@ -325,14 +327,14 @@
 209PB  L 3046.6    10 (15/2)-                                               E   
 209PBX L XREF=IJKLRZH                                                           
 209PB cL J$L(d,p)=7. No decay to 11/2+                                          
-209PB CL CONF$dominant |n(2g{-9/2}){++1}~#3{+-} with a possible                 
-209PB2CL |n(1j{-15/2}){++1} admixture                                           
+209PB cL CONF$dominant |n(2g{-9/2}){++1}~#3{+-} with a possible                 
+209PB2cL |n(1j{-15/2}){++1} admixture                                           
 209PB  G 1624       1 100                                                   h   
 209PB cG E,RI$Other: 1624 keV 5 from (d,p|g)                                    
 209PB  L 3069.97   18 3/2-                                                  A   
 209PBX L XREF=AIY                                                               
 209PB DL $3076 5 from weighted average of 3075 5 from (D,P), 3077 5 from (P,D)  
-209PB cL J$L(d,p)=L(p,d)=1. S in (p,d)                                          
+209PB cL J$L(d,p)=L(p,d)=1. s in (p,d)                                          
 209PB cL $configuration=dominant |n(3p{-3/2}){+-1}                              
 209PB  G 920.53    17 100      [M1]                    0.0220                   
 209PBS G  KC=0.0181 3$LC=0.00299 5$MC=0.000698 10                               
@@ -343,7 +345,7 @@
 209PB  L 3091.80   19 (17/2-)                                                   
 209PBX L XREF=D(3100)H                                                          
 209PB cL J$L(t,p)=(8); 1669.1|g to 15/2-                                        
-209PB CL CONF$|n(2g{-9/2}{++2},3p{-1/2}{+-1})                                   
+209PB cL CONF$|n(2g{-9/2}{++2},3p{-1/2}{+-1})                                   
 209PB  G 1669.1    2 100                                                    h   
 209PB  L 3205       5 7/2-                                                      
 209PBX L XREF=DI                                                                
@@ -398,7 +400,7 @@
 209PB  L 3524.14   18 (19/2-)                                                   
 209PBX L XREF=Z(3530)H                                                          
 209PB cL J$432.2|g to (17/2-), 2101.4|g to 15/2-                                
-209PB CL CONF$|n(2g{-9/2}{++1})|p(1h{-9/2},3s{-1/2}{+-1})                       
+209PB cL CONF$|n(2g{-9/2}{++1})|p(1h{-9/2},3s{-1/2}{+-1})                       
 209PB  G 432.2     3 100     32                                             h   
 209PB cG E,RI$Doublet                                                           
 209PB  G 2101.4    3 55      7                                              h   
@@ -426,12 +428,12 @@
 209PB  L 3657       5 (17/2-)                                               Z   
 209PBX L XREF=Z                                                                 
 209PB cL J$From shell model considerations.                                     
-209PB CL CONF$|n(2g{-9/2}{++1})|p(1h{-9/2},3s{-1/2}{+-1})                       
+209PB cL CONF$|n(2g{-9/2}{++1})|p(1h{-9/2},3s{-1/2}{+-1})                       
 209PB  L 3659       5 13/2+                                                 B   
 209PBX L XREF=Y                                                                 
 209PB cL $configuration=dominant |n(1i{-13/2}){+-1}                             
 209PB2 L FLAG=L                                                                 
-209PB cL J$L(p,d)=6. S in (p,d)                                                 
+209PB cL J$L(p,d)=6. s in (p,d)                                                 
 209PB  L 3681       5 (1/2-,3/2-)                                               
 209PB2 L XREF=IJ(3676)                                                          
 209PB cL E$from (d,p)                                                           
@@ -455,7 +457,7 @@
 209PB  L 3810.0     3 (21/2-)                                                   
 209PBX L XREF=Z(3802)H                                                          
 209PB cL J$285.8|g to (19/20), 718.2|g to (17/2-)                               
-209PB CL CONF$|n(2g{-9/2},1i{-11/2},3p{-1/2}{+-1})                              
+209PB cL CONF$|n(2g{-9/2},1i{-11/2},3p{-1/2}{+-1})                              
 209PB  G 285.8     3 90      20                                             h   
 209PB2 G FL=3524.14                                                             
 209PB  G 718.2     3 100     10                                             h   
@@ -470,14 +472,14 @@
 209PB  L 3841.93   13 (21/2+)                                                   
 209PBX L XREF=Z(3839)H                                                          
 209PB cL J$317.7|g to (19/2-), strong 2419.3|g to 15/2-                         
-209PB CL CONF$dominant |n(1j{-15/2}){++1}~#3{+-} with                           
+209PB cL CONF$dominant |n(1j{-15/2}){++1}~#3{+-} with                           
 209PB2cL |n(2g{-9/2}){++1}~#3{+-}~#3{+-} admixtures                             
 209PB cL $T{-1/2}=16 ps, if B(E3,2419.3|g)=50 W.u. (2000Re12)                   
 209PB  G 317.7     2 18      2                                              h   
 209PB2 G FL=3524.14                                                             
 209PB  G 2419.3    1 100     7                                              h   
-209PB CG $Note that BE3W=50 is expected from shell-model calculations and       
-209PB2CG systematics arguments (2000Re12)                                       
+209PB cG $Note that B(E3)(W.u.)=50 is expected from shell-model calculations and
+209PB2cG systematics arguments (2000Re12)                                       
 209PB  L 3854       8                                                       I   
 209PBX L XREF=D                                                                 
 209PB  L 3897       5 (7/2)-                                                A   
@@ -641,7 +643,7 @@
 209PB  L 4328.83   17 (23/2+)                                                   
 209PBX L XREF=H                                                                 
 209PB cL J$486.9|g to (21/2+)                                                   
-209PB CL CONF$likely |n(2g{-9/2},1j{-15/2},3p{-1/2}{+-1}). The fully aligned,   
+209PB cL CONF$likely |n(2g{-9/2},1j{-15/2},3p{-1/2}{+-1}). The fully aligned,   
 209PB2cL J|p=25/2+ state is expected to be much higher in energy, because the   
 209PB3cL |n(2g{-9/2}){++1}~#3{+-} admixture in the |n1j{-15/2} orbital is       
 209PB4cL blocked by the Pauli principle                                         
@@ -1030,151 +1032,156 @@
 209PB2c  branching ratios.                                                      
 209PB c  Others: 1950Ha64, 1952Wa24, 1955Ma61, 1955St04, 1972Dz14, 1986He06,    
 209PB2c  1998MaZO, 2006Va23                                                     
-209PB CG $XKA1=11.0 11, XKA2=6.5 7 (1972Dz14), relative to IG(465)=100          
+209PB cG $K|a{-1}| x ray=11.0 {I11}, K|a{-2}| x ray=6.5 {I7} (1972Dz14),        
+209PBxcG relative to I|g(465)=100                                               
 209PB cG E(A),RI(A)$From 2000Gr35                                               
 209PB cG E(B),RI(B)$From 1998Ar03                                               
 209PB cG E(C)$The authors of 2000Gr35 state that these transitions may          
 209PB2cG belong to the decay of {+213}Bi nucleus rather than {+209}Tl.          
-209PB CG E$ 2000Gr35 supersedes 1999GrZT. 1998Ar03 supersedes 1993El08 and      
-209PB2CG 1994Ar23                                                               
-209PB CG RI$Normalized to IG(1567)=100.                                         
+209PB cG E$2000Gr35 supersedes 1999GrZT. 1998Ar03 supersedes 1993El08 and       
+209PB2cG 1994Ar23                                                               
+209PB cG RI$Normalized to I|g(1567)=100.                                        
 209PB cG M$From Adopted Gammas                                                  
-209PB CB IB$From an intensity balance at each level, except for the             
-209PB2CB branch to the 2149 level, which is constrained by the                  
-209PB3CB condition SUMOF IB=100                                                 
+209PB cB IB$From an intensity balance at each level, except for the             
+209PB2cB branch to the 2149 level, which is constrained by the                  
+209PB3cB condition |SI|b=100                                                    
 209PB cL E$From a least-squares fit to |g-ray energies.                         
 209PB cL J$From Adopted Levels                                                  
 209PB DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-209PB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=0.00 FOR E2/M1,                 
-209PB2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+209PB cG MR$If no value given it was assumed |d=0.00 for E2/M1,                 
+209PB2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 209TL  P 0.0           1/2+            2.162 M    7              3976     8     
 209TL cP J,T$From Adopted Levels of {+209}Tl                                    
 209TL cP QP$From 2012Wa38.                                                      
 209PB  N  0.99663   7              1.00                                         
-209PB CN NR$From TI(1567.087G)+TI(2315.8G)=100, assuming no direct feeding to   
-209PB2CN the ground state.                                                      
+209PB cN NR$From I(|g+ce)(1567.087|g)+I(|g+ce)(2315.8|g)=100, assuming no       
+209PB2cN direct feeding to the ground state.                                    
 209PB PN                                                                     3  
 209PB  G 469.7     3 0.03    2                                              B   
-209PB CG           %IG=0.030 20, using the calculated normalization.            
-209PB CG RI$0.12 3 from 2000GR35                                                
+209PB cG           %I|g=0.030 {I20}, using the calculated normalization.        
+209PB cG RI$0.12 {I3} from 2000Gr35                                             
 209PB  G 860.5     3 0.26    4                                              A  ?
-209PB CG           %IG=0.26  4, using the calculated normalization.             
+209PB cG           %I|g=0.26 {I4}, using the calculated normalization.          
 209PB2 G FLAG=C                                                                 
 209PB  G 890.0     4 0.12    3                                              A  ?
-209PB CG           %IG=0.12  3, using the calculated normalization.             
+209PB cG           %I|g=0.12 {I3}, using the calculated normalization.          
 209PB2 G FLAG=C                                                                 
 209PB  G 902.8     4 0.10    2                                              A  ?
-209PB CG           %IG=0.100 20, using the calculated normalization.            
+209PB cG           %I|g=0.100 {I20}, using the calculated normalization.        
 209PB2 G FLAG=C                                                                 
 209PB  G 1661.1    5 0.10    2                                              A   
-209PB CG           %IG=0.100 20, using the calculated normalization.            
+209PB cG           %I|g=0.100 {I20}, using the calculated normalization.        
 209PB  G 1673.2    4 0.48    4                                              A   
-209PB CG           %IG=0.48  4, using the calculated normalization.             
+209PB cG           %I|g=0.48 {I4}, using the calculated normalization.          
 209PB  G 1781.7    5 0.04    2                                              A   
-209PB CG           %IG=0.040 20, using the calculated normalization.            
+209PB cG           %I|g=0.040 {I20}, using the calculated normalization.        
 209PB  G 2032.1    5 0.001   LT                                             A   
-209PB CG           %IG=0.0005  5, using the calculated normalization.           
-209PB CG RI$<0.02 from 2003CHZV                                                 
+209PB cG           %I|g=0.0005 {I5}, using the calculated normalization.        
+209PB cG RI$<0.02 from 2003ChZV                                                 
 209PB  L 0.0          9/2+                                                      
 209PB  L 1567.08    3 5/2+             45 PS      LT                            
-209PB CL T$from (450G)(1566G)(|Dt) (1965Sa08). Other: 1956St79 (<1500 PS)       
+209PB cL T$from (450|g)(1566|g)(|Dt) (1965Sa08). Other: 1956St79 (<1500 ps)     
 209PB  G 1567.08   2  100       E2                     0.00294                  
-209PB CG           %IG=99.663  7, using the calculated normalization.           
+209PB cG           %I|g=99.663 {I7}, using the calculated normalization.        
 209PBS G  KC=0.00234 4$LC=0.000395 6$MC=9.25E-5 13                              
 209PBS G  NC=2.35E-5 4$OC=4.64E-6 7$PC=4.77E-7 7$IPC=8.56E-5 12                 
-209PB CG E$weighted average of 1566.95 6 (1977Vy02), 1566.9 2 (1981Di14),       
-209PB2CG 1567.11 2 (1989Ko26), 1566.96 5 (1998Ar03) and 1566.9 3 (2000Gr35)     
-209PB CG M$EKC=0.0024 9 (2000GR35)                                              
+209PB cG E$weighted average of 1566.95 {I6} (1977Vy02), 1566.9 {I2} (1981Di14), 
+209PB2cG 1567.11 {I2} (1989Ko26), 1566.96 {I5} (1998Ar03) and 1566.9 {I3}       
+209PBxcG (2000Gr35)                                                             
+209PB cG M$|a(K)exp=0.0024 {I9} (2000Gr35)                                      
 209PB  L 2032.21    4 1/2+             161 PS     8                             
-209PB CL T$from (117G)(467G)(|DT) (1965Sa08).                                   
+209PB cL T$from (117|g)(467|g)(|DT) (1965Sa08).                                 
 209PB  B              0.1    LT             8.3  GT                             
 209PBS B EAV=708.9 34                                                           
-209PB CB IB$from BG(T) (1980Da15). The limit is quoted at the 99%               
-209PB2CB confidence level                                                       
+209PB cB IB$from |b|g(t) (1980Da15). The limit is quoted at the 99%             
+209PB2cB confidence level                                                       
 209PB  G 465.14    1  95.7   10 E2                      0.0350                  
-209PB CG           %IG=95.4 10, using the calculated normalization.             
+209PB cG           %I|g=95.4 {I10}, using the calculated normalization.         
 209PBS G  KC=0.0242 4$LC=0.00815 12$MC=0.00204 3                                
 209PBS G  NC=0.000515 8$OC=9.70E-5 14$PC=7.34E-6 11                             
-209PB CG E$weighted average of 465.065 25 (1977Vy02), 465.1 2 (1981Di14),       
-209PB2CG 465.4 1 (1986HE06), 465.14 1 (1989Ko26), 465.10 5 (1998Ar03) and       
-209PB3CG 465.21 4 (2000Gr35)                                                    
-209PB CG RI$weighted average of 98.5 20 (1981DI14), 94.5 13 (1986He06),         
-209PB2CG 97 4 (1989KO26), 95 5 (1998AR03), 97 5 (2000GR35) and 95 3 (2003CHZV). 
-209PB3CG The value from 1986HE06 is deduced from                                
-209PB6CG I(465G)=2.022 26 per 100 213BI decays in 1986HE06 and                  
-209PB7CG %A(213BI)=2.140 10 in 2013MA13. Others: 108 3 deduced by the           
-209PB8CG evaluators from  data in 1977VY02                                      
-209PB CG M$EKC=0.027 4 (1998MAZO,2000GR35)                                      
+209PB cG E$weighted average of 465.065 {I25} (1977Vy02), 465.1 {I2} (1981Di14), 
+209PB2cG 465.4 {I1} (1986He06), 465.14 {I1} (1989Ko26), 465.10 {I5} (1998Ar03)  
+209PB3cG and 465.21 {I4} (2000Gr35)                                             
+209PB cG RI$weighted average of 98.5 {I20} (1981Di14), 94.5 {I13} (1986He06),   
+209PB2cG 97 {I4} (1989Ko26), 95 {I5} (1998Ar03), 97 {I5} (2000Gr35) and 95 {I3} 
+209PB3cG (2003ChZV). The value from 1986He06 is deduced from                    
+209PB6cG I(465|g)=2.022 {I26} per 100 {+213}Bi decays in 1986He06 and           
+209PB7cG %|a({+213}Bi)=2.140 {I10} in 2013Ma13. Others: 108 {I3} deduced by the 
+209PB8cG evaluators from data in 1977Vy02                                       
+209PB cG M$|a(K)exp=0.027 {I4} (1998MaZO,2000Gr35)                              
 209PB  L 2149.42    4 1/2-             3.96 NS    4                             
-209PB CL T$from B(582G)(T) (1980Da15). Other: 3.1 NS 2 (1965Sa08), 3.1 ns {I10} 
-209PB2CL (1956St79)                                                             
+209PB cL T$from |b(582|g)(t) (1980Da15). Other: 3.1 ns {I2} (1965Sa08), 3.1 ns  
+209PB2cL {i10} (1956St79)                                                       
 209PB  B               97    4             5.186 20                             
 209PBS B EAV=660.0 34                                                           
-209PB CB E$E=1800 200 from 1955Ma61. Others: 1952Wa24, 1950Ha64.                
+209PB cB E$E=1800 {I200} from 1955Ma61. Others: 1952Wa24, 1950Ha64.             
 209PB  G 117.21    5  76     3  E1                      0.295                   
-209PB CG           %IG=76 3, using the calculated normalization.                
+209PB cG           %I|g=76 {I3}, using the calculated normalization.            
 209PBS G  KC=0.235 4$LC=0.0455 7$MC=0.01073 15                                  
 209PBS G  NC=0.00268 4$OC=0.000507 8$PC=4.03E-5 6                               
-209PB CG E$weighted average of 117.211 21 (1977Vy02), 117.25 5 (1981Di14),      
-209PB2CG 117.21 1 (1989Ko26), 117.24 5 (1998Ar03) and 117.18 10 (2000Gr35)      
-209PB CG RI$weighted average of 73 4 (1998Ar03) and 78 4 (2000Gr35)             
-209PB3CG Others: 90.3 22 (1977Vy02), 85 3 (1981Di14) and 85 4 (1989Ko26),       
-209PB CG M$EKC=0.25 2 (2000GR35)                                                
+209PB cG E$weighted average of 117.211 {I21} (1977Vy02), 117.25 {I5} (1981Di14),
+209PB2cG 117.21 {I1} (1989Ko26), 117.24 {I5} (1998Ar03) and 117.18 {I10}        
+209PBxcG (2000Gr35)                                                             
+209PB cG RI$weighted average of 73 {I4} (1998Ar03) and 78 {I4} (2000Gr35)       
+209PB3cG Others: 90.3 {I22} (1977Vy02), 85 {I3} (1981Di14) and 85 {I4}          
+209PBxcG (1989Ko26),                                                            
+209PB cG M$|a(K)exp=0.25 {I2} (2000Gr35)                                        
 209PB  G 582.4     2  0.31    3[M2]                    0.200                    
-209PB CG           %IG=0.31  3, using the calculated normalization.             
+209PB cG           %I|g=0.31 {I3}, using the calculated normalization.          
 209PBS G  KC=0.1574 22$LC=0.0322 5$MC=0.00774 11                                
 209PBS G  NC=0.00198 3$OC=0.000392 6$PC=4.07E-5 6                               
-209PB CG E$from 2000GR35                                                        
-209PB CG RI$weighted average of 0.28 4 from 2000GR35 and 0.32 4 from 2003CHZV   
+209PB cG E$from 2000Gr35                                                        
+209PB cG RI$weighted average of 0.28 {I4} from 2000Gr35 and 0.32 {I4} from      
+209PBxcG 2003ChZV                                                               
 209PB  G 2149.0    10 0.015  5 [M4]                    0.01529              A  ?
-209PB CG           %IG=0.015  5, using the calculated normalization.            
+209PB cG           %I|g=0.015 {I5}, using the calculated normalization.         
 209PBS G  KC=0.01218 18$LC=0.00237 4$MC=0.000565 8                              
 209PBS G  NC=0.0001441 21$OC=2.86E-5 4$PC=2.98E-6 5                             
-209PB CG RI$Others: LT 0.00064 in 2003CHZV,  LT 0.013 from 2006VA23.            
+209PB cG RI$Others: <0.00064 in 2003ChZV, <0.013 from 2006Va23.                 
 209PB  L 2315.90   163/2-                                                       
 209PB  B              0.25   8             7.62  14                             
 209PBS B EAV=591.1 33                                                           
 209PB  G 284.04    23 0.14   7 [E1]                    0.0335               B   
-209PB CG           %IG=0.14  7, using the calculated normalization.             
+209PB cG           %I|g=0.14 {I7}, using the calculated normalization.          
 209PBS G  KC=0.0275 4$LC=0.00467 7$MC=0.001091 16                               
 209PBS G  NC=0.000275 4$OC=5.33E-5 8$PC=4.91E-6 7                               
 209PB  G 748.3     3  0.080  21[E1]                    0.00428                  
-209PB CG           %IG=0.080 21, using the calculated normalization.            
+209PB cG           %I|g=0.080 {I21}, using the calculated normalization.        
 209PBS G  KC=0.00356 5$LC=0.000553 8$MC=0.0001280 18                            
 209PBS G  NC=3.24E-5 5$OC=6.39E-6 9$PC=6.48E-7 9                                
-209PB CG E$weighted average of 748.0 3 (1998Ar03) and 748.5 3 (2000Gr35).       
-209PB CG RI$weighted average of 0.09 3 (1998Ar03) and 0.07 3 (2000Gr35).        
+209PB cG E$weighted average of 748.0 {I3} (1998Ar03) and 748.5 {I3} (2000Gr35). 
+209PB cG RI$weighted average of 0.09 {I3} (1998Ar03) and 0.07 {I3} (2000Gr35).  
 209PB  G 2315.9    3  0.0285 24[E3]                    0.00292                  
-209PB CG           %IG=0.0284 24, using the calculated normalization.           
+209PB cG           %I|g=0.0284 {I24}, using the calculated normalization.       
 209PBS G  KC=0.00216 3$LC=0.000380 6$MC=8.93E-5 13                              
 209PBS G  NC=2.27E-5 4$OC=4.49E-6 7$PC=4.65E-7 7$IPC=0.000262 4                 
-209PB CG E$from 2000Gr35                                                        
-209PB CG RI$weighted average of 0.03 1 (2000Gr35) and                           
-209PB2CG 0.0284 25 (2003ChZV). Other: 0.027 12 (2006VA23)                       
+209PB cG E$from 2000Gr35                                                        
+209PB cG RI$weighted average of 0.03 {I1} (2000Gr35) and                        
+209PB2cG 0.0284 {I25} (2003ChZV). Other: 0.027 {I12} (2006Va23)                 
 209PB  L 2460.9     3(5/2)-                                                     
 209PB  B              0.031  16            9.20  23                          1U 
 209PBS B EAV=518.0 31                                                           
 209PB  G 311.5     3  0.028  14[E2]                    0.1034               B   
-209PB CG           %IG=0.028 14, using the calculated normalization.            
+209PB cG           %I|g=0.028 {I14}, using the calculated normalization.        
 209PBS G  KC=0.0596 9$LC=0.0329 5$MC=0.00842 13                                 
 209PBS G  NC=0.00213 3$OC=0.000392 6$PC=2.44E-5 4                               
 209PB  L 2524.92   21 (1/2,3/2)                                                 
 209PB  B              0.070  15            7.95  10                             
 209PBS B EAV=505.9 33                                                           
 209PB  G 375.5     2  0.070  15                                             B   
-209PB CG           %IG=0.070 15, using the calculated normalization.            
+209PB cG           %I|g=0.070 {I15}, using the calculated normalization.        
 209PBS G KC=0.190 3$LC=0.0322 5$MC=0.00754 11$NC+=0.00234 4                     
 209PBS G NC=0.00192 3$OC=0.000382 6$PC=4.09E-5 6                                
 209PB  L 2905.27   253/2-                                                       
 209PB  B              0.70   9             6.48   6                             
 209PBS B EAV=355.4 31                                                           
 209PB  G 755.6     3  0.11    2[M1]                    0.0366               A   
-209PB CG           %IG=0.110 20, using the calculated normalization.            
+209PB cG           %I|g=0.110 {I20}, using the calculated normalization.        
 209PB2 G FLAG=C                                                                 
 209PBS G  KC=0.0301 5$LC=0.00500 7$MC=0.001168 17                               
 209PBS G  NC=0.000297 5$OC=5.92E-5 9$PC=6.36E-6 9                               
 209PB  G 873.5     4  0.59    8[E1]                    0.00320              A   
-209PB CG           %IG=0.59  8, using the calculated normalization.             
+209PB cG           %I|g=0.59 {I8}, using the calculated normalization.          
 209PB2 G FLAG=C                                                                 
 209PBS G  KC=0.00267 4$LC=0.000410 6$MC=9.47E-5 14                              
 209PBS G  NC=2.40E-5 4$OC=4.74E-6 7$PC=4.86E-7 7                                
@@ -1182,35 +1189,36 @@
 209PB  B              0.644  23            6.255 21                             
 209PBS B EAV=292.8 30                                                           
 209PB  G 920.53    17 0.632  22[M1]                    0.0220                   
-209PB CG           %IG=0.630 22, using the calculated normalization.            
+209PB cG           %I|g=0.630 {I22}, using the calculated normalization.        
 209PBS G  KC=0.0181 3$LC=0.00299 5$MC=0.000698 10                               
 209PBS G  NC=0.0001772 25$OC=3.54E-5 5$PC=3.80E-6 6                             
-209PB CG E$weighted average of 920.2 3 (1989KO26), 920.34 9 (1998AR03),         
-209PB2CG and 920.8 1 (2000GR35).                                                
-209PB CG RI$weighted average of 0.63 6 (1989KO26), 0.70 7 (1998AR03),           
-209PB2CG 0.63 5 (2000GR35) and 0.62 3 (2003CHZV).                               
-209PB3CG Note, RI=0.127 7 in  2003CHZV is a typo and should read as 0.0127 7.   
+209PB cG E$weighted average of 920.2 {I3} (1989Ko26), 920.34 {I9} (1998Ar03),   
+209PB2cG and 920.8 {I1} (2000Gr35).                                             
+209PB cG RI$weighted average of 0.63 {I6} (1989Ko26), 0.70 {I7} (1998Ar03),     
+209PB2cG 0.63 {I5} (2000Gr35) and 0.62 {I3} (2003ChZV).                         
+209PB3cG Note, I|g=0.127 {I7} in 2003ChZV is a typo and should read as 0.0127   
+209PBxcG {I7}.                                                                  
 209PB  L 3361.5     3(1/2,3/2)                                                  
 209PB  B              0.10   3             6.48  14                             
 209PBS B EAV=187.3 28                                                           
 209PB  G 1329.3    3  0.10   3                                                  
-209PB CG           %IG=0.10  3, using the calculated normalization.             
-209PB CG E$weighted average of 1329.3 3 (1998Ar03) and 1329.3 3 (2000GR35)      
-209PB CG RI$from 2000Gr35. Others: 0.26 5 (1998Ar03) and 0.14 (2003ChZV).       
-209PB2CG Note, that 0.026 5 in the table of 1998AR03 is a typo                  
+209PB cG           %I|g=0.10 {I3}, using the calculated normalization.          
+209PB cG E$weighted average of 1329.3 {I3} (1998Ar03) and 1329.3 {I3} (2000Gr35)
+209PB cG RI$from 2000Gr35. Others: 0.26 {I5} (1998Ar03) and 0.14 (2003ChZV).    
+209PB2cG Note, that 0.026 {I5} in the table of 1998Ar03 is a typo               
 209PB  L 3389.09   16 (1/2,3/2)                                                 
 209PB  B              0.439  17            5.77   3                             
 209PBS B EAV=177.8 28                                                           
 209PB  G 1239.73   15 0.440  17                                                 
-209PB CG           %IG=0.439 17, using the calculated normalization.            
-209PB CG E$weighted average of 1239.5 5 (1989Ko26), 1239.76 15 (1998Ar03),      
-209PB2CG and 1239.7 2 (2000Gr35). Placement of this                             
-209PB3CG |g-ray is based on a 117|g-1239|g coincidence observed in 1998Ar03.    
-209PB4CG 2000Gr35 placed this |g-ray as a transition from a level at 2806 to    
-209PB5CG 1567, based on the observed 1239|g-1567|g coincidence.                 
-209PB6CG 1999GrZT assigned this |g-ray from 3271 keV to 2032 keV                
-209PB CG RI$weighted average of 0.42 4 (1989Ko26), 0.31 12 (1998Ar03),          
-209PB2CG 0.42 7 (2000Gr35) and 0.45 2 (2003CHZV)                                
+209PB cG           %I|g=0.439 {I17}, using the calculated normalization.        
+209PB cG E$weighted average of 1239.5 {I5} (1989Ko26), 1239.76 {I15} (1998Ar03),
+209PB2cG and 1239.7 {I2} (2000Gr35). Placement of this                          
+209PB3cG |g-ray is based on a 117|g-1239|g coincidence observed in 1998Ar03.    
+209PB4cG 2000Gr35 placed this |g-ray as a transition from a level at 2806 to    
+209PB5cG 1567, based on the observed 1239|g-1567|g coincidence.                 
+209PB6cG 1999GrZT assigned this |g-ray from 3271 keV to 2032 keV                
+209PB cG RI$weighted average of 0.42 {I4} (1989Ko26), 0.31 {I12} (1998Ar03),    
+209PB2cG 0.42 {I7} (2000Gr35) and 0.45 {I2} (2003ChZV)                          
                                                                                 
 209PB    213PO A DECAY                 1998AR03,1989KO26,1982BO0415NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -1232,9 +1240,10 @@
 209PB c  Others: 2009In01, 2000Gr35, 1998Wa25, 1997Ch53, 1997Wa27, 1986He06,    
 209PB2c  1977Vy02, 1964Va20, 1963Uh01, 1961Ru06, 1960Vo05, 1955St04, 1951Me10,  
 209PB3c  1950Ha52, 1948Cr12, 1969LeZW.                                          
-209PB CA HF$R0(209PB)=1.530 9, unweighted average of                            
-209PB2CA R0(208PB)=1.5212 4 and R0(210PB)=1.5394 6, deduced from HF=1           
-209PB CL J$From Adopted Levels                                                  
+209PB cA HF$r{-0}({+209}Pb)=1.530 {I9}, unweighted average of                   
+209PB2cA r{-0}({+208}Pb)=1.5212 {I4} and r{-0}({+210}Pb)=1.5394 {I6}, deduced   
+209PBxcA from HF=1                                                              
+209PB cL J$From Adopted Levels                                                  
 213PO  P 0.0          9/2+             3.72 US   2              8536.1    26    
 213PO cP QP$From 2012Wa38.                                                      
 213PO cP J,T$From Adopted Levels of {+213}Po.                                   
@@ -1248,39 +1257,40 @@
 209PB3cA by 1991Ry01.                                                           
 209PB  L 778.8      3 11/2+                                                     
 209PB  A 7614      10 0.0045  4  236   22                                       
-209PB CA E$from 1964Va20.                                                       
-209PB CA IA$from IG. IA=0.003 1 is reported by 1964Va20, and                    
-209PB2CA 0.006 2 by 1969LeZW                                                    
+209PB cA E$from 1964Va20.                                                       
+209PB cA IA$from I|g. I|a=0.003 {I1} is reported by 1964Va20, and               
+209PB2cA 0.006 {I2} by 1969LeZW                                                 
 209PB  G 778.87     5 0.0044  4 [M1]                   0.0339                   
 209PBS G KC=0.0278 4$LC=0.00462 7$MC=0.001079 16$NC+=0.000335 5                 
 209PBS G NC=0.000274 4$OC=5.47E-5 8$PC=5.87E-6 9                                
 209PB cG E$from 1998Ar03. Other: 778.8 keV {I3} (1989Ko26).                     
-209PB CG RI$from I|g(778.87 in 209PB)/I|g(440|g 213PO)=0.000165 {I15} from the  
-209PB2CG 213BI decay chain (1998Ar03), with the adopted I|g(440|g)=25.94 {I15}  
-209PB3CG per 100 {+213}Bi decays, %|b{+-}(213BI)=97.860 10 (2013Ma13) and       
-209PB4CG %|a(213PO)=100.                                                        
+209PB cG RI$from I|g(778.87 in {+209}Pb)/I|g(440|g {+213}Po)=0.000165 {i15}     
+209PB2cG from the {+213}Bi decay chain (1998Ar03), with the adopted             
+209PB3cG I|g(440|g)=25.94 {i15} per 100 {+213}Bi decays,                        
+209PB4cG %|b{+-}({+213}Bi)=97.860 {I10} (2013Ma13) and %|a({+213}Po)=100.       
                                                                                 
 209PB    223RA 14C DECAY:A223          1989BR34,1995HO11,1990HU0715NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
-209PB C  1989Br34: 223RA activity from a thin and intense 227TH source.         
-209PB2C  Measured 14C energies and intensities. Charged particles were detected 
-209PB3C  by a semiconductor, FWHM=110 KEV for 14C, FWHM=16-17 KEV for ALPHA     
-209PB4C  particles. The energy scale was calibrated with a 14C beam scattered on
-209PB5C  a gold target and measured at THETA=30 DEG, which has the same energy  
-209PB6C  as that of the 14C emitted by 223RA.                                   
-209PB C  1995HO11: 223RA source was produced from the ^ISOLDE mass-separator.   
-209PB2C  Charged particles were detected by a Si detector. Measured             
-209PB3C  |s. Deduced levels.                                                    
-209PB C  1990Hu07 and 1990Hu02 have interpreted 14C emission in terms of a      
-209PB2C  cluster formation mechanism, and calculated hindrance factors for the  
-209PB3C  14C groups that populate the GS and some low-lying excited levels in   
-209PB4C  209PB. The low hindrance factors of 3.9 and 4.6 for the 14C groups that
-209PB5C  populate the 779- (CONF=|n(1i{-11/2}){++1}) and 1423-KEV               
-209PB6C  (CONF=|n(1j{-15/2}){++1}) levels in 209PB, respectively, are consistent
-209PB7C  with the assignment of 3/2+(-0.1,0.6) (3/2[631], 3/2[761]) to 223RA GS.
-209PB8C  The NILSSON orbitals involved in this single-particle configuration    
-209PB9C  also originate from the 1i{-11/2} and 1j{-15/2} spherical shells.      
+209PB c  1989Br34: {+223}Ra activity from a thin and intense {+227}Th source.   
+209PB2c  Measured {+14}C energies and intensities. Charged particles were       
+209PB3c  detected by a semiconductor, FWHM=110 keV for {+14}C, FWHM=16-17 keV   
+209PB4c  for |a particles. The energy scale was calibrated with a {+14}C beam   
+209PB5c  scattered on a gold target and measured at |q=30|', which has the same 
+209PB6c  energy as that of the {+14}C emitted by {+223}Ra.                      
+209PB c  1995Ho11: {+223}Ra source was produced from the ISOLDE mass-separator. 
+209PB2c  Charged particles were detected by a Si detector. Measured             
+209PB3c  |s. Deduced levels.                                                    
+209PB c  1990Hu07 and 1990Hu02 have interpreted {+14}C emission in terms of a   
+209PB2c  cluster formation mechanism, and calculated hindrance factors for the  
+209PB3c  {+14}C groups that populate the g.s. and some low-lying excited levels 
+209PB4c  in {+209}Pb. The low hindrance factors of 3.9 and 4.6 for the {+14}C   
+209PB5c  groups that populate the 779- (configuration=|n(1i{-11/2}){++1}) and   
+209PB6c  1423-keV (configuration=|n(1j{-15/2}){++1}) levels in {+209}Pb,        
+209PB7c  respectively, are consistent with the assignment of 3/2+(-0.1,0.6)     
+209PB8c  (3/2[631], 3/2[761]) to {+223}Ra g.s.. The Nilsson orbitals involved   
+209PB9c  in this single-particle configuration also originate from the          
+209PBxc  1i{-11/2} and 1j{-15/2} spherical shells.                              
 209PB c  Others: 1992Ar02, 1991Ho15, 1990We01, 1985Al28, 1985Ku24, 1985Pr01,    
 209PB2c  1984Al34, 1984Ga38, 1984Ro30                                           
 209PB cL E(A)$From 1995Ho11                                                     
@@ -1291,35 +1301,36 @@
 223RA2DP {+14}C decay of {+223}Ra (1995Ho11).                                   
 223RA cP QP$deduced from masses in 2012Wa38 (evaluators)                        
 209PB  N                       7.7E-10 13                                       
-209PB CN BR$Unweighted average of 8.9E-10 4 (1995Ho11) and 6.4E-10 4 (1989Br34).
+209PB cN BR$Unweighted average of 8.9|*10{+-10} {I4} (1995Ho11) and             
+209PBxcN 6.4|*10{+-10} {I4} (1989Br34).                                         
 209PB  L 0.0           9/2+                                                     
-209PB CL $E(14C)=29.8 MEV 2 (1985KU24), I(14C)=15 3 (1989BR34), HF(14C)=583     
-209PB2CL (1990HU07). Other: I(14C)=18 (1995HO11)                                
+209PB cL $E({+14}C)=29.8 MeV {I2} (1985Ku24), I({+14}C)=15 {I3} (1989Br34),     
+209PB2cL HF({+14}C)=583 (1990Hu07). Other: I({+14}C)=18 (1995Ho11)              
 209PB  L 779           11/2+                                                    
-209PB CL E$from 1989BR34.                                                       
-209PB CL $I(14C)=81 6 (1989BR34), HF(14C)=3.9 (1990HU07). Other: I(14C)=82      
-209PB2CL (1995HO11)                                                             
+209PB cL E$from 1989Br34.                                                       
+209PB cL $I({+14}C)=81 {I6} (1989Br34), HF({+14}C)=3.9 (1990Hu07). Other:       
+209PB2cL I({+14}C)=82 (1995Ho11)                                                
 209PB  L 1423          15/2-                                                    
-209PB CL $I(14C)=4.0 (1989BR34), HF(14C)=4.6 (1990HU07)                         
+209PB cL $I({+14}C)=4.0 (1989Br34), HF({+14}C)=4.6 (1990Hu07)                   
 209PB  L 1567          5/2+                                                 A   
 209PB  L 2032          1/2+                                                 A   
                                                                                 
 209PB    208PB(N,P)                    1974LO07,1980BE51         15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
-209PB C  1974LO07: E=16-19 MeV neutron beams were produced via the              
-209PB2C  {+3}H(d,n){+4}He reaction using the V.P.I and S.U. 4 MV Van de         
-209PB3C  Graaff accelerator. FWHM AP 115 KEV for neutron energy spread.         
+209PB c  1974Lo07: E=16-19 MeV neutron beams were produced via the              
+209PB2c  {+3}H(d,n){+4}He reaction using the v.p.i and s.u. 4 mv Van de         
+209PB3c  Graaff accelerator. FWHM|?115 keV for neutron energy spread.           
 209PB4c  Measured |s. Deduced no IAR.                                           
 209PB c  1980Be51: E=16.5-19.5 MeV neutrons. Measured |s. Deduced IAS.          
-209PB C  The analogs of the 209TL GS and first two excited states are           
-209PB2C  predicted to occur at E(N)=18.1, 18.40, and 18.84 MEV, respectively    
-209PB3C  (1974Lo07). 1980Be51 calculate values of 18 and 18.32 for the GS and   
-209PB4C  first excited state analogs. No isobaric analogs are observed          
-209PB5C  by 1974Lo07. 1980Be51 report two smeared peaks at E(N)=17.8 and        
-209PB6C  18.1 MEV (total WIDTH=459 KEV, SIGMA LE 0.2 MB, WIDTHN LE 3 KEV)       
-209PB7C  which they suggest may be the analogs of the GS and first excited      
-209PB8C  state of 207TL.                                                        
+209PB c  The analogs of the {+209}Tl g.s. and first two excited states are      
+209PB2c  predicted to occur at E(n)=18.1, 18.40, and 18.84 MeV, respectively    
+209PB3c  (1974Lo07). 1980Be51 calculate values of 18 and 18.32 for the g.s. and 
+209PB4c  first excited state analogs. No isobaric analogs are observed          
+209PB5c  by 1974Lo07. 1980Be51 report two smeared peaks at E(n)=17.8 and        
+209PB6c  18.1 MeV (total |G=459 keV, |s|<0.2 mb, |G{-n}|<3 keV)                 
+209PB7c  which they suggest may be the analogs of the g.s. and first excited    
+209PB8c  state of {+207}Tl.                                                     
                                                                                 
 209PB    208PB(D,P),(POL D,P)          1974KO20,1973VI06,1978BA1315NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -1386,129 +1397,140 @@
 209PB c  2001Li41: E=8 MeV. Measured |s(|q).                                    
 209PB c  Others: 1962Er01, 1962Mu05, 1967Mu16, 1968Be07, 1970HeZI, 1973LuZN,    
 209PB2c  1977JaZP, 1977Ma04, 2005Ya02, 2010Pa39                                 
-209PB C  1978Ba13 measured tensor analyzing powers for the GS, 1565, and        
-209PB2C  2033 levels. They confirm the J dependence of these analyzing          
-209PB3C  powers. See also 1985MuZX                                              
-209PB CL E$From 1974Ko20, unless otherwise noted.                               
+209PB c  1978Ba13 measured tensor analyzing powers for the g.s., 1565, and      
+209PB2c  2033 levels. They confirm the J dependence of these analyzing          
+209PB3c  powers. See also 1985MuZX                                              
+209PB cL E$From 1974Ko20, unless otherwise noted.                               
 209PB cL J$From L+1/2 or L-1/2 transfers from analyzing power fits to           
 209PB2cL measured cross sections (1973Vi06, 1978Ba13).                          
-209PB CL L$From 1974Ko20, based on DWBA analysis. Except for the single-particle
-209PB2CL states, L(n)=2 cannot be distinguished from L(n)=3, nor can L(n)=4 be  
-209PB3CL distinguished from L(n)=5. For some levels the L(n) ambiguities can be 
-209PB4CL removed by comparison with L(T,P) or L(n) in (P,D). 1974Ko20 point out 
-209PB5CL that, for the two-particle one-hole states below AP 4 MEV, only        
-209PB6CL negative-parity states are expected (except for the CONF=\             
-209PB7CL |n(1i{-13/2}){+-1} state) so that L(n)=odd                             
-209PB cL S$LABEL=C{+2}S                                                         
-209PB CL S$From 1974Ko20, S=(1/(2J+1))(|s(|q){+exp}/|s(|q){+DWBA})/N, calculated
-209PB2CL using local zero-range DWBA with normalization factor 1.5 and neutron  
-209PB3CL parameters radius=1.23 FM, diffuseness=0.65 FM, and spin-orbit coupling
-209PB4CL strength=25. The neutron well depth was chosen based on the            
-209PB5CL separation-energy approximation. The authors also quote strengths based
-209PB6CL on a deuteron breakup potential                                        
-209PB CL S(A)$If CONF=|n(2h{-11/2}){++1}                                        
-209PB CL S(B)$If CONF=|n(1h{-9/2}){+-1}                                         
-209PB CL S(C)$If CONF=|n(1j{-15/2}){++1}                                        
-209PB CL S(D)$If CONF=|n(3f{-7/2}){++1}                                         
-209PB C                                                                         
-209PB C  Summary of strengths: 1969Je01 and 1969Va02 give more than one         
-209PB2C  set of C2S values corresponding to different choices of optical-model  
-209PB3C  parameters. For each of these authors, the compilers have              
-209PB4C  chosen the set such that the C2S values are from a zero-range, local   
-209PB5C  DWBA calculation with neutron parameters radius=1.20-1.25 FM,          
-209PB6C  diffuseness=0.60-0.65, spin-orbit coupling=25-32, and deuteron         
-209PB7C  well depth and radius AP 100 MEV and AP 1.15 FM, respectively. This    
-209PB8C  choice of parameters is consistent with that used by the other authors 
-209PB9C  and puts all the C2S values on roughly the same footing. 1977St33      
-209PBAC  extract asymptotic normalization factors for the levels given in       
-209PBBC  the table below. The authors point out that these factors are less     
-209PBCC  sensitive than are the C2S to the choice of optical model              
-209PBDC  parameters for the bound neutron                                       
-209PBEC                                                                         
-209PB T                                         C2S                             
-209PB2T             ----------------------------------------------------------  
-209PB3T              GS      779     1424    1565     2033     2492     2537    
-209PB4T             2g9/2   1i11/2   1j15/2   3d5/2    4s1/2    2g7/2    3d3/2  
-209PB5T             -----   ------   ------   ------   ------   ------   -----  
-209PB6T  1967Do02   0.88     1.52     1.38     1.06     0.97     1.04     0.99  
-209PB7T  1967Mu16&  0.77     0.78     0.79     1.05     0.90     1.08     1.07  
-209PB8T  1968Cr04   0.99                       1.10     1.05     0.96     1.00  
-209PB9T  1969El02   0.78     0.96     0.53     0.88     0.88     0.78     0.88  
-209PBAT  1969Je01#  0.66     0.75     0.71     0.62     0.70     0.81     0.88  
-209PBBT  1969Va02   1.08                       1.13     1.00     1.22|:         
-209PBCT  1973Ca04   0.91     1.2      0.66     0.89     0.91     1.1      0.97  
-209PBDT  1974Ko20   0.83     0.86     0.58     0.98     0.98     1.05     1.07  
-209PBET  1987Ro20@  0.8      0.9      0.53     0.85     0.8      0.9      0.74  
-209PBGT  & for E{-t}=20.3 MeV.See 1977Ma04 for a reanalysis of the data of these
-209PB+T  authors                                                                
-209PBHT  # See 1977Ma04 for a reanalysis of the 24.8-MEV data of these authors  
-209PBIT  @ Reanalysis of data of 1974Ko20 using a formalism that includes       
-209PB+T   breakup of the deuteron                                               
-209PBKT  |: Value for unresolved 2492+2537 levels                               
+209PB cL L$From 1974Ko20, based on DWBA analysis. Except for the single-particle
+209PB2cL states, L(n)=2 cannot be distinguished from L(n)=3, nor can L(n)=4 be  
+209PB3cL distinguished from L(n)=5. For some levels the L(n) ambiguities can be 
+209PB4cL removed by comparison with L(t,p) or L(n) in (p,d). 1974Ko20 point out 
+209PB5cL that, for the two-particle one-hole states below |?4 MeV, only         
+209PB6cL negative-parity states are expected (except for the configuration=     
+209PB7cL |n(1i{-13/2}){+-1} state) so that L(n)=odd                             
+209PB CL S$LABEL=C{+2}S                                                         
+209PB cL S$From 1974Ko20, S=(1/(2J+1))(|s(|q){+exp}/|s(|q){+DWBA})/n, calculated
+209PB2cL using local zero-range DWBA with normalization factor 1.5 and neutron  
+209PB3cL parameters radius=1.23 fm, diffuseness=0.65 fm, and spin-orbit coupling
+209PB4cL strength=25. The neutron well depth was chosen based on the            
+209PB5cL separation-energy approximation. The authors also quote strengths based
+209PB6cL on a deuteron breakup potential                                        
+209PB cL S(A)$If configuration=|n(2h{-11/2}){++1}                               
+209PB cL S(B)$If configuration=|n(1h{-9/2}){+-1}                                
+209PB cL S(C)$If configuration=|n(1j{-15/2}){++1}                               
+209PB cL S(D)$If configuration=|n(3f{-7/2}){++1}                                
+209PB c                                                                         
+209PB c  Summary of strengths: 1969Je01 and 1969Va02 give more than one         
+209PB2c  set of C{+2}S values corresponding to different choices of             
+209PB3c  optical-model parameters. For each of these authors, the compilers have
+209PB4c  chosen the set such that the C{+2}S values are from a zero-range, local
+209PB5c  DWBA calculation with neutron parameters radius=1.20-1.25 fm,          
+209PB6c  diffuseness=0.60-0.65, spin-orbit coupling=25-32, and deuteron         
+209PB7c  well depth and radius |?100 MeV and |?1.15 fm, respectively. This      
+209PB8c  choice of parameters is consistent with that used by the other authors 
+209PB9c  and puts all the C{+2}S values on roughly the same footing. 1977St33   
+209PBAc  extract asymptotic normalization factors for the levels given in       
+209PBBc  the table below. The authors point out that these factors are less     
+209PBCc  sensitive than are the C{+2}S to the choice of optical model           
+209PBDc  parameters for the bound neutron                                       
+209PBEc                                                                         
+209PB t                                         C{+2}S                          
+209PB2t             ----------------------------------------------------------  
+209PB3t              g.s.      779     1424    1565     2033     2492     2537  
+209PB4t             2g9/2   1i11/2   1j15/2   3d5/2    4s1/2    2g7/2    3d3/2  
+209PB5t             -----   ------   ------   ------   ------   ------   -----  
+209PB6t  1967Do02   0.88     1.52     1.38     1.06     0.97     1.04     0.99  
+209PB7t  1967Mu16&  0.77     0.78     0.79     1.05     0.90     1.08     1.07  
+209PB8t  1968Cr04   0.99                       1.10     1.05     0.96     1.00  
+209PB9t  1969El02   0.78     0.96     0.53     0.88     0.88     0.78     0.88  
+209PBAt  1969Je01#  0.66     0.75     0.71     0.62     0.70     0.81     0.88  
+209PBBt  1969Va02   1.08                       1.13     1.00     1.22|:         
+209PBCt  1973Ca04   0.91     1.2      0.66     0.89     0.91     1.1      0.97  
+209PBDt  1974Ko20   0.83     0.86     0.58     0.98     0.98     1.05     1.07  
+209PBEt  1987Ro20@  0.8      0.9      0.53     0.85     0.8      0.9      0.74  
+209PBGt  & for E{-t}=20.3 MeV.See 1977Ma04 for a reanalysis of the data of these
+209PB+t  authors                                                                
+209PBHt  # See 1977Ma04 for a reanalysis of the 24.8-MeV data of these authors  
+209PBIt  @ Reanalysis of data of 1974Ko20 using a formalism that includes       
+209PB+t   breakup of the deuteron                                               
+209PBKt  |: Value for unresolved 2492+2537 levels                               
 209PB  L 0.0          9/2+                              4        0.83           
-209PB CL S$for CONF=|n(2g{-9/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 779        5 11/2+                             6        0.86           
-209PB CL S$for CONF=|n(1i{-11/2}){++1}                                          
+209PB cL S$for configuration=|n(1i{-11/2}){++1}                                 
 209PB  L 1424       5 15/2-                             7        0.58           
-209PB CL S$for CONF=|n(1j{-15/2}){++1}                                          
+209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 1565       5 5/2+                              2        0.98           
-209PB CL S$for CONF=|n(3d{-5/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-5/2}){++1}                                  
 209PB  L 2033       5 1/2+                              0        0.98           
-209PB CL S$for CONF=|n(4s{-1/2}){++1}                                           
+209PB cL S$for configuration=|n(4s{-1/2}){++1}                                  
 209PB  L 2152       5                                   1                       
-209PB CL S$0.0067 if CONF=|n(3p{-1/2}){+-1}, 0.0036 if |n(4p{-1/2}){++1}        
+209PB cL S$0.0067 if configuration=|n(3p{-1/2}){+-1}, 0.0036 if                 
+209PBxcL |n(4p{-1/2}){++1}                                                      
 209PB  L 2319       5                                   1                       
 209PB cL E$2310 keV {I5} (1969Je01)                                             
-209PB CL S$0.0074 if CONF=|n(3p{-3/2}){+-1}, 0.0045 if |n(4p{-3/2}){++1}        
+209PB cL S$0.0074 if configuration=|n(3p{-3/2}){+-1}, 0.0045 if                 
+209PBxcL |n(4p{-3/2}){++1}                                                      
 209PB  L 2424       5                                                          ?
 209PB  L 2461       5                                  (2,3)                    
-209PB CL S$0.0012 if CONF=|n(2f{-5/2}){+-1}, 0.0013 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0012 if configuration=|n(2f{-5/2}){+-1}, 0.0013 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 2492       5                                   4        1.05           
-209PB CL S$for CONF=|n(2g{-7/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-7/2}){++1}                                  
 209PB  L 2537       5                                   2        1.09           
-209PB CL S$for CONF=|n(3d{-3/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-3/2}){++1}                                  
 209PB  L 2592       5                                   4,5      0.0185     A   
-209PB CL J$magnitude of SIGMA(THETA) is reproduced by a distorted               
-209PB2CL wave calculation for configuration h{-11/2}, but the shape is not      
-209PB3CL well reproduced (1969Ha13 as reported by 1969El02)                     
+209PB cL J$magnitude of |s(|q) is reproduced by a distorted                     
+209PB2cL wave calculation for configuration h{-11/2}, but the shape is not      
+209PB3cL well reproduced (1969Ha13 as reported by 1969El02)                     
 209PB  L 2738       5                                   2,3                     
-209PB CL S$0.0027 if CONF=|n(2f{-5/2}){+-1}, 0.0005 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0027 if configuration=|n(2f{-5/2}){+-1}, 0.0005 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 2866       5                                  (2,3)                    
-209PB CL S$0.0010 if CONF=|n(2f{-5/2}){+-1}, 0.0002 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0010 if configuration=|n(2f{-5/2}){+-1}, 0.0002 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 3026       5                                   4,5      0.0090     B   
 209PB  L 3052       5                                   7        0.070      C   
 209PB  L 3075       5                                   1                       
-209PB CL S$0.0021 if CONF=|n(3p{-3/2}){+-1}, 0.0012 if |n(4p{-3/2}){++1}        
+209PB cL S$0.0021 if configuration=|n(3p{-3/2}){+-1}, 0.0012 if                 
+209PBxcL |n(4p{-3/2}){++1}                                                      
 209PB  L 3203       5                                   2,3                     
-209PB CL S$0.0012 if CONF=|n(2f{-7/2}){+-1}, 0.0007 if |n(3f{-7/2}){++1}        
+209PB cL S$0.0012 if configuration=|n(2f{-7/2}){+-1}, 0.0007 if                 
+209PBxcL |n(3f{-7/2}){++1}                                                      
 209PB  L 3309       5                                   4,5      0.0050     A   
 209PB  L 3365       5                                   4,5      0.0087     A   
 209PB  L 3389       5                                                           
 209PB  L 3414       5                                                           
 209PB  L 3430       5                                                           
 209PB  L 3490       5                                   2,3                     
-209PB CL S$0.0017 if CONF=|n(2f{-7/2}){+-1}, 0.0010 if |n(3f{-7/2}){++1}        
+209PB cL S$0.0017 if configuration=|n(2f{-7/2}){+-1}, 0.0010 if                 
+209PBxcL |n(3f{-7/2}){++1}                                                      
 209PB  L 3556       5                                   7        0.032      C   
 209PB cL E$1969Je01 report a level at 3567 keV {I10}                            
 209PB  L 3615       5                                                           
 209PB  L 3656       5                                   2,3                     
-209PB CL S$0.0070 if CONF=|n(2f{-5/2}){+-1}, 0.0044 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0070 if configuration=|n(2f{-5/2}){+-1}, 0.0044 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 3681       5                                   (1)                     
-209PB CL S$0.0048 if CONF=|n(3p{-1/2}){+-1}, 0.0029 if |n(4p{-1/2}){++1}        
+209PB cL S$0.0048 if configuration=|n(3p{-1/2}){+-1}, 0.0029 if                 
+209PBxcL |n(4p{-1/2}){++1}                                                      
 209PB  L 3716       5                                   7        0.032      C   
 209PB  L 3904       5                                   (2,3)    0.0113     D   
 209PB cL E$3917 keV 20 from 1969Je01                                            
 209PB  L 3947       5                                                           
 209PB cL E$3955 keV {I20} (1969Je01)                                            
-209PB CL L,S$fit by authors to L=3 with S=0.0161 for CONF=|n(3f{-7/2}){++1};    
-209PB2CL however, this peak is a doublet in (D,PG)                              
+209PB cL L,S$fit by authors to L=3 with S=0.0161 for                            
+209PB2cL configuration=|n(3f{-7/2}){++1}; however, this peak is a doublet in    
+209PBxcL (d,p|g)                                                                
 209PB  L 3985       5                                   (2,3)    0.0178     D   
 209PB  L 4008       5                                   (2,3)    0.0070     D   
 209PB cL E$4000 keV {I20} (1969Je01)                                            
 209PB  L 4022       5                                   (2,3)    0.0038     D   
 209PB  L 4075       5                                   (2,3)    0.0030     D   
 209PB  L 4096       5                                   (2,3)    0.012          
-209PB CL S$if CONF=|n(3d{-5/2}){++1}                                            
+209PB cL S$if configuration=|n(3d{-5/2}){++1}                                   
 209PB  L 4112       5                                   (2,3)    0.0125     D   
 209PB cL E$4123 keV {I20} (1969Je01)                                            
 209PB  L 4137       5                                   (2,3)    0.0078     D   
@@ -1520,13 +1542,13 @@
 209PB  L 4239      10                                                          ?
 209PB  L 4295       5                                   (0,1)    0.093          
 209PB cL E$4298 keV {I5} (1969El02), 4304 keV {I20} (1969Je01)                  
-209PB CL S$CONF=|n(4p{-3/2}){++1}                                               
+209PB cL S$configuration=|n(4p{-3/2}){++1}                                      
 209PB  L 4348       5                                                           
 209PB  L 4380       5                                                           
 209PB  L 4430       9                                                           
 209PB cL E$4415 keV {I20} (1969Je01)                                            
 209PB  L 4464       7                                   (0,1)    0.109          
-209PB CL S$CONF=|n(4s{-1/2}){++1}                                               
+209PB cL S$configuration=|n(4s{-1/2}){++1}                                      
 209PB  L 4502      10                                                           
 209PB  L 4530      10                                                           
 209PB  L 4552      10                                                           
@@ -1557,7 +1579,7 @@
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
 209PB c  1975Du08: E=11 MeV deuteron beam was produced from the Heidelberg      
-209PB2c  EN tandem accelerator. A 200 |mg/cm{+2} thick self-supporting          
+209PB2c  E(n) tandem accelerator. A 200 |mg/cm{+2} thick self-supporting        
 209PB3c  {+208}Pb target was used. Charged particles were detected with three   
 209PB4c  silicon surface barrier detectors, FWHM=14 keV (singles),              
 209PB5c  120 keV (p|g-coin), and |g-rays were detected by a Ge(Li) detector     
@@ -1571,26 +1593,26 @@
 209PB6c  p|g-coin, p|g(t). Deduced levels, T{-1/2}.                             
 209PB c  1978Ju02: E=10 MeV. Measured particle spectrum, p|g(t). Deduced levels,
 209PB2c  T{-1/2}.                                                               
-209PB CG E$From 1975DU08                                                        
-209PB CG RI$Quoted uncertainties in 1975DU08 include contributions from p-G     
-209PB2CG correlations                                                           
-209PB CL E$From a least-squares fit to |g-ray energies.                         
-209PB CL T$From PG(T) (1967El05), except for the 2032 level which is            
-209PB2CL from PG(T) of 1978Ju02                                                 
-209PB CL L$Lower limits are given for unbound states by 1975Du08 based on       
-209PB2CL competition between |g-ray decay and neutron emission.                 
+209PB cG E$From 1975Du08                                                        
+209PB cG RI$Quoted uncertainties in 1975Du08 include contributions from p-|g    
+209PB2cG correlations                                                           
+209PB cL E$From a least-squares fit to |g-ray energies.                         
+209PB cL T$From p|g(t) (1967El05), except for the 2032 level which is           
+209PB2cL from p|g(t) of 1978Ju02                                                
+209PB cL L$Lower limits are given for unbound states by 1975Du08 based on       
+209PB2cL competition between |g-ray decay and neutron emission.                 
 209PB PN                                                                     7  
 209PB  L 0.0                                                                    
 209PB  L 779        1                  1.0 NS     LT                            
 209PB  G 779        1                                                           
 209PB  L 1423       1                  1.36 NS    30                            
-209PB CL T$from P(644G)(T) (1967EL05)                                           
+209PB cL T$from p(644|g)(t) (1967El05)                                          
 209PB  G 644        2 10      1                                                 
 209PB  G 1423       1 90      2                                                 
 209PB  L 1567       1                  0.5 NS     LT                            
 209PB  G 1567       1                                                           
 209PB  L 2032       1                  160 PS     6                             
-209PB CL T$from P(465G)(T) (1978JU02)                                           
+209PB cL T$from p(465|g)(t) (1978Ju02)                                          
 209PB  G 465        1                                                           
 209PB  L 2319       3                                                           
 209PB  G 287        2                                                           
@@ -1600,12 +1622,12 @@
 209PB  L 2491       1                                                           
 209PB  G 1712       2 3.0     5                                                 
 209PB  G 2491       1 97      1                                                 
-209PB CG $G-branching: possible 924G to 1567 level not observed,                
-209PB2CG I(924G):I(2491G)<1:99 (1975DU08)                                       
+209PB cG $|g-branching: possible 924|g to 1567 level not observed,              
+209PB2cG I(924|g):I(2491|g)<1:99 (1975Du08)                                     
 209PB  L 2537       1                                                           
 209PB  G 970        1                                                           
-209PB CG $G-branching: possible 505G to 2032 level not observed,                
-209PB2CG I(505G):I(970G)<1:99 (1975DU08)                                        
+209PB cG $|g-branching: possible 505|g to 2032 level not observed,              
+209PB2cG I(505|g):I(970|g)<1:99 (1975Du08)                                      
 209PB  L 2588       2                                                           
 209PB  G 2588       2                                                           
 209PB  L 2736       5                                                           
@@ -1656,35 +1678,35 @@
 209PB7c  keV. Measured |s(|q). Deduced level, L, spectroscopic factors          
 209PB8c  from DWBA analysis.                                                    
 209PB c  Other: 1976Fr22                                                        
-209PB CL S$Calculated using local zero-range DWBA with normalization            
-209PB2CL factor N=4.15 and neutron parameters radius=1.25 FM, diffuseness=0.65  
-209PB3CL FM, and spin-orbit coupling strength=25. Neutron well depth chosen     
-209PB4CL based on separation-energy approximation. The above normalization      
-209PB5CL factor was chosen so that the average spectroscopic value for the      
-209PB6CL single-particle states, excluding the 1j{-15/2} state, is unity.       
-209PB7CL SIGMA(THETA) is well fit by a distorted-wave calculation for the       
-209PB8CL indicated single-particle state.                                       
-209PB9CL d|s/d|W(exp)=N|*(2J+1)|*S|*d|s/d|W(DWBA) (1969IG02).                   
-209PB CL L$From DWBA fits to measured |s(|q) (1969IG02).                        
+209PB cL S$Calculated using local zero-range DWBA with normalization            
+209PB2cL factor N=4.15 and neutron parameters radius=1.25 fm, diffuseness=0.65  
+209PB3cL fm, and spin-orbit coupling strength=25. Neutron well depth chosen     
+209PB4cL based on separation-energy approximation. The above normalization      
+209PB5cL factor was chosen so that the average spectroscopic value for the      
+209PB6cL single-particle states, excluding the 1j{-15/2} state, is unity.       
+209PB7cL |s(|q) is well fit by a distorted-wave calculation for the             
+209PB8cL indicated single-particle state.                                       
+209PB9cL d|s/d|W(exp)=N|*(2J+1)|*S|*d|s/d|W(DWBA) (1969Ig02).                   
+209PB cL L$From DWBA fits to measured |s(|q) (1969Ig02).                        
 209PB  L 0.0                                           4         0.93           
-209PB CL S$for CONF=|n(2g{-9/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 781        5                                  6         1.05           
-209PB CL S$for CONF=|n(1i{-11/2}){++1}                                          
+209PB cL S$for configuration=|n(1i{-11/2}){++1}                                 
 209PB  L 1428       5                                  7         0.60           
-209PB CL S$for CONF=|n(1j{-15/2}){++1}                                          
+209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 1573       5                                  2         1.02           
-209PB CL S$for CONF=|n(3d{-5/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-5/2}){++1}                                  
 209PB  L 2039       5                                  0         1.00           
-209PB CL S$for CONF=|n(4s{-1/2}){++1}                                           
+209PB cL S$for configuration=|n(4s{-1/2}){++1}                                  
 209PB  L 2153       5                                                           
 209PB  L 2496       5                                  4         1.05           
-209PB CL S$for CONF=|n(2g{-7/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-7/2}){++1}                                  
 209PB  L 2542       5                                  2         0.96           
-209PB CL S$for CONF=|n(3d{-3/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-3/2}){++1}                                  
 209PB  L 2592       5                                                           
-209PB CL $SIGMA(THETA) is isotropic. Both the magnitude and the                 
-209PB2CL shape of SIGMA(THETA) are well reproduced for CONF=|p(2h{-11/2}){++1}  
-209PB3CL (1969Ha13)                                                             
+209PB cL $|s(|q) is isotropic. Both the magnitude and the                       
+209PB2cL shape of |s(|q) are well reproduced for                                
+209PB3cL configuration=|p(2h{-11/2}){++1} (1969Ha13)                            
 209PB  L 2996       5                                                           
 209PB  L 3049       5                                                           
 209PB  L 3305      10                                                           
@@ -1723,39 +1745,39 @@
 209PB6c  MeV. Measured |s(|q). Deduced levels, spectroscopic factors from       
 209PB7c  DWBA analysis.                                                         
 209PB c  Others: 1999Ah01, 1984Ga37                                             
-209PB CL E$From 1975Ti02. In addition to the resolved peaks in the range        
-209PB2CL 0 to 4.2 MEV, 1986Ma49 also study the region from 4.5 to 15 MEV, in    
-209PB3CL which region the spectrum is dominated by a wide bump at about         
-209PB4CL 10.7 MEV. On the basis of SIGMA(THETA) and C2S for several             
-209PB5CL energy slices in this region, the authors suggest that the enhanced    
-209PB6CL cross section is due to neutron stripping to high-spin states          
-209PB7CL with neutron number n>185, namely, 2h{-11/2}, 1j{-13/2}, and           
-209PB8CL 1k{-17/2}                                                              
-209PB CL L$Values reported in (A,3HE) by 1986Ma49 and                           
-209PB2CL 1975Ti02 (for the first three states) agree with the (D,P) values,     
-209PB3CL but the shapes for adjacent L values are not sufficiently              
-209PB4CL different to yield unique L assignments                                
-209PB CL L(E)$Fit consistent with L=8 (possible 1k{-17/2}) as suggested by      
-209PB2CL core-particle model, however, fit is equally good for L=7              
-209PB3CL (possible 1j{-15/2}) and for L=6 (although not considered by authors), 
-209PB4CL so a unique L value cannot be assigned. L=6 is assigned to a           
-209PB5CL level at 3937 5 in (P,D)                                               
-209PB CL S$From 1975Ti02 (except 2520 level) calculated using local             
-209PB2CL zero-range DWBA with normalization factor=50 and neutron parameters    
-209PB3CL radius=1.275 FM, diffuseness=0.65 FM, and spin-orbit coupling          
-209PB4CL strength=25. Neutron well depth chosen based on separation energy      
-209PB5CL approximation. 1986Ma49 report values in good agreement with those     
-209PB6CL of 1975Ti02 except for ^S(GS)=0.69. 1981Pe10 report values for the     
-209PB7CL first three states of 0.86, 0.69, and 0.98 at E=61, and somewhat       
-209PB8CL lower values (8 to 16%) for E=81. The results of these authors         
-209PB9CL for ^S(781 and 1426 levels) do not agree with those of the other       
-209PBACL authors in (A,3HE) or of other single particle transfer reactions.     
-209PB CL E(D)$From 1986Ma49. Peak is masked by impurities in spectrum           
-209PB2CL of 1975Ti02                                                            
-209PB CL S(A)$For CONF=|n(2g{-9/2}){++1}                                        
-209PB CL S(B)$For CONF=|n(1i{-11/2}){++1}                                       
-209PB CL S(C)$For CONF=|n(1j{-15/2}){++1}                                       
-209PB CL S(D)$For CONF=|n(2g{-7/2}){++1}, from 1986Ma49                         
+209PB cL E$From 1975Ti02. In addition to the resolved peaks in the range        
+209PB2cL 0 to 4.2 MeV, 1986Ma49 also study the region from 4.5 to 15 MeV, in    
+209PB3cL which region the spectrum is dominated by a wide bump at about         
+209PB4cL 10.7 MeV. On the basis of |s(|q) and C{+2}S for several                
+209PB5cL energy slices in this region, the authors suggest that the enhanced    
+209PB6cL cross section is due to neutron stripping to high-spin states          
+209PB7cL with neutron number n>185, namely, 2h{-11/2}, 1j{-13/2}, and           
+209PB8cL 1k{-17/2}                                                              
+209PB cL L$Values reported in (|a,{+3}He) by 1986Ma49 and                       
+209PB2cL 1975Ti02 (for the first three states) agree with the (d,p) values,     
+209PB3cL but the shapes for adjacent L values are not sufficiently              
+209PB4cL different to yield unique L assignments                                
+209PB cL L(E)$Fit consistent with L=8 (possible 1k{-17/2}) as suggested by      
+209PB2cL core-particle model, however, fit is equally good for L=7              
+209PB3cL (possible 1j{-15/2}) and for L=6 (although not considered by authors), 
+209PB4cL so a unique L value cannot be assigned. L=6 is assigned to a           
+209PB5cL level at 3937 {I5} in (p,d)                                            
+209PB cL S$From 1975Ti02 (except 2520 level) calculated using local             
+209PB2cL zero-range DWBA with normalization factor=50 and neutron parameters    
+209PB3cL radius=1.275 fm, diffuseness=0.65 fm, and spin-orbit coupling          
+209PB4cL strength=25. Neutron well depth chosen based on separation energy      
+209PB5cL approximation. 1986Ma49 report values in good agreement with those     
+209PB6cL of 1975Ti02 except for S(g.s.)=0.69. 1981Pe10 report values for the    
+209PB7cL first three states of 0.86, 0.69, and 0.98 at E=61, and somewhat       
+209PB8cL lower values (8 to 16%) for E=81. The results of these authors         
+209PB9cL for S(781 and 1426 levels) do not agree with those of the other        
+209PBAcL authors in (|a,{+3}He) or of other single particle transfer reactions. 
+209PB cL E(D)$From 1986Ma49. Peak is masked by impurities in spectrum           
+209PB2cL of 1975Ti02                                                            
+209PB cL S(A)$For configuration=|n(2g{-9/2}){++1}                               
+209PB cL S(B)$For configuration=|n(1i{-11/2}){++1}                              
+209PB cL S(C)$For configuration=|n(1j{-15/2}){++1}                              
+209PB cL S(D)$For configuration=|n(2g{-7/2}){++1}, from 1986Ma49                
 209PB  L 0.0                                                     0.94       A   
 209PB  L 781        8                                            1.05       B   
 209PB  L 1426       8                                            0.57       C   
@@ -1792,15 +1814,15 @@
 209PB4c  twin transmission detectors and a surface-barrier silicon PSD, FWHM=450
 209PB5c  keV. Measured |s(|q). Deduced levels, spectroscopic factors from       
 209PB6c  DWBA analysis.                                                         
-209PB CL E$Rounded-off values from Adopted Levels                               
-209PB CL S$Relative values normalized to ^S(GS)=1. Authors also give absolute   
-209PB2CL values (^S(GS)=0.16) extracted using ^S(9BE)=0.58, a theoretical value.
-209PB3CL The configurations are taken as known.                                 
-209PB CL S(A,C)$1.19 for the 1423+1567 KEV levels                               
-209PB CL S(B,D)$1.06 for the 2491+2538 KEV levels                               
-209PB CL E(C)$Not resolved from strong 1567 KEV level                           
-209PB CL E(D)$Not resolved from strong 2538 KEV level                           
-209PB CL E(E)$Not resolved from strong 1567 and 2538 KEV levels                 
+209PB cL E$Rounded-off values from Adopted Levels                               
+209PB cL S$Relative values normalized to S(g.s.)=1. Authors also give absolute  
+209PB2cL values (S(g.s.)=0.16) extracted using S({+9}Be)=0.58, a theoretical    
+209PB3cL value. The configurations are taken as known.                          
+209PB cL S(A,C)$1.19 for the 1423+1567 keV levels                               
+209PB cL S(B,D)$1.06 for the 2491+2538 keV levels                               
+209PB cL E(C)$Not resolved from strong 1567 keV level                           
+209PB cL E(D)$Not resolved from strong 2538 keV level                           
+209PB cL E(E)$Not resolved from strong 1567 and 2538 keV levels                 
 209PB  L 0                                                      1               
 209PB  L 779                                                    1.50            
 209PB  L 1423                                                   1.19        C   
@@ -1820,23 +1842,23 @@
 209PB5c  counter, FWHM=185-250 keV. Measured |s(|q). Deduced levels,            
 209PB6c  spectroscopic factors from DWBA analysis.                              
 209PB c  Others: 2003Sa54, 1973An14.                                            
-209PB C  E$From 1974FO22                                                        
-209PB CL S$Calculated using finite-range DWBA with neutron parameters           
-209PB2CL deduced from sub-COULOMB stripping measurements. S(11B=10B+n) is taken 
-209PB3CL to be 1.09. Some contribution to the strengths for the |n(i{-11/2}) and
-209PB4CL |n(g{-7/2}) levels could be coming from excited 10B states at 717 and  
-209PB5CL 1740 KEV (1974FO22)                                                    
-209PB CL E(A)$Unresolved in SIGMA(THETA).                                       
+209PB c  E; From 1974Fo22                                                       
+209PB cL S$Calculated using finite-range DWBA with neutron parameters           
+209PB2cL deduced from sub-Coulomb stripping measurements. S({+11}B={+10}B+n) is 
+209PB3cL taken to be 1.09. Some contribution to the strengths for the           
+209PB4cL |n(i{-11/2}) and |n(g{-7/2}) levels could be coming from excited       
+209PB5cL {+10}B states at 717 and 1740 keV (1974Fo22)                           
+209PB cL E(A)$Unresolved in |s(|q).                                             
 209PB  L 0.0                                                     1.38           
-209PB CL S$if CONF=|n(2g{-9/2}){++1}                                            
+209PB cL S$if configuration=|n(2g{-9/2}){++1}                                   
 209PB  L 780                                                     1.56           
-209PB CL S$if CONF=|n(1i{-11/2}){++1}                                           
+209PB cL S$if configuration=|n(1i{-11/2}){++1}                                  
 209PB  L 1420                                                               A   
 209PB  L 1570                                                               A   
 209PB  L 2490                                                    1.56           
-209PB CL S$If CONF=|n(2g{-7/2}){++1}. LE 10% of this strength is estimated by   
-209PB2CL the authors as being due to the unresolved |n(3d{-3/2}) level at       
-209PB3CL 2540 KEV                                                               
+209PB cL S$If configuration=|n(2g{-7/2}){++1}. |<10% of this strength is        
+209PB2cL estimated by the authors as being due to the unresolved |n(3d{-3/2})   
+209PB3cL level at 2540 keV                                                      
                                                                                 
 209PB    208PB(12C,11C)                1988ME04                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -1846,16 +1868,16 @@
 209PB3c  momentum analyzed with the magnetic spectrometer SPEG and detected in  
 209PB4c  gas counters, FWHM=200 keV. Measured |s(|q). Deduced levels,           
 209PB5c  spectroscopic factors from DWBA analysis.                              
-209PB CL E$Values below 2000 are rounded-off values from                        
-209PB2CL Adopted Levels. In addition to the resolved peaks listed here,         
-209PB3CL broad structures are observed around an excitation energy of           
-209PB4CL 10 MEV (1988ME04)                                                      
-209PB CL S$Spectroscopic factors are normalized to the theoretical              
-209PB2CL value of 0.62 for the 1426 level (1973Ri13). Excitation of the         
-209PB3CL 1567 |n(3d{-5/2}){++1} level, which would be unresolved from the 1426  
-209PB4CL level, is expected to be negligible. The configurations                
-209PB5CL of the GS and first three excited states are taken by the              
-209PB6CL authors of 1988ME04 as known (see Adopted Levels)                      
+209PB cL E$Values below 2000 are rounded-off values from                        
+209PB2cL Adopted Levels. In addition to the resolved peaks listed here,         
+209PB3cL broad structures are observed around an excitation energy of           
+209PB4cL 10 MeV (1988Me04)                                                      
+209PB cL S$Spectroscopic factors are normalized to the theoretical              
+209PB2cL value of 0.62 for the 1426 level (1973Ri13). Excitation of the         
+209PB3cL 1567 |n(3d{-5/2}){++1} level, which would be unresolved from the 1426  
+209PB4cL level, is expected to be negligible. The configurations                
+209PB5cL of the g.s. and first three excited states are taken by the            
+209PB6cL authors of 1988Me04 as known (see Adopted Levels)                      
 209PB  L 0                                                       0.80           
 209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 779                                                     0.50           
@@ -1869,13 +1891,13 @@
 209PB  L 3020                                                    0.085          
 209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 3600                                                    0.065          
-209PB CL S$for CONF=|n(1j{-15/2}){++1} as suggested by 1986Ma49 in (A,3HE). Peak
-209PB2CL is probable doublet consisting of 3550-KEV and 3715-KEV levels reported
-209PB3CL in (A,3HE)                                                             
+209PB cL S$for configuration=|n(1j{-15/2}){++1} as suggested by 1986Ma49 in     
+209PB2cL (|a,{+3}He). Peak is probable doublet consisting of 3550-keV and       
+209PB3cL 3715-keV levels reported in (|a,{+3}He)                                
 209PB  L 4060                                                    0.13           
-209PB CL S$for CONF=|n(1k{-17/2}){++1}, as suggested by 1986Ma49 in (A,3HE).    
-209PB2CL Peak is probable doublet consisting of 3934-KEV and 4211-KEV levels    
-209PB3CL reported in (A,3HE)                                                    
+209PB cL S$for configuration=|n(1k{-17/2}){++1}, as suggested by 1986Ma49 in    
+209PB2cL (|a,{+3}He). Peak is probable doublet consisting of 3934-keV and       
+209PB3cL 4211-keV levels reported in (|a,{+3}He)                                
 209PB  L 4990                                                                   
 209PB  L 5620                                                                   
 209PB  L 6470                                                                   
@@ -1900,33 +1922,33 @@
 209PB3c  Reaction products were momentum analyzed with the magnetic             
 209PB4c  spectrometer, FWHM=215 keV (see also 1986Be41). Measured |s(|q).       
 209PB5c  Deduced levels, spectroscopic factors from DWBA analysis.              
-209PB C  1975Be40 deduce rms radius difference <n>-<p> =0.1 FM 1                
-209PB CL E$From 1975Be40                                                        
-209PB CL S$From 139-MEV data of 1975Be40 (finite-range DWBA) as                 
-209PB2CL recalculated by 1978Ol02. The values are normalized to ^S(GS)=0.89,    
-209PB3CL the theoretical value from 1973Ri13. See 1978Ol02 and 1987Me05 for     
-209PB4CL values of s deduced from data taken at higher bombarding energies.     
-209PB5CL 1975Be40 state that strength LE 0.1 for any high-spin J=L+1/2          
-209PB6CL single-particle fragments in the energy range 5-10 MEV.                
-209PB CL S(A,B)$Approximate value since fit to data is poor                     
+209PB c  1975Be40 deduce rms radius difference <n>-<p> =0.1 fm {I1}             
+209PB cL E$From 1975Be40                                                        
+209PB cL S$From 139-MeV data of 1975Be40 (finite-range DWBA) as                 
+209PB2cL recalculated by 1978Ol02. The values are normalized to S(g.s.)=0.89,   
+209PB3cL the theoretical value from 1973Ri13. See 1978Ol02 and 1987Me05 for     
+209PB4cL values of s deduced from data taken at higher bombarding energies.     
+209PB5cL 1975Be40 state that strength |<0.1 for any high-spin J=L+1/2           
+209PB6cL single-particle fragments in the energy range 5-10 MeV.                
+209PB cL S(A,B)$Approximate value since fit to data is poor                     
 209PB  L 0.0                                                     0.89           
-209PB CL S$for CONF=|n(2g{-9/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 800       50                                            0.83           
-209PB CL S$for CONF=|n(1i{-11/2}){++1}                                          
+209PB cL S$for configuration=|n(1i{-11/2}){++1}                                 
 209PB  L 1450      50                                            0.75           
-209PB CL S$for CONF=|n(1j{-15/2}){++1}. Value given is corrected for a small    
-209PB2CL contribution (theory value of 0.91 assumed) from unresolved            
-209PB3CL |n(3d{-5/2}){++1} level at 1567  KEV                                   
+209PB cL S$for configuration=|n(1j{-15/2}){++1}. Value given is corrected for a 
+209PB2cL small contribution (theory value of 0.91 assumed) from unresolved      
+209PB3cL |n(3d{-5/2}){++1} level at 1567 keV                                    
 209PB  L 2050      50                                            9.8      LEA   
-209PB CL S$for CONF=|n(4s{-1/2}){++1}                                           
+209PB cL S$for configuration=|n(4s{-1/2}){++1}                                  
 209PB  L 2490      50                                            1.7        A   
-209PB CL S$for CONF=|n(2g{-7/2}){++1}. Value given is corrected for a small     
-209PB2CL contribution (theory value of 0.90 assumed) from unresolved            
-209PB3CL |n(3d{-3/2}){++1} level at 2538 KEV                                    
+209PB cL S$for configuration=|n(2g{-7/2}){++1}. Value given is corrected for a  
+209PB2cL small contribution (theory value of 0.90 assumed) from unresolved      
+209PB3cL |n(3d{-3/2}){++1} level at 2538 keV                                    
 209PB  L 3050      50                                            0.07       A   
-209PB CL S$for CONF=|n(1j{-15/2}){++1}                                          
+209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 3800      AP                                            0.25       B   
-209PB CL S$if levels in the broad peak 3500-4100 KEV are |n(1j{-15/2}){++1}     
+209PB cL S$if levels in the broad peak 3500-4100 keV are |n(1j{-15/2}){++1}     
 209PB  L 5000      50                                                           
 209PB  L 5880      50                                                           
 209PB  L 6320      50                                                           
@@ -1935,7 +1957,7 @@
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
 209PB c  Target {+208}Pb J|p(g.s.)=0+                                           
-209PB c  1987Fe04: E=376 MEV {+17}O beam was produced from the coupled tandem   
+209PB c  1987Fe04: E=376 MeV {+17}O beam was produced from the coupled tandem   
 209PB2c  cyclotron accelerators at the Holifield Heavy Ion Research Facility    
 209PB3c  (HHIRF). A self-supporting enriched target of {+208}Pb was used.       
 209PB4c  Reaction products were momentum analyzed by a broad-range spectrograph,
@@ -1951,17 +1973,17 @@
 209PB3cL See 1987Fe04 for additional values, deduced with other                 
 209PB4cL potentials, and for absolute values                                    
 209PB  L 0           9/2+                                       0.89            
-209PB CL S$if CONF=|n(2g{-9/2}){++1}                                            
+209PB cL S$if configuration=|n(2g{-9/2}){++1}                                   
 209PB  L 780         11/2+                                      0.62            
-209PB CL S$if CONF=|n(1i{-11/2}){++1}                                           
+209PB cL S$if configuration=|n(1i{-11/2}){++1}                                  
 209PB  L 1510                                                                   
-209PB CL E$unresolved doublet of 1420 and 1560. single-particle orbital         
+209PB cL E$unresolved doublet of 1420 and 1560. single-particle orbital         
 209PB2cL 1j{-15/2}+3d{-5/2} (1979Fr07)                                          
 209PB  L 2030                                                                   
-209PB CL E$from 1979Fr07, single-particle orbital 4s{-1/2}                      
+209PB cL E$from 1979Fr07, single-particle orbital 4s{-1/2}                      
 209PB  L 2490        7/2+                                       0.81            
-209PB CL E$2510 (2g{-7/2}+3d{-3/2}) from 1979Fr07                               
-209PB CL S$if CONF=|n(2g{-7/2}{++1}                                             
+209PB cL E$2510 (2g{-7/2}+3d{-3/2}) from 1979Fr07                               
+209PB cL S$if configuration=|n(2g{-7/2}{++1}                                    
 209PB  L 3070                                                                   
 209PB  L 4000                                                                   
                                                                                 
@@ -1981,18 +2003,18 @@
 209PB    208PB(20NE,19NE)              1990FO04                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
-209PB C  E=500, 600 MEV {+20}Ne beam was produced from the ^K500 superconducting
-209PB2C  cyclotron at Michigan State University. A 99.9% enriched 3.0 |mg/cm{+2}
-209PB3C  thick {+208}Pb target was used. Reaction products were momentum        
-209PB4C  analyzed with the ^S320 broad range magnetic spectrograph, FWHM=1-2    
-209PB5C  MEV. Measured |s(fragment E,|q). Deduced structure characteristics from
-209PB6C  DWBA analysis                                                          
-209PB C  The spectra consist of broad peaks at AP 1.5 MEV and AP 10 MEV.        
-209PB2C  On the basis of DWBA calculations, the authors suggest that the        
-209PB3C  main components in the peak at 1.5 MEV are the 11/2+ state at 779,     
-209PB4C  the 15/2- state at 1423, and possibly the 9/2+ ground state. The       
-209PB5C  authors suggest that the peak at 10 MEV is due mainly to neutron       
-209PB6C  transfer to high-spin orbitals such as 1k{-17/2}.                      
+209PB c  E=500, 600 MeV {+20}Ne beam was produced from the K500 superconducting 
+209PB2c  cyclotron at Michigan State University. A 99.9% enriched 3.0 |mg/cm{+2}
+209PB3c  thick {+208}Pb target was used. Reaction products were momentum        
+209PB4c  analyzed with the S320 broad range magnetic spectrograph, FWHM=1-2     
+209PB5c  MeV. Measured |s(fragment E,|q). Deduced structure characteristics from
+209PB6c  DWBA analysis                                                          
+209PB c  The spectra consist of broad peaks at |?1.5 MeV and |?10 MeV.          
+209PB2c  On the basis of DWBA calculations, the authors suggest that the        
+209PB3c  main components in the peak at 1.5 MeV are the 11/2+ state at 779,     
+209PB4c  the 15/2- state at 1423, and possibly the 9/2+ ground state. The       
+209PB5c  authors suggest that the peak at 10 MeV is due mainly to neutron       
+209PB6c  transfer to high-spin orbitals such as 1k{-17/2}.                      
                                                                                 
 209PB    208PB(58NI,57NI)              1987BE03                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -2003,15 +2025,15 @@
 209PB4c  backings. Reaction products were momentum analyzed with the HHIRF      
 209PB5c  broad-range magnetic spectrograph, FWHM=600 keV. Measured |s(|q). DWBA 
 209PB6c  analysis.                                                              
-209PB C  The spectrum is complex and is analyzed using a complete set of        
-209PB2C  bound and unbound orbitals. Included are the bound orbitals            
-209PB3C  2g{-9/2}, 1i{-11/2}, 1j{-15/2}, 3d{-5/2}, 2g{-7/2}, and the unbound    
-209PB4C  orbitals 3f, 1j{-13/2}, 2h, and 1k{-17/2}. The energy spectrum up to   
-209PB5C  10-15 MEV of excitation, and angular distributions for several selected
-209PB6C  excitation-energy intervals, are reasonably well described by          
-209PB7C  this approach. The authors suggest that the spectrum is dominated      
-209PB8C  by the transfer of neutrons from the valence shell of 58NI to          
-209PB9C  bound and unbound shells in 209PB.                                     
+209PB c  The spectrum is complex and is analyzed using a complete set of        
+209PB2c  bound and unbound orbitals. Included are the bound orbitals            
+209PB3c  2g{-9/2}, 1i{-11/2}, 1j{-15/2}, 3d{-5/2}, 2g{-7/2}, and the unbound    
+209PB4c  orbitals 3f, 1j{-13/2}, 2h, and 1k{-17/2}. The energy spectrum up to   
+209PB5c  10-15 MeV of excitation, and angular distributions for several selected
+209PB6c  excitation-energy intervals, are reasonably well described by          
+209PB7c  this approach. The authors suggest that the spectrum is dominated      
+209PB8c  by the transfer of neutrons from the valence shell of {+58}Ni to       
+209PB9c  bound and unbound shells in {+209}Pb.                                  
                                                                                 
 209PB    209BI(PI-,G)                  1974BA44                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -2020,38 +2042,39 @@
 209PB2c  Laboratory 184-inch cyclotron. Target was a metallic Bi plate. |g-rays 
 209PB3c  were detected in a 180|' pair-spectrometer. Measured photon spectrum.  
 209PB4c  Deduced levels, |g-width.                                              
-209PB C  Total radiative branching=0.98% 10. Radiative branching to             
-209PB2C  levels in region 0-4 MEV=0.0036% 18 (1974BA44)                         
+209PB c  Total radiative branching=0.98% {I10}. Radiative branching to          
+209PB2c  levels in region 0-4 MeV=0.0036% {I18} (1974Ba44)                      
 209PB  L 0.0                                                                    
 209PB  L 7.9E3      4                                                           
-209PB CL E$if PI- capture is in 4f orbital. E=8.5 MEV 4 if PI-                  
-209PB2CL capture is in 5g orbital                                               
-209PB CL $1974BA44 suggests this level is analog of possible giant quadrupole   
-209PB2CL resonance expected at AP 26.5 MEV in 209BI                             
-209PB CL $Radiative branching to 7900 level=0.047% 7                            
+209PB cL E$if |p{+-} capture is in 4f orbital. E=8.5 MeV {I4} if |p{+-}         
+209PB2cL capture is in 5g orbital                                               
+209PB cL $1974Ba44 suggests this level is analog of possible giant quadrupole   
+209PB2cL resonance expected at |?26.5 MeV in {+209}Bi                           
+209PB cL $Radiative branching to 7900 level=0.047% {I7}                         
 209PB  L 13E3       2                                                           
-209PB CL $Radiative branching to 13000 level=0.096% 16                          
+209PB cL $Radiative branching to 13000 level=0.096% {I16}                       
                                                                                 
 209PB    209BI(N,P)                    1984BR03                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
-209PB C  1984Br03: E=60 MEV neutron beam was produced by the 7LI(P,N) reaction  
-209PB2C  at the University of California, Davis. Protons were detected by |DE-E 
-209PB3C  telescopes of large-area plastic |DE and ^NaI E detectors, FWHM=500 keV
-209PB4C  at E{-p}=50 MeV. Measured |s(|q). Deduced analog isovector resonances. 
+209PB c  1984Br03: E=60 MeV neutron beam was produced by the {+7}Li(p,n)        
+209PB2c  reaction at the University of California, Davis. Protons were detected 
+209PB3c  by |DE-E telescopes of large-area plastic |DE and NaI E detectors,     
+209PB4c  FWHM=500 keV at E{-p}=50 MeV. Measured |s(|q). Deduced analog          
+209PBxc  isovector resonances.                                                  
 209PB c  Others:                                                                
 209PB c  1990Fr05: E=300-580 MeV. Measured |s(|q).                              
 209PB c  1990Ry01: E=14.3 MeV. Measured |s(|q).                                 
 209PB  L 8000      AP                                                           
 209PB2 L WIDTH=2 MEV                                                            
-209PB CL $Authors of 1984BR03 suggest this may be the analog of possible giant  
-209PB2CL isovector quadrupole resonance at AP 26 MEV in 209BI or possibly       
-209PB3CL a 2h\|`|w-type transition                                              
+209PB cL $Authors of 1984Br03 suggest this may be the analog of possible giant  
+209PB2cL isovector quadrupole resonance at |?26 MeV in {+209}Bi or possibly     
+209PB3cL a 2h\|`|w-type transition                                              
 209PB  L 15000     AP                                  0                        
-209PB CL $WIDTH=2 to 4 MEV                                                      
-209PB CL $Authors of 1984BR03 suggest this may be the analog of possible giant  
-209PB2CL isovector monopole resonance predicted at AP 30 MEV in 209BI and assign
-209PB3CL L=0                                                                    
+209PB cL $|G=2 to 4 MeV                                                         
+209PB cL $Authors of 1984Br03 suggest this may be the analog of possible giant  
+209PB2cL isovector monopole resonance predicted at |?30 MeV in {+209}Bi and     
+209PB3cL assign L=0                                                             
                                                                                 
 209PB    210PB(P,D)                    1971IG01                  15NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -2063,38 +2086,38 @@
 209PB4c  momentum analyzed with an Elbek-type magnetic spectrograph (FWHM=14    
 209PB5c  keV) and detected in a CsI(Tl) scintillator. Measure |s(|q). Deduced   
 209PB6c  levels, J|p, L, spectroscopic factors from DWBA analysis.              
-209PB CL E$From 1971IG01                                                        
-209PB CL L$Values for strong levels at 2741, 3077, 3659, and 4222               
-209PB2CL determined from DWBA fits (1971IG01). Shape of SIGMA(THETA) for these  
-209PB3CL levels used to assign other L values                                   
-209PB CL S$Values for the single-particle states (5 lowest levels plus          
-209PB2CL 2499 and 2547 levels) have been calculated using local zero-range DWBA 
-209PB3CL with normalization factor 2.29 and neutron parameters radius=1.19 FM,  
-209PB4CL diffuseness=0.75 FM, and spin-orbit coupling strength=20.5. Neutron    
-209PB5CL well depth chosen based on separation energy approximation. Values for 
-209PB6CL the other levels have been obtained under the assumption that the      
-209PB7CL 2152 level has the same spectroscopic factor as the 207PB g.s..        
-209PB8CL 1971IG01 makes the following further assumptions: 1) the 2152 level    
-209PB9CL contains all the p{-1/2} strength; 2) the three lowest L=3 levels have 
-209PBACL J=5/2, the 2873 level has J=5/2 or 7/2, and the other L=3 levels       
-209PBBCL have J=7/2; 3) the L=6 levels have J=13/2 (1971IG01)                   
+209PB cL E$From 1971Ig01                                                        
+209PB cL L$Values for strong levels at 2741, 3077, 3659, and 4222               
+209PB2cL determined from DWBA fits (1971Ig01). Shape of |s(|q) for these        
+209PB3cL levels used to assign other L values                                   
+209PB cL S$Values for the single-particle states (5 lowest levels plus          
+209PB2cL 2499 and 2547 levels) have been calculated using local zero-range DWBA 
+209PB3cL with normalization factor 2.29 and neutron parameters radius=1.19 fm,  
+209PB4cL diffuseness=0.75 fm, and spin-orbit coupling strength=20.5. Neutron    
+209PB5cL well depth chosen based on separation energy approximation. Values for 
+209PB6cL the other levels have been obtained under the assumption that the      
+209PB7cL 2152 level has the same spectroscopic factor as the {+207}Pb g.s..     
+209PB8cL 1971Ig01 makes the following further assumptions: 1) the 2152 level    
+209PB9cL contains all the p{-1/2} strength; 2) the three lowest L=3 levels have 
+209PBAcL J=5/2, the 2873 level has J=5/2 or 7/2, and the other L=3 levels       
+209PBBcL have J=7/2; 3) the L=6 levels have J=13/2 (1971Ig01)                   
 209PB  L 0.0                                                     1.34           
-209PB CL S$for CONF=|n(2g{-9/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 782        5                                            0.39           
-209PB CL S$for CONF=|n(1i{-11/2}){++1}                                          
+209PB cL S$for configuration=|n(1i{-11/2}){++1}                                 
 209PB  L 1426       5                                            0.42           
-209PB CL S$for CONF=|n(1j{-15/2}){++1}                                          
+209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 1571       5                                            0.02           
-209PB CL S$for CONF=|n(3d{-5/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-5/2}){++1}                                  
 209PB  L 2035       5                                            0.003          
-209PB CL S$for CONF=|n(4s{-1/2}){++1}                                           
+209PB cL S$for configuration=|n(4s{-1/2}){++1}                                  
 209PB  L 2152       5                                   1        2.15           
 209PB  L 2320       5                                   1        0.50           
 209PB  L 2463       5                                   3        0.61           
 209PB  L 2499       5                                            0.04           
-209PB CL S$for CONF=|n(2g{-7/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-7/2}){++1}                                  
 209PB  L 2547       5                                            0.007          
-209PB CL S$for CONF=|n(3d{-3/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-3/2}){++1}                                  
 209PB  L 2563       5                                   3        0.02           
 209PB  L 2584       5                                                           
 209PB  L 2741       5                                   3        4.76           
@@ -2102,18 +2125,18 @@
 209PB  L 2906       5                                   1        0.20           
 209PB  L 3031       5                                   1        0.01           
 209PB  L 3077       5                                   1        2.62           
-209PB CL L$authors' parentheses around this L value in their                    
-209PB2CL Table vi is apparently a misprint. See authors' Fig. 6 and the text    
-209PB3CL (1971IG01)                                                             
+209PB cL L$authors' parentheses around this L value in their                    
+209PB2cL Table vi is apparently a misprint. See authors' Fig. 6 and the text    
+209PB3cL (1971Ig01)                                                             
 209PB  L 3499       5                                   3        0.16           
 209PB  L 3524       5                                  (1)       0.03           
 209PB  L 3562       5                                  (1)       0.02           
 209PB  L 3637       5                                  (1)       0.11           
 209PB  L 3659       5                                   6        11.8           
 209PB  L 3751       5                                  5,6       0.14           
-209PB CL S$for L=6                                                              
+209PB cL S$for L=6                                                              
 209PB  L 3811       5                                  5,6       0.32           
-209PB CL S$for L=6                                                              
+209PB cL S$for L=6                                                              
 209PB  L 3831       5                                  (1)       0.04           
 209PB  L 3906       6                                   3        0.11           
 209PB  L 3937       5                                   6        0.92           
@@ -2154,24 +2177,25 @@
 209PB    223RA 14C DECAY               1989BR34,1995HO11,1990HU0715NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
 209PB2 H CUT=30-Sep-2013$                                                       
-209PB C  1989Br34: 223RA activity from a thin and intense 227TH source.         
-209PB2C  Measured 14C energies and intensities. Charged particles were detected 
-209PB3C  by a semiconductor, FWHM=110 KEV for 14C, FWHM=16-17 KEV for |a        
-209PB4C  particles. The energy scale was calibrated with a 14C beam scattered on
-209PB5C  a gold target and measured at THETA=30 DEG, which has the same energy  
-209PB6C  as that of the 14C emitted by 223RA.                                   
-209PB C  1995HO11: 223RA source was produced from the ^ISOLDE mass-separator.   
-209PB2C  Charged particles were detected by a Si detector. Measured             
-209PB3C  |s. Deduced levels.                                                    
-209PB C  1990Hu07 and 1990Hu02 have interpreted 14C emission in terms of a      
-209PB2C  cluster formation mechanism, and calculated hindrance factors for the  
-209PB3C  14C groups that populate the GS and some low-lying excited levels in   
-209PB4C  209PB. The low hindrance factors of 3.9 and 4.6 for the 14C groups that
-209PB5C  populate the 779- (CONF=|n(1i{-11/2}){++1}) and 1423-KEV               
-209PB6C  (CONF=|n(1j{-15/2}){++1}) levels in 209PB, respectively, are consistent
-209PB7C  with the assignment of 3/2+(-0.1,0.6) (3/2[631], 3/2[761]) to 223RA GS.
-209PB8C  The NILSSON orbitals involved in this single-particle configuration    
-209PB9C  also originate from the 1i{-11/2} and 1j{-15/2} spherical shells.      
+209PB c  1989Br34: {+223}Ra activity from a thin and intense {+227}Th source.   
+209PB2c  Measured {+14}C energies and intensities. Charged particles were       
+209PB3c  detected by a semiconductor, FWHM=110 keV for {+14}C, FWHM=16-17 keV   
+209PB4c  for |a particles. The energy scale was calibrated with a {+14}C beam   
+209PB5c  scattered on a gold target and measured at |q=30|', which has the same 
+209PB6c  energy as that of the {+14}C emitted by {+223}Ra.                      
+209PB c  1995Ho11: {+223}Ra source was produced from the ISOLDE mass-separator. 
+209PB2c  Charged particles were detected by a Si detector. Measured             
+209PB3c  |s. Deduced levels.                                                    
+209PB c  1990Hu07 and 1990Hu02 have interpreted {+14}C emission in terms of a   
+209PB2c  cluster formation mechanism, and calculated hindrance factors for the  
+209PB3c  {+14}C groups that populate the g.s. and some low-lying excited levels 
+209PB4c  in {+209}Pb. The low hindrance factors of 3.9 and 4.6 for the {+14}C   
+209PB5c  groups that populate the 779- (configuration=|n(1i{-11/2}){++1}) and   
+209PB6c  1423-keV (configuration=|n(1j{-15/2}){++1}) levels in {+209}Pb,        
+209PB7c  respectively, are consistent with the assignment of 3/2+(-0.1,0.6)     
+209PB8c  (3/2[631], 3/2[761]) to {+223}Ra g.s.. The Nilsson orbitals involved   
+209PB9c  in this single-particle configuration also originate from the          
+209PBxc  1i{-11/2} and 1j{-15/2} spherical shells.                              
 209PB c  Others: 1992Ar02, 1991Ho15, 1990We01, 1985Al28, 1985Ku24, 1985Pr01,    
 209PB2c  1984Al34, 1984Ga38, 1984Ro30                                           
 209PB cL E$Rounded-off values from Adopted Levels                               
@@ -2182,17 +2206,17 @@
 223RA2DP {+14}C decay of {+223}Ra (1995Ho11).                                   
 223RA cP QP$deduced from masses in 2012Wa38 (evaluators)                        
 209PB  N                       7.7E-10 13                                       
-209PB CN BR$Unweighted average of 8.9E-8 % {I4} (1995Ho11) and 6.4E-8 % {I4}    
-209PB2CN (1989Br34).                                                            
+209PB cN BR$Unweighted average of 8.9|*10{+-8} % {i4} (1995Ho11) and            
+209PB2cN 6.4|*10{+-8} % {i4} (1989Br34).                                        
 209PB  L 0.0           9/2+                                                     
-209PB CL $E(14C)=29.8 MEV 2 (1985KU24), I(14C)=15 3 (1989BR34), HF(14C)=583     
-209PB2CL (1990HU07). Other: I(14C)=18 (1995HO11)                                
+209PB cL $E({+14}C)=29.8 MeV {I2} (1985Ku24), I({+14}C)=15 {I3} (1989Br34),     
+209PB2cL HF({+14}C)=583 (1990Hu07). Other: I({+14}C)=18 (1995Ho11)              
 209PB  L 779           11/2+                                                    
-209PB CL E$from 1989BR34.                                                       
-209PB CL $I(14C)=81 6 (1989BR34), HF(14C)=3.9 (1990HU07). Other: I(14C)=82      
-209PB2CL (1995HO11)                                                             
+209PB cL E$from 1989Br34.                                                       
+209PB cL $I({+14}C)=81 {I6} (1989Br34), HF({+14}C)=3.9 (1990Hu07). Other:       
+209PB2cL I({+14}C)=82 (1995Ho11)                                                
 209PB  L 1423          15/2-                                                    
-209PB CL $I(14C)=4.0 (1989BR34), HF(14C)=4.6 (1990HU07)                         
+209PB cL $I({+14}C)=4.0 (1989Br34), HF({+14}C)=4.6 (1990Hu07)                   
 209PB  L 1567          5/2+                                                     
 209PB  L 2032          1/2+                                                     
                                                                                 
@@ -2218,9 +2242,10 @@
 209PB c  Other: 1962Er01 (E=7.5 MeV)                                            
 209PB cL E$Values for levels below E=4660 are from weighted average of 1971Fl06 
 209PB2cL and 1968Bj03. Others are from 1971Fl06.                                
-209PB CL L$From 1971Fl06, except where noted otherwise, based on DWBA           
-209PB2CL fits and comparison with 208PB(T,P) states of known spin in 210PB.     
-209PB CL L(A)$From 1986Da15 based on DWBA fits                                  
+209PB cL L$From 1971Fl06, except where noted otherwise, based on DWBA           
+209PB2cL fits and comparison with {+208}Pb(t,p) states of known spin in         
+209PBxcL {+210}Pb.                                                              
+209PB cL L(A)$From 1986Da15 based on DWBA fits                                  
 209PB  L 0.0                                            5                   A   
 209PB  L 779        5                                   5                   A   
 209PB  L 1425       5                                   8                   A   
@@ -2334,9 +2359,10 @@
 209PB c  Other: 1962Er01 (E=7.5 MeV)                                            
 209PB cL E$Values for levels below E=4660 are from weighted average of 1971Fl06 
 209PB2cL and 1968Bj03. Others are from 1971Fl06.                                
-209PB CL L$From 1971Fl06, except where noted otherwise, based on DWBA           
-209PB2CL fits and comparison with 208PB(T,P) states of known spin in 210PB.     
-209PB CL L(A)$From 1986Da15 based on DWBA fits                                  
+209PB cL L$From 1971Fl06, except where noted otherwise, based on DWBA           
+209PB2cL fits and comparison with {+208}Pb(t,p) states of known spin in         
+209PBxcL {+210}Pb.                                                              
+209PB cL L(A)$From 1986Da15 based on DWBA fits                                  
 209PB  L 0.0                                            5                   A   
 209PB  L 779        5                                   5                   A   
 209PB  L 1425       5                                   8                   A   
@@ -2471,16 +2497,16 @@
 209PB2c  Electron Linear Accelerator (ORELA). Target was 45.71 g/cm{+2} {+208}Pb
 209PB3c  (72.4% enriched). Measured |s(E{-n}). Deduced levels, J|p, L, widths   
 209PB4c  from R-Matrix analysis.                                                
-209PB C  Other: 1967GI13 (E=70, 77 keV), 1961Ne16 (E<55 keV),                   
-209PB2C  1973Mu14 (E=80-1900 keV)                                               
-209PB C  The neutron resonances are given explicitly here since several         
-209PB2C  of the charged particle reactions report peaks above the neutron       
-209PB3C  separation energy. S(n)=3937.4 13, and the resonance energies          
-209PB4C  are given in lab coordinates                                           
+209PB c  Other: 1967Gi13 (E=70, 77 keV), 1961Ne16 (E<55 keV),                   
+209PB2c  1973Mu14 (E=80-1900 keV)                                               
+209PB c  The neutron resonances are given explicitly here since several         
+209PB2c  of the charged particle reactions report peaks above the neutron       
+209PB3c  separation energy. S(n)=3937.4 {I13}, and the resonance energies       
+209PB4c  are given in lab coordinates                                           
 209PB cL J,L$From R-matrix fits to experimental cross sections in 1986Ho19.     
 209PB2cL J|p given in parentheses are assumed by authors for the extraction of  
 209PB3cL neutron widths.                                                        
-209PB cL S$LABEL=|G{-n}(eV)                                                     
+209PB CL S$LABEL=|G{-n}(eV)                                                     
 209PB  L SN+47.26   2                                  (2)      0.02      1     
 209PB  L SN+71.21   2 3/2-                              1       101       5     
 209PB  L SN+78.25   2 3/2-                              1       958       10    
@@ -2562,25 +2588,25 @@
 209PB2c  region.                                                                
 209PB c  Others: 2010Se03, 2008Re07, 2004Ra29, 2003Be49, 1971Be38, 1971Dr07,    
 209PB2c  1967Cs01.                                                              
-209PB C  1972Be46 studied SIGMA(E) for transitions to bound                     
-209PB2C  single-particle states of 209PB (unresolved). Energy                   
-209PB3C  of giant dipole state found to be                                      
-209PB4C  13.6 MEV 5 (from decay to 2g{-9/2}), 13.7 MEV 5 (from decay to         
-209PB5C  1i{-11/2}), 13.8 MEV 5 (from decay to 1j{-15/2}+3d{-5/2}), and 13.7 MEV
-209PB6C  5 (from decay to 2g{-7/2}+3d{-3/2})                                    
-209PB C  1981Dr08 measured fore-aft asymmetry (ratio of difference              
-209PB2C  to sum of yields at 55 DEG and 125 DEG). From a comparison of this     
-209PB3C  asymmetry with theory, they suggest that the E2 giant isoscalar        
-209PB4C  resonance is centered within 1 MEV of 23.5 MEV                         
-209PB C  1982Jo01 looked for an asymmetry in the yield around 90 DEG            
-209PB2C  as evidence for possible excitation of isoscalar E2 and M1 giant       
-209PB3C  resonances. No asymmetry was seen.                                     
-209PB C  1982Ki05 measured G(THETA) for the transitions to the GS               
-209PB2C  and first excited states. These exhaust 0.39% and 0.13%,               
-209PB3C  respectively, of the classical dipole sum rule between                 
-209PB4C  E(exc)=10.9 and 16.9 MEV                                               
+209PB c  1972Be46 studied |s(E) for transitions to bound                        
+209PB2c  single-particle states of {+209}Pb (unresolved). Energy                
+209PB3c  of giant dipole state found to be                                      
+209PB4c  13.6 MeV {I5} (from decay to 2g{-9/2}), 13.7 MeV {I5} (from decay to   
+209PB5c  1i{-11/2}), 13.8 MeV {I5} (from decay to 1j{-15/2}+3d{-5/2}), and 13.7 
+209PB6c  MeV 5 (from decay to 2g{-7/2}+3d{-3/2})                                
+209PB c  1981Dr08 measured fore-aft asymmetry (ratio of difference              
+209PB2c  to sum of yields at 55|' and 125|'). From a comparison of this         
+209PB3c  asymmetry with theory, they suggest that the E2 giant isoscalar        
+209PB4c  resonance is centered within 1 MeV of 23.5 MeV                         
+209PB c  1982Jo01 looked for an asymmetry in the yield around 90|'              
+209PB2c  as evidence for possible excitation of isoscalar E2 and M1 giant       
+209PB3c  resonances. No asymmetry was seen.                                     
+209PB c  1982Ki05 measured |g(|q) for the transitions to the g.s.               
+209PB2c  and first excited states. These exhaust 0.39% and 0.13%,               
+209PB3c  respectively, of the classical dipole sum rule between                 
+209PB4c  E(exc)=10.9 and 16.9 MeV                                               
 209PB  L 13.7E3    5                                                            
-209PB CL E$ from 1972BE46                                                       
+209PB cL E$from 1972Be46                                                        
                                                                                 
 209PB    208PB(D,P), (POL D,P)         1974KO20,1973VI06,1978BA1315NDS    201506
 209PB  H TYP=FUL$AUT=J. CHEN {+#} AND F.G. KONDEV$CIT=NDS 126, 373 (2015)$      
@@ -2647,132 +2673,143 @@
 209PB c  2001Li41: E=8 MeV. Measured |s(|q).                                    
 209PB c  Others: 1962Er01, 1962Mu05, 1967Mu16, 1968Be07, 1970HeZI, 1973LuZN,    
 209PB2c  1977JaZP, 1977Ma04, 2005Ya02, 2010Pa39                                 
-209PB C  1978Ba13 measured tensor analyzing powers for the GS, 1565, and        
-209PB2C  2033 levels. They confirm the J dependence of these analyzing          
-209PB3C  powers. See also 1985MuZX                                              
-209PB C                                                                         
-209PB C  Summary of strengths: 1969Je01 and 1969Va02 give more than one         
-209PB2C  set of C2S values corresponding to different choices of optical-model  
-209PB3C  parameters. For each of these authors, the compilers have              
-209PB4C  chosen the set such that the C2S values are from a zero-range, local   
-209PB5C  DWBA calculation with neutron parameters radius=1.20-1.25 FM,          
-209PB6C  diffuseness=0.60-0.65, spin-orbit coupling=25-32, and deuteron         
-209PB7C  well depth and radius AP 100 MEV and AP 1.15 FM, respectively. This    
-209PB8C  choice of parameters is consistent with that used by the other authors 
-209PB9C  and puts all the C2S values on roughly the same footing. 1977St33      
-209PBAC  extract asymptotic normalization factors for the levels given in       
-209PBBC  the table below. The authors point out that these factors are less     
-209PBCC  sensitive than are the C2S to the choice of optical model              
-209PBDC  parameters for the bound neutron                                       
-209PBEC                                                                         
-209PB T                                         C2S                             
-209PB2T             ----------------------------------------------------------  
-209PB3T              GS      779     1424    1565     2033     2492     2537    
-209PB4T             2g9/2   1i11/2   1j15/2   3d5/2    4s1/2    2g7/2    3d3/2  
-209PB5T             -----   ------   ------   ------   ------   ------   -----  
-209PB6T  1967Do02   0.88     1.52     1.38     1.06     0.97     1.04     0.99  
-209PB7T  1967Mu16&  0.77     0.78     0.79     1.05     0.90     1.08     1.07  
-209PB8T  1968Cr04   0.99                       1.10     1.05     0.96     1.00  
-209PB9T  1969El02   0.78     0.96     0.53     0.88     0.88     0.78     0.88  
-209PBAT  1969Je01#  0.66     0.75     0.71     0.62     0.70     0.81     0.88  
-209PBBT  1969Va02   1.08                       1.13     1.00     1.22|:         
-209PBCT  1973Ca04   0.91     1.2      0.66     0.89     0.91     1.1      0.97  
-209PBDT  1974Ko20   0.83     0.86     0.58     0.98     0.98     1.05     1.07  
-209PBDT  1977St33   1.21     1.57     1.19     1.08     1.04     1.27     1.11  
-209PBET  1987Ro20@  0.8      0.9      0.53     0.85     0.8      0.9      0.74  
-209PBGT  & for E{-t}=20.3 MeV.See 1977Ma04 for a reanalysis of the data of these
-209PB+T  authors                                                                
-209PBHT  # See 1977Ma04 for a reanalysis of the 24.8-MEV data of these authors  
-209PBIT  @ Reanalysis of data of 1974Ko20 using a formalism that includes       
-209PB+T   breakup of the deuteron                                               
-209PBKT  |: Value for unresolved 2492+2537 levels                               
-209PB CL E$From 1974Ko20, unless otherwise noted.                               
+209PB c  1978Ba13 measured tensor analyzing powers for the g.s., 1565, and      
+209PB2c  2033 levels. They confirm the J dependence of these analyzing          
+209PB3c  powers. See also 1985MuZX                                              
+209PB c                                                                         
+209PB c  Summary of strengths: 1969Je01 and 1969Va02 give more than one         
+209PB2c  set of C{+2}S values corresponding to different choices of             
+209PB3c  optical-model parameters. For each of these authors, the compilers have
+209PB4c  chosen the set such that the C{+2}S values are from a zero-range, local
+209PB5c  DWBA calculation with neutron parameters radius=1.20-1.25 fm,          
+209PB6c  diffuseness=0.60-0.65, spin-orbit coupling=25-32, and deuteron         
+209PB7c  well depth and radius |?100 MeV and |?1.15 fm, respectively. This      
+209PB8c  choice of parameters is consistent with that used by the other authors 
+209PB9c  and puts all the C{+2}S values on roughly the same footing. 1977St33   
+209PBAc  extract asymptotic normalization factors for the levels given in       
+209PBBc  the table below. The authors point out that these factors are less     
+209PBCc  sensitive than are the C{+2}S to the choice of optical model           
+209PBDc  parameters for the bound neutron                                       
+209PBEc                                                                         
+209PB t                                         C{+2}S                          
+209PB2t             ----------------------------------------------------------  
+209PB3t              g.s.      779     1424    1565     2033     2492     2537  
+209PB4t             2g9/2   1i11/2   1j15/2   3d5/2    4s1/2    2g7/2    3d3/2  
+209PB5t             -----   ------   ------   ------   ------   ------   -----  
+209PB6t  1967Do02   0.88     1.52     1.38     1.06     0.97     1.04     0.99  
+209PB7t  1967Mu16&  0.77     0.78     0.79     1.05     0.90     1.08     1.07  
+209PB8t  1968Cr04   0.99                       1.10     1.05     0.96     1.00  
+209PB9t  1969El02   0.78     0.96     0.53     0.88     0.88     0.78     0.88  
+209PBAt  1969Je01#  0.66     0.75     0.71     0.62     0.70     0.81     0.88  
+209PBBt  1969Va02   1.08                       1.13     1.00     1.22|:         
+209PBCt  1973Ca04   0.91     1.2      0.66     0.89     0.91     1.1      0.97  
+209PBDt  1974Ko20   0.83     0.86     0.58     0.98     0.98     1.05     1.07  
+209PBDt  1977St33   1.21     1.57     1.19     1.08     1.04     1.27     1.11  
+209PBEt  1987Ro20@  0.8      0.9      0.53     0.85     0.8      0.9      0.74  
+209PBGt  & for E{-t}=20.3 MeV.See 1977Ma04 for a reanalysis of the data of these
+209PB+t  authors                                                                
+209PBHt  # See 1977Ma04 for a reanalysis of the 24.8-MeV data of these authors  
+209PBIt  @ Reanalysis of data of 1974Ko20 using a formalism that includes       
+209PB+t   breakup of the deuteron                                               
+209PBKt  |: Value for unresolved 2492+2537 levels                               
+209PB cL E$From 1974Ko20, unless otherwise noted.                               
 209PB cL J$From L+1/2 or L-1/2 transfers from analyzing power fits to           
 209PB2cL measured cross sections (1973Vi06, 1978Ba13).                          
-209PB CL L$From 1974Ko20, based on DWBA analysis. Except for the single-particle
-209PB2CL states, L(n)=2 cannot be distinguished from L(n)=3, nor can L(n)=4 be  
-209PB3CL distinguished from L(n)=5. For some levels the L(n) ambiguities can be 
-209PB4CL removed by comparison with L(T,P) or L(n) in (P,D). 1974Ko20 point out 
-209PB5CL that, for the two-particle one-hole states below AP 4 MEV, only        
-209PB6CL negative-parity states are expected (except for the CONF=\             
-209PB7CL |n(1i{-13/2}){+-1} state) so that L(n)=odd                             
-209PB cL S$LABEL=C{+2}S                                                         
-209PB CL S$From 1974Ko20, S=(1/(2J+1))(|s(|q){+exp}/|s(|q){+DWBA})/N, calculated
-209PB2CL using local zero-range DWBA with normalization factor 1.5 and neutron  
-209PB3CL parameters radius=1.23 FM, diffuseness=0.65 FM, and spin-orbit coupling
-209PB4CL strength=25. The neutron well depth was chosen based on the            
-209PB5CL separation-energy approximation. The authors also quote strengths based
-209PB6CL on a deuteron breakup potential                                        
-209PB CL S(A)$If CONF=|n(2h{-11/2}){++1}                                        
-209PB CL S(B)$If CONF=|n(1h{-9/2}){+-1}                                         
-209PB CL S(C)$If CONF=|n(1j{-15/2}){++1}                                        
-209PB CL S(D)$If CONF=|n(3f{-7/2}){++1}                                         
+209PB cL L$From 1974Ko20, based on DWBA analysis. Except for the single-particle
+209PB2cL states, L(n)=2 cannot be distinguished from L(n)=3, nor can L(n)=4 be  
+209PB3cL distinguished from L(n)=5. For some levels the L(n) ambiguities can be 
+209PB4cL removed by comparison with L(t,p) or L(n) in (p,d). 1974Ko20 point out 
+209PB5cL that, for the two-particle one-hole states below |?4 MeV, only         
+209PB6cL negative-parity states are expected (except for the configuration=     
+209PB7cL |n(1i{-13/2}){+-1} state) so that L(n)=odd                             
+209PB CL S$LABEL=C{+2}S                                                         
+209PB cL S$From 1974Ko20, S=(1/(2J+1))(|s(|q){+exp}/|s(|q){+DWBA})/n, calculated
+209PB2cL using local zero-range DWBA with normalization factor 1.5 and neutron  
+209PB3cL parameters radius=1.23 fm, diffuseness=0.65 fm, and spin-orbit coupling
+209PB4cL strength=25. The neutron well depth was chosen based on the            
+209PB5cL separation-energy approximation. The authors also quote strengths based
+209PB6cL on a deuteron breakup potential                                        
+209PB cL S(A)$If configuration=|n(2h{-11/2}){++1}                               
+209PB cL S(B)$If configuration=|n(1h{-9/2}){+-1}                                
+209PB cL S(C)$If configuration=|n(1j{-15/2}){++1}                               
+209PB cL S(D)$If configuration=|n(3f{-7/2}){++1}                                
 209PB  L 0.0          9/2+                              4        0.83           
-209PB CL S$for CONF=|n(2g{-9/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-9/2}){++1}                                  
 209PB  L 779        5 11/2+                             6        0.86           
-209PB CL S$for CONF=|n(1i{-11/2}){++1}                                          
+209PB cL S$for configuration=|n(1i{-11/2}){++1}                                 
 209PB  L 1424       5 15/2-                             7        0.58           
-209PB CL S$for CONF=|n(1j{-15/2}){++1}                                          
+209PB cL S$for configuration=|n(1j{-15/2}){++1}                                 
 209PB  L 1565       5 5/2+                              2        0.98           
-209PB CL S$for CONF=|n(3d{-5/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-5/2}){++1}                                  
 209PB  L 2033       5 1/2+                              0        0.98           
-209PB CL S$for CONF=|n(4s{-1/2}){++1}                                           
+209PB cL S$for configuration=|n(4s{-1/2}){++1}                                  
 209PB  L 2152       5                                   1                       
-209PB CL S$0.0067 if CONF=|n(3p{-1/2}){+-1}, 0.0036 if |n(4p{-1/2}){++1}        
+209PB cL S$0.0067 if configuration=|n(3p{-1/2}){+-1}, 0.0036 if                 
+209PBxcL |n(4p{-1/2}){++1}                                                      
 209PB  L 2319       5                                   1                       
 209PB cL E$2310 {I5} (1969Je01)                                                 
-209PB CL S$0.0074 if CONF=|n(3p{-3/2}){+-1}, 0.0045 if |n(4p{-3/2}){++1}        
+209PB cL S$0.0074 if configuration=|n(3p{-3/2}){+-1}, 0.0045 if                 
+209PBxcL |n(4p{-3/2}){++1}                                                      
 209PB  L 2424       5                                                          ?
 209PB  L 2461       5                                  (2,3)                    
-209PB CL S$0.0012 if CONF=|n(2f{-5/2}){+-1}, 0.0013 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0012 if configuration=|n(2f{-5/2}){+-1}, 0.0013 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 2492       5                                   4        1.05           
-209PB CL S$for CONF=|n(2g{-7/2}){++1}                                           
+209PB cL S$for configuration=|n(2g{-7/2}){++1}                                  
 209PB  L 2537       5                                   2        1.09           
-209PB CL S$for CONF=|n(3d{-3/2}){++1}                                           
+209PB cL S$for configuration=|n(3d{-3/2}){++1}                                  
 209PB  L 2592       5                                   4,5      0.0185     A   
-209PB CL J$magnitude of SIGMA(THETA) is reproduced by a distorted               
-209PB2CL wave calculation for configuration h{-11/2}, but the shape is not      
-209PB3CL well reproduced (1969Ha13 as reported by 1969El02)                     
+209PB cL J$magnitude of |s(|q) is reproduced by a distorted                     
+209PB2cL wave calculation for configuration h{-11/2}, but the shape is not      
+209PB3cL well reproduced (1969Ha13 as reported by 1969El02)                     
 209PB  L 2738       5                                   2,3                     
-209PB CL S$0.0027 if CONF=|n(2f{-5/2}){+-1}, 0.0005 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0027 if configuration=|n(2f{-5/2}){+-1}, 0.0005 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 2866       5                                  (2,3)                    
-209PB CL S$0.0010 if CONF=|n(2f{-5/2}){+-1}, 0.0002 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0010 if configuration=|n(2f{-5/2}){+-1}, 0.0002 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 3026       5                                   4,5      0.0090     B   
 209PB  L 3052       5                                   7        0.070      C   
 209PB  L 3075       5                                   1                       
-209PB CL S$0.0021 if CONF=|n(3p{-3/2}){+-1}, 0.0012 if |n(4p{-3/2}){++1}        
+209PB cL S$0.0021 if configuration=|n(3p{-3/2}){+-1}, 0.0012 if                 
+209PBxcL |n(4p{-3/2}){++1}                                                      
 209PB  L 3203       5                                   2,3                     
-209PB CL S$0.0012 if CONF=|n(2f{-7/2}){+-1}, 0.0007 if |n(3f{-7/2}){++1}        
+209PB cL S$0.0012 if configuration=|n(2f{-7/2}){+-1}, 0.0007 if                 
+209PBxcL |n(3f{-7/2}){++1}                                                      
 209PB  L 3309       5                                   4,5      0.0050     A   
 209PB  L 3365       5                                   4,5      0.0087     A   
 209PB  L 3389       5                                                           
 209PB  L 3414       5                                                           
 209PB  L 3430       5                                                           
 209PB  L 3490       5                                   2,3                     
-209PB CL S$0.0017 if CONF=|n(2f{-7/2}){+-1}, 0.0010 if |n(3f{-7/2}){++1}        
+209PB cL S$0.0017 if configuration=|n(2f{-7/2}){+-1}, 0.0010 if                 
+209PBxcL |n(3f{-7/2}){++1}                                                      
 209PB  L 3556       5                                   7        0.032      C   
 209PB  L 3567      10                                                           
 209PB cL E$from 1969Je01                                                        
 209PB  L 3615       5                                                           
 209PB  L 3656       5                                   2,3                     
-209PB CL S$0.0070 if CONF=|n(2f{-5/2}){+-1}, 0.0044 if |n(3f{-5/2}){++1}        
+209PB cL S$0.0070 if configuration=|n(2f{-5/2}){+-1}, 0.0044 if                 
+209PBxcL |n(3f{-5/2}){++1}                                                      
 209PB  L 3681       5                                   (1)                     
-209PB CL S$0.0048 if CONF=|n(3p{-1/2}){+-1}, 0.0029 if |n(4p{-1/2}){++1}        
+209PB cL S$0.0048 if configuration=|n(3p{-1/2}){+-1}, 0.0029 if                 
+209PBxcL |n(4p{-1/2}){++1}                                                      
 209PB  L 3716       5                                   7        0.032      C   
 209PB  L 3904       5                                   (2,3)    0.0113     D   
 209PB  L 3917      20                                                           
 209PB cL E$from 1969Je01                                                        
 209PB  L 3947       5                                                           
 209PB cL E$3955 {I20} (1969Je01)                                                
-209PB CL L,S$fit by authors to L=3 with S=0.0161 for CONF=|n(3f{-7/2}){++1};    
-209PB2CL however, this peak is a doublet in (D,PG)                              
+209PB cL L,S$fit by authors to L=3 with S=0.0161 for                            
+209PB2cL configuration=|n(3f{-7/2}){++1}; however, this peak is a doublet in    
+209PBxcL (d,p|g)                                                                
 209PB  L 3985       5                                   (2,3)    0.0178     D   
 209PB  L 4008       5                                   (2,3)    0.0070     D   
 209PB cL E$4000 {I20} (1969Je01)                                                
 209PB  L 4022       5                                   (2,3)    0.0038     D   
 209PB  L 4075       5                                   (2,3)    0.0030     D   
 209PB  L 4096       5                                   (2,3)    0.012          
-209PB CL S$if CONF=|n(3d{-5/2}){++1}                                            
+209PB cL S$if configuration=|n(3d{-5/2}){++1}                                   
 209PB  L 4112       5                                   (2,3)    0.0125     D   
 209PB cL E$4123 {I20} (1969Je01)                                                
 209PB  L 4137       5                                   (2,3)    0.0078     D   
@@ -2784,13 +2821,13 @@
 209PB  L 4239      10                                                          ?
 209PB  L 4295       5                                   (0,1)    0.093          
 209PB cL E$4298 {I5} (1969El02), 4304 {I20} (1969Je01)                          
-209PB CL S$CONF=|n(4p{-3/2}){++1}                                               
+209PB cL S$configuration=|n(4p{-3/2}){++1}                                      
 209PB  L 4348       5                                                           
 209PB  L 4380       5                                                           
 209PB  L 4430       9                                                           
 209PB cL E$4415 {I20} (1969Je01)                                                
 209PB  L 4464       7                                   (0,1)    0.109          
-209PB CL S$CONF=|n(4s{-1/2}){++1}                                               
+209PB cL S$configuration=|n(4s{-1/2}){++1}                                      
 209PB  L 4502      10                                                           
 209PB  L 4530      10                                                           
 209PB  L 4552      10                                                           
@@ -2848,26 +2885,28 @@
 209PB4c  with a Q3D magnetic spectrograph and detected in a helical cathode     
 209PB5c  proportional counter, FWHM|?15 keV. Measured |s(|q). Deduced levels,   
 209PB6c  J|p, spectroscopic factors from DWBA analysis.                         
-209PB C  Sum 210BI(9-)(T,A) strength/sum 208PB(T,A) strength=0.85-0.9,          
-209PB2C  (excluding 209PB GS and 11/2+ single-particle states from sum). The    
-209PB3C  authors of 1977HA07 suggest that the (T,A) on 210BI(9-) proceeds mainly
-209PB4C  by pickup of the 3s{-1/2}, 2d{-3/2}, 1h{-11/2}, and 2d{-5/2}           
-209PB5C  proton-hole states. The 210BI(9-) target is composed mainly of a       
-209PB6C  g{-9/2} neutron and an h{-9/2} proton coupled to the 208PB core        
-209PB CL E(A)$Observed only at three angles (1977HA07)                          
-209PB CL E(B)$SIGMA(3059)/SIGMA(1420)=2.4. 1977HA07 suggests that this          
-209PB2CL ratio can be taken as a rough estimate of the relative 208PB 3- core   
-209PB3CL admixtures in these two 15/2- levels. By assuming 2d{-3/2}             
-209PB4CL proton pickup the authors obtain ^S(3059)/^S(1420)=1.5-2.0.            
-209PB5CL The sum of the cross sections to these two levels is roughly equal to  
-209PB6CL that for excitation of the 208PB 3- level in 209BI(T,A). The authors   
-209PB7CL suggest that this indicates that the CONF=|n(2g{-9/2}){++1}~#3{+-}     
-209PB8CL strength is primarily contained in the 1420 and 3059 levels            
-209PB CL E(C)$Maximum cross section is larger than 150 UB/SR                    
-209PB2CL suggesting that the level has a configuration containing a large       
-209PB3CL component of 210BI(9-) coupled to a proton hole (1977Ha07)             
-209PB CL S(X)$From SIGMA AP |s[209BI(T,A) to 208PB g.s.]                        
-209PB CL S(Y)$Relative to ^S(g.s.)=1                                            
+209PB c  Sum {+210}Bi(9-)(t,|a) strength/sum {+208}Pb(t,|a) strength=0.85-0.9,  
+209PB2c  (excluding {+209}Pb g.s. and 11/2+ single-particle states from sum).   
+209PB3c  The authors of 1977Ha07 suggest that the (t,|a) on {+210}Bi(9-)        
+209PB4c  proceeds mainly by pickup of the 3s{-1/2}, 2d{-3/2}, 1h{-11/2}, and    
+209PB5c  2d{-5/2} proton-hole states. The {+210}Bi(9-) target is composed       
+209PB6c  mainly of a g{-9/2} neutron and an h{-9/2} proton coupled to the       
+209PBxc  {+208}Pb core                                                          
+209PB cL E(A)$Observed only at three angles (1977Ha07)                          
+209PB cL E(B)$|s(3059)/|s(1420)=2.4. 1977Ha07 suggests that this                
+209PB2cL ratio can be taken as a rough estimate of the relative {+208}Pb 3- core
+209PB3cL admixtures in these two 15/2- levels. By assuming 2d{-3/2}             
+209PB4cL proton pickup the authors obtain S(3059)/S(1420)=1.5-2.0.              
+209PB5cL The sum of the cross sections to these two levels is roughly equal to  
+209PB6cL that for excitation of the {+208}Pb 3- level in {+209}Bi(t,|a). The    
+209PB7cL authors suggest that this indicates that the                           
+209PB8cL configuration=|n(2g{-9/2}){++1}~#3{+-} strength is primarily contained 
+209PBxcL in the 1420 and 3059 levels                                            
+209PB cL E(C)$Maximum cross section is larger than 150 |mb/sr                   
+209PB2cL suggesting that the level has a configuration containing a large       
+209PB3cL component of {+210}Bi(9-) coupled to a proton hole (1977Ha07)          
+209PB cL S(X)$From |s|?|s[{+209}Bi(t,|a) to {+208}Pb g.s.]                      
+209PB cL S(Y)$Relative to S(g.s.)=1                                             
 209PB  L 0.0                                                     1        APX   
 209PB  L 780        5                                            0.033    APY   
 209PB  L 1420       5                                                       B   
