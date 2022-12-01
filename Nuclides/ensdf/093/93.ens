@@ -6,55 +6,55 @@
  93  #c       Lawrence Berkeley National Laboratory                             
  93  #c       1 Cyclotron Road                                                  
  93  #c       Berkeley, California 94720, USA                                   
- 93   C  ABST$Nuclear structure data pertaining to all nuclei with mass number  
- 93  2C  A=93 (Se, Br, Kr, Rb, Sr, ^Y, Zr, Nb, Mo, Tc, Ru, Rh, Pd, Ag)          
- 93  3C  have been compiled and evaluated and incorporated into the ^ENSDF      
- 93  4C  data file. This publication for A=93 supersedes the previous           
- 93  5C  publication by ^C.^M. Baglin, {I Nuclear Data Sheets} {b 80}, 1        
- 93  6C  (1997) (literature cutoff date November 1996) and subsequent revisions 
- 93  7C  by ^C.^M. Baglin of the ^ENSDF files for 93BR and 93KR  (literature    
- 93  8C  cutoff 26 February 2001) and for 93RH (literature cutoff 27 February   
- 93  9C  2001); it includes all data available prior to 15 December 2010.       
- 93  AC  SIGNIFICANT CHANGES SINCE PRIOR EVALUATIONS INCLUDE THE FOLLOWING:     
- 93  BC  2010HW03 IDENTIFIED SEVERAL HIGH-SPIN STATES IN 93KR IN 252CF SF DECAY;
- 93  BC  IN ADDITION TO THE MANY LOW-SPIN LEVELS ALREADY KNOWN IN 93RB FROM B-  
- 93  CC  DECAY, SEVERAL HIGHER-SPIN STATES HAVE NOW BEEN IDENTIFIED IN A        
- 93  DC  252CF SF DECAY STUDY (2009HW03); THIS SF DECAY HAS ALSO BEEN USED TO   
- 93  EC  IDENTIFY ADDITIONAL STATES IN 93SR (2003HW01) AND THE 238U(82SE,XG)    
- 93  FC  REACTION (2007BU35) HAS PROVIDED NEW INFORMATION ON 93Y.  (HI,XNG)     
- 93  GC  REACTION STUDIES HAVE EXPANDED OUR KNOWLEDGE OF THE STRUCTURE OF 93ZR  
- 93  HC  (2002FO03,2005PA48), 93NB (2007WA45), 93MO (2005FU01), 93TC (2003HA22) 
- 93  IC  AND 93PD (2004SO04,2004RU02).  CONSIDERABLE INFORMATION ON 93NB WAS    
- 93  JC  PROVIDED BY A (P,2NG) STUDY (2010OR01,2006OR09,2007OR01).  THE LEVEL   
- 93  KC  SCHEMES OF 93RU, 93RH AND 93PD HAVE UNDERGONE THE MOST EXTENSIVE       
- 93  LC  REVISION THANKS TO STUDIES OF 93RH EC DECAY (2004DE40), 94AG ECP DECAY 
- 93  MC  (2004MU30) AND 94AG P DECAY (2005MU15,2005MU30), RESPECTIVELY.         
- 93  NC  THE HALF-LIFE OF THE ZR MEMBER OF THIS CHAIN IS OF PARTICULAR INTEREST 
- 93  OC  BECAUSE OF 93ZR'S LARGE CONTRIBUTION TO LONG-TERM ACTIVITY OF NUCLEAR  
- 93  PC  REACTOR WASTE AND ALSO DUE TO ITS POTENTIAL AS A SUPERNOVA CHRONOMETER.
- 93  QC  DURING 2010, TWO NEW WELL-DOCUMENTED MEASUREMENTS OF ^T{-1/2}(93ZR)    
- 93  RC  WERE PUBLISHED (2010YA01 AND 2010CA01); ONE AGREES WELL WITH AN        
- 93  SC  EARLIER, UNDOCUMENTED MEASUREMENT BUT, UNFORTUNATELY, THE OTHER IS     
- 93  TC  MANY STANDARD DEVIATIONS LOWER FOR REASONS WHICH ARE NOT IMMEDIATELY   
- 93  UC  APPARENT.                                                              
- 93   C  CUT$This evaluation includes all data available prior to 15 December   
- 93  2C  2010.                                                                  
- 93   C  ACKN$The author thanks the reviewer of this manuscript for a careful   
- 93  2C  reading of the document and many helpful comments, and is also         
- 93  3C  indebted to compilers of the ^XUNDL database                           
- 93  4C  (^B. Singh, ^S. Geraedts, ^M. Lee, ^J. Roediger and ^M. Mitchell for   
- 93  5C  the initial data entry from several publications.                      
- 93   c  FUND$This work was supported by the Director,                          
- 93  2c  Office of Nuclear Physics, Nuclear Physics                             
- 93  3c  Division of the US Department of Energy under contract                 
- 93  4c  DE-AC02-05CH11231.                                                     
- 93   c  COMM$Throughout this evaluation, the energy adopted for a level excited
- 93  2c  only in reactions in which |g rays have not been measured is the       
- 93  3c  weighted average of all energies which can be associated uniquely with 
- 93  4c  that level. Uncertainties in absolute |g-ray intensities have been     
- 93  5c  calculated using the method of Browne (1986Br21), where relevant.      
- 93  6c  Theoretical conversion coefficient data have been obtained             
- 93  7c  from relativistic Dirac-Fock calculations using the frozen orbital     
+ 93   c  ABST$Nuclear structure data pertaining to all nuclei with mass number  
+ 93  2c  A=93 (Se, Br, Kr, Rb, Sr, Y, Zr, Nb, Mo, Tc, Ru, Rh, Pd, Ag) have been 
+ 93  3c  compiled and evaluated and incorporated into the ENSDF data file. This 
+ 93  4c  publication for A=93 supersedes the previous publication by C.M.       
+ 93  5c  Baglin, {I Nuclear Data Sheets} {b 80}, 1 (1997) (literature cutoff    
+ 93  6c  date November 1996) and subsequent revisions by C.M. Baglin of the     
+ 93  7c  ENSDF files for {+93}Br and {+93}Kr (literature cutoff 26 February     
+ 93  8c  2001) and for {+93}Rh (literature cutoff 27 February 2001); it         
+ 93  9c  includes all data available prior to 15 December 2010.  Significant    
+ 93  Ac  changes since prior evaluations include the following: 2010Hw03        
+ 93  Bc  identified several high-spin states in {+93}Kr in {+252}Cf SF decay;   
+ 93  Bc  in addition to the many low-spin levels already known in {+93}Rb from  
+ 93  Cc  |b{+-} decay, several higher-spin states have now been identified in a 
+ 93  Dc  {+252}Cf SF decay study (2009Hw03); this SF decay has also been used   
+ 93  Ec  to identify additional states in {+93}Sr (2003Hw01) and the            
+ 93  Fc  {+238}U({+82}Se,X|g) reaction (2007Bu35) has provided new information  
+ 93  Gc  on {+93}Y. (HI,xn|g) reaction studies have expanded our knowledge of   
+ 93  Hc  the structure of {+93}Zr (2002Fo03,2005Pa48), {+93}Nb (2007Wa45),      
+ 93  Ic  {+93}Mo (2005Fu01), {+93}Tc (2003Ha22) and {+93}Pd                     
+ 93  Jc  (2004So04,2004Ru02). Considerable information on {+93}Nb was provided  
+ 93  Kc  by a (p,2n|g) study (2010Or01,2006Or09,2007Or01). The level schemes of 
+ 93  Lc  {+93}Ru, {+93}Rh and {+93}Pd have undergone the most extensive         
+ 93  Mc  revision thanks to studies of {+93}Rh |e decay (2004De40), {+94}Ag |ep 
+ 93  Nc  decay (2004Mu30) and {+94}Ag p decay (2005Mu15,2005Mu30),              
+ 93  Oc  respectively.  The half-life of the Zr member of this chain is of      
+ 93  Pc  particular interest because of {+93}Zr's large contribution to         
+ 93  Qc  long-term activity of nuclear reactor waste and also due to its        
+ 93  Rc  potential as a supernova chronometer.  During 2010, two new            
+ 93  Sc  well-documented measurements of T{-1/2}({+93}Zr) were published        
+ 93  Tc  (2010Ya01 and 2010Ca01); one agrees well with an earlier, undocumented 
+ 93  Uc  measurement but, unfortunately, the other is many standard deviations  
+ 93  xc  lower for reasons which are not immediately apparent.                  
+ 93   c  CUT$This evaluation includes all data available prior to 15 December   
+ 93  2c  2010.                                                                  
+ 93   c  ACKN$The author thanks the reviewer of this manuscript for a careful   
+ 93  2c  reading of the document and many helpful comments, and is also         
+ 93  3c  indebted to compilers of the XUNDL database (B. Singh, S. Geraedts, M. 
+ 93  4c  Lee, J. Roediger and M. Mitchell for the initial data entry from       
+ 93  5c  several publications.                                                  
+ 93   c  FUND$This work was supported by the Director, Office of Nuclear        
+ 93  xc  Physics, Nuclear Physics Division of the US Department of Energy under 
+ 93  xc  contract DE-AC02-05CH11231.                                            
+ 93   c  COMM$Throughout this evaluation, the energy adopted for a level        
+ 93  2c  excited only in reactions in which |g rays have not been measured is   
+ 93  3c  the weighted average of all energies which can be associated uniquely  
+ 93  4c  with that level. Uncertainties in absolute |g-ray intensities have     
+ 93  5c  been calculated using the method of Browne (1986Br21), where relevant. 
+ 93  6c  Theoretical conversion coefficient data have been obtained from        
+ 93  7c  relativistic Dirac-Fock calculations using the frozen orbital          
  93  8c  approximation (2008Ki07) (BrIcc code v2.2b, Jan. 2009).                
  93   C  CIT$NDS 112, 1163 (2011)                                               
                                                                                 
