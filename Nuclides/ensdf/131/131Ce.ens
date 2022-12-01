@@ -3,9 +3,9 @@
 131CE  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
 131CE2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131CE  Q -5.41E3   6 8.36E3  5 5.37E3  5 6.8E2   4     2012WA38                 
-131CE CQ Note: Current evaluation has used the following Q record               
-131CE  Q -5.44E3    6 8360   40 5380   40 680    40    2003AU03                 
-131CE CQ $Q(ECP)=260 30 (2003Au03)                                              
+131CE cQ $Note: Current evaluation has used the following Q record              
+131CE2cQ -5.44E3    6 {I8360}   40 {I5380}   40 {I680}    40    2003Au03        
+131CE cQ $Q(|ep)=260 {I30} (2003Au03)                                           
 131CE c  In the comments for each rotational band the mean-squared deviation |D 
 131CE2c  of the energy values calculated with use of Variable Moment of Inertia 
 131CE3c  model from the experimental ones is presented                          
@@ -36,9 +36,9 @@
 131CE CL BAND(E)   BAND BASED ON CONF=(N,H11/2)(|p h{-11/2})(|p g{-7/2})        
 131CE2cL (1991Pa07); (|D=147 keV)                                               
 131CE CL BAND(F)   BAND BASED ON CONF=(N,H11/2)(|p h{-11/2}){+2} (1991Pa07)     
-131CE2cL ;(|D=81 keV)                                                           
+131CE2cL ; (|D=81 keV)                                                          
 131CE CL BAND(G)$SD-1 BAND                                                      
-131CE2CL (1988Lu01,1990He12,1993Mu09,1993Pa02,1996Se04,                         
+131CE2cL (1988Lu01,1990He12,1993Mu09,1993Pa02,1996Se04,                         
 131CE2cL 1988Lu01,1987Be32,1993Pa02,2005Pa30). Probable configuration=          
 131CE3cL |p5{+4}|n6{+1} (1996Se03,1996Se04). Q(intrinsic)=7.3 {I4}, |b{-2}=0.38 
 131CE4cL {I2} (1998Pe01); |b{-2}=0.36 {I2} from Q (1994WaZV). Others: Q{-0}=7.4 
@@ -78,12 +78,13 @@
 131CEF L FLAG=C                                                                 
 131CE cL J$M1 |g to (1/2+); from decay pattern; systematics                     
 131CE  G 72.84      5100       M1                                               
-131CE2 G EKC=2.88 29$ K/L=6.16 44 (1996Gi08)                                    
+131CE2 G K/L=6.16 44 (1996Gi08)                                                 
+131CE cG $|a(K)exp=2.88 {I29}                                                   
 131CE  L     161.98 5  9/2-            88 NS     2                              
 131CE2 L MOMM1=-0.85 3$MOME2=0.92 10$                                           
 131CEX L XREF=BCD                                                               
 131CEF L FLAG=A                                                                 
-131CE CL MOMM1$from g=-0.189 7                                                  
+131CE cL MOMM1$from g=-0.189 {I7}                                               
 131CE cL T$from 1998Io01. Others: 70 ns {I6} (1983AkZZ), 80 ns (1977Gi17)       
 131CE cL MOMM1,MOME2$from 1998Io01, TDPAD method                                
 131CE cL J$E1 |g to 7/2+ g.s.; also, J=9/2 from quadrupole interaction          
@@ -107,20 +108,21 @@
 131CEX L XREF=A                                                                 
 131CE cL J$M1,E2 |g's to (1/2+) and (3/2+) levels                               
 131CE  G 193.37     612.6    16M1,E2                                            
-131CE2 G EKC=0.27 6 (1996Gi08)                                                  
+131CE cG $|a(K)exp=0.27 {I6} (1996Gi08)                                         
 131CE  G 266.14     7100      8E2,M1                                            
-131CE2 G EKC=0.060 6 (1996Gi08)                                                 
+131CE cG $|a(K)exp=0.060 {I6} (1996Gi08)                                        
 131CE  L 342.65    11(3/2+,5/2+)                                                
 131CEX L XREF=A                                                                 
 131CEF L FLAG=M                                                                 
 131CE  G 206.73     670      15                                                 
 131CE  G 279.55     7100     15E2,M1                                            
-131CE2 G EKC=0.044 10 (1996Gi08)                                                
+131CE cG $|a(K)exp=0.044 {I10} (1996Gi08)                                       
 131CE  L 348.49    11(5/2+)                                                     
 131CEX L XREF=AD                                                                
 131CEF L FLAG=CM                                                                
 131CE  G 212.56     7100       M1                                               
-131CE2 G EKC=0.125 20$ K/L GT 5.5 (1996Gi08)                                    
+131CE2 G K/L GT 5.5 (1996Gi08)                                                  
+131CE cG $|a(K)exp=0.125 {I20}                                                  
 131CE  G 285.39     790      10                                                 
 131CE  L 384.62    12(11/2-)                                                    
 131CEX L XREF=B                                                                 
@@ -133,16 +135,17 @@
 131CE cL J$from M1 |g to (3/2+) and M1,E2 |g to 7/2+ levels                     
 131CE  G 58.6       214       3                                                 
 131CE  G 251.49     790      10M1                                               
-131CE2 G EKC=0.098 23 (1996Gi08)                                                
+131CE cG $|a(K)exp=0.098 {I23} (1996Gi08)                                       
 131CE  G 324.36     8100     20                                                 
 131CE  G 387.54     890      10M1,E2                                            
-131CE2 G EKC=0.021 3$ K/L GT 6.3 (1996Gi08)                                     
+131CE2 G K/L GT 6.3 (1996Gi08)                                                  
+131CE cG $|a(K)exp=0.021 {I3}                                                   
 131CE  L 427.90    11(3/2+,5/2+,7/2+)                                           
 131CEX L XREF=A                                                                 
 131CEF L FLAG=M                                                                 
 131CE  G 79.39      931       5                                                 
 131CE  G 292.04     7 100     6M1                                               
-131CE2 G EKC=0.080 19 (1996Gi08)                                                
+131CE cG $|a(K)exp=0.080 {I19} (1996Gi08)                                       
 131CE  G 364.7      260      16                                                 
 131CE  L 470.92    12(1/2+,3/2+,5/2+)                                           
 131CEX L XREF=A                                                                 
@@ -150,7 +153,7 @@
 131CE  G 122.5      42.9     AP                                                 
 131CE  G 128.20    17 8.6    21                                                 
 131CE  G 334.96     9100     14E2,M1                                            
-131CE2 G EKC=0.031 8 (1996Gi08)                                                 
+131CE cG $|a(K)exp=0.031 {I8} (1996Gi08)                                        
 131CE  L 474.77    16(7/2+)                                                     
 131CEX L XREF=AD                                                                
 131CEF L FLAG=CL                                                                
@@ -170,7 +173,7 @@
 131CE  G 188.8      2 6.3    13                                                 
 131CE  G 248.0      5 5.0    13                                                 
 131CE  G 441.3      3100     10M1                                               
-131CE2 G EKC=0.022 3 (1996Gi08)                                                 
+131CE cG $|a(K)exp=0.022 {I3} (1996Gi08)                                        
 131CE  L 588.6      4(5/2-:13/2-)                                               
 131CEX L XREF=B                                                                 
 131CEF L FLAG=M                                                                 
@@ -192,7 +195,7 @@
 131CE  G 336.46    16 100    17(M1,E2)                                          
 131CE  G 475.02    24 637     7 (E2)                                            
 131CE cG RI$branching from {+131}Pr |e decay (1.51 min). Other: 27 {I3} from    
-131CE2cG (HI,XNG)                                                               
+131CE2cG (HI,xn|g)                                                              
 131CE  L 644.74    23                                                           
 131CEX L XREF=A                                                                 
 131CE  G 315.5     2 100                                                        
@@ -202,7 +205,7 @@
 131CE  G 176.5      448      12                                                 
 131CE  G 299.55    21 32      8                                                 
 131CE  G 305.42    10 100    16M1,E2                                            
-131CE2 G EKC=0.046 6 (1996Gi08)                                                 
+131CE cG $|a(K)exp=0.046 {I6} (1996Gi08)                                        
 131CE  G 319.00    1884      16                                                 
 131CE  L      687.0 3                                                           
 131CEX L XREF=B                                                                 
@@ -828,10 +831,10 @@
 131CE2c  Measured x, |g, |g|g(t), x|g(t), cex(t), ce|g(t), T{-1/2}. Mass-       
 131CE3c  separator, He-jet transport, magnetic electron spectrometer.           
 131CExc  Comparison with Interacting Boson-Fermion Model calculations           
-131CE C  1966NO05: 131CE [from 130BA(4HE,3N), E|?40 MeV and 130BA(3HE,2N),      
-131CE2c  E|?20 MeV]; measured x, |g, ce, |b{++} spectra deduced {+131}Ce        
-131CE3c  %|b{++}, T{-1/2}. Ge(Li), NaI(Tl), Si(Li) spectrometers, chemical      
-131CE4c  procedures                                                             
+131CE c  1966No05: {+131}Ce [from {+130}Ba(|a,3n), E|?40 MeV and                
+131CE2c  {+130}Ba({+3}He,2n), E|?20 MeV]; measured x, |g, ce, |b{++} spectra    
+131CE3c  deduced {+131}Ce %|b{++}, T{-1/2}. Ge(Li), NaI(Tl), Si(Li)             
+131CE4c  spectrometers, chemical procedures                                     
 131CE c  1983ViZU, 1983AkZZ: {+131}Pr |e decay [from Ta(p,X), E=1000 MeV].      
 131CE2c  Measured |g, |g|g, T{-1/2}. Mass-separation                            
 131CE c  Others: 1973De25, 1977Gi17                                             
@@ -839,7 +842,7 @@
 131CE cG E(A)$The transition were introduced into level scheme using energy     
 131CE2cG relationship only                                                      
 131CE cG RI$From 1996Gi08, except as noted                                      
-131CE CG RI(B),E(B)$From 1983ViZU. I|g was multiplied by 4.4 to adjust to scale 
+131CE cG RI(B),E(B)$From 1983ViZU. I|g was multiplied by 4.4 to adjust to scale 
 131CE2cG of 1996Gi08                                                            
 131CE cG           I(|g{+|+})|?850                                              
 131CE cG M$From |a(exp)                                                         
@@ -899,7 +902,7 @@
 131CE  G 1927.7    6 4       AP                                             B   
 131CE  G 1968.8    3 8.4     26                                             B   
 131CE  L 0.0         (7/2+)            10.3 M    3                              
-131CE2 L %EC+%B+=100$%B+=11 3 (1966NO05)                                        
+131CE2 L %EC+%B+=100$%B+=11 3 (1966No05)                                        
 131CE cL $E|b{++}(max)=2.8 MeV {I4} from 1966No05                               
 131CE cL T$weighted average of 10.5 min {I6} (|g(t) 1966No05), 10.2 min {I3}    
 131CE2cL (|g(t) 1983ViZU). Other: |?8.5 min (1973De25)                          
@@ -1066,8 +1069,8 @@
 131CE    131PR EC DECAY (5.71 S)       1996GI08,1983VIZU         06NDS    200612
 131CE  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
 131CE2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
-131CE C  1996Gi08,1993GeZZ: {+131}Pr |e decay [from 96MO(40CA,2p3n),            
-131CE2C  E=255 MeV]; measured x, |g, |g|g(t), x|g(t), cex(t), ce|g(t), T1/2.    
+131CE c  1996Gi08,1993GeZZ: {+131}Pr |e decay [from {+96}Mo({+40}Ca,2p3n),      
+131CE2c  E=255 MeV]; measured x, |g, |g|g(t), x|g(t), cex(t), ce|g(t), T{-1/2}. 
 131CE3c  Mass separator, He-jet transport, magnetic electron spectrometer.      
 131CE4c  Comparison with Interacting Boson-Fermion Model calculations           
 131CE c  1983ViZU,1983AkZZ: {+132}Pr |e decay [from Ta(p,X), 1000 MeV];         
@@ -1079,7 +1082,7 @@
 131CE2cG tabular data                                                           
 131CE cG E(A)$Measured by 1983ViZU in {+131}Pr |e decay (1.51 min) also         
 131CE cG E(C)$Measured by 1983ViZU in {+131}Pr |e decay (1.51 min) only         
-131CE CG RI(B)$From 1983ViZU. RI was multiplied by 4.4 to adjust to the scale   
+131CE cG RI(B)$From 1983ViZU. I|g was multiplied by 4.4 to adjust to the scale  
 131CE2cG of 1996Gi08                                                            
 131CE cG M$From from {+131}Ce IT decay (88 ns)                                  
 131CE cL $The decay scheme is that of 1996Gi08, except as noted. It is built on 
@@ -1190,7 +1193,7 @@
 131CE cL T$from adopted levels                                                  
 131CE  L 62.1       91/2+              5.4 M     5                              
 131CEF L FLAG=C                                                                 
-131CE CL T$from adopted levels        E                                         
+131CE cL T$from adopted levels E                                                
 131CE  L 134.9      93/2+                                                       
 131CEF L FLAG=C                                                                 
 131CE  G 72.84     5                                                            
@@ -1364,7 +1367,7 @@
 131CE  L 3036.3     5(25/2+)           1.52 PS   LT                             
 131CEF L FLAG=DH                                                                
 131CE cL T$from 2004Li27. Effective half-life; not corrected for side feeding   
-131CE cL BAND$Assignment to |n g{-7/2} band by 2004Li27 contradicts             
+131CE CL BAND$Assignment to |n g{-7/2} band by 2004Li27 contradicts             
 131CE2cL band assignment by 1991Pa07 and 1998Io01                               
 131CE  G 274.0                                                                  
 131CE  G 649.0                                                                  
@@ -1564,7 +1567,7 @@
 131CE2cL 1988Lu01,1987Be32,1993Pa02,2005Pa30). Probable configuration=          
 131CE3cL |p5{+4}|n6{+1} (1996Se03,1996Se04). Q(intrinsic)=7.3 {I4}, |b{-2}=0.38 
 131CE4cL {I2} (1998Pe01); |b{-2}=0.36 {I2} from Q (1994WaZV).                   
-131CE5cL Others: { Q{-0}=7.4  {I3} }                                            
+131CE5cL Others: Q{-0}=7.4  {I3}                                                
 131CE6cL (1996Di03,1996Cl03), 5.5 {I5} (1993Mu09), 6.4 (1994WaZV), |?6.0        
 131CE7cL (1990He12). Percent population=2.0 to 7.0 depending on projectile      
 131CE8cL energy (1998Wi13); =5 (2005Pa30). The SD band previously assigned      
@@ -1586,7 +1589,7 @@
 131CE  L 591.50+Y  10 (33/2+)                                               L   
 131CE DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 131CE  G 591.5     1  0.38   2 E2                                               
-131CE cG E$590.73  5 (1996Se04)                                                 
+131CE cG E$590.73  {I5} (1996Se04)                                              
 131CE  L 1253.60+Y 10 (37/2+)                                               L   
 131CE  G   662.1   1  0.79   2 E2                                               
 131CE cG $DCO=0.9 {I2}                                                          
