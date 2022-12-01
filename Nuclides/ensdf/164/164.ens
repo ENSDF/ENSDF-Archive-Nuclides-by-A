@@ -7,55 +7,57 @@
 164  #c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
 164   c  INST${+#}Present address: NSCL, MSU, East Lansing, MI 48824, USA       
 164   c  ABST$Experimental nuclear structure data for the known A=164 isobaric  
-164  2c  nuclides (Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu, Hf, Ta, W, Re,       
-164  3c  Os, Ir) have been evaluated, and presented together with Adopted       
-164  4c  properties of level energies, and associated |g rays. The decay        
-164  5c  data for these nuclides have also been evaluated, providing Adopted    
-164  6c  values of |g and |b radiations, and log| {Ift} values.                 
+164  2c  nuclides (Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu, Hf, Ta, W, Re, Os,   
+164  3c  Ir) have been evaluated, and presented together with Adopted           
+164  4c  properties of level energies, and associated |g rays. The decay data   
+164  5c  for these nuclides have also been evaluated, providing Adopted values  
+164  6c  of |g and |b radiations, and log| {Ift} values.                        
 164  @c  No excited states are known in {+164}Eu, {+164}Tb, and {+164}Ir.       
 164  2c  Information for {+164}Gd, {+164}Re and {+164}Os is limited due to      
-164  3c  insufficient experimental data. For radioactive nuclides, decay schemes
-164  4c  of {+164}Sm, {+164}Gd and {+164}Re are not known, and those of {+164}W,
-164  5c  {+164}Tb, {+164}Lu, {+164}Hf, {+164}Ta and {+164}W are incomplete.     
-164  6c  The decay schemes of {+164}Ho and the two activities of {+164}Tm seem  
-164  7c  fairly complete. The decay scheme of {+164}Yb presents a major problem 
-164  8c  that the Q(|e) value of 887 keV {I29} recommended in 2017Wa10 is in    
-164  9c  disagreement with the population of levels at 928, 952 and 1060 keV    
-164  Ac  in the daughter nucleus. This decay scheme, which so far has been      
-164  Bc  mainly reported in a secondary reference (1982AdZZ) needs further      
-164  Cc  investigation. Also the masses of {+164}Yb and {+164}Tm need either    
-164  Dc  new measurements or a re-evaluation to resolve discrepancy of about    
-164  Ec  220 keV in the Q value of {+164}Yb decay to {+164}Tm.                  
+164  3c  insufficient experimental data. For radioactive nuclides, decay        
+164  4c  schemes of {+164}Sm, {+164}Gd and {+164}Re are not known, and those of 
+164  5c  {+164}W, {+164}Tb, {+164}Lu, {+164}Hf, {+164}Ta and {+164}W are        
+164  6c  incomplete.  The decay schemes of {+164}Ho and the two activities of   
+164  7c  {+164}Tm seem fairly complete. The decay scheme of {+164}Yb presents a 
+164  8c  major problem that the Q(|e) value of 887 keV {I29} recommended in     
+164  9c  2017Wa10 is in disagreement with the population of levels at 928, 952  
+164  Ac  and 1060 keV in the daughter nucleus. This decay scheme, which so far  
+164  Bc  has been mainly reported in a secondary reference (1982AdZZ) needs     
+164  Cc  further investigation. Also the masses of {+164}Yb and {+164}Tm need   
+164  Dc  either new measurements or a re-evaluation to resolve discrepancy of   
+164  Ec  about 220 keV in the Q value of {+164}Yb decay to {+164}Tm.            
 164  @c  The reactions and decays for which no new experimental information has 
 164  2c  become available since the 2001 update have undergone revisions to     
 164  3c  incorporate conversion coefficients from BrIcc code, and evaluated Q   
 164  4c  values from 2017Wa10, but the essential content of such datasets may   
 164  5c  have remained the same as in previous evaluations. In this respect the 
-164  6c  present work greatly benefited from all the previous NDS evaluations   
-164  7c  (2001Si27,1992Sh07,1986Sh03,1974Bu30), but at the same time data       
-164  8c  presented herein supersede all the previous published evaluations.     
+164  6c  present work greatly benefited from all the previous Nuclear Data      
+164  7c  Sheets evaluations (2001Si27,1992Sh07,1986Sh03,1974Bu30), but at the   
+164  8c  same time data presented herein supersede all the previous published   
+164  xc  evaluations.                                                           
 164   c  CUT$Literature available up to November 30, 2017 has been consulted.   
 164  2c  Main source of bibliographic information was the NSR database          
 164  3c  (2011Pr03) available at www.nndc.bnl.gov.                              
 164   c  ACKN$Evaluators thank McMaster undergraduate students Joel Roediger    
-164  2c  and Scott Geraedts for several compiled datasets available in the XUNDL
-164  3c  database from publications after the 2001 NDS update of A=164,         
-164  4c  JoAnn Totans for sending copies of several references, Filip Kondev    
-164  5c  (ANL) for review of this work and several useful comments, and         
-164  6c  Elizabeth McCutchan (BNL) for editorial review and corrections         
-164  7c  in the final version.                                                  
+164  2c  and Scott Geraedts for several compiled datasets available in the      
+164  3c  XUNDL database from publications after the 2001 Nuclear Data Sheets    
+164  4c  update of A=164, JoAnn Totans for sending copies of several            
+164  5c  references, Filip Kondev (ANL) for review of this work and several     
+164  6c  useful comments, and Elizabeth McCutchan (BNL) for editorial review    
+164  7c  and corrections in the final version.                                  
 164   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
 164  2c  is carried out through computer codes available at www.nndc.bnl.gov.   
 164  3c  Direct feedings to excited states in |b{+-}, |b{++} and |e decays have 
 164  4c  generally been deduced from I(|g+ce) intensity balances at each level; 
-164  5c  the associated log| {Ift} values have been calculated using LOGFT code.
-164  6c  All the Q values have been adopted from 2017Wa10, unless otherwise     
-164  7c  stated. Static magnetic dipole moments are from 2014StZZ compilation,  
-164  8c  and static quadruple moments from 2016St14 evaluation. In cases where  
-164  9c  weighted averaging procedures have been used, the assigned uncertainty 
-164  Ac  is generally not lower than lowest uncertainty quoted in a measurement.
-164  Bc  Nuclear rms charge radii have been adopted from 2013An02 evaluation.   
+164  5c  the associated log| {Ift} values have been calculated using log| {Ift} 
+164  6c  code.  All the Q values have been adopted from 2017Wa10, unless        
+164  7c  otherwise stated. Static magnetic dipole moments are from 2014StZZ     
+164  8c  compilation, and static quadruple moments from 2016St14 evaluation. In 
+164  9c  cases where weighted averaging procedures have been used, the assigned 
+164  Ac  uncertainty is generally not lower than lowest uncertainty quoted in a 
+164  Bc  measurement.  Nuclear rms charge radii have been adopted from 2013An02 
+164  xc  evaluation.                                                            
 164   c  FUND$Work supported by Office of Nuclear Physics, Office of Science,   
-164  2c  U.S. Department of Energy.                                             
+164  xc  U.S. Department of Energy.                                             
 164   C  CIT$NDS 147, 1 (2018)                                                  
                                                                                 
