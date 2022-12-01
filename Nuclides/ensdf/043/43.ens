@@ -8,14 +8,14 @@
  43  #c                                                                         
  43   c  INST${+#}Present address: NSCL, MSU, East Lansing, MI 48824, USA       
  43   c  ABST$The experimental data are evaluated for known nuclides of mass    
- 43  2c  number A=43 (Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti,V,Cr). Detailed evaluated level
- 43  3c  properties and related information are presented, including adopted    
- 43  4c  values of level and |g-ray energies, decay data (energies, intensities 
- 43  5c  and placement of radiations), and other spectroscopic data. This work  
- 43  6c  supersedes earlier full evaluations of A=43 published by 2001Ca24 and  
- 43  7c  1990En08 (also 1978En04, and 1998En04 update).                         
- 43  @c  No excited states are known in {+43}Al, {+43}Si and {+43}Cr. Only      
- 43  2c  one excited state is known in {+43}V which is the probable the Isobaric
+ 43  2c  number A=43 (Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti,V,Cr). Detailed evaluated      
+ 43  3c  level properties and related information are presented, including      
+ 43  4c  adopted values of level and |g-ray energies, decay data (energies,     
+ 43  5c  intensities and placement of radiations), and other spectroscopic      
+ 43  6c  data. This work supersedes earlier full evaluations of A=43 published  
+ 43  7c  by 2001Ca24 and 1990En08 (also 1978En04, and 1998En04 update).         
+ 43  @c  No excited states are known in {+43}Al, {+43}Si and {+43}Cr. Only one  
+ 43  2c  excited state is known in {+43}V which is the probable the Isobaric    
  43  3c  Analog State (IAS) of {+43}Cr ground state. Information for {+43}P,    
  43  4c  {+43}S, {+43}Cl, {+43}Ar and {+43}Ti is limited; there is either no    
  43  5c  decay data available or the decay schemes are incomplete in view of    
@@ -27,61 +27,61 @@
  43  3c  laboratory webpage: www.nndc.bnl.gov/nsr/                              
  43   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  43  2c  is carried out through computer codes available at NNDC, BNL website:  
- 43  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 43  4c  states in |b{+-} and |e decays have generally been computed from       
- 43  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 43  6c  values are calculated using LOGFT code. The Q values and               
- 43  7c  particle-separation energies have been adopted from 2012Wa38 (AME-12). 
- 43  8c  In cases where weighted averaging procedures have been used, the       
- 43  9c  assigned uncertainty is generally not lower than the lowest uncertainty
- 43  Ac  given in a measurement. Nuclear charge radii have been adopted from    
- 43  Bc  2013An02 evaluation. Moments are from 2014StZZ and 2013StZZ whenever   
- 43  Cc  possible. Theoretical total conversion coefficients are from BrIcc code
- 43  Dc  (2008Ki07) for frozen-orbit option with an implicit uncertainty of 1.4%
- 43  Ec  when not stated                                                        
+ 43  3c  www.nndc.bnl.gov. The direct feedings to excited states in |b{+-} and  
+ 43  4c  |e decays have generally been computed from I(|g+ce) intensity         
+ 43  5c  balances at each level; the associated log| {Ift} values are           
+ 43  6c  calculated using log| {Ift} code. The Q values and particle-separation 
+ 43  7c  energies have been adopted from 2012Wa38 (AME-12).  In cases where     
+ 43  8c  weighted averaging procedures have been used, the assigned uncertainty 
+ 43  9c  is generally not lower than the lowest uncertainty given in a          
+ 43  Ac  measurement. Nuclear charge radii have been adopted from 2013An02      
+ 43  Bc  evaluation. Moments are from 2014StZZ and 2013StZZ whenever possible.  
+ 43  Cc  Theoretical total conversion coefficients are from BrIcc code          
+ 43  Dc  (2008Ki07) for frozen-orbit option with an implicit uncertainty of     
+ 43  Ec  1.4% when not stated                                                   
  43   c  ACKN$We thank Dr. E. McCutchan (NNDC, BNL) for a review of this work,  
- 43  2c  and McMaster undergraduate students S. Geraedts, J. Roediger,          
- 43  3c  A. MacDonald and M. Birch for XUNDL compilations of several datasets   
- 43  4c  used in this work.                                                     
+ 43  2c  and McMaster undergraduate students S. Geraedts, J. Roediger, A.       
+ 43  3c  MacDonald and M. Birch for XUNDL compilations of several datasets used 
+ 43  4c  in this work.                                                          
  43   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 43  2c  Science, U.S. Department of Energy.                                    
+ 43  xc  Science, U.S. Department of Energy.                                    
  43   C  CIT$NDS 126, 1 (2015)                                                  
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                          Mirror States (T=1/2) of {+43}Sc and {+43}Ti   
  43  #t                                                                         
  43  #t    E({+43}Sc)    J|p          E({+43}Ti)    J|p                         
- 43  +t  \              E({+43}Sc)    J|p        E({+43}Ti)   J|p               
+ 43  +t                E({+43}Sc)    J|p        E({+43}Ti)   J|p                
  43  #t      0       7/2-           0       7/2-                                
- 43  +t  \            1830.33   11/2-      1857.7  (11/2-)                      
+ 43  +t              1830.33   11/2-      1857.7  (11/2-)                       
  43  #t    151.79    3/2+         313.0    (3/2+)                               
- 43  +t  \           2988.12   15/2-      2951.7  (15/2-)                       
+ 43  +t             2988.12   15/2-      2951.7  (15/2-)                        
  43  #t    472.60    3/2-         475                                           
- 43  +t  \                       3123.73   19/2-      3066.40 (19/2-)           
+ 43  +t                         3123.73   19/2-      3066.40 (19/2-)            
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                     Isospin Quadruplet States (T=3/2) in A=43 nuclei    
  43  #t                                                                         
  43  #t    E({+43}Ca)    J|p          E({+43}Sc)    J|p                         
- 43  +t  \              E({+43}Ca)    J|p        E({+43}Sc)   J|p               
+ 43  +t                E({+43}Ca)    J|p        E({+43}Sc)   J|p                
  43  #t      0       7/2-         4276      7/2-                                
- 43  +t  \            2611.1    1/2-       6685.1  1/2-                         
+ 43  +t              2611.1    1/2-       { 6685.1  {I1}}/2-                    
  43  #t   1957.4     1/2+         6223      1/2+                                
- 43  +t  \                                 6709    1/2-                         
+ 43  +t                                   6709    1/2-                          
  43  #t   { }2046.21    3/2-         6146    1/2-,3/2-                          
- 43  +t  \                                                                      
+ 43  +t                                                                         
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                     Isospin Sextuplet States (T=5/2) in A=43 nuclei     
  43  #t                                                                         
  43  #t    E({+43}K)     J|p          E({+43}Ca)    J|p                         
- 43  +t  \              E({+43}K)     J|p        E({+43}Ca)   J|p               
+ 43  +t                E({+43}K)     J|p        E({+43}Ca)   J|p                
  43  #t      0       3/2+         7990     (3/2)+                               
- 43  +t  \            975.32   3/2-       8993  1/2-,3/2-                       
+ 43  +t              975.32   3/2-       { 8993  {I1}}/2-,3/2-                  
  43  #t    561.20    1/2+         8590      1/2+                                
- 43  +t  \            1109.93   3/2+       9145  3/2+,5/2+                      
+ 43  +t              1109.93   3/2+       { 9145  {I3}}/2+,5/2+                 
  43  #t    738.30    7/2-         8767    5/2-,7/2-                             
- 43  +t  \         2451      1/2+      10485     1/2+                           
+ 43  +t           2451      1/2+      10485     1/2+                            
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
                                                                                 
