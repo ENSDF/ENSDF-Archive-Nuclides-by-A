@@ -2,9 +2,9 @@
 249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
 249CF2 H CUT=31-Dec-2010$                                                       
 249CF  Q -1.45E3   SY5585    6 5.64E3  SY6296.1  7     2012WA38                 
-249CF CQ Note: Current evaluation has used the following Q record               
+249CF cQ $Note: Current evaluation has used the following Q record              
 249CF  Q -1451     SY 5585   5  5643   SY 6296.0 7     2011AuZZ                 
-249CF CQ $-1451     SY 5585   5  5643   SY 6296.0 7     2009AuZZ                
+249CF cQ $-1451 syst 5585 5 {I5643} syst 6296.0 {I7} 2009AuZZ                   
 249CF cQ           Estimated |DQ(|b{+-})=30, |DS(p)=71 (2011AuZZ)               
 249CF c                                                                         
 249CF c  Calculations, compilations:                                            
@@ -38,7 +38,7 @@
 249CF2cL A=5.77 keV {I4}, B=-0.0019 eV {I6}, E{-0}=-71.8 keV {I5}.              
 249CF CL BAND(E)   5/2[622].                                                    
 249CF2cL A=6.24 keV {I12}, B=-0.002 eV {I3}, E{-0}=129.15 keV {I96},            
-249CF3cL A5=0.001 {I1}.                                                         
+249CF3cL A{-5}=0.001 {I1}.                                                      
 249CF CL BAND(M)   7/2[624].                                                    
 249CF2cL A=6.447 keV, (B=0.0), E{-0}=278.01 keV                                 
 249CF CL BAND(L)   1/2[620].                                                    
@@ -68,7 +68,7 @@
 249CF PN                                                                     6  
 249CF  L 0            9/2-             351 Y     2                          D   
 249CF2 L %A=100$  %SF=5.0E-7 4                                                  
-249CF3 L MOMM1=-0.28 (1989RA17)                                                 
+249CF3 L MOMM1=-0.28 (1989Ra17)                                                 
 249CFX L XREF=ABCDE                                                             
 249CF cL J         favored |a to 9/2-, 9/2[734] level in {+245}Cm.              
 249CF cL T         weighted average of 350.6 y {I21} (1973St15), 352 y {I6}     
@@ -147,8 +147,8 @@
 249CFS G NC=0.01603 25$OC=0.00400 6$PC=0.000669 11$QC=7.75E-6 12                
 249CF  L 425.7     12 (19/2-)                                               D   
 249CFX L XREF=DE                                                                
-249CF CL E$E=424 {I12} from band parameters                                     
-249CF CL J$(d,d');band structure                                                
+249CF cL E$E=424 {i12} from band parameters                                     
+249CF cL J$(d,d'); band structure                                               
 249CF  G 205          100                                                       
 249CF  L 437.56     6 9/2+                                                  M   
 249CFX L XREF=B                                                                 
@@ -274,7 +274,7 @@
 249CFS G NC=0.0018 6$OC=0.00047 14$PC=9.E-5 3$QC=4.9E-6 19                      
 249CF  G 766.3     3  14     2                                              &  ?
 249CF3 G FL=243.13                                                              
-249CF CG $POOR FIT IN THE LEVEL                                                 
+249CF cG $Poor fit in the level                                                 
 249CF  G 820.5     5  1.4    AP                                                 
 249CF  G 862.8     3  2.5    8                                                  
 249CF  G 945.4     1  33     3  (E1)                                            
@@ -428,7 +428,7 @@
 249CF2cB would be first forbidden unique with log| {If{+1u}t}>8.5, which gives  
 249CF3cB I|b<0.06%                                                              
 249BK  P 0            7/2+             330 D     4              124.0     14    
-249BK CP QP$ from 2009AuZZ                                                      
+249BK cP QP$from 2009AuZZ                                                       
 249CF  N                       1.00                                             
 249CF  L 0.0          9/2-                                                      
 249CF  B              100                  7.03  2                              
@@ -439,21 +439,21 @@
 249CF    249ES EC DECAY                1976AH07                  11NDS    201108
 249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
 249CF2 H CUT=31-Dec-2010$                                                       
-249CF C  Mass-separated sources, G's GELI, CE SILI                              
-249CF CE           Q+=1450 SY, estimated DQ+=30 (1995Au04)                      
-249CF CE           JPI(249ES)=7/2+                                              
+249CF c  Mass-separated sources, |g's Ge(Li), ce Si(Li)                         
+249CF cE           Q(|e)=1450 syst, estimated |DQ(|e)=30 (1995Au04)             
+249CF cE           J|p({+249}Es)=7/2+                                           
 249CF DG CC$ FROM BrIcc v2.2a (13-Jul-2008) 2008Ki07, "Frozen Orbitals" appr.   
-249CF CG           I(XK)=81.8 50 (XKA2=24.4 15, XKA1=38.0 23, XKB=18.2 8)       
-249CF2CG (1976Ah07); from the adopted decay scheme: I(XK)(from CEK)=10.6 8,     
-249CF3CG I(XK)(from EC to excited states)=52.5 27,                              
-249CF4CG I(XK)(from EC to g.s.)=18.7 57                                         
-249CF CG           The authors normalized the CE and G spectra through          
-249CF2CG comparison with 137CS and 203HG standards, CC used not stated.         
-249CF CG M,MR      From 1976Ah07, based on conversion coefficients and CE ratios
-249CF CG M(A)      For analysis of anomalous M2 conversion coefficients, see    
-249CF2CG 1993Li52                                                               
-249CF CL E         From least-squares fit to EG                                 
-249CF CL J         From adopted levels. Band assignments are from 1976Ah07.     
+249CF cG           I(K| x ray)=81.8 {I50} (K|a{-2}| x ray=24.4 {I15}, K|a{-1}|  
+249CF2cG x ray=38.0 {I23}, K|b| x ray=18.2 {I8}) (1976Ah07); from the adopted   
+249CF3cG decay scheme: I(K| x ray)(from ce(K))=10.6 {I8}, I(K| x ray)(from |e   
+249CF4cG to excited states)=52.5 {I27}, I(K| x ray)(from |e to g.s.)=18.7 {I57} 
+249CF cG           The authors normalized the ce and |g spectra through         
+249CF2cG comparison with {+137}Cs and {+203}Hg standards, |a used not stated.   
+249CF cG M,MR      From 1976Ah07, based on conversion coefficients and ce ratios
+249CF cG M(A)      For analysis of anomalous M2 conversion coefficients, see    
+249CF2cG 1993Li52                                                               
+249CF cL E         From least-squares fit to E|g                                
+249CF cL J         From adopted levels. Band assignments are from 1976Ah07.     
 249CF CL BAND(A)   9/2-[734] BAND                                               
 249CF CL BAND(B)   5/2+[622] BAND                                               
 249CF CL BAND(C)   7/2+[624] BAND                                               
@@ -461,57 +461,60 @@
 249CF CL BAND(E)   KPI=5/2-; GAMMA VIBRATIONAL BAND BUILT ON 9/2[734]           
 249CF CL BAND(F)   9/2+[615] ^Nilsson state                                     
 249CF CL BAND(G)   KPI=7/2-; THREE-QUASIPARTICLE STATE                          
-249CF2CL CONF=((P,7/2(633))(P,3/2(521))(N,3/2(622)))                            
+249CF2cL configuration=((|p 7/2[633])(|p 3/2[521])(|n 3/2[622]))                
 249ES  P 0            7/2+              102.2 M   6               1450    SY    
-249ES CP QP$ from 2003Au02; -2443  106 (sys,2011AuZZ and 2009AUZZ)              
+249ES cP QP$from 2003Au02; -2443 {I106} (sys,2011AuZZ and 2009AuZZ)             
 249CF  N 1.01      9 1.01    9  0.9943 8 1.0057                                 
 249CF PN                                 1.0                                    
-249CF CN NR        from SUMOF (TI + IE) to g.s. =100                            
+249CF cN NR        from |S' (I(|g+ce) + I|e) to g.s. =100                       
 249CF  G 1000.5    5 0.020   8                                                  
 249CF  G 1021.4    5 0.01    AP                                                 
 249CF  L 0            9/2-                                                  A   
 249CF  E              0.0024 11   25   8   6.74  14             25        8     
 249CFS E EAV=222 14 $CK=0.7428 $CL=0.1884 5 $CM+=0.06871 23                     
-249CF CE IE        calculated by evaluator from measured I(XK) - (I(XK) from    
-249CF2CE CEK + I(XK) from EC to excited levels from level scheme)               
+249CF cE IE        calculated by evaluator from measured I(K| x ray) - (I(K| x  
+249CF2cE ray) from ce(K) + I(K| x ray) from |e to excited levels from level     
+249CFxcE scheme)                                                                
 249CF  L 62.49      5 11/2-                                                 A   
 249CF  E                          1.4  8    8.7   3             1.4       8  1U 
 249CFS E  CK=0.7038 19 $CL=0.2152 13 $CM+=0.0810 6                              
 249CF  G 62.47     5  0.127  10M1+E2     0.29    3     47     3                 
 249CFS G LC=34.6 20$MC=9.0 6$NC+=3.25 21                                        
 249CFS G NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                           
-249CF CG M,MR      EL1C=20.5, L1/L3=4.3 7. Theory: L1C=22.5 3, L1/L3=4.6 11     
+249CF cG M,MR      |a(L1)exp=20.5, L1/L3=4.3 {I7}. Theory: |a(L1)=22.5 {I3},    
+249CFxcG L1/L3=4.6 {I11}                                                        
 249CF  L 136.2      3(13/2-)                                                A   
 249CF  G 73.7                  [M1,E2]                 6.E1   4  0.1      LT   S
 249CFS G L/T=0.7 4$M/T=0.20 16$N+/T=0.07 7                                      
 249CFS G N/T=0.06 5$O/T=0.014 13$P/T=0.0023 20$Q/T=3.E-5 3                      
-249CF CG TI        from intensity balance at 136.2 level                        
+249CF cG TI        from intensity balance at 136.2 level                        
 249CF  G 136.2                 [E2]                    5.53      0.1      LT   S
 249CFS G K/T=0.0181 4$L/T=0.597 6$M/T=0.170 3$N+/T=0.0616 11                    
 249CFS G N/T=0.0478 9$O/T=0.01186 22$P/T=0.00191 4$Q/T=9.40E-6 18               
-249CF CG TI        from intensity balance at 136.2 level                        
+249CF cG TI        from intensity balance at 136.2 level                        
 249CF  L 144.96     5 5/2+                                                  B   
 249CF  E                          6.7  18  7.21  12             6.7       18    
 249CFS E  CK=0.7391 9 $CL=0.1910 7 $CM+=0.0699 3                                
 249CF  G 144.99    6  0.18   2 M2+E3     0.39    +6-8  64.7   10            A   
 249CFS G KC=31.3 17$LC=24.0 14$MC=6.9 5$NC+=2.55 17                             
 249CFS G NC=1.96 14$OC=0.50 4$PC=0.089 5$QC=0.00356 15                          
-249CF CG M,MR      EL1C=12.8, L:M:N=4.2 3:1.25 10: 0.28 3,                      
-249CF2CG L1:L2:L3=2.30 25:1.07 10:0.83 7, M12:^M345=0.97 10: 0.28 3.            
-249CF3CG Theory: L1C=14.2 6, L1:L2:L3=2.30 10: 1.02 20: 0.73 8                  
+249CF cG M,MR      |a(L1)exp=12.8, L:M:N=4.2 {I3}:1.25 {I10}: 0.28 {I3},        
+249CF2cG L1:L2:L3=2.30 {I25}:1.07 {I10}:0.83 {I7}, M12:M345=0.97 {I10}: 0.28    
+249CF3cG {I3}. Theory: |a(L1)=14.2 {I6}, L1:L2:L3=2.30 {I10}: 1.02 {I20}: 0.73  
+249CFxcG {I8}                                                                   
 249CF  L 187.94     6 7/2+                                                  B   
 249CF  G 43.00     5  0.033  7 M1                      100.4                    
 249CFS G LC=75.2 11$MC=18.5 3$NC+=6.74 10                                       
 249CFS G NC=5.14 8$OC=1.334 20$PC=0.258 4$QC=0.01529 22                         
-249CF CG M         ENC+=9.1 20. Theory: NC+=7.7 (1978Ro21)                      
+249CF cG M         |a(N+...)exp=9.1 {I20}. Theory: |a(N+..)=7.7 (1978Ro21)      
 249CF  L 243.07     7 9/2+                                                  B   
 249CF  E                          0.5  5    8.3   5             0.5       5     
 249CFS E  CK=0.7359 11 $CL=0.1932 8 $CM+=0.0709 4                               
 249CF  G 55.14     5  0.032  7 M1                      48.3                     
 249CFS G LC=36.2 6$MC=8.92 13$NC+=3.24 5                                        
 249CFS G NC=2.47 4$OC=0.642 10$PC=0.1240 18$QC=0.00735 11                       
-249CF CG M         EL12C=31, L12:M=1.0 2: 0.36 5. Theory: L12=39.1,             
-249CF2CG L12:M=1.0: 0.25                                                        
+249CF cG M         |a(L12)exp=31, L12:M=1.0 {I2}: 0.36 {I5}. Theory: L12=39.1,  
+249CF2cG L12:M=1.0: 0.25                                                        
 249CF  L 379.52     5 7/2+                                                  C   
 249CF  E                          39   5   6.26   7             39        5     
 249CFS E  CK=0.7304 15 $CL=0.1970 10 $CM+=0.0726 5                              
@@ -521,53 +524,56 @@
 249CF  G 191.6     1  0.40   3 M1+E2     0.52    12    5.0    4                 
 249CFS G KC=3.7 4$LC=0.963 17$MC=0.244 4$NC+=0.0885 13                          
 249CFS G NC=0.0677 10$OC=0.01740 25$PC=0.00326 7$QC=0.000160 14                 
-249CF CG M,MR      EL2C=0.80, L12/L3=15 5, L/M=3.9 8, EKC AP 4.2 (conversion    
-249CF2CG peak corrected for CE(M) of 62.47+63.45 G's)                           
-249CF3CG theory: L12C=0.97, L12/L3=18 9, KC=4.0 4                               
+249CF cG M,MR      |a(L2)exp=0.80, L12/L3=15 {I5}, L/M=3.9 {I8}, |a(K)exp|?4.2  
+249CF2cG (conversion peak corrected for ce(M) of 62.47+63.45 |g's)              
+249CF3cG theory: |a(L12)=0.97, L12/L3=18 {I9}, |a(K)=4.0 {I4}                   
 249CF  G 234.6     1  0.26   3 E2+M1     3.6     +13-6 0.83   9                 
 249CFS G KC=0.30 8$LC=0.384 8$MC=0.1066 19$NC+=0.0387 7                         
 249CFS G NC=0.0299 5$OC=0.00748 14$PC=0.00126 3$QC=1.9E-5 4                     
-249CF CG M,MR      EKC=0.20, K/L=0.50 21, L12/L3=3.5 19. Theory: KC=0.32 9,     
-249CF2CG K/L=0.80 20, L12/L3=3.54 23                                            
+249CF cG M,MR      |a(K)exp=0.20, K/L=0.50 {I21}, L12/L3=3.5 {I19}. Theory:     
+249CF2cG |a(K)=0.32 {I9}, K/L=0.80 {I20}, L12/L3=3.54 {I23}                     
 249CF  G 379.5     1  40.6   25E1                      0.0281                   
 249CFS G KC=0.0221 4$LC=0.00451 7$MC=0.001100 16$NC+=0.000395 6                 
 249CFS G NC=0.000303 5$OC=7.73E-5 11$PC=1.422E-5 20$QC=6.86E-7 10               
-249CF CG M         EKC=0.025, K:L:M=1.02 9: 0.21 2: 0.06 1,                     
-249CF2CG L12/L3=10 3.                                                           
-249CF2CG Theory: KC=0.0223, K:L:M=1.02: 0.208: 0.0508, L12/L3=8.79              
+249CF cG M         |a(K)exp=0.025, K:L:M=1.02 {I9}: 0.21 {I2}: 0.06 {I1},       
+249CF2cG L12/L3=10 {I3}.                                                        
+249CF2cG Theory: |a(K)=0.0223, K:L:M=1.02: 0.208: 0.0508, L12/L3=8.79           
 249CF  L 437.56     6 9/2+                                                  C   
 249CF  E                          8.6  12  6.86   7             8.6       12    
 249CFS E  CK=0.7276 17 $CL=0.1990 12 $CM+=0.0734 5                              
 249CF  G 58.01     5  0.044  7 M1+E2     0.53    6     96     10                
 249CFS G LC=70 7$MC=19.1 21$NC+=6.9 8                                           
 249CFS G NC=5.4 6$OC=1.34 15$PC=0.227 22$QC=0.00531 20                          
-249CF CG M,MR      EL1C=23 5, L/M=3.4 4, L1:L2:L3=1.00 15: 1.39 17: 0.72 9,     
-249CF2CG M12/^M345=2.5 5. Theory: L1C=24.5 10, L1:L2:L3=1.00 4:1.20 18:0.80 10  
+249CF cG M,MR      |a(L1)exp=23 {I5}, L/M=3.4 {I4}, L1:L2:L3=1.00 {I15}: 1.39   
+249CF2cG {I17}: 0.72 {I9}, M12/M345=2.5 {I5}. Theory: |a(L1)=24.5 {I10},        
+249CFxcG L1:L2:L3=1.00 {I4}:1.20 {I18}:0.80 {I10}                               
 249CF  G 375.1     1  3.3    3 E1                      0.0288                   
 249CFS G KC=0.0226 4$LC=0.00462 7$MC=0.001128 16$NC+=0.000405 6                 
 249CFS G NC=0.000310 5$OC=7.93E-5 12$PC=1.457E-5 21$QC=7.01E-7 10               
-249CF CG M         EKC=0.025, K/L12=4.6 14. Theory: KC=0.0228, K/L12=5.45       
+249CF cG M         |a(K)exp=0.025, K/L12=4.6 {I14}. Theory: |a(K)=0.0228,       
+249CFxcG K/L12=5.45                                                             
 249CF  G 437.6     1  0.75   5 E1                      0.0212                   
 249CFS G KC=0.01675 24$LC=0.00333 5$MC=0.000812 12$NC+=0.000292 4               
 249CFS G NC=0.000223 4$OC=5.72E-5 8$PC=1.059E-5 15$QC=5.25E-7 8                 
-249CF CG M         EKC=0.024. Theory: KC=0.0168                                 
+249CF cG M         |a(K)exp=0.024. Theory: |a(K)=0.0168                         
 249CF  L 442.98     6(7/2)+                                                 D   
 249CF  E                          3.8  5   7.21   7             3.8       5     
 249CFS E  CK=0.7273 17 $CL=0.1992 12 $CM+=0.0735 6                              
 249CF  G 63.45     5  0.058  7 M1(+E2)   0.18    LT    35     3                 
 249CFS G LC=25.8 18$MC=6.4 6$NC+=2.34 19                                        
 249CFS G NC=1.78 15$OC=0.46 4$PC=0.088 6$QC=0.00481 9                           
-249CF CG M         EL1C AP 22 (CE-line adjusted for the contribution from the   
-249CF2CG 62.447 L2 line), EL3C<1.4. Theory: L1C=22.7 3, L3C=1.0 9               
+249CF cG M         |a(L1)exp|?22 (ce-line adjusted for the contribution from the
+249CF2cG 62.447 L2 line), |a(L3)exp<1.4. Theory: |a(L1)=22.7 {I3}, |a(L3)=1.0   
+249CFxcG {I9}                                                                   
 249CF  G 255.0     2  0.11   3 M1                      2.69                     
 249CFS G KC=2.10 3$LC=0.441 7$MC=0.1084 16$NC+=0.0394 6                         
 249CFS G NC=0.0300 5$OC=0.00779 11$PC=0.001505 22$QC=8.82E-5 13                 
-249CF CG M         EL12C=0.55 20. Theory: L12C=0.478                            
+249CF cG M         |a(L12)exp=0.55 {I20}. Theory: |a(L12)=0.478                 
 249CF  G 298.0     1  0.56   4 M1+E2     0.40    17    1.54   16                
 249CFS G KC=1.18 14$LC=0.266 16$MC=0.066 4$NC+=0.0239 13                        
 249CFS G NC=0.0183 10$OC=0.0047 3$PC=0.00090 6$QC=5.0E-5 6                      
-249CF CG M,MR      EKC=1.27 20, K:L:M:N=0.71 7: 0.17 2: 0.045 6: 0.020 6,       
-249CF2CG L12/L3 AP 12. Theory: KC=1.28 15, K/L=4.4 2                            
+249CF cG M,MR      |a(K)exp=1.27 {I20}, K:L:M:N=0.71 {I7}: 0.17 {I2}: 0.045     
+249CF2cG {I6}: 0.020 {I6}, L12/L3|?12. Theory: |a(K)=1.28 {I15}, K/L=4.4 {I2}   
 249CF  G 443.1     3 0.031   9  [E1]                    0.0207                  
 249CFS G KC=0.01635 23$LC=0.00325 5$MC=0.000791 12$NC+=0.000284 4               
 249CFS G NC=0.000218 3$OC=5.57E-5 8$PC=1.032E-5 15$QC=5.13E-7 8                 
@@ -575,7 +581,7 @@
 249CF  G 63.1                  [M1,E2]                 1.1E2  9  0.050    15   S
 249CFS G L/T=0.7 4$M/T=0.20 19$N+/T=0.07 8                                      
 249CFS G N/T=0.06 6$O/T=0.014 15$P/T=0.0023 23$Q/T=3.E-5 3                      
-249CF CG TI        from intensity balance at 500.6 level                        
+249CF cG TI        from intensity balance at 500.6 level                        
 249CF  L 813.20     8(5/2)-                                                 E   
 249CF  E                         10.0  11  6.33   7             10.0      11    
 249CFS E  CK=0.693 5 $CL=0.223 4 $CM+=0.0841 16                                 
@@ -591,12 +597,12 @@
 249CF  G 668.3     2 0.240   19 [E1]                                            
 249CFS G CC=0.00957 14$KC=0.00766 11$LC=0.001440 21$MC=0.000348 5$NC+=0.0001254 
 249CFS G NC=9.59E-5 14$OC=2.47E-5 4$PC=4.64E-6 7$QC=2.48E-7 4                   
-249CF CG M         EKC AP 0.038. Theory: KC(E1)=0.00769, KC(E2)=0.0223          
+249CF cG M         |a(K)exp|?0.038. Theory: |a(K)(E1)=0.00769, |a(K)(E2)=0.0223 
 249CF  G 813.2     1  9.2    6 E2                      0.0231                   
 249CFS G KC=0.01578 22$LC=0.00540 8$MC=0.001398 20$NC+=0.000507 8               
 249CFS G NC=0.000389 6$OC=9.92E-5 14$PC=1.81E-5 3$QC=6.87E-7 10                 
-249CF CG M         EKC=0.015, K:L:M:N+=0.140 15: 0.051 5: 0.014 3: AP 0.006.    
-249CF2CG L12/L3=9 4. Theory: KC=0.0160, L12/L3=14.8                             
+249CF cG M         |a(K)exp=0.015, K:L:M:N+=0.140 {I15}: 0.051 {I5}: 0.014      
+249CF2cG {I3}: |?0.006. L12/L3=9 {I4}. Theory: |a(K)=0.0160, L12/L3=14.8        
 249CF  L  852.19   8 (7/2)-                                                 E   
 249CF  E                          2.2  3   6.92   8              2.2      3     
 249CFS E  CK=0.687 6 $CL=0.227 4 $CM+=0.0862 19                                 
@@ -612,11 +618,12 @@
 249CF  G 789.7     1  1.15   9 E2                      0.0245                   
 249CFS G KC=0.01658 24$LC=0.00583 9$MC=0.001515 22$NC+=0.000549 8               
 249CFS G NC=0.000422 6$OC=0.0001074 15$PC=1.96E-5 3$QC=7.27E-7 11               
-249CF CG M         EKC=0.017. Theory: KC=0.0168                                 
+249CF cG M         |a(K)exp=0.017. Theory: |a(K)=0.0168                         
 249CF  G 852.2     1  0.88   7 E2                      0.0210                   
 249CFS G KC=0.01459 21$LC=0.00478 7$MC=0.001234 18$NC+=0.000447 7               
 249CFS G NC=0.000343 5$OC=8.75E-5 13$PC=1.603E-5 23$QC=6.27E-7 9                
-249CF CG M         EKC=0.015, K/L12=2.2 8. Theory: KC=0.0148, K/L12=3.21        
+249CF cG M         |a(K)exp=0.015, K/L12=2.2 {I8}. Theory: |a(K)=0.0148,        
+249CFxcG K/L12=3.21                                                             
 249CF  L 902.52    17(9/2-)                                                 E   
 249CF  E                         0.23  3   7.81   9              0.23     3     
 249CFS E  CK=0.676 8 $CL=0.234 6 $CM+=0.0895 24                                 
@@ -638,18 +645,19 @@
 249CF  G 565.0     2  0.210  17M1                      0.302                    
 249CFS G KC=0.236 4$LC=0.0490 7$MC=0.01200 17$NC+=0.00436 7                     
 249CFS G NC=0.00332 5$OC=0.000862 12$PC=0.0001664 24$QC=9.73E-6 14              
-249CF CG M         EKC=0.23 3, K/L12=4.8 16. Theory: KC=0.257, K/L12=4.81       
+249CF cG M         |a(K)exp=0.23 {I3}, K/L12=4.8 {I16}. Theory: |a(K)=0.257,    
+249CFxcG K/L12=4.81                                                             
 249CF  G 570.3     3  0.054  14M1                      0.294                    
 249CFS G KC=0.230 4$LC=0.0477 7$MC=0.01170 17$NC+=0.00425 6                     
 249CFS G NC=0.00324 5$OC=0.000840 12$PC=0.0001622 23$QC=9.48E-6 14              
-249CF CG M         EKC=0.19 7. Theory: KC=0.251                                 
+249CF cG M         |a(K)exp=0.19 {I7}. Theory: |a(K)=0.251                      
 249CF  G 628.5     2  0.210  17M1(+E2)   0.8     5     0.15   6                 
 249CFS G KC=0.12 5$LC=0.027 8$MC=0.0066 19$NC+=0.0024 7                         
 249CFS G NC=0.0018 6$OC=0.00047 14$PC=9.E-5 3$QC=4.9E-6 19                      
-249CF CG M         EKC=0.12 3. Theory: KC(M1)=0.193, KC(E2)=0.0247              
+249CF cG M         |a(K)exp=0.12 {I3}. Theory: |a(K)(M1)=0.193, |a(K)(E2)=0.0247
 249CF  G 766.3     3 0.10    1 [M1,E2]                 0.08   6             &  ?
 249CF3 G FL=243.07                                                              
-249CF CG $POOR FIT IN THE LEVEL                                                 
+249CF cG $Poor fit in the level                                                 
 249CFS G KC=0.06 5$LC=0.014 8$MC=0.0034 18$NC+=0.0012 7                         
 249CFS G NC=0.0010 5$OC=0.00025 13$PC=5.E-5 3$QC=2.5E-6 18                      
 249CF  G 820.5     5 0.01    AP [M1,E2]                 0.07  5                 
@@ -661,11 +669,11 @@
 249CF  G 945.4     1 0.24    2  (E1)                                            
 249CFS G CC=0.00521 8$KC=0.00420 6$LC=0.000762 11$MC=0.000184 3$NC+=6.62E-5 10  
 249CFS G NC=5.05E-5 7$OC=1.303E-5 19$PC=2.48E-6 4$QC=1.385E-7 20                
-249CF CG M         deduced from upper limit set for CEK                         
+249CF cG M         deduced from upper limit set for ce(K)                       
 249CF  G 1007.9    1 0.73    6  (E1)                                            
 249CFS G CC=0.00467 7$KC=0.00377 6$LC=0.000681 10$MC=0.0001637 23$NC+=5.90E-5 9 
 249CFS G NC=4.51E-5 7$OC=1.163E-5 17$PC=2.21E-6 3$QC=1.247E-7 18                
-249CF CG M         deduced from upper limit set for CEK                         
+249CF cG M         deduced from upper limit set for ce(K)                       
 249CF  L 1199.8    4  (7/2-,9/2)                                                
 249CF  E                         0.026 7   7.81  22              0.026    7     
 249CFS E  CK=0.46 8 $CL=0.38 6 $CM+=0.16 3                                      
@@ -677,7 +685,8 @@
 249CF  G 1218.5    1  1.51   10M1(+E2)   0.8     3     0.027  6                 
 249CFS G KC=0.021 5$LC=0.0045 8$MC=0.00111 19$NC+=0.00041 7                     
 249CFS G NC=0.00031 6$OC=7.9E-5 14$PC=1.5E-5 3$QC=8.6E-7 17$IPC=9.9E-6 19       
-249CF CG M         EKC=0.023 3, K/L12=4.3 12. Theory: KC=0.023, K/L12=4.75 9    
+249CF cG M         |a(K)exp=0.023 {I3}, K/L12=4.3 {I12}. Theory: |a(K)=0.023,   
+249CFxcG K/L12=4.75 {I9}                                                        
 249CF  L 1238.05   17 (5/2-,7/2,9/2+)                                           
 249CF  E                         0.054 9   7.25  24              0.054    9     
 249CFS E  CK=0.35 14 $CL=0.45 9 $CM+=0.20 5                                     
@@ -700,23 +709,23 @@
 249CF    253FM A DECAY                 1967AH02                  11NDS    201108
 249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
 249CF2 H CUT=31-Dec-2010$                                                       
-249CF CA E$ Adjusted by evaluator with correction recommended by 1991Ry01       
-249CF2CA (-8.8 KEV) from measurements of 1967Ah02. Other: 1959Si88              
-249CF CA HF        R0(249CF)=1.4779 12                                          
+249CF cA E$Adjusted by evaluator with correction recommended by 1991Ry01        
+249CF2cA (-8.8 keV) from measurements of 1967Ah02. Other: 1959Si88              
+249CF cA HF        r{-0}({+249}Cf)=1.4779 {I12}                                 
 249CF DG CC$ FROM BrIcc v2.2a (13-Jul-2008) 2008Ki07, "Frozen Orbitals" appr.   
-249CF CG           Measured relative ^L and ^M x-ray intensities: 1990Po14      
-249CF CG M,MR,E(A)$From adopted gammas                                          
-249CF CL E         From adopted levels                                          
-249CF CL J         From adopted levels. Band assignments are those of 1967Ah02  
+249CF cG           Measured relative L and M x-ray intensities: 1990Po14        
+249CF cG M,MR,E(A)$From adopted gammas                                          
+249CF cL E         From adopted levels                                          
+249CF cL J         From adopted levels. Band assignments are those of 1967Ah02  
 249CF CL BAND(A)   9/2-[734] BAND                                               
 249CF CL BAND(B)   5/2+[622] BAND                                               
 249CF CL BAND(C)   1/2+[620] BAND                                               
 253FM  P 0.0          1/2+             3.00 D    12             7199      3     
-253FM CP $Q(|a) FROM 2011AuZZ and 2009AuZZ; (7197 4) 2003Au03                   
+253FM cP $Q(|a) from 2011AuZZ and 2009AuZZ; (7197 {I4}) 2003Au03                
 249CF  N 1.00      15           0.12   1                                        
 249CF PN                                                                    C   
 249CF2PN IA PER 100 A DECAYS OF PARENT                                          
-249CF CN NR        I(271.8G)=22 3 per 100 ALPHA (1967Ah02)                      
+249CF cN NR        I(271.8|g)=22 {I3} per 100 |a (1967Ah02)                     
 249CF  L 0             9/2-                                                 A   
 249CF  A 7083      4  1.3    2  3.2E+3 6                                        
 249CF  L 62.5      10  11/2-                                                A   
@@ -725,13 +734,13 @@
 249CFS G LC=34.6 20$MC=9.0 6$NC+=3.25 21                                        
 249CFS G NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                           
 249CF  L 144.8      4  5/2+            45 US     5                          B   
-249CF CL T         AG(T) (1967Ah02)                                             
+249CF cL T         |a|g(t) (1967Ah02)                                           
 249CF  A 6943      3  42.7   11  25    3                                        
 249CF  G 144.8     4  1.6    2 M2+E3     0.39    +6-8  65.1   12                
 249CFS G KC=31.5 17$LC=24.1 15$MC=6.9 5$NC+=2.57 18                             
 249CFS G NC=1.97 14$OC=0.50 4$PC=0.090 5$QC=0.00358 16                          
-249CF CG M         L12/M+=2.7 6 (1967Ah02). Theory: L12/M+(M2)=2.19,            
-249CF2CG L12/M+(E3)=1.65                                                        
+249CF cG M         L12/M+=2.7 {I6} (1967Ah02). Theory: L12/M+(M2)=2.19,         
+249CF2cG L12/M+(E3)=1.65                                                        
 249CF  L 187.8     11  7/2+                                                 B   
 249CF  A 6901      4  9.8    5   72    8                                        
 249CF  G 43.00                 M1                      100.4                A  S
@@ -749,9 +758,9 @@
 249CF  G 271.8     4  22     3 E2                      0.377                    
 249CFS G KC=0.0954 14$LC=0.204 3$MC=0.0571 9$NC+=0.0207 4                       
 249CFS G NC=0.01603 25$OC=0.00400 6$PC=0.000669 11$QC=7.75E-6 12                
-249CF CG RI        absolute intensity per 100 A DECAYS=22 3 (1967Ah02)          
-249CF CG M         K:L12:M=0.9 2: 2.0 2: 0.8 1 (1967Ah02). Theory:              
-249CF2CG K:L12:M=0.90: 1.50: 0.540                                              
+249CF cG RI        absolute intensity per 100 |a decays=22 {I3} (1967Ah02)      
+249CF cG M         K:L12:M=0.9 {I2}: 2.0 {I2}: 0.8 {I1} (1967Ah02). Theory:     
+249CF2cG K:L12:M=0.90: 1.50: 0.540                                              
 249CF  L 440          (3/2+)                                                C   
 249CF  A 6650      4  2.4    4   23    5                                        
 249CF  L 460          (5/2+)                                                C   
@@ -759,7 +768,7 @@
 249CF  L 550.4     11 (1/2+,3/2,5/2+)                                           
 249CF  A 6541      5  1.5    4   11    4                                        
 249CF  G 134                                                                    
-249CF CG           EXISTENCE of G deduced from (ALPHA,GAMMA) coin (1967Ah02)    
+249CF cG           Existence of |g deduced from (|a,|g) coin (1967Ah02)         
 249CF  G 405       2  0.7    AP[E2]                    0.1131 22                
 249CFS G KC=0.0506 9$LC=0.0455 11$MC=0.0125 3$NC+=0.00452 11                    
 249CFS G NC=0.00349 8$OC=0.000877 20$PC=0.000151 4$QC=2.94E-6 6                 
@@ -769,23 +778,24 @@
 249CF    249CF(D,D')                   1975YA11                  11NDS    201108
 249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
 249CF2 H CUT=31-Dec-2010$                                                       
-249CF C  ED=15-MEV. Measured SIGMA(THETA); THETA from 20 DEG to 140 DEG at      
-249CF2C  10 DEG intervals. (FWHM|?10 keV, private communication).               
-249CF CL           All the observed levels were analyzed on the assumption      
-249CF2CL that they belong to collective states coupled to the 9/2-[734]         
-249CF3CL neutron state. Previously reported single-particle states,             
-249CF4CL 7/2[624] and 1/2[620], were not seen (1975Ya11)                        
-249CF CL J         The JPI assignments are from 1975Ya11 and are based on       
-249CF2CL rotational structure, deduced ^K-value from the level spacing,         
-249CF3CL and previously identified level assignments according to:              
-249CF4CL (^E{-K+1}-E{-k})/(E{-k+2}-E{-k+1})=(K+1)/(K+2)                         
+249CF c  E(d)=15-MeV. Measured |s(|q); |q from 20|' to 140|' at                 
+249CF2c  10|' intervals. (FWHM|?10 keV, private communication).                 
+249CF cL           All the observed levels were analyzed on the assumption      
+249CF2cL that they belong to collective states coupled to the 9/2-[734]         
+249CF3cL neutron state. Previously reported single-particle states,             
+249CF4cL 7/2[624] and 1/2[620], were not seen (1975Ya11)                        
+249CF cL J         The J|p assignments are from 1975Ya11 and are based on       
+249CF2cL rotational structure, deduced K-value from the level spacing,          
+249CF3cL and previously identified level assignments according to:              
+249CF4cL (E{-K+1}-E{-k})/(E{-k+2}-E{-k+1})=(K+1)/(K+2)                          
 249CF tL $----------------------------------------------------------------------
 249CF tL $              Cross section data from 1975Ya11                        
 249CF tL $                             d|s/d|W (|mb/sr)                         
 249CF tL $  E_level(keV)     (90|')            (125|')             (140|')      
 249CF tL $----------------------------------------------------------------------
-249CF TL $  0           8.97E+4 {I45}     1.191E+4 {I10}          1.24E+4 {I7}  
-249CF TL $  61          2.06E+2 {I21}          1.31E+3 {14}        1.21E+3 {I13}
+249CF tL $  0           8.97|*10{+4} {i45}     11910 {i10}          1.24|*10{+4}
+249CF+tL  {i7}                                                                  
+249CF tL $  61          206 {i21}          1310 {14}        1210 {i13}          
 249CF tL $  135         640 {I64}          330 {I33}            340 {I34}       
 249CF tL $  186         17 {I9}            13{I2}               8 {I3}          
 249CF tL $  220         41 {I6}            44 {I5}              30 {I3}         
@@ -840,15 +850,15 @@
 249CF  L 135       2  13/2-                                      330      33D   
 249CF  L 145          5/2+                                                  E  S
 249CF cL J$ From |g to 5/2{++} state                                            
-249CF CL           Level obscured by the strong 13/2- member of GS band         
+249CF cL           Level obscured by the strong 13/2- member of g.s. band       
 249CF  L 186       3  7/2+                                        13      2 E   
 249CF  L 220       2  15/2-                                       44      5 D   
 249CF  L 241       3  9/2+                                         8      2 E   
 249CF  L 315       3  17/2-                                       22      3 D   
-249CF CL           Probably includes the weaker 11/2+ member of the 5/2+ band   
+249CF cL           Probably includes the weaker 11/2+ member of the 5/2+ band   
 249CF  L 384       4  13/2+                                                 E   
-249CF CL           Level not identified at 125 DEG.                             
-249CF2CL DSIGMA/DOMEGA (140 DEG)=2 1                                            
+249CF cL           Level not identified at 125|'.                               
+249CF2cL d|s/d|W (140|')=2 {I1}                                                 
 249CF  L 425       4  19/2-                                        7      2 D   
 249CF  L 668       2  13/2-                                        9      2 F   
 249CF  L 751       3  15/2-                                        5      1 F   
@@ -861,8 +871,8 @@
 249CF  L 992       2  13/2+                                       13      4 H   
 249CF  L 1007      4                                               6      2     
 249CF  L 1031      5                                                            
-249CF CL           Level not identified at 125 DEG.                             
-249CF2CL DSIGMA/DOMEGA (140 DEG)=6 2                                            
+249CF cL           Level not identified at 125|'.                               
+249CF2cL d|s/d|W (140|')=6 {I2}                                                 
 249CF  L 1063      2  13/2+                                       20      4 I   
 249CF  L 1078      3  15/2+                                       16      4 J   
 249CF  L 1115      4                                               4      1     
@@ -890,7 +900,7 @@
 249CF    249CF(207PB,207PB'G)          2010TA22                  11NDS    201108
 249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
 249CF2 H CUT=31-Dec-2010$                                                       
-249CF C  E=1430-MEV from ^ATLAS. |g-rays were detected with Gammasphere         
+249CF c  E=1430-MeV from ATLAS. |g-rays were detected with Gammasphere          
 249CF c  Measured: E|g, I|g, |g|g, (x ray)|g coin and |g|g|g                    
 249CF cG E$ Uncertainty is 0.3 keV for strong |g-rays and 1 keV for weak        
 249CF2cG |g-rays, as communicated in an e-mail reply of Oct 18, 2010 from       
@@ -904,7 +914,7 @@
 249CF  L 62.47      5   11/2-                                               a   
 249CF DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 249CF  G 62.47                                                                  
-249CF CG E$ 249ES EC decay in 1976Ah07                                          
+249CF cG E${+249}Es |e decay in 1976Ah07                                        
 249CF  L 135.9     10  (13/2-)                                              A   
 249CF  G 136        1                                                          S
 249CF  L 220.5     10  (15/2-)                                              a   
