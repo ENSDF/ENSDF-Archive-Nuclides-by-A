@@ -3,26 +3,26 @@
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
  94TC  Q -1574     6 8623    5 4640    5 -3920   6     2012WA38                 
- 94TC CQ Note: Current evaluation has used the following Q record               
- 94TC  Q -1586     138623    6 4639    5 -3923   6     2003AU03                 
- 94TC CL T$From Doppler-shift attenuation in (p,n|g), if not noted otherwise.   
- 94TC CL E$From least-squares fit to EG whenever possible, and assuming         
- 94TCaCL |D^E|g=1 keV if unknown.                                               
- 94TC CG M$If not noted otherwise, multipolarities are deduced from |g(|q)      
- 94TCaCG measured in (p,n|g) together with restrictions from J|p.               
- 94TC CG MR$From (p,n|g).                                                       
- 94TC CL T(H)$from (HI,XNG)                                                     
- 94TC CG M(I)$93NB(A,3NG)                                                       
- 94TC CG M(K)$94MO(P,NG)                                                        
+ 94TC cQ $Note: Current evaluation has used the following Q record              
+ 94TC2cQ -1586     138623    6 {I4639}    5 -3923   6     2003Au03              
+ 94TC cL T$From Doppler-shift attenuation in (p,n|g), if not noted otherwise.   
+ 94TC cL E$From least-squares fit to E|g whenever possible, and assuming        
+ 94TCacL |DE|g=1 keV if unknown.                                                
+ 94TC cG M$If not noted otherwise, multipolarities are deduced from |g(|q)      
+ 94TCacG measured in (p,n|g) together with restrictions from J|p.               
+ 94TC cG MR$From (p,n|g).                                                       
+ 94TC cL T(H)$from (HI,xn|g)                                                    
+ 94TC cG M(I)${+93}Nb(|a,3n|g)                                                  
+ 94TC cG M(K)${+94}Mo(p,n|g)                                                    
  94TC CL BAND(A)$SEQUENCE BASED ON (9-)                                         
  94TC CL BAND(B)$SEQUENCE BASED ON (17-)                                        
  94TC CL BAND(C)$SEQUENCE BASED ON (16-)                                        
  94TC CL BAND(D)$SEQUENCE BASED ON (16-)                                        
  94TC CL BAND(E)$SEQUENCE BASED ON (15+)                                        
- 94TC CG E(J),RI(J)$From (HI,XNG)                                               
- 94TC CL T(G)$From 93NB(A,3NG)                                                  
- 94TC CL T(F)$From 94MO(P,NG)                                                   
- 94TC CL J$Unless noted otherwise, based on G(THETA).                           
+ 94TC cG E(J),RI(J)$From (HI,xn|g)                                              
+ 94TC cL T(G)$From {+93}Nb(|a,3n|g)                                             
+ 94TC cL T(F)$From {+94}Mo(p,n|g)                                               
+ 94TC cL J$Unless noted otherwise, based on |g(|q).                             
  94TC  XA94RU EC DECAY                                                          
  94TC  XB92MO(3HE,P)                                                            
  94TC  XC92MO(A,D)                                                              
@@ -32,15 +32,15 @@
  94TC  XG(HI,XNG)                                                               
  94TC PN                                                                     6  
  94TC  L 0.0         7+                293 M     1                              
- 94TCX L XREF=ABCDEFG$%EC+%B+=100$MOMM1=5.08 8 (1989RA17)                       
- 94TC CL T$from 1963Ma21. Others: 295 m 10 (1965Ba48), 270 m 12 (1962Mo06).     
- 94TC CL J$log| {Ift}=5.1 to 6+ and logft=6 to 8+                               
+ 94TCX L XREF=ABCDEFG$%EC+%B+=100$MOMM1=5.08 8 (1989Ra17)                       
+ 94TC cL T$from 1963Ma21. Others: 295 m 10 (1965Ba48), 270 m 12 (1962Mo06).     
+ 94TC cL J$log| {Ift}=5.1 to 6+ and logft=6 to 8+                               
  94TC  L 76        3 (2)+              52.0 M    10                          M  
- 94TCX L XREF=ABEF$%EC+%B+=100$%IT<0.1 (1967DI01)                               
- 94TC CL T$weighted average of 52.5 min 15 (1950Me21), 53 min 2 (1962Mo06),     
- 94TCaCL and 50 min 2 (1948Mo19).                                               
- 94TC CL E$from 94MO(3HE,T).                                                    
- 94TC CL J$LOGFT=5.6 to 2+                                                      
+ 94TCX L XREF=ABEF$%EC+%B+=100$%IT<0.1 (1967Di01)                               
+ 94TC cL T$weighted average of 52.5 min 15 (1950Me21), 53 min 2 (1962Mo06),     
+ 94TCacL and 50 min 2 (1948Mo19).                                               
+ 94TC cL E$from {+94}Mo({+3}He,t).                                              
+ 94TC cL J$log| {Ift}=5.6 to 2+                                                 
  94TC  G 76        3                                            100             
  94TC  L 98        3 (3+)                                                       
  94TCX L XREF=E                                                                 
@@ -51,7 +51,7 @@
  94TCS G CC=0.27 4$KC=0.24 3$LC=0.029 7$MC=0.0053 12$NC+=0.00102 20             
  94TC  L 212.4     10(5+)              5 NS      LT                             
  94TCX L XREF=BCDEF$FLAG=G                                                      
- 94TC CL J$L({+3}He,p)=4+6                                                      
+ 94TC cL J$L({+3}He,p)=4+6                                                      
  94TC  G 109.0       100       (M1+E2)   -0.02   8                              
  94TCX G FLAG=JK                                                                
  94TCS G CC=0.223 7$KC=0.195 6$LC=0.0232 12$MC=0.00421 22$NC+=0.00082 4         
@@ -70,9 +70,10 @@
  94TCS G CC=0.0086                                                              
  94TC  L 443       3 1+                                                         
  94TCX L XREF=ABC(450)EF                                                        
- 94TC CL J$LOGFT=3.9 from 0+                                                    
+ 94TC cL J$log| {Ift}=3.9 from 0+                                               
  94TC  G 366.9     2 100       M1(+E2)   +0.17   10                             
- 94TCX G FLAG=K$EKC=0.0077 8                                                    
+ 94TCX G FLAG=K                                                                 
+ 94TC cG $|a(K)exp=0.0077 {I8}                                                  
  94TCS G CC=0.0091 2                                                            
  94TC  L 478       3 (3-)                                                       
  94TCX L XREF=BEF                                                               
@@ -131,7 +132,7 @@
  94TCS G CC=0.0026                                                              
  94TC  L 968       3 1+                0.074 PS  19                             
  94TCX L XREF=AEF$FLAG=F                                                        
- 94TC CL J$LOGFT=3.8 from 0+                                                    
+ 94TC cL J$log| {Ift}=3.8 from 0+                                               
  94TC  G 524.7     1 10.4    6 (M1+E2)   +0.03   22                             
  94TCX G FLAG=K                                                                 
  94TCS G CC=0.0039 1                                                            
@@ -358,7 +359,7 @@
  94TC  G 2233.6    5 64      15                                                 
  94TC  L 2347.1    5 (13+)             4.5 NS    6                              
  94TCX L XREF=BCDG$FLAG=H                                                       
- 94TC CL T$from (HI,XNG). Other: AP 3 NS in 93NB(A,3NG)                         
+ 94TC cL T$from (HI,xn|g). Other: |?3 ns in {+93}Nb(|a,3n|g)                    
  94TC  G 283.4     4 100       (Q)                                              
  94TCX G FL=2064.1$FLAG=J                                                       
  94TC  L 2397                                                                   
@@ -371,25 +372,25 @@
  94TCX L XREF=B                                                                 
  94TC  L 2719        (1+)                                                       
  94TCX L XREF=BC                                                                
- 94TC CL J$L(3HE,P)=0                                                           
+ 94TC cL J$L({+3}He,p)=0                                                        
  94TC  L 2.86E+3   3                                                            
  94TCX L XREF=C                                                                 
  94TC  L 2960        (3+)                                                       
  94TCX L XREF=BC                                                                
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 3014.0    6                                                            
  94TCX L XREF=G                                                                 
  94TC  G 667.0     4 100                                                        
  94TCX G FLAG=J                                                                 
  94TC  L 3082        (3+)                                                       
  94TCX L XREF=BC                                                                
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 3144        1+,2+,3+                                                   
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2,2+4                                                       
+ 94TC cL J$L({+3}He,p)=2,2+4                                                    
  94TC  L 3187        1+,2+,3+                                                   
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2,2+4                                                       
+ 94TC cL J$L({+3}He,p)=2,2+4                                                    
  94TC  L 3261                                                                   
  94TCX L XREF=B                                                                 
  94TC  L 3310                                                                   
@@ -412,23 +413,23 @@
  94TCX L XREF=B                                                                 
  94TC  L 3627        1+,2+,3+                                                   
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2,2+4                                                       
+ 94TC cL J$L({+3}He,p)=2,2+4                                                    
  94TC  L 3677        1+,2+,3+                                                   
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2,2+4                                                       
+ 94TC cL J$L({+3}He,p)=2,2+4                                                    
  94TC  L 3756                                                                   
  94TCX L XREF=B                                                                 
  94TC  L 3792        (3+)                                                       
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 3840        (3+)                                                       
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 3889                                                                   
  94TCX L XREF=B                                                                 
  94TC  L 3956        (3+)                                                       
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 3970.0    7 (14+)                                                      
  94TCX L XREF=G                                                                 
  94TC  G 1622      1 100                                                        
@@ -443,13 +444,13 @@
  94TCX G FLAG=J                                                                 
  94TC  L 4071        1+,2+,3+                                                   
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2                                                           
+ 94TC cL J$L({+3}He,p)=2                                                        
  94TC  L 4132        (3+)                                                       
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 4227        (3+)                                                       
  94TCX L XREF=B                                                                 
- 94TC CL J$L(3HE,P)=2+4                                                         
+ 94TC cL J$L({+3}He,p)=2+4                                                      
  94TC  L 4272                                                                   
  94TCX L XREF=B                                                                 
  94TC  L 4293.2    8 (15+)                                                      
@@ -568,48 +569,48 @@
  94TC    94RU EC DECAY                 1967EI01                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC CL J,T$From adopted levels.                                               
- 94TC CG $1967EI01: 2 Ge(Li) detectors, measured E|g, I|g. 2 NaI for |g|g.      
- 94TC CG $Other: level scheme and E|g have been confirmed by 1973Gr40.          
- 94TC CG RI$Average of 1967Ei01 and 1973Gr40.                                   
- 94TC CE $Sum(I|b)<0.5% deduced from I|g(511|g).                                
- 94TC CE TI$From intensity balance.                                             
+ 94TC cL J,T$From adopted levels.                                               
+ 94TC cG $1967Ei01: 2 Ge(Li) detectors, measured E|g, I|g. 2 NaI for |g|g.      
+ 94TC cG $Other: level scheme and E|g have been confirmed by 1973Gr40.          
+ 94TC cG RI$Average of 1967Ei01 and 1973Gr40.                                   
+ 94TC cE $Sum(I|b)<0.5% deduced from I|g(511|g).                                
+ 94TC cE TI$From intensity balance.                                             
  94RU  P 0.0         0+                51.8 M    6              1586      13    
  94TC  N 0.752       1         1.0       1.0                                    
- 94TC CN NR$from |SI{-g}((2)+)=100                                              
+ 94TC cN NR$from |SI{-g}((2)+)=100                                              
  94TC PN                                                                     4  
  94TC  L 0.0         7+                293 M     1                              
  94TCX L %EC+%B+=100$%IT<0.1                                                    
  94TC  L 76        3 (2)+              52.0 M    10                             
  94TCX L %EC+%B+=100                                                            
  94TC  G 76        3                                            0.1       LT   S
- 94TC CG E$deduced from adopted levels, G has not been experimentally observed. 
- 94TC CG TI$from I|g(76|g)/I|g(871|g, {+94}Mo)<0.1%.                            
+ 94TC cG E$deduced from adopted levels, |g has not been experimentally observed.
+ 94TC cG TI$from I|g(76|g)/I|g(871|g, {+94}Mo)<0.1%.                            
  94TC  L 442.5     201+                                                         
  94TC  G 367.2     5 100     10                                                 
  94TC  E             0.004   3 73      103.92    6              73        10    
  94TCS E EAV=60.4$CK=0.8670$CL=0.10777 4                                        
  94TC  L 966.9     201+                                                         
  94TC  G 525       1 2.4     3                                                  
- 94TC CG RI$2.0 {I5} (1967Ei01), 2.7 {I3} (1973Gr40).                           
+ 94TC cG RI$2.0 {i5} (1967Ei01), 2.7 {i3} (1973Gr40).                           
  94TC  G 891.2     5 33      7                                                  
- 94TC CG RI$40 {I4} (1967Ei01), 26.0 {I30} (1973Gr40).                          
+ 94TC cG RI$40 {i4} (1967Ei01), 26.0 {i30} (1973Gr40).                          
  94TC  E                       27      6 3.80    10             27        6     
  94TCS E CK=0.8638 2$CL=0.11036 13                                              
                                                                                 
  94TC    92MO(3HE,P)                   1979RA16                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  E=25 MeV. Enriched target. Magnetic spectrometer, FWHM=45 keV. |q=5|'  
- 94TCaC  to 50|'.  DWBA analysis. For some levels, coupled-channels             
- 94TCaC  calculations are performed which take into account the interference    
- 94TCaC  between one-step and two-step process.                                 
- 94TC CL E$|DE=10 keV to 15 keV                                                 
- 94TC CL L$From DWBA.                                                           
- 94TC CL E(A)$Possible doublet.                                                 
- 94TC CL L(B)$Angular distribution could be of L=0 or L=0+2 shape, but no       
- 94TCaCL assignments are possible because of missing data points and large      
- 94TCaCL errors.                                                                
+ 94TC c  E=25 MeV. Enriched target. Magnetic spectrometer, FWHM=45 keV. |q=5|'  
+ 94TCac  to 50|'. DWBA analysis. For some levels, coupled-channels              
+ 94TCac  calculations are performed which take into account the interference    
+ 94TCac  between one-step and two-step process.                                 
+ 94TC cL E$|DE=10 keV to 15 keV                                                 
+ 94TC cL L$From DWBA.                                                           
+ 94TC cL E(A)$Possible doublet.                                                 
+ 94TC cL L(B)$Angular distribution could be of L=0 or L=0+2 shape, but no       
+ 94TCacL assignments are possible because of missing data points and large      
+ 94TCacL errors.                                                                
  94TC  L 0                                             6                        
  94TC  L 72                                            2                        
  94TC  L 108                                                                    
@@ -670,11 +671,12 @@
  94TC    92MO(A,D)                     1972ZI01                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  E=50 MeV. Enriched target. Si(Li) |DE/E detector, FWHM=65 keV.         
- 94TCaC  |q=20|'. Measured E, |s(|q).                                           
- 94TC CL J$In agreement with adopted values. Values assigned by  comparison of  
- 94TCaCL the intensities and the angular distributions with the corresponding   
- 94TCaCL states (same J|p, similar  energy and intensity) in 90ZR(A,D)92NB.     
+ 94TC c  E=50 MeV. Enriched target. Si(Li) |DE/E detector, FWHM=65 keV.         
+ 94TCac  |q=20|'. Measured E, |s(|q).                                           
+ 94TC cL J$In agreement with adopted values. Values assigned by comparison of   
+ 94TCacL the intensities and the angular distributions with the corresponding   
+ 94TCacL states (same J|p, similar energy and intensity) in                     
+ 94TCxcL {+90}Zr(|a,d){+92}Nb.                                                  
  94TC  L 0           7+                                                         
  94TC  L 1.0E+2    3                                                            
  94TC  L 2.1E+2    3 (5+)                                                       
@@ -700,21 +702,21 @@
  94TC    93NB(A,3NG)                   1982BE01                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  1982BE01: 93NB(A,3NG) E=30 MeV to 50 MeV. Ge(Li) . Measured E|g, I|g,  
- 94TCaC  |g|g, excitation functions, |g(|q), |g(t).                             
- 94TC C  1971LE20: 92MO(A,NPG) E=30 MeV. Superseded by 1982BE01                 
- 94TC CL $The authors report the 168.7-keV, 185.8-keV, and 90.5-keV |g's to     
- 94TCaCL have a flat background with 50 ns<T<10 |ms. From this they propose     
- 94TCaCL an isomeric state above the 2420.7-keV level.                          
- 94TC CL J$From adopted levels.                                                 
- 94TC CL T$From |g(t) with respect to beam pulse.                               
- 94TC CL T(B)$From 1982BE01                                                     
- 94TC CL $1982Be01: interchange the sequence of the 169-186 cascade with the    
- 94TCaCL intermediate level at 2234.9 keV. The evaluators adopted the sequence  
- 94TCaCL of (HI,XNG) placing the (10-) level at 2252.0                          
- 94TC CL T(A)$From 1971LE20                                                     
- 94TC CG RI$In-beam intensity measured at E=45 MeV.                             
- 94TC CG M$Deduced from |g(|q) angular distribution coefficients.               
+ 94TC c  1982Be01: {+93}Nb(|a,3n|g) E=30 MeV to 50 MeV. Ge(Li). Measured E|g,   
+ 94TCac  I|g, |g|g, excitation functions, |g(|q), |g(t).                        
+ 94TC c  1971Le20: {+92}Mo(|a,np|g) E=30 MeV. Superseded by 1982Be01            
+ 94TC cL $The authors report the 168.7-keV, 185.8-keV, and 90.5-keV |g's to     
+ 94TCacL have a flat background with 50 ns<T{-1/2}<10 |ms. From this they       
+ 94TCacL propose an isomeric state above the 2420.7-keV level.                  
+ 94TC cL J$From adopted levels.                                                 
+ 94TC cL T$From |g(t) with respect to beam pulse.                               
+ 94TC cL T(B)$From 1982Be01                                                     
+ 94TC cL $1982Be01: interchange the sequence of the 169-186 cascade with the    
+ 94TCacL intermediate level at 2234.9 keV. The evaluators adopted the sequence  
+ 94TCacL of (HI,xn|g) placing the (10-) level at 2252.0                         
+ 94TC cL T(A)$From 1971Le20                                                     
+ 94TC cG RI$In-beam intensity measured at E=45 MeV.                             
+ 94TC cG M$Deduced from |g(|q) angular distribution coefficients.               
  94TC PN                                                                     5  
  94TC  G 90.5        6       1                                                  
  94TC  L 0           7+                                                         
@@ -751,44 +753,44 @@
  94TC    94MO(P,NG)                    1981AD08                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  1981Ad08: E=5.0 MeV to 8.0 MeV. Enriched target. two Ge(Li) detectors  
- 94TCaC  with FWHM=1.8 keV, and 1.9 keV at 1332 MeV. Measured E|g, I|g, |g-ray  
- 94TCaC  excitation functions, n|g coinc, |g|g coin, |g(|q). Deduced T from     
- 94TCaC  Doppler-shift attenuation. Hauser-Feshbach calculations of |s(|q).     
- 94TC C  1979Mi08: E=5.39 MeV, 5.82 MeV, and 6.14 MeV. Enriched target.         
- 94TCaC  Ge(Li), FWHM=0.5 keV at 50 keV. Si(Li), FWHM=3.3 keV at  320 keV.      
- 94TCaC  Measured E|g, I|g, Ice, I|g on and off IAR. Deduced |a(K)exp,          
- 94TCaC  |a(L+...)exp from absolute I|g, Ice rates using intensity calibrated   
- 94TCaC  sources. The same measurement,  together with a more detailed          
- 94TCaC  discussion of spin arguments, is presented in 1978MiZO.                
- 94TC C  1974Mc14: E=5.82 MeV. Enriched target. Ge(Li) detector, FWHM=1.5 keV   
- 94TCaC  at 237 keV. Measured |g(t) with respect to pulsed beam..               
- 94TC C  1973Mc04:E=5.52 MeV, 5.82 MeV, and 6.15 MeV. Enriched target.          
- 94TCaC  Measured E(n) with the time of flight , |s(|q), E|g.                   
- 94TC C  Others: 1975Ke12, 1969De22.                                            
- 94TC CL $Level scheme constructed on the basis of |g|g, n|g coin, and |g-ray   
- 94TCaCL threshold measurements.                                                
- 94TC CL J$From adopted levels.                                                 
- 94TC CL T$From Doppler-shift attenuation (1981Ad08) if not indicated           
- 94TCaCL otherwise. The uncertainties include the statistical uncertainties     
- 94TCaCL and 20% uncertainty due to the stopping power.                         
- 94TC CL E$From least-squares fit to EG, fixing the first excited state energy  
- 94TCaCL at 76 keV 3, as measured in 94MO(3HE,T)                                
- 94TC CL T(E)$From |g(t) with respect to beam pulse (1974Mc14).                 
- 94TC CG E$From 1981Ad08. The energies of other measurements (only few |g's     
- 94TCaCG are measured by other authors) agree with 1981Ad08 within the          
- 94TCaCG uncertainty limits.                                                    
- 94TC CG RI$Branching ratios for each level (1981Ad08).                         
- 94TC CG M$From |a(K)exp, |a(L+...)exp, and |g(|q) measured at three            
- 94TCaCG bombarding energies, and restrictions imposed by J|p.                  
- 94TC CG MR$From p,|g(|q) measured at three bombarding  energies (1981Ad08).    
- 94TCaCG |d from |a(K)exp (1979Mi08) is given as comment.                       
- 94TC CG E(B)$Missing in table but |g is shown in drawing (1981Ad08).           
- 94TC CG MR(D)$-0.32<|d<0                                                       
+ 94TC c  1981Ad08: E=5.0 MeV to 8.0 MeV. Enriched target. two Ge(Li) detectors  
+ 94TCac  with FWHM=1.8 keV, and 1.9 keV at 1332 MeV. Measured E|g, I|g, |g-ray  
+ 94TCac  excitation functions, n|g coinc, |g|g coin, |g(|q). Deduced T{-1/2}    
+ 94TCac  from Doppler-shift attenuation. Hauser-Feshbach calculations of |s(|q).
+ 94TC c  1979Mi08: E=5.39 MeV, 5.82 MeV, and 6.14 MeV. Enriched target.         
+ 94TCac  Ge(Li), FWHM=0.5 keV at 50 keV. Si(Li), FWHM=3.3 keV at 320 keV.       
+ 94TCac  Measured E|g, I|g, Ice, I|g on and off IAR. Deduced |a(K)exp,          
+ 94TCac  |a(L+...)exp from absolute I|g, Ice rates using intensity calibrated   
+ 94TCac  sources. The same measurement, together with a more detailed           
+ 94TCac  discussion of spin arguments, is presented in 1978MiZO.                
+ 94TC c  1974Mc14: E=5.82 MeV. Enriched target. Ge(Li) detector, FWHM=1.5 keV   
+ 94TCac  at 237 keV. Measured |g(t) with respect to pulsed beam..               
+ 94TC c  1973Mc04:E=5.52 MeV, 5.82 MeV, and 6.15 MeV. Enriched target.          
+ 94TCac  Measured E(n) with the time of flight, |s(|q), E|g.                    
+ 94TC c  Others: 1975Ke12, 1969De22.                                            
+ 94TC cL $Level scheme constructed on the basis of |g|g, n|g coin, and |g-ray   
+ 94TCacL threshold measurements.                                                
+ 94TC cL J$From adopted levels.                                                 
+ 94TC cL T$From Doppler-shift attenuation (1981Ad08) if not indicated           
+ 94TCacL otherwise. The uncertainties include the statistical uncertainties     
+ 94TCacL and 20% uncertainty due to the stopping power.                         
+ 94TC cL E$From least-squares fit to E|g, fixing the first excited state energy 
+ 94TCacL at 76 keV 3, as measured in {+94}Mo({+3}He,t)                          
+ 94TC cL T(E)$From |g(t) with respect to beam pulse (1974Mc14).                 
+ 94TC cG E$From 1981Ad08. The energies of other measurements (only few |g's     
+ 94TCacG are measured by other authors) agree with 1981Ad08 within the          
+ 94TCacG uncertainty limits.                                                    
+ 94TC cG RI$Branching ratios for each level (1981Ad08).                         
+ 94TC cG M$From |a(K)exp, |a(L+...)exp, and |g(|q) measured at three            
+ 94TCacG bombarding energies, and restrictions imposed by J|p.                  
+ 94TC cG MR$From p,|g(|q) measured at three bombarding energies (1981Ad08).     
+ 94TCacG |d from |a(K)exp (1979Mi08) is given as comment.                       
+ 94TC cG E(B)$Missing in table but |g is shown in drawing (1981Ad08).           
+ 94TC cG MR(D)$-0.32<|d<0                                                       
  94TC PN                                                                     7  
  94TC  L 0           7+                                                         
  94TC  L 76        3 (2)+                                                       
- 94TC CL E$from 94MO(3HE,T)                                                     
+ 94TC cL E$from {+94}Mo({+3}He,t)                                               
  94TC  L 98        3 (3+)                                                       
  94TC  L 101.90    20(6+)                                                       
  94TC  G 101.9     2 100       (M1+E2)   +0.09   13                             
@@ -800,13 +802,13 @@
  94TC  G 145.2     2 100       M1(+E2)   -0.03   2                              
  94TCX G FL=98$EKC=0.100 10                                                     
  94TCS G CC=0.1005 4$KC=0.0879 3$LC=0.01040 6$MC=0.00189$NC+=0.00037            
- 94TC CG MR$0.27 {I+10-16} from |a(K)exp.                                       
+ 94TC cG MR$0.27 {I+10-16} from |a(K)exp.                                       
  94TC  L 336       3 (2)-              1.5 NS    3                              
  94TCX L FLAG=E                                                                 
  94TC  G 237.6     2 98.4    20E1(+M2)   +0.03   4                              
  94TCX G FL=98$EKC=0.0111 12                                                    
  94TCS G CC=0.0112 6$KC=0.0098 5$LC=0.00112 6$MC=0.00020                        
- 94TC CG MR$0.11 {I+4-7} from |a(K)exp.                                         
+ 94TC cG MR$0.11 {I+4-7} from |a(K)exp.                                         
  94TC  G 260.1     2 1.6     2 (E1)                                             
  94TCX G FL=76                                                                  
  94TCS G CC=0.0086                                                              
@@ -814,16 +816,16 @@
  94TC  G 366.9     2 100       M1(+E2)   +0.17   10                             
  94TCX G EKC=0.0077 8                                                           
  94TCS G CC=0.0091 2                                                            
- 94TC CG MR$<0.45 from |a(K)exp.                                                
+ 94TC cG MR$<0.45 from |a(K)exp.                                                
  94TC  L 478       3 (3)-                                                       
  94TC  G 141.8     2 48      3 M1(+E2)   +0.02   4                              
  94TCX G EKC=0.098 11                                                           
  94TCS G CC=0.1071 8$KC=0.0936 7$LC=0.01108 13$MC=0.00201$NC+=0.00039           
- 94TC CG MR$0.15 {I15} from |a(K)exp.                                           
+ 94TC cG MR$0.15 {i15} from |a(K)exp.                                           
  94TC  G 234.2     2 16      1 (E1+M2)   +0.04   3                              
  94TCX G EKC=0.016 5                                                            
  94TCS G CC=0.0117 5$KC=0.0103 4$LC=0.00117 6$MC=0.00021                        
- 94TC CG MR$0.23 {I+9-14} from |a(K)exp.                                        
+ 94TC cG MR$0.23 {I+9-14} from |a(K)exp.                                        
  94TC  G 379.4     2 27      2 (E1+M2)   -0.08   4                              
  94TCX G FL=98                                                                  
  94TCS G CC=0.0033 3                                                            
@@ -1012,13 +1014,13 @@
  94TC    94MO(3HE,T)                   1977HA05                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  E=24 MeV. Enriched target. Split-pole spectrograph, FWHM=18 keV to 24  
- 94TCaC  keV. |q=11|' to 54|'. Single-step distorted-wave calculations have     
- 94TCaC  been performed but were not able to reproduce the angular              
- 94TCaC  distribution satisfactorily. J|p values are in general agreement  with 
- 94TCaC  adopted values, except for 442 with J|p=1+                             
- 94TC C  Other: 1969De22.                                                       
- 94TC CL J$From |s(|q).                                                         
+ 94TC c  E=24 MeV. Enriched target. Split-pole spectrograph, FWHM=18 keV to 24  
+ 94TCac  keV. |q=11|' to 54|'. Single-step distorted-wave calculations have     
+ 94TCac  been performed but were not able to reproduce the angular              
+ 94TCac  distribution satisfactorily. J|p values are in general agreement with  
+ 94TCac  adopted values, except for 442 with J|p=1+                             
+ 94TC c  Other: 1969De22.                                                       
+ 94TC cL J$From |s(|q).                                                         
  94TC  L 0           7+                                                         
  94TC  L 76        3 2+                                                         
  94TC  L 99        3 3+,(4+)                                                    
@@ -1033,87 +1035,87 @@
  94TC    (HI,XNG)                      2000GH01                  06NDS    200609
  94TC  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 107, 2423 (2006)$     
  94TC2 H CUT=1-Jan-2006$                                                        
- 94TC C  2000GH01: 65CU(36S,|a3n|g) E=142 MeV.  Measured E|g, |g|g, I|g,        
- 94TCaC  |g|g(|q)(DCO) using the Gammasphere array of 36 HPGe detectors.        
- 94TCaC  Other: 1995GH06, superseded by 2000GH01.                               
- 94TC CL E$From least-squares fit to E|g                                        
- 94TC CG E$|D(E|g)=0.4 for E|g<1500 keV and 1.0 for E|g>1500 keV as suggested   
- 94TCaCG by 2000Gh01                                                            
- 94TC CL J$Based on G(THETA), asymmetry ratios R and G intensity pattern.       
- 94TC2CL The levels 9+,11+,13+ and 14+ are adopted as                           
- 94TCaCL (9+),(11+),(13+) and (14+).                                            
+ 94TC c  2000Gh01: {+65}Cu({+36}S,|a3n|g) E=142 MeV. Measured E|g, |g|g, I|g,   
+ 94TCac  |g|g(|q)(DCO) using the Gammasphere array of 36 HPGe detectors.        
+ 94TCac  Other: 1995Gh06, superseded by 2000Gh01.                               
+ 94TC cL E$From least-squares fit to E|g                                        
+ 94TC cG E$|D(E|g)=0.4 for E|g<1500 keV and 1.0 for E|g>1500 keV as suggested   
+ 94TCacG by 2000Gh01                                                            
+ 94TC cL J$Based on |g(|q), asymmetry ratios R and |g intensity pattern.        
+ 94TC2cL The levels 9+,11+,13+ and 14+ are adopted as                           
+ 94TCacL (9+),(11+),(13+) and (14+).                                            
  94TC CL BAND(A)$SEQUENCE BASED ON (9-)                                         
  94TC CL BAND(B)$SEQUENCE BASED ON (17-)                                        
  94TC CL BAND(C)$SEQUENCE BASED ON (16-)                                        
  94TC CL BAND(D)$SEQUENCE BASED ON (16-)                                        
  94TC CL BAND(E)$SEQUENCE BASED ON (15+)                                        
- 94TC C  1981LE11: 78SE(20NE,3NPG) $E=81 MeV. Enriched target. Ge(Li)           
- 94TCaC  detectors, measured E|g, I|g, |g|g, |g(t) distribution with respect    
- 94TCaC  to beam pulse. Low-energy photon spectrometer. Superseded by the far   
- 94TCaC  more complete experiment of 2000GH01                                   
- 94TC C  1995GH06: 65CU(36S,|a3n|g)  E=135,142 MeV, 66ZN(31P,2PNG) E=115 MeV.   
- 94TCaC  Superseded by the more complete experiment of 2000GH01                 
- 94TC CG $R=(IG(143 DEG)+IG(147 DEG))/ IG(90 DEG), Q would correspond to R|?2   
- 94TCaCG and D would correspond to R|?1.5                                       
+ 94TC c  1981Le11: {+78}Se({+20}Ne,3np|g); E=81 MeV. Enriched target. Ge(Li)    
+ 94TCac  detectors, measured E|g, I|g, |g|g, |g(t) distribution with respect    
+ 94TCac  to beam pulse. Low-energy photon spectrometer. Superseded by the far   
+ 94TCac  more complete experiment of 2000Gh01                                   
+ 94TC c  1995Gh06: {+65}Cu({+36}S,|a3n|g) E=135,142 MeV, {+66}Zn({+31}P,2pn|g)  
+ 94TCac  E=115 MeV. Superseded by the more complete experiment of 2000Gh01      
+ 94TC cG $R=(I|g(143|')+I|g(147|'))/ I|g(90|'), Q would correspond to R|?2      
+ 94TCacG and d would correspond to R|?1.5                                       
  94TC PN                                                                     5  
  94TC  L 0.0         7+                                                         
  94TC  L 103.4     3 6+                                                         
  94TC  G 103.4     4 6.0     10                                                 
- 94TC CG $R=1.6 {I3}                                                            
+ 94TC cG $R=1.6 {i3}                                                            
  94TC  L 1374.0    3 9+                                                         
  94TC  G 1374.0    4 100                                                        
- 94TC CG $R=2.0 {I2}                                                            
+ 94TC cG $R=2.0 {i2}                                                            
  94TC  L 1447.8    3 (8+)                                                       
  94TC  G 1344.4    4 6.2     12                                                 
- 94TC CG $R=1.9 {I2}                                                            
+ 94TC cG $R=1.9 {i2}                                                            
  94TC  G 1447.8    4 14      1                                                  
- 94TC CG $R=1.5 {I2}                                                            
+ 94TC cG $R=1.5 {i2}                                                            
  94TC  L 2064.1    5 11+                                                        
  94TC  G 690.4     4 67      7                                                  
- 94TC CG $R=1.9 {I3}                                                            
+ 94TC cG $R=1.9 {i3}                                                            
  94TC  L 2067.1    4 (9-)                                                       
  94TCX L FLAG=A                                                                 
  94TC  G 619.2     4 21      2                                                  
- 94TC CG $R=1.3 {I2}                                                            
+ 94TC cG $R=1.3 {i2}                                                            
  94TC  G 693.0     4 12      1                                                  
- 94TC CG $R=1.8 {I2}                                                            
+ 94TC cG $R=1.8 {i2}                                                            
  94TC  L 2254.2    4 (10-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 187.0     4 32      3                                                  
  94TCX G FL=2067.1                                                              
- 94TC CG $R=1.6 {I2}                                                            
+ 94TC cG $R=1.6 {i2}                                                            
  94TC  G 880.0     4 13      1                                                  
- 94TC CG $R=1.3 {I2}                                                            
+ 94TC cG $R=1.3 {i2}                                                            
  94TC  L 2347.1    5 13+               4.5 NS    6                              
- 94TC CL T$from |g(t) distribution with respect to beam pulse (1981LE11). It    
- 94TCaCL is not clear if the half-life is really due to the 2346.9 level or     
- 94TCaCL due to a higher-excited state which decays by an unobserved isomeric   
- 94TCaCL transition. A 49-keV |g with T1/2 |?5 ns was observed but none of the  
- 94TCaCL |g's was found to be in coincidence with it.                           
+ 94TC cL T$from |g(t) distribution with respect to beam pulse (1981Le11). It    
+ 94TCacL is not clear if the half-life is really due to the 2346.9 level or     
+ 94TCacL due to a higher-excited state which decays by an unobserved isomeric   
+ 94TCacL transition. A 49-keV |g with T{-1/2}|?5 ns was observed but none of the
+ 94TCacL |g's was found to be in coincidence with it.                           
  94TC  G 283.4     4 65      6                                                  
  94TCX G FL=2064.1                                                              
- 94TC CG $R=1.9 {I2}                                                            
+ 94TC cG $R=1.9 {i2}                                                            
  94TC  L 2424.5    5 (11-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 170.0     4 45      4                                                  
- 94TC CG $R=1.5 {I3}                                                            
+ 94TC cG $R=1.5 {i3}                                                            
  94TC  L 3014.0    6                                                            
  94TC  G 667.0     4 4.0     8                                                  
  94TC  L 3456.8    6 (13-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 443.0     4 4.0     7                                                  
  94TC  G 1032.0    4 40      4                                                  
- 94TC CG $R=1.9 {I2}                                                            
+ 94TC cG $R=1.9 {i2}                                                            
  94TC  G 1110.0    4 5.2     8                                                  
  94TC  L 3970.0    7 14+                                                        
  94TC  G 1622      1 50      5                                                  
- 94TC CG $R=1.5 {I2}                                                            
+ 94TC cG $R=1.5 {i2}                                                            
  94TC  L 4061.9    7 (15-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 91.8      4 7.7     20                                                 
- 94TC CG $R=1.3 {I2}                                                            
+ 94TC cG $R=1.3 {i2}                                                            
  94TC  G 605.2     4 48      5                                                  
- 94TC CG $R=1.8 {I2}                                                            
+ 94TC cG $R=1.8 {i2}                                                            
  94TC  L 4293.2    8 (15+)                                                      
  94TCX L FLAG=E                                                                 
  94TC  G 231.3     4 6.0     10                                                 
@@ -1122,14 +1124,14 @@
  94TC  L 4767.1    8 (16-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 705.2     4 20      2                                                  
- 94TC CG $R=1.5 {I1}                                                            
+ 94TC cG $R=1.5 {i1}                                                            
  94TC  L 5276.1    9 (17-)                                                      
  94TCX L FLAG=B                                                                 
  94TC  G 509.0     4 6.1     9                                                  
  94TC  L 5284.2    9 (17-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 517.1     4 14      1                                                  
- 94TC CG $R=1.5 {I3}                                                            
+ 94TC cG $R=1.5 {i3}                                                            
  94TC  L 5292.0    8 (16-)                                                      
  94TC  G 1230.1    4 4.1     7                                                  
  94TC  L 5639.4    10(18-)                                                      
@@ -1137,7 +1139,7 @@
  94TC  L 5652.3    10(18-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 368.1     4 8.1     11                                                 
- 94TC CG $R=1.5 {I2}                                                            
+ 94TC cG $R=1.5 {i2}                                                            
  94TC  L 5829.2    10(18-)                                                      
  94TCX L FLAG=B                                                                 
  94TC  G 553.1     4 5.1     9                                                  
@@ -1147,7 +1149,7 @@
  94TC  L 6544.4    10(19-)                                                      
  94TCX L FLAG=B                                                                 
  94TC  G 715.2     4 5.1     13                                                 
- 94TC CG $R=1.5 {I2}                                                            
+ 94TC cG $R=1.5 {i2}                                                            
  94TC  L 6553.9    12(16-)                                                      
  94TCX L FLAG=D                                                                 
  94TC  G 2492      1 4.1     8                                                  
@@ -1161,7 +1163,7 @@
  94TC  L 6757.5    10(19-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 1105.2    4 8.0     9                                                  
- 94TC CG $R=1.6 {I2}                                                            
+ 94TC cG $R=1.6 {i2}                                                            
  94TC  L 6900.6    11(20-)                                                      
  94TCX L FLAG=B                                                                 
  94TC  G 356.2     4 4.1     6                                                  
@@ -1177,19 +1179,19 @@
  94TC  L 7924.6    11(20-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 1167.1    4 8.0     11                                                 
- 94TC CG $R=1.6 {I2}                                                            
+ 94TC cG $R=1.6 {i2}                                                            
  94TC  L 8022.2    11(17+)                                                      
  94TCX L FLAG=E                                                                 
  94TC  G 1451.1    4 10      1                                                  
- 94TC CG $R=1.5 {I2}                                                            
+ 94TC cG $R=1.5 {i2}                                                            
  94TC  L 8537.8    12(21-)                                                      
  94TCX L FLAG=A                                                                 
  94TC  G 613.2     4 8.1     12                                                 
- 94TC CG $R=1.6 {I2}                                                            
+ 94TC cG $R=1.6 {i2}                                                            
  94TC  L 8559.2    11(18+)                                                      
  94TCX L FLAG=E                                                                 
  94TC  G 537.0     4 7.9     11                                                 
- 94TC CG $R=1.6 {I2}                                                            
+ 94TC cG $R=1.6 {i2}                                                            
  94TC  L 9120.3    12(19+)                                                      
  94TC  G 561.1     4 3.0     5                                                  
  94TC  L 9186.4    12(19+)                                                      
