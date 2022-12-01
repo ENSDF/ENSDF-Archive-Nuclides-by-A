@@ -12,20 +12,20 @@
  23   c  INST$Department of Physics,                                            
  23  #c       Visva-Bharati University                                          
  23  #c       Santiniketan - 731 235, West Bengal, India                        
- 23   c  ABST$Evaluated spectroscopic data and level schemes from               
- 23  2c  radioactive decay and nuclear reaction studies are presented for       
- 23  3c  {+23}N, {+23}O, {+23}F, {+23}Ne, {+23}Na, {+23}Mg, {+23}Al, and        
- 23  4c  {+23}Si. This evaluation for A=23 supersedes the earlier one by        
- 23  5c  R. B. Firestone (2007Fi02).                                            
+ 23   c  ABST$Evaluated spectroscopic data and level schemes from radioactive   
+ 23  2c  decay and nuclear reaction studies are presented for {+23}N, {+23}O,   
+ 23  3c  {+23}F, {+23}Ne, {+23}Na, {+23}Mg, {+23}Al, and {+23}Si. This          
+ 23  4c  evaluation for A=23 supersedes the earlier one by R. B. Firestone      
+ 23  5c  (2007Fi02).                                                            
  23  @c  Highlights of this evaluation are the following:                       
  23  @c  The recommended absolute |g-ray emission probability (%P|g) in the     
  23  2c  {+23}Ne |b- decay was reported with 3.0% systematic uncertainty in     
  23  3c  1986BrZQ. In 2007Fi02, the P|g for the most intense |g ray was         
- 23  4c  recommended with 4% uncertainty. These uncertainties are               
- 23  5c  comparable with the total excited state |b feeding uncertainty of 33   
- 23  6c  {I1}, resulting from 100 - 67 {I1} (g.s. |b feeding) in {+23}Na        
- 23  7c  (1963Ca06). In this evaluation, notes are added for relative and       
- 23  8c  absolute |g-ray emission probabilities.                                
+ 23  4c  recommended with 4% uncertainty. These uncertainties are comparable    
+ 23  5c  with the total excited state |b feeding uncertainty of 33 {I1},        
+ 23  6c  resulting from 100 - 67 {I1} (g.s. |b feeding) in {+23}Na (1963Ca06).  
+ 23  7c  In this evaluation, notes are added for relative and absolute |g-ray   
+ 23  8c  emission probabilities.                                                
  23  @c  From new measurements 2020Kw01 constrain the spin of the 7788 keV      
  23  2c  level, the dominant resonance state for the {+22}Na(p,|g){+22}Mg       
  23  3c  reaction rate at stellar temperature, in {+23}Mg to (3/2+,5/2+).       
@@ -33,10 +33,8 @@
  23  @c  The {+23}Al |e decay scheme appears to be incomplete. Some of the      
  23  2c  latest reported data on the {+23}Al |e decay study in the literature   
  23  3c  need verification.                                                     
- 23   c                                                                         
  23   c  CUT$All data received by June 1, 2020 have been evaluated. During this 
  23  2c  evaluation, the NSR database (2014Pr09) was used extensively.          
- 23   c                                                                         
  23   c  COMM$The internal conversion coefficients (|a) presented in this       
  23  2c  evaluation have been calculated using the computer code BrIcc          
  23  3c  (2008Ki07) based on Band-Raman tables of conversion coefficients.  The 
@@ -45,7 +43,6 @@
  23  6c  spectroscopic factors and energy differences where                     
  23  7c  |DE{-x}=E{-x}({+23}Mg)-E{-x}({+23}Na).                                 
  23   c  CIT$NDS 171, 1 (2021)                                                  
- 23   c                                                                         
  23   c  ACKN$This evaluation benefits from earlier evaluations by R. B.        
  23  2c  Firestone (2007Fi02) and P. M. Endt (1998En04, 1990En08, 1978En02).    
  23  3c  Evaluators are thankful to the compilers of XUNDL datasets from        
@@ -56,43 +53,58 @@
  23  8c  2007El02, 2006Mi16, 2006Ia03 (B. Singh, J. Choquette, S. Geraedts, B.  
  23  9c  Karamy, J. Roediger, J. Chen, E. Thiagalingam, M. Birch, M. Mitchell,  
  23  ac  A. MacDonald (all from McMaster), F.G. Kondev (ANL), J.C. Batchelder   
- 23  bc  (UC Berkeley), C. Smith and C.D. Nesaraja (ORNL)). The support         
- 23  cc  of Ms. JoAnn Totans, NNDC, for providing secondary and other articles  
- 23  dc  is deeply acknowledged. Finally, the evaluators are grateful to        
- 23  ec  B. Singh for an in-depth review of the manuscript and for              
- 23  fc  many useful comments and suggestions.                                  
- 23   c                                                                         
+ 23  bc  (UC Berkeley), C. Smith and C.D. Nesaraja (ORNL)). The support of Ms.  
+ 23  cc  JoAnn Totans, NNDC, for providing secondary and other articles is      
+ 23  dc  deeply acknowledged. Finally, the evaluators are grateful to B. Singh  
+ 23  ec  for an in-depth review of the manuscript and for many useful comments  
+ 23  fc  and suggestions.                                                       
  23   c  FUND$This work was supported by Office of Basic Energy Sciences, US    
- 23  xc  Department of Energy, under contract DE-AC02-05CH11231.                
- 23  @c  #  sbasunia@lbl.gov                                                    
- 23  @c  ## anagha.chakraborty@visva-bharati.ac.in                              
- 23   c                                                                         
- 23   c                                                                         
+ 23  xc  Department of Energy, under contract DE-AC02-05CH11231.  #             
+ 23  xc  sbasunia@lbl.gov ## anagha.chakraborty@visva-bharati.ac.in             
  23  #t                      Properties of A=23 Mirror States (T=1/2)           
- 23  #t        E({+23}Na)      J|p     E({+23}Mg)     J|p                |DE{-x}
+ 23  #t        E({+23}Na)      J|p     E({+23}Mg)     J|p                       
+ 23  +t  \               |DE{-x}                                                
  23  #t                                                                         
  23  #t        0.0         3/2+     0.0       3/2+                  0           
- 23  #t       440.2 4      5/2+    450.70 15  5/2+                +10.5         
- 23  #t       2076.2 4     7/2+    2051.6 4   7/2+                -24.6         
- 23  #t       2390.9 3     1/2+    2357.0 7   1/2+                -33.9         
- 23  #t       2640.5 6     1/2-    2771.2 7   1/2-                +130.7        
- 23  #t       2703.8 5     9/2+    2714.5 5   9/2+                +10.7         
- 23  #t       2982.0 5     3/2+    2905.2 7   (3/2)+              -76.8         
- 23  #t       3677.9 5     3/2-    3794.1 4   3/2-                +116.2        
- 23  #t       3847.9 5     5/2-    3971.7 6   5/2-                +123.8        
- 23  #t       3914.6 4     5/2+    3860.6 7   3/2+,5/2+           -54.1         
- 23  #t       4429.63 16   1/2+    4356.4 20  1/2+                -76.6         
- 23  #t       4775.2 5     7/2+    4681.5 7   (7/2)+              -93.7         
- 23  #t       5378.56 15   5/2+    5287.5 8   3/2+,5/2+           -91.1         
- 23  #t       5534.2 6     11/2+   5453.7 6   (11/2)+             -80.5         
- 23  #t       5741.0 15    5/2+    5658 4     5/2+                -85           
- 23  #t       5965.9 9     3/2-    5992.8 9   1/2-,3/2-           +26.9         
- 23  #t       6041.9 6     7/2-    6129.3 7   (7/2-)              +87.4         
+ 23  #t       { 440.2 {I4}}      5/2+    { 450.70 {I15}}  5/2+                  
+ 23  +t  \               +10.5                                                  
+ 23  #t       { 2076.2 {I4}}     7/2+    { 2051.6 {I4}}   7/2+                  
+ 23  +t  \               -24.6                                                  
+ 23  #t       { 2390.9 {I3}}     1/2+    { 2357.0 {I7}}   1/2+                  
+ 23  +t  \               -33.9                                                  
+ 23  #t       { 2640.5 {I6}}     1/2-    { 2771.2 {I7}}   1/2-                  
+ 23  +t  \               +130.7                                                 
+ 23  #t       { 2703.8 {I5}}     9/2+    { 2714.5 {I5}}   9/2+                  
+ 23  +t  \               +10.7                                                  
+ 23  #t       { 2982.0 {I5}}     3/2+    { 2905.2 {I7}}   (3/2)+                
+ 23  +t  \             -76.8                                                    
+ 23  #t       { 3677.9 {I5}}     3/2-    { 3794.1 {I4}}   3/2-                  
+ 23  +t  \               +116.2                                                 
+ 23  #t       { 3847.9 {I5}}     5/2-    { 3971.7 {I6}}   5/2-                  
+ 23  +t  \               +123.8                                                 
+ 23  #t       { 3914.6 {I4}}     5/2+    { 3860.6 {I7}}   3/2+,5/2+             
+ 23  +t  \          -54.1                                                       
+ 23  #t       { 4429.63 {I16}}   1/2+    { 4356.4 {I20}}  1/2+                  
+ 23  +t  \               -76.6                                                  
+ 23  #t       { 4775.2 {I5}}     7/2+    { 4681.5 {I7}}   (7/2)+                
+ 23  +t  \             -93.7                                                    
+ 23  #t       { 5378.56 {I15}}   5/2+    { 5287.5 {I8}}   3/2+,5/2+             
+ 23  +t  \          -91.1                                                       
+ 23  #t       { 5534.2 {I6}}     11/2+   { 5453.7 {I6}}   (11/2)+               
+ 23  +t  \            -80.5                                                     
+ 23  #t       { 5741.0 {I15}}    5/2+    { 5658 {I4}}     5/2+                  
+ 23  +t  \               -85                                                    
+ 23  #t       { 5965.9 {I9}}     3/2-    { 5992.8 {I9}}   1/2-,3/2-             
+ 23  +t  \          +26.9                                                       
+ 23  #t       { 6041.9 {I6}}     7/2-    { 6129.3 {I7}}   (7/2-)                
+ 23  +t  \             +87.4                                                    
  23  #t    -------------------------------------------------------------------- 
  23  #t                      Isospin Quadruplet States (T=3/2) in A=23          
- 23  #t     J|p        E({+23}Ne)      E({+23}Na)       E({+23}Mg)    E({+23}Al)
+ 23  #t     J|p        E({+23}Ne)      E({+23}Na)       E({+23}Mg)              
+ 23  +t  \   E({+23}Al)                                                         
  23  #t                                                                         
- 23  #t     5/2+        0.0        7891.2 3     7803.0 6    0.0                 
- 23  #t     1/2+      1016.93 2    8665.0 18               550 20               
+ 23  #t     5/2+        0.0        { 7891.2 {I3}}     { 7803.0 {I6}}    0.0     
+ 23  #t     1/2+      { 1016.93 {I2}}    { 8665.0 {I18}}                        
+ 23  +t  \              { 550 {I20}}                                            
  23  #t    -------------------------------------------------------------------- 
                                                                                 
