@@ -12,9 +12,9 @@
   7BE  XI9BE(P,T)                                                               
   7BE  XJ10B(P,A)                                                               
   7BE  Q -1.191E4  3 10677   6 5606.85 7 -1587.137     2012WA38                 
-  7BE CQ Note: Current evaluation has used the following Q record               
+  7BE cQ $Note: Current evaluation has used the following Q record              
   7BE  Q -12101.   70  10676 5  5605.8 7 -1586.6 5     1995AU04                 
-  7BE CG E         FROM E(LEVEL) DIFFERENCE; RECOIL CORRECTION APPLIED.         
+  7BE cG E         From E(level) difference; recoil correction applied.         
   7BE  L 0.0         3/2-              53.22 D   6                              
   7BE2 L ISPIN=1/2 $ %EC=100                                                    
   7BE3 L XREF=CDEFGHIJ                                                          
@@ -43,7 +43,7 @@
   7BE4cL      are also omitted.                                                 
   7BE cL T         Adopted 53.22 d 6 from Limitation of Relative Statistical    
   7BE2cL      Weight (LRSW) (1985ZiZY, 1992Ra09) analysis of 53 d {I2}          
-  7BE3cL      (1940hI01), 52.93 d {I22} (1949Se20), 53.61 d {I17} (1953Kr16),   
+  7BE3cL      (1940hi01), 52.93 d {I22} (1949Se20), 53.61 d {I17} (1953Kr16),   
   7BE4cL      53.0 d {I4} (1956Bo36), 53.5 d {I2} (1957Wr37), 53.1 d {I3}       
   7BE5cL      (1965En01), 53.52 d {I10} (1970Jo21), 53.0 d {I3} (1974Cr05),     
   7BE6cL      53.17 d {I2} (1975La16), 53.16 d {I1} (1982ChZF), 53.284 d {I4}   
@@ -65,7 +65,7 @@
   7BE7cL      not known, the chemical variation data in the above table suggest 
   7BE8cL      that some of this difference may be due to chemical affects.  This
   7BE9cL      suggests that the adopted uncertainty of 0.06 days is reasonable  
-  7BE0CL      for general use.                                                  
+  7BE0cL for general use.                                                       
   7BE cL T         Values not used are: 54.5 d (J. F. Bonner, Jr., AEC report   
   7BE2cL      AECU-107 as quoted in 1953Kr16, no uncertainty); and 54.3 d {I5}  
   7BE3cL      (Bouchez, Daudel, Daudel, and Muxart, J. Phys. et Radium 8 (1947) 
@@ -101,81 +101,83 @@
   7BE  L 17000       1/2-              6.5 MEV   AP                             
   7BE2 L ISPIN=1/2 $ %3HE=?                                                     
   7BE3 L XREF=A                                                                 
-  7BE CL E         FOR POSSIBLE STATES AT HIGHER ENERGIES SEE 4HE(3HE,3HE),     
-  7BE2CL (3HE,P); 6LI(P,P), (P,2P), (P,PA) REACTIONS.                           
+  7BE cL E         for possible states at higher energies see                   
+  7BE2cL {+4}He({+3}He,{+3}He), ({+3}He,p); {+6}Li(p,p), (p,2p), (p,p|a)        
+  7BExcL reactions.                                                             
                                                                                 
   7BE    4HE(3HE,3HE),(3HE,P)          2002TI10,1984AJ01         02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1958MI92: SCATTERING OF 3HE FROM 4HE AND STATES IN 7BE.                
-  7BE C  1963TO04: SCATTERING OF 3HE FROM 4HE, DEDUCED NUCLEAR PROPERTIES.      
-  7BE C  1967HA08: 4HE(3HE,P) E=13.81-18.45 MEV, MEASURED SIGMA(E), 7BE DEDUCED 
-  7BE2C  LEVELS, J, PI, L, ^T, LEVEL-WIDTH, ^S.                                 
-  7BE C  1967SP10: 4HE(3HE,3HE) E=4.6-14.75,14.74-18 MEV, 4HE(3HE,P) E=8-18 MEV,
-  7BE2C  MEASURED SIGMA(E,THETA). 7BE DEDUCED LEVELS, J, PI.                    
-  7BE C  1978BA75: 4HE(3HE,3HE) E=18-70 MEV, MEASURED SIGMA(THETA). PHASE SHIFT 
-  7BE2C  ANALYSIS.                                                              
-  7BE C  1978LU05: 4HE(POL 3HE,3HE) E=18-32 MEV, MEASURED ^A(THETA), DEDUCED    
-  7BE2C  PHASE SHIFTS. 7BE DEDUCED LEVEL, J, PI.                                
-  7BE C  1989OS06: 3HE(A,A) E=56.3-95.5 MEV, MEASURED SIGMA(THETA), PHASE SHIFTS
-  7BE2C  VS E. 7BE DEDUCED RESONANCE PARAMENTERS.                               
-  7BE C  1992ZU03: 3HE(A,A) E{-C.M.}=11-41 MEV, ANALYZED PHASE SHIFTS VS E. 7BE 
-  7BE2C  DEDUCED RESONANCES. J, PI, GAMMA. ^R-MATRIX, ^S-MATRIX, PADE           
-  7BE3C  APPROXIMATION.                                                         
-  7BE C  1993MO11: 4HE(3HE,3HE) E=1.2-3 MEV, MEASURED SIGMA(THETA).             
+  7BE c  1958Mi92: scattering of {+3}He from {+4}He and states in {+7}Be.       
+  7BE c  1963To04: scattering of {+3}He from {+4}He, deduced nuclear properties.
+  7BE c  1967Ha08: {+4}He({+3}He,p) E=13.81-{ 18.45 MeV}, measured |s(E),       
+  7BE2c  {+7}Be deduced levels, J, |p, L, T, level-|G, S.                       
+  7BE c  1967Sp10: {+4}He({+3}He,{+3}He) E=4.6-14.75,14.74-{ 18 MeV},           
+  7BE2c  {+4}He({+3}He,p) E=8-{ 18 MeV}, measured |s(E,|q). {+7}Be deduced      
+  7BExc  levels, J, |p.                                                         
+  7BE c  1978Ba75: {+4}He({+3}He,{+3}He) E=18-{ 70 MeV}, measured |s(|q). Phase 
+  7BE2c  shift analysis.                                                        
+  7BE c  1978Lu05: {+4}He(pol {+3}He,{+3}He) E=18-{ 32 MeV}, measured A(|q),    
+  7BE2c  deduced phase shifts. {+7}Be deduced level, J, |p.                     
+  7BE c  1989Os06: {+3}He(|a,|a) E=56.3-{ 95.5 MeV}, measured |s(|q), phase     
+  7BE2c  shifts vs E. {+7}Be deduced resonance paramenters.                     
+  7BE c  1992Zu03: {+3}He(|a,|a) E{-c.m.}=11-{ 41 MeV}, analyzed phase shifts   
+  7BE2c  vs E. {+7}Be deduced resonances. J, |p, |g. R-matrix, S-matrix, pade   
+  7BE3c  approximation.                                                         
+  7BE c  1993Mo11: {+4}He({+3}He,{+3}He) E=1.2-{ 3 MeV}, measured |s(|q).       
   7BE CL L$LABEL= ^l{-ALPHA}                                                    
   7BE  L 4.57E3     5 7/2-                             3                        
-  7BE CL           THETA{+2}{-ALPHA}=0.70 4                                     
+  7BE cL           |q{+2}\{-|a}={ 0.70 {I4}}                                    
   7BE  L 6.73E3    10 5/2-                             3                        
-  7BE CL           THETA{+2}{-ALPHA}=1.36 13 AND THETA{+2}{-P}=0.000 2          
+  7BE cL           |q{+2}\{-|a}={ 1.36 {I13}} and |q{+2}\{-p}={ 0.000 {I2}}     
   7BE  L 7.21E3     6 5/2-                             3                        
-  7BE CL           THETA{+2}{-ALPHA}=0.010 1 AND THETA{+2}{-P}=0.26 2           
+  7BE cL           |q{+2}\{-|a}={ 0.010 {I1}} and |q{+2}\{-p}={ 0.26 {I2}}      
   7BE  L 9.27E3    10 7/2-                             3                        
-  7BE CL           THETA{+2}{-ALPHA}=0.70 26 AND THETA{+2}{-P}=0.29 +9-18       
+  7BE cL           |q{+2}\{-|a}={ 0.70 {I26}} and |q{+2}\{-p}={ 0.29 {I+9-18}}  
   7BE  L 10.0E3       3/2-             1.8 MEV         1                        
   7BE  L 10.0E3    AP 1/2-                                                      
   7BE2 L ISPIN=1/2                                                              
-  7BE CL WIDTH     BROAD                                                        
+  7BE cL WIDTH     Broad                                                        
   7BE  L 11.00E3    5 3/2-             0.40 MEV  5     1                        
   7BE2 L ISPIN=3/2                                                              
-  7BE CL           THETA{+2}{-P2}=0.13 2                                        
+  7BE cL           |q{+2}\{-p2}={ 0.13 {I2}}                                    
   7BE  L 16.7E3    AP 1/2-             6.5 MEV                                 ?
   7BE  L 31.1E3    10 9/2+             8.5 MEV   25                             
-  7BE CL           FROM R-MATRIX ANALYSIS.                                      
+  7BE cL           From R-matrix analysis.                                      
   7BE  L 34.1E3    1511/2-             10.5 MEV  30                             
-  7BE CL           FROM R-MATRIX ANALYSIS.                                      
+  7BE cL           From R-matrix analysis.                                      
                                                                                 
   7BE    6LI(P,P),(P,2P),(P,PA)        2002TI10,1995SK01,1989HA1802NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1963HA53: 6LI(P,P) E=2.4-12 MEV, MEASURED SIGMA(THETA). 7BE DEDUCED    
-  7BE2C  LEVELS.                                                                
-  7BE C  1963MC09: 6LI(P,P) E=0.45-2.9 MEV, MEASURED SIGMA(THETA). 7BE DEDUCED  
-  7BE2C  LEVELS.                                                                
-  7BE C  1967HA08: 6LI(P,P') E=4.26-9.40 MEV, MEASURED SIGMA(E,THETA). 7BE      
-  7BE2C  DEDUCED LEVELS, J, PI, L, ^T LEVEL-WIDTH, ^S.                          
-  7BE C  1968VA02: 6LI(P,PD),(P,PA),(P,DA), E=9,10 MEV, MEASURED SIGMA(E{-P},   
-  7BE2C  E{-D},E{-ALPHA},THETA{-D},THETA{-ALPHA}).                              
-  7BE C  1969PE22: 6LI(POL P,P) E=1.2-3.2 MEV, MEASURED PROTON POLARIZATION,    
-  7BE2C  DEDUCED PHASE SHIFTS FOR E=0.5-5.6 MEV.                                
-  7BE C  1977NEZX: 6LI(P,P),(P,P') E=14 MEV, MEASURED SIGMA. 7BE DEDUCED        
-  7BE2C  RESONANCE.                                                             
-  7BE C  1983VD03: 6LI(P,2P) E=47-70 MEV, MEASURED SIGMA(THETA{-1},THETA{-2}) VS
-  7BE2C  RELATIVE, SUMMED PROTON ENERGIES.                                      
-  7BE C  1989HA18: 6LI(POL P,P) E=1.6-10 MEV, MEASURED SIGMA(E,THETA),          
-  7BE2C  ^A(E,THETA). 6LI(POL P,P') E=5.9 MEV, MEASURED SIGMA(THETA), ^A(THETA).
-  7BE3C  7BE DEDUCED RESONANCES. GAMMA, GAMMA(P), J, PI.                        
-  7BE C  1995SK01: 6LI(POL P,P) E=0.4-2.2 MEV, MEASURED ANALYZING POWER ^A{-Y}, 
-  7BE2C  SIGMA(THETA). 7BE DEDUCED RESONANCE PARAMETERS WIDTH, WIDTH{-P}, J, PI.
+  7BE c  1963Ha53: {+6}Li(p,p) E=2.4-{ 12 MeV}, measured |s(|q). {+7}Be deduced 
+  7BE2c  levels.                                                                
+  7BE c  1963Mc09: {+6}Li(p,p) E=0.45-{ 2.9 MeV}, measured |s(|q). {+7}Be       
+  7BE2c  deduced levels.                                                        
+  7BE c  1967Ha08: {+6}Li(p,p') E=4.26-{ 9.40 MeV}, measured |s(E,|q). {+7}Be   
+  7BE2c  deduced levels, J, |p, L, T level-|G, S.                               
+  7BE c  1968Va02: {+6}Li(p,pd),(p,p|a),(p,d|a), E=9,{ 10 MeV}, measured        
+  7BE2c  |s(E{-p}, E{-d},E{-|a},|q{-d},|q{-|a}).                                
+  7BE c  1969Pe22: {+6}Li(pol p,p) E=1.2-{ 3.2 MeV}, measured proton            
+  7BE2c  polarization, deduced phase shifts for E=0.5-{ 5.6 MeV}.               
+  7BE c  1977NeZX: {+6}Li(p,p),(p,p') E={ 14 MeV}, measured |s. {+7}Be deduced  
+  7BE2c  resonance.                                                             
+  7BE c  1983Vd03: {+6}Li(p,2p) E=47-{ 70 MeV}, measured |s(|q{-1},|q{-2}) vs   
+  7BE2c  relative, summed proton energies.                                      
+  7BE c  1989Ha18: {+6}Li(pol p,p) E=1.6-{ 10 MeV}, measured |s(E,|q),          
+  7BE2c  A(E,|q). {+6}Li(pol p,p') E={ 5.9 MeV}, measured |s(|q), A(|q).        
+  7BE3c  {+7}Be deduced resonances. |g, |g(p), J, |p.                           
+  7BE c  1995Sk01: {+6}Li(pol p,p) E=0.4-{ 2.2 MeV}, measured analyzing power   
+  7BE2c  A{-y}, |s(|q). {+7}Be deduced resonance parameters |G, |G{-p}, J, |p.  
   7BE  L 7.2E3     1   5/2-            0.40 MEV   5                             
   7BE2 L           WIDTHP=0.19 MEV 5                                            
   7BE  L 9.29E3    31                  1.93 MEV  96                             
   7BE2 L           WIDTHP=0.47 MEV 33                                           
   7BE  L 9.81E3    12                  2.21 MEV  29                             
   7BE2 L           WIDTHP=1.65 MEV 25                                           
-  7BE CL WIDTH     1988AJ01 ADOPTED WIDTH AP 1.8 MEV BASED ON (P,P'); 2002TI10  
-  7BE2CL HAS CONTINUED TO ACCEPT WIDTH AP 1.8 MEV RATHER THAN ACCEPT THOSE      
-  7BE3CL PRESENTED HERE WHICH ARE FROM 6LI+P PHASE SHIFT ANALYSIS.              
+  7BE cL WIDTH     1988Aj01 adopted |G|?{ 1.8 MeV} based on (p,p'); 2002Ti10    
+  7BE2cL has continued to accept |G|?{ 1.8 MeV} rather than accept those        
+  7BE3cL presented here which are from {+6}Li+p phase shift analysis.           
   7BE  L 10.00E3   17                  1.68 MEV  58                             
   7BE2 L           WIDTHP=0.42 MEV 14                                           
   7BE  L 11.E3     AP  3/2-                                                     
@@ -185,24 +187,25 @@
   7BE    6LI(D,N)                      2002TI10,1974AJ01         02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1956NE13: 6LI(D,N) E{-D}=400, 600, 1500 KEV, MEASURED THE ANGULAR      
-  7BE2C  CORRELATION OF N-GAMMA.                                                
-  7BE C  1957SL01, 6LI(D,N) E{-D}=1-5.5 MEV, TWO BROAD THRESHOLDS WERE OBSERVED 
-  7BE2C  CORRESPONDING TO LEVELS IN 7BE, WIDTH.                                 
-  7BE C  1966SC26: 6LI(D,N) E=0.24-0.84 MEV, MEASURED SIGMA(E,THETA).           
-  7BE C  1970GA07: 6LI(D,N) E=12-17 MEV, MEASURED SIGMA(E,E(7BE),THETA(7BE)).   
-  7BE2C  7BE LEVELS DEDUCED ^S.                                                 
-  7BE C  1970TH08: 6LI(D,N{-0}),(D,N{-1}) E=2.5-3.7 MEV, MEASURED PN(E,THETA    
-  7BE2C  =10-140 DEG).                                                          
-  7BE C  1975AZ02: 6LI(D,N) E=13.9, 15.25 MEV, MEASURED SIGMA(E{-N},THETA).     
-  7BE C  1977EL09: 6LI(D,N) E=0.2-0.9 MEV, MEASURED SIGMA(E,THETA).             
-  7BE C  1979RU07: 6LI(D,N) E=0.4-10 MEV, MEASURED SIGMA(E).                    
-  7BE C  1985CE12: 6LI(D,N) E=50-160 KEV, MEASURED THICK TARGET GAMMA-RAY       
-  7BE2C  YIELDS.                                                                
-  7BE C  1997CZ04: 6LI(D,N) E=65-135 KEV, MEASURED CHARGED PARTICLE SPECTRA.    
+  7BE c  1956Ne13: {+6}Li(d,n) E{-d}=400, 600, { 1500 keV}, measured the angular
+  7BE2c  correlation of n-|g.                                                   
+  7BE c  1957Sl01, {+6}Li(d,n) E{-d}=1-{ 5.5 MeV}, two broad thresholds were    
+  7BE2c  observed corresponding to levels in {+7}Be, |G.                        
+  7BE c  1966Sc26: {+6}Li(d,n) E=0.24-{ 0.84 MeV}, measured |s(E,|q).           
+  7BE c  1970Ga07: {+6}Li(d,n) E=12-{ 17 MeV}, measured                         
+  7BE2c  |s(E,E({+7}Be),|q({+7}Be)). {+7}Be levels deduced S.                   
+  7BE c  1970Th08: {+6}Li(d,n{-0}),(d,n{-1}) E=2.5-{ 3.7 MeV}, measured         
+  7BE2c  P{-n}(E,|q =10-140 \|').                                               
+  7BE c  1975Az02: {+6}Li(d,n) E=13.9, { 15.25 MeV}, measured |s(E{-n},|q).     
+  7BE c  1977El09: {+6}Li(d,n) E=0.2-{ 0.9 MeV}, measured |s(E,|q).             
+  7BE c  1979Ru07: {+6}Li(d,n) E=0.4-{ 10 MeV}, measured |s(E).                 
+  7BE c  1985Ce12: {+6}Li(d,n) E=50-{ 160 keV}, measured thick target |g-ray    
+  7BE2c  yields.                                                                
+  7BE c  1997Cz04: {+6}Li(d,n) E=65-{ 135 keV}, measured charged particle       
+  7BExc  spectra.                                                               
   7BE  L 0                                                                      
   7BE  L 429.9       1/2-                                                       
-  7BE CL E         FROM RECOIL CORRECTION.                                      
+  7BE cL E         from recoil correction.                                      
   7BE  G 428.9     20                                                           
   7BE  L 6.5E+3                         1.2 MEV                                 
   7BE  L 7.2E+3                         0.5 MEV                                 
@@ -210,10 +213,10 @@
   7BE    6LI(3HE,D)                    2002TI10,1974AJ01         02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1968LU02: 6LI(3HE,D) E=8, 10, 14, 18 MEV, MEASURED SIGMA(E,THETA).     
-  7BE C  1979BU17: 6LI(3HE,D) E=0.7-2 MEV MEASURED SIGMA(E,THETA).              
-  7BE C  1981BA38: 6LI(POL 3HE,D) E=33.3 MEV, MEASURED SIGMA(THETA), ^A(THETA). 
-  7BE2C  7BE LEVELS DEDUCED ^S.                                                 
+  7BE c  1968Lu02: {+6}Li({+3}He,d) E=8, 10, 14, { 18 MeV}, measured |s(E,|q).  
+  7BE c  1979Bu17: {+6}Li({+3}He,d) E=0.7-{ 2 MeV} measured |s(E,|q).           
+  7BE c  1981Ba38: {+6}Li(pol {+3}He,d) E={ 33.3 MeV}, measured |s(|q), A(|q).  
+  7BE2c  {+7}Be levels deduced S.                                               
   7BE CL S$LABEL= S{-REL.}                                                      
   7BE  L 0                                                      1               
   7BE  L 0.43E3                                                 1.55            
@@ -222,8 +225,8 @@
   7BE    6LI(A,T)                      1974AJ01                  02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1965OG03: 6LI(A,T), 6LI MEASURED, DEDUCED 7BE LEVELS.                  
-  7BE C  1991GAZV: 6LI(A,TA) E=96 MEV, MEASURED SIGMA(THETA{-1},THETA{-2}).     
+  7BE c  1965Og03: {+6}Li(|a,t), {+6}Li measured, deduced {+7}Be levels.        
+  7BE c  1991GaZV: {+6}Li(|a,t|a) E={ 96 MeV}, measured |s(|q{-1},|q{-2}).      
   7BE  L 0                                                                      
   7BE  L 0.43E3                                                                 
   7BE  L 4.57E3                                                                 
@@ -232,31 +235,32 @@
   7BE    7LI(P,N)                      2002TI10,1988AJ01,1974AJ0102NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1965BA39: 7LI(P,N) MEASURED NOT ABSTRACTED, 7BE DEDUCED LEVELS.        
-  7BE C  1966PA11: 7LI(P,N) E=3.0 MEV, MEASURED THE LIFETIME 1ST EXCITED STATE  
-  7BE2C  OF 7BE WITH DOPPLER-SHIFT ATTENUATION METHOD.                          
-  7BE C  1967LO07: 7LI(P,N) E=23-52 MEV, MEASURED SIGMA(E).                     
-  7BE C  1968BA41: 7LI(P,N) E=30, 50 MEV, MEASURED SIGMA(E,E{-N},THETA). 7BE    
-  7BE2C  DEDUCED LEVELS.                                                        
-  7BE C  1972BO02: 7LI(P,NG) E=2.7 MEV, MEASURED E{-GAMMA}. 7BE DEDUCED LEVELS. 
-  7BE C  1974BU16: 7LI(P,N) E<3.8 MEV, MEASURED SIGMA(E,E{-N},THETA).           
-  7BE C  1976DO10: 7LI(P,NG) E=4.0, 4.23, 4.40 MEV, MEASURED DSA, 7BE LEVELS    
-  7BE2C  DEDUCED WIDTH.                                                         
-  7BE C  1976PO06: 7LI(P,N) E=4.2-26 MEV, MEASURED SIGMA(E,THETA) TO 7BE GROUND 
-  7BE2C  STATE, FIRST EXCITED STATE, THETA=3.5-159 DEG.                         
-  7BE C  1982WA02: 7LI(P,N) E=60-200 MEV, MEASURED TOTAL REACTION SIGMA VS E.   
-  7BE C  1984DA22: 7LI(P,N) E=60-480 MEV, MEASURED REACTION SIGMA.              
-  7BE C  1989GU13: 7LI(P,N) E=16, 20, 24 MEV, MEASURED NEUTRON SPECTRA, DEDUCED 
-  7BE2C  ABSOLUTE NEUTRON COUNTING EFFICIENCY.                                  
-  7BE C  1990RA08: 7LI(P,N),(POL P,N) E=60-200 MEV, MEASURED SIGMA(THETA). 7BE  
-  7BE2C  DEDUCED BRANCHING RATIO, GAMOW-TELLER TRANSITION STRENGTH.             
-  7BE C  1995YA12: 7LI(P,N) E=186 MEV, MEASURED SIGMA(THETA,E{-N}), DEDUCED     
-  7BE2C  QUASIFREE REACTION CONTRIBUTION IN GIANT RESONANCE REGION, DL=1        
-  7BE3C  TRANSITIONS ENERGY SPECTRA.                                            
-  7BE C  1997DE54: 7LI(P,N) E=2.7-4 MEV, MEASURED ZERO-DEGREE SIGMA(E{-P},      
-  7BE2C  THETA), DEDUCED DETECTOR CHARACTERISTICS.                              
-  7BE C  1999NA02: 7LI(P,N) E=70-210 MEV, MEASURED NEUTRON SPECTRA. QUASI-      
-  7BE2C  MONOENERGETIC NEUTRON FIELD.                                           
+  7BE c  1965Ba39: {+7}Li(p,n) measured not abstracted, {+7}Be deduced levels.  
+  7BE c  1966Pa11: {+7}Li(p,n) E={ 3.0 MeV}, measured the lifetime 1st excited  
+  7BE2c  state of {+7}Be with Doppler-shift attenuation method.                 
+  7BE c  1967Lo07: {+7}Li(p,n) E=23-{ 52 MeV}, measured |s(E).                  
+  7BE c  1968Ba41: {+7}Li(p,n) E=30, { 50 MeV}, measured |s(E,E{-n},|q). {+7}Be 
+  7BE2c  deduced levels.                                                        
+  7BE c  1972Bo02: {+7}Li(p,n|g) E={ 2.7 MeV}, measured E{-|g}. {+7}Be deduced  
+  7BExc  levels.                                                                
+  7BE c  1974Bu16: {+7}Li(p,n) E<{ 3.8 MeV}, measured |s(E,E{-n},|q).           
+  7BE c  1976Do10: {+7}Li(p,n|g) E=4.0, 4.23, { 4.40 MeV}, measured DSA, {+7}Be 
+  7BE2c  levels deduced |G.                                                     
+  7BE c  1976Po06: {+7}Li(p,n) E=4.2-{ 26 MeV}, measured |s(E,|q) to {+7}Be     
+  7BE2c  ground state, first excited state, |q=3.5-159 \|'.                     
+  7BE c  1982Wa02: {+7}Li(p,n) E=60-{ 200 MeV}, measured total reaction |s vs E.
+  7BE c  1984Da22: {+7}Li(p,n) E=60-{ 480 MeV}, measured reaction |s.           
+  7BE c  1989Gu13: {+7}Li(p,n) E=16, 20, { 24 MeV}, measured neutron spectra,   
+  7BE2c  deduced absolute neutron counting efficiency.                          
+  7BE c  1990Ra08: {+7}Li(p,n),(pol p,n) E=60-{ 200 MeV}, measured |s(|q).      
+  7BE2c  {+7}Be deduced branching ratio, Gamow-Teller transition strength.      
+  7BE c  1995Ya12: {+7}Li(p,n) E={ 186 MeV}, measured |s(|q,E{-n}), deduced     
+  7BE2c  quasifree reaction contribution in giant resonance region, |DL=1       
+  7BE3c  transitions energy spectra.                                            
+  7BE c  1997De54: {+7}Li(p,n) E=2.7-{ 4 MeV}, measured zero-degree |s(E{-p},   
+  7BE2c  |q), deduced detector characteristics.                                 
+  7BE c  1999Na02: {+7}Li(p,n) E=70-{ 210 MeV}, measured neutron spectra. Quasi-
+  7BE2c  monoenergetic neutron field.                                           
   7BE  L 0            3/2-                                                      
   7BE2 L ISPIN=1/2                                                              
   7BE  L 429.20    10 1/2-             133 FS    25                             
@@ -279,11 +283,11 @@
   7BE    7LI(3HE,T)                    2002TI10                  02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1969OR01: 7LI(3HE,T) E=2.0-4.2 MEV, MEASURED SIGMA(E,E{-t},THETA),     
-  7BE2C  DEDUCED CLUSTER REDUCED WIDTHS.                                        
-  7BE C  1971PI06: 7LI(3HE,T), E=15 MEV, MEASURED SIGMA(E{-t},THETA), 7BE       
-  7BE2C  DEDUCED LEVELS, LEVEL-WIDTH.                                           
-  7BE C  1981BA37: 7LI(POL 3HE,T) E=33.3 MEV, MEASURED SIGMA(THETA), ^A(THETA). 
+  7BE c  1969Or01: {+7}Li({+3}He,t) E=2.0-{ 4.2 MeV}, measured |s(E,E{-t},|q),  
+  7BE2c  deduced cluster reduced widths.                                        
+  7BE c  1971Pi06: {+7}Li({+3}He,t), E={ 15 MeV}, measured |s(E{-t},|q), {+7}Be 
+  7BE2c  deduced levels, level-|G.                                              
+  7BE c  1981Ba37: {+7}Li(pol {+3}He,t) E={ 33.3 MeV}, measured |s(|q), A(|q).  
   7BE  L 0                                                                      
   7BE  L 0.43E3                                                                 
   7BE  L 4.57E3                        175 KEV    7                             
@@ -291,13 +295,14 @@
   7BE    7LI(6LI,6HE)                  2002TI10                  02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1986AN29: 7LI(6LI,6HE) E=200 MEV, MEASURED SIGMA(E(6HE)), SIGMA(THETA).
-  7BE2C  7BE LEVELS DEDUCED SIGMA, GAMOW-TELLER TRANSITION STRENGTH CORRELATION.
-  7BE C  1987WI09: 7LI(6LI,6HE) E=14, 25, 35 MEV/NUCLEON, MEASURED              
-  7BE2C  SIGMA(E(6HE)), SIGMA(THETA), DEDUCED REACTION MECHANISM. 7BE DEDUCED   
-  7BE3C  GAMOW-TELLER TRANSITION STRENGTHS, LEVEL EXCITATION MECHANISM.         
-  7BE C  1988AN06: 7LI(6LI,6HE) E=25, 35 MEV/NUCLEON, MEASURED SIGMA(E(6HE)),   
-  7BE2C  REACTION MECHANISM.                                                    
+  7BE c  1986An29: {+7}Li({+6}Li,{+6}He) E={ 200 MeV}, measured |s(E({+6}He)),  
+  7BE2c  |s(|q). {+7}Be levels deduced |s, Gamow-Teller transition strength     
+  7BExc  correlation.                                                           
+  7BE c  1987Wi09: {+7}Li({+6}Li,{+6}He) E=14, 25, 35 MeV/nucleon, measured     
+  7BE2c  |s(E({+6}He)), |s(|q), deduced reaction mechanism. {+7}Be deduced      
+  7BE3c  Gamow-Teller transition strengths, level excitation mechanism.         
+  7BE c  1988An06: {+7}Li({+6}Li,{+6}He) E=25, 35 MeV/nucleon, measured         
+  7BE2c  |s(E({+6}He)), reaction mechanism.                                     
   7BE  L 0                                                                      
   7BE  L 0.43E3                                                                 
   7BE  L 4.57E3                                                                 
@@ -306,13 +311,13 @@
   7BE    9BE(P,T)                      2002TI10,1984AJ01         02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1966CE05: 9BE(P,T) E=43.7 MEV, MEASURED ANGULAR DISTRIBUTIONS OF       
-  7BE2C  TRITONS. 7BE DEDUCED LEVELS.                                           
-  7BE C  1967VE01: 9BE(P,T) E=46 MEV, MEASURED ANGULAR DISTRIBUTIONS OF         
-  7BE2C  TRITONS, 7BE DEDUCED LEVELS.                                           
-  7BE C  1968BR23: 9BE(P,T) MEASURED NOT ABSTRACTED, 7BE DEDUCED LEVELS.        
-  7BE C  1984ZA07: 9BE(P,T) E=50, 72 MEV, MEASURED SIGMA(THETA), DEDUCED        
-  7BE2C  REACTIONS MECHANISM. 7BE LEVELS DEDUCED ^S.                            
+  7BE c  1966Ce05: {+9}Be(p,t) E={ 43.7 MeV}, measured angular distributions of 
+  7BE2c  tritons. {+7}Be deduced levels.                                        
+  7BE c  1967Ve01: {+9}Be(p,t) E={ 46 MeV}, measured angular distributions of   
+  7BE2c  tritons, {+7}Be deduced levels.                                        
+  7BE c  1968Br23: {+9}Be(p,t) measured not abstracted, {+7}Be deduced levels.  
+  7BE c  1984Za07: {+9}Be(p,t) E=50, { 72 MeV}, measured |s(|q), deduced        
+  7BE2c  reactions mechanism. {+7}Be levels deduced S.                          
   7BE  L 0                                                                      
   7BE  L 0.43E3                                                                 
   7BE  L 4.57E3                                                                 
@@ -323,19 +328,20 @@
   7BE    10B(P,A)                      2002TI10,1974AJ01         02NP     200302
   7BE  H TYP=FUL$AUT=HU, TILLEY, KELLEY, GODWIN et al.$CIT=NP A708, 3 (2002)$   
   7BE2 H CUT=23-Aug-2001$                                                       
-  7BE C  1950VA01: 10B(P,A) E=1.79 MEV, MEASURED GROUND STATE AND FIRST EXCITED 
-  7BE2C  STATE OF 7BE.                                                          
-  7BE C  1955RE16: 10B(P,A) E=6.05, 8.78 MEV, MEASURED ALPHA SPECTRA FOR THETA= 
-  7BE2C  30, 60, 120 DEG. 7BE DEDUCED LEVELS.                                   
-  7BE C  1964JE01: 10B(P,A) E{-P}=2.8-7.0 MEV, MEASURED ANGULAR DISTRIBUTION.   
-  7BE2C  DEDUCED NUCLEAR PROPERTIES.                                            
-  7BE C  1979RI12: 10B(P,AG) E=2.0-4.1 MEV, MEASURED E{-GAMMA}, I{-GAMMA}.      
-  7BE C  1986HA27: 10B(P,A) E=18-45 MEV, MEASURED SIGMA(E,THETA). 7BE LEVELS    
-  7BE2C  SPECTROSCOPIC FACTORS.                                                 
-  7BE C  1991YO04: 10B(P,A) E=120-480 KEV, MEASURED SIGMA(E,THETA) DEDUCED      
-  7BE2C  SIGMA(E), ASTROPHYSICAL ^S-FACTOR, THERMONUCLEAR REACTION RATE.        
-  7BE C  1993AN06: 10B(P,A) E{-C.M.}=17-134 KEV, MEASURED SPECTRA, ALPHA YIELD, 
-  7BE2C  DEDUCED ABSOLUTE ASTROPHYSICAL ^S-FACTOR VS E, ELECTRON SCREENING ROLE.
+  7BE c  1950Va01: {+10}B(p,|a) E={ 1.79 MeV}, measured ground state and first  
+  7BE2c  excited state of {+7}Be.                                               
+  7BE c  1955Re16: {+10}B(p,|a) E=6.05, { 8.78 MeV}, measured |a spectra for |q=
+  7BE2c  30, 60, 120 \|'. {+7}Be deduced levels.                                
+  7BE c  1964Je01: {+10}B(p,|a) E{-p}=2.8-{ 7.0 MeV}, measured angular          
+  7BE2c  distribution. Deduced nuclear properties.                              
+  7BE c  1979Ri12: {+10}B(p,|a|g) E=2.0-{ 4.1 MeV}, measured E{-|g}, I{-|g}.    
+  7BE c  1986Ha27: {+10}B(p,|a) E=18-{ 45 MeV}, measured |s(E,|q). {+7}Be levels
+  7BE2c  spectroscopic factors.                                                 
+  7BE c  1991Yo04: {+10}B(p,|a) E=120-{ 480 keV}, measured |s(E,|q) deduced     
+  7BE2c  |s(E), astrophysical S-factor, thermonuclear reaction rate.            
+  7BE c  1993An06: {+10}B(p,|a) E{-c.m.}=17-{ 134 keV}, measured spectra, |a    
+  7BE2c  yield, deduced absolute astrophysical S-factor vs E, electron          
+  7BExc  screening role.                                                        
   7BE  L 0                                                                      
   7BE  L 428.89    13                                                           
   7BE  L 4.72E3     8                                                           
