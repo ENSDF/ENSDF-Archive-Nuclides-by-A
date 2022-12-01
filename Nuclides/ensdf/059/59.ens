@@ -8,43 +8,42 @@
  59  #c       1 Cyclotron Road                                                  
  59  #c       Berkeley, California 94720                                        
  59   c  ABST$Evaluated spectroscopic data and level schemes from radioactive   
- 59  2C  decay and nuclear reaction studies are presented for 59SC, 59TI, 59V,  
- 59  3C  59CR, 59MN, 59FE, 59CO, 59NI, 59CU, 59ZN, {+59}^Ga, and {+59}^Ge.      
- 59  4C  This evaluation for ^A=59 supersedes the earlier one by C. M. Baglin   
- 59  5c  (2002Ba42) and updates for some nuclides in the ENSDF database.        
- 59  @C  Highlights of this evaluation are the following:                       
- 59  @C  In 59FE, a new level at 568.45 keV (3/2-) has been added. This resolves
- 59  2C  a doublet at 570 keV, which was reflected in earlier evaluations       
- 59  3C  (1983An22, 1993Ba85, 2002Ba42) and literature as well.                 
- 59  @C  Conflicting spin assignments for 2153.62 keV level of 59CO [9/2,13/2   
- 59  2C  in (A,PG); (13/2) in (15N,4NG); 15/2 in (P,P'G), (7/2-) in (N,N'G)]    
- 59  3C  exist in the literature and additional experimental work is needed     
- 59  4C  to resolve the issue.                                                  
+ 59  2c  decay and nuclear reaction studies are presented for {+59}Sc, {+59}Ti, 
+ 59  3c  {+59}V, {+59}Cr, {+59}Mn, {+59}Fe, {+59}Co, {+59}Ni, {+59}Cu, {+59}Zn, 
+ 59  4c  {+59}Ga, and {+59}Ge.  This evaluation for A=59 supersedes the earlier 
+ 59  5c  one by C. M. Baglin (2002Ba42) and updates for some nuclides in the    
+ 59  xc  ENSDF database.                                                        
+ 59  @c  Highlights of this evaluation are the following:                       
+ 59  @c  In {+59}Fe, a new level at 568.45 keV (3/2-) has been added. This      
+ 59  xc  resolves a doublet at 570 keV, which was reflected in earlier          
+ 59  2c  evaluations (1983An22, 1993Ba85, 2002Ba42) and literature as well.     
+ 59  @c  Conflicting spin assignments for 2153.62 keV level of {+59}Co          
+ 59  2c  [9/2,13/2 in (|a,p|g); (13/2) in ({+15}N,4n|g); 15/2 in (p,p'|g),      
+ 59  3c  (7/2-) in (n,n'|g)] exist in the literature and additional             
+ 59  4c  experimental work is needed to resolve the issue.                      
  59   c  CUT$All data received by April 1, 2018 have been evaluated. The NSR    
- 59  cc  database (2014Pr09) (www.nndc.bnl.gov/nsr/) is the primary             
- 59  2c  source for the bibliography.                                           
- 59   c  ACKN$ The evaluator would                                              
- 59  2C  like to thank the compilers of ^XUNDL data sets                        
- 59  3c  [B. Singh, S. Geraedts, B. Karamy, J. Roediger, M. Lee,                
- 59  4c  E. Thiagalingam, M. Mitchell, and G. Reed (McMaster);                  
- 59  5c  A.A. Sonzogni (BNL); M. Trudel and L.A. Bernstein (UCB/LLNL/LBNL)]     
- 59  6C  for initial entry from references:                                     
- 59  7C  2002AN20, 2002AN34, 2002YU01, 2004FR17, 2004RA23, 2005GA01, 2005LI53,  
- 59  8C  2006ME08, 2007DE56, 2008VA08, 2010ST01, 2013SC06, 2014ZU01, 2015BA49,  
- 59  9C  2015PF02. This evaluation benefits from earlier evaluations by         
- 59  ac  C.M. Baglin (2002Ba42, 1993Ba85), by P. Andersson, {Iet. al.}          
- 59  bc  (1983An22), H.J. Kim (1976KI03), and J. Vervier (1968Ve15). The support
- 59  cc  of Ms. JoAnn Totan, NNDC, for providing secondary/other articles is    
- 59  dc  deeply acknowledged. Finally, the evaluator wishes to thank            
- 59  ec  Dr. E. McCutchan for a critical review of this manuscript and          
+ 59  cc  database (2014Pr09) (www.nndc.bnl.gov/nsr/) is the primary source for  
+ 59  2c  the bibliography.                                                      
+ 59   c  ACKN$The evaluator would like to thank the compilers of XUNDL data     
+ 59  3c  sets [B. Singh, S. Geraedts, B. Karamy, J. Roediger, M. Lee, E.        
+ 59  4c  Thiagalingam, M. Mitchell, and G. Reed (McMaster); A.A. Sonzogni       
+ 59  5c  (BNL); M. Trudel and L.A. Bernstein (UCB/LLNL/LBNL)] for initial entry 
+ 59  6c  from references: 2002An20, 2002An34, 2002Yu01, 2004Fr17, 2004Ra23,     
+ 59  7c  2005Ga01, 2005Li53, 2006Me08, 2007De56, 2008Va08, 2010St01, 2013Sc06,  
+ 59  8c  2014Zu01, 2015Ba49, 2015Pf02. This evaluation benefits from earlier    
+ 59  9c  evaluations by c.m. Baglin (2002Ba42, 1993Ba85), by P. Andersson,      
+ 59  ac  {Iet. al.} (1983An22), H.J. Kim (1976Ki03), and J. Vervier (1968Ve15). 
+ 59  bc  The support of Ms. JoAnn Totan, NNDC, for providing secondary/other    
+ 59  cc  articles is deeply acknowledged. Finally, the evaluator wishes to      
+ 59  ec  thank Dr. E. McCutchan for a critical review of this manuscript and    
  59  fc  many useful comments and suggestions..                                 
- 59   C  FUND$This work was supported by ^Office of ^Basic ^Energy ^Sciences,   
- 59  2c  US Department of Energy, under contract DE-AC02-05CH11231.             
- 59   c  COMM$The internal conversion coefficients (ICC) presented in this      
- 59  2C  evaluation have been calculated using the computer code ^BrIcc         
- 59  3C  (2008Ki07) based on Band-Raman tables of conversion coefficients. The  
- 59  4C  Limitation of Relative Statistical Weight (^LWM) averaging method      
- 59  5C  (1985ZiZY) has been used for some discrepant data sets in this         
- 59  6C  evaluation.                                                            
+ 59   c  FUND$This work was supported by Office of Basic Energy Sciences, US    
+ 59  xc  Department of Energy, under contract DE-AC02-05CH11231.                
+ 59   c  COMM$The internal conversion coefficients (|a) presented in this       
+ 59  2c  evaluation have been calculated using the computer code BrIcc          
+ 59  3c  (2008Ki07) based on Band-Raman tables of conversion coefficients. The  
+ 59  4c  Limitation of Relative Statistical Weight (LWM) averaging method       
+ 59  5c  (1985ZiZY) has been used for some discrepant data sets in this         
+ 59  6c  evaluation.                                                            
  59   C  CIT$NDS 151, 1 (2018)                                                  
                                                                                 
