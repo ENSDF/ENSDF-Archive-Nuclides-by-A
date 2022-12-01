@@ -77,11 +77,11 @@
  17C   XQU(P,17C)                                                               
  17C   XR232TH(18O,17C)                                                         
  17C   XS232TH(22NE,17C)                                                        
- 17C  CL DICT$(17C,16CN)=({+17}C,{+16}Cn)                                       
- 17C  CL DICT$(19C,16CN)=({+19}C,{+16}Cn)                                       
- 17C  CL DICT$(19C,2N17CG)=({+19}C,2n{+17}C|g)                                  
- 17C  CL DICT$RIKEN=RIKEN                                                       
- 17C  CL DICT$NSCL=NSCL                                                         
+ 17C  cL DICT$({+17}C,16|eN)=({+17}C,{+16}Cn)                                   
+ 17C  cL DICT$({+19}C,16|eN)=({+19}C,{+16}Cn)                                   
+ 17C  cL DICT$({+19}C,2n17cg)=({+19}C,2n{+17}C|g)                               
+ 17C  cL DICT$riken=riken                                                       
+ 17C  cL DICT$nscl=nscl                                                         
  17C  CL T$LABEL=T or |G                                                        
  17C   L 0           3/2+              193 MS     6                             
  17C 2 L %B-=100$ %B-N=26.0 18$                                                 
@@ -265,8 +265,8 @@
  17C  CL S$LABEL=|s (mb)                                                        
  17C  cL S$ Experimental cross-sections                                         
  17C  CL T$LABEL=|G (MeV)                                                       
- 17C  CL DICT$(17C,16CN)=({+17}C,{+16}Cn)                                       
- 17C  CL DICT$(19C,16CN)=({+19}C,{+16}Cn)                                       
+ 17C  cL DICT$({+17}C,16|eN)=({+17}C,{+16}Cn)                                   
+ 17C  cL DICT$({+19}C,16|eN)=({+19}C,{+16}Cn)                                   
  17C   L 0            3/2+                                                      
  17C   L 2200      30 7/2+             0.53 MEV  4              3.8       2 A   
  17C 2 L FLAG=B                                                                 
@@ -329,7 +329,7 @@
  17C 2cL transition strengths combined with considerations of g.s.              
  17C xcL configuration.                                                         
  17C  PN                                                                     5  
- 17C  CL DICT$(19C,2N17CG)=({+19}C,2n{+17}C|g)                                  
+ 17C  cL DICT$({+19}C,2n17cg)=({+19}C,2n{+17}C|g)                               
  17C   L 0.0          3/2+                                                      
  17C  cL $Possible configuration=mixture of [|nd{-5/2}{+3}]{-3/2} and           
  17C 2cL |ns{-1/2}~#[|nd{-5/2}{+2}]{-3/2}                                       
@@ -395,7 +395,7 @@
  17C 3c  with intermediate-energy radioactive-isotope beams. In this method,    
  17C 4c  the lifetime is obtained by observing the angular distribution of |g   
  17C 5c  rays emitted from excited {+17}C nuclei in flight.                     
- 17C  CL DICT$RIKEN=RIKEN                                                       
+ 17C  cL DICT$riken=riken                                                       
  17C  cG E$Values deduced after correcting for Doppler effect                   
  17C  cL E$From the measured E|g                                                
  17C  cL J$Based on deduced transition strengths; shell model                   
@@ -441,7 +441,7 @@
  17C 6c  account for any E2 contributions. Discussion on the structure of       
  17C 7c  {+17}C and transition rate was included, especially on the roles       
  17C 8c  played by three-body interactions and the continuum.                   
- 17C  CL DICT$NSCL=NSCL                                                         
+ 17C  cL DICT$nscl=nscl                                                         
  17C  cL J$From (2013Ue01).                                                     
  17C  cG E$From Doppler shift correction.                                       
  17C  PN                                                                     6  
@@ -477,7 +477,7 @@
                                                                                 
  17C     C(36S,XG)                     2008ST18,2004ST10         ENSDF    201903
  17C   H TYP=FUL$AUT=J.H. Kelley, G.C. Sheu$CUT=01-May-2017$CIT=ENSDF$          
- 17C  c  2004St10,2004ST29,2008ST18:                                            
+ 17C  c  2004St10,2004St29,2008St18:                                            
  17C  c  XUNDL sets compiled by S. Geraedts and B. Singh (McMaster) 2007-2008.  
  17C  c  Two-step fragmentation reaction. The                                   
  17C 2c  authors populated {+17}C using a cocktail beam of neutron-rich nuclides
@@ -548,7 +548,7 @@
  17C 9c  P{-3n}=0.035 {I7} and P{-4n}=0.004 {I3} were measured.                 
  17C ac  See also (1989Le16).                                                   
  17C  c  1991Re02,1995ReZZ,2008ReZZ:                                            
- 17C 2c  Spallation products from 800 MEV proton bombardment of a               
+ 17C 2c  Spallation products from 800 MeV proton bombardment of a               
  17C 3c  {+232}Th target were captured by a transport line with a mass-to-charge
  17C 4c  filter and transferred to the TOFI spectrometer at LAMPF. The          
  17C 5c  beamline was separately tuned to transport a number of different       
@@ -564,27 +564,27 @@
  17C fc  Science and Technology, May 9-13, 1994, Gatlinburg, Tennessee ),       
  17C gc  and (1995ReZZ,2008ReZZ)  P{-n}=(104 {I26})%                            
  17C hc  and T{-1/2}=5.20 ms {I45} were deduced.                                
- 17C  C  1996RA02: ^A BEAM OF 17B IONS WAS PRODUCED BY FRAGMENTING A 22NE BEAM  
- 17C 2C  ON A 9BE TARGET. THE BEAM WAS MAGNETICALLY SEPARATED, DEGRADED TO      
- 17C 3C  LOWER ENERGIES, AND FINALLY STOPPED IN A PLASTIC SCINTILLATOR.         
- 17C 4C  THE IMPLANTATION DETECTOR WAS SANDWICHED BETWEEN FOUR OTHER            
- 17C 5C  scintillator |b-ray detectors.                                         
- 17C 6C  ^A valid {+17}B decay event required a coincidence between three       
- 17C 7C  AJACENT DETECTORS. THREE NEUTRON WALLS SURROUNDED THE IMPLANTATION     
- 17C 8C  TARGET AND COVERED ABOUT 1.4 SR. THE DECAY NEUTRON ENERGY WAS          
- 17C 9C  DEDUCED BY THE TIME OF FLIGHT BETWEEN THE IMPLANTATION DETECTOR AND    
- 17C AC  THE NEUTRON WALL DETECTORS.                                            
- 17C  C       THE MEASURED NEUTRON SPECTRUM SHOWS TWO PROMINENT DECAY GROUPS    
+ 17C  c  1996Ra02: A beam of {+17}B ions was produced by fragmenting a {+22}Ne  
+ 17C 2c  beam on a {+9}Be target. The beam was magnetically separated, degraded 
+ 17C 3c  to lower energies, and finally stopped in a plastic scintillator.      
+ 17C 4c  The implantation detector was sandwiched between four other            
+ 17C 5c  scintillator |b-ray detectors.                                         
+ 17C 6c  A valid {+17}|b decay event required a coincidence between three       
+ 17C 7c  ajacent detectors. Three neutron walls surrounded the implantation     
+ 17C 8c  target and covered about 1.4 sr. The decay neutron energy was          
+ 17C 9c  deduced by the time of flight between the implantation detector and    
+ 17C Ac  the neutron wall detectors.                                            
+ 17C  c  The measured neutron spectrum shows two prominent decay groups         
  17C 2c  of {+17}B |b delayed neutrons at E{-n}=2.91 and 1.80 MeV, as           
  17C 3c  well as a strong peak at E{-n}=0.82 MeV from the {+16}N daughter decay.
- 17C 4C  ^A FULL ANALYSIS OF THE NEUTRON ENERGY SPECTRUM REVEALED TWO NEUTRON   
- 17C 5C  GROUPS CORRESPONDING TO KNOWN BRANCHES IN 16N DECAY AND FOUR GROUPS    
+ 17C 4c  A full analysis of the neutron energy spectrum revealed two neutron    
+ 17C 5c  groups corresponding to known branches in {+16}N decay and four groups 
  17C 6c  at E{-n}=0.42, 1.43, 1.80 and 2.91 MeV that are attributed to          
  17C 7c  neutron decay from {+17}C to {+16}C{-g.s.}.                            
  17C 8c  In later works, the E{-n}=1.43 MeV branch is attributed to decay to    
  17C 9c  {+16}C*(1766) while the E{-n}=0.42 MeV branch is not found.            
- 17C AC  IN 1996RA02, THE RESULTS ARE PRESENTED BY                              
- 17C BC  NORMALIZING TO ^%B-1N=(63 1)% FROM (1988DU09).                         
+ 17C Ac  In 1996Ra02, the results are presented by                              
+ 17C Bc  normalizing to %B-{+1}n=(63 {I1})% from (1988Du09).                    
  17C  c  2013Ue01,1997YaZX:                                                     
  17C 2c  An E({+22}Ne)=110 MeV/nucleon beam was fragmented in a 1.07 g/cm{+2}   
  17C 3c  {+93}Nb target and the {+17}B ions at |q{-lab}=1.5|'-5.0|' were        
@@ -716,10 +716,10 @@
  17C 3c  changes in the {+48}Ca and {+49}Ti masses. The excited state           
  17C 4c  was observed with E{-x}=292 keV {I20}.                                 
  17C  c  1982Fi10:                                                              
- 17C 2c  The authors measured the Q-value for {+48}Ca({+18}O,{+17}C) along      
- 17C 3c  with that of the  {+48}Ca({+18}O,{+17}C) reaction. A beam of 112 MeV   
- 17C 4c  {+18}O ions from the Australian National University Pelletron impinged 
- 17C 5c  on a 97% enriched 100 |mg/cm{+2} {+48}Ca target. The reaction          
+ 17C 2c  The authors measured the Q(|b{+-})value for {+48}Ca({+18}O,{+17}C)     
+ 17C 3c  along with that of the  {+48}Ca({+18}O,{+17}C) reaction. A beam of 112 
+ 17C 4c  MeV {+18}O ions from the Australian National University Pelletron      
+ 17C 5c  impinged on a 97% enriched 100 |mg/cm{+2} {+48}Ca target. The reaction 
  17C 6c  products were momentum analyzed at |q=5|' using an Enge split-pole     
  17C 7c  spectrometer with |DE|?200 keV (FWHM). The ground state was observed   
  17C 8c  with |DM=21039 keV {I20} and an excited                                
@@ -809,8 +809,8 @@
  17C 4c  with an areal density near 250 |mg/cm{+2}. Reaction products were      
  17C 5c  detected at |q=80|' and |q=85|' in the Chalk River QD{+3} spectrometer 
  17C 6c  focal plane. Energy resolutions were typically |DE|?260 keV.           
- 17C 7c  The Q-value =-26.87 MeV {I22} was deduced for the reaction on {+207}Pb,
- 17C 8c  which corresponds to |DM({+17}C)=21.10 MeV {I22}.                      
+ 17C 7c  The Q(|b{+-})value =-26.87 MeV {I22} was deduced for the reaction on   
+ 17C 8c  {+207}Pb, which corresponds to |DM({+17}C)=21.10 MeV {I22}.            
  17C   L 0                                                                      
  17C  cL $|DM({+17}C)=21.10 MeV {I22} was deduced.                              
                                                                                 
