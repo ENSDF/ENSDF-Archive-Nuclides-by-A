@@ -1,20 +1,23 @@
-141CE    ADOPTED LEVELS, GAMMAS                                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
-141CE  Q 580.4     115428.14 10 8406.5 18 -139.5 22    2012WA38                 
-141CE c  Theory, calculations: 1999Li26, 1997Li03, 1996Lo01, 1995Or04, 1992Ch09 
-141CE c  1999Di20: measured reaction cross section, excitation functions        
-141CE c  1999Ab40,1999Ab39: reaction cross section, yield                       
-141CE c  1997KaZT, 1997FiZZ, 1997Ko44: activation cross section for 14 MeV n    
-141CE c  1996Ka03: stellar n-capture cross sections                             
-141CE c  1992Gu15: possibility for isovector E2 giant resonance                 
-141CE c  1991An07: measured cross section for {+145}Nd(|g,|a)                   
-141CE DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
+141CE    ADOPTED LEVELS, GAMMAS                                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
+141CE  Q 583.5     12 5428.1510 8408.0 13 -134.6 13    2021WA16                 
+141CE cQ $S(2n)=14616.0 {I24}, S(2p)=15095.1 {I13} (2021Wa16)                   
+141CE d  Theory, calculations: 1999Li26, 1997Li03, 1996Lo01, 1995Or04, 1992Ch09 
+141CE d  1999Di20: measured reaction cross section, excitation functions        
+141CE d  1999Ab40,1999Ab39: reaction cross section, yield                       
+141CE d  1997KaZT, 1997FiZZ, 1997Ko44: activation cross section for 14 MeV n    
+141CE d  1996Ka03: stellar n-capture cross sections                             
+141CE d  1992Gu15: possibility for isovector E2 giant resonance                 
+141CE d  1991An07: measured cross section for {+145}Nd(|g,|a)                   
 141CE cG E,RI$From {+141}La |b{+-} decay and (n,|g) data, unless given          
 141CExcG otherwise.                                                             
 141CE cG E(A),RI(C)$From {+140}Ce(d,p),(d,p|g) dataset                          
 141CE cG E(B)$From {+139}La({+7}Li,|an|g) dataset                               
 141CE cL E$For levels populated and decayed by |g rays, from least-squares fit  
 141CE2cL to E|g's                                                               
+141CE cL E(a)$From {+140}Ce(d,p),(d,p|g)                                        
+141CE cL E(b)$From {+142}Ce(d,t)                                                
+141CE cL E(c)$From {+142}Ce({+3}He,|a)                                          
 141CE  XA141LA B- DECAY                                                         
 141CE  XB138BA(A,NG)                                                            
 141CE  XC139LA(7LI,ANG)                                                         
@@ -25,53 +28,67 @@
 141CE  XG142CE(P,D)                                                             
 141CE  XH142CE(D,T)                                                             
 141CE  XI142CE(3HE,A)                                                           
-141CE  L 0.0         7/2-              32.511 D  13                             
+141CE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
+141CE cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+141CE2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
+141CE  L 0.0         7/2-              32.504 D  13                             
 141CEX L XREF=ABCDEFGHI                                                         
 141CE2 L %B-=100                                                                
 141CE cL J         paramagnetic resonance (1976Fu06), L=3 in (d,p)              
-141CE3 L MOMM1=1.09 4 (2011StZZ,1983Va36)                                       
-141CE cL MOMM1     from |g(|q,H,t); others: 1.31 {I20}, 0.97 {I3}, 0.9 {I1}     
+141CE3 L MOMM1=1.09 4 (2014StZZ,1983Va36)                                       
+141CE cL MOMM1$from |g(|q,H,t); others: 1.31 {I20}, 0.97 {I3}, 0.9 {I1}         
 141CExcL (1978LeZA)                                                             
-141CE cL T$by Limitation of Statistical Weights (LWM) Method                    
-141CE2cL (with 33.50 d {I3} outlier excluded) of the following data:            
-141CE2cL 32.50 d {I20} (1950Fr58), 32.60 d {I20} (1971Ba28), 32.51 d {I6}       
-141CE2cL (1971De11), 32.45 d {I13} (1972Em01), 32.55 d {I3} (1972La14), 32.51 d 
-141CE3cL {I6} (1973MeYE), 32.501 d {I13} (1976Va30), 33.50 d {I3} (1980RuZY),   
-141CE4cL 32.51 d {I10} (1983Wa26), 32.510 d {I24} (1992Un01), 32.56 d {I5}      
-141CE2cL (2012To09). Others: 1967Ob01, 1965An07, 1957Ke26                       
-141CE  L 662.07     53/2-                                                       
-141CEX L XREF=ADEFGH                                                            
+141CE cL T$weighted average of the following data is 32.504 d {I10}             
+141CE2cL (adopted is the minimum unc from measured data):                       
+141CE2cL 32.50 d {I20} (1950Fr58),                                              
+141CE2cL 32.60 d {I20} (1971Ba28),                                              
+141CE2cL 32.45 d {I13} (1972Em01),                                              
+141CE2cL 32.501 d {I13} (1976Va30),                                             
+141CE2cL 32.50 d {I3} (1980RuZY),                                               
+141CE4cL 32.51 d {I10} (1983Wa26),                                              
+141CE2cL 32.510 d {I24} (1992Un01),                                             
+141CE2cL 32.2 d {I2} (1999Po32),                                                
+141CE2cL 32.56 d {I5} (2012To09).                                               
+141CE2cL Other results (not included in the weighted average):                  
+141CE2cL 32.51 d {I6} (1971De11, superseded by 1983Wa26),                       
+141CE2cL 32.51 d {I6} (1973MeYE, superseded by 1980RuZY),                       
+141CE2cL 32.38 d {I2} (1967Ob01, underestimated unc),                           
+141CE2cL 32.550 d {I7} (1965An07, superseded by 1980RuZY),                      
+141CE2cL 32.51 d {I2} (1957Ke26, underestimated unc)                            
+141CE2dL 32.55 d {I3} (1972La14), ref NOT FOUND; not in DDEP                    
+141CE  L 662.06     63/2-                                                       
+141CEX L XREF=ADEFG(680)H                                                       
 141CE cL J         L=1 in (d,p), CP(4767|g) in (n,|g)                           
 141CE  G 662.06     6100                                                        
-141CE  L 1137.05   191/2-                                                       
-141CEX L XREF=ADEFGH                                                            
+141CE  L 1137.04   191/2-                                                       
+141CEX L XREF=ADEFG(1150)H                                                      
 141CE cL J         L=1 in (d,p), IAS of 1/2- resonance (E(p)=10880) in (p,p)    
 141CE  G 475.0      2100                                                        
 141CE  L 1354.50    99/2-                                                       
-141CEX L XREF=AEFJ                                                              
+141CEX L XREF=AE(1384)FJ                                                        
 141CE cL J         L=5 in (d,p); IAS of 9/2- resonance (E(p)=11130) in (p,p)    
 141CE  G 1354.52    9100                                                        
 141CE  L 1368.71   1813/2+             5.3 NS    3                              
-141CEX L XREF=ABCFHIJ                                                           
+141CEX L XREF=ABCFH(1361)IJ                                                     
 141CE cL J         L=6 in (d,p), T{-1/2} consistent with E3 |g to 7/2-, not     
 141CExcL with M2                                                                
 141CE cL T         from (|a,n|g) (1978KoZR). Other: 4 ns {I2} ({+7}Li,|an|g)    
 141CExcL (1975Kl01)                                                             
-141CE  G 1368.7     2100       [E3]                                             
-141CES G CC=0.00206 3$KC=0.001738 25$LC=0.000243 4$MC=5.10E-5 8$NC+=2.62E-5 4   
-141CES G NC=1.128E-5 16$OC=1.81E-6 3$PC=1.300E-7 19$IPC=1.293E-5 19             
-141CEB G BE3W=21.6 13                                                           
-141CE  L 1377.0    18(9/2-,11/2-)                                               
+141CE  G 1368.7    2 100       [E3]                    0.00206                  
+141CEB G BE3W=21.6 12                                                           
+141CES G  KC=0.001738 25$LC=0.000243 4$MC=5.10E-5 8                             
+141CES G  NC=1.128E-5 16$OC=1.81E-6 3$PC=1.300E-7 19$IPC=1.293E-5 19            
+141CE  L 1378.0    20(9/2-,11/2-)                                           a   
 141CEX L XREF=FGH                                                               
 141CE cL J         L=(5) in (d,p), (d,t)                                        
 141CE  G 1378       2100                                                    A   
-141CE  L 1496.99    95/2-                                                       
+141CE  L 1497.00    95/2-                                                       
 141CEX L XREF=ADEFH                                                             
 141CE cL J         L=3 in (d,p); IAS of 5/2- resonance (E(p)=11270) in (p,p)    
 141CE  G 834.8      411       4                                                 
 141CE  G 1497.0     1100      6                                                 
-141CE  L 1626.2     5(3/2)+                                                     
-141CEX L XREF=AGHI                                                              
+141CE  L 1626.5     4(3/2)+                                                     
+141CEX L XREF=AG(1600)HI                                                        
 141CE cL J         L=2 in (d,t),({+3}He,|a); |g to 3/2-, no |g to 7/2-          
 141CE  G 964.0      8100                                                        
 141CE  L 1693.31   1011/2-                                                      
@@ -84,7 +101,7 @@
 141CE cL J         L=3 in (d,p),(d,t); IAS of 7/2- resonance (E(p)=11530) in    
 141CExcL (p,p)                                                                  
 141CE  G 1739.0     1100                                                        
-141CE  L 1785       31/2+                                                       
+141CE  L 1785       31/2+                                                   b   
 141CEX L XREF=GHI                                                               
 141CE cL J         L=0 in (d,t)                                                 
 141CE  L 1808.7     33/2-                                                       
@@ -94,12 +111,12 @@
 141CE  G 672.0      848      14                                                 
 141CE  G 1146.6     3100     17                                                 
 141CE  G 1808.4     759      17                                                 
-141CE  L 1812.7     95/2-                                                       
+141CE  L 1812.7     95/2-                                                   a   
 141CEX L XREF=EF                                                                
 141CE cL J         L=3 in (d,p), IAS of 5/2- resonance (E(p)=11610) in (p,p)    
 141CE  G 1151       16        2                                             A   
 141CE  G 1811       2100     14                                             A   
-141CE  L 1915       311/2-,9/2-                                                 
+141CE  L 1915       311/2-,9/2-                                             b   
 141CEX L XREF=HI                                                                
 141CE cL J         L=5 in (d,t),({+3}He,|a)                                     
 141CE  L 1942       31/2+                                                       
@@ -111,8 +128,9 @@
 141CE  G 1943.7     3100     15                                                 
 141CE  L 1961.5    1115/2(+)                                                    
 141CEX L XREF=BCG(1910)                                                         
-141CE cL J         |g to 13/2+ is |DJ=1 D; excit. function; syst for N=83 nuclei
+141CE cL J         |g to 13/2+ is |DJ=1 d; excit. function; syst for N=83 nuclei
 141CE  G 592.8       100       D                                            B   
+141CE cG M$from (|a,n|g)                                                        
 141CE  L 1994.3     4(1/2-)                                                     
 141CEX L XREF=DF                                                                
 141CE cL J         L=1 in (d,p), no |g to 7/2-                                  
@@ -127,17 +145,17 @@
 141CEX L XREF=A                                                                 
 141CE  G 694.9      650      31                                                 
 141CE  G 2049.2     3100     16                                                 
-141CE  L 2114.5    15(5/2)-                                                     
-141CEX L XREF=EF                                                                
+141CE  L 2114.5    15(5/2)-                                                 a   
+141CEX L XREF=E(2130)F                                                          
 141CE cL J         L=3 in (d,p); IAS of (5/2-) resonance (E(p)=11840) in (p,p)  
 141CE  G 1454       212       1                                             A   
 141CE  G 2113       2100      8                                             A   
-141CE  L 2165       511/2-,9/2-                                                 
+141CE  L 2165       511/2-,9/2-                                             b   
 141CEX L XREF=HI                                                                
 141CE cL J         L=5 in (d,t)                                                 
 141CE  G 791                                                                A  ?
-141CE2 G FL=1377.0                                                              
-141CE  L 2165.6    143/2-                                                       
+141CE2 G FL=1378.0                                                              
+141CE  L 2165.0    153/2-                                                       
 141CEX L XREF=F                                                                 
 141CE cL J         L=1 in (d,p), |g to 7/2-                                     
 141CE  G 791        323      23                                             A  ?
@@ -147,10 +165,10 @@
 141CE  G 1502       230      21                                             A   
 141CE  G 2166       2100     19                                             A   
 141CE  L 2171.1     39/2-                                                       
-141CEX L XREF=A                                                                 
+141CEX L XREF=AG(2180)H(2165)I(2163)                                            
 141CE cL J         L=5 in (d,t),({+3}He,|a), |b decay via (7/2+) parent         
 141CE  G 2171.1     3100                                                        
-141CE  L 2174.0     35/2-                                                       
+141CE  L 2174.02   165/2-                                                       
 141CEX L XREF=AF                                                                
 141CE cL J         IAS of 5/2- resonance (E(p)=11900) in (p,p)                  
 141CE  G 435.0      8  4      3                                                 
@@ -168,7 +186,7 @@
 141CE  G 692.5      4                                                           
 141CE  G 1052.6     4100     22                                                 
 141CE  G 1527.6     678      17                                                 
-141CE  L 2207.38   14(7/2+)                                                     
+141CE  L 2207.40   14(7/2+)                                                     
 141CEX L XREF=AFH                                                               
 141CE cL J         |g's to (3/2)+ and 9/2-; L=(4) in (d,t)                      
 141CE  G 581.1      515       6                                                 
@@ -177,15 +195,16 @@
 141CE  G 2207.3     2100      8                                                 
 141CE  L 2207.5    1517/2(+)                                                    
 141CEX L XREF=B                                                                 
-141CE cL J         |g to 15/2(+) is |DJ=1 D; syst for N=83 nuclei               
+141CE cL J         |g to 15/2(+) is |DJ=1 d; syst for N=83 nuclei               
 141CE  G 246         100       D                                            B   
+141CE cG M$from (|a,n|g)                                                        
 141CE  L 2243      10(7/2+,9/2+)                                                
 141CEX L XREF=I                                                                 
 141CE cL J         L=(4) in ({+3}He,|a)                                         
-141CE  L 2263       2(7/2+,9/2+)                                                
+141CE  L 2263       2(7/2+,9/2+)                                            a   
 141CEX L XREF=EF                                                                
 141CE cL J         L=(4) in (d,p)                                               
-141CE  L 2266.95   15(5/2+)                                                     
+141CE  L 2266.94   15(5/2+)                                                     
 141CEX L XREF=AF(2263)                                                          
 141CE cL J         L=(2) in (d,p), |g's to 7/2- and 3/2-, |b decay via 7/2+     
 141CE2cL parent                                                                 
@@ -210,13 +229,14 @@
 141CEX L XREF=DEF                                                               
 141CE cL J         L=1 in (d,p), strong |g to 5/2-; IAS of 3/2- resonance       
 141CE2cL (E(p)=12140) in (p,p)                                                  
-141CE  G 839.4      6                                                           
+141CE  G 839.4      6                                                          ?
 141CE cG E         from (n,|g) (1970Ge03), not observed in (d,p|g) (1976Pi15)   
 141CE cG RI        I(839|g)/I(1674|g)=1.2 (n,|g)                                
-141CE  G 1197       2                                                           
+141CE  G 1197       2                                                          ?
 141CE cG E         from (d,p|g) (1976Pi15), not observed in (n,|g) (1970Ge03)   
 141CE cG RI        I(1197|g)/I(1674|g)=4.1 (1976Pi15)                           
 141CE  G 1673.9    10                                                           
+141CE cG E$from (d,p|g) (1976Pi15); observed in (n,|g) (1970Ge03)               
 141CE  L 2403       53/2+,5/2+                                                  
 141CEX L XREF=H                                                                 
 141CE cL J         L=2 in (d,t)                                                 
@@ -228,10 +248,10 @@
 141CEF G FL=1812.7                                                              
 141CE  G 912        219       3                                             A   
 141CE  G 1264       2 2.3    15                                             A  ?
-141CE  G 1744       1 100                                                   A   
+141CE  G 1744       1 100    14                                             A   
 141CE  G 2402       212       3                                             A   
 141CE  L 2410.8     51/2-                                                       
-141CEX L XREF=DF                                                                
+141CEX L XREF=DEF                                                               
 141CE cL J         L=1 in (d,p), IAS of 1/2- resonance (E(p)=12180) in (p,p)    
 141CE  G 602        29        9                                                 
 141CEF G FL=1808.7                                                              
@@ -246,16 +266,16 @@
 141CE  L 2450        (1/2-)                                                     
 141CEX L XREF=E                                                                 
 141CE cL J         IAS to (1/2-) resonance (E(p)=12230) in (p,p)                
-141CE  L 2450      AP(5/2-,7/2-)                                                
-141CEX L XREF=F                                                                 
+141CE  L 2450      AP(5/2-,7/2-)                                            a   
+141CEX L XREF=E(2410)F                                                          
 141CE cL J         from L=(3) in (d,p),(d,p|g)                                  
-141CE  L 2458       53/2+,5/2+                                                  
+141CE  L 2458       53/2+,5/2+                                              b   
 141CEX L XREF=G(2440)HI                                                         
 141CE cL J         L=2 in (d,t),({+3}He,|a)                                     
 141CE  L 2507      AP(3/2+,5/2+)                                                
 141CEX L XREF=F                                                                 
 141CE cL J         from L=(2) in (d,p),(d,p|g)                                  
-141CE  L 2523.1     51/2-,3/2-                                                  
+141CE  L 2523.0     51/2-,3/2-                                                  
 141CEX L XREF=DF                                                                
 141CE cL J         L=1 in (d,p)                                                 
 141CE  G 1386.0     4100                                                        
@@ -285,21 +305,21 @@
 141CE  L 2841       51/2+                                                       
 141CEX L XREF=H                                                                 
 141CE cL J         L=0 in (d,t)                                                 
-141CE  L 2886       53/2+,5/2+                                                  
+141CE  L 2886       53/2+,5/2+                                              b   
 141CEX L XREF=HI                                                                
 141CE cL J         L=2 in (d,t),({+3}He,|a),(d,p)                               
 141CE  L 2899      AP(3/2+,5/2+)                                                
 141CEX L XREF=F                                                                 
 141CE cL J         L=(2)                                                        
-141CE  L 2899       2 13/2+,11/2+                                               
+141CE  L 2899       2 13/2+,11/2+                                           a   
 141CEX L XREF=FJ                                                                
 141CE cL J         L=6 in (|a,{+3}He) in (d,p),(d,p|g)                          
-141CE  L 2987       71/2+                                                       
+141CE  L 2987       71/2+                                                   b   
 141CEX L XREF=HI                                                                
 141CE cL J         L=0 in (d,t),({+3}He,|a)                                     
-141CE  L 3012       3                                                           
-141CEX L XREF=F                                                                 
-141CE  L 3055       73/2+,5/2+                                                  
+141CE  L 3012       3                                                       a   
+141CEX L XREF=FG(3020)                                                          
+141CE  L 3055       73/2+,5/2+                                              b   
 141CEX L XREF=G(3060)HI                                                         
 141CE cL J         L=2 in (d,t),({+3}He,|a)                                     
 141CE  L 3070       35/2-,7/2-                                                  
@@ -308,12 +328,12 @@
 141CE  L 3070       31/2-,3/2-                                                  
 141CEX L XREF=F                                                                 
 141CE cL J         L=1 in (d,p)                                                 
-141CE  L 3071       73/2+,5/2+                                                  
+141CE  L 3071       73/2+,5/2+                                              b   
 141CEX L XREF=FH                                                                
 141CE cL J         L=2 in (d,t)                                                 
 141CE  L 3109       3                                                           
 141CEX L XREF=F                                                                 
-141CE  L 3114       711/2-,9/2-                                                 
+141CE  L 3114       711/2-,9/2-                                             b   
 141CEX L XREF=HI                                                                
 141CE cL J         L=5 in (d,t), ({+3}He,|a)                                    
 141CE  L 3159       3(1/2-,3/2-)                                                
@@ -335,7 +355,7 @@
 141CE cL J$L=(1) in (d,p),(d,p|g)                                               
 141CE  L 3319       3                                                           
 141CEX L XREF=F                                                                 
-141CE  L 3333      105/2-,7/2-                                                  
+141CE  L 3333      105/2-,7/2-                                              c   
 141CEX L XREF=GI                                                                
 141CE cL J         L=3 in ({+3}He,|a)                                           
 141CE  L 3351       31/2+                                                       
@@ -364,20 +384,20 @@
 141CE  L 3578       3(7/2+,9/2+)                                                
 141CE cL J$from L=(4) in (d,p),(d,p|g)                                          
 141CEX L XREF=F                                                                 
-141CE  L 3609       9(9/2+,7/2+)                                                
+141CE  L 3609       9(9/2+,7/2+)                                            b   
 141CEX L XREF=HI                                                                
-141CE cL J         L=(4) in ({+3}He,|a)                                         
-141CE  L 3673       3(3/2+,5/2+)                                                
+141CE cL J         L=(4) in ({+3}He,|a)                                     a   
+141CE  L 3673       3(3/2+,5/2+)                                            a   
 141CEX L XREF=FH                                                                
 141CE cL J         L=(2) in (d,t),(d,p)                                         
 141CE  L 3684       3(7/2+,9/2+)                                                
 141CEX L XREF=FH                                                                
-141CE cL J$from L=(4)                                                           
+141CE cL J$from L=(4) in (d,p),(d,p|g)                                          
 141CE  L 3704       9                                                           
 141CEX L XREF=H                                                                 
                                                                                 
-141CE    141LA B- DECAY                1977TAZZ                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    141LA B- DECAY                1977TAZZ                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  Measured: |g, |g|g (1977TaZZ), |b (1959Sc36,1951Du19)                  
 141CE c  Decay scheme is from 1977TaZZ                                          
 141CE cB           Level feedings were derived from intensity imbalance         
@@ -385,117 +405,147 @@
 141CE cB           E(|b)=2430 {I30}, I|b|?95% (1951Du19); 2500 {I100}, I|b|?98% 
 141CE2cB (1959Sc36)                                                             
 141CE cL E$From least-squares fit to E|g's                                      
-141CE cL J         Adopted values                                               
-141CE DG CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
+141CE cL J,T$Adopted values                                                     
+141CE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
 141CE cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
 141CE2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
-141LA  P 0.0         (7/2+)            3.92 H    3              2501      4     
-141CE  N 0.00164   11          1.0       1.0                                    
+141LA  P 0.0          7/2(+)           3.92 H    3              2501      4     
+141LA cP QP$From 2021Wa16                                                       
+141CE  N 0.00164   7           1.0       1.0                                    
+141CE PN                                                                     4  
 141CE cN NR        I(1354|g)=1.64% {I7} (1981Ge04)                              
 141CE  G 561.8      60.6      3                                                 
-141CE  L 0.0         7/2-                                                       
-141CE  B 2430      30 98.12  16            7.305  5                             
+141CE2 G %IG=0.0010 5                                                           
+141CE  L 0.0         7/2-              32.504 D  13                             
+141CE  B 2430      30 98.12  12            7.305  5                             
 141CES B EAV=998.9 19                                                           
 141CE  L 662.06     63/2-                                                       
-141CE  B             0.0042  23            12.13 24                          1U 
+141CE  B             0.0042  22            12.13 23                          1U 
 141CES B EAV=698.9 18                                                           
 141CE  G 662.06    6 15.8     9[E2]                    0.00520                  
 141CES G  KC=0.00440 7$LC=0.000638 9$MC=0.0001342 19                            
 141CES G  NC=2.96E-5 5$OC=4.70E-6 7$PC=3.15E-7 5                                
+141CE2 G %IG=0.0259 19                                                          
 141CE  L 1137.0     91/2-                                                       
 141CE  G 474.9      90.4      3                                                 
+141CE2 G %IG=0.0007 5                                                           
 141CE  L 1354.50    99/2-                                                       
-141CE  B             1.63    14            7.76   4                             
+141CE  B             1.63    11            7.76   3                             
 141CES B EAV=402.7 17                                                           
 141CE  G 1354.52    91000    54                                                 
-141CE2 G %IG=1.64 7 (1981Ge04)                                                  
-141CE  L 1368.71   1813/2+                                                      
-141CE  B             0.0036   8            10.40 10                             
+141CE2 G %IG=1.64 7                                                             
+141CE  L 1368.71   1813/2+             5.3 NS    3                              
+141CE  B             0.0036   7            10.40  9                             
 141CES B EAV=396.8 17                                                           
 141CE  G 1368.7    2 3.0      3[E3]                    0.00206                  
 141CES G  KC=0.001738 25$LC=0.000243 4$MC=5.10E-5 8                             
 141CES G  NC=1.128E-5 16$OC=1.81E-6 3$PC=1.300E-7 19$IPC=1.293E-5 19            
+141CE2 G %IG=0.0049 5                                                           
 141CE  L 1497.01    95/2-                                                       
-141CE  B             0.0157  19            9.56   6                             
+141CE  B             0.0157  17            9.56   5                             
 141CES B EAV=344.3 17                                                           
 141CE  G 834.8      41.2      4                                                 
+141CE2 G %IG=0.0020 7                                                           
 141CE  G 1497.0     111.1     7                                                 
+141CE2 G %IG=0.0182 14                                                          
 141CE  L 1626.5     4(3/2)+                                                     
 141CE  G 964.0     8 0.9      5[E1]                    9.06E-4                  
 141CES G  KC=0.000783 11$LC=9.76E-5 14$MC=2.02E-5 3                             
 141CES G  NC=4.48E-6 7$OC=7.27E-7 11$PC=5.56E-8 8                               
+141CE2 G %IG=0.0015 8                                                           
 141CE  L 1693.31   1011/2-                                                      
-141CE  B             0.075    7            8.54   5                             
+141CE  B             0.075    5            8.54   3                             
 141CES B EAV=266.4 16                                                           
 141CE  G 324.6     4 0.8      3[E1]                    0.01019                  
 141CES G  KC=0.00875 13$LC=0.001139 17$MC=0.000237 4                            
 141CES G  NC=5.22E-5 8$OC=8.36E-6 12$PC=5.97E-7 9                               
+141CE2 G %IG=0.0013 5                                                           
 141CE  G 1693.3    1 45.0    25[E2]                    8.55E-4                  
 141CES G  KC=0.000605 9$LC=7.68E-5 11$MC=1.596E-5 23                            
 141CES G  NC=3.54E-6 5$OC=5.74E-7 8$PC=4.40E-8 7$IPC=0.0001526 22               
+141CE2 G %IG=0.074 5                                                            
 141CE  L 1739.01   107/2-                                                       
-141CE  B             0.0149  15            9.16   5                             
+141CE  B             0.0149  13            9.16   4                             
 141CES B EAV=248.8 16                                                           
 141CE  G 1739.0     19.5      6                                                 
+141CE2 G %IG=0.0156 12                                                          
 141CE  L 1943.9     3                                                           
-141CE  B             0.0043   8            9.22   9                             
+141CE  B             0.0043   7            9.22   8                             
 141CES B EAV=172.6 15                                                           
 141CE  G 589.9      60.6      3                                                 
+141CE2 G %IG=0.0010 5                                                           
 141CE  G 1943.7     32.0      3                                                 
+141CE2 G %IG=0.0033 5                                                           
 141CE  L 2030.22   20                                                           
-141CE  B             0.0051   6            8.90   6                             
+141CE  B             0.0051   5            8.90   5                             
 141CES B EAV=142.2 14                                                           
 141CE  G 2030.2     23.1      3                                                 
+141CE2 G %IG=0.0051 5                                                           
 141CE  L 2049.3     3                                                           
 141CE  B             0.0034   8            9.02  11                             
 141CES B EAV=135.6 14                                                           
 141CE  G 694.9      60.7      4                                                 
+141CE2 G %IG=0.0012 7                                                           
 141CE  G 2049.2     31.4      2                                                 
+141CE2 G %IG=0.0023 4                                                           
 141CE  L 2171.1     39/2-                                                       
-141CE  B             0.0203  24            7.79   6                             
+141CE  B             0.0203  22            7.79   5                             
 141CES B EAV=95.0 13                                                            
 141CE  G 2171.1     312.4    12                                                 
+141CE2 G %IG=0.0203 22                                                          
 141CE  L 2174.02   165/2-                                                       
 141CE  B             0.029    3            7.62   5                             
 141CES B EAV=94.0 13                                                            
 141CE  G 435.0      80.4      3                                                 
+141CE2 G %IG=0.0007 5                                                           
 141CE  G 547.1     5 0.6      3[E1]                    0.00292                  
 141CES G  KC=0.00252 4$LC=0.000321 5$MC=6.66E-5 10                              
 141CES G  NC=1.474E-5 21$OC=2.38E-6 4$PC=1.765E-7 25                            
+141CE2 G %IG=0.0010 5                                                           
 141CE  G 676.8      50.8      3                                                 
+141CE2 G %IG=0.0013 5                                                           
 141CE  G 1512.1     25.6      5                                                 
+141CE2 G %IG=0.0092 9                                                           
 141CE  G 2173.9     310.0    12                                                 
+141CE2 G %IG=0.0164 21                                                          
 141CE  L 2207.40   14(7/2+)                                                     
-141CE  B             0.0153  16            7.75   5                             
+141CE  B             0.0153  14            7.75   5                             
 141CES B EAV=83.4 13                                                            
 141CE  G 581.1     5 0.7      3[E2]                    0.00723                  
 141CES G  KC=0.00608 9$LC=0.000912 13$MC=0.000192 3                             
 141CES G  NC=4.24E-5 6$OC=6.69E-6 10$PC=4.32E-7 7                               
+141CE2 G %IG=0.0012 5                                                           
 141CE  G 710.4     2 1.9      4[E1]                    1.66E-3                  
 141CES G  KC=0.001435 21$LC=0.000181 3$MC=3.75E-5 6                             
 141CES G  NC=8.31E-6 12$OC=1.344E-6 19$PC=1.013E-7 15                           
+141CE2 G %IG=0.0031 7                                                           
 141CE  G 853.0     3 1.9      4[E1]                    1.15E-3                  
 141CES G  KC=0.000992 14$LC=0.0001242 18$MC=2.57E-5 4                           
 141CES G  NC=5.70E-6 8$OC=9.24E-7 13$PC=7.03E-8 10                              
+141CE2 G %IG=0.0031 7                                                           
 141CE  G 2207.3    2 4.8      4[E1]                    9.51E-4                  
 141CES G  KC=0.000190 3$LC=2.32E-5 4$MC=4.79E-6 7                               
 141CES G  NC=1.064E-6 15$OC=1.732E-7 25$PC=1.358E-8 19$IPC=0.000731 11          
+141CE2 G %IG=0.0079 7                                                           
 141CE  L 2266.95   15(5/2+)                                                     
-141CE  B             0.050    5            6.92   5                             
+141CE  B             0.050    3            6.92   4                             
 141CES B EAV=64.9 13                                                            
 141CE  G 1604.8    2 5.2      5[E1]                    6.61E-4                  
 141CES G  KC=0.000317 5$LC=3.89E-5 6$MC=8.05E-6 12                              
 141CES G  NC=1.786E-6 25$OC=2.90E-7 4$PC=2.26E-8 4$IPC=0.000295 5               
+141CE2 G %IG=0.0085 9                                                           
 141CE  G 2267.0    2 25.2    15[E1]                    9.82E-4                  
 141CES G  KC=0.000183 3$LC=2.23E-5 4$MC=4.60E-6 7                               
 141CES G  NC=1.020E-6 15$OC=1.662E-7 24$PC=1.304E-8 19$IPC=0.000771 11          
+141CE2 G %IG=0.041 3                                                            
 141CE  L 2328.9    117/2-                                                       
-141CE  B             0.0005   4             8.5   4                             
+141CE  B             0.0005   3             8.5   3                             
 141CES B EAV=46.5 12                                                            
 141CE  G 2328.9    110.3      2                                                 
+141CE2 G %IG=0.0005 3                                                           
                                                                                 
-141CE    138BA(A,NG)                   1978KOZR                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    138BA(A,NG)                   1978KOZR                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=17-20 MeV                                                            
 141CE c  Measured: |g, |g|g, |g(t), |g(|q)                                      
 141CE cL J         Adopted values                                               
@@ -513,8 +563,8 @@
 141CE2cL 2272.8 on their figure.                                                
 141CE  G 65                                                                     
                                                                                 
-141CE    139LA(7LI,ANG)                1975KL01                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    139LA(7LI,ANG)                1975KL01                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=30 MeV                                                               
 141CE c  Measured: |g, |g(t)                                                    
 141CE cL J         Adopted values                                               
@@ -524,10 +574,11 @@
 141CE  L 1964                                                                  ?
 141CE  G 593                                                                   ?
                                                                                 
-141CE    140CE(N,G) E=THERMAL          1970GE03                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    140CE(N,G) E=THERMAL          1970GE03                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  Measured: |g, |g|g                                                     
-141CE c  Others: 1959Ba05, 1965Gr34, 1969Ch34, 1969IrZZ, 1970Or05, 2012To09     
+141CE c  Others: 1959Ba05, 1965Gr34, 1969Ch34, 1969Gr31, 1969IrZZ, 1970Or05,    
+141CE2c  2012To09                                                               
 141CE cL J         Adopted values                                               
 141CE  N 0.345     15                                                           
 141CE cN NR        from                                                         
@@ -539,7 +590,6 @@
 141CE  G 2515       10.6      3                                                 
 141CE  L 0.0         7/2-               32.56 D  5                              
 141CE cL T$ from time variation of 145-keV |g from {+141}Ce decay (2012To09).   
-141CE2cL Adopted value is 32.511 d {I13}                                        
 141CE cL $ Measured capture |s=0.51 b {I2} and resonance                        
 141CE2cL integral=0.55 b {I2} (2012To09).                                       
 141CE  L 662.0      13/2-                                                       
@@ -585,8 +635,8 @@
 141CE  G 4291.4     622.1    24                                                 
 141CE  G 4766.6     548.0    48                                                 
                                                                                 
-141CE    140CE(POL P,P),(POL P,P') IAS 1977CL02                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    140CE(POL P,P),(POL P,P') IAS 1977CL02                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  Others: 1968Ve07, 1971Cl08. See also 1978St13                          
 141CE c  Measured: |s(E,|q) for pol protons, deduced: J,L,S for                 
 141CE2c  IAR                                                                    
@@ -612,16 +662,23 @@
 141CE  L 2430        3/2-                              1                        
 141CE  L 2450        (1/2-)                            (1)                     ?
                                                                                 
-141CE    140CE(D,P),(D,PG)             1977PA03,1976PI15,1975BO0314NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    140CE(D,P),(D,PG)             1977PA03,1976PI15,1975BO0323NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=17 MeV (1977Pa03), E=8 MeV (1976Pi15), E=19 MeV (1975Bo03). Others:  
 141CE2c  1971Br05, 1968He02, 1967Wi08, 1962Fu10, 1961Ho11; see also 1977St33    
 141CE c  Measured: |s(E,|q) (1977Pa03,1975Bo03), p|g coin (1976Pi15);           
 141CE2c  DWBA analysis                                                          
-141CE cG           From 1976Pi15                                                
-141CE cL E(A)      Possible doublet (1977Pa03)                                  
-141CE cL S,L       S', L are from 1977Pa03. For reduced normalization see       
-141CE2cL 1977St33, 1978St13                                                     
+141CE cG E,RI$From 1976Pi15                                                     
+141CE cL E$Unless mentioned otherwise and depending on reaction,                
+141CE2cL from 1977Pa03 for (d,p) and from 1976Pi15 for (d,p|g) (or for levels   
+141CE2cL retrieved with both reactions).                                        
+141CE2cL Uncertainties of 2 keV or 3 keV were adopted by 1977Pa03 for levels    
+141CE2cL below of greater than 3000 keV, respectively, while for 1976Pi15       
+141CE2cL uncertainties derive from those of E|g's.                              
+141CE cL E(A)$Unresolved or poorly resolved doublet from 1977Pa03               
+141CE cL E(B)$Members of doublet from 1977Pa03 distinguished by J|p's           
+141CE cL S,L       S', L are from 1977Pa03, except where noted.                 
+141CE2cL For reduced normalization see 1977St33, 1978St13                       
 141CE CL S$LABEL=S'                                                             
 141CE cL J         Adopted values                                               
 141CE  L 0.0         7/2-                              3        6.34            
@@ -652,6 +709,7 @@
 141CE  L 1992       3(1/2)-                            1        0.07            
 141CE  G 1330       223.0    38                                                 
 141CE  L 2113       2(5/2)-                            3        0.58        A   
+141CE cL E$from 1976Pi15                                                        
 141CE  G 1454       27.5      7                                                 
 141CE  G 2113       265.1    50                                                 
 141CE  L 2166       23/2-                              1        0.09            
@@ -660,14 +718,14 @@
 141CE  G 2166       218.7    35                                                 
 141CE  L 2172       25/2-                                                       
 141CE cL           L=3 for 2177 (1975Bo03); other: L=(4) (1977Pa03)             
-141CE  L 2189       33/2-                              (1)      0.09            
+141CE  L 2189       23/2-                              (1)      0.09        B   
 141CE  G 1051       234.4    40                                                 
 141CE  G 1525       224.4    40                                                 
-141CE  L 2189       2(5/2-,7/2-)                       (3)      0.25            
+141CE  L 2189       2(5/2-,7/2-)                       (3)      0.25        B   
 141CE  L 2209       2(7/2+)                                                     
 141CE cL S         weakly excited                                               
-141CE  L 2263       2(5/2+)                            (2)      0.05            
-141CE  L 2263       2(7/2+,9/2+)                       (4)      0.12            
+141CE  L 2263       2(5/2+)                            (2)      0.05        B   
+141CE  L 2263       2(7/2+,9/2+)                       (4)      0.12        B   
 141CE  L 2292       2(+)                               (2+4)    0.01+0.06   A   
 141CE  L 2323       57/2-                              3        0.19            
 141CE  G 2323       239       6                                                 
@@ -699,11 +757,11 @@
 141CE  L 2555       2                                                           
 141CE  L 2611       2                                  (1)      0.07            
 141CE  L 2634       25/2-,7/2-                         3        0.16            
-141CE  L 2899       2                                  (2)      0.03            
-141CE  L 2899       2(13/2+,11/2+)                     (6)      2.1         A   
+141CE  L 2899       2                                  (2)      0.03        B   
+141CE  L 2899       2(13/2+,11/2+)                     (6)      2.1         B   
 141CE  L 3012       3                                                           
-141CE  L 3070       31/2-,3/2-                         1        0.08            
-141CE  L 3070       35/2-,7/2-                         3        0.14            
+141CE  L 3070       31/2-,3/2-                         1        0.08        B   
+141CE  L 3070       35/2-,7/2-                         3        0.14        B   
 141CE  L 3109       3                                                           
 141CE  L 3159       3(1/2-,3/2-)                       (1)      0.05            
 141CE  L 3175       3                                                           
@@ -712,8 +770,8 @@
 141CE  L 3265       3                                  (1+3)    0.11+0.17   A   
 141CE  L 3297       3                                  (1)      0.08            
 141CE  L 3319       3                                  (2+4)    0.05+0.10   A   
-141CE  L 3351       31/2+                              0        0.02            
-141CE  L 3351       3(3/2+,5/2+)                       (2)      0.14            
+141CE  L 3351       31/2+                              0        0.02        B   
+141CE  L 3351       3(3/2+,5/2+)                       (2)      0.14        B   
 141CE  L 3408       3(3/2+,5/2+)                       (2)      0.03            
 141CE  L 3449       3                                                       A   
 141CE cL L         L=(0) (1977Pa03); L=1 (1975Bo03)                             
@@ -723,12 +781,13 @@
 141CE  L 3673       3(3/2+,5/2+)                       (2)      0.06            
 141CE  L 3684       3                                  (4)      0.42            
                                                                                 
-141CE    142CE(P,D)                    1972PIZU                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    142CE(P,D)                    1972PIZU                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=52 MeV                                                               
 141CE c  Measured: |s(E,|q)                                                     
-141CE c  Many of the presented values of L contradict recent data from          
-141CE2c  (d,t) (1979Li12)                                                       
+141CE c  Many of the presented values of L contradict the more recent data from 
+141CE2c  (d,t) (1979Li12) reason for which they are not considered in Adopted   
+141CE2c  Levels (also due to secondary nature of publication)                   
 141CE  L 0.0                                           (3)                      
 141CE  L 680                                           (1)                      
 141CE  L 1150                                          (1)                      
@@ -744,10 +803,11 @@
 141CE  L 3060                                          (4)                      
 141CE  L 3330                                                                   
                                                                                 
-141CE    142CE(D,T)                    1979LI12                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    142CE(D,T)                    1979LI12                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=17 MeV (1979Li12), 12.6 MeV (1972Le17)                               
 141CE c  Measured: |s(E,|q), DWBA analysis                                      
+141CE c  All data from 1979Li12                                                 
 141CE cL J         Values used in calculations of S                             
 141CE  L 0.0         7/2-                              3        0.91            
 141CE  L 661        33/2-                              1        0.18            
@@ -779,8 +839,8 @@
 141CE  L 3686       9                                                           
 141CE  L 3704       9                                                           
                                                                                 
-141CE    142CE(3HE,A)                  1979LI12                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    142CE(3HE,A)                  1979LI12                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  E=24 MeV                                                               
 141CE c  Measured: |s(E,|q); DWBA analysis                                      
 141CE cL J         Values used in calculations of S                             
@@ -805,8 +865,8 @@
 141CE  L 3409      10(11/2-)                           (5)      (0.18)          
 141CE  L 3605      10(7/2+)                            (4)                      
                                                                                 
-141CE    140CE(A,3HE)                  2008KA01                  14NDS    201411
-141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 122, 1 (2014)$CUT=1-Jan-2012$              
+141CE    140CE(A,3HE)                  2008KA01                  23NDS    202212
+141CE  H TYP=FUL$AUT=N. NICA$CIT=NDS 187,1 (2023)$CUT=12-Oct-2022$              
 141CE c  2008Ka01: E=51 MeV beam provided by Yale tandem accelerator. The       
 141CE2c  reaction products were analyzed with an Enge magnetic split-pole       
 141CE3c  spectrometer. The {+3}He ions were isolated by a gas-filled ionization 
@@ -832,6 +892,6 @@
 141CE cL $ d|s/d|W (mb/sr)=1.01 at 20|', 0.57 at 30|'                           
 141CE  L 1693.3    1  11/2-                            5        0.25            
 141CE cL $ d|s/d|W (mb/sr)=0.15 at 11|', 0.13 at 20|', 0.08 at 30|'             
-141CE  L 2899      2  11/2+,13/2+                      6        0.22            
+141CE  L 2899      2  13/2+,11/2+                      6        0.22            
 141CE cL $ d|s/d|W (mb/sr)=0.44 at 6|', 0.31 at 11|', 0.15 at 30|'              
                                                                                 
