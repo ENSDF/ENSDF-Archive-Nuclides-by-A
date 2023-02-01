@@ -841,7 +841,7 @@
  45SC  L 2352.2    5 3/2-,5/2                                                   
  45SCX L XREF=G(*2351)HI(*2349)NOS(*2342)                                       
  45SC cL J         |g's to 3/2-, 3/2+, and 7/2-                                 
- 45SC3 L T GE 42 FS +28-17 LE 194 FS 56                                         
+ 45SC cL $T{-1/2}|>42 fs {I+28-17}, T{-1/2}|<194 fs {I56}                       
  45SCF L FLAG=DRST                                                              
  45SC  G 797.3       47      9                                                  
  45SCF G FLAG=S                                                                 
@@ -2073,7 +2073,7 @@
  45SCS G IPC=2.653E-3 38                                                        
  45SC  L 8664.9      (1/2)-            5 EV      3                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=5 EV 3$WIDTHG=0.23 EV$WIDTHP'=0.003 EV                          
+ 45SCS L WIDTHP=5 EV 3$WIDTHG=0.23 EV                                           
  45SCF L FLAG=9                                                                 
  45SC  G 7725        10        [E1]                                             
  45SC3 G WIDTHG=0.006 EV$BE1W=1.53E-5                                           
@@ -2100,7 +2100,7 @@
  45SC3 G WIDTHG=0.027 EV$BE1W=4.87E-5                                           
  45SC  L 8696.4      1/2-              36 EV     7                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=35 EV 7$WIDTHG=0.51 EV$WIDTHP'=0.002 EV                         
+ 45SCS L WIDTHP=35 EV 7$WIDTHG=0.51 EV                                          
  45SCF L FLAG=9                                                                 
  45SC  G 7629        100       D,E2                                             
  45SC3 G WIDTHG=0.137 EV                                                        
@@ -2113,7 +2113,7 @@
  45SC3 G WIDTHG=0.084 EV$BE1W=0.000150                                          
  45SC  L 8711.7      (1/2)-            15 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=15 EV 5$WIDTHG=0.46 EV$WIDTHP'=0.003 EV                         
+ 45SCS L WIDTHP=15 EV 5$WIDTHG=0.46 EV                                          
  45SCF L FLAG=9                                                                 
  45SC  G 7408        100       (E1)                                             
  45SC3 G WIDTHG=0.099 EV                                                        
@@ -2128,7 +2128,7 @@
  45SC3 G WIDTHG=0.032 EV$BE1W=5.70E-5                                           
  45SC  L 8716.1      (1/2)-            26 EV     7                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=25 EV 7$WIDTHG=0.85 EV$WIDTHP'=0.005 EV                         
+ 45SCS L WIDTHP=25 EV 7$WIDTHG=0.85 EV                                          
  45SCF L FLAG=9                                                                 
  45SC  G 7777        22        (E1)                                             
  45SC3 G WIDTHG=0.051 EV$BE1W=0.000127                                          
@@ -2157,7 +2157,7 @@
  45SC3 G WIDTHG=0.017 EV$BE1W=3.00E-5                                           
  45SC  L 8749.2      (1/2)-            11 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=10 EV 5$WIDTHG=0.91 EV$WIDTHP'=0.009 EV                         
+ 45SCS L WIDTHP=10 EV 5$WIDTHG=0.91 EV                                          
  45SCF L FLAG=9                                                                 
  45SC  G 7446        5         [E1]                                             
  45SC3 G WIDTHG=0.034 EV$BE1W=9.7E-5                                            
@@ -2171,7 +2171,7 @@
  45SC  L 8754.5      1/2-              100 EV    15                             
  45SCX L XREF=H                                                                 
  45SC cL           Probable doublet                                             
- 45SCS L WIDTHP=100 EV 15$WIDTHG=0.28 EV$WIDTHP'=0.006 EV                       
+ 45SCS L WIDTHP=100 EV 15$WIDTHG=0.28 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7687        16                                                         
  45SC3 G WIDTHG=0.026 EV                                                        
@@ -2185,7 +2185,7 @@
  45SCF G FLAG=E                                                                 
  45SC  L 8766.3      1/2-              52 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=50 EV 10$WIDTHG=1.61 EV$WIDTHP'=0.021 EV                        
+ 45SCS L WIDTHP=50 EV 10$WIDTHG=1.61 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7462        100       (E1)                                             
  45SC3 G WIDTHG=0.319 EV$BE1W=0.000900                                          
@@ -2203,7 +2203,7 @@
  45SC3 G WIDTHG=0.108 EV$BE1W=0.000189                                          
  45SC  L 8794.8      1/2-              76 EV     15                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=75 EV 15$WIDTHG=0.56 EV$WIDTHP'=0.042 EV                        
+ 45SCS L WIDTHP=75 EV 15$WIDTHG=0.56 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7491        100       (E1)                                             
  45SC3 G WIDTHG=0.345 EV$BE1W=0.00096                                           
@@ -2220,7 +2220,7 @@
  45SC3 G WIDTHG=0.007 EV$BE1W=1.21E-5                                           
  45SC  L 8807.5      1/2-              35 EV     7                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=35 EV 7$WIDTHG=0.32 EV$WIDTHP'=0.008 EV                         
+ 45SCS L WIDTHP=35 EV 7$WIDTHG=0.32 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 7503        100       (E1)                                             
  45SC3 G WIDTHG=0.120 EV$BE1W=0.000333                                          
@@ -2232,7 +2232,7 @@
  45SC3 G WIDTHG=0.051 EV$BE1W=8.8E-5                                            
  45SC  L 8813.9      (1/2)-            21 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=20 EV 5$WIDTHG=1.38 EV$WIDTHP'=0.004 EV                         
+ 45SCS L WIDTHP=20 EV 5$WIDTHG=1.38 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 8800        100       (E1)                                             
  45SC3 G WIDTHG=0.805 EV$BE1W=0.00138                                           
@@ -2240,7 +2240,7 @@
  45SC  L 8824.7      (1/2)-            11 EV     5                              
  45SCX L XREF=H                                                                 
  45SC cL           Probable doublet                                             
- 45SCS L WIDTHP=10 EV 5$WIDTHG=0.52 EV$WIDTHP'=0.038 EV                         
+ 45SCS L WIDTHP=10 EV 5$WIDTHG=0.52 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 7521        100       [E1]                                             
  45SC3 G WIDTHG=0.067 EV$BE1W=0.000185                                          
@@ -2256,7 +2256,7 @@
  45SC3 G WIDTHG=0.053 EV$BE1W=9.1E-5                                            
  45SC  L 8838.2      1/2-              400 EV    40                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=400 EV 40$WIDTHG=0.29 EV$WIDTHP'=0.018 EV                       
+ 45SCS L WIDTHP=400 EV 40$WIDTHG=0.29 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7898        100       (E1)                                             
  45SC3 G WIDTHG=0.209 EV$BE1W=0.000497                                          
@@ -2266,7 +2266,7 @@
  45SC3 G WIDTHG=0.037 EV$BE1W=6.3E-5                                            
  45SC  L 8844.4      1/2-              35 EV     7                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=35 EV 7$WIDTHG=0.10 EV$WIDTHP'=0.005 EV                         
+ 45SCS L WIDTHP=35 EV 7$WIDTHG=0.10 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 8467        46                                                         
  45SC3 G WIDTHG=0.006 EV                                                        
@@ -2274,7 +2274,7 @@
  45SC3 G WIDTHG=0.013 EV$BE1W=2.21E-5                                           
  45SC  L 8862.8      1/2-              175 EV    20                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=175 EV 20$WIDTHG=0.28 EV$WIDTHP'=0.010 EV                       
+ 45SCS L WIDTHP=175 EV 20$WIDTHG=0.28 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7559        100       (E1)                                             
  45SC3 G WIDTHG=0.065 EV$BE1W=0.000176                                          
@@ -2288,7 +2288,7 @@
  45SC3 G WIDTHG=0.037 EV$BE1W=6.3E-5                                            
  45SC  L 8870.5      1/2-              241 EV    25                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=241 EV 25$WIDTHG=0.40 EV$WIDTHP'=0.099 EV                       
+ 45SCS L WIDTHP=241 EV 25$WIDTHG=0.40 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7567        100       (E1)                                             
  45SC3 G WIDTHG=0.115 EV$BE1W=0.000311                                          
@@ -2305,7 +2305,7 @@
  45SC3 G WIDTHG=0.018 EV$BE1W=3.04E-5                                           
  45SC  L 8885.7      1/2-              54 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=53 EV 10$WIDTHG=0.50 EV$WIDTHP'=0.267 EV                        
+ 45SCS L WIDTHP=53 EV 10$WIDTHG=0.50 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7582        14        [E1]                                             
  45SC3 G WIDTHG=0.024 EV$BE1W=6.5E-5                                            
@@ -2314,7 +2314,7 @@
  45SC3 G WIDTHG=0.167 EV$BE1W=0.000280                                          
  45SC  L 8888.4      1/2-              351 EV    35                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=350 EV 25$WIDTHG=0.31 EV$WIDTHP'=0.207 EV                       
+ 45SCS L WIDTHP=350 EV 25$WIDTHG=0.31 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7585        100       [E1]                                             
  45SC3 G WIDTHG=0.088 EV$BE1W=0.000236                                          
@@ -2328,7 +2328,7 @@
  45SC3 G WIDTHG=0.009 EV$BE1W=1.51E-5                                           
  45SC  L 8891.7      1/2-              64 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=63 EV 10$WIDTHG=0.61 EV$WIDTHP'=0.180 EV                        
+ 45SCS L WIDTHP=63 EV 10$WIDTHG=0.61 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7588        12        [E1]                                             
  45SC3 G WIDTHG=0.016 EV$BE1W=4.29E-5                                           
@@ -2344,7 +2344,7 @@
  45SC3 G WIDTHG=0.062 EV$BE1W=0.000104                                          
  45SC  L 8908.2      1/2-              243 EV    25                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=242 EV 25$WIDTHG=0.75 EV$WIDTHP'=0.568 EV                       
+ 45SCS L WIDTHP=242 EV 25$WIDTHG=0.75 EV                                        
  45SCF L FLAG=0                                                                 
  45SC  G 7841        12                                                         
  45SC3 G WIDTHG=0.038 EV                                                        
@@ -2355,7 +2355,7 @@
  45SC  L 8917.2      1/2-              36 EV     7                              
  45SCX L XREF=H                                                                 
  45SC cL           Probable doublet                                             
- 45SCS L WIDTHP=35 EV 7$WIDTHG=0.86 EV$WIDTHP'=0.068 EV                         
+ 45SCS L WIDTHP=35 EV 7$WIDTHG=0.86 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 7613        17        [E1]                                             
  45SC3 G WIDTHG=0.079 EV$BE1W=0.000210                                          
@@ -2370,7 +2370,7 @@
  45SCF G FLAG=E                                                                 
  45SC  L 8935.0      1/2-              64 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=63 EV 10$WIDTHG=0.61 EV$WIDTHP'=0.082 EV                        
+ 45SCS L WIDTHP=63 EV 10$WIDTHG=0.61 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7631        39        [E1]                                             
  45SC3 G WIDTHG=0.028 EV$BE1W=7.4E-5                                            
@@ -2382,7 +2382,7 @@
  45SC3 G WIDTHG=0.005 EV$BE1W=8.3E-6                                            
  45SC  L 8947.7      (1/2)-            20 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=19 EV 5$WIDTHG=0.55 EV$WIDTHP'=0.150 EV                         
+ 45SCS L WIDTHP=19 EV 5$WIDTHG=0.55 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 7644        100       (E1)                                             
  45SC3 G WIDTHG=0.307 EV$BE1W=0.00081                                           
@@ -2394,7 +2394,7 @@
  45SC3 G WIDTHG=0.040 EV$BE1W=6.6E-5                                            
  45SC  L 8948.9      (1/2)-            16 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=15 EV 5$WIDTHG=0.61 EV$WIDTHP'=0.220 EV                         
+ 45SCS L WIDTHP=15 EV 5$WIDTHG=0.61 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 7645        92        [E1]                                             
  45SC3 G WIDTHG=0.023 EV$BE1W=6.0E-5                                            
@@ -2407,14 +2407,14 @@
  45SC3 G WIDTHG=0.013 EV$BE1W=2.14E-5                                           
  45SC  L 8961.2      1/2-              60 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=60 EV 10$WIDTHG=0.29 EV$WIDTHP'=0.066 EV                        
+ 45SCS L WIDTHP=60 EV 10$WIDTHG=0.29 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 8584        35                                                         
  45SC  G 8948        100       [E1]                                             
  45SC3 G WIDTHG=0.183 EV$BE1W=0.000299                                          
  45SC  L 8965.3      1/2-              31 EV     7                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=30 EV 7$WIDTHG=0.81 EV$WIDTHP'=0.061 EV                         
+ 45SCS L WIDTHP=30 EV 7$WIDTHG=0.81 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 8026        58        [E1]                                             
  45SC3 G WIDTHG=0.106 EV$BE1W=0.000240                                          
@@ -2431,7 +2431,7 @@
  45SCF G FLAG=M                                                                 
  45SC  L 8983.5      1/2-              49 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=48 EV 10$WIDTHG=0.55 EV$WIDTHP'=0.016 EV                        
+ 45SCS L WIDTHP=48 EV 10$WIDTHG=0.55 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7679        19        [E1]                                             
  45SC3 G WIDTHG=0.043 EV$BE1W=0.000111                                          
@@ -2444,7 +2444,7 @@
  45SC3 G WIDTHG=0.230 EV                                                        
  45SC  L 8996.3      1/2-              40 EV     10                             
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=40 EV 10$WIDTHG=0.26 EV$WIDTHP'=0.024 EV                        
+ 45SCS L WIDTHP=40 EV 10$WIDTHG=0.26 EV                                         
  45SCF L FLAG=0                                                                 
  45SC  G 7693        20        [E1]                                             
  45SC3 G WIDTHG=0.025 EV$BE1W=6.4E-5                                            
@@ -2455,7 +2455,7 @@
  45SC3 G WIDTHG=0.027 EV$BE1W=4.36E-5                                           
  45SC  L 9017.0      (1/2)-            12 EV     5                              
  45SCX L XREF=H                                                                 
- 45SCS L WIDTHP=11 EV 5$WIDTHG=0.38 EV$WIDTHP'=0.165 EV                         
+ 45SCS L WIDTHP=11 EV 5$WIDTHG=0.38 EV                                          
  45SCF L FLAG=0                                                                 
  45SC  G 8077        11        [E1]                                             
  45SC3 G WIDTHG=0.013 EV$BE1W=2.89E-5                                           
@@ -5352,7 +5352,7 @@
  45SCF L FLAG=Z                                                                 
  45SC  G 1407      2 100                                                        
  45SC  L     1436.310 9/2+                                                      
- 45SC2 L T GT 5.5 FS LT 62 FS                                                   
+ 45SC cL $T{-1/2}>5.5 fs, T{-1/2}<62 fs                                         
  45SCF L FLAG=Z                                                                 
  45SC  G 893       1                                                            
  45SC  G 1437      2                                                            
