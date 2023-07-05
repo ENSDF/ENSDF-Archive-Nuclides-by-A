@@ -51,8 +51,8 @@
  15F   XF16O(14N,15C)                                                           
  15F   XG20NE(3HE,8LI):^NSCL                                                    
  15F   XH20NE(3HE,8LI):^LBNL                                                    
- 15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
- 15F   L 0            1/2+             660 KEV   20             1.28E3     4    
+ 15F   L 0            1/2+             660 KEV   20                             
+ 15F  cL $E(p+{+14}O){-cm} (keV)=1.28E3 {I4}                                    
  15F 2 L XREF=+ $ %P=100                                                        
  15F  cL E$The value E{-res}=1.28 MeV {I4} is adopted; excited state energies   
  15F 2cL are calculated using this value.                                       
@@ -67,7 +67,8 @@
  15F  cL T$The values |G>900 keV (1978Be26) and |G|?1200 keV (2003Pe23)         
  15F 2cL are not considered, and a 20% uncertainty is assigned to |G|?700 keV   
  15F 3cL from 2004Go15. This yields the weighted average |G=660 keV {I20}.      
- 15F   L 1.52E3     5 5/2+             300 KEV   13             2798      24    
+ 15F   L 1.52E3     5 5/2+             300 KEV   13                             
+ 15F  cL $E(p+{+14}O){-cm} (keV)=2798 {I24}                                     
  15F 2 L XREF=+ $ %P=100                                                        
  15F  cL E$The value E{-res}=2798 keV {I24} is deduced using the Method of Best 
  15F 2cL Representation; this value is accepted.                                
@@ -76,15 +77,18 @@
  15F 5cL technique, 2797 keV {I11}. An analysis was carried out in 2016De15     
  15F 6cL that recommended 2794 keV {I16}.                                       
  15F  cL T$from the weighted average of all values.                             
- 15F   L 3.48E3     4 1/2-             36 KEV    15             4757      12    
+ 15F   L 3.48E3     4 1/2-             36 KEV    15                             
+ 15F  cL $E(p+{+14}O){-cm} (keV)=4757 {I12}                                     
  15F 2 L XREF=DEF $ %P=100                                                      
  15F  cL E,T$from 2016De15.                                                     
- 15F   L 5.1E3     2  (3/2-,5/2-)      0.2 MEV   2              6.4E3     2     
+ 15F   L 5.1E3     2  (3/2-,5/2-)      0.2 MEV   2                              
+ 15F  cL $E(p+{+14}O){-cm} (keV)=6.4E3 {I2}                                     
  15F 2 L XREF=EF $ %P=100                                                       
  15F  cL E,T$from (2009Mu09,2010Mu12).                                          
  15F  cL J$3/2- favored from arguments based on the mirror {+15}C nucleus.      
  15F 2 L WIDTHP=0.2 MEV 2 (2009Mu09,2010Mu12)                                   
- 15F   L 6.5E3     2  (3/2+,5/2+)      0.4 MEV   4              7.8E3     2     
+ 15F   L 6.5E3     2  (3/2+,5/2+)      0.4 MEV   4                              
+ 15F  cL $E(p+{+14}O){-cm} (keV)=7.8E3 {I2}                                     
  15F 2 L XREF=E $ %P=100                                                        
  15F  cL E,T$from (2009Mu09,2010Mu12).                                          
  15F 2 L WIDTHP=0.4 MEV 4 (2009Mu09,2010Mu12)                                   
@@ -103,7 +107,6 @@
  15F 6c  and 1000 |mm) Si detector telescope. The excitation function was       
  15F 7c  analyzed using the VLADCS potential model code to deduce resonance     
  15F 8c  energies.                                                              
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
  15F   L 0            1/2+             1.2 MEV   AP             1.51E3    11    
  15F  cL E$mass excess=16.81 MeV {I11}.                                         
@@ -125,7 +128,6 @@
  15F 8c  telescope. The excitation function                                     
  15F 9c  was analyzed using a Woods-Saxon potential                             
  15F ac  model to deduce resonance energies.                                    
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
  15F   L 0            1/2+             0.7 MEV                  1.29E3    AP    
  15F  cL E$The authors give a discussion on the {s}-wave scattering, which      
@@ -153,7 +155,6 @@
  15F  c  The disappearance of the Z=8 proton magic number for odd Z nuclei,     
  15F 2c  T{-Z}=-3/2, was discussed in light of the measured energy of           
  15F 3c  {+15}F{-g.s.}.                                                         
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
  15F   L 0            1/2+             0.67 MEV  17     0       1.23E3    5     
  15F  cL T$The measured width was |G=0.5-0.84 MeV.                              
@@ -181,7 +182,6 @@
  15F 3c  resonances are briefly discussed guided by Gamow Shell                 
  15F 4c  model calculations; in an earlier published result (2014St14) only     
  15F 5c  two resonances are evaluated, and their energies are slightly higher.  
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
  15F   L 0            1/2+             0.38 MEV  21             1270      14    
  15F  cL E$This resonance was observed at E{-R}=1270 keV                        
@@ -260,7 +260,6 @@
  15F  c  In (2003Le26) only the ground and first excited states were analyzed   
  15F 2c  leading to slightly lower resonance energies and slightly              
  15F 3c  different widths.                                                      
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (MeV)                                         
  15F   L 0            1/2+             0.6 MEV   AP             1.56      13    
  15F  cL T$The observed width was |G=0.6 MeV {I+8}{I-4}.                        
@@ -286,7 +285,6 @@
  15F  c  The peaks were fitted by Gaussian shapes.                              
  15F  c  The authors also evaluated the IMME parameters for the                 
  15F 2c  A=15 T=3/2 analog states.                                              
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (keV)                                         
  15F   L 0             1/2+            900 KEV   GT             1.6E3     2     
  15F  cL E$mass excess=16.9 MeV {I2}.                                           
@@ -319,7 +317,6 @@
  15F 7c  mass excesses.                                                         
  15F  c  The authors also evaluated the IMME parameters for the                 
  15F 2c  A=15 T=3/2 analog states.                                              
- 15F  CL T$LABEL=WIDTH                                                          
  15F  CL S$LABEL=E(p+{+14}O){-cm} (MeV)                                         
  15F   L 0             1/2+             0.8 MEV   3             1.37      18    
  15F  cL E$The Q(|b{+-})value is Q=-29.73 MeV {I18} and mass excess=16.67 MeV   
