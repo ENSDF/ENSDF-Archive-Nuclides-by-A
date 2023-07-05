@@ -3101,7 +3101,6 @@
  32S 4cL (2011AuZZ)                                                             
  32S  cL E(A)$ Quoted by 2011Lo02 from thesis by K.-M. Kallman (Abo Akademi     
  32S 2cL University, 1998)                                                      
- 32S  CL T$LABEL=WIDTH                                                          
  32S  CL S$LABEL=|g{-|a}{+2}                                                    
  32S  cL S$Reduced |G                                                           
  32S  cL L$Values for excitations up to 23.8 MeV, listed here are tentative     
@@ -4180,10 +4179,9 @@
  32S  cL $|G{-|a}/|G values given under comments are upper limits in most cases.
  32S 2cL Also given under comments are |G{-|a}/|g{+2}{-|a}, where |g{+2}{-|a} is
  32S 3cL reduced width                                                          
- 32S  CL T$LABEL=|G                                                             
  32S  cL T$ Upper limits in most cases                                          
  32S  cL L$ From R-matrix analysis (2010Lo12)                                   
- 32S   L 10250                         (0.04 MEV)      0                        
+ 32S   L 10250                         0.04 MEV        0                        
  32S  cL $|G{-|a}/|G=0.40, |G{-|a}/|g{+2}{-|a}=0.015                            
  32S   L 10380                         0.03 MEV        0                        
  32S  cL $|G{-|a}/|G=0.20, |G{-|a}/|g{+2}{-|a}=0.023                            
@@ -4199,7 +4197,7 @@
  32S  cL $|G{-|a}/|G=0.20, |G{-|a}/|g{+2}{-|a}=0.023                            
  32S   L 10880                         0.02 MEV        0                        
  32S  cL $|G{-|a}/|G=0.40, |G{-|a}/|g{+2}{-|a}=0.096                            
- 32S   L 10950                         (0.20 MEV)      2                        
+ 32S   L 10950                         0.20 MEV        2                        
  32S  cL $|G{-|a}/|G=0.10, |G{-|a}/|g{+2}{-|a}=0.036                            
  32S   L 11050                         0.02 MEV        0                        
  32S  cL $|G{-|a}/|G=1.00, |G{-|a}/|g{+2}{-|a}=0.140                            
@@ -4207,7 +4205,7 @@
  32S  cL $|G{-|a}/|G=0.02, |G{-|a}/|g{+2}{-|a}=0.026                            
  32S   L 11380                         0.02 MEV        3                        
  32S  cL $|G{-|a}/|G=0.05, |G{-|a}/|g{+2}{-|a}=0.035                            
- 32S   L 11410                         (0.50 MEV)      2                        
+ 32S   L 11410                         0.50 MEV        2                        
  32S  cL $|G{-|a}/|G=0.11, |G{-|a}/|g{+2}{-|a}=0.110                            
  32S   L 11570                         0.03 MEV        3                        
  32S  cL $|G{-|a}/|G=0.06, |G{-|a}/|g{+2}{-|a}=0.053                            
@@ -4531,12 +4529,6 @@
  32S   L  7120       (2+)                                                       
  32S   L  7430       (0-,1-,2-)                                                 
  32S   L  7700       (2,3,4)                                                    
-                                                                                
- 32S     29SI(A,N)                                               11NDS    201109
- 32S   H TYP=ERR$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=20-SEP-2022$                    
- 32S 2 H COM=DATASET REMOVED. THIS REACTION LEADS TO RESONANCES IN 33S, NOT 32S$
- 32S   H TYP=FUL$AUT=CHRISTIAN OUELLET, BALRAJ SINGH$CIT=NDS 112, 2199 (2011)$  
- 32S 2 H CUT=24-Aug-2011$                                                       
                                                                                 
  32S     29SI(A,NG)                    1997BR07,1983FR16,1973CA1811NDS    201109
  32S   H TYP=FUL$AUT=CHRISTIAN OUELLET, BALRAJ SINGH$CIT=NDS 112, 2199 (2011)$  
@@ -5349,7 +5341,7 @@
  32S   L 7921.0    10                                                           
  32S  DL E$ 7921.0 10 (1997Br07)                                                
  32S   G  X           10     10                                                 
- 32S  DG $unobservedGammaIntensity=10 10                                        
+ 32S  DG $unobservedGammaIntensity:10 10                                        
  32S  cG RI$unknown or missing |g-branching of <20% from Table 32i in 1998En04  
  32S 2cG evaluation, implied from |g-branching ratio of >80% in                 
  32S 3cG Table 1 of 1997Br07                                                    
@@ -5388,7 +5380,7 @@
  32S  DL T$ |t=30 FS LT (1997Br07)                                              
  32S  cL $21% of intensity unaccounted for by 1997Br07                          
  32S   G  X           31                                                        
- 32S  DG $unobservedGammaIntensity=31                                           
+ 32S  DG $unobservedGammaIntensity:31                                           
  32S  cG RI$unknown or missing |g-branching from Table 32i in 1998En04          
  32S 2cG evaluation and Table 1 in 1997Br07 (listed as 21%).                    
  32S   G 2968.4       19     5                                                  
@@ -5442,7 +5434,7 @@
  32S  DL E$ 8296.3 10 (1997Br07), 8294 3 (1974Vi02)                             
  32S  DL $ 19% of the intensity unaccounted for by 1997Br07                     
  32S   G  X           19                                                        
- 32S  DG $unobservedGammaIntensity=19                                           
+ 32S  DG $unobservedGammaIntensity:19                                           
  32S  cG RI$unknown or missing |g-branching from Table 32i in 1998En04          
  32S 2cG evaluation and Table 1 in 1997Br07.                                    
  32S   G 4014.1       27     9                                                  
@@ -5456,7 +5448,7 @@
  32S  DL E$ 8407.0 14 (1997Br07)                                                
  32S  DL $ 30% of intensity unaccounted for by 1997Br07                         
  32S   G  X           30                                                        
- 32S  DG $unobservedGammaIntensity=30                                           
+ 32S  DG $unobservedGammaIntensity:30                                           
  32S  cG RI$unknown or missing |g-branching from Table 32i in 1998En04          
  32S 2cG evaluation and Table 1 in 1997Br07.                                    
  32S   G 3711.0       10     2                                                  
@@ -5477,7 +5469,7 @@
  32S  DL E$ 8729.3 6 (1997Br07)                                                 
  32S  DL $ 54% of intensity unaccounted for by 1997Br07                         
  32S   G  X           56                                                        
- 32S  DG $unobservedGammaIntensity=56                                           
+ 32S  DG $unobservedGammaIntensity:56                                           
  32S  cG RI$unknown or missing |g-branching from Table 32i in 1998En04          
  32S 2cG evaluation and Table 1 in 1997Br07 (where 54% is listed).              
  32S   G 1876.7       10     2                                                  
@@ -7495,7 +7487,6 @@
  32S  c  1968Gu01: E=2 MeV protons from the Van de Graaff, Laboratoire de       
  32S 2c  Physique, Ecole Polytechnique, Paris. PH{-3} targets, scintillator     
  32S 3c  detectors. Measured angular distributions and widths.                  
- 32S  CL T$LABEL=WIDTH                                                          
  32S  cL E$From 1988Fa01, unless otherwise noted                                
  32S  cL J,L$Fits to the data are generally poor and are not taken as strong    
  32S 2cL arguments                                                              
