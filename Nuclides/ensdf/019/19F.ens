@@ -1030,7 +1030,6 @@
  19F  c  Projectile: {+11}B, E=33, 35, 38, and 48 MeV                           
  19F  cL J$From 1987Aj02                                                        
  19F  cL T$From 1987Aj02 and 1988He03                                           
- 19F  CL T$LABEL= WIDTH                                                         
  19F  CL S$LABEL= WIDTHG / WIDTH                                                
  19F   L 4378        7/2+              6E-2 EV   GT             0.96      GT    
  19F   L 4550        5/2+                              3                        
@@ -1091,7 +1090,6 @@
  19F 2 H CUT=31-OCT-1994$                                                       
  19F  CL S$LABEL= OMEGA GAMMA (EV)                                              
  19F  cL S$|w g=(|G|a |G{-|g} / |G) 1/2 (2J+1)                                  
- 19F  CL T$LABEL= WIDTH                                                         
  19F  cL E(K)$1987Ma31                                                          
  19F  cL S(D)$|w |g measured at 55 degrees by 1978Sy01 are uncorrected for      
  19F 2cL angular distribution effects                                           
@@ -1172,67 +1170,116 @@
  19F  c  Resonances below 8340 keV are observed in (|a,|a); resonances          
  19F 2c  above that energy are observed in (a,p |g) and (a,a |g) except         
  19F 3c  those labelled.                                                        
- 19F  CL T$LABEL=WIDTH(LAB)                                                     
  19F  cL E(C)${+15}N(|a,|a) 1988He03. The total |G shown is in the c.m.         
  19F 2cL system and assumes total |G=|G|a                                       
  19F  cL E(F)$1989Ga06. The total |G is in the c.m. system and assumes          
  19F 2cL total |G=|G|a                                                          
- 19F   L 5496      103/2+              4 KEV                                    
- 19F   L 6077      105/2+              1.5 KEV                                  
- 19F   L 6094      105/2-              5 KEV                                    
- 19F   L 6250      101/2+              10 KEV                                   
- 19F   L 6289      105/2+              3 KEV                                    
- 19F   L 6338      107/2+              3 KEV                                    
- 19F   L 6429      8 1/2-              360 KEV                                  
- 19F   L 6535      101/2+              5 KEV                                    
- 19F   L 6563      105/2+              2 KEV                                    
- 19F   L 6796      103/2-              3 KEV                                    
- 19F   L 6845      10(5/2,3/2)+        1.5 KEV                                  
- 19F   L 6893      105/2-              35 KEV                                   
- 19F   L 6938      10(9/2,7/2)+        3 KEV                                    
- 19F   L 6989      8 1/2-              64 KEV                                   
- 19F   L 7116      8 7/2+              40 KEV                                   
- 19F   L 7271                          8 KEV     LT                             
- 19F   L 7350        7/2+              82 KEV    LT                             
- 19F   L 7538        5/2+              0.16 KEV  5                          F   
+ 19F   L 5496      103/2+                                                       
+ 19F  cL $|G (LAB)=4 keV                                                        
+ 19F   L 6077      105/2+                                                       
+ 19F  cL $|G (LAB)=1.5 keV                                                      
+ 19F   L 6094      105/2-                                                       
+ 19F  cL $|G (LAB)=5 keV                                                        
+ 19F   L 6250      101/2+                                                       
+ 19F  cL $|G (LAB)=10 keV                                                       
+ 19F   L 6289      105/2+                                                       
+ 19F  cL $|G (LAB)=3 keV                                                        
+ 19F   L 6338      107/2+                                                       
+ 19F  cL $|G (LAB)=3 keV                                                        
+ 19F   L 6429      8 1/2-                                                       
+ 19F  cL $|G (LAB)=360 keV                                                      
+ 19F   L 6535      101/2+                                                       
+ 19F  cL $|G (LAB)=5 keV                                                        
+ 19F   L 6563      105/2+                                                       
+ 19F  cL $|G (LAB)=2 keV                                                        
+ 19F   L 6796      103/2-                                                       
+ 19F  cL $|G (LAB)=3 keV                                                        
+ 19F   L 6845      10(5/2,3/2)+                                                 
+ 19F  cL $|G (LAB)=1.5 keV                                                      
+ 19F   L 6893      105/2-                                                       
+ 19F  cL $|G (LAB)=35 keV                                                       
+ 19F   L 6938      10(9/2,7/2)+                                                 
+ 19F  cL $|G (LAB)=3 keV                                                        
+ 19F   L 6989      8 1/2-                                                       
+ 19F  cL $|G (LAB)=64 keV                                                       
+ 19F   L 7116      8 7/2+                                                       
+ 19F  cL $|G (LAB)=40 keV                                                       
+ 19F   L 7271                                                                   
+ 19F  cL $|G (LAB)=8 keV {ILT}                                                  
+ 19F   L 7350        7/2+                                                       
+ 19F  cL $|G (LAB)=82 keV {ILT}                                                 
+ 19F   L 7538        5/2+                                                   F   
+ 19F  cL $|G (LAB)=0.16 keV {I5}                                                
  19F 2 L ISPIN=3/2                                                              
- 19F   L 7560        7/2+              110 KEV   LT                             
- 19F   L 7590        5/2+              50 KEV    LT                             
- 19F   L 7660        3/2+              2.8 EV    8                          F   
+ 19F   L 7560        7/2+                                                       
+ 19F  cL $|G (LAB)=110 keV {ILT}                                                
+ 19F   L 7590        5/2+                                                       
+ 19F  cL $|G (LAB)=50 keV {ILT}                                                 
+ 19F   L 7660        3/2+                                                   F   
+ 19F  cL $|G (LAB)=2.8 eV {I8}                                                  
  19F 2 L ISPIN=3/2                                                              
- 19F   L 7731        1/2-              40 KEV    LT                             
- 19F   L 7787                          8 KEV     LT                             
- 19F   L 7900                          260 KEV   LT                             
- 19F   L 7964                          8 KEV     LT                             
+ 19F   L 7731        1/2-                                                       
+ 19F  cL $|G (LAB)=40 keV {ILT}                                                 
+ 19F   L 7787                                                                   
+ 19F  cL $|G (LAB)=8 keV {ILT}                                                  
+ 19F   L 7900                                                                   
+ 19F  cL $|G (LAB)=260 keV {ILT}                                                
+ 19F   L 7964                                                                   
+ 19F  cL $|G (LAB)=8 keV {ILT}                                                  
  19F  cL $Level uncertain                                                       
- 19F   L 7974                          5 KEV     LT                             
+ 19F   L 7974                                                                   
+ 19F  cL $|G (LAB)=5 keV {ILT}                                                  
  19F  cL $Level uncertain                                                       
- 19F   L 8052                          8 KEV     LT                             
- 19F   L 8120                          8 KEV     LT                             
- 19F   L 8143                          6 KEV     LT                             
- 19F   L 8160                          65 KEV    LT                             
- 19F   L 8184                          10 KEV    LT                             
- 19F   L 8288        13/2-             0.90 KEV  10                         C   
- 19F   L 8340                          10 KEV    LT                             
- 19F   L 8629        7/2(-)            66 EV     24                         C   
- 19F   L 8954        11/2-             3.57 KEV  5                          C   
- 19F   L 9509        7/2+              0.46 KEV  5                          C   
- 19F   L 9709        11/2-             0.12 KEV  3                          C   
- 19F   L 9833        (11/2,13/2,15/2)  0.2 KEV   LT                         C   
- 19F   L 9878        11/2-             0.5 KEV   LT                         C   
- 19F   L 9926        9/2+              0.61 KEV  9                          F   
+ 19F   L 8052                                                                   
+ 19F  cL $|G (LAB)=8 keV {ILT}                                                  
+ 19F   L 8120                                                                   
+ 19F  cL $|G (LAB)=8 keV {ILT}                                                  
+ 19F   L 8143                                                                   
+ 19F  cL $|G (LAB)=6 keV {ILT}                                                  
+ 19F   L 8160                                                                   
+ 19F  cL $|G (LAB)=65 keV {ILT}                                                 
+ 19F   L 8184                                                                   
+ 19F  cL $|G (LAB)=10 keV {ILT}                                                 
+ 19F   L 8288        13/2-                                                  C   
+ 19F  cL $|G (LAB)=0.90 keV {I10}                                               
+ 19F   L 8340                                                                   
+ 19F  cL $|G (LAB)=10 keV {ILT}                                                 
+ 19F   L 8629        7/2(-)                                                 C   
+ 19F  cL $|G (LAB)=66 eV {I24}                                                  
+ 19F   L 8954        11/2-                                                  C   
+ 19F  cL $|G (LAB)=3.57 keV {I5}                                                
+ 19F   L 9509        7/2+                                                   C   
+ 19F  cL $|G (LAB)=0.46 keV {I5}                                                
+ 19F   L 9709        11/2-                                                  C   
+ 19F  cL $|G (LAB)=0.12 keV {I3}                                                
+ 19F   L 9833        (11/2,13/2,15/2)                                       C   
+ 19F  cL $|G (LAB)=0.2 keV {ILT}                                                
+ 19F   L 9878        11/2-                                                  C   
+ 19F  cL $|G (LAB)=0.5 keV {ILT}                                                
+ 19F   L 9926        9/2+                                                   F   
+ 19F  cL $|G (LAB)=0.61 keV {I9}                                                
  19F 2 L ISPIN=3/2                                                              
- 19F   L 10087       5/2-              1.15 KEV  14                         C   
- 19F   L 10231     4 1/2+              1 KEV     LT                             
+ 19F   L 10087       5/2-                                                   C   
+ 19F  cL $|G (LAB)=1.15 keV {I14}                                               
+ 19F   L 10231     4 1/2+                                                       
+ 19F  cL $|G (LAB)=1 keV {ILT}                                                  
  19F   L 10308     4 3/2+                                                       
- 19F   L 10410       13/2+             0.31 KEV  11                         C   
- 19F   L 10469     4                   13.8 KEV  15                             
- 19F   L 10488     4                   6.0 KEV   10                             
- 19F   L 10501     4 3/2+              5.4 KEV   10                             
- 19F   L 10521     4                   18 KEV    2                              
- 19F   L 10546     4                   2.5 KEV   10                             
- 19F   L 10554     4 3/2+              5.0 KEV   15                             
- 19F   L 10560     4                   3.7 KEV   10                             
+ 19F   L 10410       13/2+                                                  C   
+ 19F  cL $|G (LAB)=0.31 keV {I11}                                               
+ 19F   L 10469     4                                                            
+ 19F  cL $|G (LAB)=13.8 keV {I15}                                               
+ 19F   L 10488     4                                                            
+ 19F  cL $|G (LAB)=6.0 keV {I10}                                                
+ 19F   L 10501     4 3/2+                                                       
+ 19F  cL $|G (LAB)=5.4 keV {I10}                                                
+ 19F   L 10521     4                                                            
+ 19F  cL $|G (LAB)=18 keV {I2}                                                  
+ 19F   L 10546     4                                                            
+ 19F  cL $|G (LAB)=2.5 keV {I10}                                                
+ 19F   L 10554     4 3/2+                                                       
+ 19F  cL $|G (LAB)=5.0 keV {I15}                                                
+ 19F   L 10560     4                                                            
+ 19F  cL $|G (LAB)=3.7 keV {I10}                                                
                                                                                 
  19F     16O(T,T)                      1973WE11                  95NP     199607
  19F   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
