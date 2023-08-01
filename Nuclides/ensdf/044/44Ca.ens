@@ -1887,20 +1887,29 @@
  44CA4c  (FWHM=200-300 keV). Measured |s(E(2p),|q). Deduced levels, J, |p,      
  44CA5c  L-transfers from DWBA analysis.                                        
  44CA cL E,L,S$From 1990Fi07. L is from DWBA analysis of measured |s(|q).       
- 44CA CL S$LABEL=relative yield                                                 
- 44CA  L 0                                             0        1.00E3    28    
- 44CA  L 2030                                          2        33        10    
- 44CA  L 3290                                          6        80        20    
- 44CA  L 4550                                          (6,7)    15        5     
+ 44CA  L 0                                             0                        
+ 44CA cL $relative=1.00E3 {I28}                                                 
+ 44CA  L 2030                                          2                        
+ 44CA cL $relative=33 {I10}                                                     
+ 44CA  L 3290                                          6                        
+ 44CA cL $relative=80 {I20}                                                     
+ 44CA  L 4550                                          (6,7)                    
+ 44CA cL $relative=15 {I5}                                                      
  44CA cL S$or 11 {I2} (1990Fi07)                                                
- 44CA  L 5210                                          4+5      21        6     
+ 44CA  L 5210                                          4+5                      
+ 44CA cL $relative=21 {I6}                                                      
  44CA cL E$unresolved doublet (1990Fi07)                                        
- 44CA  L 5860                                          0        1.7E3     5     
- 44CA  L 6210                                          2        40        15    
- 44CA  L 8050                                          3        10        4     
- 44CA  L 8290                                          5        10        4     
+ 44CA  L 5860                                          0                        
+ 44CA cL $relative=1.7E3 {I5}                                                   
+ 44CA  L 6210                                          2                        
+ 44CA cL $relative=40 {I15}                                                     
+ 44CA  L 8050                                          3                        
+ 44CA cL $relative=10 {I4}                                                      
+ 44CA  L 8290                                          5                        
+ 44CA cL $relative=10 {I4}                                                      
  44CA  L 8860                                          (5,6,7)                  
- 44CA  L 9460                                          3        70        15    
+ 44CA  L 9460                                          3                        
+ 44CA cL $relative=70 {I15}                                                     
  44CA  L 9750                                          (7,8)                    
                                                                                 
  44CA    42CA(48TI,46TI)               1986BR06,1988BR02         23NDS    202306
@@ -2431,21 +2440,24 @@
  44CA3c  analysis.                                                              
  44CA cL E,J,L$From 1987Mo25, unless otherwise noted.                           
  44CA cL E(A),J(A),L(A)$From 1984Bo02 only                                      
- 44CA CL S$LABEL=B(EL)|^                                                        
  44CA cL S$From M{-p} matrix element of 1987Mo25. Values deduced from           
  44CA2cL neutron matrix elements and isoscalar matrix elements are given        
  44CA3cL under comments. M{-p}=[B(EL)|^]{+1/2}, where L the L-transfer          
  44CA4cL and J the level spin                                                   
  44CA  L 0             0+                                                       
  44CA cL J$from the Adopted Levels                                              
- 44CA  L 1160          2+                              2        0.043     8     
+ 44CA  L 1160          2+                              2                        
+ 44CA cL $B(EL)|^=0.043 {I8}                                                    
  44CA cL $B(E2)|^=0.081 {I14} from M{-n}, 0.061 {I8} from M{-0} (1987Mo25)      
  44CA  L 1880                                                                   
- 44CA  L 2280          4+                              4        0.00039   7     
+ 44CA  L 2280          4+                              4                        
+ 44CA cL $B(EL)|^=0.00039 {I7}                                                  
  44CA cL $B(E4)|^=0.00045 {I8} from M{-n}, 0.00042 {I6} from M{-0} (1987Mo25)   
- 44CA  L 2660          2+                              2        0.0055    11    
+ 44CA  L 2660          2+                              2                        
+ 44CA cL $B(EL)|^=0.0055 {I11}                                                  
  44CA cL $B(E2)|^=0.0026 {I5} from M{-n}, 0.0039 {I4} from M{-0} (1987Mo25)     
- 44CA  L 3310          3-                              3        0.0098    20    
+ 44CA  L 3310          3-                              3                        
+ 44CA cL $B(EL)|^=0.0098 {I20}                                                  
  44CA cL $B(E3)|^=0.0111 {I22} from M{-n}, 0.0104 {I15} from M{-0} (1987Mo25)   
  44CA  L 4400          3-                              3                    A   
  44CA  L 5030          3-                              3                    A   
@@ -2703,8 +2715,6 @@
  44CA cL E,L,S$From 1974De42, unless otherwise noted. L-transfers and transition
  44CA2cL strengths are from DWBA analysis of measured |s(|q). Statistical errors
  44CA3cL for B(EL)|^ are |?15%.                                                 
- 44CA CL S$LABEL=B(EL)|^                                                        
- 44CA CL T$LABEL=Width                                                          
  44CA cL E(X),T(X)$Giant resonance parameters from Gaussian fits to measured    
  44CA2cL strength distributions with quoted values of widths for FWHM in        
  44CA3cL 2017Bu16, unless otherwise noted. Quoted values of energies are        
@@ -2715,34 +2725,50 @@
  44CA3cL single-folding DWBA analysis (2017Bu16).                               
  44CA cL E(B),T(B)$From DWBA analysis (2017Bu16)                                
  44CA  L  0                                                                     
- 44CA  L 1161      5                                   2        0.0508          
+ 44CA  L 1161      5                                   2                        
+ 44CA cL $B(EL)|^=0.0508                                                        
  44CA cL $B(E2)|^: other: 0.051 {I10} (quoted by 1989It02 from 1969BeYW)        
  44CA cL $g-factor=-0.28 {I11} (1979Ni04)                                       
  44CA  L 1890      5                                                           ?
- 44CA  L 2285      5                                   4        0.00033         
- 44CA  L 2657      5                                   2        0.0069          
- 44CA  L 3045      5                                   4        0.00017         
- 44CA  L 3305      5                                   3        0.00826         
+ 44CA  L 2285      5                                   4                        
+ 44CA cL $B(EL)|^=0.00033                                                       
+ 44CA  L 2657      5                                   2                        
+ 44CA cL $B(EL)|^=0.0069                                                        
+ 44CA  L 3045      5                                   4                        
+ 44CA cL $B(EL)|^=0.00017                                                       
+ 44CA  L 3305      5                                   3                        
+ 44CA cL $B(EL)|^=0.00826                                                       
  44CA cL $B(E3)|^: other: 0.0065 {I9} (quoted by 1989It02 from 1969BeYW)        
  44CA  L 3355      5                                                            
  44CA  L 3661      5                                                            
- 44CA  L 3914      5                                   5        0.00017         
+ 44CA  L 3914      5                                   5                        
+ 44CA cL $B(EL)|^=0.00017                                                       
  44CA cL $B(E5)|^: other: 0.000101 {I16} (quoted by 1989It02 from 1969BeYW)     
  44CA  L 4091      5                                                            
- 44CA  L 4169      5                                   (2)      0.0023         ?
- 44CA  L 4358      5                                   3        0.001730        
- 44CA  L 4398      5                                   3        0.001710        
+ 44CA  L 4169      5                                   (2)                     ?
+ 44CA cL $B(EL)|^=0.0023                                                        
+ 44CA  L 4358      5                                   3                        
+ 44CA cL $B(EL)|^=0.001730                                                      
+ 44CA  L 4398      5                                   3                        
+ 44CA cL $B(EL)|^=0.001710                                                      
  44CA cL $B(E3)|^: other: 0.0029 {I3} (quoted by 1989It02 from 1969BeYW) for    
  44CAxcL 4358+4398                                                              
- 44CA  L 4480      5                                   2        0.0018          
- 44CA  L 4565      5                                   (5)      0.00010         
+ 44CA  L 4480      5                                   2                        
+ 44CA cL $B(EL)|^=0.0018                                                        
+ 44CA  L 4565      5                                   (5)                      
+ 44CA cL $B(EL)|^=0.00010                                                       
  44CA cL $B(E5)|^: other: 0.000048 {I7} (quoted by 1989It02 from 1969BeYW)      
  44CA  L 4585      5                                                           ?
- 44CA  L 4651      5                                   2        0.0061          
- 44CA  L 4905      5                                   3        0.001550        
- 44CA  L 5007      5                                   4        0.00063         
- 44CA  L 5222      5                                   (3)      0.001640        
- 44CA  L 5341      5                                   (2)      0.0020          
+ 44CA  L 4651      5                                   2                        
+ 44CA cL $B(EL)|^=0.0061                                                        
+ 44CA  L 4905      5                                   3                        
+ 44CA cL $B(EL)|^=0.001550                                                      
+ 44CA  L 5007      5                                   4                        
+ 44CA cL $B(EL)|^=0.00063                                                       
+ 44CA  L 5222      5                                   (3)                      
+ 44CA cL $B(EL)|^=0.001640                                                      
+ 44CA  L 5341      5                                   (2)                      
+ 44CA cL $B(EL)|^=0.0020                                                        
  44CA  L 5407      5                                                            
  44CA  L 5519      5                                                            
  44CA  L 5654      5                                                            
@@ -2824,37 +2850,46 @@
  44CA c  1971Be26: E=20-40 MeV. Enriched targets. Measured |s(E({+16}O),|q).    
  44CA2c  Deduced relative nuclear sizes.                                        
  44CA cL $Transition strengths are from 1982Re03                                
- 44CA CL S$LABEL=|d{-N}                                                         
  44CA cL S$Nuclear deformation length (in fm) from coupled-channel analysis     
  44CA2cL for transitions from 0+ ground state in {+44}Ca (1982Re03). Values     
  44CA3cL from DWBA are given under comments                                     
  44CA cL E(A)$The most prominent peaks in the spectrum (1982Re03)               
  44CA  L  0            0+                                                   A   
- 44CA  L 1157          2+                               2       0.85        A   
+ 44CA  L 1157          2+                               2                   A   
+ 44CA cL $|d{-N}=0.85                                                           
  44CA cL S$0.85 fm (DWBA)                                                       
- 44CA  L 1884          0+                                       0.80            
+ 44CA  L 1884          0+                                                       
+ 44CA cL $|d{-N}=0.80                                                           
  44CA cL $B(E2)|^(from 2+,1157)=0.0053                                          
- 44CA  L 2283          4+                               4       0.29            
+ 44CA  L 2283          4+                               4                       
+ 44CA cL $|d{-N}=0.29                                                           
  44CA cL $B(E2)|^(from 2+,1157)=0.0216                                          
  44CA cL S$0.30 fm (DWBA). 1.01 fm for transition from 2+,1157 (1982Re03)       
- 44CA  L 2656          2+                               2       0.32            
+ 44CA  L 2656          2+                               2                       
+ 44CA cL $|d{-N}=0.32                                                           
  44CA cL $B(E2)|^(from 2+,1157)=0.0060                                          
  44CA cL S$0.37 fm (DWBA). 0.71 fm for transition from 2+,1157 (1982Re03)       
- 44CA  L 3044          4+                               4       0.15            
+ 44CA  L 3044          4+                               4                       
+ 44CA cL $|d{-N}=0.15                                                           
  44CA2 L BE4=0.000034                                                           
  44CA cL S$0.16 fm (DWBA)                                                       
- 44CA  L 3308          3-                               3       0.60        A   
+ 44CA  L 3308          3-                               3                   A   
+ 44CA cL $|d{-N}=0.60                                                           
  44CA cL S$0.73 fm (DWBA)                                                       
- 44CA  L 3914          5-                               5       0.33            
+ 44CA  L 3914          5-                               5                       
+ 44CA cL $|d{-N}=0.33                                                           
  44CA cL $B(E2)|^(from 3-,3308)=0.00132                                         
  44CA cL S$0.47 fm (DWBA). 0.30 fm for transition from 3-,3308 (1982Re03)       
- 44CA  L 4399          3-                                       0.45            
+ 44CA  L 4399          3-                                                       
+ 44CA cL $|d{-N}=0.45                                                           
  44CA2 L BE3=0.00138                                                            
  44CA cL S$0.48 fm (DWBA)                                                       
- 44CA  L 4651          2+                                       0.41            
+ 44CA  L 4651          2+                                                       
+ 44CA cL $|d{-N}=0.41                                                           
  44CA2 L BE2=0.0078                                                             
  44CA cL S$0.47 fm (DWBA)                                                       
- 44CA  L 4905          2+                                       0.44            
+ 44CA  L 4905          2+                                                       
+ 44CA cL $|d{-N}=0.44                                                           
  44CA cL J$adopted J|p=3- disagrees with 2+                                     
  44CA2 L BE2=0.20                                                               
  44CA cL S$0.52 fm (DWBA)                                                       
@@ -3046,16 +3081,22 @@
  44CA6c  proportional counter on the focal plane. Measured |s(E({+16}O),|q).    
  44CA7c  Deduced levels, J|p, L-transfers and spectroscopic factors from DWBA   
  44CA8c  analysis.                                                              
- 44CA CL S$LABEL=Spectroscopic factors                                          
  44CA cL S$|a(N){+2}s{-1}C{+2}S{-2} values (1979Pe08)                           
  44CA cL S,L$Extracted from DWBA analysis of measured |s(|q) (1979Pe08)         
- 44CA  L 0             0+                              0        0.84            
- 44CA  L 1160          2+                              2        0.76            
- 44CA  L 1880          0+                              0        0.34            
- 44CA  L 2280          4+                              4        0.88            
- 44CA  L 2660          2+                              2        0.70            
- 44CA  L 3040          4+                              4        0.80            
- 44CA  L 3310                                          3        3.88            
+ 44CA  L 0             0+                              0                        
+ 44CA cL $Spectroscopic=0.84                                                    
+ 44CA  L 1160          2+                              2                        
+ 44CA cL $Spectroscopic=0.76                                                    
+ 44CA  L 1880          0+                              0                        
+ 44CA cL $Spectroscopic=0.34                                                    
+ 44CA  L 2280          4+                              4                        
+ 44CA cL $Spectroscopic=0.88                                                    
+ 44CA  L 2660          2+                              2                        
+ 44CA cL $Spectroscopic=0.70                                                    
+ 44CA  L 3040          4+                              4                        
+ 44CA cL $Spectroscopic=0.80                                                    
+ 44CA  L 3310                                          3                        
+ 44CA cL $Spectroscopic=3.88                                                    
                                                                                 
  44CA    48TI(D,6LI)                   1978FO32,1975ME01         23NDS    202306
  44CA  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 190, 1 (2023)$           
@@ -3610,14 +3651,18 @@
  44CA c  1980Ha14: (pol d,d) E=56 MeV                                           
  44CA c  1982En06: (d,d) E=2,3,4,4.5 MeV                                        
  44CA c  All data from 1968Ha31, unless otherwise noted                         
- 44CA CL S$LABEL=d|s/d|W(max) (mb/sr)                                           
  44CA cL J$From the Adopted Levels                                              
  44CA  L   0          0+                                                        
- 44CA  L 1157      4  2+                               2           1.72         
- 44CA  L 1884      5  0+                                           0.15         
- 44CA  L 2285      6  4+                                           0.10         
- 44CA  L 2658      6  2+                                           0.12         
- 44CA  L 3309      8  3-                               3           0.21         
+ 44CA  L 1157      4  2+                               2                        
+ 44CA cL $d|s/d|W(max)=1.72                                                     
+ 44CA  L 1884      5  0+                                                        
+ 44CA cL $d|s/d|W(max)=0.15                                                     
+ 44CA  L 2285      6  4+                                                        
+ 44CA cL $d|s/d|W(max)=0.10                                                     
+ 44CA  L 2658      6  2+                                                        
+ 44CA cL $d|s/d|W(max)=0.12                                                     
+ 44CA  L 3309      8  3-                               3                        
+ 44CA cL $d|s/d|W(max)=0.21                                                     
                                                                                 
  44CA    44CA(18O,18O')                1984DE38,1972EI07         23NDS    202306
  44CA  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 190, 1 (2023)$           
