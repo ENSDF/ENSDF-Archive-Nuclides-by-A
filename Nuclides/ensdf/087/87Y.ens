@@ -572,7 +572,7 @@
  87Y 2cG      {+80}Se({+11}B,4n|g).                                             
  87Y S G  KC=0.0451 8$LC=0.00515 10$MC=0.000882 16                              
  87Y S G  NC=0.0001182 21$OC=8.08E-6 13                                         
- 87Y B G BM1W>0.078?$BE2W>4.1?                                                  
+ 87Y B G BM1W>0.078$BE2W>4.1                                                    
  87Y   G 558.7     5  35     4 [M1,E2]                 0.0023610            F   
  87Y B G BM1W>0.00041$BE2W>0.092                                                
  87Y S G  KC=0.00208 9$LC=0.000231 12$MC=3.94E-5 19                             
@@ -792,7 +792,7 @@
  87Y  cG M$(D+Q) from direction correlation of oriented nuclei in               
  87Y 2cG {+80}Se({+11}|b,4n|g) and                                              
  87Y 3cG additional support from level scheme placement                         
- 87Y B G BE1W<1.3E-5?$BM2W<0.95?                                                
+ 87Y B G BE1W<1.3E-5$BM2W<0.95                                                  
  87Y S G  KC=9.7E-5 10$LC=1.04E-5 11$MC=1.78E-6 18                              
  87Y S G  NC=2.39E-7 24$OC=1.69E-8 17$IPC=0.000411 14                           
  87Y   L 5827.1     3 (27/2+)                                                   
@@ -1972,7 +1972,7 @@
  87Y 3cL      configuration for L=0, 2, 4, and 8 transfers, and from a          
  87Y 4cL      1f{-5/2},1g{-9/2} configuration for L=3, 5 and 7 transfers,       
  87Y 5cL      respectively.                                                     
- 87Y  CL S         LABEL=|s(|mb/sr)                                             
+ 87Y  CL S$LABEL=|s(|mb/sr)                                                     
  87Y  cL S         Sum of cross sections at all angles measured (1976Oe02).     
  87Y   L 0.0                                           0        87.9            
  87Y   L 380       30                                                           
@@ -2043,66 +2043,101 @@
  87Y 2cL      in |mb.                                                           
  87Y  cL E(A)      From 1973MuZC only.                                          
  87Y  cL E(B)      From 1975Pe02 only.                                          
- 87Y  CL S$LABEL=|s                                                             
- 87Y   L    0         1/2-                                       56.0           
- 87Y   L  379      3  9/2+                                       13.3           
- 87Y   L  793      3  5/2-                                      119.0           
- 87Y   L  981      3  3/2-                                      143.8           
- 87Y   L 1151      3  5/2+                                        2.3           
- 87Y   L 1182      3   3/2-                                       2.9           
+ 87Y   L    0         1/2-                                                      
+ 87Y  cL $|s=56.0                                                               
+ 87Y   L  379      3  9/2+                                                      
+ 87Y  cL $|s=13.3                                                               
+ 87Y   L  793      3  5/2-                                                      
+ 87Y  cL $|s=119.0                                                              
+ 87Y   L  981      3  3/2-                                                      
+ 87Y  cL $|s=143.8                                                              
+ 87Y   L 1151      3  5/2+                                                      
+ 87Y  cL $|s=2.3                                                                
+ 87Y   L 1182      3   3/2-                                                     
+ 87Y  cL $|s=2.9                                                                
  87Y  cL J$5/2- ruled out from angular distribution and analzying               
  87Y 2cL power, Fig. 3 from 1998Gu07                                            
- 87Y   L 1201      3   5/2-                                      15.0           
+ 87Y   L 1201      3   5/2-                                                     
+ 87Y  cL $|s=15.0                                                               
  87Y  cL J$3/2- ruled out from angular distribution and analzying               
  87Y 2cL power, Fig. 4 from 1998Gu07                                            
- 87Y   L 1401      3  13/2+                                       6.6           
- 87Y   L 1607      3  (5/2+,3/2-)                                 1.8           
+ 87Y   L 1401      3  13/2+                                                     
+ 87Y  cL $|s=6.6                                                                
+ 87Y   L 1607      3  (5/2+,3/2-)                                               
+ 87Y  cL $|s=1.8                                                                
  87Y  cL J         assignment in Adopted Levels is 3/2-.                        
- 87Y   L 1629      3  5/2+                                        4.9           
+ 87Y   L 1629      3  5/2+                                                      
+ 87Y  cL $|s=4.9                                                                
  87Y  cL J         assignment in Adopted Levels is (1/2-,3/2-).                 
- 87Y   L 1704      3  3/2-                                        1.1           
+ 87Y   L 1704      3  3/2-                                                      
+ 87Y  cL $|s=1.1                                                                
  87Y  cL J         assignment in Adopted Levels is (5/2-).                      
- 87Y   L 1757      3  5/2+                                        1.7           
+ 87Y   L 1757      3  5/2+                                                      
+ 87Y  cL $|s=1.7                                                                
  87Y  cL J         assignment in Adopted Levels is (5/2,7/2-).                  
  87Y  cL J         other: (5/2-) (1975Pe02).                                    
- 87Y   L 1802      3  5/2-                                        8.8           
+ 87Y   L 1802      3  5/2-                                                      
+ 87Y  cL $|s=8.8                                                                
  87Y  cL J         assignment in Adopted Levels is (1/2-,3/2,5/2-).             
- 87Y   L 1846      3  1/2-                                        4.0           
+ 87Y   L 1846      3  1/2-                                                      
+ 87Y  cL $|s=4.0                                                                
  87Y  cL J         other: (3/2-) (1975Pe02)                                     
- 87Y   L 1979      3  7/2-                                       63.8           
+ 87Y   L 1979      3  7/2-                                                      
+ 87Y  cL $|s=63.8                                                               
  87Y  cL J         assignment in Adopted Levels is (7/2,9/2)-.                  
  87Y  cL J         other: (9/2-) (1975Pe02)                                     
- 87Y   L 2006      3  11/2+                                      20.6           
+ 87Y   L 2006      3  11/2+                                                     
+ 87Y  cL $|s=20.6                                                               
  87Y  cL J         assignment in Adopted Levels is (7/2).                       
- 87Y   L 2113      3  5/2+                                       14.4           
- 87Y   L 2153      3  (9/2-,11/2+)                               15.5           
+ 87Y   L 2113      3  5/2+                                                      
+ 87Y  cL $|s=14.4                                                               
+ 87Y   L 2153      3  (9/2-,11/2+)                                              
+ 87Y  cL $|s=15.5                                                               
  87Y  cL J         assignment in Adopted Levels is (9/2-).                      
- 87Y   L 2184      3  7/2-                                       25.3           
+ 87Y   L 2184      3  7/2-                                                      
+ 87Y  cL $|s=25.3                                                               
  87Y  cL E,J       other: 1975Pe01 report a level at 2170 with J{+|p}=(7/2-)    
- 87Y   L 2209      3  3/2-                                       12.5           
- 87Y   L 2249      3  9/2-                                        2.9           
- 87Y   L 2276      3 7/2+ AND 9/2-                               52.2           
+ 87Y   L 2209      3  3/2-                                                      
+ 87Y  cL $|s=12.5                                                               
+ 87Y   L 2249      3  9/2-                                                      
+ 87Y  cL $|s=2.9                                                                
+ 87Y   L 2276      3 7/2+ AND 9/2-                                              
+ 87Y  cL $|s=52.2                                                               
  87Y  cL J         assignments in Adopted Levels are (7/2+) and (9/2-).         
  87Y  cL E,J       other: 1975Pe01 report a level at 2270 with J{+|p}=(9/2+)    
- 87Y   L 2302      3  13/2+                                      14.6           
- 87Y   L 2365      3  15/2- AND 7/2+                              7.5           
- 87Y   L 2408      3  3/2-                                       18.4           
+ 87Y   L 2302      3  13/2+                                                     
+ 87Y  cL $|s=14.6                                                               
+ 87Y   L 2365      3  15/2- AND 7/2+                                            
+ 87Y  cL $|s=7.5                                                                
+ 87Y   L 2408      3  3/2-                                                      
+ 87Y  cL $|s=18.4                                                               
  87Y  cL J         other: (15/2-) (1975Pe02); assignment in Adopted Levels is   
  87Y 2cL      (3/2)+.                                                           
- 87Y   L 2449      3  9/2-                                       10.7           
- 87Y   L 2531      3  11/2-                                      19.0           
- 87Y   L 2562      3  11/2+                                      56.0           
- 87Y   L 2599      3  9/2-                                       37.4           
+ 87Y   L 2449      3  9/2-                                                      
+ 87Y  cL $|s=10.7                                                               
+ 87Y   L 2531      3  11/2-                                                     
+ 87Y  cL $|s=19.0                                                               
+ 87Y   L 2562      3  11/2+                                                     
+ 87Y  cL $|s=56.0                                                               
+ 87Y   L 2599      3  9/2-                                                      
+ 87Y  cL $|s=37.4                                                               
  87Y  cL E,J       other: 1975Pe01 report a level at 2630 with J{+|p}=(13/2-)   
- 87Y   L 2661      3  7/2+                                        8.9           
- 87Y   L 2682      3  11/2+                                       7.7           
- 87Y   L 2747      3  3/2+                                       31.1           
- 87Y   L 2801      3  11/2+ AND 3/2+                             12.7           
- 87Y   L 2831      3  9/2-                                       10.9           
- 87Y   L 2903      3  (3/2-,5/2+)                                25.5           
+ 87Y   L 2661      3  7/2+                                                      
+ 87Y  cL $|s=8.9                                                                
+ 87Y   L 2682      3  11/2+                                                     
+ 87Y  cL $|s=7.7                                                                
+ 87Y   L 2747      3  3/2+                                                      
+ 87Y  cL $|s=31.1                                                               
+ 87Y   L 2801      3  11/2+ AND 3/2+                                            
+ 87Y  cL $|s=12.7                                                               
+ 87Y   L 2831      3  9/2-                                                      
+ 87Y  cL $|s=10.9                                                               
+ 87Y   L 2903      3  (3/2-,5/2+)                                               
+ 87Y  cL $|s=25.5                                                               
  87Y  cL J         assignment in Adopted Levels is (3/2-,5/2-).                 
  87Y   L 2960         (13/2-)                                               B   
- 87Y   L 2998      3  5/2+                                       39.1           
+ 87Y   L 2998      3  5/2+                                                      
+ 87Y  cL $|s=39.1                                                               
  87Y   L 3120         (13/2-)                                               B   
  87Y   L 3324                                                               A   
  87Y   L 3450                                                               B   
