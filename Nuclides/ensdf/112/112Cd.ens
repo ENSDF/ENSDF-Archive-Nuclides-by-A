@@ -755,7 +755,7 @@
 112CD  G 795.08    13 40     3 M1(+E2)   +0.14   +18-170.00223                  
 112CDS G  KC=0.00194 4$LC=0.000230 4$MC=4.39E-5 7                               
 112CDS G  NC=7.85E-6 13$OC=4.64E-7 9                                            
-112CDB G BM1W<0.033?$BE2W<2.7?                                                  
+112CDB G BM1W<0.033$BE2W<2.7                                                    
 112CD  G 1250.17   10 65.6   24M1+E2     -0.12   +6-5  8.26E-4                  
 112CD cG M$A{-2}=-0.58 {I5}; A{-4}=0.19 {I6} from |g|g(|q) in {+110}Pd(|a,2n|g) 
 112CD2cG (1993De09)                                                             
@@ -2894,18 +2894,18 @@
 112CDS G  KC=5.0E-5 8$LC=5.7E-6 10$MC=1.08E-6 18                                
 112CDS G  NC=1.9E-7 4$OC=1.16E-8 19$IPC=0.00172 12                              
 112CD cG M$A{-2}=0.16 {I17} (1971Mo31)                                          
-112CDB G BE1W>4.4E-7?$BM2W<0.12?                                                
+112CDB G BE1W>4.4E-7$BM2W<0.12                                                  
 112CD  G 4522        0.91    18E1(+M2)   -0.28   GT    0.0015 4             e   
 112CDS G  KC=7.E-5 3$LC=8.E-6 3$MC=1.6E-6 6                                     
 112CDS G  NC=2.8E-7 11$OC=1.7E-8 7$IPC=0.0014 4                                 
 112CD cG M$A{-2}=0.04 {I18} (1971Mo31)                                          
-112CDB G BE1W<3.5E-6?$BM2W>0.036?                                               
+112CDB G BE1W<3.5E-6$BM2W>0.036                                                 
 112CD  G 4782      3 3.5     4 E1(+M2)   +0.21   LE    0.001974             e   
 112CDF G FL=2852.90                                                             
 112CDS G  KC=3.93E-5 12$LC=4.44E-6 14$MC=8.4E-7 3                               
 112CDS G  NC=1.51E-7 5$OC=9.1E-9 3$IPC=0.00193 4                                
 112CD cG M$A{-2}=0.11 {I8} (1971Mo31)                                           
-112CDB G BE1W>7.4E-6?$BM2W<0.10?                                                
+112CDB G BE1W>7.4E-6$BM2W<0.10                                                  
 112CD  G 4800      3 3.09    18E1                      0.00199              e   
 112CDF G FL=2834.27                                                             
 112CD cG M$A{-2}=0.5 {I1} (1971Mo31)                                            
@@ -2950,7 +2950,7 @@
 112CD  G 6164       23.5     4 E1(+M2)   0.15    LE                         e   
 112CDS G  IPC=0.00233 4                                                         
 112CD cG M$A{-2}=0.08 {I7} (1971Mo31)                                           
-112CDB G BE1W>3.5E-6?$BM2W<0.015?                                               
+112CDB G BE1W>3.5E-6$BM2W<0.015                                                 
 112CD  G 6203       34.0     4  E1                                          e   
 112CD cG M$A{-2}=0.57 {I7} (1971Mo31)                                           
 112CDS G  IPC=0.00235 4                                                         
@@ -6599,7 +6599,7 @@
 112CD2c  {+112}Cd and sandwiched between {+27}Al disks; Detectors: four         
 112CD3c  HP Ge detectors, one of which Compton-suppressed with BGO, and         
 112CD4c  two segmented Ge polarimeters; Measured: |g, |g-|g coinc, |g-|g(|q),   
-112CD5c  |g(lin pol), E|g, I|g; Deduced: E(level), J|p, |G, BR, B(|s|l).        
+112CD5c  |g(lin pol), E|g, I|g; Deduced: E(level), J|p, |G, Branching, B(|s|l). 
 112CD6c  FWHM is 2 keV for 1.3 MeV |g and 3 keV for 3 MeV |g-rays;              
 112CD7c  Also, from the same collaboration: 2001Ko49, 2000Ko47                  
 112CD cL E$From a least-squares fit to E|g                                      
@@ -6609,61 +6609,79 @@
 112CD CL S$LABEL=I{-s,0} [e^V.b]                                                
 112CD cL S$Integrated cross section from 1999Le31                               
 112CD cG E$From 1999Le31, |DE|g deduced by the evaluators                       
-112CD CG RI$LABEL=|G{-0}/|G                                                     
-112CD cG RI$From adopted gammas                                                 
+112CD cG $|G{-0}/|G from adopted gammas                                         
 112CD PN                                                                     7  
 112CD  L 0           0+                                                         
 112CD  L 617         2+                                                         
 112CD  L 2418.0    10 (1,2+)           1.29 PS   3                  0.7   1     
 112CD cL T$assuming J=1                                                         
-112CD  G 2418       1  100                                                      
+112CD  G 2418       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 2506.0    10  1-              36.6 FS   19                 16.7  8     
-112CD  G 2506       1  85.4  8  E1                                              
+112CD  G 2506       1           E1                                              
+112CD cG $|G{-0}/|G=85.4 {I8}                                                   
 112CD cG M$|e=-0.10 {i8} from polarization                                      
 112CD2cG measurements in {+112}Cd(|g,pol |g') (2005Ko32)                        
 112CD  L 2694.0    10  (1)             0.72 PS   14                 1.0   2     
-112CD  G 2694       1  100                                                      
+112CD  G 2694       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 2829.0    10  1-              21.0 FS   16                 4.5   3     
-112CD  G 2829       1  37.9   7                                                 
+112CD  G 2829       1                                                           
+112CD cG $|G{-0}/|G=37.9 {I7}                                                   
 112CD  L 2931.0    10  1+              12.3 FS   7                  12.4  6     
-112CD  G 2931       1 49.9   9  M1                                              
+112CD  G 2931       1           M1                                              
+112CD cG $|G{-0}/|G=49.9 {I9}                                                   
 112CD cG M$|e=+0.08 {i10} from polarization measurements in {+112}Cd(|g,pol |g')
 112CD2cG (2005Ko32)                                                             
 112CD cG RI$70 {I4} in 1999Le31                                                 
 112CD  L 3133.0    10  1-              10.7 FS    5                 26.1  11    
-112CD  G 3133      1  72.1    8 E1                                              
+112CD  G 3133      1            E1                                              
+112CD cG $|G{-0}/|G=72.1 {I8}                                                   
 112CD cG M$|e=-0.13 {i6} from polarization measurements in {+112}Cd(|g,pol |g') 
 112CD2cG (2005Ko32)                                                             
 112CD  L 3231.1    10  1+              26.7 FS   16                  9.8  5     
-112CD  G 3231       1  72.0  11 M1                                              
+112CD  G 3231       1           M1                                              
+112CD cG $|G{-0}/|G=72.0 {I11}                                                  
 112CD cG M$|e=+0.27 {i12} from polarization measurements in {+112}Cd(|g,pol |g')
 112CD2cG (2005Ko32)                                                             
 112CD  L 3300.1    10  (1)             40.6 FS   22                  7.5  4     
-112CD  G 3300       1   79.4 3                                                  
+112CD  G 3300       1                                                           
+112CD cG $|G{-0}/|G=79.4 {I3}                                                   
 112CD cG RI$74 {I5} in 1999Le31                                                 
 112CD  L 3375.1    10 (1)              87 FS     13                  1.4  2     
-112CD  G 3375       1  51.3  8                                                  
+112CD  G 3375       1                                                           
+112CD cG $|G{-0}/|G=51.3 {I8}                                                   
 112CD  L 3557.1    10 (1,2+)           0.52 PS   13                  0.8  2     
-112CD  G 3557       1  100                                                      
+112CD  G 3557       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 3568.1    10  2+               60 FS    15                  0.9  2     
-112CD  G 3568       1  27.9  14                                                 
+112CD  G 3568       1                                                           
+112CD cG $|G{-0}/|G=27.9 {I14}                                                  
 112CD  L 3594.1    10  1,2+            0.153 PS  25                  1.3  2     
-112CD  G 3594       1  70.0  20                                                 
+112CD  G 3594       1                                                           
+112CD cG $|G{-0}/|G=70.0 {I20}                                                  
 112CD  L 3683.1    10  1,2+            88 FS     14                  4.4  7     
 112CD cL S$Value corrected for a small {+13}C contamination of the target       
-112CD  G 3683       1  100                                                      
+112CD  G 3683       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 3704.1    10  1,2+            65 FS     6                   5.9  5     
-112CD  G 3704       1  100                                                      
+112CD  G 3704       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 3810.1    10  1,2+            17 FS     3                   17.3 11    
-112CD  G 3810       1  90    8                                                  
+112CD  G 3810       1                                                           
+112CD cG $|G{-0}/|G=90 {I8}                                                     
 112CD cG RI$From 1999Le31                                                       
 112CD  L 3846.1    10 (1,2+)           0.20 PS   3                   1.8  3     
-112CD  G 3846       1 100                                                       
+112CD  G 3846       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 3869.1    10 (1,2+)           20 FS     5                   11.3 9     
-112CD  G 3869       1  80    9                                                  
+112CD  G 3869       1                                                           
+112CD cG $|G{-0}/|G=80 {I9}                                                     
 112CD cG RI$From 1999Le31                                                       
 112CD  L 3933.1    10 (1,2+)           76 FS     10                  4.5  6     
-112CD  G 3933       1 100                                                       
+112CD  G 3933       1                                                           
+112CD cG $|G{-0}/|G=100                                                         
 112CD  L 3997.1    10  1,2+            2.4 FS    6                   6.3  10    
-112CD  G 3997       1 21.3   19                                                 
+112CD  G 3997       1                                                           
+112CD cG $|G{-0}/|G=21.3 {I19}                                                  
                                                                                 
