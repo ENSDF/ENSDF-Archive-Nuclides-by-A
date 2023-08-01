@@ -2288,23 +2288,30 @@
  37AR c  Others: 1966Iy01, 1966Pa18, 1971Dr09                                   
  37AR c  All the data are from 1981Ra19                                         
  37AR cL E$|DE<200 for all levels                                               
- 37AR CL S$LABEL=(DS/DW){-cm}(0 DEG) (MB/SR)                                    
- 37AR  L 0                                             0        0.20      4     
- 37AR cL $B(GT)=0.034 {I7}, log| {Ift}=5.06 {I9}                                
- 37AR  L 1400                                          0        0.05      LT    
- 37AR cL $B(GT)<0.009, log| {Ift}>5.64                                          
- 37AR  L 3100                                          0        1.3       2     
- 37AR cL $B(GT)=0.23 {I4}, log| {Ift}=4.23 {I8}                                 
- 37AR  L 4990                                          0        4.8       7     
- 37AR cL $B(GT)=0.08 {I6}, log| {Ift}=3.29 {I9}                                 
- 37AR  L 6100                                          0        0.53      10    
- 37AR cL $B(GT)=0.10 {I2}, log| {Ift}=4.60 {I9}                                 
- 37AR  L 7650                                          0        4.7       7     
- 37AR cL $B(GT)=0.87 {I13}, log| {Ift}=3.66 {I6}                                
- 37AR  L 9650                                          0        3.3       6     
- 37AR cL $B(GT)=0.64 {I12}, log| {Ift}=3.79 {I8}                                
- 37AR  L 11500                                         0        2.3       4     
- 37AR cL $B(GT)=0.47 {I8}, log| {Ift}=3.92 {I8}                                 
+ 37AR  L 0                                             0                        
+ 37AR cL $(d|s/d|W){-cm}(0=0.20 {I4}                                            
+ 37AR cL $B(>)=0.034 {I7}, log| {Ift}=5.06 {I9}                                 
+ 37AR  L 1400                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=0.05 {ILT}                                           
+ 37AR cL $B(>)<0.009, log| {Ift}>5.64                                           
+ 37AR  L 3100                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=1.3 {I2}                                             
+ 37AR cL $B(>)=0.23 {I4}, log| {Ift}=4.23 {I8}                                  
+ 37AR  L 4990                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=4.8 {I7}                                             
+ 37AR cL $B(>)=0.08 {I6}, log| {Ift}=3.29 {I9}                                  
+ 37AR  L 6100                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=0.53 {I10}                                           
+ 37AR cL $B(>)=0.10 {I2}, log| {Ift}=4.60 {I9}                                  
+ 37AR  L 7650                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=4.7 {I7}                                             
+ 37AR cL $B(>)=0.87 {I13}, log| {Ift}=3.66 {I6}                                 
+ 37AR  L 9650                                          0                        
+ 37AR cL $(d|s/d|W){-cm}(0=3.3 {I6}                                             
+ 37AR cL $B(>)=0.64 {I12}, log| {Ift}=3.79 {I8}                                 
+ 37AR  L 11500                                         0                        
+ 37AR cL $(d|s/d|W){-cm}(0=2.3 {I4}                                             
+ 37AR cL $B(>)=0.47 {I8}, log| {Ift}=3.92 {I8}                                  
                                                                                 
  37AR    37CL(6LI,6HE)                 1991AS05                  12NDS    201203
  37AR  H TYP=FUL$AUT=JOHN CAMERON, JUN CHEN AND BALRAJ SINGH, NINEL NICA$       
@@ -2489,22 +2496,26 @@
  37AR t    (8-|@)d-2p     261-277         1.4 {I3}                              
  37AR t  ----------------------------------------------------                   
  37AR cG E$ From Adopted Gammas                                                 
- 37AR CG RI$LABEL=Percent |g-ray yield                                          
  37AR cL E,J$ From Adopted Levels                                               
  37AR  N    1                                                                   
  37AR PN                                                                    C3  
  37AR2PN           PERCENT G-RAY YIELD PER MUON CAPTURE                         
  37AR  L 0            3/2+                                                      
  37AR  L 1409.84      1/2+                                                      
- 37AR  G 1409.79      0.25   12                                                 
+ 37AR  G 1409.79                                                                
+ 37AR cG $Percent=0.25 {I12}                                                    
  37AR  L 1611.28      7/2-                                                      
- 37AR  G 1611.24      0.64   20                                                 
+ 37AR  G 1611.24                                                                
+ 37AR cG $Percent=0.64 {I20}                                                    
  37AR  L 2217.0       7/2+                                                      
- 37AR  G 2217.1       0.12   12                                                 
+ 37AR  G 2217.1                                                                 
+ 37AR cG $Percent=0.12 {I12}                                                    
  37AR  L 2490.2       3/2-                                                      
- 37AR  G 2490.2       0.14   7                                                  
+ 37AR  G 2490.2                                                                 
+ 37AR cG $Percent=0.14 {I7}                                                     
  37AR  L 2796.1       5/2+                                                      
- 37AR  G 2796.0       0.1    1                                                  
+ 37AR  G 2796.0                                                                 
+ 37AR cG $Percent=0.1 {I1}                                                      
                                                                                 
  37AR    40CA(N,A)                     1966KN02                  12NDS    201203
  37AR  H TYP=FUL$AUT=JOHN CAMERON, JUN CHEN AND BALRAJ SINGH, NINEL NICA$       
@@ -2545,31 +2556,42 @@
  37ARxc  d|s/d|W(125|')                                                         
  37AR cG $Given in comments are d|s/d|W(125|') (in mb/sr) for                   
  37AR2cG E=7.50 {I10} MeV                                                       
- 37AR CG RI$LABEL=DSIGMA/DOMEGA                                                 
  37AR  N  1                                                                     
  37AR PN                                                                    C   
  37AR2PN           DSIGMA/DOMEGA                                                
  37AR  L 0                                                                      
  37AR  L 1409                                                                   
- 37AR  G 1409         1.98   22                                                 
+ 37AR  G 1409                                                                   
+ 37AR cG $d|s/d|W=1.98 {I22}                                                    
  37AR  L 1610                                                                   
- 37AR  G 1610         5.3    7                                                  
+ 37AR  G 1610                                                                   
+ 37AR cG $d|s/d|W=5.3 {I7}                                                      
  37AR  L 2220                                                                   
- 37AR  G 2220         1.0    3                                                  
+ 37AR  G 2220                                                                   
+ 37AR cG $d|s/d|W=1.0 {I3}                                                      
  37AR  L 2489                                                                   
- 37AR  G 879          0.20   7                                                  
- 37AR  G 2489         1.27   15                                                 
+ 37AR  G 879                                                                    
+ 37AR cG $d|s/d|W=0.20 {I7}                                                     
+ 37AR  G 2489                                                                   
+ 37AR cG $d|s/d|W=1.27 {I15}                                                    
  37AR  L 2797                                                                   
- 37AR  G 2797         0.60   25                                                 
+ 37AR  G 2797                                                                   
+ 37AR cG $d|s/d|W=0.60 {I25}                                                    
  37AR  L 3171                                                                   
- 37AR  G 3171         0.19   9                                                  
+ 37AR  G 3171                                                                   
+ 37AR cG $d|s/d|W=0.19 {I9}                                                     
  37AR  L 3190                                                                   
- 37AR  G 1580         0.37   15                                                 
+ 37AR  G 1580                                                                   
+ 37AR cG $d|s/d|W=0.37 {I15}                                                    
  37AR  L 3272                                                                   
- 37AR  G 1662         0.12   6                                                  
- 37AR  G 3272         0.28   10                                                 
+ 37AR  G 1662                                                                   
+ 37AR cG $d|s/d|W=0.12 {I6}                                                     
+ 37AR  G 3272                                                                   
+ 37AR cG $d|s/d|W=0.28 {I10}                                                    
  37AR  L 3512                                                                   
- 37AR  G 1904         0.10   6                                                  
+ 37AR  G 1904                                                                   
+ 37AR cG $d|s/d|W=0.10 {I6}                                                     
  37AR  L 3520                                                                   
- 37AR  G 2110         0.43   15                                                 
+ 37AR  G 2110                                                                   
+ 37AR cG $d|s/d|W=0.43 {I15}                                                    
                                                                                 
