@@ -5210,47 +5210,92 @@
 184W 3cL levels with E>1200 are assigned by the evaluator on the basis of the   
 184W 4cL authors' statement that their |DE increases by |<6 keV per MeV. The    
 184W 5cL evaluator assumes 6 keV per MeV.                                       
-184W  CL S$LABEL=DS/DW(125 DEG) UB/SR                                           
 184W  cL S         d|s/d|W at 125|' (|mb/sr); uncertainty |?20%, except as      
 184W 2cL noted.                                                                 
-184W  CL L$LABEL=|s(90 DEG)/|s(125 DEG)                                         
 184W  cL L         Ratio of d|s/d|W at 90|' to that at 125|'. Typical values    
 184W 2cL range from 1.2 to 1.7 for excitation of 2+ states and from 0.9 to 2.0  
 184W 3cL for 3- states.                                                         
 184W  cL E(A)      Composite peak.                                              
 184W  cL E(B)      Rounded value from Adopted Levels.                           
 184W  cL L(C)      Upper limit.                                                 
-184W   L 0.0                                           4.3      18200           
-184W   L 111.2                                         1.2      2860        B   
-184W   L 364.1                                         0.6      163         B   
-184W   L 748.3                                                  2.5       GEB   
-184W   L 903.3                                         1.5      107         B   
-184W   L 1003       2                                           1.2        4    
-184W   L 1120       2                                  1.5      5.2             
-184W   L 1133       2                                  1.6      4.9             
-184W   L 1221       2                                  1.2      37              
-184W   L 1285       3                                  1.6      2.6         C   
-184W   L 1322       3                                  1.0      4.2         C   
-184W   L 1359       3                                           2.8             
-184W   L 1386       3                                  1.6      13              
-184W   L 1432       3                                           7.0             
-184W   L 1477       4                                  1.2      4.3         C   
-184W   L 1492       4                                  1.7      2.9         C   
-184W   L 1538       4                                  0.7      23              
-184W   L 1635       5                                           1.0        4    
-184W   L 1756       5                                  0.6      11              
-184W   L 1909       6                                  0.7      27              
+184W   L 0.0                                                                    
+184W  cL $|s(90|')/|s(125|')=4.3                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=18200                                         
+184W   L 111.2                                                              B   
+184W  cL $|s(90|')/|s(125|')=1.2                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=2860                                          
+184W   L 364.1                                                              B   
+184W  cL $|s(90|')/|s(125|')=0.6                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=163                                           
+184W   L 748.3                                                              B   
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.5 {IGE}                                     
+184W   L 903.3                                                              B   
+184W  cL $|s(90|')/|s(125|')=1.5                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=107                                           
+184W   L 1003       2                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=1.2 {I4}                                      
+184W   L 1120       2                                                           
+184W  cL $|s(90|')/|s(125|')=1.5                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=5.2                                           
+184W   L 1133       2                                                           
+184W  cL $|s(90|')/|s(125|')=1.6                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=4.9                                           
+184W   L 1221       2                                                           
+184W  cL $|s(90|')/|s(125|')=1.2                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=37                                            
+184W   L 1285       3                                                       C   
+184W  cL $|s(90|')/|s(125|')=1.6                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.6                                           
+184W   L 1322       3                                                       C   
+184W  cL $|s(90|')/|s(125|')=1.0                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=4.2                                           
+184W   L 1359       3                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.8                                           
+184W   L 1386       3                                                           
+184W  cL $|s(90|')/|s(125|')=1.6                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=13                                            
+184W   L 1432       3                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=7.0                                           
+184W   L 1477       4                                                       C   
+184W  cL $|s(90|')/|s(125|')=1.2                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=4.3                                           
+184W   L 1492       4                                                       C   
+184W  cL $|s(90|')/|s(125|')=1.7                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.9                                           
+184W   L 1538       4                                                           
+184W  cL $|s(90|')/|s(125|')=0.7                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=23                                            
+184W   L 1635       5                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=1.0 {I4}                                      
+184W   L 1756       5                                                           
+184W  cL $|s(90|')/|s(125|')=0.6                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=11                                            
+184W   L 1909       6                                                           
+184W  cL $|s(90|')/|s(125|')=0.7                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=27                                            
 184W   L 2123       8                                                       A   
-184W   L 2204       8                                  0.8      8.4         C   
-184W   L 2406       9                                  1.0      3.8         C   
-184W   L 2420       9                                           2.0             
-184W   L 2515      10                                           2.4             
-184W   L 2550      10                                           1.5             
-184W   L 2660      11                                           11              
-184W   L 2670      11                                           5.9             
-184W   L 2800      12                                           2.7             
-184W   L 2840      12                                           3.3         A   
-184W   L 2863      12                                           4.0         A   
+184W   L 2204       8                                                       C   
+184W  cL $|s(90|')/|s(125|')=0.8                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=8.4                                           
+184W   L 2406       9                                                       C   
+184W  cL $|s(90|')/|s(125|')=1.0                                                
+184W  cL $d|s/d|W(125|') (|mb/sr)=3.8                                           
+184W   L 2420       9                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.0                                           
+184W   L 2515      10                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.4                                           
+184W   L 2550      10                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=1.5                                           
+184W   L 2660      11                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=11                                            
+184W   L 2670      11                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=5.9                                           
+184W   L 2800      12                                                           
+184W  cL $d|s/d|W(125|') (|mb/sr)=2.7                                           
+184W   L 2840      12                                                       A   
+184W  cL $d|s/d|W(125|') (|mb/sr)=3.3                                           
+184W   L 2863      12                                                       A   
+184W  cL $d|s/d|W(125|') (|mb/sr)=4.0                                           
                                                                                 
 184W     184W(A,A')                    1981BA01                  10NDS    201002
 184W   H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 111,275 (2010)$CUT=1-Oct-2009$     
