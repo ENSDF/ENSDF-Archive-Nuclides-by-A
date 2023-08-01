@@ -337,11 +337,11 @@
  49V 2cG comparison to RUL                                                      
  49V F G FLAG=EFJ                                                               
  49V   G 1049.79   1744.5    21E1+M2                                            
- 49V 3 G MR GT +0.05 LT +0.5$BE1W=8.E-5 4                                       
+ 49V 3 G BE1W=8.E-5 4                                                           
  49V S G CC=0.00013 8$KC=0.00012 7$LC=1.1E-5 7$MC=1.4E-6 9$NC+=7.E-8 5          
  49V S G NC=7.E-8 5                                                             
  49V  cG M         from |a(exp) and |g(|q) in (p,n|g)                           
- 49V  cG MR        from |g(|q) in (p,|g). Other: +0.18 {I5} from (p,n|g) not    
+ 49V  cG $0.05<|d<0.5 from |g(|q) in (p,|g). Other: +0.18 {I5} from (p,n|g) not 
  49V 2cG adopted from comparison to RUL. |d<0.054 {I14} from comparison to RUL  
  49V F G FLAG=FJ                                                                
  49V   G 1140.7    3 100     4 E1(+M2)   -0.05   6                              
@@ -379,8 +379,8 @@
  49V X L XREF=BMEHIJK                                                           
  49V  cL J         D+Q |g to 7/2- and M1+E2 |g to 3/2-                          
  49V  cL T         weighted av from (|a,p|g) and (p,|g)                         
- 49V   G 766       1 37      11(E1(+M2))                                       ?
- 49V 3 G MR<0.0045 11$BE1W=0.006 3                                              
+ 49V   G 766       1 37      11(E1(+M2)) 0.0045  LT                            ?
+ 49V 3 G BE1W=0.006 3                                                           
  49V S G CC=0.00028 18$KC=0.00025 16$LC=2.3E-5 15$MC=3.0E-6 20$NC+=1.6E-7 10    
  49V S G NC=1.6E-7 10                                                           
  49V  cG M         D from comparison to RUL. |D|p=yes from level scheme         
@@ -451,8 +451,8 @@
  49V F L FLAG=E                                                                 
  49V   G 898.06    2687      12D+Q                                              
  49V F G FLAG=FU                                                                
- 49V   G 1493.6    3 100     12(E1(+M2))                                        
- 49V 3 G MR<0.204 26$BE1W=1.2E-5 3                                              
+ 49V   G 1493.6    3 100     12(E1(+M2)) 0.204   LT                             
+ 49V 3 G BE1W=1.2E-5 3                                                          
  49V S G CC=0.00020 9$KC=6.E-5 3$LC=5.E-6 3$MC=7.E-7 4$NC+=0.00014 12           
  49V S G NC=3.5E-8 18$IPC=0.00014 12                                            
  49V  cG M         D,E2 from comparison to RUL. |D|p=yes from level scheme      
@@ -461,8 +461,8 @@
  49V X L XREF=BMEFGHJK                                                          
  49V  cL J         L({+3}He,d)=1; 3/2,5/2 from p|g(|q) in (|a,p|g)              
  49V  cL T         from (|a,p|g). Other: see (p,|g)                             
- 49V   G 912.3     109.6     20(E1(+M2))                                        
- 49V 3 G MR<0.0095 26$BE1W=0.0021 10                                            
+ 49V   G 912.3     109.6     20(E1(+M2)) 0.0095  LT                             
+ 49V 3 G BE1W=0.0021 10                                                         
  49V S G CC=0.00018 11$KC=0.00016 10$LC=1.5E-5 10$MC=2.0E-6 12$NC+=1.0E-7 7     
  49V S G NC=1.0E-7 7                                                            
  49V F G FLAG=NR                                                                
@@ -473,8 +473,8 @@
  49V S G NC=2.56E-8 4$IPC=8.73E-5 13                                            
  49V B G BM1W=0.18 8$BE2W=0.3 +13-3                                             
  49V F G FLAG=KX                                                                
- 49V   G 1661.4    1017.3    20(E2(+M3))                                        
- 49V 3 G MR<0.00041 10$BE2W=24 11                                               
+ 49V   G 1661.4    1017.3    20(E2(+M3)) 0.00041 LT                             
+ 49V 3 G BE2W=24 11                                                             
  49V S G CC=0.00018 3$KC=8.E-5 4$LC=7.E-6 4$MC=9.E-7 5$NC+=9.E-5 7              
  49V S G NC=4.9E-8 23$IPC=9.E-5 7                                               
  49V F G FLAG=NQ                                                                
@@ -497,8 +497,8 @@
  49V S G CC=5.35E-4 16$KC=2.02E-5 13$LC=1.83E-6 12$MC=2.39E-7 15$NC+=0.000512 17
  49V S G NC=1.25E-8 8$IPC=0.000512 17                                           
  49V F G FLAG=EF                                                                
- 49V   G 1903.4    8 62      5 (E1(+M2))                                        
- 49V 3 G MR<0.16 4$BE1W=3.2E-5 14                                               
+ 49V   G 1903.4    8 62      5 (E1(+M2)) 0.16    LT                             
+ 49V 3 G BE1W=3.2E-5 14                                                         
  49V S G CC=0.00038 22$KC=3.4E-5 17$LC=3.1E-6 15$MC=4.1E-7 20$NC+=0.00034 24    
  49V S G NC=2.1E-8 10$IPC=0.00034 24                                            
  49V F G FLAG=FNR                                                               
@@ -510,8 +510,7 @@
  49V   G 575.4     9 11.3    17D(+Q)     -0.07   15                             
  49V F G FLAG=GLW                                                               
  49V   G 1023      1           D,Q                                             ?
- 49V 3 G RI GE 7.3 LE 250                                                       
- 49V  cG RI        from I|g(1023|g)/I|g(1157|g)=5/11 and                        
+ 49V  cG $$ 7.3|<I{-|g}|<250 from I|g(1023|g)/I|g(1157|g)=5/11 and              
  49V 2cG I|g(1023|g)/I|g(2178|g)=5/2 in ({+40}Ca,3p|g)                          
  49V F G FLAG=MY                                                                
  49V   G 1037.4    5 33.9    17E2                                               
@@ -528,9 +527,9 @@
  49V   L 2182.0    4 7/2-              33 FS     12                             
  49V X L XREF=BEMFHIJK(*)G(*)                                                   
  49V F L FLAG=F                                                                 
- 49V   G 1026.8    7 32      3 (M1(+E2))                                        
+ 49V   G 1026.8    7 32      3 (M1(+E2)) 0.0084  LT                             
  49V  cG M         d,E2 from comparison to RUL. |D|p=no from level scheme       
- 49V 3 G MR<0.0084 18$BM1W=0.14 6                                               
+ 49V 3 G BM1W=0.14 6                                                            
  49V S G CC=1.00E-4 2$KC=9.09E-5 13$LC=8.26E-6 12$MC=1.083E-6 16$NC+=5.66E-8 8  
  49V S G NC=5.66E-8 8                                                           
  49V F G FLAG=FNRU                                                              
@@ -580,8 +579,8 @@
  49V X L XREF=BMEFHIJK                                                          
  49V  cL J         L({+3}He,d)=1. d+Q |g to 5/2- in (p,|g)                      
  49V  cL T         from (p,|g)                                                  
- 49V   G 1560        19        (E1(+M2))                                       ?
- 49V 3 G MR<0.028 8$BE1W=0.0007 4                                               
+ 49V   G 1560        19        (E1(+M2)) 0.028   LT                            ?
+ 49V 3 G BE1W=0.0007 4                                                          
  49V S G CC=0.00023 11$KC=5.E-5 3$LC=4.6E-6 24$MC=6.E-7 4$NC+=0.00017 14        
  49V S G NC=3.2E-8 17$IPC=0.00017 14                                            
  49V F G FLAG=NRST                                                              
@@ -604,8 +603,8 @@
  49V S G CC=8.79E-5 20$KC=5.58E-5 11$LC=5.06E-6 10$MC=6.64E-7 13$NC+=2.64E-5 9  
  49V S G NC=3.47E-8 7$IPC=2.63E-5 9                                             
  49V F G FLAG=DFKL                                                              
- 49V   G 2262.2    2010.7    18(E2(+M3))                                       ?
- 49V 3 G MR<0.00213 5$BE2W=1.6 7                                                
+ 49V   G 2262.2    2010.7    18(E2(+M3)) 0.00213 LT                            ?
+ 49V 3 G BE2W=1.6 7                                                             
  49V S G CC=0.00033 14$KC=3.9E-5 16$LC=3.6E-6 15$MC=4.7E-7 20$NC+=0.00029 16    
  49V S G NC=2.4E-8 10$IPC=0.00029 16                                            
  49V F G FLAG=NQ                                                                
@@ -632,13 +631,13 @@
  49V F G FLAG=DFHLW                                                             
  49V   G 2235.5    168.5     LT                                                ?
  49V F G FLAG=FW                                                                
- 49V   G 2298.6    1528.8    17(E1(+M2))                                        
- 49V 3 G MR<0.096 18$BE1W=0.00012 5                                             
+ 49V   G 2298.6    1528.8    17(E1(+M2)) 0.096   LT                             
+ 49V 3 G BE1W=0.00012 5                                                         
  49V S G CC=0.0006 3$KC=2.4E-5 11$LC=2.2E-6 10$MC=2.9E-7 13$NC+=0.0005 3        
  49V S G NC=1.5E-8 7$IPC=0.0005 3                                               
  49V F G FLAG=DFNRW                                                             
- 49V   G 2388.6    1411.9    17(E1(+M2))                                        
- 49V 3 G MR<0.17 4$BE1W=4.5E-5 17                                               
+ 49V   G 2388.6    1411.9    17(E1(+M2)) 0.17    LT                             
+ 49V 3 G BE1W=4.5E-5 17                                                         
  49V S G CC=0.0006 4$KC=2.3E-5 10$LC=2.0E-6 9$MC=2.7E-7 12$NC+=0.0006 4         
  49V S G NC=1.4E-8 6$IPC=0.0006 4                                               
  49V F G FLAG=DFNRW                                                             
@@ -690,7 +689,7 @@
  49V  cL J         |DJ=0 M1+E2 |g to 15/2-                                      
  49V F L FLAG=G                                                                 
  49V   G 464.2     3 100       M1(+E2)                                          
- 49V 4 G MR GT -0.04 LT +0.10                                                   
+ 49V  cG $-0.04<|d<0.10                                                         
  49V 5 G BM1W=1.1 5$BE2W<1.2E+2 5                                               
  49V S G CC=0.0009 4$KC=0.0008 4$LC=7.E-5 3$MC=1.0E-5 4$NC+=5.0E-7 20           
  49V S G NC=5.0E-7 20                                                           
@@ -760,13 +759,13 @@
  49V F G FLAG=M                                                                 
  49V   G 2058        54      17D,E2                                            ?
  49V F G FLAG=MVW                                                               
- 49V   G 2655.7    2088      8 (E1(+M2))                                        
- 49V 3 G MR<0.25 3$BE1W=2.5E-5 6                                                
+ 49V   G 2655.7    2088      8 (E1(+M2)) 0.25    LT                             
+ 49V 3 G BE1W=2.5E-5 6                                                          
  49V S G CC=0.0007 4$KC=1.9E-5 8$LC=1.7E-6 7$MC=2.2E-7 9$NC+=0.0007 4           
  49V S G NC=1.2E-8 5$IPC=0.0007 4                                               
  49V F G FLAG=NR                                                                
- 49V   G 2808.5    20100     8 (E1(+M2))                                        
- 49V 3 G MR<0.28 4$BE1W=2.4E-5 6                                                
+ 49V   G 2808.5    20100     8 (E1(+M2)) 0.28    LT                             
+ 49V 3 G BE1W=2.4E-5 6                                                          
  49V S G CC=0.0008 4$KC=1.7E-5 7$LC=1.5E-6 6$MC=2.0E-7 8$NC+=0.0008 4           
  49V S G NC=1.1E-8 4$IPC=0.0008 4                                               
  49V F G FLAG=NR                                                                
@@ -788,16 +787,16 @@
  49V X L XREF=LMJ                                                               
  49V  cL J         from p|g(|q) in (|a,p|g) and E2 |g to 9/2-                   
  49V F L FLAG=A                                                                 
- 49V   G 134       1           (M1(+E2))               0.07   6                ?
- 49V 3 G RI GE 0.4 LE 2.5$MR<0.49$BM1W GE 0.26 16 LE 1.7 11                     
+ 49V   G 134       1           (M1(+E2)) 0.49    LT    0.07   6                ?
+ 49V  cG $0.26 W.u.|<B(M1)|<1.7 W.u.                                            
  49V S G KC=0.06 5$LC=0.006 5$MC=0.0007 7$NC+=4.E-5 3                           
  49V S G NC=4.E-5 3                                                             
  49V  cG M         D from comparison to RUL. |D|p=no from the level scheme      
- 49V  cG RI        from I|g(134|g)/I|g(599|g)=0.0125 and                        
+ 49V  cG $0.4|<I{-|g}|<2.5 from I|g(134|g)/I|g(599|g)=0.0125 and                
  49V 2cG I|g(134|g)/I|g(1707|g)=0.025 in ({+40}Ca,3p|g)                         
  49V F G FLAG=NY                                                                
- 49V   G 598.3     7 28.2    13(M1(+E2))                                        
- 49V 3 G MR<0.5$BM1W=0.22 17                                                    
+ 49V   G 598.3     7 28.2    13(M1(+E2)) 0.5     LT                             
+ 49V 3 G BM1W=0.22 17                                                           
  49V S G CC=0.00043 13$KC=0.00039 12$LC=3.6E-5 11$MC=4.7E-6 14$NC+=2.4E-7 7     
  49V S G NC=2.4E-7 7                                                            
  49V  cG M         |DJ=1 d transition from recoil-|g(|q) in ({+40}Ca,3p|g).     
@@ -811,8 +810,7 @@
  49V B G BE2W=28 18$BM3W=6.E+5 +21-6                                            
  49V F G FLAG=I                                                                 
  49V   G 1840      1           D,E2                                            ?
- 49V 3 G RI GE 1.4 LE 10                                                        
- 49V  cG RI        from I|g(1840|g)/I|g(599|g)=1.4 and                          
+ 49V  cG $1.4|<I{-|g}|<10 from I|g(1840|g)/I|g(599|g)=1.4 and                   
  49V 2cG I|g(1840|g)/I|g(1707|g)=10 in ({+40}Ca,3p|g)                           
  49V F G FLAG=MY                                                                
  49V   L 3017.3    7                   33.3 PS   LT                             
@@ -1473,8 +1471,8 @@
  49V   G 4355        11.1      D,E2                                             
  49V 3 G FL=3388                                                                
  49V F G FLAG=M                                                                 
- 49V   G 5363        5.6       (E1(+M2))                                        
- 49V 3 G MR<0.10$BE1W=0.00062                                                   
+ 49V   G 5363        5.6       (E1(+M2)) 0.10    LT                             
+ 49V 3 G BE1W=0.00062                                                           
  49V F G FL=2388.0                                                              
  49V S G CC=0.0016 5$KC=6.3E-6 16$LC=5.7E-7 14$MC=7.4E-8 19$NC+=0.0016 5        
  49V S G NC=3.9E-9 10$IPC=0.0016 5                                              
@@ -1492,8 +1490,8 @@
  49V  cG MR        -0.23 {I4} or +28 {I12}                                      
  49V F G FL=1661.40                                                             
  49V   G 6104        38.9      D+Q       +0.038  25                             
- 49V   G 6995        5.6       (E1(+M2))                                       ?
- 49V 3 G MR<0.19$BE1W=0.00028                                                   
+ 49V   G 6995        5.6       (E1(+M2)) 0.19    LT                            ?
+ 49V 3 G BE1W=0.00028                                                           
  49V F G FLAG=MNR                                                               
  49V   G 7592        100       (M1+E2)   -0.023  14                             
  49V B G BM1W=0.017 5$BE2W=0.0004 +5-4                                          
@@ -1692,8 +1690,8 @@
  49V 2cL isotropy to 3/2-                                                       
  49V 2 L ISPIN=5/2$WIDTHP=50 EV 15$WIDTHG=2.5 EV 7$%P=95.2 19$%G=4.8 19         
  49V F L FLAG=IO                                                                
- 49V   G 3456        3.1       (E2(+M3))                                        
- 49V 3 G MR<0.0012$BE2W=12                                                      
+ 49V   G 3456        3.1       (E2(+M3)) 0.0012  LT                             
+ 49V 3 G BE2W=12                                                                
  49V S G CC=0.00074 25$KC=1.7E-5 6$LC=1.5E-6 5$MC=2.0E-7 7$NC+=0.0007 3         
  49V S G NC=1.1E-8 4$IPC=0.0007 3                                               
  49V F G FLAG=NQ                                                                
@@ -1725,8 +1723,8 @@
  49V F G FLAG=R                                                                 
  49V   G 7936        100       D,E2                                             
  49V  cG M         from comparison to RUL. |g(|q) isotropic in (p,|g)           
- 49V   G 7999        1.6       (E2+(M3))                                        
- 49V 3 G MR<0.032$BE2W=0.092                                                    
+ 49V   G 7999        1.6       (E2+(M3)) 0.032   LT                             
+ 49V 3 G BE2W=0.092                                                             
  49V F G FLAG=NQ                                                                
  49V   L 8104.2      3/2(-),5/2                                                 
  49V  cL J         3/2,5/2 from |g's to 5/2-, 3/2-, 3/2+, and 5/2+. Ne 3/2+ from
@@ -3186,7 +3184,7 @@
  49V  cG MR        -0.26 {I12}; -1.2 {I3}                                       
  49V   G 987.9     5 15      1 D(+Q)     -0.02   9                              
  49V   G 1050.0    3 23      1 D+Q                                              
- 49V 3 G MR LT +1.40 GT +0.05                                                   
+ 49V  cG $+0.05<|d<+1.40                                                        
  49V   G 1141.0    3 55      3 D(+Q)     -0.05   6                              
  49V   L  1155.41  209/2-              1.1 PS    3                              
  49V  cL J         9/2 from |g(|q) (1973Sa12). M1+E2 |g to 7/2-                 
@@ -3202,7 +3200,7 @@
  49V 2cL {I21} from (p,|g)                                                      
  49V   G 1361.5    4 60      3  M1+E2    -0.57   5                              
  49V   G 1423.7    12 9      1  D+Q                                             
- 49V 3 G MR LT -0.06 GT -1.23                                                   
+ 49V  cG $-1.23<|d<-0.06                                                        
  49V   G 1514.4    1031      2                                                  
  49V   L   1603.0   57/2+              0.47 PS   22                             
  49V  cL J         3/2-,5/2,7/2+ from |g-deexcitation pattern. |=3/2,5/2 from   
@@ -3214,7 +3212,7 @@
  49V   G 853.7     2213      1                                              @   
  49V   G 1511.8    1242      2                                                  
  49V   G 1602.8    1031      2  D+Q                                             
- 49V 3 G MR LT +1.15 GT +0.05                                                   
+ 49V  cG $+0.05<|d<+1.15                                                        
  49V   L  1643.14  22(3/2-,5/2)        35 FS     12                             
  49V  cL J         1/2,3/2(-),5/2 from p|g(|q) and comparison to RUL. |p=+      
  49V 2cL could not be definitely excluded                                       
@@ -3325,7 +3323,7 @@
  49V  cL J         from p|g(|q) and M1+E2 |g to 15/2-                           
  49V F L FLAG=D                                                                 
  49V   G 464.5     3 100         M1+E2                                       C  
- 49V 3 G MR LT +0.10 GT -0.04                                                   
+ 49V  cG $-0.04<|d<+0.10                                                        
  49V   L   2740.9   7 11/2+            0.39 PS   +36-17                         
  49V  cL J         7/2,9/2,11/2+ from D,E2 to 9/2+, 7/2+, and 9/2-. 11/2+       
  49V 2cL favored by band structure. 1975Ha12 suggest |=7/2+ from |g to 11/2-    
@@ -3465,7 +3463,6 @@
  49V 2cL spins and parities are given as footnotes or comments as are           
  49V 3cL discrepancies with the adopted spins and parities                      
  49V  cL T         From 1972Ki06, except as noted. |G{-p} given for resonances  
- 49V  CL S$LABEL=WIDTHG, EV                                                     
  49V  cL S,T(B)    From 1970Ma36, except as noted. |G{-p}=|G assumed for        
  49V 2cL analysis.                                                              
  49V  cL E(D)      From 1972Ki06                                                
@@ -3565,7 +3562,7 @@
  49V  cG MR        -0.7<|d<+0.1; -7 {I3} (1972Ki06)                             
  49V F G FLAG=EF                                                                
  49V   G 1049        23        D+Q                                              
- 49V 3 G MR GT -0.5 LT -0.05 (1972Ki06)                                         
+ 49V  cG $-0.5<|d<-0.05 (1972Ki06)                                              
  49V F G FLAG=EF                                                                
  49V   G 1140        51        D+Q                                              
  49V  cG MR        -0.045 {I20}; -5.4 {I10} (1972Ki06)                          
@@ -3854,7 +3851,8 @@
  49V F G FLAG=AB                                                                
  49V   L 5230      2                                                            
  49V F L FLAG=DG                                                                
- 49V   L SP+1007.4   3/2-              8 EV      3              0.88      25    
+ 49V   L SP+1007.4   3/2-              8 EV      3                              
+ 49V  cL $|G{-|g},=0.88 {I25}                                                   
  49V  cL           IAR({+49}Ti 1382, 3/2-)                                      
  49V F L FLAG=BJK                                                               
  49V   G 3111        4                                                          
@@ -3902,7 +3900,8 @@
  49V F G FLAG=H                                                                 
  49V   G 7745        1         (E2+M3)   -0.02   10                             
  49V F G FLAG=GH                                                                
- 49V   L SP+1013     3/2-              6 EV      2              0.70      20    
+ 49V   L SP+1013     3/2-              6 EV      2                              
+ 49V  cL $|G{-|g},=0.70 {I20}                                                   
  49V  cL           IAR({+49}Ti 1382, 3/2-)                                      
  49V F L FLAG=BJK                                                               
  49V   G 3116        2                                                          
@@ -4047,7 +4046,8 @@
  49V   G 7917        41                                                         
  49V   G 7979        13                                                         
  49V   G 8070        20                                                         
- 49V   L SP+1362.2   1/2-              50 EV     15             2.5       7     
+ 49V   L SP+1362.2   1/2-              50 EV     15                             
+ 49V  cL $|G{-|g},=2.5 {I7}                                                     
  49V  cL J         from 7936|g isotropy (1969Le15)                              
  49V  cL           IAR({+49}Ti 1723, 1/2-)                                      
  49V F L FLAG=BD                                                                
@@ -4110,7 +4110,8 @@
  49V F G FLAG=E                                                                 
  49V   G 8103        1                                                         ?
  49V F G FLAG=E                                                                 
- 49V   L SP+1387.7   3/2-                                       0.33      9     
+ 49V   L SP+1387.7   3/2-                                                       
+ 49V  cL $|G{-|g},=0.33 {I9}                                                    
  49V  cL J         from |g(|q)'s to g.s., 91, 153, and 748 states (1969Le15)    
  49V  cL S         weighted av of I|g|G|g for 6121, 6454, 6472, and 6974 |g's.  
  49V 2cL Dig=50 assumed (evaluator)                                             
@@ -5304,7 +5305,6 @@
  49V  PN                                                                     7  
  49V  cG M         From comparison to RUL (evaluator), except as noted          
  49V  cG MR,M(A)   From |g(|q) (1972Ma60)                                       
- 49V  CG CC$LABEL=ECC                                                           
  49V  cG CC        From 1974Fa09, except for |a(exp)(90.5|g, 152.8|g) which are 
  49V 2cG from 1967Me18. Both references use a calibrated ce-|g system.          
  49V  cG E(B),RI(D)$From 1971Bl11                                               
@@ -5397,8 +5397,9 @@
  49V F L FLAG=A                                                                 
  49V   L      90.58 85/2-              228 PS    13                             
  49V F L FLAG=AB                                                                
- 49V   G 90.5      1 100       M1                      0.0346 22                
- 49V 3 G EKC=0.0308 21$K/LM=7.95 48$K/L=11.87 42$L/M=2.11 28 (1967Me18)         
+ 49V   G 90.5      1 100       M1                                               
+ 49V  cG $|a(exp)=0.0346 {I22}                                                  
+ 49V 3 G EKC=0.0308 21$K/(L+M)=7.95 48$K/L=11.87 42$L/M=2.11 28 (1967Me18)      
  49V  cG MR        note that 1967Me18 adopt |d|?-0.5 from their |g(|q) data.    
  49V 2cG This is discrepant both with their ce data and with comparison to RUL  
  49V F G FLAG=BFG                                                               
@@ -5406,8 +5407,9 @@
  49V F L FLAG=AB                                                                
  49V   G 62.2      3 40.8    19D                                                
  49V F G FLAG=BF                                                                
- 49V   G 152.8     1 59.2    19E2                      0.078  5                 
- 49V 3 G EKC=0.069 5$K/LM=7.93 27 (1967Me18)                                    
+ 49V   G 152.8     1 59.2    19E2                                               
+ 49V  cG $|a(exp)=0.078 {I5}                                                    
+ 49V 3 G EKC=0.069 5$K/(L+M)=7.93 27 (1967Me18)                                 
  49V F G FLAG=BFG                                                               
  49V   L     748.1713 3/2+             33.3 PS   LT                             
  49V F L FLAG=A                                                                 
@@ -5417,7 +5419,8 @@
  49V F G FLAG=HI                                                                
  49V   L    1021.6215 11/2-            33.3 PS   LT                             
  49V  cL J         11/2 from |g(|q) (1972Ma60). |p=- from E2 |g to 7/2-         
- 49V   G 1021.7    2  100      E2                      1.14E-415             C  
+ 49V   G 1021.7    2  100      E2                                            C  
+ 49V  cG $|a(exp)=1.14|*10{+-4} {I15}                                           
  49V  cG M         from |g(|q) (1972Ma60) and |a(exp)                           
  49V F G FLAG=H                                                                 
  49V   L    1140.3711 5/2+             33.3 PS   LT                             
@@ -5426,20 +5429,24 @@
  49V F G FLAG=AHJ                                                               
  49V   G 987.5     3 16.0    10D(+Q)     -0.11   18                          C  
  49V F G FLAG=AHJ                                                               
- 49V   G 1049.7    2 24.4    13E1(+M2)   +0.18   5     6.1E-5 13             C  
+ 49V   G 1049.7    2 24.4    13E1(+M2)   +0.18   5                           C  
+ 49V  cG $|a(exp)=6.1|*10{+-5} {I13}                                            
  49V  cG M         from |g(|q) (1972Ma60) and |a(exp)                           
  49V F G FLAG=HJ                                                                
- 49V   G 1140.4    2 54.0    23E1(+M2)                 4.6E-5 7                 
+ 49V   G 1140.4    2 54.0    23E1(+M2)                                          
+ 49V  cG $|a(exp)=4.6|*10{+-5} {I7}                                             
  49V  cG M         from |g(|q) (1972Ma60) and |a(exp)                           
- 49V 4 G MR LT +0.17 GT -0.03                                                   
+ 49V  cG $-0.03<|d<+0.17                                                        
  49V F G FLAG=HJ                                                                
  49V   L    1155.2912 9/2-             33.3 PS   LT                             
  49V  cL J         D |g to 11/2- and E2 |g to 5/2-                              
  49V   G 133.8     2 2.9     6 D                                                
  49V F G FLAG=BD                                                                
- 49V   G 1064.6    2 22.4    4   E2                    1.20E-420             C  
+ 49V   G 1064.6    2 22.4    4   E2                                          C  
+ 49V  cG $|a(exp)=1.20|*10{+-4} {I20}                                           
  49V F G FLAG=DGH                                                               
- 49V   G 1155.3    2 74.7    7 M1+E2     -0.32   10    7.8E-5 9                 
+ 49V   G 1155.3    2 74.7    7 M1+E2     -0.32   10                             
+ 49V  cG $|a(exp)=7.8|*10{+-5} {I9}                                             
  49V  cG M         from |g(|q) (1972Ma60) and |a(exp)                           
  49V F G FLAG=DH                                                                
  49V   L    1514.5618 5/2-             33.3 PS   LT                             
@@ -5454,9 +5461,11 @@
  49V F G FLAG=AHK                                                               
  49V   L    1602.6112      5/2-,7/2+   33.3 PS   LT                             
  49V  cL J         D,E2 |g's to 9/2- and 3/2+                                   
- 49V   G 447.4     3 0.9     4 D,E2                    8.2E-4 34                
+ 49V   G 447.4     3 0.9     4 D,E2                                             
+ 49V  cG $|a(exp)=8.2|*10{+-4} {I34}                                            
  49V F G FLAG=HI                                                                
- 49V   G 462.2     2 7.5     9 D,E2                    7.1E-4 8              C  
+ 49V   G 462.2     2 7.5     9 D,E2                                          C  
+ 49V  cG $|a(exp)=7.1|*10{+-4} {I8}                                             
  49V F G FLAG=HI                                                                
  49V   G 854.5     3 8.6     18D,E2                                          C  
  49V F G FLAG=HI                                                                
@@ -5498,7 +5507,8 @@
  49V  cL J         E2 |g to 5/2+ and D,Q |g to 7/2-                             
  49V   G 575.1        7      1 D,E2                                            ?
  49V F G FLAG=NO                                                                
- 49V   G 1037.7    10 23.3   17E2                      1.41E-426                
+ 49V   G 1037.7    10 23.3   17E2                                               
+ 49V  cG $|a(exp)=1.41|*10{+-4} {I26}                                           
  49V F G FLAG=GO                                                                
  49V   G 1157.9    10 10     1                                                 S
  49V  cG E         from (|a,p|g)                                                
@@ -5523,7 +5533,8 @@
  49V F G FLAG=L                                                                 
  49V   L     2262.8 9 (15/2)-          33.3 PS   LT                             
  49V F L FLAG=E                                                                 
- 49V   G 1241.2    10 100      E2                      9.1E-5 15                
+ 49V   G 1241.2    10 100      E2                                               
+ 49V  cG $|a(exp)=9.1|*10{+-5} {I15}                                            
  49V F G FLAG=G                                                                 
  49V   L     2263.712 LE 7/2           33.3 PS   LT                             
  49V F L FLAG=D                                                                 
@@ -5540,7 +5551,8 @@
  49V F L FLAG=F                                                                 
  49V   G 1197.8    10 5      1 D,Q                                              
  49V F G FLAG=R                                                                 
- 49V   G 1331.5    10 32     1 D,E2                    1.04E-423                
+ 49V   G 1331.5    10 32     1 D,E2                                             
+ 49V  cG $|a(exp)=1.04|*10{+-4} {I23}                                           
  49V F G FLAG=R                                                                 
  49V   G 2262.2    20 6      1 D,Q,E3                                           
  49V F G FLAG=Q                                                                 
