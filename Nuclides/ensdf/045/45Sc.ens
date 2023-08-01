@@ -2701,7 +2701,7 @@
  45SC cE           Allowed spectrum assumed for calcuations                     
  45SCS E EAV=276.07 22$CK=0.3886 6$CL=0.03917 6$CM+=0.006673 10                 
  45SC  G 364       1 5.7     13(E1(+M2)) -0.01   8                              
- 45SC3 G %CEK<2E-5                                                              
+ 45SC3 G CEK<2E-7                                                               
  45SCS G CC=5.09E-4 18$KC=0.000463 17$LC=4.07E-5 15$MC=5.04E-6 19$NC+=2.81E-7 10
  45SCS G NC=2.81E-7 10                                                          
  45SC  G 377.1     4 0.52    12E2(+M3)   -0.01   2                             S
@@ -2721,7 +2721,7 @@
  45SCS G CC=0.00037 4$KC=0.00034 4$LC=3.0E-5 4$MC=3.7E-6 4$NC+=2.05E-7 22       
  45SCS G NC=2.05E-7 22                                                          
  45SC  G 543       1 0.9     4 E1(+M2)   0.014   LT                             
- 45SC3 G %CEK<8E-6                                                              
+ 45SC3 G CEK<8E-8                                                               
  45SCS G CC=0.0001770 25$KC=0.0001614 23$LC=1.416E-5 20$MC=1.754E-6 25          
  45SCS G NC+=9.81E-8 14                                                         
  45SCS G NC=9.81E-8 14                                                          
@@ -2734,7 +2734,7 @@
  45SCS G NC=5.25E-8 8                                                           
  45SCF G FLAG=1                                                                 
  45SC  G 719.6     3 154     12M1+E2     +0.14   5                              
- 45SC3 G EKC=0.00020 6 (1966Po04)$%CEK=3.0E-5 4                                 
+ 45SC3 G EKC=0.00020 6 (1966Po04)$CEK=3.0E-7 4                                  
  45SCS G CC=1.54E-4 3$KC=0.0001404 25$LC=1.234E-5 22$MC=1.53E-6 3$NC+=8.59E-8 15
  45SCS G NC=8.59E-8 15                                                          
  45SC  L 974.38    157/2+                                                       
@@ -2766,7 +2766,7 @@
  45SCS G CC=9.80E-5 14$KC=8.92E-5 13$LC=7.83E-6 11$MC=9.70E-7 14$NC+=5.43E-8 8  
  45SCS G NC=5.43E-8 8                                                           
  45SC  G 1408.1    3 85      9 M1+E2     -2.62   62                             
- 45SC3 G EKC=4.7E-5 14 (1966Po04)$%CEK=5.3E-6 7                                 
+ 45SC3 G EKC=4.7E-5 14 (1966Po04)$CEK=5.3E-8 7                                  
  45SCS G CC=1.03E-4 2$KC=4.35E-5 8$LC=3.81E-6 7$MC=4.72E-7 9$NC+=5.51E-5 14     
  45SCS G NC=2.65E-8 5$IPC=5.51E-5 14                                            
  45SC  L 1662.0    4 9/2-                                                       
@@ -4007,7 +4007,6 @@
  45SC2cG above). Multipolarities based on RUL differ from the values deduced by 
  45SC3cG 1974Sc07 who assumed RUL(E2)=60.                                       
  45SC cG MR        From |g(|q); see summary table above                         
- 45SC CG TI$LABEL=WIDTHG (EV)                                                   
  45SC cG E(A)      Alternate placement of 1055|g as deexciting 1067 state and   
  45SC2cG 1068|g as deexciting 2303 state by 1972Ek02 not confirmed in other     
  45SC3cG resonance studies                                                      
@@ -4666,24 +4665,36 @@
  45SCF G FLAG=FG                                                                
  45SC  L SP+1623.6   (3/2)-            12 EV     5                              
  45SC3 L WIDTHP=12 EV 5$WIDTHG=0.42 EV                                          
- 45SC  G 6135         18       D,E2                             0.011           
- 45SC  G 7408         82       D,E2                             0.051           
- 45SC  G 7536         73       D,E2                             0.045           
- 45SC  G 7755         34       D,E2                             0.021           
- 45SC  G 7933        100       D,E2                             0.062           
- 45SC  G 8099         37       D,E2                             0.023           
- 45SC  G 8463         95       D,E2                             0.059           
+ 45SC  G 6135         18       D,E2                                             
+ 45SC cG $|G{-|g}=0.011                                                         
+ 45SC  G 7408         82       D,E2                                             
+ 45SC cG $|G{-|g}=0.051                                                         
+ 45SC  G 7536         73       D,E2                                             
+ 45SC cG $|G{-|g}=0.045                                                         
+ 45SC  G 7755         34       D,E2                                             
+ 45SC cG $|G{-|g}=0.021                                                         
+ 45SC  G 7933        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.062                                                         
+ 45SC  G 8099         37       D,E2                                             
+ 45SC cG $|G{-|g}=0.023                                                         
+ 45SC  G 8463         95       D,E2                                             
+ 45SC cG $|G{-|g}=0.059                                                         
  45SC  L SP+1632.4   (3/2)-            25 EV     7                              
  45SC3 L WIDTHP=25 EV$WIDTHG=0.17 EV                                            
- 45SC  G 7417        100       D,E2                             0.025           
- 45SC  G 7941         40       D,Q                              0.010           
- 45SC  G 8472         16                                        0.004           
+ 45SC  G 7417        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.025                                                         
+ 45SC  G 7941         40       D,Q                                              
+ 45SC cG $|G{-|g}=0.010                                                         
+ 45SC  G 8472         16                                                        
+ 45SC cG $|G{-|g}=0.004                                                         
  45SC  L SP+1640     3/2-                                                       
  45SC  G 7772         94                                                        
  45SCF G FLAG=FG                                                                
- 45SC  G 8115        100       D,E2                             0.15      5     
+ 45SC  G 8115        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.15 {I5}                                                     
  45SCF G FLAG=FG                                                                
- 45SC  G 8491         39       D,E2                             0.06      2     
+ 45SC  G 8491         39       D,E2                                             
+ 45SC cG $|G{-|g}=0.06 {I2}                                                     
  45SCF G FLAG=FG                                                                
  45SC  L SP+1646.0   3/2-              80 EV     15                             
  45SC3 L WIDTHP=80 EV 15$WIDTHG=0.45 EV                                         
@@ -4700,23 +4711,29 @@
  45SCF G FLAG=HI                                                                
  45SC  G 6147         11                                                       ?
  45SCF G FLAG=HI                                                                
- 45SC  G 6157         37       D,E2                             0.039          ?
+ 45SC  G 6157         37       D,E2                                            ?
+ 45SC cG $|G{-|g}=0.039                                                         
  45SC  G 6343          4                                                       ?
  45SCF G FLAG=HI                                                                
  45SC  G 6943         32       D(+Q)                                            
  45SCF G FLAG=HI                                                                
  45SC  G 7196         25       D(+Q)     -0.5    +5-2                           
  45SCF G FLAG=HI                                                                
- 45SC  G 7430         41       D,E2                             0.043           
+ 45SC  G 7430         41       D,E2                                             
+ 45SC cG $|G{-|g}=0.043                                                         
  45SC  G 7529      5  25     3                                                 ?
  45SCF G FLAG=HI                                                                
  45SC  G 7561         22       D+Q       +0.10   +17-8                         ?
  45SCF G FLAG=HI                                                                
- 45SC  G 7777        100       D,E2                             0.105           
+ 45SC  G 7777        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.105                                                         
  45SC cG RI        I|g=65 (1979Aw02) discrepant                                 
- 45SC  G 7954         39       D,E2                             0.041           
- 45SC  G 8121         83       D+Q       -0.21   +20-12         0.087           
- 45SC  G 8485         29       D+Q                              0.030           
+ 45SC  G 7954         39       D,E2                                             
+ 45SC cG $|G{-|g}=0.041                                                         
+ 45SC  G 8121         83       D+Q       -0.21   +20-12                         
+ 45SC cG $|G{-|g}=0.087                                                         
+ 45SC  G 8485         29       D+Q                                              
+ 45SC cG $|G{-|g}=0.030                                                         
  45SC DG MR        -0.3 +5-0 OR -2.4 +8-14                                      
  45SC  L SP+1651.7   3/2-              400 EV    40                             
  45SC3 L WIDTHP=400 EV 40$WIDTHG=0.41 EV                                        
@@ -4729,20 +4746,26 @@
  45SCF G FLAG=HI                                                                
  45SC  G 6152         18                                                       ?
  45SCF G FLAG=HI                                                                
- 45SC  G 6163         14       D,E2                             0.039          ?
+ 45SC  G 6163         14       D,E2                                            ?
+ 45SC cG $|G{-|g}=0.039                                                         
  45SC  G 6946          3     LT                                                ?
  45SCF G FLAG=HI                                                                
  45SC  G 7298          3     LT                                                ?
  45SC cG           Not included in Adopted Gammas since |DJ|p implies E4        
  45SCF G FLAG=HI                                                                
- 45SC  G 7436         10       D,E2                             0.043           
+ 45SC  G 7436         10       D,E2                                             
+ 45SC cG $|G{-|g}=0.043                                                         
  45SC cG RI        I|g=21 (1979Aw02) discrepant                                 
  45SC  G 7564        100       D+Q                                              
  45SC DG MR        -0.10 +3-7 OR -1.7 +3-4                                      
- 45SC  G 7783         38       D,E2                             0.105           
- 45SC  G 7960         14       D,E2                             0.041           
- 45SC  G 8126         19       D,E2                             0.087           
- 45SC  G 8491         17       D,E2                             0.030           
+ 45SC  G 7783         38       D,E2                                             
+ 45SC cG $|G{-|g}=0.105                                                         
+ 45SC  G 7960         14       D,E2                                             
+ 45SC cG $|G{-|g}=0.041                                                         
+ 45SC  G 8126         19       D,E2                                             
+ 45SC cG $|G{-|g}=0.087                                                         
+ 45SC  G 8491         17       D,E2                                             
+ 45SC cG $|G{-|g}=0.030                                                         
  45SC  G 8504         74                                                       ?
  45SCF G FLAG=HI                                                                
  45SC  L SP+1658     3/2-                                                       
@@ -4781,68 +4804,106 @@
  45SC  L SP+1664.6   3/2-              60 EV     10                             
  45SC3 L WIDTHP=60 EV 10$WIDTHG=0.34 EV                                         
  45SCF L FLAG=L                                                                 
- 45SC  G 6175         17       D,E2                             0.025           
- 45SC  G 7577        100       D,E2                             0.151           
- 45SC  G 7796         19       D,E2                             0.029           
- 45SC  G 8139         14       D,E2                             0.021           
- 45SC  G 8503          2                                        0.003           
+ 45SC  G 6175         17       D,E2                                             
+ 45SC cG $|G{-|g}=0.025                                                         
+ 45SC  G 7577        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.151                                                         
+ 45SC  G 7796         19       D,E2                                             
+ 45SC cG $|G{-|g}=0.029                                                         
+ 45SC  G 8139         14       D,E2                                             
+ 45SC cG $|G{-|g}=0.021                                                         
+ 45SC  G 8503          2                                                        
+ 45SC cG $|G{-|g}=0.003                                                         
  45SC  L SP+1668.1   3/2-              30 EV     7                              
  45SC3 L WIDTHP=30 EV 7$WIDTHG=0.32 EV                                          
  45SCF L FLAG=L                                                                 
- 45SC  G 6179         20       D,E2                             0.019           
- 45SC  G 7799        100       D,E2                             0.096           
- 45SC  G 8142         43       D,E2                             0.041           
- 45SC  G 8507         60       D,E2                             0.058           
+ 45SC  G 6179         20       D,E2                                             
+ 45SC cG $|G{-|g}=0.019                                                         
+ 45SC  G 7799        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.096                                                         
+ 45SC  G 8142         43       D,E2                                             
+ 45SC cG $|G{-|g}=0.041                                                         
+ 45SC  G 8507         60       D,E2                                             
+ 45SC cG $|G{-|g}=0.058                                                         
  45SC  L SP+1677.4   (3/2)-            7 EV      5                              
  45SC3 L WIDTHP=7 EV 5$WIDTHG=0.16 EV                                           
  45SCF L FLAG=L                                                                 
- 45SC  G 7461         56       D,E2                             0.019           
- 45SC  G 7808         32                                        0.011           
- 45SC  G 7985        100       D,E2                             0.034           
- 45SC  G 8152         21                                        0.007           
- 45SC  G 8516         44                                        0.015           
+ 45SC  G 7461         56       D,E2                                             
+ 45SC cG $|G{-|g}=0.019                                                         
+ 45SC  G 7808         32                                                        
+ 45SC cG $|G{-|g}=0.011                                                         
+ 45SC  G 7985        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.034                                                         
+ 45SC  G 8152         21                                                        
+ 45SC cG $|G{-|g}=0.007                                                         
+ 45SC  G 8516         44                                                        
+ 45SC cG $|G{-|g}=0.015                                                         
  45SC  L SP+1678.2   (3/2)-            5 EV      3                              
  45SC3 L WIDTHP=5 EV 3$WIDTHG=0.16 EV                                           
  45SCF L FLAG=L                                                                 
- 45SC  G 6189        100       D,E2                             0.018           
- 45SC  G 7590         28                                        0.005           
- 45SC  G 8152         33                                        0.006           
- 45SC  G 8516         17                                        0.003           
+ 45SC  G 6189        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.018                                                         
+ 45SC  G 7590         28                                                        
+ 45SC cG $|G{-|g}=0.005                                                         
+ 45SC  G 8152         33                                                        
+ 45SC cG $|G{-|g}=0.006                                                         
+ 45SC  G 8516         17                                                        
+ 45SC cG $|G{-|g}=0.003                                                         
  45SC  L SP+1682.2   (3/2)-            10 EV     5                              
  45SC3 L WIDTHP=10 EV 5$WIDTHG=0.11 EV                                          
  45SCF L FLAG=L                                                                 
- 45SC  G 7466         40       D,E2                             0.021           
- 45SC  G 7594         17                                        0.009           
- 45SC  G 7990        100       D,E2                             0.052           
+ 45SC  G 7466         40       D,E2                                             
+ 45SC cG $|G{-|g}=0.021                                                         
+ 45SC  G 7594         17                                                        
+ 45SC cG $|G{-|g}=0.009                                                         
+ 45SC  G 7990        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.052                                                         
  45SC  L SP+1692.5   (3/2)-            10 EV     5                              
  45SC3 L WIDTHP=10 EV 5$WIDTHG=0.32 EV                                          
  45SCF L FLAG=L                                                                 
- 45SC  G 7476         63       D,E2                             0.039           
- 45SC  G 7604        100       D,E2                             0.062           
- 45SC  G 7823         52       D,E2                             0.032           
- 45SC  G 8000         82       D,E2                             0.051           
- 45SC  G 8166         11                                        0.007           
- 45SC  G 8530         10                                        0.006           
+ 45SC  G 7476         63       D,E2                                             
+ 45SC cG $|G{-|g}=0.039                                                         
+ 45SC  G 7604        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.062                                                         
+ 45SC  G 7823         52       D,E2                                             
+ 45SC cG $|G{-|g}=0.032                                                         
+ 45SC  G 8000         82       D,E2                                             
+ 45SC cG $|G{-|g}=0.051                                                         
+ 45SC  G 8166         11                                                        
+ 45SC cG $|G{-|g}=0.007                                                         
+ 45SC  G 8530         10                                                        
+ 45SC cG $|G{-|g}=0.006                                                         
  45SC  L SP+1702.2   (1/2)-            10 EV     5                              
  45SC3 L WIDTHP=10 EV 5$WIDTHG=0.28 EV                                          
  45SCF L FLAG=M                                                                 
- 45SC  G 7485        100       D,E2                             0.031           
- 45SC  G 7613         35                                        0.011           
- 45SC  G 8176         19                                        0.006           
- 45SC  G 8540         45                                        0.014           
+ 45SC  G 7485        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.031                                                         
+ 45SC  G 7613         35                                                        
+ 45SC cG $|G{-|g}=0.011                                                         
+ 45SC  G 8176         19                                                        
+ 45SC cG $|G{-|g}=0.006                                                         
+ 45SC  G 8540         45                                                        
+ 45SC cG $|G{-|g}=0.014                                                         
  45SC  L SP+1730.3   1/2-              50 EV     10                             
  45SC3 L WIDTHP=50 EV 10$WIDTHG=0.13 EV                                         
  45SCF L FLAG=M                                                                 
- 45SC  G 7513        100       D,E2                             0.053           
- 45SC  G 7641         26                                        0.014           
- 45SC  G 8567         23                                        0.012           
+ 45SC  G 7513        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.053                                                         
+ 45SC  G 7641         26                                                        
+ 45SC cG $|G{-|g}=0.014                                                         
+ 45SC  G 8567         23                                                        
+ 45SC cG $|G{-|g}=0.012                                                         
  45SC  L SP+1741.8   (1/2)-            15 EV     5                              
  45SC3 L WIDTHP=15 EV 5$WIDTHG=0.12 EV                                          
  45SCF L FLAG=M                                                                 
- 45SC  G 7524         60       D,E2                             0.018           
- 45SC  G 7652        100       D,E2                             0.030           
- 45SC  G 8215         91                                        0.011           
- 45SC  G 8579         91                                        0.012           
+ 45SC  G 7524         60       D,E2                                             
+ 45SC cG $|G{-|g}=0.018                                                         
+ 45SC  G 7652        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.030                                                         
+ 45SC  G 8215         91                                                        
+ 45SC cG $|G{-|g}=0.011                                                         
+ 45SC  G 8579         91                                                        
+ 45SC cG $|G{-|g}=0.012                                                         
  45SC  L SP+1757                                                                
  45SC  G 7633         50                                                        
  45SCF G FLAG=FG                                                                
@@ -4855,237 +4916,347 @@
  45SC  L SP+1767.1   1/2-              40 EV     10                             
  45SC3 L WIDTHP=40 EV 10$WIDTHG=0.37 EV                                         
  45SCF L FLAG=M                                                                 
- 45SC  G 7313         12       D,E2                             0.015           
- 45SC  G 8239        100       D,E2                             0.125           
- 45SC  G 8603         36       D,E2                             0.045           
+ 45SC  G 7313         12       D,E2                                             
+ 45SC cG $|G{-|g}=0.015                                                         
+ 45SC  G 8239        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.125                                                         
+ 45SC  G 8603         36       D,E2                                             
+ 45SC cG $|G{-|g}=0.045                                                         
  45SC  L SP+1810.1   (1/2)-            26 EV     7                              
  45SC3 L WIDTHP=25 EV 7$WIDTHG=0.79 EV                                          
  45SCF L FLAG=M                                                                 
- 45SC  G 7591         38       D,E2                             0.022           
- 45SC  G 7719        100       D,E2                             0.058           
+ 45SC  G 7591         38       D,E2                                             
+ 45SC cG $|G{-|g}=0.022                                                         
+ 45SC  G 7719        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.058                                                         
  45SC  L SP+1817.0   (1/2)-             5 EV     3                              
  45SC3 L WIDTHP=5 EV 3$WIDTHG=0.23 EV                                           
  45SC cL $|G{-p'}=0.003 eV                                                      
  45SCF L FLAG=M                                                                 
- 45SC  G 7725         10                                        0.006           
- 45SC  G 8288         22                                        0.013           
- 45SC  G 8652        100       D,E2                             0.059           
+ 45SC  G 7725         10                                                        
+ 45SC cG $|G{-|g}=0.006                                                         
+ 45SC  G 8288         22                                                        
+ 45SC cG $|G{-|g}=0.013                                                         
+ 45SC  G 8652        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.059                                                         
  45SC  L SP+1826.8   (1/2)-            15 EV     5                              
  45SC3 L WIDTHP=15 EV 5$WIDTHG=0.19 EV                                          
  45SCF L FLAG=M                                                                 
- 45SC  G 7371         43       D,E2                             0.018           
- 45SC  G 7607         79       D,E2                             0.033           
- 45SC  G 7735        100       D,E2                             0.042           
- 45SC  G 8298         33                                        0.014           
- 45SC  G 8662         64                                        0.027           
+ 45SC  G 7371         43       D,E2                                             
+ 45SC cG $|G{-|g}=0.018                                                         
+ 45SC  G 7607         79       D,E2                                             
+ 45SC cG $|G{-|g}=0.033                                                         
+ 45SC  G 7735        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.042                                                         
+ 45SC  G 8298         33                                                        
+ 45SC cG $|G{-|g}=0.014                                                         
+ 45SC  G 8662         64                                                        
+ 45SC cG $|G{-|g}=0.027                                                         
  45SC  L SP+1849.2   1/2-              36 EV     7                              
  45SC3 L WIDTHP=35 EV 7$WIDTHG=0.51 EV                                          
  45SC cL $|G{-p'}=0.002 eV                                                      
  45SCF L FLAG=M                                                                 
- 45SC  G 7629        100       D,E2                             0.137           
- 45SC  G 7757         13       D,E2                             0.018           
- 45SC  G 8319         31       D,E2                             0.042           
- 45SC  G 8684         61       D,E2                             0.084           
+ 45SC  G 7629        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.137                                                         
+ 45SC  G 7757         13       D,E2                                             
+ 45SC cG $|G{-|g}=0.018                                                         
+ 45SC  G 8319         31       D,E2                                             
+ 45SC cG $|G{-|g}=0.042                                                         
+ 45SC  G 8684         61       D,E2                                             
+ 45SC cG $|G{-|g}=0.084                                                         
  45SC  L SP+1864.8   (1/2)-            15 EV     5                              
  45SC3 L WIDTHP=15 EV 5$WIDTHG=0.46 EV                                          
  45SC cL $|G{-p'}=0.003 eV                                                      
  45SCF L FLAG=M                                                                 
- 45SC  G 7408        100       D,E2                             0.099           
- 45SC  G 7772         33       D,E2                             0.033           
- 45SC  G 8335         27       D,E2                             0.027           
- 45SC  G 8699         32       D,E2                             0.032           
+ 45SC  G 7408        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.099                                                         
+ 45SC  G 7772         33       D,E2                                             
+ 45SC cG $|G{-|g}=0.033                                                         
+ 45SC  G 8335         27       D,E2                                             
+ 45SC cG $|G{-|g}=0.027                                                         
+ 45SC  G 8699         32       D,E2                                             
+ 45SC cG $|G{-|g}=0.032                                                         
  45SC  L SP+1869.3   (1/2)-            26 EV     7                              
  45SC3 L WIDTHP=25 EV 7$WIDTHG=0.85 EV                                          
  45SC cL $|G{-p'}=0.005 eV                                                      
  45SCF L FLAG=M                                                                 
- 45SC  G 7777         22       D,E2                             0.051           
- 45SC  G 8339         26       D,E2                             0.062           
- 45SC  G 8703        100       D,E2                             0.237           
+ 45SC  G 7777         22       D,E2                                             
+ 45SC cG $|G{-|g}=0.051                                                         
+ 45SC  G 8339         26       D,E2                                             
+ 45SC cG $|G{-|g}=0.062                                                         
+ 45SC  G 8703        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.237                                                         
  45SC  L SP+1889.2   1/2-              60 EV     10                             
  45SC3 L WIDTHP=60 EV 10$WIDTHG=0.33 EV                                         
  45SCF L FLAG=M                                                                 
- 45SC  G 7432        100       D,E2                             0.056           
- 45SC  G 7668         30       D,E2                             0.017           
- 45SC  G 7796         46       D,E2                             0.026           
- 45SC  G 8359         48       D,E2                             0.027           
- 45SC  G 8723         30                                        0.017           
+ 45SC  G 7432        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.056                                                         
+ 45SC  G 7668         30       D,E2                                             
+ 45SC cG $|G{-|g}=0.017                                                         
+ 45SC  G 7796         46       D,E2                                             
+ 45SC cG $|G{-|g}=0.026                                                         
+ 45SC  G 8359         48       D,E2                                             
+ 45SC cG $|G{-|g}=0.027                                                         
+ 45SC  G 8723         30                                                        
+ 45SC cG $|G{-|g}=0.017                                                         
  45SC  L SP+1903.2   (1/2)-             11 EV    5                              
  45SC3 L WIDTHP=10 EV 5$WIDTHG=0.91 EV                                          
  45SC cL $|G{-p'}=0.009 eV                                                      
  45SCF L FLAG=M                                                                 
- 45SC  G 7446          5       D,E2                             0.034           
- 45SC  G 7810          8       D,E2                             0.058           
- 45SC  G 8736        100       D,E2                             0.706           
+ 45SC  G 7446          5       D,E2                                             
+ 45SC cG $|G{-|g}=0.034                                                         
+ 45SC  G 7810          8       D,E2                                             
+ 45SC cG $|G{-|g}=0.058                                                         
+ 45SC  G 8736        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.706                                                         
  45SC  L SP+1908.6   1/2-              100 EV    15                             
  45SC3 L WIDTHP=100 EV 15$WIDTHG=0.28 EV                                        
  45SC cL $|G{-p'}=0.006 eV                                                      
  45SCF L FLAG=NO                                                                
- 45SC  G 7687         16       D,E2                             0.026           
- 45SC  G 7815          5                                        0.008           
- 45SC  G 8377          9                                        0.014           
- 45SC  G 8742        100       D,E2                             0.164           
+ 45SC  G 7687         16       D,E2                                             
+ 45SC cG $|G{-|g}=0.026                                                         
+ 45SC  G 7815          5                                                        
+ 45SC cG $|G{-|g}=0.008                                                         
+ 45SC  G 8377          9                                                        
+ 45SC cG $|G{-|g}=0.014                                                         
+ 45SC  G 8742        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.164                                                         
  45SC  L SP+1920.7   1/2-               52 EV    10                             
  45SC3 L WIDTHP=50 EV 10$WIDTHG=1.61 EV                                         
  45SC cL $|G{-p'}=0.021 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7462        100       D,E2                             0.319           
- 45SC  G 7699         28       D,E2                             0.089           
- 45SC  G 7827         91       D,E2                             0.290           
- 45SC  G 8389         56       D,E2                             0.179           
- 45SC  G 8753         34       D,E2                             0.108           
+ 45SC  G 7462        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.319                                                         
+ 45SC  G 7699         28       D,E2                                             
+ 45SC cG $|G{-|g}=0.089                                                         
+ 45SC  G 7827         91       D,E2                                             
+ 45SC cG $|G{-|g}=0.290                                                         
+ 45SC  G 8389         56       D,E2                                             
+ 45SC cG $|G{-|g}=0.179                                                         
+ 45SC  G 8753         34       D,E2                                             
+ 45SC cG $|G{-|g}=0.108                                                         
  45SC  L SP+1949.3   1/2-               76 EV    15                             
  45SC3 L WIDTHP=75 EV 15$WIDTHG=0.56 EV                                         
  45SC cL $|G{-p'}=0.042 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7491        100       D,E2                             0.345           
- 45SC  G 7727         11       D,E2                             0.037           
- 45SC  G 7855          4                                        0.013           
- 45SC  G 8417          3                                        0.012           
- 45SC  G 8781          2                                        0.007           
+ 45SC  G 7491        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.345                                                         
+ 45SC  G 7727         11       D,E2                                             
+ 45SC cG $|G{-|g}=0.037                                                         
+ 45SC  G 7855          4                                                        
+ 45SC cG $|G{-|g}=0.013                                                         
+ 45SC  G 8417          3                                                        
+ 45SC cG $|G{-|g}=0.012                                                         
+ 45SC  G 8781          2                                                        
+ 45SC cG $|G{-|g}=0.007                                                         
  45SC  L SP+1962.3   1/2-               35 EV    7                              
  45SC3 L WIDTHP=35 EV 7$WIDTHG=0.32 EV                                          
  45SC cL $|G{-p'}=0.008 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7503        100       D,E2                             0.120           
- 45SC  G 7867         22       D,E2                             0.026           
- 45SC  G 8794         42       D,E2                             0.051           
+ 45SC  G 7503        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.120                                                         
+ 45SC  G 7867         22       D,E2                                             
+ 45SC cG $|G{-|g}=0.026                                                         
+ 45SC  G 8794         42       D,E2                                             
+ 45SC cG $|G{-|g}=0.051                                                         
  45SC  L SP+1968.8   (1/2)-            21 EV     5                              
  45SC3 L WIDTHP=20 EV 5$WIDTHG=1.38 EV                                          
  45SC cL $|G{-p'}=0.004 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 8800        100       D,E2                             0.805           
+ 45SC  G 8800        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.805                                                         
  45SC  L SP+1979.9   (1/2)-            11 EV     5                              
  45SC3 L WIDTHP=10 EV 5$WIDTHG=0.52 EV                                          
  45SC cL $|G{-p'}=0.038 eV                                                      
  45SCF L FLAG=NO                                                                
- 45SC  G 7521        100       D,E2                             0.067           
- 45SC  G 7757         96       D,E2                             0.064           
- 45SC  G 7885         46       D,E2                             0.031           
- 45SC  G 8447         40       D,E2                             0.027           
- 45SC  G 8811         79       D,E2                             0.053           
+ 45SC  G 7521        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.067                                                         
+ 45SC  G 7757         96       D,E2                                             
+ 45SC cG $|G{-|g}=0.064                                                         
+ 45SC  G 7885         46       D,E2                                             
+ 45SC cG $|G{-|g}=0.031                                                         
+ 45SC  G 8447         40       D,E2                                             
+ 45SC cG $|G{-|g}=0.027                                                         
+ 45SC  G 8811         79       D,E2                                             
+ 45SC cG $|G{-|g}=0.053                                                         
  45SC  L SP+1993.7   1/2-              400 EV    40                             
  45SC3 L WIDTHP=400 EV 40$WIDTHG=0.29 EV                                        
  45SC cL $|G{-p'}=0.018 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7898        100       D,E2                             0.209           
- 45SC  G 8825         18       D,E2                             0.037           
+ 45SC  G 7898        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.209                                                         
+ 45SC  G 8825         18       D,E2                                             
+ 45SC cG $|G{-|g}=0.037                                                         
  45SC  L SP+2000.6   1/2-               35 EV    7                              
  45SC3 L WIDTHP=35 EV 7$WIDTHG=0.10 EV                                          
  45SC cL $|G{-p'}=0.005 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 8467         46                                        0.006           
- 45SC  G 8832        100                                        0.013           
+ 45SC  G 8467         46                                                        
+ 45SC cG $|G{-|g}=0.006                                                         
+ 45SC  G 8832        100                                                        
+ 45SC cG $|G{-|g}=0.013                                                         
  45SC  L SP+2019.4   1/2-              175 EV    20                             
  45SC3 L WIDTHP=175 EV 20$WIDTHG=0.28 EV                                        
  45SC cL $|G{-p'}=0.010 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7559        100       D,E2                             0.065           
- 45SC  G 7795         48       D,E2                             0.031           
- 45SC  G 8486         91       D,E2                             0.059           
- 45SC  G 8850         57       D,E2                             0.037           
+ 45SC  G 7559        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.065                                                         
+ 45SC  G 7795         48       D,E2                                             
+ 45SC cG $|G{-|g}=0.031                                                         
+ 45SC  G 8486         91       D,E2                                             
+ 45SC cG $|G{-|g}=0.059                                                         
+ 45SC  G 8850         57       D,E2                                             
+ 45SC cG $|G{-|g}=0.037                                                         
  45SC  L SP+2027.3   1/2-              241 EV    25                             
  45SC3 L WIDTHP=241 EV 25$WIDTHG=0.40 EV                                        
  45SC cL $|G{-p'}=0.099 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7567        100       D,E2                             0.115           
- 45SC  G 7803         30       D,E2                             0.035           
- 45SC  G 7932         65       D,E2                             0.075           
- 45SC  G 8494         64       D,E2                             0.074           
- 45SC  G 8858         16                                        0.018           
+ 45SC  G 7567        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.115                                                         
+ 45SC  G 7803         30       D,E2                                             
+ 45SC cG $|G{-|g}=0.035                                                         
+ 45SC  G 7932         65       D,E2                                             
+ 45SC cG $|G{-|g}=0.075                                                         
+ 45SC  G 8494         64       D,E2                                             
+ 45SC cG $|G{-|g}=0.074                                                         
+ 45SC  G 8858         16                                                        
+ 45SC cG $|G{-|g}=0.018                                                         
  45SC  L SP+2042.8   1/2-               54 EV    10                             
  45SC3 L WIDTHP=53 EV 10$WIDTHG=0.50 EV                                         
  45SC cL $|G{-p'}=0.267 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7582         14       D,E2                             0.024           
- 45SC  G 8873        100       D,E2                             0.167           
+ 45SC  G 7582         14       D,E2                                             
+ 45SC cG $|G{-|g}=0.024                                                         
+ 45SC  G 8873        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.167                                                         
  45SC  L SP+2045.6   1/2-              351 EV    35                             
  45SC3 L WIDTHP=350 EV 25$WIDTHG=0.31 EV                                        
  45SC cL $|G{-p'}=0.207 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7585        100       D,E2                             0.088           
- 45SC  G 7949         94       D,E2                             0.083           
- 45SC  G 8511         92       D,E2                             0.081           
- 45SC  G 8875         10                                        0.009           
+ 45SC  G 7585        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.088                                                         
+ 45SC  G 7949         94       D,E2                                             
+ 45SC cG $|G{-|g}=0.083                                                         
+ 45SC  G 8511         92       D,E2                                             
+ 45SC cG $|G{-|g}=0.081                                                         
+ 45SC  G 8875         10                                                        
+ 45SC cG $|G{-|g}=0.009                                                         
  45SC  L SP+2048.9   1/2-               64 EV    10                             
  45SC3 L WIDTHP=63 EV 10$WIDTHG=0.61 EV                                         
  45SC cL $|G{-p'}=0.180 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7588         12       D,E2                             0.016           
- 45SC  G 7824         50       D,E2                             0.070           
- 45SC  G 7952         38       D,E2                             0.053           
- 45SC  G 8515        100       D,E2                             0.139           
- 45SC  G 8879         45       D,E2                             0.062           
+ 45SC  G 7588         12       D,E2                                             
+ 45SC cG $|G{-|g}=0.016                                                         
+ 45SC  G 7824         50       D,E2                                             
+ 45SC cG $|G{-|g}=0.070                                                         
+ 45SC  G 7952         38       D,E2                                             
+ 45SC cG $|G{-|g}=0.053                                                         
+ 45SC  G 8515        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.139                                                         
+ 45SC  G 8879         45       D,E2                                             
+ 45SC cG $|G{-|g}=0.062                                                         
  45SC  L SP+2065.8   1/2-              243 EV    25                             
  45SC3 L WIDTHP=242 EV 25$WIDTHG=0.75 EV                                        
  45SC cL $|G{-p'}=0.568 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7841         12       D,E2                             0.038           
- 45SC  G 8531        100       D,E2                             0.309           
- 45SC  G 8895         14       D,E2                             0.042           
+ 45SC  G 7841         12       D,E2                                             
+ 45SC cG $|G{-|g}=0.038                                                         
+ 45SC  G 8531        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.309                                                         
+ 45SC  G 8895         14       D,E2                                             
+ 45SC cG $|G{-|g}=0.042                                                         
  45SC  L SP+2075.0   1/2-               36 EV    7                              
  45SC3 L WIDTHP=35 EV 7$WIDTHG=0.86 EV                                          
  45SC cL $|G{-p'}=0.068 eV                                                      
  45SCF L FLAG=NO                                                                
- 45SC  G 7613         17       D,E2                             0.079           
- 45SC  G 7978         11       D,E2                             0.049           
- 45SC  G 8540          7       D,E2                             0.033           
- 45SC  G 8904        100       D,E2                             0.454           
+ 45SC  G 7613         17       D,E2                                             
+ 45SC cG $|G{-|g}=0.079                                                         
+ 45SC  G 7978         11       D,E2                                             
+ 45SC cG $|G{-|g}=0.049                                                         
+ 45SC  G 8540          7       D,E2                                             
+ 45SC cG $|G{-|g}=0.033                                                         
+ 45SC  G 8904        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.454                                                         
  45SC  L SP+2093.2   1/2-               64 EV    10                             
  45SC3 L WIDTHP=63 EV 10$WIDTHG=0.61 EV                                         
  45SC cL $|G{-p'}=0.082 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7631         39       D,E2                             0.028           
- 45SC  G 7995        100       D,E2                             0.072           
- 45SC  G 8922          7                                        0.005           
+ 45SC  G 7631         39       D,E2                                             
+ 45SC cG $|G{-|g}=0.028                                                         
+ 45SC  G 7995        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.072                                                         
+ 45SC  G 8922          7                                                        
+ 45SC cG $|G{-|g}=0.005                                                         
  45SC  L SP+2106.2   (1/2)-             20 EV    5                              
  45SC3 L WIDTHP=19 EV 5$WIDTHG=0.55 EV                                          
  45SC cL $|G{-p'}=0.150 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7644        100       D,E2                             0.307           
- 45SC  G 8571          3                                        0.009           
- 45SC  G 8935         13       D,E2                             0.040           
+ 45SC  G 7644        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.307                                                         
+ 45SC  G 8571          3                                                        
+ 45SC cG $|G{-|g}=0.009                                                         
+ 45SC  G 8935         13       D,E2                                             
+ 45SC cG $|G{-|g}=0.040                                                         
  45SC  L SP+2107.4   (1/2)-             16 EV    5                              
  45SC3 L WIDTHP=15 EV 5$WIDTHG=0.61 EV                                          
  45SC cL $|G{-p'}=0.220 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7645         92       D,E2                             0.023           
- 45SC  G 7881         68       D,E2                             0.017           
- 45SC  G 8572        100       D,E2                             0.025           
- 45SC  G 8936         52                                        0.013           
+ 45SC  G 7645         92       D,E2                                             
+ 45SC cG $|G{-|g}=0.023                                                         
+ 45SC  G 7881         68       D,E2                                             
+ 45SC cG $|G{-|g}=0.017                                                         
+ 45SC  G 8572        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.025                                                         
+ 45SC  G 8936         52                                                        
+ 45SC cG $|G{-|g}=0.013                                                         
  45SC  L SP+2120.0   1/2-               60 EV    10                             
  45SC3 L WIDTHP=60 EV 10$WIDTHG=0.29 EV                                         
  45SC cL $|G{-p'}=0.066 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 8584         35       D,E2                             0.064           
- 45SC  G 8948        100       D,E2                             0.183           
+ 45SC  G 8584         35       D,E2                                             
+ 45SC cG $|G{-|g}=0.064                                                         
+ 45SC  G 8948        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.183                                                         
  45SC  L SP+2124.2   1/2-               31 EV    7                              
  45SC3 L WIDTHP=30 EV 7$WIDTHG=0.81 EV                                          
  45SC cL $|G{-p'}=0.061 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 8026         58       D,E2                             0.106           
- 45SC  G 8588          9                                        0.017           
- 45SC  G 8952        100       D,E2                             0.183           
+ 45SC  G 8026         58       D,E2                                             
+ 45SC cG $|G{-|g}=0.106                                                         
+ 45SC  G 8588          9                                                        
+ 45SC cG $|G{-|g}=0.017                                                         
+ 45SC  G 8952        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.183                                                         
  45SC  L SP+2141.8   1/2-               49 EV    10                             
  45SC3 L WIDTHP=48 EV 10$WIDTHG=0.55 EV                                         
  45SC cL $|G{-p'}=0.016 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7679         19       D,E2                             0.043           
- 45SC  G 7915         14       D,E2                             0.033           
- 45SC  G 8043         51       D,E2                             0.117           
- 45SC  G 8605        100       D,E2                             0.230           
+ 45SC  G 7679         19       D,E2                                             
+ 45SC cG $|G{-|g}=0.043                                                         
+ 45SC  G 7915         14       D,E2                                             
+ 45SC cG $|G{-|g}=0.033                                                         
+ 45SC  G 8043         51       D,E2                                             
+ 45SC cG $|G{-|g}=0.117                                                         
+ 45SC  G 8605        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.230                                                         
  45SC  L SP+2155.9   1/2-               40 EV    10                             
  45SC3 L WIDTHP=40 EV 10$WIDTHG=0.26 EV                                         
  45SC cL $|G{-p'}=0.024 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 7693         20       D,E2                             0.025           
- 45SC  G 8057        100       D,E2                             0.123           
- 45SC  G 8984         22                                        0.027           
+ 45SC  G 7693         20       D,E2                                             
+ 45SC cG $|G{-|g}=0.025                                                         
+ 45SC  G 8057        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.123                                                         
+ 45SC  G 8984         22                                                        
+ 45SC cG $|G{-|g}=0.027                                                         
  45SC  L SP+2177.1   (1/2)-             12 EV    5                              
  45SC3 L WIDTHP=11 EV 5$WIDTHG=0.38 EV                                          
  45SC cL $|G{-p'}=0.165 eV                                                      
  45SCF L FLAG=N                                                                 
- 45SC  G 8077         11                                        0.013           
- 45SC  G 9004        100       D,E2                             0.120           
+ 45SC  G 8077         11                                                        
+ 45SC cG $|G{-|g}=0.013                                                         
+ 45SC  G 9004        100       D,E2                                             
+ 45SC cG $|G{-|g}=0.120                                                         
                                                                                 
  45SC    44CA(3HE,D),(POL 3HE,D)       1985HA08,1966SC17         08NDS    200802
  45SC  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
@@ -5604,7 +5775,6 @@
  45SC cG RI,E(B)   From 1980Bu08, except as noted. Relative photon branching    
  45SC2cG ratio from each state                                                  
  45SC cG M,MR      From |a(exp) and |a(K)exp, except as noted.                  
- 45SC CG CC$LABEL=ECC                                                           
  45SC cG CC        From 1970Bl02, except as noted. Renormalized by evaluator    
  45SC cG RI(D)     From 1970Bl02                                                
  45SC cG RI(E)     From 1974Ru02                                                
@@ -5689,12 +5859,14 @@
  45SC3 G EKC=413 37 (1966Jo04)                                                  
  45SC  L 376.59    19 3/2-                                                      
  45SCF L FLAG=BD                                                                
- 45SC  G 364.35    33 100       (E1(+M2))-0.01   8     5.09E-4                  
+ 45SC  G 364.35    33 100       (E1(+M2))-0.01   8                              
+ 45SC cG $|a(exp)=5.09|*10{+-4}                                                 
  45SC cG M,CC      from the adopted |g's. Assumed by the evaluator to normalize 
  45SC2cG |a. 1970Bl02 used |a=0.00045                                           
  45SC3 G EKC=5.3E-4 14                                                          
  45SCF G FLAG=D                                                                 
- 45SC  G 376.94    49   8.8  4  E2                     2.7E-4 7                 
+ 45SC  G 376.94    49   8.8  4  E2                                              
+ 45SC cG $|a(exp)=2.7|*10{+-4} {I7}                                             
  45SC3 G EKC AP 0.002                                                           
  45SC cG EKC$not corrected for anisotropy.                                      
  45SCF G FLAG=D                                                                 
@@ -5705,10 +5877,12 @@
  45SCF L FLAG=A                                                                 
  45SC  G 166.0     7    1.0  LE                                                ?
  45SCF G FLAG=A                                                                 
- 45SC  G 530.66    17 100       M1(+E2)  -0.04   +4-51 3.1E-4 6              C  
+ 45SC  G 530.66    17 100       M1(+E2)  -0.04   +4-51                       C  
+ 45SC cG $|a(exp)=3.1|*10{+-4} {I6}                                             
  45SC3 G EKC=3.7E-4 9                                                           
  45SCF G FLAG=D                                                                 
- 45SC  G 543.09    23  72.0  15 E1                     1.6E-4 5              C  
+ 45SC  G 543.09    23  72.0  15 E1                                           C  
+ 45SC cG $|a(exp)=1.6|*10{+-4} {I5}                                             
  45SC3 G EKC=2.9E-4 10                                                          
  45SCF G FLAG=D                                                                 
  45SC  L 720.43    13 5/2-             193 FS    22                             
@@ -5727,7 +5901,8 @@
  45SCF G FLAG=A                                                                 
  45SC  L 974.54    11 7/2+             2.49 PS   35                             
  45SCF L FLAG=A                                                                 
- 45SC  G 431.71    23  17.6  10 M1+E2    1.12    18    8.1E-4 29             C  
+ 45SC  G 431.71    23  17.6  10 M1+E2    1.12    18                          C  
+ 45SC cG $|a(exp)=8.1|*10{+-4} {I29}                                            
  45SC  G 962.02    14  54.0  20                                                 
  45SC  G 974.39    14 100                                                       
  45SCF G FLAG=D                                                                 
@@ -5761,7 +5936,8 @@
  45SC  L 1433.85   19 9/2+             1.9 PS    13                             
  45SCF L FLAG=AI                                                                
  45SC  G 197.53    29   4                                                       
- 45SC  G 459.19    25  25                              9.9E-4 23                
+ 45SC  G 459.19    25  25                                                       
+ 45SC cG $|a(exp)=9.9|*10{+-4} {I23}                                            
  45SC  G 889.8     6  100                                                    C  
  45SC  G 1056.7    10   5.8  17                                                ?
  45SCF G FLAG=FG                                                                
@@ -6228,7 +6404,6 @@
  45SC3cL {+45}Sc. For the shell-model calculations all possible configurations  
  45SC4cL of transferred nucleons were used.                                     
  45SC cL J         From DWBA                                                    
- 45SC CL S$LABEL=SIGMA(EXP)/SIGMA(THEORY)                                       
  45SC cL S         First or only value is a zero-order calculation assuming     
  45SC2cL simple configurations (overall normalization of 2.46+7 for the g.s.).  
  45SC3cL Second value is a shell-model wave function calculation (overall       
@@ -6239,23 +6414,34 @@
  45SC2cL |s(exp)/|s(theory) could be brought into line with the other           
  45SC3cL values if 2p3/2 and 1f5/2 proton components were included in the wave  
  45SC4cL functions                                                              
- 45SC  L 0.0         7/2-                                       1.0,1.0         
+ 45SC  L 0.0         7/2-                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=1.0,1.0                                            
  45SCF L FLAG=A                                                                 
- 45SC  L 12          3/2+                                       0.7          M  
+ 45SC  L 12          3/2+                                                    M  
+ 45SC cL $|s(EXP)/|s(THEORY)=0.7                                                
  45SCF L FLAG=A                                                                 
- 45SC  L 940         1/2+                                       1.9             
- 45SC  L 1240        11/2-                                      1.6,0.3         
- 45SC  L 1780        5/2+                                       0.3             
+ 45SC  L 940         1/2+                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=1.9                                                
+ 45SC  L 1240        11/2-                                                      
+ 45SC cL $|s(EXP)/|s(THEORY)=1.6,0.3                                            
+ 45SC  L 1780        5/2+                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=0.3                                                
  45SC cL CONF      Not a pure d{-5/2} hole state                                
- 45SC  L 2090        15/2-                                      0.4,0.6         
- 45SC  L 2740        5/2-                                       (102),6.2       
+ 45SC  L 2090        15/2-                                                      
+ 45SC cL $|s(EXP)/|s(THEORY)=0.4,0.6                                            
+ 45SC  L 2740        5/2-                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=(102),6.2                                          
  45SCF L FLAG=B                                                                 
- 45SC  L 2950        5/2+                                       0.33            
- 45SC  L 3690        19/2-                                      1.1,0.7         
+ 45SC  L 2950        5/2+                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=0.33                                               
+ 45SC  L 3690        19/2-                                                      
+ 45SC cL $|s(EXP)/|s(THEORY)=1.1,0.7                                            
  45SCF L FLAG=A                                                                 
- 45SC  L 3710        3/2-                                       5.5,2.1         
+ 45SC  L 3710        3/2-                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=5.5,2.1                                            
  45SCF L FLAG=AB                                                                
- 45SC  L 6680        7/2-                                       1.4             
+ 45SC  L 6680        7/2-                                                       
+ 45SC cL $|s(EXP)/|s(THEORY)=1.4                                                
  45SC cL           IAS({+45}Ca g.s.)                                            
                                                                                 
  45SC    48TI(POL P,A) E=79.2 MEV      1981BO37                  08NDS    200802
