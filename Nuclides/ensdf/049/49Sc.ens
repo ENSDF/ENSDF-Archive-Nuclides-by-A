@@ -125,8 +125,8 @@
  49SCF L FLAG=A                                                                 
  49SC  G 712.6       0.01                                                       
  49SCF G FLAG=BD                                                                
- 49SC  G 856.1     5 0.16    1 (E1+(M2))                                        
- 49SC3 G MR LE 0.082 3$BE1W=2.3E-5 15                                           
+ 49SC  G 856.1     5 0.16    1 (E1+(M2)) 0.082   LE                             
+ 49SC3 G BE1W=2.3E-5 15                                                         
  49SCF G FLAG=BDEG                                                              
  49SCS G CC=0.00016 10$KC=0.00014 9$LC=1.3E-5 8$MC=1.6E-6 10                    
  49SCS G NC+=9.E-8 6                                                            
@@ -222,7 +222,7 @@
  49SC  G 976.7       1.25    40                                                 
  49SCF G FLAG=BD                                                                
  49SC  G 1408.9    2 100.0   17D+Q                                              
- 49SC4 G MR GT -1.8 LT 0.0                                                      
+ 49SC cG $-1.8<|d<0.0                                                           
  49SC cG M,MR      from |g|g(|q) in |b{+-} decay                                
  49SCF G FLAG=BD                                                                
  49SC  G 2264.7      7.0     12                                                 
@@ -660,52 +660,52 @@
  49SC  G 4333.1    5 44.4    14 D+Q                                             
  49SCF G FL=7228.8                                                              
  49SC  G 4370.2      41      8  D+Q                                             
- 49SC4 G WIDTH=0.23 EV 7                                                        
+ 49SC4 G WIDTHG=0.23 EV 7                                                       
  49SC  G 4500.7    5 55      7  D+Q                                             
  49SCF G FL=7062.5                                                              
- 49SC4 G WIDTH=0.45 EV 14                                                       
+ 49SC4 G WIDTHG=0.45 EV 14                                                      
  49SC  G 4577.8    5 100     9  D+Q                                             
- 49SC4 G WIDTH=0.70 EV 21                                                       
+ 49SC4 G WIDTHG=0.70 EV 21                                                      
  49SC  G 4835.2      72      10 D+Q                                             
- 49SC4 G WIDTH=0.66 EV 20                                                       
+ 49SC4 G WIDTHG=0.66 EV 20                                                      
  49SCF G FL=6728                                                                
  49SC  G 5059.1    5 90      10 D+Q                                             
- 49SC4 G WIDTH=0.63 EV 19                                                       
+ 49SC4 G WIDTHG=0.63 EV 19                                                      
  49SCF G FL=6504.5                                                              
- 49SC  G 5147.7    5 48      8 E2(+M3)                                          
- 49SC3 G MR LE 0.001534 13$BE2W=16.109 18$WIDTHG=0.50 EV 15                     
+ 49SC  G 5147.7    5 48      8 E2(+M3)   0.001534LE                             
+ 49SC3 G BE2W=16.109 18$WIDTHG=0.50 EV 15                                       
  49SCF G FLAG=G                                                                 
  49SCS G CC=0.0012 3$KC=6.6E-6 16$LC=5.7E-7 14$MC=7.1E-8 17                     
  49SCS G NC+=0.0012 3                                                           
  49SCS G NC=4.0E-9 10$IPC=0.0012 3                                              
  49SC  G 5257.2      11      6  D+Q                                             
- 49SC4 G WIDTH=0.27 EV 8                                                        
+ 49SC4 G WIDTHG=0.27 EV 8                                                       
  49SC  G 6824.8      30      5  D+Q                                             
- 49SC4 G WIDTH=0.14 EV 5                                                        
+ 49SC4 G WIDTHG=0.14 EV 5                                                       
  49SC  G 7491.2      43      5  D+Q                                             
- 49SC4 G WIDTH=0.21 EV 7                                                        
+ 49SC4 G WIDTHG=0.21 EV 7                                                       
  49SCF G FL=4072.04                                                             
- 49SC  G 7572.2      24      7 (E1(+M2))                                        
- 49SC3 G MR LE 0.276 3$BE1W=0.000169 5$WIDTH=0.069 EV 21                        
+ 49SC  G 7572.2      24      7 (E1(+M2)) 0.276   LE                             
+ 49SC3 G BE1W=0.000169 5$WIDTHG=0.069 EV 21                                     
  49SCF G FLAG=EG                                                                
  49SC  G 7754.4      24      10 E2(+M3)                                         
  49SC cG MR        -1.75|<MR|<+0.09 from |g(|q) in (p,X|g) IAR: {+49}Ca g.s.    
  49SC2cG |d<0.278 {I11} from comparison to RUL                                  
- 49SC3 G BE2W=0.308 12$WIDTH=0.077 EV 23                                        
+ 49SC3 G BE2W=0.308 12$WIDTHG=0.077 EV 23                                       
  49SC  G 8041.5      10      4  D+Q                                             
- 49SC4 G WIDTH=0.025 EV 8                                                       
+ 49SC4 G WIDTHG=0.025 EV 8                                                      
  49SC  G 8478.7      5.9     27 D+Q                                             
- 49SC4 G WIDTH=0.014 EV 4                                                       
- 49SC  G 9191.4      9.8     27 (E1(+M2))                                       
+ 49SC4 G WIDTHG=0.014 EV 4                                                      
+ 49SC  G 9191.4      9.8     27 (E1(+M2))-0.20                                  
  49SC cG M         D(+Q) from |g(|q). |D|p=yes from level scheme                
- 49SC3 G MR=-0.20 +95-6$BE1W GT 5.025E-5 4 LT 7.851E-5 6$WIDTH=0.055 EV 17      
+ 49SC3 G DMR=+95-6$BE1W GT 5.025E-5 4 LT 7.851E-5 6$WIDTHG=0.055 EV 17          
  49SC  G 9334.6      13.7    13 (E1+M2)  +0.07   3                              
  49SC cG M         D+Q from |g(|q). |D|p=no from level scheme                   
- 49SCB G BE1W=0.00010 3$BM2W=0.026 24$WIDTH=0.073 EV 22                         
+ 49SCB G BE1W=0.00010 3$BM2W=0.026 24$WIDTHG=0.073 EV 22                        
  49SC  G 11563.2     20.9    20 (E2+M3)   +0.09   5                             
  49SC cG M         Q+O from |g(|q). |D|p=no from level scheme                   
  49SC cG MR        |d<0.068 {I10} from comparison to RUL                        
- 49SCB G BE2W=0.041 13$BM3W=17 +20-17$WIDTH=0.073 EV 22                         
+ 49SCB G BE2W=0.041 13$BM3W=17 +20-17$WIDTHG=0.073 EV 22                        
  49SC  L 11569     3 (3/2-)                                                     
  49SCX L XREF=DG(*)                                                             
  49SC cL           |G{-p}=50 eV {I50} or 70 eV {I70}; |G{-n}=50 eV {I50} or 100 
@@ -817,13 +817,13 @@
  49SCX L XREF=EG                                                                
  49SCF L FLAG=IJMN                                                              
  49SC  G 12478                  D,E2                                            
- 49SC3 G WIDTH GT 1.7 EV                                                        
+ 49SC3 G WIDTHG GT 1.7 EV                                                       
  49SCF G FLAG=J1                                                                
- 49SC  G 13191                  (E1(+M2))                                       
- 49SC4 G MR LE 0.236 8$WIDTH=1.4 EV 5$BE1W=0.000657 19                          
+ 49SC  G 13191                  (E1(+M2))0.236   LE                             
+ 49SC4 G WIDTHG=1.4 EV 5$BE1W=0.000657 19                                       
  49SCF G FLAG=EGJ1                                                              
  49SC  G 15563                  D,E2                                            
- 49SC3 G WIDTH=17 EV 5                                                          
+ 49SC3 G WIDTHG=17 EV 5                                                         
  49SCF G FLAG=J1                                                                
  49SC  L 15583     4                                                            
  49SCX L XREF=F                                                                 
@@ -840,8 +840,8 @@
  49SC cL J         L=4 in (d,n),({+3}He,d),(|a,t)... and (p,p). (p,p') to       
  49SC2cL {+48}Ca 4507, 3-, indicates pure |pp{-3/2}                             
  49SCF L FLAG=IJN                                                               
- 49SC  G 15622                 (E1(+M2))                                        
- 49SC3 G MR LE 0.092 +23-47$WIDTH=22 EV +22-11$BE1W=0.006 4                     
+ 49SC  G 15622                 (E1(+M2)) 0.092   LE                             
+ 49SC3 G WIDTHG=22 EV +22-11$BE1W=0.006 4                                       
  49SCF G FLAG=EGJ1                                                              
  49SC  L 15662     4                                                            
  49SCX L XREF=F                                                                 
@@ -953,7 +953,7 @@
  49SC  G 976.7       0.0075  24                                                 
  49SCF G FLAG=B                                                                 
  49SC  G 1408.9    2 0.599   10D+Q                                           C  
- 49SC3 G MR GT -1.8 LT 0.0                                                      
+ 49SC cG $-1.8<|d<0.0                                                           
  49SC cG MR        other values excluded by adopted J|p.                        
  49SC  G 2264.7      0.042   7                                                  
  49SCF G FLAG=B                                                                 
@@ -1207,7 +1207,8 @@
  49SC  G 7572.2      3.7     10                                                 
  49SC4 G WIDTHG=0.069 EV 21                                                     
  49SC  G 7754.4      3.7     15 E2(+M3)                                         
- 49SC4 G MR GE -1.75 LE +0.09$WIDTHG=0.077 EV 23                                
+ 49SC4 G WIDTHG=0.077 EV 23                                                     
+ 49SC cG $-1.75|<|d|<+0.09                                                      
  49SC cG MR        |d<0.0164 {I25} from comparison to RUL                       
  49SC  G 8041.5      1.5     6  D+Q                                             
  49SC cG MR        -0.01 {I+28-24} or +4 {I+115-2}                              
@@ -1215,8 +1216,8 @@
  49SC  G 8478.7      0.9     4  D+Q                                             
  49SC cG MR        -0.31 {I+11-13} or -6.0|<|d|<+17.6                           
  49SC4 G WIDTHG=0.014 EV 4                                                      
- 49SC  G 9191.4      1.5     4  D(+Q)                                           
- 49SC4 G MR=-0.20 +95-6$WIDTHG=0.055 EV 17                                      
+ 49SC  G 9191.4      1.5     4  D(+Q)    -0.20                                  
+ 49SC4 G DMR=+95-6$WIDTHG=0.055 EV 17                                           
  49SC cG MR        |d<0.55 {I11} from comparison to RUL (evaluator)             
  49SC  G 9334.6      2.1     2  D+Q      +0.07   3                              
  49SC4 G WIDTHG=0.064 EV 20                                                     
@@ -1286,7 +1287,6 @@
  49SC2cG excitation energies                                                    
  49SC PN                                                                    C5  
  49SC2PN WIDTHG, EV                                                             
- 49SC CG RI$LABEL=WIDTHG, EV                                                    
  49SC cG RI        From Breit-Wigner calculations                               
  49SC  L 0.          7/2-                                                       
  49SCF L FLAG=A                                                                 
@@ -1312,13 +1312,17 @@
  49SC  L SP+6058   5  5/2-             31 KEV    8     3         0.64     26    
  49SC cL           IAS({+49}Ca 4005)                                            
  49SCF L FLAG=BD                                                                
- 49SC  G 12478        1.7    GT                                                 
- 49SC  G 13191        1.4    5                                                  
- 49SC  G 15563        17     5                                                  
+ 49SC  G 12478                                                                  
+ 49SC cG $|G{-|g},=1.7 {IGT}                                                    
+ 49SC  G 13191                                                                  
+ 49SC cG $|G{-|g},=1.4 {I5}                                                     
+ 49SC  G 15563                                                                  
+ 49SC cG $|G{-|g},=17 {I5}                                                      
  49SC  L SP+6118   5  9/2+             18 KEV    5     4         0.32     13    
  49SC cL           IAS({+49}Ca 4024)                                            
  49SCF L FLAG=BD                                                                
- 49SC  G 15622        22                                                        
+ 49SC  G 15622                                                                  
+ 49SC cG $|G{-|g},=22                                                           
  49SC3 G DRI=+22-11                                                             
  49SC  L SP+6379   10 3/2+             19.8 KEV  20    2         0.005    2     
  49SC cL           IAS({+49}Ca 4279)                                            
