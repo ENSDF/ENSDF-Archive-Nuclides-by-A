@@ -1010,7 +1010,6 @@
 205TL  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 166, 1 (2020)$CUT=20-Apr-2020$         
 205TL c  E(|a)=51 MeV, pulsed beam; Detectors: Ge(Li); Measured: E|g, I|g, |g|g 
 205TLxc  coin                                                                   
-205TL CG TI$LABEL=IG delayed                                                    
 205TL cL E,T$From 1976BeXF. The level scheme is that of 1976BeXF, except that   
 205TL2cL the ordering of the 569.6|g and 740.3|g is reversed and the 157.38|g,  
 205TL3cL depopulating the 2550.6-keV level, is included in accordance with the  
@@ -1021,19 +1020,24 @@
 205TL PN                                                                     5  
 205TL  L 0            1/2+                                                      
 205TL  L      203.7 5 3/2+                                                      
-205TL  G 203.7     5   100                                       100            
+205TL  G 203.7     5   100                                                      
+205TL cG $I|g(delayed)=100                                                      
 205TL  L      923.7 7 7/2+                                                      
-205TL  G 720.0     5   123                                       81             
+205TL  G 720.0     5   123                                                      
+205TL cG $I|g(delayed)=81                                                       
 205TL  L     1429.9 9 9/2+                                                      
-205TL  G 506.2     5   102                                       126            
+205TL  G 506.2     5   102                                                      
+205TL cG $I|g(delayed)=126                                                      
 205TL  L 1484.1    10 11/2-                                                     
 205TL cL CONF$|p(h{-11/2}{+-1})                                                 
 205TL  G 54.2      5                                                            
 205TL  L 2053.7    12 15/2-                                                     
 205TL cL CONF$|p(s{-1/2}{+-1})~#|n(p{-1/2}{+-1},i{-13/2}{+-1})                  
-205TL  G 569.6     5 41                                          120            
+205TL  G 569.6     5 41                                                         
+205TL cG $I|g(delayed)=120                                                      
 205TL  L 2393.2    13 17/2-                                                     
-205TL  G 339.5     5   43                                        88             
+205TL  G 339.5     5   43                                                       
+205TL cG $I|g(delayed)=88                                                       
 205TL  L 2550.6    13 19/2-                                                     
 205TL cL CONF$|p(s{-1/2}{+-1})~#|n(f{-5/2}{+-1},i{-13/2}{+-1})                  
 205TL  G  157.38   10                                                           
@@ -1041,7 +1045,8 @@
 205TL2cG coincidence with 203.7|g                                               
 205TL  L 3290.9    14 25/2+             3 US      GE                         M1 
 205TL cL CONF$|p(h{-11/2}{+-1})~#|n(p{-1/2}{+-1},i{-13/2}{+-1})                 
-205TL  G 740.3     5 85                                          95             
+205TL  G 740.3     5 85                                                         
+205TL cG $I|g(delayed)=95                                                       
                                                                                 
 205TL    204HG(7LI,A2NG)               1977HAZJ,1977HEYT         20NDS    202006
 205TL  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 166, 1 (2020)$CUT=20-Apr-2020$         
@@ -1737,14 +1742,14 @@
 205TL cL E,J,L$From 1974Gl03, unless otherwise stated. Level energy values are  
 205TL2cL accurate within |+ 10 keV                                              
 205TL cL E(A)$Observed in {+208}Pb(p,|a) in 1974Gl03.                           
-205TL CL S$LABEL=G(L)                                                           
-205TL cL S$Reduced transition probability is defined as                         
+205TL cL $Reduced transition probability is defined as                          
 205TL2cL |g(L)=(2J{-i}+1)|*' (L+3){+2}|*' Z{+2}|*' |b{-L}{+2}/(4|p|*'           
 205TL3cL (2J{-f}+1)), where |b{-L} is the deformation parameter. See 1974Gl03   
 205TLxcL for details.                                                           
 205TL  L 0            1/2+                                                      
 205TL cL J$From adopted levels.                                                 
-205TL  L 203.7        3/2+                              2         8.5           
+205TL  L 203.7        3/2+                              2                       
+205TL cL $|g(L)=8.5                                                             
 205TL cL E$From 203.7|g to g.s..                                                
 205TL  G 203.7                   M1+E2    1.18   19     0.46   4                
 205TL cG M$From |a(K)exp=0.29 {I4}, |a(L)exp=0.132 {I6} and |a(M+...)exp=0.0397 
@@ -1753,12 +1758,18 @@
 205TL cG CC$From the measured |a(K)exp, |a(L)exp and |a(M+...)exp values in     
 205TL2cG 1982Gi11. This is an anomalous value, due to penetration effect, with a
 205TL3cG penetration parameter |l=13.1 {I27}.                                   
-205TL  L 622          5/2+                              2         8.6           
-205TL  L 924          7/2+,9/2+                         4         2.7           
-205TL  L 1140         3/2+,5/2+                         2         0.96          
-205TL  L 1340         3/2+,5/2+                         2         0.8           
-205TL  L 1431         7/2+,9/2+                         4         4.2           
-205TL  L 1480         11/2-                             GE 5      2.5           
+205TL  L 622          5/2+                              2                       
+205TL cL $|g(L)=8.6                                                             
+205TL  L 924          7/2+,9/2+                         4                       
+205TL cL $|g(L)=2.7                                                             
+205TL  L 1140         3/2+,5/2+                         2                       
+205TL cL $|g(L)=0.96                                                            
+205TL  L 1340         3/2+,5/2+                         2                       
+205TL cL $|g(L)=0.8                                                             
+205TL  L 1431         7/2+,9/2+                         4                       
+205TL cL $|g(L)=4.2                                                             
+205TL  L 1480         11/2-                             GE 5                    
+205TL cL $|g(L)=2.5                                                             
 205TL  L 1860                                                               A   
 205TL  L 1920                                                               A   
 205TL  L 2040                                                               A   
@@ -1766,18 +1777,27 @@
 205TL  L 2180                                                               A   
 205TL  L 2300                                                               A   
 205TL  L 2400                                                               A   
-205TL  L 2487         5/2-,7/2-                         3         5.7           
+205TL  L 2487         5/2-,7/2-                         3                       
+205TL cL $|g(L)=5.7                                                             
 205TL  L 2550                                                               A   
-205TL  L 2625         5/2-,7/2-                         3        14.7           
-205TL  L 2716         5/2-,7/2-                         3        13.0           
+205TL  L 2625         5/2-,7/2-                         3                       
+205TL cL $|g(L)=14.7                                                            
+205TL  L 2716         5/2-,7/2-                         3                       
+205TL cL $|g(L)=13.0                                                            
 205TL  L 2900                                                               A   
-205TL  L 2970        (5/2-,7/2-)                       (3)        0.75          
-205TL  L 3180        (5/2-,7/2-)                       (3)        1.5           
-205TL  L 3213         5/2-,7/2-                         3         3.3           
-205TL  L 3256         5/2-,7/2-                         3         5.2           
-205TL  L 3414        (9/2-,11/2-)                      GE 5       2.2           
+205TL  L 2970        (5/2-,7/2-)                       (3)                      
+205TL cL $|g(L)=0.75                                                            
+205TL  L 3180        (5/2-,7/2-)                       (3)                      
+205TL cL $|g(L)=1.5                                                             
+205TL  L 3213         5/2-,7/2-                         3                       
+205TL cL $|g(L)=3.3                                                             
+205TL  L 3256         5/2-,7/2-                         3                       
+205TL cL $|g(L)=5.2                                                             
+205TL  L 3414        (9/2-,11/2-)                      GE 5                     
+205TL cL $|g(L)=2.2                                                             
 205TL  L 3480                                                               A   
-205TL  L 3540        (9/2-,11/2-)                      GE 5       6.9           
+205TL  L 3540        (9/2-,11/2-)                      GE 5                     
+205TL cL $|g(L)=6.9                                                             
 205TL  L 3660                                                               A   
                                                                                 
 205TL    205TL(D,D')                   1971UN01                  20NDS    202006
