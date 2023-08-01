@@ -745,7 +745,7 @@
 189PTS G  NC=1.25 13$OC=0.205 20$PC=0.00575 12                                  
 189PT  L    88.334 25 3/2-                                                      
 189PT  G 42.75     5           M1+E2     0.14    2     18.7   14               ?
-189PT2 G L1:L2:L3=5.2:1.3:1                                                     
+189PT cG $L1:L2:L3=5.2:1.3:1                                                    
 189PTS G  LC=14.3 11$MC=3.4 3                                                   
 189PTS G  NC=0.84 7$OC=0.145 10$PC=0.00745 12                                   
 189PT  G 82.2      5           M1+E2     0.21    2     11.6   3                 
@@ -753,7 +753,8 @@
 189PTS G  KC=9.17 22$LC=1.88 7$MC=0.443 18                                      
 189PTS G  NC=0.109 5$OC=0.0191 7$PC=0.00107 3                                   
 189PT  G 88.41     3    10.3 16M1+E2     0.21    2     9.43                     
-189PT2 G L1:L2:L3=9.9:2.2:1$CEL1=158 20                                         
+189PT2 G CEL1=158 20                                                            
+189PT cG $L1:L2:L3=9.9:2.2:1                                                    
 189PTS G  KC=7.49 12$LC=1.49 4$MC=0.350 11                                      
 189PTS G  NC=0.086 3$OC=0.0152 4$PC=0.000870 14                                 
 189PT cG CC$other value: L1/L2=4.3 {I11}                                        
@@ -789,7 +790,8 @@
 189PT cG CC$from intensity balance through 237 level. Transition placed by      
 189PT2cG the evaluators on the basis of energy sums                             
 189PT  G 126.31    5      3.8 5M1+E2     0.54    9     3.08   10                
-189PT2 G EKC=1.2 5$K:L1:L2=12:4:1$CEL1=27 5                                     
+189PT2 G EKC=1.2 5$CEL1=27 5                                                    
+189PT cG $K:L1:L2=12:4:1                                                        
 189PTS G  KC=2.29 14$LC=0.60 4$MC=0.146 10                                      
 189PTS G  NC=0.0359 25$OC=0.0061 4$PC=0.000261 17                               
 189PT cG CC$other value: K/L1=5.6 {I18}                                         
@@ -887,7 +889,8 @@
 189PTS E EAV=879.0 98$CK=0.730 3$CL=0.1264 5$CM+=0.04021 17                     
 189PT  G 166.40    5 100      5E2                      0.684                    
 189PT cG           %I|g=59 {I3}, using the calculated normalization.            
-189PT2 G L1:L2:L3=35 10:115 25:60 20 $ EKC=0.19 5                               
+189PT2 G EKC=0.19 5                                                             
+189PT cG $L1:L2:L3=35 {I10}:115 {I25}:60 {I20}                                  
 189PTS G  KC=0.267 4$LC=0.314 5$MC=0.0805 12                                    
 189PTS G  NC=0.0197 3$OC=0.00310 5$PC=2.53E-5 4                                 
 189PT cG E$from 1970Fi16                                                        
