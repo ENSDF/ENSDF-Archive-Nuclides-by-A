@@ -1580,11 +1580,9 @@
 181OS cG E$From prompt low K |g-transitions (2003Cu03), except as noted.        
 181OS2cG E|g values from delayed transitions are listed in comments             
 181OS3cG if differ significantly.                                               
-181OS CG RI$LABEL=I|g(prompt)                                                   
 181OS cG RI$From prompt low K |g-transitions                                    
 181OS2cG relative to I|g(318.6)=1000 (2003Cu03).                                
 181OS cG M$From DCO values of 2003Cu03, unless otherwise as noted.              
-181OS CG TI$LABEL=I|g(delayed)                                                  
 181OS cG TI$From delayed |g-intensity relative to I|g(421.1)=100 (2003Cu03).    
 181OS cG E(D)$From delayed |g-ray measurements of 2003Cu03                      
 181OS cG E(K)$Transitions above the K=35/2-, T{-1/2}=24 ns state,               
@@ -1661,7 +1659,8 @@
 181OS3cL |n(7/2[514],9/2[624],1/2[521])|p(5/2[402],9/2[514],                    
 181OS4cL 1/2[541],11/2[505])                                                    
 181OS PN                                                                     5  
-181OS  G 226.0     3  18.4   10                                                 
+181OS  G 226.0     3                                                            
+181OS cG $I|g(prompt)=18.4 {I10}                                                
 181OS cG E$|g placed in K=41/2 band, above the K|p=35/2- isomer,                
 181OS2cG but not shown in the level scheme of high K isomer feeding and decay.  
 181OS  G 321.2                                                                  
@@ -1670,7 +1669,8 @@
 181OS  G 426.2                                                                  
 181OS cG E$Observed in 1995Ku14, assigned as deexciting the 23/2- state         
 181OS2cG of the |n7/2[514] band, but not observed in 2003Cu03                   
-181OS  G 467.2     3                                            6.2        7    
+181OS  G 467.2     3                                                            
+181OS cG $I|g(delayed)=6.2 {I7}                                                 
 181OS cG $From table of delayed transitions, placement shown                    
 181OS2cG as 31/2- to 27/2- in the 7/2[514] band;                                
 181OS3cG but no such transition in the low K level scheme                       
@@ -1678,297 +1678,453 @@
 181OS  L 0.0          1/2-                                                  E   
 181OS  L 48.7       3 7/2-                                                  A   
 181OS  L 93.90     10 3/2-                                                  e   
-181OS  G 93.9       1 20     3                                                  
+181OS  G 93.9       1                                                           
+181OS cG $I|g(prompt)=20 {I3}                                                   
 181OS  L 102.89    10 5/2-                                                  E   
-181OS  G 102.9     1  57.3   4  E2                       3.94  9.4        9 Q   
+181OS  G 102.9     1            E2                       3.94  9            Q   
+181OS cG $I|g(delayed)=.4 {I9}                                                  
+181OS cG $I|g(prompt)=57.3 {I4}                                                 
 181OSS G KC=0.780 24$LC=2.38 8$MC=0.605 19$NC+=0.182 6                          
 181OS  L 156.6      4 9/2+             262 NS    6                          d   
-181OS  G 107.8      3           D                               9.4        9    
+181OS  G 107.8      3           D                                               
+181OS cG $I|g(delayed)=9.4 {I9}                                                 
 181OS  L 172.2      3 9/2-                                                  a   
-181OS  G 123.7     1  291    9  D                               9.4        9    
+181OS  G 123.7     1            D                                               
+181OS cG $I|g(delayed)=9.4 {I9}                                                 
+181OS cG $I|g(prompt)=291 {I9}                                                  
 181OS  L 199.7      4 11/2+                                                 D   
-181OS  G 43.1      1  67.7   15 D                               9.4        9    
+181OS  G 43.1      1            D                                               
+181OS cG $I|g(delayed)=9.4 {I9}                                                 
+181OS cG $I|g(prompt)=67.7 {I15}                                                
 181OS cG M$DCO=0.68 {I8} from prompt transitions                                
 181OS  L 274.1      4 13/2+                                                 d   
-181OS  G 73.9      6  44.2   12 D                               21        10    
+181OS  G 73.9      6            D                                               
+181OS cG $I|g(delayed)=21 {I10}                                                 
+181OS cG $I|g(prompt)=44.2 {I12}                                                
 181OS cG M$DCO=0.60 {I4} from prompt transitions                                
-181OS  G 118.2     6  11.5   5  E2                       2.28   2.0        5Q   
+181OS  G 118.2     6            E2                       2.28               Q   
+181OS cG $I|g(delayed)=2.0 {I5}                                                 
+181OS cG $I|g(prompt)=11.5 {I5}                                                 
 181OSS G KC=0.607 19$LC=1.25 4$MC=0.319 10$NC+=0.096 3                          
 181OS  L 320.5      3 11/2-                                                 A   
-181OS  G 148.5     1  212    9  D                               8          6    
-181OS  G 271.8     1  6.7E2  6  E2                      0.125   50         4Q   
+181OS  G 148.5     1            D                                               
+181OS cG $I|g(delayed)=8 {I6}                                                   
+181OS cG $I|g(prompt)=212 {I9}                                                  
+181OS  G 271.8     1            E2                      0.125               Q   
+181OS cG $I|g(delayed)=50 {I4}                                                  
+181OS cG $I|g(prompt)=6.7E2 {I6}                                                
 181OSS G KC=0.0768 23$LC=0.0361 11$MC=0.0089 3$NC+=0.00267 8                    
 181OS  L     320.9014 7/2-                                                  e   
-181OS  G 217.9     5  11     4                                                  
-181OS  G 227.0     1  128    13 E2                      0.221               Q   
+181OS  G 217.9     5                                                            
+181OS cG $I|g(prompt)=11 {I4}                                                   
+181OS  G 227.0     1            E2                      0.221               Q   
+181OS cG $I|g(prompt)=128 {I13}                                                 
 181OSS G KC=0.123 4$LC=0.0738 23$MC=0.0184 6$NC+=0.00549 17                     
 181OS  L     334.5714 9/2-                                                  E   
 181OS  G 13.7                                                                  S
 181OSF G FL=320.90                                                              
 181OS cG E$transition inferred from coincidence relations (2003Cu03, 1995Ku14)  
-181OS  G 231.7     1  447.7  15 E2                      0.207   81        14Q   
+181OS  G 231.7     1            E2                      0.207               Q   
+181OS cG $I|g(delayed)=81 {I14}                                                 
+181OS cG $I|g(prompt)=447.7 {I15}                                               
 181OSS G KC=0.117 4$LC=0.0679 21$MC=0.0169 5$NC+=0.00505 16                     
 181OS cG E$231.3 {I1}, DCO=1.05 {I11} from delayed transitions                  
 181OS  L 422.9      4 15/2+                                                 D   
-181OS  G 149.0     3  101    9  D                               9.0       16    
-181OS  G 223.0     3  115    5  E2                      0.234   13.5      22Q   
+181OS  G 149.0     3            D                                               
+181OS cG $I|g(delayed)=9.0 {I16}                                                
+181OS cG $I|g(prompt)=101 {I9}                                                  
+181OS  G 223.0     3            E2                      0.234               Q   
+181OS cG $I|g(delayed)=13.5 {I22}                                               
+181OS cG $I|g(prompt)=115 {I5}                                                  
 181OSS G KC=0.129 4$LC=0.0793 24$MC=0.0198 6$NC+=0.00591 18                     
 181OS  L      490.9 3 13/2-            22.4 PS   11                         a   
 181OS2 L FLAG=T                                                                 
-181OS  G 170.5     1  85     5  D                               3.7        6    
+181OS  G 170.5     1            D                                               
+181OS cG $I|g(delayed)=3.7 {I6}                                                 
+181OS cG $I|g(prompt)=85 {I5}                                                   
 181OSF G FL=320.5                                                               
-181OS  G 318.6     1  1.00E3 4  E2                      0.0772  70        10Q   
+181OS  G 318.6     1            E2                      0.0772              Q   
+181OS cG $I|g(delayed)=70 {I10}                                                 
+181OS cG $I|g(prompt)=1.00E3 {I4}                                               
 181OSS G KC=0.0510 16$LC=0.0199 6$MC=0.00488 15$NC+=0.00146 5                   
 181OS  L      531.2 4 17/2+                                                 d   
-181OS  G 108.2     4  41     6  D                               4.9       20    
-181OS  G 257.1     3  54.8   10 E2                      0.148   10.0       8Q   
+181OS  G 108.2     4            D                                               
+181OS cG $I|g(delayed)=4.9 {I20}                                                
+181OS cG $I|g(prompt)=41 {I6}                                                   
+181OS  G 257.1     3            E2                      0.148               Q   
+181OS cG $I|g(delayed)=10.0 {I8}                                                
+181OS cG $I|g(prompt)=54.8 {I10}                                                
 181OSS G KC=0.089 3$LC=0.0449 14$MC=0.0111 4$NC+=0.00332 10                     
 181OS  L     663.7017 11/2-                                                 e   
-181OS  G 342.8     1  66     4  E2                      0.0626              Q   
+181OS  G 342.8     1            E2                      0.0626              Q   
+181OS cG $I|g(prompt)=66 {I4}                                                   
 181OSS G KC=0.0425 13$LC=0.0152 5$MC=0.00373 12$NC+=0.00112 4                   
 181OSF G FL=320.90                                                              
 181OS  L 677.65    18 13/2-            10.5 PS   7                          E   
 181OS2 L FLAG=T                                                                 
-181OS  G 343.1     1  415    13 E2                      0.0624  88         4Q   
+181OS  G 343.1     1            E2                      0.0624              Q   
+181OS cG $I|g(delayed)=88 {I4}                                                  
+181OS cG $I|g(prompt)=415 {I13}                                                 
 181OSS G KC=0.0424 13$LC=0.0152 5$MC=0.00372 12$NC+=0.00111 4                   
 181OS cG M$DCO=0.95 {I1} from delayed transitions                               
 181OS  L      682.0 3 15/2-            9.4 PS    6                          A   
 181OS2 L FLAG=T                                                                 
-181OS  G 191.0     1  44     4  D                               4.7        7    
-181OS  G 361.5     1  708    29 E2                      0.0539  76         5Q   
+181OS  G 191.0     1            D                                               
+181OS cG $I|g(delayed)=4.7 {I7}                                                 
+181OS cG $I|g(prompt)=44 {I4}                                                   
+181OS  G 361.5     1            E2                      0.0539              Q   
+181OS cG $I|g(delayed)=76 {I5}                                                  
+181OS cG $I|g(prompt)=708 {I29}                                                 
 181OSS G KC=0.0372 12$LC=0.0126 4$MC=0.00308 10$NC+=0.00092 3                   
 181OSF G FL=320.5                                                               
 181OS  L      788.4 5 19/2+                                                 D   
-181OS  G 257.1     7  65     5  D                               12.1      14    
-181OS  G 365.3     6  149    15 E2                      0.0523  60         4Q   
+181OS  G 257.1     7            D                                               
+181OS cG $I|g(delayed)=12.1 {I14}                                               
+181OS cG $I|g(prompt)=65 {I5}                                                   
+181OS  G 365.3     6            E2                      0.0523              Q   
+181OS cG $I|g(delayed)=60 {I4}                                                  
+181OS cG $I|g(prompt)=149 {I15}                                                 
 181OSS G KC=0.0363 11$LC=0.0122 4$MC=0.00297 9$NC+=0.00089 3                    
 181OS  L      890.8 3 17/2-            4.9 PS    4                          a   
 181OS2 L FLAG=T                                                                 
-181OS  G 208.8     1  36     3                                                  
+181OS  G 208.8     1                                                            
+181OS cG $I|g(prompt)=36 {I3}                                                   
 181OS cG E$209 from the level scheme of high K isomer feeding and decay.        
-181OS  G 399.9     1  663    23 E2                      0.0408  76         4Q   
+181OS  G 399.9     1            E2                      0.0408              Q   
+181OS cG $I|g(delayed)=76 {I4}                                                  
+181OS cG $I|g(prompt)=663 {I23}                                                 
 181OSS G KC=0.0291 9$LC=0.0089 3$MC=0.00217 7$NC+=0.00065 2                     
 181OS  L      896.0 4 21/2+                                                 d   
-181OS  G 107.5     4  183    6                                  1.0        5    
-181OS  G 364.8     2  340    13 E2                      0.0525  7          4Q   
+181OS  G 107.5     4                                                            
+181OS cG $I|g(delayed)=1.0 {I5}                                                 
+181OS cG $I|g(prompt)=183 {I6}                                                  
+181OS  G 364.8     2            E2                      0.0525              Q   
+181OS cG $I|g(delayed)=7 {I4}                                                   
+181OS cG $I|g(prompt)=340 {I13}                                                 
 181OSS G KC=0.0364 11$LC=0.0122 4$MC=0.00299 9$NC+=0.00089 3                    
 181OS  L    1094.5020 15/2-                                                 e   
-181OS  G 430.8     1  25     3  E2                      0.0335              Q   
+181OS  G 430.8     1            E2                      0.0335              Q   
+181OS cG $I|g(prompt)=25 {I3}                                                   
 181OSS G KC=0.0243 8$LC=0.00699 21$MC=0.00169 5$NC+=0.00051 2                   
 181OS  L    1099.4420 17/2-            3.5 PS    4                          E   
 181OS2 L FLAG=T                                                                 
-181OS  G 421.8     1  418    10 E2                      0.0354  100        4Q   
+181OS  G 421.8     1            E2                      0.0354              Q   
+181OS cG $I|g(delayed)=100 {I4}                                                 
+181OS cG $I|g(prompt)=418 {I10}                                                 
 181OSS G KC=0.0255 8$LC=0.00749 23$MC=0.00181 6$NC+=0.00054 2                   
 181OS  L     1116.3 3 19/2-            2.38 PS   17                         A   
 181OS2 L FLAG=T                                                                 
-181OS  G 225.6     3  21     3  D                               3.3        6    
-181OS  G 434.3     1  636    24 E2                      0.0328  81         4Q   
+181OS  G 225.6     3            D                                               
+181OS cG $I|g(delayed)=3.3 {I6}                                                 
+181OS cG $I|g(prompt)=21 {I3}                                                   
+181OS  G 434.3     1            E2                      0.0328              Q   
+181OS cG $I|g(delayed)=81 {I4}                                                  
+181OS cG $I|g(prompt)=636 {I24}                                                 
 181OSS G KC=0.0238 8$LC=0.00681 21$MC=0.00164 5$NC+=0.00049 2                   
 181OS  L     1271.0 5 23/2+                                                 D   
-181OS  G 374.6     8  46     4                                                  
-181OS  G 482.4     6  146    7  E2                      0.0250              Q   
+181OS  G 374.6     8                                                            
+181OS cG $I|g(prompt)=46 {I4}                                                   
+181OS  G 482.4     6            E2                      0.0250              Q   
+181OS cG $I|g(prompt)=146 {I7}                                                  
 181OSS G KC=0.0186 6$LC=0.00488 15$MC=0.00117 4$NC+=0.00035 1                   
 181OS cG M$M1 from table 1 disagrees with the 23/2+ to 19/2+ assignment.        
 181OS  L     1355.2 3 21/2-            2.32 PS   16                         a   
 181OS2 L FLAG=T                                                                 
-181OS  G 238.5     3  18     3                                                  
-181OS  G 464.4     1  641    24 E2                      0.0276  69         3Q   
+181OS  G 238.5     3                                                            
+181OS cG $I|g(prompt)=18 {I3}                                                   
+181OS  G 464.4     1            E2                      0.0276              Q   
+181OS cG $I|g(delayed)=69 {I3}                                                  
+181OS cG $I|g(prompt)=641 {I24}                                                 
 181OSS G KC=0.0203 7$LC=0.00550 17$MC=0.00132 4$NC+=0.00040 1                   
 181OS  L     1359.7 4 25/2+                                                 d   
-181OS  G 88.8      6  22     3                                                  
-181OS  G 463.8     2  470    17 E2                      0.0276              Q   
+181OS  G 88.8      6                                                            
+181OS cG $I|g(prompt)=22 {I3}                                                   
+181OS  G 463.8     2            E2                      0.0276              Q   
+181OS cG $I|g(prompt)=470 {I17}                                                 
 181OSS G KC=0.0204 7$LC=0.00552 17$MC=0.00133 4$NC+=0.00040 1                   
 181OS  L    1554.5523 21/2-            2.8 PS    5                          E   
 181OS2 L FLAG=T                                                                 
-181OS  G 455.1     1  381    12 E2                      0.0290  94         4Q   
+181OS  G 455.1     1            E2                      0.0290              Q   
+181OS cG $I|g(delayed)=94 {I4}                                                  
+181OS cG $I|g(prompt)=381 {I12}                                                 
 181OSS G KC=0.0213 7$LC=0.00586 18$MC=0.00141 5$NC+=0.00042 1                   
 181OS cG M$DCO=1.01 {I10} from delayed transitions                              
 181OS  L    1583.2022 19/2-                                                 e   
-181OS  G 488.7     1  58     4  E2                      0.0242              Q   
+181OS  G 488.7     1            E2                      0.0242              Q   
+181OS cG $I|g(prompt)=58 {I4}                                                   
 181OSS G KC=0.0181 6$LC=0.00469 14$MC=0.00112 4$NC+=0.00034 1                   
 181OS  L     1606.5 3 23/2-                                                 A   
-181OS  G 252.4     2  34     4                                  1.1        5    
+181OS  G 252.4     2                                                            
+181OS cG $I|g(delayed)=1.1 {I5}                                                 
+181OS cG $I|g(prompt)=34 {I4}                                                   
 181OSF G FL=1355.2                                                              
 181OS cG M$E1 listed by 2003Cu03 in the table of delayed transitions            
 181OS2cG is inconsistent with |DJ|p                                             
 181OSS G K/T=0.0299 9$L/T=0.00476 15$M/T=0.00109 4$N/T=0.00032 1                
 181OS cG E$poor fit; level-energy difference=251.2                              
-181OS  G 490.4     1  566    21 E2                      0.0240  66         3Q   
+181OS  G 490.4     1            E2                      0.0240              Q   
+181OS cG $I|g(delayed)=66 {I3}                                                  
+181OS cG $I|g(prompt)=566 {I21}                                                 
 181OSS G KC=0.0179 6$LC=0.00464 14$MC=0.00111 4$NC+=0.00034 1                   
 181OS  L     1744.2 3 21/2+            7 NS      2                              
 181OS cL T$Other: 13 ns {I2}                                                    
 181OS2cL quoted by 1995Ku14 from a priv comm from Ts. Venkova (1990)            
 181OS cL $Configuration=|n7/2[514](|n9/2[624]|n5/2[512])                        
-181OS  G 848.2     1  61     3                                  17.2      11    
+181OS  G 848.2     1                                                            
+181OS cG $I|g(delayed)=17.2 {I11}                                               
+181OS cG $I|g(prompt)=61 {I3}                                                   
 181OS cG M$|DJ=0 transition, E2 from table prompt low K |g-transitions,         
 181OS2cG but M1 from the text of 2003Cu03                                       
-181OS  G 956.5     19 26.7   23                                 2.7        4    
-181OS  G 1212.9    3  8.7    6                                  2.0        5    
+181OS  G 956.5     19                                                           
+181OS cG $I|g(delayed)=2.7 {I4}                                                 
+181OS cG $I|g(prompt)=26.7 {I23}                                                
+181OS  G 1212.9    3                                                            
+181OS cG $I|g(delayed)=2.0 {I5}                                                 
+181OS cG $I|g(prompt)=8.7 {I6}                                                  
 181OS  L 1848.6     4 27/2+                                                 D   
-181OS  G 488.9     2  19     3                                                  
-181OS  G 577.4     4  133    7  E2                      0.0162              Q   
+181OS  G 488.9     2                                                            
+181OS cG $I|g(prompt)=19 {I3}                                                   
+181OS  G 577.4     4            E2                      0.0162              Q   
+181OS cG $I|g(prompt)=133 {I7}                                                  
 181OSS G KC=0.0124 4$LC=0.00286 9                                               
 181OS  L     1868.1 3 25/2-                                                 a   
-181OS  G 262.3     1  76     4                                                  
+181OS  G 262.3     1                                                            
+181OS cG $I|g(prompt)=76 {I4}                                                   
 181OS cG E$poor fit; level-energy difference=261.7                              
-181OS  G 512.6     1  526    19 E2                      0.0216  49.0      22Q   
+181OS  G 512.6     1            E2                      0.0216              Q   
+181OS cG $I|g(delayed)=49.0 {I22}                                               
+181OS cG $I|g(prompt)=526 {I19}                                                 
 181OSS G KC=0.0162 5$LC=0.00405 13                                              
 181OS cG E$level-energy difference=512.9                                        
 181OS  L 1875.0     3 23/2-                                                 H   
-181OS  G 130.8     1  234    9  D                               16.2      17    
+181OS  G 130.8     1            D                                               
+181OS cG $I|g(delayed)=16.2 {I17}                                               
+181OS cG $I|g(prompt)=234 {I9}                                                  
 181OS  L 1907.7     4 29/2+                                                 d   
-181OS  G 547.9     2  4.1E2  7  E2                      0.0184              Q   
+181OS  G 547.9     2            E2                      0.0184              Q   
+181OS cG $I|g(prompt)=4.1E2 {I7}                                                
 181OSS G KC=0.0140 5$LC=0.00333 10                                              
 181OS  L 1920.2    11                                                       m  ?
 181OS  G 176                                                                X  ?
 181OS  L     1926.3 4 21/2-                                                 i   
-181OS  G 809.8     5  1.0    9                                                  
+181OS  G 809.8     5                                                            
+181OS cG $I|g(prompt)=1.0 {I9}                                                  
 181OS cG M$possibly M1 or E2                                                    
-181OS  G 1035.3    5  0.5    3                                                  
+181OS  G 1035.3    5                                                            
+181OS cG $I|g(prompt)=0.5 {I3}                                                  
 181OS cG E$1053.3 listed in table of prompt low K |g-transitions                
 181OS2cG seems a misprint; should probably be 1035.3 (or 1037                   
 181OS3cG given in authors' low K level scheme).                                 
 181OS cG M$possibly E2                                                          
 181OSF G FL=890.8                                                               
 181OS  L    1989.0224 25/2-                                                 E   
-181OS  G 435.0     1  343    11 E2                      0.0326  74         3Q   
+181OS  G 435.0     1            E2                      0.0326              Q   
+181OS cG $I|g(delayed)=74 {I3}                                                  
+181OS cG $I|g(prompt)=343 {I11}                                                 
 181OSS G KC=0.0237 8$LC=0.00677 21$MC=0.00164 5$NC+=0.00049 2                   
 181OS cG M$DCO=1.03 {I11} from delayed transitions                              
 181OS cG E$poor fit; level-energy difference=434.5                              
 181OS  L 2016.6     3 23/2-                                                 I   
-181OS  G 91.0      8  1.0    9                                                  
-181OS  G 661.3     2  12     3                                  1.4        6    
+181OS  G 91.0      8                                                            
+181OS cG $I|g(prompt)=1.0 {I9}                                                  
+181OS  G 661.3     2                                                            
+181OS cG $I|g(delayed)=1.4 {I6}                                                 
+181OS cG $I|g(prompt)=12 {I3}                                                   
 181OS cG $DCO=0.96 {I13} from prompt transitions                                
 181OS cG M$|DJ=0 transition listed in the table of prompt |g-transitions,       
 181OS2cG inconsistent with |DJ|p, possibly M1                                   
-181OS  G 898.7     3  7.4    21                                                 
+181OS  G 898.7     3                                                            
+181OS cG $I|g(prompt)=7.4 {I21}                                                 
 181OSF G FL=1116.3                                                              
 181OS cG E$poor fit; level-energy difference=900.3                              
 181OS cG M$possibly E2                                                          
 181OS  L     2079.0 3 25/2-                                                 h   
-181OS  G 204.0     1  35.5   20                                 10.4       8    
+181OS  G 204.0     1                                                            
+181OS cG $I|g(delayed)=10.4 {I8}                                                
+181OS cG $I|g(prompt)=35.5 {I20}                                                
 181OS  L 2099.9     3 23/2-                                                 e   
-181OS  G 516.7     2  22     3  E2                      0.0212              Q   
+181OS  G 516.7     2            E2                      0.0212              Q   
+181OS cG $I|g(prompt)=22 {I3}                                                   
 181OSS G KC=0.0159 5$LC=0.00396 12                                              
 181OS  L 2138.1     3 27/2-                                                 A   
-181OS  G 267.5     3  21     4  D                                               
+181OS  G 267.5     3            D                                               
+181OS cG $I|g(prompt)=21 {I4}                                                   
 181OSF G FL=1868.1                                                              
 181OS cG E$poor fit; level-energy difference=269.8                              
-181OS  G 531.4     1  461    19 E2                      0.0198  42.2      22Q   
+181OS  G 531.4     1            E2                      0.0198              Q   
+181OS cG $I|g(delayed)=42.2 {I22}                                               
+181OS cG $I|g(prompt)=461 {I19}                                                 
 181OSS G KC=0.0149 5$LC=0.00364 11                                              
 181OS  L     2140.7 3 25/2-                                                 i   
-181OS  G 123.6     2  34     6  D                               0.2        1    
-181OS  G 213.0     7  2.4    12 E2                      0.272               Q   
+181OS  G 123.6     2            D                                               
+181OS cG $I|g(delayed)=0.2 {I1}                                                 
+181OS cG $I|g(prompt)=34 {I6}                                                   
+181OS  G 213.0     7            E2                      0.272               Q   
+181OS cG $I|g(prompt)=2.4 {I12}                                                 
 181OSS G KC=0.145 5$LC=0.096 3$MC=0.0240 8$NC+=0.00714 22                       
-181OS  G 535.0     5  79.1   25 D                               2.6       13    
-181OS  G 786.4     9  6      3                                                  
+181OS  G 535.0     5            D                                               
+181OS cG $I|g(delayed)=2.6 {I13}                                                
+181OS cG $I|g(prompt)=79.1 {I25}                                                
+181OS  G 786.4     9                                                            
+181OS cG $I|g(prompt)=6 {I3}                                                    
 181OS cG M$possibly E2                                                          
 181OS  L 2142.2    13                                                       M  ?
 181OS  G 222                                                                X  ?
 181OS  L 2176.88   24 25/2-                                                 K   
-181OS  G 188.5     1  14.8   9                                                  
+181OS  G 188.5     1                                                            
+181OS cG $I|g(prompt)=14.8 {I9}                                                 
 181OS cG E$poor fit; level-energy difference=187.9                              
 181OS cG M$possibly M1(|DI=0)                                                   
-181OS  G 621.8     1  55     3                                                  
+181OS  G 621.8     1                                                            
+181OS cG $I|g(prompt)=55 {I3}                                                   
 181OS cG E$poor fit; level-energy difference=622.3                              
 181OS cG M$possibly E2(|DI=2)                                                   
 181OS  L     2293.2 3 27/2-                                                 H   
-181OS  G 214.6     1  28.2   10                                 7.6        7    
-181OS  G 418.0     2  13.1   20 E2                      0.0363  2.9        5Q   
+181OS  G 214.6     1                                                            
+181OS cG $I|g(delayed)=7.6 {I7}                                                 
+181OS cG $I|g(prompt)=28.2 {I10}                                                
+181OS  G 418.0     2            E2                      0.0363              Q   
+181OS cG $I|g(delayed)=2.9 {I5}                                                 
+181OS cG $I|g(prompt)=13.1 {I20}                                                
 181OSS G KC=0.0261 8$LC=0.00771 24$MC=0.00187 6$NC+=0.00056 2                   
 181OS  L     2300.9 3 27/2-                                                 I   
-181OS  G 160.2     1  64     8  D                               9.4       11    
+181OS  G 160.2     1            D                                               
+181OS cG $I|g(delayed)=9.4 {I11}                                                
+181OS cG $I|g(prompt)=64 {I8}                                                   
 181OSF G FL=2140.7                                                              
 181OS cG E$159.1 {I2} from delayed transitions                                  
-181OS  G 284.0     3  11     4  E2                      0.109   0.1        3Q   
+181OS  G 284.0     3            E2                      0.109               Q   
+181OS cG $I|g(delayed)=0.1 {I3}                                                 
+181OS cG $I|g(prompt)=11 {I4}                                                   
 181OSS G KC=0.0685 21$LC=0.0305 10$MC=0.00754 23$NC+=0.00225 7                  
-181OS  G 312.1     2  19.6   3                                                  
-181OS  G 431.1     3  12.5   20 Q                               0.5        3    
+181OS  G 312.1     2                                                            
+181OS cG $I|g(prompt)=19.6 {I3}                                                 
+181OS  G 431.1     3            Q                                               
+181OS cG $I|g(delayed)=0.5 {I3}                                                 
+181OS cG $I|g(prompt)=12.5 {I20}                                                
 181OSF G FL=1868.1                                                              
 181OS cG E$poor fit; level-energy difference=432.8                              
-181OS  G 695.5     7  7      3                                                  
+181OS  G 695.5     7                                                            
+181OS cG $I|g(prompt)=7 {I3}                                                    
 181OS  L 2384.19   25 29/2-                                                 E   
-181OS  G 395.2     1  197    7  E2                      0.0421  47.9      19Q   
+181OS  G 395.2     1            E2                      0.0421              Q   
+181OS cG $I|g(delayed)=47.9 {I19}                                               
+181OS cG $I|g(prompt)=197 {I7}                                                  
 181OSS G KC=0.0299 9$LC=0.0093 3$MC=0.00226 7$NC+=0.00068 2                     
 181OS cG M$DCO=0.90 {I12}  from delayed transitions                             
-181OS  G 516.3     1  49     3  Q                               6.8        6    
+181OS  G 516.3     1            Q                                               
+181OS cG $I|g(delayed)=6.8 {I6}                                                 
+181OS cG $I|g(prompt)=49 {I3}                                                   
 181OS  L 2393.2    13                                                       m  ?
 181OS  G 251                                                                X  ?
 181OSF G FL=2142.2                                                              
 181OS  G 473                                                                X  ?
 181OS  L 2415.8     3 29/2-                                                 a   
-181OS  G 276.4     3  31     5  D                                               
+181OS  G 276.4     3            D                                               
+181OS cG $I|g(prompt)=31 {I5}                                                   
 181OSF G FL=2138.1                                                              
 181OS cG E$poor fit; level-energy difference=277.7                              
-181OS  G 547.9     1  413    15 E2                      0.0184  20.3      12Q   
+181OS  G 547.9     1            E2                      0.0184              Q   
+181OS cG $I|g(delayed)=20.3 {I12}                                               
+181OS cG $I|g(prompt)=413 {I15}                                                 
 181OSS G KC=0.0140 5$LC=0.00333 10                                              
 181OS cG E$poor fit; level-energy difference=547.5                              
 181OS  L     2491.6 3 29/2-                                                 i   
-181OS  G 190.0     4  11     4  D                               1.0        5    
+181OS  G 190.0     4            D                                               
+181OS cG $I|g(delayed)=1.0 {I5}                                                 
+181OS cG $I|g(prompt)=11 {I4}                                                   
 181OS cG M$DCO=0.49 {I14}  from delayed transitions                             
-181OS  G 349.8     3  35     8  E2                      0.0591  6.1        7Q   
+181OS  G 349.8     3            E2                      0.0591              Q   
+181OS cG $I|g(delayed)=6.1 {I7}                                                 
+181OS cG $I|g(prompt)=35 {I8}                                                   
 181OSS G KC=0.0404 13$LC=0.0142 5$MC=0.00347 11$NC+=0.00104 4                   
 181OSF G FL=2140.7                                                              
 181OS cG E$poor fit. Level-energy difference=350.8                              
 181OS  L     2493.4 7 31/2+                                                 D   
-181OS  G 585.4     8  11     4                                                  
-181OS  G 645.1     6  1.0E2  3  E2                      0.0126              Q   
+181OS  G 585.4     8                                                            
+181OS cG $I|g(prompt)=11 {I4}                                                   
+181OS  G 645.1     6            E2                      0.0126              Q   
+181OS cG $I|g(prompt)=1.0E2 {I3}                                                
 181OSS G KC=0.0098 3$LC=0.00210 7                                               
 181OS  L 2508.9     6 33/2+                                                 d   
-181OS  G 601.3     4  286    14 E2                      0.0148              Q   
+181OS  G 601.3     4            E2                      0.0148              Q   
+181OS cG $I|g(prompt)=286 {I14}                                                 
 181OSS G KC=0.0114 4$LC=0.00255 8                                               
 181OS  L     2522.6 3 29/2-                                                 h   
-181OS  G 229.1     4  40.6   20                                 9.6        7    
-181OS  G 442.4     2  25     3  E2                      0.0312              Q   
+181OS  G 229.1     4                                                            
+181OS cG $I|g(delayed)=9.6 {I7}                                                 
+181OS cG $I|g(prompt)=40.6 {I20}                                                
+181OS  G 442.4     2            E2                      0.0312              Q   
+181OS cG $I|g(prompt)=25 {I3}                                                   
 181OSS G KC=0.0228 7$LC=0.00641 20$MC=0.00155 5$NC+=0.00047 1                   
 181OS cG E$poor fit; level-energy difference=443.3                              
-181OS  G 654.9     1            Q                               4.0        5    
+181OS  G 654.9     1            Q                                               
+181OS cG $I|g(delayed)=4.0 {I5}                                                 
 181OSF G FL=1868.1                                                              
 181OS cG E$From delayed |g-ray measurements,                                    
 181OS2cG E|g=655 from low K level scheme;                                       
 181OS3cG not listed in authors' table of prompt low K |g-transitions.           
 181OS cG M$DCO=0.68 {I21} from delayed transitions                              
 181OS  L 2609.6     4 27/2-                                                 e   
-181OS  G 509.7     2  15     3  E2                      0.0219              Q   
+181OS  G 509.7     2            E2                      0.0219              Q   
+181OS cG $I|g(prompt)=15 {I3}                                                   
 181OSS G KC=0.0164 5$LC=0.00412 13                                              
 181OS  L     2628.1 3 29/2-                                                 K   
 181OS  G 244                                                                X   
-181OS  G 451.7     2  15.3   20 E2                      0.0296              Q   
+181OS  G 451.7     2            E2                      0.0296              Q   
+181OS cG $I|g(prompt)=15.3 {I20}                                                
 181OSS G KC=0.0217 7$LC=0.00600 18$MC=0.00145 5$NC+=0.00043 1                   
-181OS  G 639.0     1  34     3                                                  
+181OS  G 639.0     1                                                            
+181OS cG $I|g(prompt)=34 {I3}                                                   
 181OS  L     2632.9 3 (25/2-)                                                   
-181OS  G 643.6     9                                            0.8        3D   
-181OS  G 1078.4    2                                            2.9        5D   
+181OS  G 643.6     9                                                        D   
+181OS cG $I|g(delayed)=0.8 {I3}                                                 
+181OS  G 1078.4    2                                                        D   
+181OS cG $I|g(delayed)=2.9 {I5}                                                 
 181OS  L     2646.5 3 (23/2-)                                                   
-181OS  G 657.5     5                                            0.8        3D   
-181OS  G 1091.9    2                                            2.9        5D   
+181OS  G 657.5     5                                                        D   
+181OS cG $I|g(delayed)=0.8 {I3}                                                 
+181OS  G 1091.9    2                                                        D   
+181OS cG $I|g(delayed)=2.9 {I5}                                                 
 181OS  L 2647.2    15                                                       M  ?
 181OS  G 254                                                                X  ?
 181OS  G 505                                                                X  ?
 181OSF G FL=2142.2                                                              
 181OS  L 2658.7     4 (31/2+)                                                   
 181OS cL J$interpreted as 31/2- in the table of multi-quasiparticle calculations
-181OS  G 273.9     4                                            1.9        5D   
+181OS  G 273.9     4                                                        D   
+181OS cG $I|g(delayed)=1.9 {I5}                                                 
 181OS  L 2699.5     3 31/2-                                                 A   
-181OS  G 283.8     2  32     4                                                  
-181OS  G 560.7     1  347    14 E2                      0.0174  11.4       9Q   
+181OS  G 283.8     2                                                            
+181OS cG $I|g(prompt)=32 {I4}                                                   
+181OS  G 560.7     1            E2                      0.0174              Q   
+181OS cG $I|g(delayed)=11.4 {I9}                                                
+181OS cG $I|g(prompt)=347 {I14}                                                 
 181OSS G KC=0.0133 4$LC=0.00311 10                                              
 181OSF G FL=2138.1                                                              
 181OS cG E$poor fit; level-energy difference=561.3                              
 181OS  L     2713.8 3 31/2-                                                 I   
-181OS  G 222.2     1  30.6   20 D                               0.7        4    
+181OS  G 222.2     1            D                                               
+181OS cG $I|g(delayed)=0.7 {I4}                                                 
+181OS cG $I|g(prompt)=30.6 {I20}                                                
 181OS  G 331                                                                X   
-181OS  G 412.4     2  72     9  E2                      0.0376  0.4        3Q   
+181OS  G 412.4     2            E2                      0.0376              Q   
+181OS cG $I|g(delayed)=0.4 {I3}                                                 
+181OS cG $I|g(prompt)=72 {I9}                                                   
 181OSS G KC=0.0270 8$LC=0.00807 25$MC=0.00195 6$NC+=0.00059 2                   
 181OS  L 2768.2     3 31/2-                                                 H   
 181OS  G 246                                                                X   
-181OS  G 475.2     1  31.6   20 E2                      0.0260              Q   
+181OS  G 475.2     1            E2                      0.0260              Q   
+181OS cG $I|g(prompt)=31.6 {I20}                                                
 181OSS G KC=0.0193 6$LC=0.00511 16$MC=0.00123 4$NC+=0.00037 1                   
-181OS  G 631.5     2  50     5  Q                                               
+181OS  G 631.5     2            Q                                               
+181OS cG $I|g(prompt)=50 {I5}                                                   
 181OSF G FL=2138.1                                                              
 181OS cG E$poor fit; level-energy difference=629.9                              
 181OS  L     2824.1 3 33/2-                                                 E   
-181OS  G 440.1     1  286    9  E2                      0.0317  20.3      10Q   
+181OS  G 440.1     1            E2                      0.0317              Q   
+181OS cG $I|g(delayed)=20.3 {I10}                                               
+181OS cG $I|g(prompt)=286 {I9}                                                  
 181OSS G KC=0.0231 7$LC=0.00652 20$MC=0.00157 5$NC+=0.00047 2                   
 181OS cG M$DCO=0.90 {I17} from delayed transitions                              
 181OS  L 2903.2    15                                                       m  ?
@@ -1976,380 +2132,517 @@
 181OSF G FL=2647.2                                                              
 181OS  G 510                                                                X  ?
 181OS  L 2960.2     3 33/2-                                                 i   
-181OS  G 246.4     1  27.0   20 D                               1.0        6    
-181OS  G 467.9     3  15     3  E2                      0.0270  2.8        5Q   
+181OS  G 246.4     1            D                                               
+181OS cG $I|g(delayed)=1.0 {I6}                                                 
+181OS cG $I|g(prompt)=27.0 {I20}                                                
+181OS  G 467.9     3            E2                      0.0270              Q   
+181OS cG $I|g(delayed)=2.8 {I5}                                                 
+181OS cG $I|g(prompt)=15 {I3}                                                   
 181OSS G KC=0.0200 6$LC=0.00537 17$MC=0.00129 4$NC+=0.00039 1                   
 181OSF G FL=2491.6                                                              
 181OS  L     2980.9 3 33/2-                                                 a   
-181OS  G 565.3     1  285    14 E2                      0.0171  1.8        4Q   
+181OS  G 565.3     1            E2                      0.0171              Q   
+181OS cG $I|g(delayed)=1.8 {I4}                                                 
+181OS cG $I|g(prompt)=285 {I14}                                                 
 181OSS G KC=0.0130 4$LC=0.00304 10                                              
-181OS  G 596.5     3  4.5    6                                                  
+181OS  G 596.5     3                                                            
+181OS cG $I|g(prompt)=4.5 {I6}                                                  
 181OS  L 3038.5     4 (31/2+)                                                   
-181OS  G 623.7     2                                            4.0        5D   
+181OS  G 623.7     2                                                        D   
+181OS cG $I|g(delayed)=4.0 {I5}                                                 
 181OS  L     3040.4 3 33/2-                                                 h   
 181OS  G 272                                                                X   
-181OS  G 518.0     1  35     3  E2                      0.0211              Q   
+181OS  G 518.0     1            E2                      0.0211              Q   
+181OS cG $I|g(prompt)=35 {I3}                                                   
 181OSS G KC=0.0158 5$LC=0.00393 12                                              
-181OS  G 624.6     1  100    6  Q                               4.0        5    
+181OS  G 624.6     1            Q                                               
+181OS cG $I|g(delayed)=4.0 {I5}                                                 
+181OS cG $I|g(prompt)=100 {I6}                                                  
 181OS  L     3054.2 3 (29/2-)                                                   
-181OS  G 423.0     11                                           0.4        2D   
+181OS  G 423.0     11                                                       D   
+181OS cG $I|g(delayed)=0.4 {I2}                                                 
 181OSF G FL=2632.9                                                              
-181OS  G 1064.9    3                                            0.8        3D   
+181OS  G 1064.9    3                                                        D   
+181OS cG $I|g(delayed)=0.8 {I3}                                                 
 181OS  L 3092.08   25 (29/2-)                                                   
-181OS  G 708.1     2                                            2.7        4D   
-181OS  G 1103.0    1                                            3.8        5D   
+181OS  G 708.1     2                                                        D   
+181OS cG $I|g(delayed)=2.7 {I4}                                                 
+181OS  G 1103.0    1                                                        D   
+181OS cG $I|g(delayed)=3.8 {I5}                                                 
 181OS  L 3107.9     5 31/2-                                                 e   
-181OS  G 498.3     2  15.1   20 E2                      0.0231              Q   
+181OS  G 498.3     2            E2                      0.0231              Q   
+181OS cG $I|g(prompt)=15.1 {I20}                                                
 181OSS G KC=0.0173 6$LC=0.00442 14$MC=0.00106 4$NC+=0.00032 1                   
 181OS  L 3108.6     6 37/2+                                                 d   
-181OS  G 599.7     3  485    21 E2                      0.0149              Q   
+181OS  G 599.7     3            E2                      0.0149              Q   
+181OS cG $I|g(prompt)=485 {I21}                                                 
 181OSS G KC=0.0115 4$LC=0.00257 8                                               
 181OS  L 3108.8     4 (29/2-)                                                   
-181OS  G 1240.7    3                                            1.7        3D   
+181OS  G 1240.7    3                                                        D   
+181OS cG $I|g(delayed)=1.7 {I3}                                                 
 181OSF G FL=1868.1                                                              
 181OS  L 3164.8     8 35/2+                                                 D   
-181OS  G 654.8     26 2.7    20                                                ?
-181OS  G 671.4     5  104    6  E2                      0.0115              Q   
+181OS  G 654.8     26                                                          ?
+181OS cG $I|g(prompt)=2.7 {I20}                                                 
+181OS  G 671.4     5            E2                      0.0115              Q   
+181OS cG $I|g(prompt)=104 {I6}                                                  
 181OSS G KC=0.0090 3$LC=0.00189 6                                               
 181OSF G FL=2493.4                                                              
 181OS  L 3182.2    17                                                       M  ?
 181OS  G 279                                                                X  ?
 181OS  L 3191.8     4 33/2-                                                 K   
-181OS  G 563.6     2  23     3  E2                      0.0172              Q   
+181OS  G 563.6     2            E2                      0.0172              Q   
+181OS cG $I|g(prompt)=23 {I3}                                                   
 181OSS G KC=0.0131 4$LC=0.00306 10                                              
 181OS  G 808                                                                X   
 181OS  L     3235.4 3 35/2-                                                 I   
-181OS  G 275.5     5  97     12                                                 
+181OS  G 275.5     5                                                            
+181OS cG $I|g(prompt)=97 {I12}                                                  
 181OS cG $29/2- to 27/2- in the 7/2[514] band listed                            
 181OS2cG in the table of prompt low K |g-transitions is a misprint;             
 181OS3cG should be 35/2- to 33/2- in band based on 23/2-.                       
-181OS  G 412.5     2  1.0    9                                                  
+181OS  G 412.5     2                                                            
+181OS cG $I|g(prompt)=1.0 {I9}                                                  
 181OSF G FL=2824.1                                                              
 181OS cG $35/2- to 29/2- in table of prompt low K |g-transitions is a misprint; 
 181OS2cG should be 35/2- to 33/2-                                               
 181OS cG E$poor fit; level-energy difference=411.4                              
-181OS  G 521.4     1  42     4  E2                      0.0207              Q   
+181OS  G 521.4     1            E2                      0.0207              Q   
+181OS cG $I|g(prompt)=42 {I4}                                                   
 181OSS G KC=0.0156 5$LC=0.00385 12                                              
 181OS  L 3259.0     3 (31/2+)                                                   
-181OS  G 842.8     2                                            2.1        4D   
+181OS  G 842.8     2                                                        D   
+181OS cG $I|g(delayed)=2.1 {I4}                                                 
 181OS  L 3266.2     3 35/2-                                                 A   
-181OS  G 566.7     1  81     7  E2                      0.0170  2.6        5Q   
+181OS  G 566.7     1            E2                      0.0170              Q   
+181OS cG $I|g(delayed)=2.6 {I5}                                                 
+181OS cG $I|g(prompt)=81 {I7}                                                   
 181OSS G KC=0.0130 4$LC=0.00302 9                                               
 181OS  L     3268.9 4 (25/2-)                                                   
-181OS  G 622.4     2                                            4.0        5D   
+181OS  G 622.4     2                                                        D   
+181OS cG $I|g(delayed)=4.0 {I5}                                                 
 181OSF G FL=2646.5                                                              
 181OS  L 3334.9     3 35/2-                                                 H   
 181OS  G 296                                                                X   
 181OSF G FL=3040.4                                                              
-181OS  G 567.5     1  210    14 E2                      0.0169              Q   
+181OS  G 567.5     1            E2                      0.0169              Q   
+181OS cG $I|g(prompt)=210 {I14}                                                 
 181OSS G KC=0.0129 4$LC=0.00300 9                                               
 181OS cG E$poor fit; level-energy difference=566.9                              
-181OS  G 634.8     1  65     5  Q                                               
+181OS  G 634.8     1            Q                                               
+181OS cG $I|g(prompt)=65 {I5}                                                   
 181OS cG E$poor fit; level-energy difference=635.4                              
 181OS  L     3350.6 3 37/2-                                                 E   
-181OS  G 526.5     1  198    7  E2                      0.0202              Q   
+181OS  G 526.5     1            E2                      0.0202              Q   
+181OS cG $I|g(prompt)=198 {I7}                                                  
 181OSS G KC=0.0153 5$LC=0.00374 12                                              
 181OS  L 3471.2    17                                                       m  ?
 181OS  G 289                                                                X  ?
 181OS  G 568                                                                X  ?
 181OS  L     3526.1 3 37/2-                                                 i   
-181OS  G 290.8     1  27.9   20                                                 
-181OS  G 565.7     1  51     5  E2                      0.0170              Q   
+181OS  G 290.8     1                                                            
+181OS cG $I|g(prompt)=27.9 {I20}                                                
+181OS  G 565.7     1            E2                      0.0170              Q   
+181OS cG $I|g(prompt)=51 {I5}                                                   
 181OSS G KC=0.0130 4$LC=0.00303 9                                               
 181OS  L 3536.6     3 (31/2-)                                                   
-181OS  G 1243.3    1                                            4.8        4D   
+181OS  G 1243.3    1                                                        D   
+181OS cG $I|g(delayed)=4.8 {I4}                                                 
 181OS  L     3555.6 3 37/2-                                                 a   
-181OS  G 574.7     1  160    9  E2                      0.0164  0.2        2Q   
+181OS  G 574.7     1            E2                      0.0164              Q   
+181OS cG $I|g(delayed)=0.2 {I2}                                                 
+181OS cG $I|g(prompt)=160 {I9}                                                  
 181OSS G KC=0.0126 4$LC=0.00290 9                                               
 181OS  L     3579.1 3 33/2-            5 NS      LT                             
 181OS cL $Configuration: 5 quasiparticle state                                  
 181OS2cL =|n(7/2[514],9/2[624],1/2[521]) |p(5/2[402], 11/2[505])                
 181OS  G 42                                                                    S
 181OS cG E$transition inferred from coincidence relations (2003Cu03)            
-181OS  G 319.8     2                                            2.3        4D   
+181OS  G 319.8     2                                                        D   
+181OS cG $I|g(delayed)=2.3 {I4}                                                 
 181OS  G 471                                                                    
 181OSF G FL=3108.6                                                              
 181OS cG E$From the level scheme of high K isomer feeding and decay;            
 181OS2cG not listed in authors' the table of delayed transitions.               
-181OS  G 487.1     1                                            7.2        6D   
-181OS  G 524.9     1                                            8.5        7D   
-181OS  G 539.3     3                                            1.4        3D   
-181OS  G 599.6     2                                            2.5        4D   
+181OS  G 487.1     1                                                        D   
+181OS cG $I|g(delayed)=7.2 {I6}                                                 
+181OS  G 524.9     1                                                        D   
+181OS cG $I|g(delayed)=8.5 {I7}                                                 
+181OS  G 539.3     3                                                        D   
+181OS cG $I|g(delayed)=1.4 {I3}                                                 
+181OS  G 599.6     2                                                        D   
+181OS cG $I|g(delayed)=2.5 {I4}                                                 
 181OSF G FL=2980.9                                                              
-181OS  G 623.0     12                                           4.7        6D   
+181OS  G 623.0     12                                                       D   
+181OS cG $I|g(delayed)=4.7 {I6}                                                 
 181OSF G FL=2960.2                                                              
 181OS cG $DCO=0.6 {I3} from delayed transitions                                 
 181OS cG M$|DJ=1 transition; E1 listed by 2003Cu03 in the table of              
 181OS2cG delayed transitions is inconsistent with |DJ|p                         
 181OS cG E$620 in the level scheme of high K isomer feeding and decay.          
-181OS  G 754.9     1            D                               13.4       7D   
+181OS  G 754.9     1            D                                           D   
+181OS cG $I|g(delayed)=13.4 {I7}                                                
 181OS cG M$DCO=0.92 {I17} from delayed transitions                              
 181OS cG M$|DJ=0 transition                                                     
 181OS cG $Initial J|p=33/2+ in table of delayed transitions seems a misprint;   
 181OS2cG it should be 33/2-                                                     
-181OS  G 920.2     3                                            1.2        3D   
+181OS  G 920.2     3                                                        D   
+181OS cG $I|g(delayed)=1.2 {I3}                                                 
 181OS cG $Initial J|p=33/2+ in table of delayed transitions seems a misprint;   
 181OS2cG it should be 33/2-                                                     
-181OS  G 1056.3    1            Q                               7.9        7D   
+181OS  G 1056.3    1            Q                                           D   
+181OS cG $I|g(delayed)=7.9 {I7}                                                 
 181OS cG M$DCO=0.9 {I3} from delayed transitions                                
-181OS  G 1195.0    1            Q                               14.8       9D   
+181OS  G 1195.0    1            Q                                           D   
+181OS cG $I|g(delayed)=14.8 {I9}                                                
 181OSF G FL=2384.19                                                             
 181OS cG M$DCO=0.91 {I11} from delayed transitions                              
 181OS  L 3632.8     5 35/2-                                                 e   
-181OS  G 524.9     2  14.1   20 E2                      0.0204              Q   
+181OS  G 524.9     2            E2                      0.0204              Q   
+181OS cG $I|g(prompt)=14.1 {I20}                                                
 181OSS G KC=0.0154 5$LC=0.00378 12                                              
 181OSF G FL=3107.9                                                              
 181OS  L 3654.9     3 37/2-                                                 h   
 181OS  G 322                                                                X   
-181OS  G 614.7     1  104    7  E2                      0.0141              Q   
+181OS  G 614.7     1            E2                      0.0141              Q   
+181OS cG $I|g(prompt)=104 {I7}                                                  
 181OSS G KC=0.0109 4$LC=0.00240 8                                               
-181OS  G 673.9     1  65     5  Q                                               
+181OS  G 673.9     1            Q                                               
+181OS cG $I|g(prompt)=65 {I5}                                                   
 181OS  L 3695.5     7 41/2+                                                 d   
-181OS  G 586.9     3  289    12 E2                      0.0156              Q   
+181OS  G 586.9     3            E2                      0.0156              Q   
+181OS cG $I|g(prompt)=289 {I12}                                                 
 181OSS G KC=0.0120 4$LC=0.00273 9                                               
 181OSF G FL=3108.6                                                              
 181OS  L     3738.5 3 35/2-            24 NS     4                              
 181OS cL $Configuration: 5 quasiparticle state                                  
 181OS2cL n(7/2[514],9/2[624],1/2[521]) |p(7/2[404], 11/2[505])                  
 181OS cL T$Other: 34 ns {I6} from |g|g time spectra (1991VeZV)                  
-181OS  G 159.4     1            M1                       1.54   37.4      16    
+181OS  G 159.4     1            M1                       1.54                   
+181OS cG $I|g(delayed)=37.4 {I16}                                               
 181OSS G KC=1.27 4$LC=0.205 7$MC=0.0471 15$NC+=0.0146 5                         
 181OSF G FLAG=DI                                                                
 181OS cG $DCO=0.67 {I10} from delayed transitions                               
 181OS  L 3780.2    20                                                       M  ?
 181OS  G 309                                                                X  ?
 181OS  L     3798.2 4 37/2-                                                 L   
-181OS  G 606.5     1  50     3                                                  
+181OS  G 606.5     1                                                            
+181OS cG $I|g(prompt)=50 {I3}                                                   
 181OS  L     3818.010 39/2+                                                 D   
-181OS  G 653.1     5  82     7  E2                      0.0123              Q   
+181OS  G 653.1     5            E2                      0.0123              Q   
+181OS cG $I|g(prompt)=82 {I7}                                                   
 181OSS G KC=0.0096 3$LC=0.00203 6                                               
 181OS  L     3842.6 3 39/2-                                                 I   
-181OS  G 316.3     1  26.3   20                                                 
-181OS  G 607.3     1  69     5  E2                      0.0145              Q   
+181OS  G 316.3     1                                                            
+181OS cG $I|g(prompt)=26.3 {I20}                                                
+181OS  G 607.3     1            E2                      0.0145              Q   
+181OS cG $I|g(prompt)=69 {I5}                                                   
 181OSS G KC=0.0112 4$LC=0.00248 8                                               
 181OS cG $DCO=1.24 {I12} from prompt transitions                                
 181OS  L     3863.7 3 39/2-                                                 A   
-181OS  G 597.5     1  189    12 E2                      0.0150              Q   
+181OS  G 597.5     1            E2                      0.0150              Q   
+181OS cG $I|g(prompt)=189 {I12}                                                 
 181OSS G KC=0.0116 4$LC=0.00259 8                                               
 181OS  L     3876.7 4 37/2-                                                 K   
-181OS  G 685.0     2  14.3   20 E2                      0.0110              Q   
+181OS  G 685.0     2            E2                      0.0110              Q   
+181OS cG $I|g(prompt)=14.3 {I20}                                                
 181OSS G KC=0.0087 3$LC=0.00179 6                                               
 181OS  L     3914.4 3 37/2+                                                 p   
-181OS  G 175.9     1  9.1    9  E1                      0.093                   
+181OS  G 175.9     1            E1                      0.093                   
+181OS cG $I|g(prompt)=9.1 {I9}                                                  
 181OSF G FLAG=I                                                                 
 181OSS G KC=0.0762 23$LC=0.0126 4$MC=0.00288 9$NC+=0.00086 3                    
 181OS  L     3969.1 3 41/2-             0.319 PS 21                         E   
-181OS  G 618.5     1  147    5  E2                      0.0139              Q   
+181OS  G 618.5     1            E2                      0.0139              Q   
+181OS cG $I|g(prompt)=147 {I5}                                                  
 181OSS G KC=0.0107 4$LC=0.00236 7                                               
 181OS  L 3974.2     4 39/2-                                                 H   
-181OS  G 639.3     2  69     6  E2                      0.0129              Q   
+181OS  G 639.3     2            E2                      0.0129              Q   
+181OS cG $I|g(prompt)=69 {I6}                                                   
 181OSS G KC=0.0100 3$LC=0.00215 7                                               
 181OS  L     4139.8 4 (39/2+)                                                   
-181OS  G 225.3     2  6.6    17 D                                           K   
+181OS  G 225.3     2            D                                           K   
+181OS cG $I|g(prompt)=6.6 {I17}                                                 
 181OS  L 4165.2     3 41/2-                                                 i   
-181OS  G 322.4     1  21.5   10                                                 
-181OS  G 640.7     3  21     4  E2                      0.0128              Q   
+181OS  G 322.4     1                                                            
+181OS cG $I|g(prompt)=21.5 {I10}                                                
+181OS  G 640.7     3            E2                      0.0128              Q   
+181OS cG $I|g(prompt)=21 {I4}                                                   
 181OSS G KC=0.0100 3$LC=0.00214 7                                               
 181OSF G FL=3526.1                                                              
 181OS cG E$poor fit; level-energy difference=639.2                              
 181OS  L 4168.8     5 39/2-                                                 e  ?
-181OS  G 536.0     2  2.9    20                                                ?
+181OS  G 536.0     2                                                           ?
+181OS cG $I|g(prompt)=2.9 {I20}                                                 
 181OS  L     4173.8 3 (41/2-)                                               J   
-181OS  G 647.7     1  39     3                                                  
+181OS  G 647.7     1                                                            
+181OS cG $I|g(prompt)=39 {I3}                                                   
 181OS  L     4184.7 3 41/2-                                                 a   
-181OS  G 629.1     1  119    8  E2                      0.0133              Q   
+181OS  G 629.1     1            E2                      0.0133              Q   
+181OS cG $I|g(prompt)=119 {I8}                                                  
 181OSS G KC=0.0104 4$LC=0.00225 7                                               
 181OS  L 4323.1     8 45/2+             0.291 PS 28                         d   
-181OS  G 627.6     3  190    8  E2                      0.0134              Q   
+181OS  G 627.6     3            E2                      0.0134              Q   
+181OS cG $I|g(prompt)=190 {I8}                                                  
 181OSS G KC=0.0104 4$LC=0.00226 7                                               
 181OS  L     4326.7 3 (39/2+)                                               P   
-181OS  G 412.3     1  90     8  D                                           K   
+181OS  G 412.3     1            D                                           K   
+181OS cG $I|g(prompt)=90 {I8}                                                   
 181OS  L 4335.9     3 41/2-                                                 h   
-181OS  G 680.9     1  68     5  E2                      0.0112              Q   
+181OS  G 680.9     1            E2                      0.0112              Q   
+181OS cG $I|g(prompt)=68 {I5}                                                   
 181OSS G KC=0.0088 3$LC=0.00182 6                                               
 181OS  L 4447.4     4 41/2-                                                 L   
-181OS  G 649.1     2  13.8   20 E2                      0.0124              Q   
+181OS  G 649.1     2            E2                      0.0124              Q   
+181OS cG $I|g(prompt)=13.8 {I20}                                                
 181OSS G KC=0.0097 3$LC=0.00206 7                                               
 181OS  L     4461.312 43/2+                                                 D   
-181OS  G 643.3     7  7.1E1  4  E2                      0.0127              Q   
+181OS  G 643.3     7            E2                      0.0127              Q   
+181OS cG $I|g(prompt)=7.1E1 {I4}                                                
 181OSS G KC=0.0099 3$LC=0.00212 7                                               
 181OS  L 4511.7     4 43/2-                                                 I   
-181OS  G 346.2     2  20     4                                                  
+181OS  G 346.2     2                                                            
+181OS cG $I|g(prompt)=20 {I4}                                                   
 181OS cG $43/2- to 39/2- in the table of prompt low K |g-transitions            
 181OS2cG is a misprint; should be 43/2- to 41/2-                                
-181OS  G 669.4     2  24     3  E2                      0.0116              Q   
+181OS  G 669.4     2            E2                      0.0116              Q   
+181OS cG $I|g(prompt)=24 {I3}                                                   
 181OSS G KC=0.0091 3$LC=0.00190 6                                               
 181OS  L     4521.7 3 (41/2+)          3 NS      LT                         q   
 181OS cL T$from the minimum lifetime obtainable from the E|g-time lifetime      
 181OS2cL analysis with the large-volume GAMMASPHERE detectors (2003Cu03)        
-181OS  G 194.9     1  11.9   15 D                                           K   
+181OS  G 194.9     1            D                                           K   
+181OS cG $I|g(prompt)=11.9 {I15}                                                
 181OS cG E$195.4 {I1}, I|g=21.6 {I10} from table of prompt low K |g-transitions 
-181OS  G 381.9     1  11.4   16 D                                           K   
+181OS  G 381.9     1            D                                           K   
+181OS cG $I|g(prompt)=11.4 {I16}                                                
 181OS  L 4526.9     4 43/2-                                                 A   
-181OS  G 663.2     1  90     8  E2                      0.0119              Q   
+181OS  G 663.2     1            E2                      0.0119              Q   
+181OS cG $I|g(prompt)=90 {I8}                                                   
 181OSS G KC=0.0093 3$LC=0.00195 6                                               
 181OS  L 4612.6     5 41/2-                                                 K   
-181OS  G 735.8     3  9.3    20 E2                                          Q   
+181OS  G 735.8     3            E2                                          Q   
+181OS cG $I|g(prompt)=9.3 {I20}                                                 
 181OSS G CC=0.0095$KC=0.00748 23$LC=0.00148 5                                   
 181OS  L     4631.8 4 (41/2+)                                               p   
-181OS  G 305.0     1  50     4  D                                           K   
+181OS  G 305.0     1            D                                           K   
+181OS cG $I|g(prompt)=50 {I4}                                                   
 181OS  L     4673.9 3 45/2-             0.152 PS 14                         E   
-181OS  G 704.8     1  99     4  E2                      0.0104              Q   
+181OS  G 704.8     1            E2                      0.0104              Q   
+181OS cG $I|g(prompt)=99 {I4}                                                   
 181OSS G KC=0.00817 25$LC=0.00166 5                                             
 181OS  L 4685.1     4 43/2-                                                 H   
-181OS  G 710.9     1  32     3  E2                      0.0102              Q   
+181OS  G 710.9     1            E2                      0.0102              Q   
+181OS cG $I|g(prompt)=32 {I3}                                                   
 181OSS G KC=0.00803 24$LC=0.00162 5                                             
 181OS  L     4794.0 4 (45/2-)                                               J   
-181OS  G 620.2     2  25     3  E2                      0.0138              Q   
+181OS  G 620.2     2            E2                      0.0138              Q   
+181OS cG $I|g(prompt)=25 {I3}                                                   
 181OSS G KC=0.0107 4$LC=0.00234 7                                               
 181OS  L 4843.5     5 45/2-                                                 i   
-181OS  G 678.3     4  11     3  E2                      0.0113              Q   
+181OS  G 678.3     4            E2                      0.0113              Q   
+181OS cG $I|g(prompt)=11 {I3}                                                   
 181OSS G KC=0.0088 3$LC=0.00184 6                                               
 181OS  L     4844.2 4 (43/2+)                                               Q   
-181OS  G 322.4     1  24.8   25 D                                           K   
+181OS  G 322.4     1            D                                           K   
+181OS cG $I|g(prompt)=24.8 {I25}                                                
 181OS  L     4887.5 4 45/2-                                                 a   
-181OS  G 702.8     1  90     7  E2                      0.0104              Q   
+181OS  G 702.8     1            E2                      0.0104              Q   
+181OS cG $I|g(prompt)=90 {I7}                                                   
 181OSS G KC=0.00822 25$LC=0.00167 5                                             
 181OS  L     4947.1 4 (43/2-)                                               S   
-181OS  G 315.3     1  18.8   14 D                                           K   
+181OS  G 315.3     1            D                                           K   
+181OS cG $I|g(prompt)=18.8 {I14}                                                
 181OS  L 5031.3     9 49/2+            0.215 PS  21                         d   
-181OS  G 708.2     4  145    8  E2                      0.0103              Q   
+181OS  G 708.2     4            E2                      0.0103              Q   
+181OS cG $I|g(prompt)=145 {I8}                                                  
 181OSS G KC=0.00809 25$LC=0.00164 5                                             
 181OS  L     5060.9 3 45/2-                                                 h   
-181OS  G 725.1     1  52     5  E2                      0.0098              Q   
+181OS  G 725.1     1            E2                      0.0098              Q   
+181OS cG $I|g(prompt)=52 {I5}                                                   
 181OSS G KC=0.00771 24$LC=0.00154 5                                             
 181OS  L     5112.8 3 (43/2+)                                               P   
-181OS  G 165.6     5  1.0    5                                              K   
+181OS  G 165.6     5                                                        K   
+181OS cG $I|g(prompt)=1.0 {I5}                                                  
 181OS cG M$M1 listed by 2003Cu03 is inconsistent with |DJ|p                     
 181OS cG $(43/2+) to (43/2+) as listed in table of prompt high K |g-transitions 
 181OS2cG is a misprint; it should be (43/2+) to (43/2-)                         
-181OS  G 268.6     1  14.1   13 D                                           K   
+181OS  G 268.6     1            D                                           K   
+181OS cG $I|g(prompt)=14.1 {I13}                                                
 181OSF G FL=4844.2                                                              
-181OS  G 480.9     1  45     3  D                                           K   
-181OS  G 591.0     1  18.6   16 D                                           K   
-181OS  G 786.3     1  48     3  Q                                           K   
+181OS  G 480.9     1            D                                           K   
+181OS cG $I|g(prompt)=45 {I3}                                                   
+181OS  G 591.0     1            D                                           K   
+181OS cG $I|g(prompt)=18.6 {I16}                                                
+181OS  G 786.3     1            Q                                           K   
+181OS cG $I|g(prompt)=48 {I3}                                                   
 181OS  L     5165.7 5 45/2-                                                 L   
-181OS  G 718.4     2  16.4   20 E2                      0.0100              Q   
+181OS  G 718.4     2            E2                      0.0100              Q   
+181OS cG $I|g(prompt)=16.4 {I20}                                                
 181OSS G KC=0.00786 24$LC=0.00158 5                                             
 181OS  L 5171.3    12 47/2+                                                 D   
-181OS  G 710.0     3  18     3  E2                      0.0102              Q   
+181OS  G 710.0     3            E2                      0.0102              Q   
+181OS cG $I|g(prompt)=18 {I3}                                                   
 181OSS G KC=0.00805 25$LC=0.00163 5                                             
 181OS  L 5178.6     4 (45/2+)                                               q   
-181OS  G 334.3     1  4.7    9  D                                           K   
+181OS  G 334.3     1            D                                           K   
+181OS cG $I|g(prompt)=4.7 {I9}                                                  
 181OSF G FL=4844.2                                                              
-181OS  G 657.4     3  2.3    7  E2                      0.0121              Q   
+181OS  G 657.4     3            E2                      0.0121              Q   
+181OS cG $I|g(prompt)=2.3 {I7}                                                  
 181OSS G KC=0.0094 3$LC=0.00200 6                                               
 181OSF G FLAG=K                                                                 
 181OS  L     5211.6 4 47/2-                                                 I   
-181OS  G 699.8     2  23     4  E2                      0.0105              Q   
+181OS  G 699.8     2            E2                      0.0105              Q   
+181OS cG $I|g(prompt)=23 {I4}                                                   
 181OSS G KC=0.00829 25$LC=0.00169 5                                             
 181OS  L 5259.5     4 47/2-                                                 A   
-181OS  G 732.6     2  75     8  E2                                          Q   
+181OS  G 732.6     2            E2                                          Q   
+181OS cG $I|g(prompt)=75 {I8}                                                   
 181OSS G CC=0.0095$KC=0.00755 23$LC=0.00150 5                                   
 181OS  L     5273.9 4 (45/2-)                                               s   
-181OS  G 326.8     1  1.7    7  D                                           K   
+181OS  G 326.8     1            D                                           K   
+181OS cG $I|g(prompt)=1.7 {I7}                                                  
 181OS  L 5378.9     6 45/2-                                                 K   
-181OS  G 766.3     3  10.7   20 E2                                          Q   
+181OS  G 766.3     3            E2                                          Q   
+181OS cG $I|g(prompt)=10.7 {I20}                                                
 181OSS G CC=0.0087$KC=0.00689 21$LC=0.00134 4                                   
 181OS  L 5427.1     4 47/2-                                                 H   
-181OS  G 741.9     1  35.7   20 E2                                          Q   
+181OS  G 741.9     1            E2                                          Q   
+181OS cG $I|g(prompt)=35.7 {I20}                                                
 181OSS G CC=0.0093$KC=0.00736 22$LC=0.00145 5                                   
 181OS  L     5454.8 4 49/2-             0.159 PS 14                         E   
-181OS  G 780.9     1  66     3  E2                                          Q   
+181OS  G 780.9     1            E2                                          Q   
+181OS cG $I|g(prompt)=66 {I3}                                                   
 181OSS G CC=0.0083$KC=0.00663 20$LC=0.00128 4                                   
 181OS  L     5469.0 4 (45/2+)                                               p   
-181OS  G 356.2     1  100    5  D                                           K   
-181OS  G 836.3     2  9.8    15 Q                                           K  ?
+181OS  G 356.2     1            D                                           K   
+181OS cG $I|g(prompt)=100 {I5}                                                  
+181OS  G 836.3     2            Q                                           K  ?
+181OS cG $I|g(prompt)=9.8 {I15}                                                 
 181OS  L     5490.8 5 (49/2-)                                               J   
-181OS  G 696.8     2  10.9   10 E2                      0.0106              Q   
+181OS  G 696.8     2            E2                      0.0106              Q   
+181OS cG $I|g(prompt)=10.9 {I10}                                                
 181OSS G KC=0.0084 3$LC=0.00171 6                                               
 181OS  L     5509.7 4 (47/2+)                                               r   
 181OS cL J$(45/2) in the level scheme of high K isomer feeding and decay.       
-181OS  G 331.2     1  0.1    1  D                                           K   
-181OS  G 665.5     1  0.1    10 Q                                           K   
+181OS  G 331.2     1            D                                           K   
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
+181OS  G 665.5     1            Q                                           K   
+181OS cG $I|g(prompt)=0.1 {I10}                                                 
 181OSF G FL=4844.2                                                              
 181OS  L 5523.7     4 (47/2+)                                               Q   
-181OS  G 345.2     2  2.3    5  D                                           K   
-181OS  G 679.8     3  2.0    6  E2                      0.0112              Q   
+181OS  G 345.2     2            D                                           K   
+181OS cG $I|g(prompt)=2.3 {I5}                                                  
+181OS  G 679.8     3            E2                      0.0112              Q   
+181OS cG $I|g(prompt)=2.0 {I6}                                                  
 181OSS G KC=0.0088 3$LC=0.00182 6                                               
 181OSF G FLAG=K                                                                 
 181OSF G FL=4844.2                                                              
 181OS  L 5541.5     8 49/2-                                                 i   
-181OS  G 698.0     5  9      3  E2                      0.0106              Q   
+181OS  G 698.0     5            E2                      0.0106              Q   
+181OS cG $I|g(prompt)=9 {I3}                                                    
 181OSS G KC=0.0083 3$LC=0.00170 6                                               
 181OSF G FL=4843.5                                                              
 181OS  L 5613.9    11 (47/2-)                                               S   
-181OS  G 340.0     10 0.1    1  D                                           K  ?
+181OS  G 340.0     10           D                                           K  ?
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
 181OS  L     5653.9 4 49/2-                                                 C   
-181OS  G 766.4     1  49.2   20 Q                                               
+181OS  G 766.4     1            Q                                               
+181OS cG $I|g(prompt)=49.2 {I20}                                                
 181OS  L     5673.5 5 49/2-                                                 a   
-181OS  G 786.0     3  29     7  E2                                          Q   
+181OS  G 786.0     3            E2                                          Q   
+181OS cG $I|g(prompt)=29 {I7}                                                   
 181OSS G CC=0.00822$KC=0.00655 20$LC=0.00126 4                                  
 181OS cG M$DCO=0.68 {I4} from prompt transitions, probably for 786.0|g + 786.5|g
 181OS  L     5808.6 4 49/2-                                                 h   
-181OS  G 747.7     1  50     4  E2                                          Q   
+181OS  G 747.7     1            E2                                          Q   
+181OS cG $I|g(prompt)=50 {I4}                                                   
 181OSS G CC=0.0091$KC=0.00724 22$LC=0.00142 5                                   
 181OS  L     5831.9 4 (47/2+)                                               P   
-181OS  G 362.9     1  97     5  D                                           K   
+181OS  G 362.9     1            D                                           K   
+181OS cG $I|g(prompt)=97 {I5}                                                   
 181OS  L 5833.6    11 53/2+             0.173 PS 14                         d   
-181OS  G 802.3     7  86     8  E2                                          Q   
+181OS  G 802.3     7            E2                                          Q   
+181OS cG $I|g(prompt)=86 {I8}                                                   
 181OSS G CC=0.00787$KC=0.00628 19$LC=0.00119 4                                  
 181OS  L 5879.5     4 (49/2+)                                               q   
-181OS  G 355.8     1  10.1   14 D                                           K   
-181OS  G 700.7     2  5.9    8  E2                      0.0105              Q   
+181OS  G 355.8     1            D                                           K   
+181OS cG $I|g(prompt)=10.1 {I14}                                                
+181OS  G 700.7     2            E2                      0.0105              Q   
+181OS cG $I|g(prompt)=5.9 {I8}                                                  
 181OSS G KC=0.00827 25$LC=0.00168 5                                             
 181OSF G FLAG=K                                                                 
 181OS  L     5921.8 8 49/2-                                                 L   
-181OS  G 756.1     6  4.1    20 E2                                          Q   
+181OS  G 756.1     6            E2                                          Q   
+181OS cG $I|g(prompt)=4.1 {I20}                                                 
 181OSS G CC=0.0089$KC=0.00708 22$LC=0.00139 5                                   
 181OS  L 5930.9     6 51/2-                                                 I   
-181OS  G 719.4     4  13     3  E2                      0.0099              Q   
+181OS  G 719.4     4            E2                      0.0099              Q   
+181OS cG $I|g(prompt)=13 {I3}                                                   
 181OSS G KC=0.00784 24$LC=0.00157 5                                             
 181OS  L 5965.1    13 51/2+                                                 D   
-181OS  G 793.9     4  28     6  E2                                          Q   
+181OS  G 793.9     4            E2                                          Q   
+181OS cG $I|g(prompt)=28 {I6}                                                   
 181OSS G CC=0.00805$KC=0.00642 20$LC=0.00123 4                                  
 181OS  L     5965.2 5 (49/2-)                                               s   
-181OS  G 691.3     3  2.3    6  Q                                           K   
+181OS  G 691.3     3            Q                                           K   
+181OS cG $I|g(prompt)=2.3 {I6}                                                  
 181OS  L 6019.7     4 51/2-                                                 B   
-181OS  G 760.2     1  23.4   20 Q                                               
+181OS  G 760.2     1            Q                                               
+181OS cG $I|g(prompt)=23.4 {I20}                                                
 181OS  L 6060.7     4 51/2-                                                 A   
-181OS  G 801.2     1  39     3  E2                                          Q   
+181OS  G 801.2     1            E2                                          Q   
+181OS cG $I|g(prompt)=39 {I3}                                                   
 181OSS G CC=0.00789$KC=0.00630 19$LC=0.00120 4                                  
 181OS  L     6177.8 4 (51/2+)                                               r   
-181OS  G 668.1     2  6.0    8  E2                      0.0117              Q   
+181OS  G 668.1     2            E2                      0.0117              Q   
+181OS cG $I|g(prompt)=6.0 {I8}                                                  
 181OSS G KC=0.0091 3$LC=0.00191 6                                               
 181OSF G FLAG=K                                                                 
 181OS  L 6181.3     7 (49/2-)                                               K   
-181OS  G 802.4     4  1.4    10                                                ?
+181OS  G 802.4     4                                                           ?
+181OS cG $I|g(prompt)=1.4 {I10}                                                 
 181OS  L 6191.0     4 51/2-                                                 H   
-181OS  G 764.0     1  29.3   20 E2                                          Q   
+181OS  G 764.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=29.3 {I20}                                                
 181OSS G CC=0.0087$KC=0.00693 21$LC=0.00135 4                                   
 181OS  L     6208.1 4 (49/2+)                                               p   
-181OS  G 376.2     1  94     5  D                                           K   
+181OS  G 376.2     1            D                                           K   
+181OS cG $I|g(prompt)=94 {I5}                                                   
 181OSF G FL=5831.9                                                              
 181OS  L 6242.2     4 (51/2+)                                               Q   
-181OS  G 362.5     2  4.1    9  D                                           K   
-181OS  G 718.7     2  7.5    10 E2                      0.0099              Q   
+181OS  G 362.5     2            D                                           K   
+181OS cG $I|g(prompt)=4.1 {I9}                                                  
+181OS  G 718.7     2            E2                      0.0099              Q   
+181OS cG $I|g(prompt)=7.5 {I10}                                                 
 181OSS G KC=0.00785 24$LC=0.00158 5                                             
 181OSF G FLAG=K                                                                 
 181OS  L 6263.9     9 53/2-                                                 i   
-181OS  G 722.3     5  5      3  E2                      0.0098              Q   
+181OS  G 722.3     5            E2                      0.0098              Q   
+181OS cG $I|g(prompt)=5 {I3}                                                    
 181OSS G KC=0.00777 24$LC=0.00156 5                                             
 181OS  L     6278.9 5 (53/2-)                                               J   
-181OS  G 788.1     1  16.9   10 E2                                          Q   
+181OS  G 788.1     1            E2                                          Q   
+181OS cG $I|g(prompt)=16.9 {I10}                                                
 181OSS G CC=0.00817$KC=0.00651 20$LC=0.00125 4                                  
 181OS  L     6301.1 4 53/2-            0.180 PS  21                         E   
-181OS  G 846.3     1  65     3  E2                                          Q   
+181OS  G 846.3     1            E2                                          Q   
+181OS cG $I|g(prompt)=65 {I3}                                                   
 181OSS G CC=0.00704$KC=0.00565 17$LC=0.00105 4                                  
 181OS  L     6403.4 4 53/2-                                                 C   
-181OS  G 749.5     1  27.1   20 E2                                          Q   
+181OS  G 749.5     1            E2                                          Q   
+181OS cG $I|g(prompt)=27.1 {I20}                                                
 181OSS G CC=0.0091$KC=0.00721 22$LC=0.00142 5                                   
 181OS  L     6475.4 4 (51/2+)                                               P   
-181OS  G 267.3     1  39     3  D                                           K   
-181OS  G 643.4     9  0.4    12 Q                                           K   
+181OS  G 267.3     1            D                                           K   
+181OS cG $I|g(prompt)=39 {I3}                                                   
+181OS  G 643.4     9            Q                                           K   
+181OS cG $I|g(prompt)=0.4 {I12}                                                 
 181OSF G FL=5831.9                                                              
 181OS  L     6521.0 6 53/2-                                                 a   
-181OS  G 847.5     4  29     7  E2                                          Q   
+181OS  G 847.5     4            E2                                          Q   
+181OS cG $I|g(prompt)=29 {I7}                                                   
 181OSS G CC=0.00702$KC=0.00563 17$LC=0.00104 4                                  
 181OS cG $Assignment to the |n1/2[521] band in the table                        
 181OS2cG of prompt low K |g-transitions seems a misprint;                       
@@ -2359,246 +2652,324 @@
 181OSS G CC=0.0087$KC=0.00690 21$LC=0.00134 4                                   
 181OSF G FLAG=X                                                                 
 181OS  L     6607.1 4 (51/2-)                                               S   
-181OS  G 399.0     1  22.3   17 D                                           K   
+181OS  G 399.0     1            D                                           K   
+181OS cG $I|g(prompt)=22.3 {I17}                                                
 181OS  L     6614.5 4 (53/2+)                                               q   
-181OS  G 372.5     10 0.1    1  D                                           K   
-181OS  G 735.0     2  1.5    4  E2                                          Q   
+181OS  G 372.5     10           D                                           K   
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
+181OS  G 735.0     2            E2                                          Q   
+181OS cG $I|g(prompt)=1.5 {I4}                                                  
 181OSS G CC=0.0095$KC=0.00750 23$LC=0.00149 5                                   
 181OSF G FLAG=K                                                                 
 181OS  L 6678.5    10 55/2-                                                 I   
-181OS  G 747.6     8  6      3  E2                                          Q   
+181OS  G 747.6     8            E2                                          Q   
+181OS cG $I|g(prompt)=6 {I3}                                                    
 181OSS G CC=0.0091$KC=0.00725 22$LC=0.00143 5                                   
 181OS  L 6729.4     9 53/2-                                                 L   
-181OS  G 807.5     5  6.4    20 E2                                          Q   
+181OS  G 807.5     5            E2                                          Q   
+181OS cG $I|g(prompt)=6.4 {I20}                                                 
 181OSS G CC=0.00777$KC=0.00620 19$LC=0.00118 4                                  
 181OS  L 6731.5    12 57/2+             0.125 PS +21-14                     d   
-181OS  G 897.9     3  45     8  E2                                          Q   
+181OS  G 897.9     3            E2                                          Q   
+181OS cG $I|g(prompt)=45 {I8}                                                   
 181OSS G CC=0.00623$KC=0.00502 15$LC=0.00091 3                                  
 181OSF G FL=5833.6                                                              
 181OS cG E$899.0 in the table of lifetime measurements                          
 181OS  L 6806.2     5 55/2-                                                 B   
-181OS  G 786.5     2  17.9   20 E2                                          Q   
+181OS  G 786.5     2            E2                                          Q   
+181OS cG $I|g(prompt)=17.9 {I20}                                                
 181OSS G CC=0.00821$KC=0.00654 20$LC=0.00125 4                                  
 181OS cG M$DCO=0.68 {I4} from prompt transitions, probably for 786.0|g + 786.5|g
 181OS  L 6841.9     8 55/2+                                                 D   
-181OS  G 876.7     6  21     7  E2                                          Q   
+181OS  G 876.7     6            E2                                          Q   
+181OS cG $I|g(prompt)=21 {I7}                                                   
 181OSS G CC=0.00655$KC=0.00526 16$LC=0.00096 3                                  
 181OSF G FL=5965.1                                                              
 181OS  L     6855.0 5 (55/2+)                                               R   
-181OS  G 677.2     2  3.9    6  Q                                           K   
+181OS  G 677.2     2            Q                                           K   
+181OS cG $I|g(prompt)=3.9 {I6}                                                  
 181OS  L     6874.0 5 (55/2+)                                               r   
-181OS  G 696.2     2  2.6    6  E2                      0.0107              Q   
+181OS  G 696.2     2            E2                      0.0107              Q   
+181OS cG $I|g(prompt)=2.6 {I6}                                                  
 181OSS G KC=0.0084 3$LC=0.00171 6                                               
 181OSF G FLAG=K                                                                 
 181OS  L     6904.7 4 55/2-                                                 A   
-181OS  G 844.0     1  44     3  E2                                          Q   
+181OS  G 844.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=44 {I3}                                                   
 181OSS G CC=0.00708$KC=0.00568 17$LC=0.00106 4                                  
 181OS  L     6921.4 4 (53/2+)                                               p   
-181OS  G 314.3     22 0.1    1  D                                           K  ?
-181OS  G 446.0     1  46.6   24 D                                           K   
+181OS  G 314.3     22           D                                           K  ?
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
+181OS  G 446.0     1            D                                           K   
+181OS cG $I|g(prompt)=46.6 {I24}                                                
 181OS  L 6991.5     5 (55/2+)                                               Q   
-181OS  G 376.9     10 0.1    1  D                                           K   
-181OS  G 749.3     3  0.1    6  E2                                          Q   
+181OS  G 376.9     10           D                                           K   
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
+181OS  G 749.3     3            E2                                          Q   
+181OS cG $I|g(prompt)=0.1 {I6}                                                  
 181OSS G CC=0.0091$KC=0.00721 22$LC=0.00142 5                                   
 181OSF G FLAG=K                                                                 
 181OS  L     6995.7 5 55/2-                                                 H   
-181OS  G 804.6     2  18.1   20 E2                                          Q   
+181OS  G 804.6     2            E2                                          Q   
+181OS cG $I|g(prompt)=18.1 {I20}                                                
 181OSS G CC=0.00783$KC=0.00625 19$LC=0.00119 4                                  
 181OS  L 6999.4    10 (57/2-)                                               i   
-181OS  G 735.5     4  8.8    20                                                ?
+181OS  G 735.5     4                                                           ?
+181OS cG $I|g(prompt)=8.8 {I20}                                                 
 181OS  L 7014.4     8 (53/2-)                                               K   
-181OS  G 833.1     2  14.4   20                                                ?
+181OS  G 833.1     2                                                           ?
+181OS cG $I|g(prompt)=14.4 {I20}                                                
 181OS  L     7137.9 5 (57/2-)                                               J   
-181OS  G 859.0     2  10.9   10 E2                                          Q   
+181OS  G 859.0     2            E2                                          Q   
+181OS cG $I|g(prompt)=10.9 {I10}                                                
 181OSS G CC=0.00683$KC=0.00548 17$LC=0.00101 3                                  
 181OS  L     7200.1 4 57/2-                                                 E   
-181OS  G 899.0     1  22.0   20 E2                                          Q   
+181OS  G 899.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=22.0 {I20}                                                
 181OSS G CC=0.00622$KC=0.00501 15$LC=0.00091 3                                  
 181OS cG E$902 in low K level scheme                                            
 181OS  L     7213.7 5 (57/2-)                                               G   
-181OS  G 912.6     3  5.3    10                                                 
+181OS  G 912.6     3                                                            
+181OS cG $I|g(prompt)=5.3 {I10}                                                 
 181OS  L     7229.4 4 57/2-                                                 C   
-181OS  G 826.0     1  24.8   20 E2                                          Q   
+181OS  G 826.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=24.8 {I20}                                                
 181OSS G CC=0.00741$KC=0.00593 18$LC=0.00111 4                                  
 181OS  L     7243.6 4 (55/2+)                                                   
 181OS cL E$mis-listed as a member K=41/2 band                                   
 181OS2cL in table of prompt high K |g-transitions                               
-181OS  G 322.2     1  6.8    10 D                                           K   
+181OS  G 322.2     1            D                                           K   
+181OS cG $I|g(prompt)=6.8 {I10}                                                 
 181OS  L     7353.8 4 (55/2+)                                               P   
-181OS  G 432.4     1  13.9   12 D                                           K   
+181OS  G 432.4     1            D                                           K   
+181OS cG $I|g(prompt)=13.9 {I12}                                                
 181OS  L     7361.9 8 57/2-                                                 a   
-181OS  G 840.9     4  28     6  E2                                          Q   
+181OS  G 840.9     4            E2                                          Q   
+181OS cG $I|g(prompt)=28 {I6}                                                   
 181OSS G CC=0.00714$KC=0.00572 18$LC=0.00106 4                                  
 181OS  L     7362.811 57/2-                                                 h   
-181OS  G 788.2     3  14     4  E2                                          Q   
+181OS  G 788.2     3            E2                                          Q   
+181OS cG $I|g(prompt)=14 {I4}                                                   
 181OSS G CC=0.00817$KC=0.00651 20$LC=0.00125 4                                  
 181OS  L     7381.5 5 (57/2+)                                               q   
-181OS  G 390.1     10 9.1    9  D                                           K   
-181OS  G 767.0     3  1.5    6  E2                                          Q   
+181OS  G 390.1     10           D                                           K   
+181OS cG $I|g(prompt)=9.1 {I9}                                                  
+181OS  G 767.0     3            E2                                          Q   
+181OS cG $I|g(prompt)=1.5 {I6}                                                  
 181OSS G CC=0.0087$KC=0.00688 21$LC=0.00134 4                                   
 181OSF G FLAG=K                                                                 
 181OS  L 7455.9    11 59/2-                                                 I   
-181OS  G 777.4     3  4.0    10 E2                                          Q   
+181OS  G 777.4     3            E2                                          Q   
+181OS cG $I|g(prompt)=4.0 {I10}                                                 
 181OSS G CC=0.0084$KC=0.00670 20$LC=0.00129 4                                   
 181OS  L     7486.8 4 (55/2+)                                                   
-181OS  G 565.2     7  9.1    12 Q                                           K   
-181OS  G 1011.4    2  5.6    9  Q                                           K   
+181OS  G 565.2     7            Q                                           K   
+181OS cG $I|g(prompt)=9.1 {I12}                                                 
+181OS  G 1011.4    2            Q                                           K   
+181OS cG $I|g(prompt)=5.6 {I9}                                                  
 181OS  L     7509.1 5 (59/2+)                                               R   
-181OS  G 654.1     2  2.1    4  E2                      0.0122              Q   
+181OS  G 654.1     2            E2                      0.0122              Q   
+181OS cG $I|g(prompt)=2.1 {I4}                                                  
 181OSS G KC=0.0095 3$LC=0.00202 6                                               
 181OSF G FLAG=K                                                                 
 181OS  L     7528.2 4 (57/2+)                                                   
-181OS  G 284.6     1  5.4    5  D                                           K   
+181OS  G 284.6     1            D                                           K   
+181OS cG $I|g(prompt)=5.4 {I5}                                                  
 181OS  L 7583.7    10 57/2-                                                 L   
-181OS  G 854.3     3  11.6   20 E2                                          Q   
+181OS  G 854.3     3            E2                                          Q   
+181OS cG $I|g(prompt)=11.6 {I20}                                                
 181OSS G CC=0.00691$KC=0.00554 17$LC=0.00103 3                                  
 181OSF G FL=6729.4                                                              
 181OS  L     7629.0 6 (59/2+)                                               r   
-181OS  G 755.0     4  1.2    4  E2                                          Q   
+181OS  G 755.0     4            E2                                          Q   
+181OS cG $I|g(prompt)=1.2 {I4}                                                  
 181OSS G CC=0.0090$KC=0.00710 22$LC=0.00139 5                                   
 181OSF G FLAG=K                                                                 
 181OS  L 7664.2     5 59/2-                                                 B   
-181OS  G 858.0     1  21.7   20 E2                                          Q   
+181OS  G 858.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=21.7 {I20}                                                
 181OSS G CC=0.00684$KC=0.00550 17$LC=0.00101 3                                  
 181OS  L 7728.8    13 61/2+                                                 d   
-181OS  G 997.3     5  25     9  E2                                          Q   
+181OS  G 997.3     5            E2                                          Q   
+181OS cG $I|g(prompt)=25 {I9}                                                   
 181OSS G CC=0.00504$KC=0.00409 13$LC=0.00071 2                                  
 181OSF G FL=6731.5                                                              
 181OS  L 7750.3    11 (61/2-)                                               i   
-181OS  G 750.9     5  6.4    20                                                ?
+181OS  G 750.9     5                                                           ?
+181OS cG $I|g(prompt)=6.4 {I20}                                                 
 181OS  L     7773.411 (59/2+)                                               Q   
-181OS  G 781.9     10 0.1    1  E2                                          Q   
+181OS  G 781.9     10           E2                                          Q   
+181OS cG $I|g(prompt)=0.1 {I1}                                                  
 181OSS G CC=0.00831$KC=0.00662 20$LC=0.00127 4                                  
 181OSF G FLAG=K                                                                 
 181OS  L 7796       4 59/2+                                                 D   
-181OS  G 954       4  8.7    24 E2                                          Q   
+181OS  G 954       4            E2                                          Q   
+181OS cG $I|g(prompt)=8.7 {I24}                                                 
 181OSS G CC=0.00551$KC=0.00446 14$LC=0.00079 2                                  
 181OS  L 7802.7     5 59/2-                                                 A   
-181OS  G 898.0     1  22.0   20 E2                                          Q   
+181OS  G 898.0     1            E2                                          Q   
+181OS cG $I|g(prompt)=22.0 {I20}                                                
 181OSS G CC=0.00623$KC=0.00502 15$LC=0.00091 3                                  
 181OS  L     7842.7 5 59/2-                                                 H   
-181OS  G 847.0     2  25.8   20 E2                                          Q   
+181OS  G 847.0     2            E2                                          Q   
+181OS cG $I|g(prompt)=25.8 {I20}                                                
 181OSS G CC=0.00703$KC=0.00564 17$LC=0.00105 4                                  
 181OS cG $Assignment to 7/2[514] band in table of prompt low K |g-transitions   
 181OS2cG seems a misprint; should be in K=23/2- band                            
 181OS3cG as in authors' low K level scheme                                      
 181OS  L 7863.8     8 (57/2-)                                               K   
-181OS  G 849.4     2  18.5   20                                                ?
+181OS  G 849.4     2                                                           ?
+181OS cG $I|g(prompt)=18.5 {I20}                                                
 181OS  L     7927.0 4 (57/2+)                                               p   
-181OS  G 440.2     1  26.5   23 D                                           K   
-181OS  G 573.2     1  10.6   10 D                                           K   
+181OS  G 440.2     1            D                                           K   
+181OS cG $I|g(prompt)=26.5 {I23}                                                
+181OS  G 573.2     1            D                                           K   
+181OS cG $I|g(prompt)=10.6 {I10}                                                
 181OS  L 8095.4    11 61/2-                                                 C   
 181OS  G 866                                                                X  ?
 181OS  L 8163.8    15 (61/2-)                                               h   
 181OS  G 801                                                                   ?
 181OSF G FL=7362.8                                                              
 181OS  L     8169.7 6 (61/2-)                                               G   
-181OS  G 956.0     3  2.9    9  E2                                          Q   
+181OS  G 956.0     3            E2                                          Q   
+181OS cG $I|g(prompt)=2.9 {I9}                                                  
 181OSS G CC=0.00549$KC=0.00444 14$LC=0.00079 2                                  
 181OS  L     8173.5 6 (61/2+)                                               q   
-181OS  G 792.0     3  1.7    6  E2                                          Q   
+181OS  G 792.0     3            E2                                          Q   
+181OS cG $I|g(prompt)=1.7 {I6}                                                  
 181OSS G CC=0.00809$KC=0.00645 20$LC=0.00123 4                                  
 181OSF G FLAG=K                                                                 
 181OS  L     8173.6 4 61/2-                                                 E   
-181OS  G 973.5     2  10.7   10 E2                                          Q   
+181OS  G 973.5     2            E2                                          Q   
+181OS cG $I|g(prompt)=10.7 {I10}                                                
 181OSS G CC=0.00529$KC=0.00428 13$LC=0.00075 2                                  
 181OS  L     8231.7 6 (63/2+)                                               R   
-181OS  G 722.6     3  1.3    3  E2                      0.0098              Q   
+181OS  G 722.6     3            E2                      0.0098              Q   
+181OS cG $I|g(prompt)=1.3 {I3}                                                  
 181OSS G KC=0.00777 24$LC=0.00156 5                                             
 181OSF G FLAG=K                                                                 
 181OS  L     8259.611 61/2-                                                 a   
-181OS  G 897.7     8  11     5  E2                                          Q   
+181OS  G 897.7     8            E2                                          Q   
+181OS cG $I|g(prompt)=11 {I5}                                                   
 181OSS G CC=0.00624$KC=0.00502 15$LC=0.00091 3                                  
 181OSF G FL=7361.9                                                              
 181OS  L 8261.7    11 (63/2-)                                               I   
-181OS  G 805.8     3  1.7    10                                                ?
+181OS  G 805.8     3                                                           ?
+181OS cG $I|g(prompt)=1.7 {I10}                                                 
 181OS  L     8452.3 4 (59/2+)                                               P   
-181OS  G 525.3     1  9.0    10 D                                           K   
+181OS  G 525.3     1            D                                           K   
+181OS cG $I|g(prompt)=9.0 {I10}                                                 
 181OS  L 8457.1     8 (63/2+)                                               r  ?
-181OS  G 828.1     5  1.0    4  Q                                           K  ?
+181OS  G 828.1     5            Q                                           K  ?
+181OS cG $I|g(prompt)=1.0 {I4}                                                  
 181OS  L 8590.0     6 63/2-                                                 B   
-181OS  G 925.8     3  7.3    10 E2                                          Q   
+181OS  G 925.8     3            E2                                          Q   
+181OS cG $I|g(prompt)=7.3 {I10}                                                 
 181OSS G CC=0.00585$KC=0.00473 15$LC=0.00085 3                                  
 181OS  L 8716.7    11 63/2-                                                 H   
 181OS  G 874                    E2                                          Q   
 181OSS G CC=0.00659$KC=0.00530 16$LC=0.00097 3                                  
 181OSF G FLAG=X                                                                 
 181OS  L     8766.8 5 (61/2+)                                               p   
-181OS  G 314.5     3  2.1    6  D                                           K   
-181OS  G 839.9     1  13.3   15 Q                                           K  ?
+181OS  G 314.5     3            D                                           K   
+181OS cG $I|g(prompt)=2.1 {I6}                                                  
+181OS  G 839.9     1            Q                                           K  ?
+181OS cG $I|g(prompt)=13.3 {I15}                                                
 181OS  L 8782.3     5 63/2-                                                 A   
-181OS  G 979.6     1  14.7   10 E2                                          Q   
+181OS  G 979.6     1            E2                                          Q   
+181OS cG $I|g(prompt)=14.7 {I10}                                                
 181OSS G CC=0.00522$KC=0.00423 13$LC=0.00074 2                                  
 181OS  L 8819.4    16 65/2+                                                 d   
-181OS  G 1090.6    9  4.9    20 E2                                          Q   
+181OS  G 1090.6    9            E2                                          Q   
+181OS cG $I|g(prompt)=4.9 {I20}                                                 
 181OSS G CC=0.00422$KC=0.00344 11$LC=0.00058 2                                  
 181OS  L       8828 5 63/2+                                                 D   
-181OS  G 1031.7    6  9      3  E2                                          Q   
+181OS  G 1031.7    6            E2                                          Q   
+181OS cG $I|g(prompt)=9 {I3}                                                    
 181OSS G CC=0.00471$KC=0.00383 12$LC=0.00066 2                                  
 181OS  L 8971.0     7 (67/2+)                                               R  ?
-181OS  G 739.3     3  1.3    3  Q                                           K  ?
+181OS  G 739.3     3            Q                                           K  ?
+181OS cG $I|g(prompt)=1.3 {I3}                                                  
 181OS  L 8980.4    15 (65/2-)                                               C   
 181OS  G 885                                                                X  ?
 181OS  L 9090.9    11 (67/2-)                                               I   
-181OS  G 829.2     1  27.4   20                                                ?
+181OS  G 829.2     1                                                           ?
+181OS cG $I|g(prompt)=27.4 {I20}                                                
 181OSF G FL=8261.7                                                              
 181OS  L     9177.4 6 (65/2-)                                               G   
-181OS  G 1007.7    2  7.7    9  E2                                          Q   
+181OS  G 1007.7    2            E2                                          Q   
+181OS cG $I|g(prompt)=7.7 {I9}                                                  
 181OSS G CC=0.00493$KC=0.00401 12$LC=0.00070 2                                  
 181OS  L 9191       3 65/2-                                                 a   
-181OS  G 931.4     23 3      4  E2                                          Q   
+181OS  G 931.4     23           E2                                          Q   
+181OS cG $I|g(prompt)=3 {I4}                                                    
 181OSS G CC=0.00578$KC=0.00467 14$LC=0.00084 3                                  
 181OSF G FL=8259.6                                                              
 181OS  L     9202.7 5 65/2-                                                 E   
-181OS  G 1029.1    1  12.1   9  E2                                          Q   
+181OS  G 1029.1    1            E2                                          Q   
+181OS cG $I|g(prompt)=12.1 {I9}                                                 
 181OSS G CC=0.00473$KC=0.00385 12$LC=0.00067 2                                  
 181OSF G FL=8173.6                                                              
 181OS  L 9572.6     7 67/2-                                                 B   
-181OS  G 982.6     3  8.8    10 E2                                          Q   
+181OS  G 982.6     3            E2                                          Q   
+181OS cG $I|g(prompt)=8.8 {I10}                                                 
 181OSS G CC=0.00519$KC=0.00421 13$LC=0.00074 2                                  
 181OS  L     9612.715 67/2-                                                 H   
 181OS  G 896                    E2                                          Q   
 181OSS G CC=0.00626$KC=0.00504 16$LC=0.00091 3                                  
 181OSF G FLAG=X                                                                 
 181OS  L 9859.7     6 67/2-                                                 A   
-181OS  G 1077.4    4  3.6    6  E2                                          Q   
+181OS  G 1077.4    4            E2                                          Q   
+181OS cG $I|g(prompt)=3.6 {I6}                                                  
 181OSS G CC=0.00432$KC=0.00352 11$LC=0.00060 2                                  
 181OS  L 9920       5 67/2+                                                 D   
-181OS  G 1092.7    9  4      3  E2                                          Q   
+181OS  G 1092.7    9            E2                                          Q   
+181OS cG $I|g(prompt)=4 {I3}                                                    
 181OSS G CC=0.00420$KC=0.00343 11$LC=0.00058 2                                  
 181OS  L 10001.2   18 (69/2+)                                               d   
-181OS  G 1181.8    9  5      3  E2                                          Q   
+181OS  G 1181.8    9            E2                                          Q   
+181OS cG $I|g(prompt)=5 {I3}                                                    
 181OSS G CC=0.00361$KC=0.00295 9$LC=0.00049 2                                   
 181OS  L    10229.1 7 (69/2-)                                               G   
-181OS  G 1051.7    2  7.8    9  E2                                          Q   
+181OS  G 1051.7    2            E2                                          Q   
+181OS cG $I|g(prompt)=7.8 {I9}                                                  
 181OSS G CC=0.00453$KC=0.00369 11$LC=0.00063 2                                  
 181OS  L    10308.4 7 69/2-                                                 E   
-181OS  G 1105.7    5  1.8    6  E2                                          Q   
+181OS  G 1105.7    5            E2                                          Q   
+181OS cG $I|g(prompt)=1.8 {I6}                                                  
 181OSS G CC=0.00410$KC=0.00335 10$LC=0.00057 2                                  
 181OS  L    10544.718 71/2-                                                 H   
 181OS  G 932                    E2                                          Q   
 181OSS G CC=0.00578$KC=0.00467 14$LC=0.00083 3                                  
 181OSF G FLAG=X                                                                 
 181OS  L 10596.1    7 71/2-                                                 B   
-181OS  G 1023.5    2  7.9    9  E2                                          Q   
+181OS  G 1023.5    2            E2                                          Q   
+181OS cG $I|g(prompt)=7.9 {I9}                                                  
 181OSS G CC=0.00478$KC=0.00389 12$LC=0.00067 2                                  
 181OS  L 11003.6   10 (71/2-)                                               A   
-181OS  G 1143.9    8  2.9    3                                                 ?
+181OS  G 1143.9    8                                                           ?
+181OS cG $I|g(prompt)=2.9 {I3}                                                  
 181OS  L 11264.6   20 (73/2+)                                               d   
-181OS  G 1263.4    9  15     3  E2                                          Q   
+181OS  G 1263.4    9            E2                                          Q   
+181OS cG $I|g(prompt)=15 {I3}                                                   
 181OSS G CC=0.00317$KC=0.00260 8$LC=0.00043 1                                   
 181OS  L    11317.111 (73/2-)                                               G   
-181OS  G 1088.0    9  0.9    6  E2                                          Q   
+181OS  G 1088.0    9            E2                                          Q   
+181OS cG $I|g(prompt)=0.9 {I6}                                                  
 181OSS G CC=0.00424$KC=0.00346 11$LC=0.00059 2                                  
 181OS  L    11463.9 9 73/2-                                                 E   
-181OS  G 1155.5    5  1.0    9  E2                                          Q   
+181OS  G 1155.5    5            E2                                          Q   
+181OS cG $I|g(prompt)=1.0 {I9}                                                  
 181OSS G CC=0.00377$KC=0.00308 10$LC=0.00052 2                                  
 181OS  L 11651.7    7 75/2-                                                 B   
-181OS  G 1055.6    2  7.8    9  E2                                          Q   
+181OS  G 1055.6    2            E2                                          Q   
+181OS cG $I|g(prompt)=7.8 {I9}                                                  
 181OSS G CC=0.00450$KC=0.00366 11$LC=0.00063 2                                  
 181OS  L 12586.5   22 (77/2+)                                               d   
-181OS  G 1321.9    9  2      6  E2                                          Q   
+181OS  G 1321.9    9            E2                                          Q   
+181OS cG $I|g(prompt)=2 {I6}                                                    
 181OSS G CC=0.00291$KC=0.00239 8$LC=0.00039 1                                   
 181OS  L 12741.0    8 (79/2-)                                               B   
-181OS  G 1089.3    4  2.6    6                                                 ?
+181OS  G 1089.3    4                                                           ?
+181OS cG $I|g(prompt)=2.6 {I6}                                                  
                                                                                 
