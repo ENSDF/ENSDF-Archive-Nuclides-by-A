@@ -263,14 +263,12 @@
  47TI cL J         L(d,t)=2. Ne 3/2+ from D,E2 |g to 7/2-                       
  47TIX L XREF=KLPRSU                                                            
  47TIF L FLAG=FZ                                                                
- 47TI  G 2101        22      4 (E1(+M2))                                        
- 47TI3 G MR LE 0.24 4                                                           
+ 47TI  G 2101        22      4 (E1(+M2)) 0.24    LE                             
  47TI4 G BE1W=1.9E-5 6                                                          
  47TIS G CC=7.07E-4 22$KC=1.48E-5 9$LC=1.31E-6 8$MC=1.68E-7 10$NC+=0.000690 22  
  47TIS G NC=9.1E-9 6$IPC=0.000690 22                                            
  47TIF G FLAG=QS                                                                
- 47TI  G 2259.7      100     4 (E1(+M2))                                        
- 47TI3 G MR LE 0.129 16                                                         
+ 47TI  G 2259.7      100     4 (E1(+M2)) 0.129   LE                             
  47TI4 G BE1W=6.8E-5 16                                                         
  47TIS G CC=8.24E-4 13$KC=1.28E-5 3$LC=1.135E-6 24$MC=1.45E-7 3$NC+=0.000810 13 
  47TIS G NC=7.91E-9 17$IPC=0.000810 13                                          
@@ -354,8 +352,7 @@
  47TIF L FLAG=FZ                                                                
  47TI  G  748         37     6  D,E2                                            
  47TIF G FLAG=R                                                                 
- 47TI  G 1023         100    6  (E1(+M2))                                       
- 47TI3 G MR LE 0.019 4                                                          
+ 47TI  G 1023         100    6  (E1(+M2))0.019   LE                             
  47TI4 G BE1W=6.7E-4 +19-28                                                     
  47TIS G CC=5.05E-5 7$KC=4.59E-5 7$LC=4.09E-6 6$MC=5.23E-7 8$NC+=2.84E-8 4      
  47TIS G NC=2.84E-8 4                                                           
@@ -740,18 +737,16 @@
  47TIX L XREF=CPG(*)V                                                           
  47TI cL T         other: 0.54 ps {I+18-14} from DSAM in (|a,n|g)               
  47TIF L FLAG=DGJKM                                                             
- 47TI  G 267         1.2       (M1(+E2))                                        
+ 47TI  G 267         1.2       (M1(+E2)) 0.015   LE                             
  47TI cG M         D from comparison to RUL. |D|p=no from level scheme          
- 47TI3 G MR LE 0.015 +4-7                                                       
  47TIS G CC=0.001620 23$KC=0.001466 21$LC=0.0001327 19$MC=1.697E-5 24           
  47TIS G NC+=9.14E-7 13                                                         
  47TIS G NC=9.14E-7 13                                                          
  47TI4 G BM1W=0.12 +12-5                                                        
  47TIF G FLAG=AB                                                                
  47TI  G 706.21    5  100      (M1(+E2))                                        
- 47TI3 G MR LE 0.0 GE -0.019 +10-5                                              
- 47TI cG MR        -3.0 {I30} from |g(|q) in ({+14}C,3n|g); |<0.019 {I+4-10}    
- 47TI2cG from comparison to RUL                                                 
+ 47TI cG $-0.019|<|d|<0.0 from -3.0 {I30} |g(|q) in ({+14}C,3n|g);              
+ 47TI2cG |<0.019 {I+4-10} from comparison to RUL                                
  47TI4 G BM1W=0.6 +3-5                                                          
  47TIS G CC=0.00024 6$KC=0.00022 6$LC=2.0E-5 5$MC=2.5E-6 7$NC+=1.4E-7 4         
  47TIS G NC=1.4E-7 4                                                            
@@ -832,8 +827,7 @@
  47TI  L    4672.9011 17/2-            0.12 PS   6                              
  47TIX L XREF=C                                                                 
  47TIF L FLAG=DJKM                                                              
- 47TI  G 678.95    8  100      (M1(+E2))                                        
- 47TI3 G MR LE 0.021 6 GE -0.021 6                                              
+ 47TI  G 678.95    8  100      (M1(+E2)) 0.021   LE                             
  47TI cG MR        -0.4 {I5} from |g(|q) in ({+14}C,3n|g); |<0.021 {I6} from    
  47TI2cG comparison to RUL                                                      
  47TI3 G BM1=0.39 20                                                            
@@ -901,9 +895,8 @@
  47TI  G 703.32    5 86        (M1(+E2))                                        
  47TI cG M         D(+Q) from |g(|q) in ({+14}C,3n|g). |D|p=yes from level      
  47TIxcG scheme                                                                 
- 47TI3 G MR LE +0.02 GE -0.028 6                                                
- 47TI cG MR        -0.18 {I20} from |g(|q) in ({+14}C,3n|g); |<0.028 {I6} from  
- 47TI2cG comparison to RUL                                                      
+ 47TI cG $-0.028|<|d|<0.02 from -0.18 {I20} |g(|q) in ({+14}C,3n|g);            
+ 47TI2cG |<0.028 {I6} from comparison to RUL                                    
  47TI3 G BM1W=0.6 5                                                             
  47TIF G FL=4494.11                                                             
  47TIS G CC=0.00022 9$KC=0.00020 8$LC=0.000018$MC=2.25E-6 10$NC+=1.22E-7 5      
@@ -2526,7 +2519,7 @@
  47TI  L 0.          5/2-                                                       
  47TI  L 157         7/2-                                                       
  47TI  G 157                    D+Q                                             
- 47TI3 G MR LE -0.05 2 GE -0.08 2                                               
+ 47TI cG $-0.08|<|d|<-0.05                                                      
  47TI  L 1547        3/2-                                                       
  47TI  G 1390        50      5                                                  
  47TI  G 1547        50      5  D+Q                                             
@@ -2801,7 +2794,6 @@
  47TI  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47TI cG           1974Di08: E=4.9, 5.4, and 5.9 MeV. Measured |s{-|g}(|q).     
  47TI2cG |q=55|' or 125|'.                                                      
- 47TI CG RI$LABEL=SIGMAG(THETA), MB/SR                                          
  47TI cG RI        E(n)=5.40 MeV {I15}; |q=55|'. See 1974Di08 for data at 4.9   
  47TI2cG and 5.9 MeV.                                                           
  47TI cL           1978Sm04: E=1.5-4.5 MeV, <|?200 keV steps. Measured          
@@ -2816,16 +2808,19 @@
  47TI cL E(D)      Not observed by 1978Sm04                                     
  47TI PN                                                                    C5  
  47TI2PN SIGMAG(THETA), MB/SR, AT 5.40 MEV AND 55 DEG                           
- 47TI  G 1863      5  0.4    2                                                 ?
+ 47TI  G 1863      5                                                           ?
+ 47TI cG $|s{-|g}(|q),=0.4 {I2}                                                 
  47TI  L 0.          5/2-                                                      S
  47TI  L 159.4       7/2-                                                       
  47TIF L FLAG=A                                                                 
  47TI  L 1252      3 9/2-                                                       
  47TIF L FLAG=BD                                                                
- 47TI  G 1093      3  1.2    3                                                  
+ 47TI  G 1093      3                                                            
+ 47TI cG $|s{-|g}(|q),=1.2 {I3}                                                 
  47TI  L 1443      4 11/2-                                                      
  47TIF L FLAG=B                                                                 
- 47TI  G 1284      4  1.4    2                                                  
+ 47TI  G 1284      4                                                            
+ 47TI cG $|s{-|g}(|q),=1.4 {I2}                                                 
  47TI  L 1549      30                                                           
  47TI  L 1670      80                                                           
  47TI  L 2304      22                                                          ?
