@@ -261,19 +261,21 @@
  17C  cL E(B)$ Observed in {+1}H({+17}C,{+16}C{-g.s.}n) reactions.              
  17C  cL E(C)$ Observed in {+1}H({+17}C,{+16}C{+*}(1.77 MeV)n) reactions.       
  17C  cL E(D)$ Observed in {+1}H({+19}C,{+16}C{+*}(1.77 MeV)n) reactions.       
- 17C  CL S$LABEL=|s (mb)                                                        
  17C  cL S$ Experimental cross-sections                                         
  17C  cL DICT$({+17}C,16|eN)=({+17}C,{+16}Cn)                                   
  17C  cL DICT$({+19}C,16|eN)=({+19}C,{+16}Cn)                                   
  17C   L 0            3/2+                                                      
- 17C   L 2200      30 7/2+             0.53 MEV  4              3.8       2 A   
+ 17C   L 2200      30 7/2+             0.53 MEV  4                          A   
+ 17C  cL $|s (mb)=3.8 {I2}                                                      
  17C 2 L FLAG=B                                                                 
  17C  cL $ Resonance energy (c.m.)=1470 {I20} (g.s. in {+16}C)                  
- 17C   L 3050      30 9/2+                                      0.40      4 A   
+ 17C   L 3050      30 9/2+                                                  A   
+ 17C  cL $|s (mb)=0.40 {I4}                                                     
  17C 2 L FLAG=CD                                                                
  17C  cL $ Resonance energy (c.m.)=550 {I20} (1770 {I10}, 2+ excitation         
  17C 2cL energy in {+16}C)                                                      
- 17C   L 6130      90 5/2+             0.26 MEV  +40-26         0.8       1     
+ 17C   L 6130      90 5/2+             0.26 MEV  +40-26                         
+ 17C  cL $|s (mb)=0.8 {I1}                                                      
  17C 2 L FLAG=CD                                                                
  17C  cL J$ from comparisons with structure calculations                        
  17C  cL $ Resonance energy=3630 {I90} (1770 {I10}, 2+ excitation               
@@ -298,13 +300,15 @@
  17C 3c  transitions. The momentum distributions were then evaluated, via CDCC  
  17C 4c  analysis, to obtain {Il} values of the removed neutrons.               
  17C  c  Also deduced |s{-1n}= 54 mb {I11}.                                     
- 17C  CL S$LABEL=|s (mb)                                                        
- 17C   L 0           3/2+                                       12        LT    
+ 17C   L 0           3/2+                                                       
+ 17C  cL $|s (mb)=12 {ILT}                                                      
  17C  cL J$from shell model expectations.                                       
- 17C   L 210         1/2+                              0        11         2    
+ 17C   L 210         1/2+                              0                        
+ 17C  cL $|s (mb)=11 {I2}                                                       
  17C   G 210                                                                    
  17C X G FL=0                                                                   
- 17C   L 330         5/2+                              2        43         5    
+ 17C   L 330         5/2+                              2                        
+ 17C  cL $|s (mb)=43 {I5}                                                       
  17C   G 330                                                                    
  17C X G FL=0                                                                   
                                                                                 
@@ -516,21 +520,33 @@
  17C 2c  interpreted in terms of (sd){+3} structures.                           
  17C  cL E$ A systematic uncertainty of 40 keV is estimated by (2007Bo10)       
  17C 2cL througout the energy region                                            
- 17C  CL S$LABEL=d|s/d|W (nb/sr)                                                
- 17C   L 0               3/2+                                   10        5    ?
+ 17C   L 0               3/2+                                                  ?
+ 17C  cL $d|s/d|W (nb/sr)=10 {I5}                                               
  17C  cL $ d|s/d|W|<10 nb/sr {I5}. No peak was identified in the spectrum.      
- 17C   L 310       40 5/2+                                      50        30    
- 17C   L 2060      50 (3/2+,7/2+)      0.25 MEV  10             45        25    
- 17C   L 3100      20 9/2+             0.10 MEV  5              300       20    
- 17C   L 4250      20 (5/2+,7/2+,9/2+) 0.14 MEV  8              140       15    
- 17C   L 6200      30 (5/2+)           0.35 MEV  15             110       15    
- 17C   L 7470      30 (11/2+)          0.58 MEV  10             293       30    
- 17C   L 8850      50                  0.66 MEV  20             220       30    
- 17C   L 10560     30                  0.30 MEV  10             130       15    
- 17C   L 11710     50                  0.30 MEV  15             72        15    
- 17C   L 12610     30                  0.45 MEV  20             110       15    
- 17C   L 13700     50                  0.6 MEV   2              160       20    
- 17C   L 16.3E3    1                   0.5 MEV   2              73        20   ?
+ 17C   L 310       40 5/2+                                                      
+ 17C  cL $d|s/d|W (nb/sr)=50 {I30}                                              
+ 17C   L 2060      50 (3/2+,7/2+)      0.25 MEV  10                             
+ 17C  cL $d|s/d|W (nb/sr)=45 {I25}                                              
+ 17C   L 3100      20 9/2+             0.10 MEV  5                              
+ 17C  cL $d|s/d|W (nb/sr)=300 {I20}                                             
+ 17C   L 4250      20 (5/2+,7/2+,9/2+) 0.14 MEV  8                              
+ 17C  cL $d|s/d|W (nb/sr)=140 {I15}                                             
+ 17C   L 6200      30 (5/2+)           0.35 MEV  15                             
+ 17C  cL $d|s/d|W (nb/sr)=110 {I15}                                             
+ 17C   L 7470      30 (11/2+)          0.58 MEV  10                             
+ 17C  cL $d|s/d|W (nb/sr)=293 {I30}                                             
+ 17C   L 8850      50                  0.66 MEV  20                             
+ 17C  cL $d|s/d|W (nb/sr)=220 {I30}                                             
+ 17C   L 10560     30                  0.30 MEV  10                             
+ 17C  cL $d|s/d|W (nb/sr)=130 {I15}                                             
+ 17C   L 11710     50                  0.30 MEV  15                             
+ 17C  cL $d|s/d|W (nb/sr)=72 {I15}                                              
+ 17C   L 12610     30                  0.45 MEV  20                             
+ 17C  cL $d|s/d|W (nb/sr)=110 {I15}                                             
+ 17C   L 13700     50                  0.6 MEV   2                              
+ 17C  cL $d|s/d|W (nb/sr)=160 {I20}                                             
+ 17C   L 16.3E3    1                   0.5 MEV   2                             ?
+ 17C  cL $d|s/d|W (nb/sr)=73 {I20}                                              
                                                                                 
  17C     17B B- DECAY:5.08 MS          2013UE01                  ENSDF    201903
  17C   H TYP=FUL$AUT=J.H. Kelley, G.C. Sheu$CUT=01-May-2017$CIT=ENSDF$          
