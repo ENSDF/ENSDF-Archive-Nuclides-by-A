@@ -51,7 +51,7 @@
  76KR CL BAND(G)$ KPI=0+, B-BAND                                                
  76KR  Q -8535     5 12762   9 7196    6 -3571   5     2012WA38                 
  76KR cQ $Note: Current evaluation has used the following Q record              
- 76KR cQ -8500     13 {I12808}  16 {I7128}   17-3508   16    1993Au05           
+ 76KR2cQ -8500     13 {I12808}  16 {I7128}   17-3508   16    1993Au05           
  76KR PN                                                                     6  
  76KR  L    0.0       0+                14.8 H   1                          C   
  76KRX L XREF=ABCDEF$                                                           
@@ -507,7 +507,6 @@
  76KRxc  group                                                                  
  76KR cL L$Even L's correspond to pick up of two 1g9/2 neutrons whereas         
  76KR2cL odd L's correspond to pick up of one 1g9/2 and one 2p3/2 neutron.      
- 76KR CL S$LABEL=ENHANCEMENT FACTOR                                             
  76KR cL S$Enhancement factor=(2J+1)|*d|s/d|W)(exp)/nc**2*sigma(DWUCK);         
  76KR2cL where N=212.8                                                          
  76KR cL E(A)$Taken from the figure shown by 1981Ma30                           
@@ -526,19 +525,30 @@
  76KR t       2697              14                 12.5                         
  76KR t       2872              31                 15.0                         
  76KR t   ---------------------------------------------------------------       
- 76KR  L    0                                           0         24            
- 76KR  L  424      15                                   2         16            
- 76KR  L  762      15                                   0          0.23         
- 76KR  L 1041      15                                  (4)         0.86         
- 76KR  L 1218      15                                   2          2.1          
- 76KR  L 1681      15                                   2          1.9          
- 76KR  L 2079      15                                  (2,3,4)     1.7          
+ 76KR  L    0                                           0                       
+ 76KR cL $ENHANCEMENT=24                                                        
+ 76KR  L  424      15                                   2                       
+ 76KR cL $ENHANCEMENT=16                                                        
+ 76KR  L  762      15                                   0                       
+ 76KR cL $ENHANCEMENT=0.23                                                      
+ 76KR  L 1041      15                                  (4)                      
+ 76KR cL $ENHANCEMENT=0.86                                                      
+ 76KR  L 1218      15                                   2                       
+ 76KR cL $ENHANCEMENT=2.1                                                       
+ 76KR  L 1681      15                                   2                       
+ 76KR cL $ENHANCEMENT=1.9                                                       
+ 76KR  L 2079      15                                  (2,3,4)                  
+ 76KR cL $ENHANCEMENT=1.7                                                       
  76KR cL S$for L=2. s=0.17 and 1.9 for L=3 and 4, respectively                  
- 76KR  L 2260      15                                   3          0.78         
- 76KR  L 2601      15                                  (3,4)       0.30         
+ 76KR  L 2260      15                                   3                       
+ 76KR cL $ENHANCEMENT=0.78                                                      
+ 76KR  L 2601      15                                  (3,4)                    
+ 76KR cL $ENHANCEMENT=0.30                                                      
  76KR cL S$for L=3. s=3.3 for L=4                                               
- 76KR  L 2697      15                                   2          2.6          
- 76KR  L 2872      15                                   3          0.75         
+ 76KR  L 2697      15                                   2                       
+ 76KR cL $ENHANCEMENT=2.6                                                       
+ 76KR  L 2872      15                                   3                       
+ 76KR cL $ENHANCEMENT=0.75                                                      
  76KR  L 3246      15                                                           
  76KR  L 3457      15                                                           
  76KR  L 3629      15                                                           
