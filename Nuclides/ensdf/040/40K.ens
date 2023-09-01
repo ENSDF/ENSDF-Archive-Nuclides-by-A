@@ -1743,20 +1743,30 @@
  40K  c  All data are from 1976De24, unless otherwise noted.                    
  40K  cL E$Rounded values from Adopted Levels for levels below 3000 and the rest
  40K 2cL are from 1976De24.                                                     
- 40K  CL S$LABEL=d|s/d|W (|ub/sr)                                               
  40K  cL S$At 20|' (c.m. system). Absolute cross sections are accurate to 20%.  
  40K  cL L$Extracted from DWBA fits to measured differential cross sections     
- 40K   L 0                                             (3)      60              
- 40K   L 800                                           (1)      70              
- 40K   L 891                                           5        200             
- 40K   L 2070                                          3        45              
- 40K   L 2290                                          3        65              
- 40K   L 2543                                          6        1000            
- 40K   L 2787                                          4        700             
- 40K   L 3094      50                                  4        150             
- 40K   L 3445      50                                  4        120             
- 40K   L 3753      50                                  4        330             
- 40K   L 3908      50                                           300             
+ 40K   L 0                                             (3)                      
+ 40K  cL $d|s/d|W=60                                                            
+ 40K   L 800                                           (1)                      
+ 40K  cL $d|s/d|W=70                                                            
+ 40K   L 891                                           5                        
+ 40K  cL $d|s/d|W=200                                                           
+ 40K   L 2070                                          3                        
+ 40K  cL $d|s/d|W=45                                                            
+ 40K   L 2290                                          3                        
+ 40K  cL $d|s/d|W=65                                                            
+ 40K   L 2543                                          6                        
+ 40K  cL $d|s/d|W=1000                                                          
+ 40K   L 2787                                          4                        
+ 40K  cL $d|s/d|W=700                                                           
+ 40K   L 3094      50                                  4                        
+ 40K  cL $d|s/d|W=150                                                           
+ 40K   L 3445      50                                  4                        
+ 40K  cL $d|s/d|W=120                                                           
+ 40K   L 3753      50                                  4                        
+ 40K  cL $d|s/d|W=330                                                           
+ 40K   L 3908      50                                                           
+ 40K  cL $d|s/d|W=300                                                           
                                                                                 
  40K     39K(N,G),(POL N,G) E=THERMAL  1984VO01,2013FI01,1972OP0117NDS    201702
  40K   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 140, 1 (2017)$CUT=30-Sep-2015$            
@@ -3113,112 +3123,243 @@
  40K 2cL and E{-c.m.} deduced from E{-n}(lab) in 2006MuZX.                      
  40K  cL J$L=0 gives 1+ or 2+ and L=1 gives 0-,1-,2-,3-, with further           
  40K 2cL restriction from analysis of resonance data                            
- 40K  CL T$LABEL=g|G{-n}|G{-|g}/|G                                              
- 40K  CL S$LABEL=E{-n}(lab) (keV)                                               
  40K  cL T$g=(2J+1)/8.                                                          
- 40K   L 7800.70   6 (0:3)-            0.0075 EV 5     1        1.108     1     
+ 40K   L 7800.70   6 (0:3)-                            1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.0075 eV {I5}                                      
+ 40K  cL $E{-n}(lab)=1.108 {I1}                                                 
  40K  cL $2g|G{-n}=0.015 eV {I1}                                                
- 40K   L 7802.82   6 (0:3)-            0.0653 EV 2     1        3.281     3     
+ 40K   L 7802.82   6 (0:3)-                            1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.0653 eV {I2}                                      
+ 40K  cL $E{-n}(lab)=3.281 {I3}                                                 
  40K  cL $2g|G{-n}=0.1000 eV {I15}                                              
- 40K   L 7808.77   6  1+               0.172 EV  3     0        9.386     9     
+ 40K   L 7808.77   6  1+                               0                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.172 eV {I3}                                       
+ 40K  cL $E{-n}(lab)=9.386 {I9}                                                 
  40K  cL $2g|G{-n}=54 eV {I6}, |G{-|g}=0.463 eV {I8}                            
- 40K   L 7811.47   6                   0.0412 EV 7              12.159    13    
- 40K   L 7811.93   6  3-               0.2577 EV 15    1        12.626    13    
+ 40K   L 7811.47   6                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.0412 eV {I7}                                      
+ 40K  cL $E{-n}(lab)=12.159 {I13}                                               
+ 40K   L 7811.93   6  3-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.2577 eV {I15}                                     
+ 40K  cL $E{-n}(lab)=12.626 {I13}                                               
  40K  cL $2g|G{-n}=1.3 eV {I3}, |G{-|g}=0.488 eV {I5}                           
- 40K   L 7813.56   6  (2)-             0.1176 EV 14    1        14.302    21    
+ 40K   L 7813.56   6  (2)-                             1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.1176 eV {I14}                                     
+ 40K  cL $E{-n}(lab)=14.302 {I21}                                               
  40K  cL $2g|G{-n}=0.81 eV {I17}, |G{-|g}=0.266 eV {I5}                         
- 40K   L 7815.18   6  2-               0.1496 EV 19    1        15.958    24    
+ 40K   L 7815.18   6  2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.1496 eV {I19}                                     
+ 40K  cL $E{-n}(lab)=15.958 {I24}                                               
  40K  cL $2g|G{-n}=1.69 eV {I30}, |G{-|g}=0.291 eV {I4}                         
- 40K   L 7815.91   6  (3-)             0.143 EV  2     (1)      16.715    14    
+ 40K   L 7815.91   6  (3-)                             (1)                      
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.143 eV {I2}                                       
+ 40K  cL $E{-n}(lab)=16.715 {I14}                                               
  40K  cL $2g|G{-n}=0.320 eV {I1}, |G{-|g}=0.30 eV                               
- 40K   L 7823.96   7                   0.1145 EV 20             24.97     3     
- 40K   L 7824.53   7  2+               0.246 EV  4     0        25.55     3     
+ 40K   L 7823.96   7                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.1145 eV {I20}                                     
+ 40K  cL $E{-n}(lab)=24.97 {I3}                                                 
+ 40K   L 7824.53   7  2+                               0                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.246 eV {I4}                                       
+ 40K  cL $E{-n}(lab)=25.55 {I3}                                                 
  40K  cL $2g|G{-n}=118.4 eV {I34}, |G{-|g}=0.396 eV {I7}                        
- 40K   L 7827.26   7                   0.2290 EV 15             28.36     3     
- 40K   L 7830.98   7  3-               0.535 EV  8     1        32.17     3     
+ 40K   L 7827.26   7                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.2290 eV {I15}                                     
+ 40K  cL $E{-n}(lab)=28.36 {I3}                                                 
+ 40K   L 7830.98   7  3-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.535 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=32.17 {I3}                                                 
  40K  cL $2g|G{-n}=3.6 eV, |G{-|g}=0.869 eV {I19}                               
- 40K   L 7832.10   7  2-               0.184 EV  8     1        33.32     3     
+ 40K   L 7832.10   7  2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.184 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=33.32 {I3}                                                 
  40K  cL $2g|G{-n}=16.2 eV {I11}, |G{-|g}=0.301 eV {I14}                        
- 40K   L 7836.23   8  (2-)             0.207 EV  6     (1)      37.56     6     
+ 40K   L 7836.23   8  (2-)                             (1)                      
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.207 eV {I6}                                       
+ 40K  cL $E{-n}(lab)=37.56 {I6}                                                 
  40K  cL $2g|G{-n}=5.8 eV, |G{-|g}=0.343 eV {I13}                               
- 40K   L 7836.33   8  (2-)             0.194 EV  6     (1)      37.66     6     
+ 40K   L 7836.33   8  (2-)                             (1)                      
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.194 eV {I6}                                       
+ 40K  cL $E{-n}(lab)=37.66 {I6}                                                 
  40K  cL $2g|G{-n}=5.8 eV, |G{-|g}=0.322 eV {I13}                               
- 40K   L 7841.26   7  2+               0.63 EV   3     0        42.72     4     
+ 40K   L 7841.26   7  2+                               0                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.63 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=42.72 {I4}                                                 
  40K  cL $2g|G{-n}=674 eV {I32}, |G{-|g}=0.973 eV {I4}                          
- 40K   L 7843.62   8                   0.115 EV  5              45.14     5     
- 40K   L 7844.45   8  2-               0.386 EV  10    1        45.99     5     
+ 40K   L 7843.62   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.115 eV {I5}                                       
+ 40K  cL $E{-n}(lab)=45.14 {I5}                                                 
+ 40K   L 7844.45   8  2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.386 eV {I10}                                      
+ 40K  cL $E{-n}(lab)=45.99 {I5}                                                 
  40K  cL $2g|G{-n}=52 eV {I2}, |G{-|g}=0.626 eV {I17}                           
- 40K   L 7850.42   8  (2)-             0.220 EV  8     1        52.12     5     
+ 40K   L 7850.42   8  (2)-                             1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.220 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=52.12 {I5}                                                 
  40K  cL $2g|G{-n}=15.9 eV {I43}, |G{-|g}=0.362 eV {I13}                        
- 40K   L 7852.62   8                   0.129 EV  6              54.37     6     
- 40K   L 7852.79   8  2-               0.261 EV  9     1        54.55     6     
+ 40K   L 7852.62   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.129 eV {I6}                                       
+ 40K  cL $E{-n}(lab)=54.37 {I6}                                                 
+ 40K   L 7852.79   8  2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.261 eV {I9}                                       
+ 40K  cL $E{-n}(lab)=54.55 {I6}                                                 
  40K  cL $2g|G{-n}=20.4 eV {I54}, |G{-|g}=0.429 eV {I15}                        
- 40K   L 7853.39   8                   0.134 EV  7              55.16     6     
- 40K   L 7854.04   8                   0.107 EV  7              55.83     6     
- 40K   L 7855.97   8  1+               0.55 EV   5     0        57.81     6     
+ 40K   L 7853.39   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.134 eV {I7}                                       
+ 40K  cL $E{-n}(lab)=55.16 {I6}                                                 
+ 40K   L 7854.04   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.107 eV {I7}                                       
+ 40K  cL $E{-n}(lab)=55.83 {I6}                                                 
+ 40K   L 7855.97   8  1+                               0                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.55 eV {I5}                                        
+ 40K  cL $E{-n}(lab)=57.81 {I6}                                                 
  40K  cL $2g|G{-n}=804 eV {I80}, |G{-|g}=1.47 eV {I13}                          
- 40K   L 7856.94   8                   0.144 EV  8              58.80     6     
- 40K   L 7857.99   8  1-               0.076 EV  8     1        59.88     6     
+ 40K   L 7856.94   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.144 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=58.80 {I6}                                                 
+ 40K   L 7857.99   8  1-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.076 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=59.88 {I6}                                                 
  40K  cL $2g|G{-n}=62 eV {I10}, |G{-|g}=0.203 eV {I21}                          
- 40K   L 7860.29   8                   0.185 EV  8              62.24     6     
- 40K   L 7866.25   9  1                0.67 EV   8     (0)      68.35     7     
+ 40K   L 7860.29   8                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.185 eV {I8}                                       
+ 40K  cL $E{-n}(lab)=62.24 {I6}                                                 
+ 40K   L 7866.25   9  1                                (0)                      
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.67 eV {I8}                                        
+ 40K  cL $E{-n}(lab)=68.35 {I7}                                                 
  40K  cL $2g|G{-n}=1454.00 eV {I18}, |G{-|g}=1.78 eV {I21}                      
- 40K   L 7866.80   9                   0.184 EV  12             68.92     7     
- 40K   L 7873.43   10                  0.053 EV  7              75.72     8     
- 40K   L 7878.23   10                  0.279 EV  12             80.64     8     
- 40K   L 7878.74   10                  0.175 EV  10             81.17     8     
- 40K   L 7882.37   10                  0.095 EV  9              84.89     8     
- 40K   L 7885.12   11 1-               0.11 EV   3     1        87.71     9     
+ 40K   L 7866.80   9                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.184 eV {I12}                                      
+ 40K  cL $E{-n}(lab)=68.92 {I7}                                                 
+ 40K   L 7873.43   10                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.053 eV {I7}                                       
+ 40K  cL $E{-n}(lab)=75.72 {I8}                                                 
+ 40K   L 7878.23   10                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.279 eV {I12}                                      
+ 40K  cL $E{-n}(lab)=80.64 {I8}                                                 
+ 40K   L 7878.74   10                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.175 eV {I10}                                      
+ 40K  cL $E{-n}(lab)=81.17 {I8}                                                 
+ 40K   L 7882.37   10                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.095 eV {I9}                                       
+ 40K  cL $E{-n}(lab)=84.89 {I8}                                                 
+ 40K   L 7885.12   11 1-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.11 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=87.71 {I9}                                                 
  40K  cL $2g|G{-n}=350 eV {I40}, |G{-|g}=0.283 eV {I43}                         
- 40K   L 7890.06   11                  0.210 EV  17    1        92.78     9     
+ 40K   L 7890.06   11                                  1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.210 eV {I17}                                      
+ 40K  cL $E{-n}(lab)=92.78 {I9}                                                 
  40K  cL $2g|G{-n}=36 eV {I9}                                                   
- 40K   L 7890.36   11                  0.254 EV  17    1        93.09     9     
- 40K   L 7893.94   12                  0.278 EV  24             96.76     10    
+ 40K   L 7890.36   11                                  1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.254 eV {I17}                                      
+ 40K  cL $E{-n}(lab)=93.09 {I9}                                                 
+ 40K   L 7893.94   12                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.278 eV {I24}                                      
+ 40K  cL $E{-n}(lab)=96.76 {I10}                                                
  40K  cL $2g|G{-n}=225 eV {I20}                                                 
- 40K   L 7894.47   12                  0.276 EV  24             97.31     10    
+ 40K   L 7894.47   12                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.276 eV {I24}                                      
+ 40K  cL $E{-n}(lab)=97.31 {I10}                                                
  40K  cL $2g|G{-n}=225 eV {I20}                                                 
- 40K   L 7896.32   12 2-               0.149 EV  19    1        99.20     10    
+ 40K   L 7896.32   12 2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.149 eV {I19}                                      
+ 40K  cL $E{-n}(lab)=99.20 {I10}                                                
  40K  cL $2g|G{-n}=142 eV {I32}, |G{-|g}=0.239 eV {I30}                         
- 40K   L 7899.05   21 2-               0.221 EV  19    1        102.0     2     
+ 40K   L 7899.05   21 2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.221 eV {I19}                                      
+ 40K  cL $E{-n}(lab)=102.0 {I2}                                                 
  40K  cL $2g|G{-n}=45 eV {I13}, |G{-|g}=0.358 eV {I31}                          
- 40K   L 7900.50   21                  0.215 EV  19             103.49    20    
- 40K   L 7901.41   21                  0.299 EV  20             104.42    20    
- 40K   L 7903.13   21                  0.115 EV  17             106.19    20    
- 40K   L 7905.46   21                  0.180 EV  23             108.58    20    
- 40K   L 7905.58   21 1+               0.34 EV   9     0        108.7     2     
+ 40K   L 7900.50   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.215 eV {I19}                                      
+ 40K  cL $E{-n}(lab)=103.49 {I20}                                               
+ 40K   L 7901.41   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.299 eV {I20}                                      
+ 40K  cL $E{-n}(lab)=104.42 {I20}                                               
+ 40K   L 7903.13   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.115 eV {I17}                                      
+ 40K  cL $E{-n}(lab)=106.19 {I20}                                               
+ 40K   L 7905.46   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.180 eV {I23}                                      
+ 40K  cL $E{-n}(lab)=108.58 {I20}                                               
+ 40K   L 7905.58   21 1+                               0                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.34 eV {I9}                                        
+ 40K  cL $E{-n}(lab)=108.7 {I2}                                                 
  40K  cL $2g|G{-n}=1500 eV {I320}, |G{-|g}=0.96 eV {I24}                        
- 40K   L 7906.44   21                  0.159 EV  21             109.59    20    
- 40K   L 7906.81   21                  0.133 EV  18             109.96    20    
- 40K   L 7911.78   25                  0.125 EV  15             115.06    25    
- 40K   L 7914.07   25                  0.49 EV   9              117.41    25    
- 40K   L 7915.41   25                  0.128 EV  15             118.79    25    
+ 40K   L 7906.44   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.159 eV {I21}                                      
+ 40K  cL $E{-n}(lab)=109.59 {I20}                                               
+ 40K   L 7906.81   21                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.133 eV {I18}                                      
+ 40K  cL $E{-n}(lab)=109.96 {I20}                                               
+ 40K   L 7911.78   25                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.125 eV {I15}                                      
+ 40K  cL $E{-n}(lab)=115.06 {I25}                                               
+ 40K   L 7914.07   25                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.49 eV {I9}                                        
+ 40K  cL $E{-n}(lab)=117.41 {I25}                                               
+ 40K   L 7915.41   25                                                           
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.128 eV {I15}                                      
+ 40K  cL $E{-n}(lab)=118.79 {I25}                                               
  40K  cL $2g|G{-n}=77 eV {I13}                                                  
- 40K   L 7916.7    3                   0.198 EV  18             120.1     3     
- 40K   L 7919.3    3  (2)-             0.308 EV  21    1        122.8     3     
+ 40K   L 7916.7    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.198 eV {I18}                                      
+ 40K  cL $E{-n}(lab)=120.1 {I3}                                                 
+ 40K   L 7919.3    3  (2)-                             1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.308 eV {I21}                                      
+ 40K  cL $E{-n}(lab)=122.8 {I3}                                                 
  40K  cL $2g|G{-n}=34 eV {I9}, |G{-|g}=0.503 eV {I36}                           
- 40K   L 7922.6    3  (2)              0.40 EV   3              126.2     3     
+ 40K   L 7922.6    3  (2)                                                       
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.40 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=126.2 {I3}                                                 
  40K  cL $2g|G{-n}=53.0 eV {I56}, |G{-|g}=0.654 eV {I61}                        
- 40K   L 7923.5    3                   0.268 EV  20             127.1     3     
- 40K   L 7924.3    3                   0.04 EV   2              127.9     3     
- 40K   L 7925.7    3                   0.219 EV  20             129.4     3     
- 40K   L 7931.5    3                   0.25 EV   3              135.3     3     
- 40K   L 7932.2    3                   0.37 EV   4              136.0     3     
- 40K   L 7932.8    3                   0.66 EV   4              136.6     3     
- 40K   L 7940.1    3  2-               1.45 EV   6     1        144.1     3     
+ 40K   L 7923.5    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.268 eV {I20}                                      
+ 40K  cL $E{-n}(lab)=127.1 {I3}                                                 
+ 40K   L 7924.3    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.04 eV {I2}                                        
+ 40K  cL $E{-n}(lab)=127.9 {I3}                                                 
+ 40K   L 7925.7    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.219 eV {I20}                                      
+ 40K  cL $E{-n}(lab)=129.4 {I3}                                                 
+ 40K   L 7931.5    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.25 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=135.3 {I3}                                                 
+ 40K   L 7932.2    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.37 eV {I4}                                        
+ 40K  cL $E{-n}(lab)=136.0 {I3}                                                 
+ 40K   L 7932.8    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.66 eV {I4}                                        
+ 40K  cL $E{-n}(lab)=136.6 {I3}                                                 
+ 40K   L 7940.1    3  2-                               1                        
+ 40K  cL $g|G{-n}|G{-|g}/|G=1.45 eV {I6}                                        
+ 40K  cL $E{-n}(lab)=144.1 {I3}                                                 
  40K  cL $2g|G{-n}=215 eV {I43}                                                 
- 40K   L 7941.0    3                   0.24 EV   3              145.1     3     
- 40K   L 7943.1    3                   0.37 EV   4              147.2     3     
- 40K   L 7944.0    3                   0.33 EV   3              148.1     3     
- 40K   L 7947.8    4                   0.25 EV   4              152.0     4     
- 40K   L 7949.6    4  (3-)                             (1)      153.9     4     
+ 40K   L 7941.0    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.24 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=145.1 {I3}                                                 
+ 40K   L 7943.1    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.37 eV {I4}                                        
+ 40K  cL $E{-n}(lab)=147.2 {I3}                                                 
+ 40K   L 7944.0    3                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.33 eV {I3}                                        
+ 40K  cL $E{-n}(lab)=148.1 {I3}                                                 
+ 40K   L 7947.8    4                                                            
+ 40K  cL $g|G{-n}|G{-|g}/|G=0.25 eV {I4}                                        
+ 40K  cL $E{-n}(lab)=152.0 {I4}                                                 
+ 40K   L 7949.6    4  (3-)                             (1)                      
+ 40K  cL $E{-n}(lab)=153.9 {I4}                                                 
  40K  cL $2g|G{-n}=1600 eV {I210}                                               
- 40K   L 7957.8    4                                   (1)      162.3     4     
+ 40K   L 7957.8    4                                   (1)                      
+ 40K  cL $E{-n}(lab)=162.3 {I4}                                                 
  40K  cL $2g|G{-n}=940 eV {I110}                                                
- 40K   L 7972.7    4  1                                (1)      177.6     4     
+ 40K   L 7972.7    4  1                                (1)                      
+ 40K  cL $E{-n}(lab)=177.6 {I4}                                                 
  40K  cL $2g|G{-n}=840 eV {I110}                                                
- 40K   L 7983.1    5                                   1        188.3     5     
+ 40K   L 7983.1    5                                   1                        
+ 40K  cL $E{-n}(lab)=188.3 {I5}                                                 
  40K  cL $2g|G{-n}=210 eV {I43}                                                 
- 40K   L 7987.8    5  1+                               0        193.1     5     
+ 40K   L 7987.8    5  1+                               0                        
+ 40K  cL $E{-n}(lab)=193.1 {I5}                                                 
  40K  cL $2g|G{-n}=750 eV {I150}                                                
                                                                                 
  40K     39K(D,P)                      1974FI08,1959EN57         17NDS    201702
@@ -4720,50 +4861,63 @@
  40K 3cL divided by the total area. Efficiency corrections are probably not     
  40K 4cL built in.                                                              
  40K  cL E$From fit to the E(p)=120 MeV spectrum                                
- 40K  CL S$LABEL=B(GT)                                                          
  40K  cL S$For E(p)=120 MeV since several peaks observed with E(p)=160          
  40K 2cL are not resolved. The integrated Gamow-Teller strength is approximately
  40K 3cL 43.5% of the sum rule. Total Gamow-Teller strength=5.22 {I19}, as      
  40K 4cL compared to 3.53 {I13} from {+40}Ti |b decay                           
- 40K   L 2333      30                                           1.03      10    
+ 40K   L 2333      30                                                           
+ 40K  cL $B(>)=1.03 {I10}                                                       
  40K  cL $Relative intensity=20.1% {i3}                                         
  40K  cL $B(>)=0.57 {I3} in {+40}Ti decay                                       
  40K  cL $B(>)(2730)/B(>)(2290)=1.65 {I11} in {+40}Ti decay is in severe        
  40K 2cL disagreement with 0.911 {I5} from (p,n); 2730 and 2290 levels are      
  40K 3cL identified with 2775 and 2333 levels, respectively                     
- 40K   L 2775      30                                           0.94      9     
+ 40K   L 2775      30                                                           
+ 40K  cL $B(>)=0.94 {I9}                                                        
  40K  cL $Relative intensity=18.27% {i25}                                       
  40K  cL $B(>)=0.94 {I4} in {+40}Ti decay                                       
- 40K   L 3204      32                                           0.04      1     
+ 40K   L 3204      32                                                           
+ 40K  cL $B(>)=0.04 {I1}                                                        
  40K  cL $Relative intensity=0.74% {i4}                                         
  40K  cL $B(>)=0.03 {I1} in {+40}Ti decay                                       
- 40K   L 3503      30                                           0.10      1     
+ 40K   L 3503      30                                                           
+ 40K  cL $B(>)=0.10 {I1}                                                        
  40K  cL $Relative intensity=2.01% {i5}                                         
- 40K   L 3870      30                                           0.28      3     
+ 40K   L 3870      30                                                           
+ 40K  cL $B(>)=0.28 {I3}                                                        
  40K  cL $Relative intensity=5.32% {i9}                                         
  40K  cL $B(>)=0.01 {I1} in {+40}Ti decay                                       
- 40K   L 4421      30                                           0.54      9     
+ 40K   L 4421      30                                                           
+ 40K  cL $B(>)=0.54 {I9}                                                        
  40K  cL $Relative intensity=10.4% {i13}                                        
  40K  cL E$this peak unresolved from the nearby IAS                             
- 40K   L 4763      30                                           0.30      3     
+ 40K   L 4763      30                                                           
+ 40K  cL $B(>)=0.30 {I3}                                                        
  40K  cL $Relative intensity=5.80% {i17}                                        
  40K  cL $B(>)=0.24 {I4} in {+40}Ti decay                                       
- 40K   L 5162      30                                           0.37      4     
+ 40K   L 5162      30                                                           
+ 40K  cL $B(>)=0.37 {I4}                                                        
  40K  cL $Relative intensity=7.11% {i17}                                        
  40K  cL $B(>)=0.02 {I2} in {+40}Ti decay                                       
- 40K   L 5681      32                                           0.13      2     
+ 40K   L 5681      32                                                           
+ 40K  cL $B(>)=0.13 {I2}                                                        
  40K  cL $Relative intensity=2.47% {i15}                                        
  40K  cL $B(>)=0.07 {I3} in {+40}Ti decay                                       
- 40K   L 6118      30                                           0.30      3     
+ 40K   L 6118      30                                                           
+ 40K  cL $B(>)=0.30 {I3}                                                        
  40K  cL $Relative intensity=5.66% {i15}                                        
  40K  cL $B(>)=0.08 {I3} in {+40}Ti decay                                       
- 40K   L 6790      30                                           0.45      5     
+ 40K   L 6790      30                                                           
+ 40K  cL $B(>)=0.45 {I5}                                                        
  40K  cL $Relative intensity=8.44% {i14}                                        
- 40K   L 7468      37                                           0.04      1     
+ 40K   L 7468      37                                                           
+ 40K  cL $B(>)=0.04 {I1}                                                        
  40K  cL $Relative intensity=0.74% {i15}                                        
- 40K   L 7795      33                                           0.09      1     
+ 40K   L 7795      33                                                           
+ 40K  cL $B(>)=0.09 {I1}                                                        
  40K  cL $Relative intensity=1.74% {i20}                                        
- 40K   L 7952      32                                           0.61      6     
+ 40K   L 7952      32                                                           
+ 40K  cL $B(>)=0.61 {I6}                                                        
  40K  cL $Relative intensity=11.3% {i4}                                         
                                                                                 
  40K     40CA(MU-,NUG)                 2006ME08                  17NDS    201702
@@ -4798,7 +4952,6 @@
  40K  t    (8-|@)d-2p    261-277            1.4 {I3}                            
  40K  t  ----------------------------------------------------                   
  40K  cG E$As listed in 2006Me08 from literature                                
- 40K  CG RI$LABEL=Percent |g-ray yield                                          
  40K  cG RI(A)$Intensity not listed by 2006Me08, the peak is overlapped         
  40K 2cG by other transitions                                                   
  40K  cL E$As listed in 2006Me08 from literature                                
@@ -4812,86 +4965,122 @@
  40K   L 800.14       2-                                                        
  40K  cL $Percent=5.0 {I5}                                                      
  40K  cL $Known cascading=2.8% {I5}                                             
- 40K   G 770.31       7.8    3                                                  
+ 40K   G 770.31                                                                 
+ 40K  cG $Percent=7.8 {I3}                                                      
  40K   L 891.40       5-                                                        
  40K  cL $Percent=0.2 {I1}                                                      
  40K  cL $Known cascading=0.03% {I2}                                            
- 40K   G 891.37       0.23   10                                                 
+ 40K   G 891.37                                                                 
+ 40K  cG $Percent=0.23 {I10}                                                    
  40K   L 1643.64      0+                                                        
  40K  cL $Percent=0.5 {I4}                                                      
  40K  cL $Known cascading=0.37% {I15}                                           
- 40K   G 843.49       0.3    2                                                  
- 40K   G 1613.84      0.5    2 [E3]                                             
+ 40K   G 843.49                                                                 
+ 40K  cG $Percent=0.3 {I2}                                                      
+ 40K   G 1613.84               [E3]                                             
+ 40K  cG $Percent=0.5 {I2}                                                      
  40K   L 1959.07      2+                                                        
  40K  cL $Percent=1.2 {I2}                                                      
  40K  cL $Known cascading=0.04% {I2}                                            
- 40K   G 1158.90      0.85   15                                                 
- 40K   G 1929.34      0.31   15                                                 
+ 40K   G 1158.90                                                                
+ 40K  cG $Percent=0.85 {I15}                                                    
+ 40K   G 1929.34                                                                
+ 40K  cG $Percent=0.31 {I15}                                                    
  40K   L 2047.35      2-                                                        
  40K  cL $Percent=0.9 {I3}                                                      
- 40K   G 1247.17      0.35   12                                                 
- 40K   G 2017.53      0.29   14                                                 
- 40K   G 2047.28      0.26   10                                                 
+ 40K   G 1247.17                                                                
+ 40K  cG $Percent=0.35 {I12}                                                    
+ 40K   G 2017.53                                                                
+ 40K  cG $Percent=0.29 {I14}                                                    
+ 40K   G 2047.28                                                                
+ 40K  cG $Percent=0.26 {I10}                                                    
  40K   L 2069.81      3-                                                        
  40K  cL $Percent=0.7 {I3}                                                      
- 40K   G 2039.94      0.35   17                                                 
- 40K   G 2070.08      0.27   10                                                 
+ 40K   G 2039.94                                                                
+ 40K  cG $Percent=0.35 {I17}                                                    
+ 40K   G 2070.08                                                                
+ 40K  cG $Percent=0.27 {I10}                                                    
  40K   L 2103.67      1-                                                        
  40K  cL $Percent=0.7 {I2}                                                      
  40K  cL $Known cascading=0.43% {I6}                                            
- 40K   G 1303.53      0.30   8                                                  
- 40K   G 2073.74      0.76   18                                                 
+ 40K   G 1303.53                                                                
+ 40K  cG $Percent=0.30 {I8}                                                     
+ 40K   G 2073.74                                                                
+ 40K  cG $Percent=0.76 {I18}                                                    
  40K   L 2260.40      3+                                                        
  40K  cL $Percent=0.25 {ILT}                                                    
- 40K   G 2230.54      0.2    LT                                                 
+ 40K   G 2230.54                                                                
+ 40K  cG $Percent=0.2 {ILT}                                                     
  40K   L 2289.87      1+                                                        
  40K  cL $Percent=0.5 {I2}                                                      
- 40K   G 646.22       0.37   15                                                 
- 40K   G 1489.77      0.11   8                                                  
+ 40K   G 646.22                                                                 
+ 40K  cG $Percent=0.37 {I15}                                                    
+ 40K   G 1489.77                                                                
+ 40K  cG $Percent=0.11 {I8}                                                     
  40K   L 2290.49      3-                                                        
  40K  cL $Percent=0.24 {ILT}                                                    
- 40K   G 1399.03      0.1    LT                                                 
- 40K   G 2290.58      0.2    LT                                                 
+ 40K   G 1399.03                                                                
+ 40K  cG $Percent=0.1 {ILT}                                                     
+ 40K   G 2290.58                                                                
+ 40K  cG $Percent=0.2 {ILT}                                                     
  40K   L 2397.17      4-                                                        
  40K  cL $Percent=0.3 {ILT}                                                     
- 40K   G 2367.17      0.2    LT                                                 
- 40K   G 2397.12      0.4    LT                                                 
+ 40K   G 2367.17                                                                
+ 40K  cG $Percent=0.2 {ILT}                                                     
+ 40K   G 2397.12                                                                
+ 40K  cG $Percent=0.4 {ILT}                                                     
  40K   L 2419.17      2-                                                        
  40K  cL $Percent=0.4 {I3}                                                      
- 40K   G 1619.00      0.3    2                                                  
- 40K   G 2389.18      0.1    1                                                  
+ 40K   G 1619.00                                                                
+ 40K  cG $Percent=0.3 {I2}                                                      
+ 40K   G 2389.18                                                                
+ 40K  cG $Percent=0.1 {I1}                                                      
  40K   L 2625.99      0-                                                        
  40K  cL $Percent=0.60 {I8}                                                     
- 40K   G 522.32       0.43   6                                                  
- 40K   G 1825.77      0.16   6                                                  
+ 40K   G 522.32                                                                 
+ 40K  cG $Percent=0.43 {I6}                                                     
+ 40K   G 1825.77                                                                
+ 40K  cG $Percent=0.16 {I6}                                                     
  40K   L 2730.37      1                                                         
  40K  cL $Percent=0.24 {ILT}                                                    
- 40K   G 1086.71      0.2    LT                                                 
+ 40K   G 1086.71                                                                
+ 40K  cG $Percent=0.2 {ILT}                                                     
  40K   L 2807.88      (1,2)-                                                    
  40K  cL $Percent=0.34 {I21}                                                    
- 40K   G 2007.71      0.32   20                                                 
+ 40K   G 2007.71                                                                
+ 40K  cG $Percent=0.32 {I20}                                                    
  40K   L 3228.67      2-                                                        
  40K  cL $Percent=0.8 {ILT}                                                     
  40K   G 938.72                                                             A   
- 40K   G 2428.28      0.3    LT                                                 
- 40K   G 3198.6       0.25   LT                                                 
+ 40K   G 2428.28                                                                
+ 40K  cG $Percent=0.3 {ILT}                                                     
+ 40K   G 3198.6                                                                 
+ 40K  cG $Percent=0.25 {ILT}                                                    
  40K   L 3868.66      2-                                                        
  40K  cL $Percent=0.9 {ILT}                                                     
- 40K   G 1765.24      0.25   LT                                                 
- 40K   G 3068.7       0.4    LT                                                 
- 40K   G 3838.50      0.4    LT                                                 
+ 40K   G 1765.24                                                                
+ 40K  cG $Percent=0.25 {ILT}                                                    
+ 40K   G 3068.7                                                                 
+ 40K  cG $Percent=0.4 {ILT}                                                     
+ 40K   G 3838.50                                                                
+ 40K  cG $Percent=0.4 {ILT}                                                     
  40K   L 3887.92      (1-,2-)                                                   
  40K  cL $Percent=0.6 {ILT}                                                     
- 40K   G 3088.3    5  0.3    LT                                                 
- 40K   G 3857.97      0.3    LT                                                 
+ 40K   G 3088.3    5                                                            
+ 40K  cG $Percent=0.3 {ILT}                                                     
+ 40K   G 3857.97                                                                
+ 40K  cG $Percent=0.3 {ILT}                                                     
  40K   L 3923.90      (2-,3+)                                                   
  40K  cL $Percent=1.0 {ILT}                                                     
- 40K   G 3895.7       0.4    LT                                                 
+ 40K   G 3895.7                                                                 
+ 40K  cG $Percent=0.4 {ILT}                                                     
  40K F G FL=29.83                                                               
  40K   L 4537.06      (2-)                                                      
  40K  cL $Percent=0.9 {I4}                                                      
- 40K   G 3737.01      0.4    2                                                  
- 40K   G 4506.96      1      LT                                                 
+ 40K   G 3737.01                                                                
+ 40K  cG $Percent=0.4 {I2}                                                      
+ 40K   G 4506.96                                                                
+ 40K  cG $Percent=1 {ILT}                                                       
                                                                                 
  40K     40CA(7LI,7BE),(7LI,7BEG)      1979WI01,1996WI05         17NDS    201702
  40K   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 140, 1 (2017)$CUT=30-Sep-2015$            
