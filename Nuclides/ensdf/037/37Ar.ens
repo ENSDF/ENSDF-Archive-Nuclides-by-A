@@ -3,7 +3,7 @@
  37AR2 H CIT=NDS 113, 365 (2012)$CUT=15-Jan-2012$                               
  37AR  Q -6147.45  238787.43 218714.60 21-6786.7121    2012WA38                 
  37AR cQ $Note: Current evaluation has used the following Q record              
- 37AR cQ -6147.48  23 {I8787}.4521 {I8714}.6521-6786.74 {I21}   2011AuZZ        
+ 37AR2cQ -6147.48  {I23} {I8787}.4521 {I8714}.6521-6786.74 {I21}   2011AuZZ     
  37AR cQ $S(2n)=24042.92 {I77}, S(2p)=16679.43 {I21} (2011AuZZ).                
  37AR cQ $Values in 2003Au03 are only slightly different: Q(|b{+-})=-6147.46    
  37AR2cQ {I23}, S(n)=8787.44 {I21}, S(p)=8714.77 {I22}, Q(|a)=-6786.58 {I25},   
@@ -2385,20 +2385,29 @@
  37AR2cL reactions" of 1978Na04)                                                
  37AR cL E$From 1978Na04, except when noted otherwise                           
  37AR cL E(A)$From 1973Be23                                                     
- 37AR CL S$LABEL=YIELD (RELATIVE)                                               
  37AR cL S(A)$Relative to the yield of 4993 at 8|' (from 1973Be23 by            
  37AR2cL evaluators)                                                            
- 37AR  L 0            +                                0           30           
- 37AR  L 1410         +                                2           37           
- 37AR  L 2220                                                      25           
- 37AR  L 2800                                                      100          
- 37AR  L 3170                                                       45          
- 37AR  L 3610                                                       50          
- 37AR  L 3940                                                        7          
- 37AR  L 4730                                                       25          
- 37AR  L 4993      6                                                20          
+ 37AR  L 0            +                                0                        
+ 37AR cL $YIELD=30                                                              
+ 37AR  L 1410         +                                2                        
+ 37AR cL $YIELD=37                                                              
+ 37AR  L 2220                                                                   
+ 37AR cL $YIELD=25                                                              
+ 37AR  L 2800                                                                   
+ 37AR cL $YIELD=100                                                             
+ 37AR  L 3170                                                                   
+ 37AR cL $YIELD=45                                                              
+ 37AR  L 3610                                                                   
+ 37AR cL $YIELD=50                                                              
+ 37AR  L 3940                                                                   
+ 37AR cL $YIELD=7                                                               
+ 37AR  L 4730                                                                   
+ 37AR cL $YIELD=25                                                              
+ 37AR  L 4993      6                                                            
+ 37AR cL $YIELD=20                                                              
  37ARF L FLAG=A                                                                 
- 37AR  L 6670      20                                               8           
+ 37AR  L 6670      20                                                           
+ 37AR cL $YIELD=8                                                               
  37ARF L FLAG=A                                                                 
                                                                                 
  37AR    39K(D,A)                      1966MC13,1968NA07         12NDS    201203
@@ -2419,51 +2428,81 @@
  37AR2cL evaluators from figs. 1 and 4 of 1966Mc13)                             
  37AR cL E$From 1966Mc13, unless noted otherwise                                
  37AR cL E(A)$Not found in other reactions                                      
- 37AR CL S$LABEL=RELATIVE YIELD                                                 
- 37AR  L 0            (3/2)                                      13             
+ 37AR  L 0            (3/2)                                                     
+ 37AR cL $RELATIVE=13                                                           
  37AR cL J$(3/2) (1968Na07), (3/2) (1976Ba56)                                   
- 37AR  L 1408      16 (1/2)                                      15             
+ 37AR  L 1408      16 (1/2)                                                     
+ 37AR cL $RELATIVE=15                                                           
  37AR cL J$(1/2) (1968Na07)                                                     
- 37AR  L 1617      16                                             4             
+ 37AR  L 1617      16                                                           
+ 37AR cL $RELATIVE=4                                                            
  37AR cL J$(5/2) (1968Na07)                                                     
- 37AR  L 2217      16 (5/2,7/2)                                   8             
+ 37AR  L 2217      16 (5/2,7/2)                                                 
+ 37AR cL $RELATIVE=8                                                            
  37AR cL J$(5/2,7/2) (1968Na07), (3/2) (1976Ba56)                               
- 37AR  L 2498      16 (3/2)                                       3             
+ 37AR  L 2498      16 (3/2)                                                     
+ 37AR cL $RELATIVE=3                                                            
  37AR cL J$(3/2) (1968Na07); (3/2) (1976Ba56)                                   
- 37AR  L 2797      16 (5/2)                                       45            
+ 37AR  L 2797      16 (5/2)                                                     
+ 37AR cL $RELATIVE=45                                                           
  37AR cL J$(5/2) (1968Na07), (5/2) (1976Ba56)                                   
- 37AR  L 3173      16                                             20            
- 37AR  L 3273      16                                             3             
- 37AR  L 3525      16                                             6             
- 37AR  L 3614      16                                             30            
- 37AR  L 3711      16                                             12            
- 37AR  L 3751      16                                              7           ?
+ 37AR  L 3173      16                                                           
+ 37AR cL $RELATIVE=20                                                           
+ 37AR  L 3273      16                                                           
+ 37AR cL $RELATIVE=3                                                            
+ 37AR  L 3525      16                                                           
+ 37AR cL $RELATIVE=6                                                            
+ 37AR  L 3614      16                                                           
+ 37AR cL $RELATIVE=30                                                           
+ 37AR  L 3711      16                                                           
+ 37AR cL $RELATIVE=12                                                           
+ 37AR  L 3751      16                                                          ?
+ 37AR cL $RELATIVE=7                                                            
  37ARF L FLAG=A                                                                 
  37AR  L 3900      16                                                          ?
  37ARF L FLAG=A                                                                 
- 37AR  L 3937      16                                             7             
+ 37AR  L 3937      16                                                           
+ 37AR cL $RELATIVE=7                                                            
  37AR  L 3990      20                                                           
  37AR cL $Reported only by 1968Na07                                             
- 37AR  L 4020      16                                             8             
- 37AR  L 4215      16                                             9            ?
+ 37AR  L 4020      16                                                           
+ 37AR cL $RELATIVE=8                                                            
+ 37AR  L 4215      16                                                          ?
+ 37AR cL $RELATIVE=9                                                            
  37ARF L FLAG=A                                                                 
- 37AR  L 4282      16                                             7             
- 37AR  L 4320      16                                             4             
- 37AR  L 4402      16                                             12            
- 37AR  L 4451      16                                             17            
- 37AR  L 4582      16                                             5             
- 37AR  L 4634      16                                             20            
- 37AR  L 4750      16                                             24            
- 37AR  L 4894      16                                             5             
- 37AR  L 4991      16                                             4             
- 37AR  L 5055      16                                             9             
- 37AR  L 5110      16                                             9             
- 37AR  L 5140      16                                             27           ?
+ 37AR  L 4282      16                                                           
+ 37AR cL $RELATIVE=7                                                            
+ 37AR  L 4320      16                                                           
+ 37AR cL $RELATIVE=4                                                            
+ 37AR  L 4402      16                                                           
+ 37AR cL $RELATIVE=12                                                           
+ 37AR  L 4451      16                                                           
+ 37AR cL $RELATIVE=17                                                           
+ 37AR  L 4582      16                                                           
+ 37AR cL $RELATIVE=5                                                            
+ 37AR  L 4634      16                                                           
+ 37AR cL $RELATIVE=20                                                           
+ 37AR  L 4750      16                                                           
+ 37AR cL $RELATIVE=24                                                           
+ 37AR  L 4894      16                                                           
+ 37AR cL $RELATIVE=5                                                            
+ 37AR  L 4991      16                                                           
+ 37AR cL $RELATIVE=4                                                            
+ 37AR  L 5055      16                                                           
+ 37AR cL $RELATIVE=9                                                            
+ 37AR  L 5110      16                                                           
+ 37AR cL $RELATIVE=9                                                            
+ 37AR  L 5140      16                                                          ?
+ 37AR cL $RELATIVE=27                                                           
  37ARF L FLAG=A                                                                 
- 37AR  L 5221      16                                             18            
- 37AR  L 5354      16                                             14            
- 37AR  L 5417      16                                             10            
- 37AR  L 5460      16                                             12            
+ 37AR  L 5221      16                                                           
+ 37AR cL $RELATIVE=18                                                           
+ 37AR  L 5354      16                                                           
+ 37AR cL $RELATIVE=14                                                           
+ 37AR  L 5417      16                                                           
+ 37AR cL $RELATIVE=10                                                           
+ 37AR  L 5460      16                                                           
+ 37AR cL $RELATIVE=12                                                           
                                                                                 
  37AR    40CA(MU-,NUP2NG)              2006ME08                  12NDS    201203
  37AR  H TYP=FUL$AUT=JOHN CAMERON, JUN CHEN AND BALRAJ SINGH, NINEL NICA$       
