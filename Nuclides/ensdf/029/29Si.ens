@@ -3,7 +3,7 @@
  29SI2 H CUT=1-Jan-2012$                                                        
  29SI  Q -4942.6   6 8474      12333.5212-11127.21     2012WA38                 
  29SI cQ $Note: Current evaluation has used the following Q record              
- 29SI cQ -4942.5   6 {I8473}.60 {I2} 12333.5612-11127.2  {I1}                   
+ 29SI2cQ -4942.5   6 {I8473}.60 {I2} 12333.5612-11127.2  {I1}                   
  29SIxcQ 2011AuZZ,2003Au03                                                      
  29SI c                                                                         
  29SI c  Other reactions:                                                       
@@ -1513,9 +1513,7 @@
  29SI cG E$From 1976Ke04, except otherwise noted                                
  29SI cG E(Y)$Deduced from level energy differences, E{-i}-E{-f} and recoil     
  29SI2cG energy subtracted.                                                     
- 29SI CG RI$LABEL=g|G{-n}|G{-|g}/|G                                             
  29SI cG RI(X)$Relative intensity from 1980Jo02                                 
- 29SI CG CC$LABEL=|G{-|g}                                                       
  29SI cG CC$In units of meV, except otherwise noted                             
  29SI cG CC(Z)$From 1988Ki02. In units of eV.                                   
  29SI cL E$From a least-squares fit to |g-ray energies, except otherwise noted  
@@ -1528,35 +1526,61 @@
  29SI  L 3065       4                                                           
  29SI  L 4936.8    22                                                           
  29SI  L 8507.5    17                                                           
- 29SI  G 3571.0    20  35.0  13                                                 
- 29SI  G 7232.0    10  14.0  6                                                  
+ 29SI  G 3571.0    20                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=35.0 {I13}                                          
+ 29SI  G 7232.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=14.0 {I6}                                           
  29SI  L 8529.2    17                                                           
- 29SI  G 3591      3   76.0  24                        76.0   24                
- 29SI  G 7254.0    10  25.0  13                        25.0   13                
+ 29SI  G 3591      3                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=76.0 {I24}                                          
+ 29SI cG $|G{-|g}=76.0 {I24}                                                    
+ 29SI  G 7254.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=25.0 {I13}                                          
+ 29SI cG $|G{-|g}=25.0 {I13}                                                    
  29SI  L 8541.3    10                                                           
- 29SI  G 3604      5  18     12                        9      6                 
- 29SI  G 5476      3  55     11                        28     6                 
- 29SI  G 6114.0    20 252    23                        126    12                
- 29SI  G 6511.0    10 339    24                        170    12                
- 29SI  G 7266.0    10 907    33                        454    13                
- 29SI  G 8540.0    10 688    24                        334    12                
+ 29SI  G 3604      5                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=18 {I12}                                            
+ 29SI cG $|G{-|g}=9 {I6}                                                        
+ 29SI  G 5476      3                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=55 {I11}                                            
+ 29SI cG $|G{-|g}=28 {I6}                                                       
+ 29SI  G 6114.0    20                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=252 {I23}                                           
+ 29SI cG $|G{-|g}=126 {I12}                                                     
+ 29SI  G 6511.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=339 {I24}                                           
+ 29SI cG $|G{-|g}=170 {I12}                                                     
+ 29SI  G 7266.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=907 {I33}                                           
+ 29SI cG $|G{-|g}=454 {I13}                                                     
+ 29SI  G 8540.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=688 {I24}                                           
+ 29SI cG $|G{-|g}=334 {I12}                                                     
  29SI  L 8655                                                               B   
- 29SI  G 3720                                          3.5    7             Y   
+ 29SI  G 3720                                                               Y   
+ 29SI cG $|G{-|g}=3.5 {I7}                                                      
  29SI2 G FLAG=Z                                                                 
- 29SI  G 7381                                          2.7    7             Y   
+ 29SI  G 7381                                                               Y   
+ 29SI cG $|G{-|g}=2.7 {I7}                                                      
  29SI2 G FLAG=Z                                                                 
- 29SI  G 8654                                          2.3    6             Y   
+ 29SI  G 8654                                                               Y   
+ 29SI cG $|G{-|g}=2.3 {I6}                                                      
  29SI2 G FLAG=Z                                                                 
  29SI  L 9019                                                               B   
- 29SI  G 5952              13 4                                             Y   
+ 29SI  G 5952                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=13 {I4}                                             
  29SI2 G FLAG=X                                                                 
- 29SI  G 6593              18 4                                             Y   
+ 29SI  G 6593                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=18 {I4}                                             
  29SI2 G FLAG=X                                                                 
- 29SI  G 6991              2213                                             Y   
+ 29SI  G 6991                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=22 {I13}                                            
  29SI2 G FLAG=X                                                                 
- 29SI  G 7745            29.119                                             Y   
+ 29SI  G 7745                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=29.1 {I19}                                          
  29SI2 G FLAG=X                                                                 
- 29SI  G 9018             10013                                             Y   
+ 29SI  G 9018                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=100 {I13}                                           
  29SI2 G FLAG=X                                                                 
  29SI  L 9259                                                               B   
                                                                                 
