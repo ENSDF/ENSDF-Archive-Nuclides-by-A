@@ -4,7 +4,7 @@
 225FR c  Assignment: Th(600-MeV p) mass separation (1969Ha03,1975We23).         
 225FR  Q 1826      136046    185913    164613    19    2012WA38                 
 225FR cQ $Note: Current evaluation has used the following Q record              
-225FR cQ $ 1820     30 {I5914}   58 {I5915}   syst 4576   syst    2003Au03      
+225FR2cQ $ 1820     30 {I5914}   58 {I5915}   syst 4576   syst    2003Au03      
 225FR cQ           Uncertainties in S(p) and Q(|a) are 300 and 200, respectively
 225FR2cQ (2003Au03).                                                            
 225FR c  For discussions of the nuclear structure of {+225}Fr see, for example, 
@@ -1474,7 +1474,6 @@
 225FR tL $11/2            0.8      0.1               0.01     0.3               
 225FR tL $13/2                                       12                         
 225FR tL $------------------------------------------------------------          
-225FR CL S$LABEL=DS/DW(60 DEG) |mb/sr                                           
 225FR CL BAND(A)   |p 3/2[532] band.                                            
 225FR2cL Coriolis mixed with 1/2[541] band.                                     
 225FR CL BAND(B)   |p 3/2[651] BAND.                                            
@@ -1484,54 +1483,88 @@
 225FR3cL bands.                                                                 
 225FR cL E(Z)      It is questionable whether this peak includes the level      
 225FR2cL observed at approximately this energy in |b{+-} decay (1997Bu03).      
-225FR  L 0            3/2-                                      1.5       APA   
-225FR  L 28           5/2-                                      14          A   
-225FR  L 82           7/2-                                      20          A   
-225FR  L 130       AP 9/2-                                      45        APA   
-225FR  L 142       AP                                           23        APB   
+225FR  L 0            3/2-                                                  A   
+225FR cL $d|s/d|W(60=1.5 {IAP}                                                  
+225FR  L 28           5/2-                                                  A   
+225FR cL $d|s/d|W(60=14                                                         
+225FR  L 82           7/2-                                                  A   
+225FR cL $d|s/d|W(60=20                                                         
+225FR  L 130       AP 9/2-                                                  A   
+225FR cL $d|s/d|W(60=45 {IAP}                                                   
+225FR  L 142       AP                                                       B   
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FR cL J         observed d|s/d|W is far too large for 3/2 {i3}/2[651] level  
 225FR2cL but this may be attributable to |DN=2 mixing with 3/2[402] band        
 225FR3cL (1997Bu03).                                                            
-225FR  L 181          (1/2+)                                    120         Z   
+225FR  L 181          (1/2+)                                                Z   
+225FR cL $d|s/d|W(60=120                                                        
 225FR cL           Possibly the 1/2[400] bandhead, based on very strong         
 225FR2cL excitation; assignment supported by comparison with (t,|a) systematics 
 225FR3cL in neighboring odd-A Fr isotopes.                                      
-225FR  L 205          (3/2+)                                    103         D   
+225FR  L 205          (3/2+)                                                D   
+225FR cL $d|s/d|W(60=103                                                        
 225FR cL           May include small contributions from (9/2)- and (7/2)- levels
 225FR2cL adopted at 203 and 207 keV, respectively.                              
-225FR  L 244          (5/2+)                                    32          D   
+225FR  L 244          (5/2+)                                                D   
+225FR cL $d|s/d|W(60=32                                                         
 225FRF L FLAG=Z                                                                 
-225FR  L 294       AP (7/2+)                                    3.1       APD   
-225FR  L 329       AP                                           3.8       AP    
-225FR  L 401                                                    80              
-225FR  L 448       AP                                           2.4       AP    
-225FR  L 500                                                    9               
+225FR  L 294       AP (7/2+)                                                D   
+225FR cL $d|s/d|W(60=3.1 {IAP}                                                  
+225FR  L 329       AP                                                           
+225FR cL $d|s/d|W(60=3.8 {IAP}                                                  
+225FR  L 401                                                                    
+225FR cL $d|s/d|W(60=80                                                         
+225FR  L 448       AP                                                           
+225FR cL $d|s/d|W(60=2.4 {IAP}                                                  
+225FR  L 500                                                                    
+225FR cL $d|s/d|W(60=9                                                          
 225FRF L FLAG=Z                                                                 
-225FR  L 570       AP                                           6         AP    
+225FR  L 570       AP                                                           
+225FR cL $d|s/d|W(60=6 {IAP}                                                    
 225FRF L FLAG=Z                                                                 
-225FR  L 591                                                    75              
-225FR  L 630       AP                                           8         AP    
-225FR  L 655                                                    29              
-225FR  L 676                                                    13        AP    
-225FR  L 741       AP                                           2.6             
+225FR  L 591                                                                    
+225FR cL $d|s/d|W(60=75                                                         
+225FR  L 630       AP                                                           
+225FR cL $d|s/d|W(60=8 {IAP}                                                    
+225FR  L 655                                                                    
+225FR cL $d|s/d|W(60=29                                                         
+225FR  L 676                                                                    
+225FR cL $d|s/d|W(60=13 {IAP}                                                   
+225FR  L 741       AP                                                           
+225FR cL $d|s/d|W(60=2.6                                                        
 225FRF L FLAG=Z                                                                 
-225FR  L 799                                                    4.4             
-225FR  L 845                                                    6.7             
-225FR  L 882                                                    2.9             
+225FR  L 799                                                                    
+225FR cL $d|s/d|W(60=4.4                                                        
+225FR  L 845                                                                    
+225FR cL $d|s/d|W(60=6.7                                                        
+225FR  L 882                                                                    
+225FR cL $d|s/d|W(60=2.9                                                        
 225FRF L FLAG=Z                                                                 
-225FR  L 974                                                    8.8             
-225FR  L 1028                                                   3.4             
-225FR  L 1049                                                   5.6             
-225FR  L 1127                                                   70              
-225FR  L 1229      AP                                           23        AP    
+225FR  L 974                                                                    
+225FR cL $d|s/d|W(60=8.8                                                        
+225FR  L 1028                                                                   
+225FR cL $d|s/d|W(60=3.4                                                        
+225FR  L 1049                                                                   
+225FR cL $d|s/d|W(60=5.6                                                        
+225FR  L 1127                                                                   
+225FR cL $d|s/d|W(60=70                                                         
+225FR  L 1229      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FRF L FLAG=Z                                                                 
-225FR  L 1247      AP                                           23        AP    
-225FR  L 1321                                                   13              
-225FR  L 1351                                                   13              
-225FR  L 1398                                                   13              
-225FR  L 1477                                                   18              
+225FR  L 1247      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
+225FR  L 1321                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1351                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1398                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1477                                                                   
+225FR cL $d|s/d|W(60=18                                                         
 225FRF L FLAG=Z                                                                 
-225FR  L 1516      AP                                           23        AP    
+225FR  L 1516      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FRF L FLAG=Z                                                                 
-225FR  L 1535      AP                                           31        AP    
+225FR  L 1535      AP                                                           
+225FR cL $d|s/d|W(60=31 {IAP}                                                   
                                                                                 
