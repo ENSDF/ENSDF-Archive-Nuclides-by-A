@@ -5,7 +5,7 @@
  30P 2 H CUT=30-Jun-2010$                                                       
  30P   Q -6141.60  2011319.5 7 5594.5  4 -10415.44     2012WA38                 
  30P  cQ $Note: Current evaluation has used the following Q record              
- 30P  cQ -6138     3 {I11319}.0 {I7} 5594.5  {I3} -10415.3 {I3}    2009AuZZ     
+ 30P 2cQ -6138     3 {I11319}.0 {I7} 5594.5  {I3} -10415.3 {I3}    2009AuZZ     
  30P  cQ $Q(|b{+-})=-6138 {I3}, S(n)=11319.3 {I7}, S(p)=5594.5 {I3},            
  30P xcQ Q(|a)=-10415.2 {I3} (2003Au03)                                         
  30P  c  Other reactions:                                                       
@@ -2330,7 +2330,7 @@
  30P 2c  neutrons were detected with a time-of-flight spectrometer in the       
  30P 3c  angular range of 5|' to 120|' and 5|' to 60|' for 6- and 8-MeV         
  30P 4c  neutrons, respectively; deduced level energies, l{-p}.                 
- 30P  CL L$LABEL=l{-p}                                                          
+ 30P  cL L$L{-p}                                                                
  30P   L 0                                             0        2.85            
  30P   L 698       15                                  0+2                      
  30P  cL E$Doublet                                                              
@@ -2375,7 +2375,7 @@
  30P 5c  strength.                                                              
  30P  cL E,J$From 1976Dy01, except otherwise noted. 1974He04 reported levels    
  30P 2cL upto 5994 keV and quoted level energies from compilation.              
- 30P  CL L$LABEL=l{-p}                                                          
+ 30P  cL L$l{-p}                                                                
  30P  cL L$l{-p} values from 1974He04.                                          
  30P  CL S$LABEL=G{-j}                                                          
  30P  cL S$Spectroscopic strength G{-j}=(2J{-f}+1)/(2J{-i}+1)C{+2}S{-j} from    
@@ -2607,7 +2607,6 @@
  30P 2cL 1974Ha38, except otherwise noted.                                      
  30P  cL E(A)      From 1976De24                                                
  30P  cL L$From ((|a,D) - 1976De24).                                            
- 30P  CL S$LABEL=^L                                                             
  30P  cL S$From (({+3}He,p) at 16 MeV - 1974Ha38). These data are in good       
  30P 2cL agreement with the data in 1976De24 ({+3}He,p) and in 1970Gr19         
  30P xcL ({+3}He,p).                                                            
@@ -2616,25 +2615,30 @@
  30P 2cG difference by the evaluator.                                           
  30P  cG RI,MR$From 1968Ve04                                                    
  30P  PN                                                                     7  
- 30P   L 0           1+                                2        (0+2)           
+ 30P   L 0           1+                                2                        
+ 30P  cL $L=(0+2)                                                               
  30P  cL $|s{-int}=383 and 201 |mb (1974Ha38); 320 and 32 |mb/sr (1976De24)     
  30P   L 677.01    3 0+                                                         
- 30P   L 708.70    3 1+                                0        (0+2)           
+ 30P   L 708.70    3 1+                                0                        
+ 30P  cL $L=(0+2)                                                               
  30P  cL $|s{-int}=668 and 539 |mb (1974Ha38); 650 (doublet) and 14 |mb/sr      
  30P 2cL (1976De24)                                                             
- 30P   L 1454.23   2 2+                                2        (2)             
+ 30P   L 1454.23   2 2+                                2                        
+ 30P  cL $L=(2)                                                                 
  30P  cL $|s{-int}=117 and 85 |mb (1974Ha38); 95 and 13 |mb/sr (1976De24)       
  30P   G 745.53    4     5    4                                                 
  30P   G 1454.23   2    95    4                                                 
  30P  cG           A{-2}=0.83(3), A{-4}=0.00(5) (1968Ve04)                      
- 30P   L 1973.27   4 3+                                4        (2+4)           
+ 30P   L 1973.27   4 3+                                4                        
+ 30P  cL $L=(2+4)                                                               
  30P  cL $|s{-int}=306 and 294 |mb (1974Ha38); 380 and 60 |mb/sr (1976De24)     
  30P   G 519            4    LT                                             Z   
  30P   G 1264.57   5   59    5                                                  
  30P  cG           A{-2}=0.29(8), A{-4}=-0.15(14) (1968Ve04)                    
  30P   G 1973.27   4   41    5                                                  
  30P  cG           A{-2}=0.29(10), A{-4}=-0.38(16) (1968Ve04)                   
- 30P   L 2538.95   5 (3+)                              2        (2+4)           
+ 30P   L 2538.95   5 (3+)                              2                        
+ 30P  cL $L=(2+4)                                                               
  30P  cL $|s{-int}=204 and 232 |mb (1974Ha38); 260 and 35 |mb/sr (1976De24)     
  30P   G 565.68    6  10     LT                                                 
  30P   G 1085         5      4                                              Z   
@@ -2643,7 +2647,8 @@
  30P   G 1862                                                               Z   
  30P   G 2538.95   5   95    4                                                  
  30P  cG           A{-2}=0.29(10), A{-4}=-0.52(15) (1968Ve04)                   
- 30P   L 2723.72   7  2+                                         (2)            
+ 30P   L 2723.72   7  2+                                                        
+ 30P  cL $L=(2)                                                                 
  30P  cL           |s{-int}=97 and 89 |mb (1974Ha38)                            
  30P   G 750            2    LT                                             Z   
  30P   G 1269           3    LT                                             Z   
@@ -2652,24 +2657,28 @@
  30P   G 2047           2    LT                                             Z   
  30P   G 2723.72   7    100                                                     
  30P  cG           A{-2}=0.42(10), A{-4}=0.36(14) (1968Ve04)                    
- 30P   L 2839.34   4 (3+)                              2        (0+2,2+4)       
+ 30P   L 2839.34   4 (3+)                              2                        
+ 30P  cL $L=(0+2,2+4)                                                           
  30P  cL $|s{-int}=143 and 137 |mb (1974Ha38); 30 |mb/sr (|a,d) (1976De24)      
  30P   G 1385.11    4   28   4                                                  
  30P   G 2130.64    5   50   4                                                  
  30P  cG           A{-2}=0.50(15), A{-4}=-0.37(23) (1968Ve04)                   
  30P   G 2839.34    4   22   3                                                  
  30P  cG           A{-2}=0.47(11), A{-4}=-0.10(17) (1968Ve04)                   
- 30P   L 2937.46   2  2+                                         (2)            
+ 30P   L 2937.46   2  2+                                                        
+ 30P  cL $L=(2)                                                                 
  30P  cL $|s{-int}=303 and 298 |mb (1974Ha38); |?200 (1976De24)                 
  30P   G 1483.23   3    47   6                                                  
  30P   G 2260.45   4    43   6                                                  
  30P   G 2937.46   2    10   6                                                  
- 30P   L 3019.2    1 1+                                         (0+2)           
+ 30P   L 3019.2    1 1+                                                         
+ 30P  cL $L=(0+2)                                                               
  30P  cL           |s{-int}=459 and 281 |mb (1974Ha38); 400 (1976De24)          
  30P   G 2342.2    1    100                                                     
  30P  cG           A{-2}=-0.74(14), A{-4}=-0.11(23) (1968Ve04)                  
  30P   G 3019           1    LT                                             Z   
- 30P   L 3733.80   7 (1+)                                       (2)             
+ 30P   L 3733.80   7 (1+)                                                       
+ 30P  cL $L=(2)                                                                 
  30P  cL           |s{-int}=84 and 43 |mb (1974Ha38)                            
  30P  cL S$(0+2) at 28 MeV                                                      
  30P   G 796.30     7   7    3                                                  
@@ -2677,7 +2686,8 @@
  30P   G 3056.80    8   29   5                                                  
  30P   G 3733.80    7   46   6                                                  
  30P  cG           A{-2}=-0.03(6), A{-4}=-0.01(11) (1968Ve04)                   
- 30P   L 3835.80   5 2+                                         (1)             
+ 30P   L 3835.80   5 2+                                                         
+ 30P  cL $L=(1)                                                                 
  30P  cL           |s{-int}=92 and 62 |mb (1974Ha38)                            
  30P  cL S$(1+3) at 28 MeV                                                      
  30P   G 898.34     5   60    6                                                 
@@ -2686,7 +2696,8 @@
  30P   G 3159           18    6                                             Z   
  30P  cG E$In Adopted Gammas a 3127|g is feeding 1+ state at 708 keV            
  30P   G 3836            6    3                                             Z   
- 30P   L 3928.61   5 3+                                         (2)             
+ 30P   L 3928.61   5 3+                                                         
+ 30P  cL $L=(2)                                                                 
  30P  cL           |s{-int}=231 and 130 |mb (1974Ha38); 180 (1976De24)          
  30P   G 991.15     5   55   6                                                  
  30P  cG           A{-2}=0.39(9), A{-4}=-0.06(16) (1968Ve04)                    
@@ -2701,13 +2712,15 @@
  30P   G 3434.93    7   14   5                                                  
  30P   G 4143.63    6   70   4                                                  
  30P  cG           A{-2}=-0.43(3), A{-4}=-0.07(5) (1968Ve04)                    
- 30P   L 4182.81   6 2+                                         (1+3)           
+ 30P   L 4182.81   6 2+                                                         
+ 30P  cL $L=(1+3)                                                               
  30P  cL           |s{-int}=2446 and 941 |mb (1974Ha38)                         
  30P   G 1245                                                               Z   
  30P  cG E$This |g-ray is not in the Adopted Gammas                             
  30P   G 3474.11   7                                                            
  30P   G 4182.81   6                                                            
- 30P   L 4231.97   9 4-                                3        (3)             
+ 30P   L 4231.97   9 4-                                3                        
+ 30P  cL $L=(3)                                                                 
  30P  cL $|s{-int}=533 and 610 |mb (1974Ha38); 800 and 100 |mb/sr (1976De24)    
  30P  cL S$(1+3) at 28 MeV                                                      
  30P   G 1693.02   10  19    4                                                  
@@ -2715,12 +2728,15 @@
  30P   G 2778          12    5                                              Z   
  30P  cG E$In Adopted Gammas a 1392.63|g feeding a (3+) level at 2839 keV       
  30P   G 4232          10    LT                                             Z   
- 30P   L 4298.6    2  4+                                        (4)             
+ 30P   L 4298.6    2  4+                                                        
+ 30P  cL $L=(4)                                                                 
  30P  cL           |s{-int}=129 and 136 |mb (1974Ha38)                          
  30P  cL S$(2+4) at 28 MeV                                                      
- 30P   L 4343.8    1 5+                                3,2      (2+4)           
+ 30P   L 4343.8    1 5+                                3,2                      
+ 30P  cL $L=(2+4)                                                               
  30P  cL $|s{-int}=202 and 114 |mb (1974Ha38); 15 |mb/sr (|a,d) (1976De24)      
- 30P   L 4422.8    1 2+                                          (2)            
+ 30P   L 4422.8    1 2+                                                         
+ 30P  cL $L=(2)                                                                 
  30P  cL           |s{-int}=94 and 67 |mb (1974Ha38)                            
  30P   L 4468.33   7 0+                                                         
  30P   L 4502.21   9 1+                                                         
@@ -2731,7 +2747,8 @@
  30P   G 3793.51   9   9     LT                                                 
  30P   G 4502.21   9   42    5                                                  
  30P  cG           A{-2}=-0.01(3), A{-4}=-0.09(5) (1968Ve04)                    
- 30P   L 4625.92   8 3-                                          (1+3)          
+ 30P   L 4625.92   8 3-                                                         
+ 30P  cL $L=(1+3)                                                               
  30P  cL           |s{-int}=527 and 191 |mb (1974Ha38); |?150 (1976De24)        
  30P  cL S$(3) at 28 MeV                                                        
  30P   G 1688.46   8   27    5                                                  
@@ -2742,7 +2759,8 @@
  30P   G 3917          11    LT                                                 
  30P  cG RI$For doublet                                                         
  30P   G 3949                                                                   
- 30P   L 4736.03   8 3+                                          (3)            
+ 30P   L 4736.03   8 3+                                                         
+ 30P  cL $L=(3)                                                                 
  30P  cL           |s{-int}=107 and 104 |mb (1974Ha38)                          
  30P  cL S$(1+3) at 28 MeV                                                      
  30P   G 1798.57    7   58   6                                                  
@@ -2755,17 +2773,21 @@
  30P   L 4926.0    2 (3-,5-)                                                    
  30P  cL E$4921 keV J=1,2 in 1968Ve04                                           
  30P  cL           |s=160 and 50 |mb/sr (1976De24) for doublet (4926 and 4937)  
- 30P   L 4937.3    2 1                                           (0+2)          
+ 30P   L 4937.3    2 1                                                          
+ 30P  cL $L=(0+2)                                                               
  30P  cL           |s{-int}=250 and 211 |mb (1974Ha38)                          
- 30P   L 5027      4 5-,(4-,6-)                                  (2+4)          
+ 30P   L 5027      4 5-,(4-,6-)                                                 
+ 30P  cL $L=(2+4)                                                               
  30P  cL           |s{-int}=126 and 95 |mb (1974Ha38)                           
  30P   L 5206.8    1 3+                                                         
  30P  cL           |s{-int}=291 |mb (1974Ha38)                                  
  30P   L 5230.1    3                                                            
  30P  cL           |s{-int}=49 and 133 |mb (1974Ha38)                           
- 30P   L 5410      15                                            (0+2)          
+ 30P   L 5410      15                                                           
+ 30P  cL $L=(0+2)                                                               
  30P  cL           |s=260 (1976De24)                                            
- 30P   L 5496      15                                            (0+2)          
+ 30P   L 5496      15                                                           
+ 30P  cL $L=(0+2)                                                               
  30P  cL S$at 28 MeV                                                            
  30P   L 5594      15                                                           
  30P   L 5704      15                                                           
