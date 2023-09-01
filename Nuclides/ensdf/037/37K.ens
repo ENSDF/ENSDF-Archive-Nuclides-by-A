@@ -3,7 +3,7 @@
  37K 2 H CIT=NDS 113, 365 (2012)$CUT=15-Jan-2012$                               
  37K   Q -11664.1  7 15454.5 4 1857.63 9 -6221.8 4     2012WA38                 
  37K  cQ $Note: Current evaluation has used the following Q record              
- 37K  cQ -11664.47 80 {I15454}.2 {I4} 1857.63 {I9}-6221.8 {I5}     2011AuZZ     
+ 37K 2cQ -11664.47 {I80} {I15454}.2 {I4} 1857.63 {I9}-6221.8 {I5}     2011AuZZ  
  37K  cQ $S(2n)=29769.93 {I52}, S(2p)=10364.62 {I10} (2011AuZZ).                
  37K  cQ $Values in 2003Au03 are slightly different: Q(|b{+-})=-11638 {I22},    
  37K 2cQ S(n)=15445 {I8}, S(2n)=29774 {I20}. Others are the same as in 2011AuZZ 
@@ -1714,16 +1714,20 @@
  37K  c  1967Go18: E=11.8 MeV; measured deuteron spectra, |s(|q); deduced       
  37K 2c  L values                                                               
  37K  cL J$From L values measured by 1967Go18 (J=L|+1/2, |p=(-1){+L})           
- 37K  CL S$LABEL=RELATIVE PEAK HEIGHT                                           
  37K  cL S$Obtained by evaluators as an indication of relative intensities      
  37K 2cL (1967Go18 fig. 17, deuteron spectrum at |q=55|')                       
  37K  cL E(A)$Mainly 1380, of the doublet 1368,1380 (1967Go18)                  
- 37K   L 0            3/2+,5/2+                        2        300             
- 37K   L 1380      10 5/2-,7/2-                        3        800             
+ 37K   L 0            3/2+,5/2+                        2                        
+ 37K  cL $RELATIVE=300                                                          
+ 37K   L 1380      10 5/2-,7/2-                        3                        
+ 37K  cL $RELATIVE=800                                                          
  37K F L FLAG=A                                                                 
- 37K   L 2169         1/2-,3/2-                        1        700             
- 37K   L 2750                                                   23              
- 37K   L 3311                                                   46              
+ 37K   L 2169         1/2-,3/2-                        1                        
+ 37K  cL $RELATIVE=700                                                          
+ 37K   L 2750                                                                   
+ 37K  cL $RELATIVE=23                                                           
+ 37K   L 3311                                                                   
+ 37K  cL $RELATIVE=46                                                           
                                                                                 
  37K     36AR(7LI,6HE)                 1970TE05                  12NDS    201203
  37K   H TYP=FUL$AUT=JOHN CAMERON, JUN CHEN AND BALRAJ SINGH, NINEL NICA$       
