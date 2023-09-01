@@ -5,7 +5,7 @@
 163ER2D   VALUES FROM BRICC, REVISED AND EXPANDED COMMENTS                      
 163ER  Q -2439     3 6905    5 6415    6 1575    5     2012WA38                 
 163ER cQ $Note: Current evaluation has used the following Q record              
-163ER cQ $  -2439   3   6903  {I5}   6416  {I6}   1574  {I5}                    
+163ER2cQ $  -2439   3   6903  {I5}   6416  {I6}   1574  {I5}                    
 163ERxcQ 2009AuZZ,2003Au03                                                      
 163ER DQ $ Q-=2439 not 2493                                                     
 163ER  XA163TM EC DECAY (1.810 H)                                               
@@ -2333,7 +2333,6 @@
 163ER cE TI$2.0 {I20} from intensity balance                                    
 163ER  G 20.34     2           E2                      4.33E3   0.241     21H  ?
 163ERS G N/T=0.0414 9$O/T=0.00473 10$P/T=1.78E-6 4                              
-163ERS G L2C/L3C=0.75                                                           
 163ER cG $L2/L3=0.58 {I10}                                                      
 163ERF G FLAG=Y                                                                 
 163ER  G 35.05     3           E1                      1.027    0.23      5 H  ?
@@ -2469,7 +2468,6 @@
 163ER  G 35.56     3           M1+E2     0.090   11    11.5   6 0.10      2     
 163ERS G L/T=0.716 23$M/T=0.162 10$N+/T=0.043 3                                 
 163ERS G N/T=0.0374 25$O/T=0.0052 4$P/T=0.000239 12                             
-163ERS G L1C/L2C=5.0 7                                                          
 163ER cG $Placement from 1976Ab09                                               
 163ER cG $L1/L2=5.0 {I10}                                                       
 163ER  G 93.88     3  0.12     [E2]                    3.74                 H  ?
@@ -2538,7 +2536,6 @@
 163ER  G 434.72    3 2.82    9 M1+E2     0.58    19    0.043  4              C  
 163ERS G KC=0.036 3$LC=0.0056 3$MC=0.00125 6$NC+=0.000334 16                    
 163ERS G NC=0.000290 14$OC=4.15E-5 22$PC=2.17E-6 19                             
-163ERS G L1C/L2C=8.2 19                                                         
 163ER cG $|a(K)exp=0.037 {I3}. L1/L2=3                                          
 163ER  L    531.07 3 3/2+                                                       
 163ER  E               0.011 1   0.63  4   7.64   3             0.64      4     
@@ -4723,28 +4720,44 @@
 163ER cL E$ Neutron resonance energies are in the lab system. Recoil            
 163ER2cL correction is 0.03 eV to 1.6 eV in the energy range up to 229 eV.      
 163ER3cL S(n)=6903 {I5} (2009AuZZ,2003Au03)                                     
-163ER CL S$LABEL=g|G{-n} (eV)                                                   
 163ER cL S$ g=statistical weight factor. For spin=0 target, g=(2J+1)/2          
 163ER2cL where J=spin of resonant state                                         
 163ER  L SN-0.0325     1/2                              0                      ?
 163ER cL E$ fictitious level                                                    
-163ER  L SN+0.00548 8  1/2+                             0        0.00032  3     
-163ER  L SN+0.0760 12  1/2+                             0        0.00066  5     
-163ER  L SN+0.0147 1   1/2+                             0        0.0041   3     
-163ER  L SN+0.0203 1   1/2+                             0        0.0083   8     
-163ER  L SN+0.0348 1   1/2+                             0        0.0050   5     
-163ER  L SN+0.0432 3   1/2+                             0        0.0022   2     
-163ER  L SN+0.0460 1   1/2+                             0        0.0195   15    
-163ER  L SN+0.0514 3   1/2+                             0        0.052    6     
-163ER  L SN+0.0574 1   1/2+                             0        0.032    3     
-163ER  L SN+0.0678 5   1/2+                             0        0.0031   5     
-163ER  L SN+0.1121 11  1/2+                             0        0.0127   11    
-163ER  L SN+0.1270 13  1/2+                             0        0.029    6     
-163ER  L SN+0.1426 16  1/2+                             0        0.0143   24    
-163ER  L SN+0.1585 18  1/2+                             0        0.093    25    
-163ER  L SN+0.1878 23  1/2+                             0        0.041    14    
-163ER  L SN+0.210  3   1/2+                             0        0.13     4     
-163ER  L SN+0.229  3   1/2+                             0        0.054    15    
+163ER  L SN+0.00548 8  1/2+                             0                       
+163ER cL $g|G{-n}=0.00032 {I3}                                                  
+163ER  L SN+0.0760 12  1/2+                             0                       
+163ER cL $g|G{-n}=0.00066 {I5}                                                  
+163ER  L SN+0.0147 1   1/2+                             0                       
+163ER cL $g|G{-n}=0.0041 {I3}                                                   
+163ER  L SN+0.0203 1   1/2+                             0                       
+163ER cL $g|G{-n}=0.0083 {I8}                                                   
+163ER  L SN+0.0348 1   1/2+                             0                       
+163ER cL $g|G{-n}=0.0050 {I5}                                                   
+163ER  L SN+0.0432 3   1/2+                             0                       
+163ER cL $g|G{-n}=0.0022 {I2}                                                   
+163ER  L SN+0.0460 1   1/2+                             0                       
+163ER cL $g|G{-n}=0.0195 {I15}                                                  
+163ER  L SN+0.0514 3   1/2+                             0                       
+163ER cL $g|G{-n}=0.052 {I6}                                                    
+163ER  L SN+0.0574 1   1/2+                             0                       
+163ER cL $g|G{-n}=0.032 {I3}                                                    
+163ER  L SN+0.0678 5   1/2+                             0                       
+163ER cL $g|G{-n}=0.0031 {I5}                                                   
+163ER  L SN+0.1121 11  1/2+                             0                       
+163ER cL $g|G{-n}=0.0127 {I11}                                                  
+163ER  L SN+0.1270 13  1/2+                             0                       
+163ER cL $g|G{-n}=0.029 {I6}                                                    
+163ER  L SN+0.1426 16  1/2+                             0                       
+163ER cL $g|G{-n}=0.0143 {I24}                                                  
+163ER  L SN+0.1585 18  1/2+                             0                       
+163ER cL $g|G{-n}=0.093 {I25}                                                   
+163ER  L SN+0.1878 23  1/2+                             0                       
+163ER cL $g|G{-n}=0.041 {I14}                                                   
+163ER  L SN+0.210  3   1/2+                             0                       
+163ER cL $g|G{-n}=0.13 {I4}                                                     
+163ER  L SN+0.229  3   1/2+                             0                       
+163ER cL $g|G{-n}=0.054 {I15}                                                   
                                                                                 
 163ER    162ER(D,P)                    1969TJ01                  10NDS    201005
 163ER  H TYP=FUL$AUT=C. W. REICH, BALRAJ SINGH$CIT=NDS 111, 1211 (2010)$        
@@ -4768,7 +4781,6 @@
 163ER cL J$From 1969Tj01, based on a comparison of measured differential        
 163ER2cL cross sections with those calculated from DWBA within a rotational     
 163ER3cL band ("finger-print" method). See also adopted levels                  
-163ER CL S$LABEL=d|s/d|W UB/SR (90 DEG)                                         
 163ER cL S$1969Tj01 also give values for |q=60|' and 125|'                      
 163ER cL J(Z)$From systematics of odd-A Gd nuclides. Additional                 
 163ER2cL measurements of |s(5|') for {+165}Er and {+167}Er show that the L=0    
@@ -4809,100 +4821,169 @@
 163ER5cL coefficients respectively are: 0.01/0.01, 0.40/0.38, 0.29/0.28,        
 163ER6cL 0.19/0.12, 0.09/0.21, 0.01/0.                                          
 163ER7cL A=12.9, a=-0.32                                                        
-163ER  L 0                   5/2-                                11         A   
-163ER  L 67        AP        5/2+                                 1       APD   
+163ER  L 0                   5/2-                                           A   
+163ER cL $d|s/d|W=11                                                            
+163ER  L 67        AP        5/2+                                           D   
+163ER cL $d|s/d|W=1 {IAP}                                                       
 163ER cL J$from adopted levels. 1969Tj01 tentatively propose this as 7/2+       
 163ER2cL member, but 7/2+ is inconsistent with |g-ray data                      
-163ER  L 82        3         7/2-                                19         A   
-163ER  L 102       3         3/2-                                34         B   
-163ER  L 119       3      (9/2+)                                 25         D   
+163ER  L 82        3         7/2-                                           A   
+163ER cL $d|s/d|W=19                                                            
+163ER  L 102       3         3/2-                                           B   
+163ER cL $d|s/d|W=34                                                            
+163ER  L 119       3      (9/2+)                                            D   
+163ER cL $d|s/d|W=25                                                            
 163ER cL J$|s(|q) consistent with 9/2+,|n5/2[642], although the experimental    
 163ER2cL cross section is somewhat larger than predicted                        
-163ER  L 159       3   (5/2-)                                     1       APB   
+163ER  L 159       3   (5/2-)                                               B   
+163ER cL $d|s/d|W=1 {IAP}                                                       
 163ERF L FLAG=F                                                                 
 163ER cL $The 5/2- member of the |n3/2[521] band is not predicted to be         
 163ER2cL populated with an observable intensity. The observed weak group may be 
 163ER3cL due to Coriolis coupling between the |n3/2[521] and |n5/2[523] orbitals
-163ER  L 188       3         9/2-                                19         A   
-163ER  L 247       3         7/2-                                153        B   
-163ER  L 344       3         1/2-                                103        T   
+163ER  L 188       3         9/2-                                           A   
+163ER cL $d|s/d|W=19                                                            
+163ER  L 247       3         7/2-                                           B   
+163ER cL $d|s/d|W=153                                                           
+163ER  L 344       3         1/2-                                           T   
+163ER cL $d|s/d|W=103                                                           
 163ER cL J$this level may be mixed with the K-2 |g-vibrations built on the      
 163ER2cL  levels with the following configurations: |n3/2[521] and              
 163ER3cL  |n5/2[523] (1971Bu16,1969Tj01).                                       
-163ER  L 404       3         3/2-                                23         T   
-163ER  L 439       3         5/2-                                38         T   
-163ER  L 461       3     3/2+                                    33         Z   
+163ER  L 404       3         3/2-                                           T   
+163ER cL $d|s/d|W=23                                                            
+163ER  L 439       3         5/2-                                           T   
+163ER cL $d|s/d|W=38                                                            
+163ER  L 461       3     3/2+                                               Z   
+163ER cL $d|s/d|W=33                                                            
 163ER cL J$ weaker population in (d,p) than in (d,t)                            
 163ER2cL implies a hole state, thus supporting |n3/2[402]                       
-163ER  L 495       3        11/2-                                6          B   
-163ER  L 541       3       1/2+                                  35         Z   
+163ER  L 495       3        11/2-                                           B   
+163ER cL $d|s/d|W=6                                                             
+163ER  L 541       3       1/2+                                             Z   
+163ER cL $d|s/d|W=35                                                            
 163ER cL J$ weaker population in (d,p) than in (d,t)                            
 163ER2cL implies a hole state, thus supporting |n1/2[400].                      
 163ER3cL Expected to be mixed with |n1/2[660] by a |DN=2 interaction            
-163ER  L 570       3         7/2-                                64         T   
-163ER  L 609       3 (5/2-)                                       7         V   
+163ER  L 570       3         7/2-                                           T   
+163ER cL $d|s/d|W=64                                                            
+163ER  L 609       3 (5/2-)                                                 V   
+163ER cL $d|s/d|W=7                                                             
 163ERF L FLAG=E                                                                 
-163ER  L 636       3  9/2-                                        8         T   
-163ER  L 699       3  (7/2-)                                     156        V   
+163ER  L 636       3  9/2-                                                  T   
+163ER cL $d|s/d|W=8                                                             
+163ER  L 699       3  (7/2-)                                                V   
+163ER cL $d|s/d|W=156                                                           
 163ER cL $|s(|q) pattern is consistent with L=3, possibly 7/2-, but measured    
 163ER2cL cross section is only 44% of the predicted value                       
-163ER  L 757       3                                              6             
-163ER  L 779       3                                              11            
-163ER  L 805       AP(9/2-)                                       2       APV   
+163ER  L 757       3                                                            
+163ER cL $d|s/d|W=6                                                             
+163ER  L 779       3                                                            
+163ER cL $d|s/d|W=11                                                            
+163ER  L 805       AP(9/2-)                                                 V   
+163ER cL $d|s/d|W=2 {IAP}                                                       
 163ERF L FLAG=F                                                                 
-163ER  L 827       3                                              10            
-163ER  L 841       3                                              28            
-163ER  L 854       3   (3/2-)                                     21        J   
+163ER  L 827       3                                                            
+163ER cL $d|s/d|W=10                                                            
+163ER  L 841       3                                                            
+163ER cL $d|s/d|W=28                                                            
+163ER  L 854       3   (3/2-)                                               J   
+163ER cL $d|s/d|W=21                                                            
 163ERF L FLAG=E                                                                 
 163ER cL J$|s(|q) indicates low L-transfer and                                  
 163ER2cL cross section is consistent with that predicted for 3/2-,|n1/2[530]    
-163ER  L 872       3       (5/2-)                                8          J   
+163ER  L 872       3       (5/2-)                                           J   
+163ER cL $d|s/d|W=8                                                             
 163ERF L FLAG=F                                                                 
-163ER  L 979       3                                             16             
-163ER  L 1029      5                                             3              
-163ER  L 1055      5                                             5              
-163ER  L 1074      5 (1/2-)                                      5          X   
+163ER  L 979       3                                                            
+163ER cL $d|s/d|W=16                                                            
+163ER  L 1029      5                                                            
+163ER cL $d|s/d|W=3                                                             
+163ER  L 1055      5                                                            
+163ER cL $d|s/d|W=5                                                             
+163ER  L 1074      5 (1/2-)                                                 X   
+163ER cL $d|s/d|W=5                                                             
 163ERF L FLAG=E                                                                 
-163ER  L 1098      5  3/2-                                      143         X   
-163ER  L 1164      5                                             15             
-163ER  L 1183      5  5/2-                                       44         X   
-163ER  L 1204      5                                             7              
-163ER  L 1245      5  7/2-                                       19         X   
-163ER  L 1277      5                                             24             
-163ER  L 1316      5                                             31             
-163ER  L 1344      5                                             79             
-163ER  L 1395      5  9/2-                                       5          X   
-163ER  L 1433      5                                             40             
-163ER  L 1485      5                                             52             
-163ER  L 1529      5                                             40             
-163ER  L 1562      5                                             45             
-163ER  L 1635      5                                             22             
-163ER  L 1671      5                                             19             
-163ER  L 1686      5                                             37             
-163ER  L 1717      5                                             12             
-163ER  L 1759      5                                             41             
-163ER  L 1784      5                                             25             
-163ER  L 1803      5                                             23             
-163ER  L 1817      5                                             21             
-163ER  L 1856      5                                             18             
-163ER  L 1871      5                                             12             
-163ER  L 1900      5                                             18             
-163ER  L 1920      5                                             30             
-163ER  L 1938      5                                             49             
-163ER  L 1959      5                                             29             
-163ER  L 1971      5                                             22             
-163ER  L 1984      5                                             13             
-163ER  L 2019      5                                             40             
-163ER  L 2031      5                                             38             
-163ER  L 2051      5                                             51             
-163ER  L 2077      5                                             102            
-163ER  L 2096      5                                             27             
-163ER  L 2113      5                                             36             
-163ER  L 2135      5                                             37             
-163ER  L 2148      5                                             34             
-163ER  L 2165      5                                             29             
-163ER  L 2183      5                                             34             
-163ER  L 2200      5                                             22             
+163ER  L 1098      5  3/2-                                                  X   
+163ER cL $d|s/d|W=143                                                           
+163ER  L 1164      5                                                            
+163ER cL $d|s/d|W=15                                                            
+163ER  L 1183      5  5/2-                                                  X   
+163ER cL $d|s/d|W=44                                                            
+163ER  L 1204      5                                                            
+163ER cL $d|s/d|W=7                                                             
+163ER  L 1245      5  7/2-                                                  X   
+163ER cL $d|s/d|W=19                                                            
+163ER  L 1277      5                                                            
+163ER cL $d|s/d|W=24                                                            
+163ER  L 1316      5                                                            
+163ER cL $d|s/d|W=31                                                            
+163ER  L 1344      5                                                            
+163ER cL $d|s/d|W=79                                                            
+163ER  L 1395      5  9/2-                                                  X   
+163ER cL $d|s/d|W=5                                                             
+163ER  L 1433      5                                                            
+163ER cL $d|s/d|W=40                                                            
+163ER  L 1485      5                                                            
+163ER cL $d|s/d|W=52                                                            
+163ER  L 1529      5                                                            
+163ER cL $d|s/d|W=40                                                            
+163ER  L 1562      5                                                            
+163ER cL $d|s/d|W=45                                                            
+163ER  L 1635      5                                                            
+163ER cL $d|s/d|W=22                                                            
+163ER  L 1671      5                                                            
+163ER cL $d|s/d|W=19                                                            
+163ER  L 1686      5                                                            
+163ER cL $d|s/d|W=37                                                            
+163ER  L 1717      5                                                            
+163ER cL $d|s/d|W=12                                                            
+163ER  L 1759      5                                                            
+163ER cL $d|s/d|W=41                                                            
+163ER  L 1784      5                                                            
+163ER cL $d|s/d|W=25                                                            
+163ER  L 1803      5                                                            
+163ER cL $d|s/d|W=23                                                            
+163ER  L 1817      5                                                            
+163ER cL $d|s/d|W=21                                                            
+163ER  L 1856      5                                                            
+163ER cL $d|s/d|W=18                                                            
+163ER  L 1871      5                                                            
+163ER cL $d|s/d|W=12                                                            
+163ER  L 1900      5                                                            
+163ER cL $d|s/d|W=18                                                            
+163ER  L 1920      5                                                            
+163ER cL $d|s/d|W=30                                                            
+163ER  L 1938      5                                                            
+163ER cL $d|s/d|W=49                                                            
+163ER  L 1959      5                                                            
+163ER cL $d|s/d|W=29                                                            
+163ER  L 1971      5                                                            
+163ER cL $d|s/d|W=22                                                            
+163ER  L 1984      5                                                            
+163ER cL $d|s/d|W=13                                                            
+163ER  L 2019      5                                                            
+163ER cL $d|s/d|W=40                                                            
+163ER  L 2031      5                                                            
+163ER cL $d|s/d|W=38                                                            
+163ER  L 2051      5                                                            
+163ER cL $d|s/d|W=51                                                            
+163ER  L 2077      5                                                            
+163ER cL $d|s/d|W=102                                                           
+163ER  L 2096      5                                                            
+163ER cL $d|s/d|W=27                                                            
+163ER  L 2113      5                                                            
+163ER cL $d|s/d|W=36                                                            
+163ER  L 2135      5                                                            
+163ER cL $d|s/d|W=37                                                            
+163ER  L 2148      5                                                            
+163ER cL $d|s/d|W=34                                                            
+163ER  L 2165      5                                                            
+163ER cL $d|s/d|W=29                                                            
+163ER  L 2183      5                                                            
+163ER cL $d|s/d|W=34                                                            
+163ER  L 2200      5                                                            
+163ER cL $d|s/d|W=22                                                            
                                                                                 
 163ER    164ER(D,T)                    1969TJ01                  10NDS    201005
 163ER  H TYP=FUL$AUT=C. W. REICH, BALRAJ SINGH$CIT=NDS 111, 1211 (2010)$        
@@ -4926,7 +5007,6 @@
 163ER cL J$From 1969Tj01, based on comparison of measured differential          
 163ER2cL cross sections with those calculated from DWBA. See adopted levels     
 163ER3cL for final assignments                                                  
-163ER CL S$LABEL=d|s/d|W UB/SR (90 DEG)                                         
 163ER cL S$1969Tj01 also give values for |q=60|' and 125|'                      
 163ER cL S(C)$At 60|'                                                           
 163ER cL J(Z)$From systematics of odd-A Gd nuclides. Additional                 
@@ -4956,33 +5036,46 @@
 163ER2cL A=12.6                                                                 
 163ER CL BAND(J)$ |n1/2[530] band.                                              
 163ER6cL A=8.9, a=0.53                                                          
-163ER  L 0                   5/2-                               20          A   
-163ER  L 69        AP      5/2+                                  4        APD   
+163ER  L 0                   5/2-                                           A   
+163ER cL $d|s/d|W=20                                                            
+163ER  L 69        AP      5/2+                                             D   
+163ER cL $d|s/d|W=4 {IAP}                                                       
 163ERF L FLAG=C                                                                 
 163ER cL J$from adopted levels. 1969Tj01 tentatively propose this as 7/2+       
 163ER2cL member, but 7/2+ is inconsistent with |g-ray data                      
-163ER  L 84        3         7/2-                                8          A   
+163ER  L 84        3         7/2-                                           A   
+163ER cL $d|s/d|W=8                                                             
 163ERF L FLAG=C                                                                 
-163ER  L 104       3         3/2-                               101         B   
-163ER  L 121       3       (9/2+)                                53         D   
+163ER  L 104       3         3/2-                                           B   
+163ER cL $d|s/d|W=101                                                           
+163ER  L 121       3       (9/2+)                                           D   
+163ER cL $d|s/d|W=53                                                            
 163ER cL J$|s(|q) consistent with 9/2+,|n5/2[642], although the experimental    
 163ER2cL cross section is somewhat larger than predicted                        
-163ER  L 164       3   (5/2-)                                    2          B   
+163ER  L 164       3   (5/2-)                                               B   
+163ER cL $d|s/d|W=2                                                             
 163ERF L FLAG=CF                                                                
-163ER  L 190       3         9/2-                                18         A   
-163ER  L 250       3         7/2-                               198         B   
+163ER  L 190       3         9/2-                                           A   
+163ER cL $d|s/d|W=18                                                            
+163ER  L 250       3         7/2-                                           B   
+163ER cL $d|s/d|W=198                                                           
 163ER cL $Experimental cross section is much higher than predicted,             
 163ER2cL probably due to Coriolis coupling of low-lying negative parity bands.  
 163ER3cL The band assignment, however, seems firm                               
-163ER  L 320       3 (11/2-)                                     1        APA   
+163ER  L 320       3 (11/2-)                                                A   
+163ER cL $d|s/d|W=1 {IAP}                                                       
 163ERF L FLAG=E                                                                 
-163ER  L 344       3         1/2-                                47         T   
+163ER  L 344       3         1/2-                                           T   
+163ER cL $d|s/d|W=47                                                            
 163ER cL J$this level may be mixed with the K-2 |g-vibrations built on the      
 163ER2cL  levels with the following configurations: |n3/2[521] and              
 163ER3cL  |n5/2[523] (1971Bu16,1969Tj01).                                       
-163ER  L 359       3  9/2-                                       5          B   
-163ER  L 405       3         3/2-                                11         T   
-163ER  L 444       3  (11/2-)                                    39         E   
+163ER  L 359       3  9/2-                                                  B   
+163ER cL $d|s/d|W=5                                                             
+163ER  L 405       3         3/2-                                           T   
+163ER cL $d|s/d|W=11                                                            
+163ER  L 444       3  (11/2-)                                               E   
+163ER cL $d|s/d|W=39                                                            
 163ER cL J$comparison of coupled-channel predictions (1984Pe03) agrees with     
 163ER2cL |s(|q) data (of 1969Tj01 at three angles) consistent with the          
 163ER3cL |n11/2[505] assignment to this level. Predicted/experimental           
@@ -4990,38 +5083,58 @@
 163ER5cL member of the |n1/2[521] band                                          
 163ER cL $Occupation number(V{+2})=0.68 {I14},                                  
 163ER2cL emptiness number(U{+2})<0.14 (1984Pe03, CCBA)                          
-163ER  L 463       3       3/2+                                  172        Z   
+163ER  L 463       3       3/2+                                             Z   
+163ER cL $d|s/d|W=172                                                           
 163ER cL J$ weaker population in (d,p) than in (d,t)                            
 163ER2cL implies a hole state, thus supporting |n3/2[402].                      
 163ER3cL Predicted/experimental d|s/d|W (90|')=612/450.                         
-163ER  L 495       3        11/2-                                7          B   
-163ER  L 525       3                                             3              
-163ER  L 541       3        1/2+                                207         Z   
+163ER  L 495       3        11/2-                                           B   
+163ER cL $d|s/d|W=7                                                             
+163ER  L 525       3                                                            
+163ER cL $d|s/d|W=3                                                             
+163ER  L 541       3        1/2+                                            Z   
+163ER cL $d|s/d|W=207                                                           
 163ER cL J$ weaker population in (d,p) than in (d,t)                            
 163ER2cL implies a hole state, thus supporting |n1/2[400].                      
 163ER3cL Predicted/experimental d|s/d|W (90|')=780/602.                         
 163ER4cL Expected to be mixed with |n1/2[660] by a |DN=2 interaction.           
-163ER  L 553       3                                             13             
-163ER  L 573       3         7/2-                                34         T   
-163ER  L 610       3 (5/2-)                                      15         V   
+163ER  L 553       3                                                            
+163ER cL $d|s/d|W=13                                                            
+163ER  L 573       3         7/2-                                           T   
+163ER cL $d|s/d|W=34                                                            
+163ER  L 610       3 (5/2-)                                                 V   
+163ER cL $d|s/d|W=15                                                            
 163ERF L FLAG=E                                                                 
-163ER  L 619       3                                              5             
-163ER  L 664       3                                             26             
-163ER  L 683       3                                             11             
-163ER  L 698       3  (7/2-)                                      5         V   
-163ER  L 735       3                                             17             
-163ER  L 759       3                                             18             
-163ER  L 781       3                                              5             
-163ER  L 842       3                                              4             
-163ER  L 856       3   (3/2-)                                    63         J   
+163ER  L 619       3                                                            
+163ER cL $d|s/d|W=5                                                             
+163ER  L 664       3                                                            
+163ER cL $d|s/d|W=26                                                            
+163ER  L 683       3                                                            
+163ER cL $d|s/d|W=11                                                            
+163ER  L 698       3  (7/2-)                                                V   
+163ER cL $d|s/d|W=5                                                             
+163ER  L 735       3                                                            
+163ER cL $d|s/d|W=17                                                            
+163ER  L 759       3                                                            
+163ER cL $d|s/d|W=18                                                            
+163ER  L 781       3                                                            
+163ER cL $d|s/d|W=5                                                             
+163ER  L 842       3                                                            
+163ER cL $d|s/d|W=4                                                             
+163ER  L 856       3   (3/2-)                                               J   
+163ER cL $d|s/d|W=63                                                            
 163ERF L FLAG=E                                                                 
 163ER cL J$|s(|q) indicates low L-transfer and                                  
 163ER2cL cross section is consistent with that predicted for 3/2-,|n1/2[530]    
-163ER  L 877       3       (5/2-)                                 4         J   
+163ER  L 877       3       (5/2-)                                           J   
+163ER cL $d|s/d|W=4                                                             
 163ERF L FLAG=F                                                                 
-163ER  L 973       3       (7/2-)                                16         J   
+163ER  L 973       3       (7/2-)                                           J   
+163ER cL $d|s/d|W=16                                                            
 163ERF L FLAG=F                                                                 
-163ER  L 987       3                                             10             
-163ER  L 1075      5 (1/2-)                                       4         E   
+163ER  L 987       3                                                            
+163ER cL $d|s/d|W=10                                                            
+163ER  L 1075      5 (1/2-)                                                 E   
+163ER cL $d|s/d|W=4                                                             
 163ER cL $Probable assignment: |n1/2[510]                                       
                                                                                 
