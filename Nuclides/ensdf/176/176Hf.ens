@@ -10,7 +10,7 @@
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176HF  Q -3.21E3   3 8165.9  186699.9  9 2252.8  16    2012WA38                 
 176HF cQ $Note: Current evaluation has used the following Q record              
-176HF cQ -3.21E+03 308165.0  {I186695}.8   82257.9  {I15}    2003Au03           
+176HF2cQ -3210 {I3081650}.0  {I186695}.8   82257.9  {I15}    2003Au03           
 176HF c  Isotope shifts: 2000Bo03, 1999Le11, 1994BoZR, 1994An14, 1994An09,      
 176HF2c  1992Ri04, 1992Be07, 1992An17, 1987Au07, 1970Ca10.                      
 176HF c  Giant dipole resonance: 1994Zi04, 1994Ji07, 1994Ca11, 1993Br09.        
@@ -1457,7 +1457,6 @@
 176HF5cG K-conversion coefficients, and using a K-fluorescence yield of 0.955   
 176HFxcG from 1979Kr13.                                                         
 176HF cG M         From adopted gammas, unless otherwise specified.             
-176HF CG TI$LABEL=RI(1971Be10)                                                  
 176HF cG CC        Conversion coefficients for |g-rays with mixed               
 176HF2cG multipolarities and no |d given are average values for the             
 176HF3cG individual multipolarities, unless otherwise specified.                
@@ -2831,7 +2830,6 @@
 176HF cL J         From L-transfers, rotational structure, and from a comparison
 176HF2cL between experimental and theoretical (DWBA, Nilsson model)             
 176HF3cL cross sections.                                                        
-176HF CL S$LABEL=d|s/d|W (|mb/sr)                                               
 176HF cL S         At 30|' in (|a,t).                                           
 176HF cL E(I)      Peaks in the particle spectra of (|a,t) and ({+3}He,d), and  
 176HF2cL of ({+3}He,|a) correspond to different states.                         
@@ -2847,7 +2845,8 @@
 176HF2cL configuration=((|p 7/2[404])(|p 9/2[514])).                            
 176HF cL E(H)      K|p=8- band,                                                 
 176HF2cL configuration=((|n 7/2[514])(|n 9/2[624])).                            
-176HF  L 1333           (6)+                           2        16              
+176HF  L 1333           (6)+                           2                        
+176HF cL $d|s/d|W=16                                                            
 176HF3 L FLAG=ABDE                                                              
 176HF cL           18 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 2.6 d|s/d|W       
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a), and 2.8 d|s/d|W (|mb/sr) at 35|' in   
@@ -2856,18 +2855,22 @@
 176HF3 L FLAG=DE                                                                
 176HF cL           1.9 d|s/d|W (|mb/sr) at 40|' in ({+3}He,|a), and 1.7 d|s/d|W 
 176HF2cL (|mb/sr) at 35|' in (d,t).                                             
-176HF  L 1559           (8)-                           5,(4)    4.6             
+176HF  L 1559           (8)-                           5,(4)                    
+176HF cL $d|s/d|W=4.6                                                           
 176HF cL           1.3 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d).                  
 176HF3 L FLAG=ABG                                                               
-176HF  L 1761           (6+)                           2,3      8.0         K   
+176HF  L 1761           (6+)                           2,3                  K   
+176HF cL $d|s/d|W=8.0                                                           
 176HF3 L FLAG=ABDF                                                              
 176HF cL           10 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d),                   
 176HF2cL and 3.3 d|s/d|W (|mb/sr) at 35|' in (d,t).                             
-176HF  L 1785           (9-)                           4,5      7.4         K   
+176HF  L 1785           (9-)                           4,5                  K   
+176HF cL $d|s/d|W=7.4                                                           
 176HF3 L FLAG=ABDG                                                              
 176HF cL           3 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 5.2 d|s/d|W        
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a) (Unresolved).                          
-176HF  L 1860           (8-)                                    5.7         I   
+176HF  L 1860           (8-)                                                I   
+176HF cL $d|s/d|W=5.7                                                           
 176HF3 L FLAG=ABH                                                               
 176HF cL           20 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 23 d|s/d|W        
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a), and 4.8 d|s/d|W (|mb/sr) at 35|' in   
@@ -3614,7 +3617,6 @@
 176HF2cL angular distributions for transfers to known states. L=0 transfers     
 176HF3cL have a very distinctive oscillatory pattern which gives a firm         
 176HF4cL identification. Determination of L=2 transfers is more tentative.      
-176HF CL S$LABEL=d|s/d|W (|mb/sr)                                               
 176HF cL S         Sum of center-of-mass cross sections over standard angles.   
 176HF cL E(A)      K|p=0+ g.s. rotational band.                                 
 176HF cL E(B)      K|p=0+ band.                                                 
@@ -3623,35 +3625,64 @@
 176HF cL E(F)      K|p=0+ band.                                                 
 176HF cL E(G)      Doublet.                                                     
 176HF cL E(H)      Possible doublet.                                            
-176HF  L 0.0          0+                               0        813       15A   
-176HF  L 87        10 2+                               (2)      219       9 A   
-176HF  L 287       10 4+                                        44        4 A   
-176HF  L 600       10 6+                                          8.3     15A   
-176HF  L 1152      10 0+                               0        95        5 B   
-176HF  L 1231      10 2+                               (2)      29        3 B   
-176HF  L 1293      10 0+                               0        64        5 D   
-176HF  L 1314      10                                           32        3     
-176HF  L 1343      10 2+                               (2)      56        4 E   
-176HF  L 1362      10                                             6.7     25    
-176HF  L 1387      10 (2+)                             (2)       19.2     25D   
-176HF  L 1511      10                                             5.6     11    
-176HF  L 1545      10 (4+)                                       15.4     19E   
-176HF  L 1607      10                                             3.7     21    
-176HF  L 1678      10                                            15.3     18    
-176HF  L 1749      10 0+                               0         42       4 F   
-176HF  L 1796      10 (2+)                             (2)       14.7     22F   
-176HF  L 1857      10                                            22       3     
-176HF  L 1953      10                                             5.9     23    
-176HF  L 2049      10                                            17.4     23    
-176HF  L 2069      10                                            12.0     18    
-176HF  L 2089      10                                            10.7     16    
-176HF  L 2136      10                                            18       3     
-176HF  L 2286      10                                            23       3     
-176HF  L 2304      10                                             7       3     
-176HF  L 2348      10                                            20.5     19G   
-176HF  L 2389      10                                            25.4     24H   
-176HF  L 2415      10                                            14.1     18    
-176HF  L 2448      10                                            15.1     18    
+176HF  L 0.0          0+                               0                    A   
+176HF cL $d|s/d|W=813 {I15}                                                     
+176HF  L 87        10 2+                               (2)                  A   
+176HF cL $d|s/d|W=219 {I9}                                                      
+176HF  L 287       10 4+                                                    A   
+176HF cL $d|s/d|W=44 {I4}                                                       
+176HF  L 600       10 6+                                                    A   
+176HF cL $d|s/d|W=8.3 {I15}                                                     
+176HF  L 1152      10 0+                               0                    B   
+176HF cL $d|s/d|W=95 {I5}                                                       
+176HF  L 1231      10 2+                               (2)                  B   
+176HF cL $d|s/d|W=29 {I3}                                                       
+176HF  L 1293      10 0+                               0                    D   
+176HF cL $d|s/d|W=64 {I5}                                                       
+176HF  L 1314      10                                                           
+176HF cL $d|s/d|W=32 {I3}                                                       
+176HF  L 1343      10 2+                               (2)                  E   
+176HF cL $d|s/d|W=56 {I4}                                                       
+176HF  L 1362      10                                                           
+176HF cL $d|s/d|W=6.7 {I25}                                                     
+176HF  L 1387      10 (2+)                             (2)                  D   
+176HF cL $d|s/d|W=19.2 {I25}                                                    
+176HF  L 1511      10                                                           
+176HF cL $d|s/d|W=5.6 {I11}                                                     
+176HF  L 1545      10 (4+)                                                  E   
+176HF cL $d|s/d|W=15.4 {I19}                                                    
+176HF  L 1607      10                                                           
+176HF cL $d|s/d|W=3.7 {I21}                                                     
+176HF  L 1678      10                                                           
+176HF cL $d|s/d|W=15.3 {I18}                                                    
+176HF  L 1749      10 0+                               0                    F   
+176HF cL $d|s/d|W=42 {I4}                                                       
+176HF  L 1796      10 (2+)                             (2)                  F   
+176HF cL $d|s/d|W=14.7 {I22}                                                    
+176HF  L 1857      10                                                           
+176HF cL $d|s/d|W=22 {I3}                                                       
+176HF  L 1953      10                                                           
+176HF cL $d|s/d|W=5.9 {I23}                                                     
+176HF  L 2049      10                                                           
+176HF cL $d|s/d|W=17.4 {I23}                                                    
+176HF  L 2069      10                                                           
+176HF cL $d|s/d|W=12.0 {I18}                                                    
+176HF  L 2089      10                                                           
+176HF cL $d|s/d|W=10.7 {I16}                                                    
+176HF  L 2136      10                                                           
+176HF cL $d|s/d|W=18 {I3}                                                       
+176HF  L 2286      10                                                           
+176HF cL $d|s/d|W=23 {I3}                                                       
+176HF  L 2304      10                                                           
+176HF cL $d|s/d|W=7 {I3}                                                        
+176HF  L 2348      10                                                       G   
+176HF cL $d|s/d|W=20.5 {I19}                                                    
+176HF  L 2389      10                                                       H   
+176HF cL $d|s/d|W=25.4 {I24}                                                    
+176HF  L 2415      10                                                           
+176HF cL $d|s/d|W=14.1 {I18}                                                    
+176HF  L 2448      10                                                           
+176HF cL $d|s/d|W=15.1 {I18}                                                    
                                                                                 
 176HF    178HF(P,T):178HF(31 Y)        1993RO20,1994ROZZ         06NDS    200602
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
