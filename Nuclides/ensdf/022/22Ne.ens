@@ -1828,22 +1828,33 @@
  22NE c  {+22}Ne(p,p') Ep=201 MeV                                               
  22NE c  Other references: 1969Hu02, 1972De18, 1974De46,                        
  22NE2c  1976De12.                                                              
- 22NE CL S$LABEL=(d|s/d|W)exp (|mb/sr)                                          
  22NE cL S$Measured at 4|'                                                      
  22NE cL J$Deduced from |s(|q) and DWIA calculations                            
  22NE  L  0.0                                                                   
- 22NE  L 6860      10  1+                                           381   32    
- 22NE  L 8890      10                                               197   20    
- 22NE  L 9180      10  1+                                          1.86E3 12    
- 22NE  L 10890     10  1+                                           266   26    
- 22NE  L 11870     50  1+                                           101   19    
- 22NE  L 12000     10  1+                                           224   27    
- 22NE  L 13460     10                                                90   23    
- 22NE  L 13890     20                                                77   20    
- 22NE  L 14060     20                                                95   18    
- 22NE  L 14450     30                                                90   25   ?
- 22NE  L 15580     40                                               185   36    
- 22NE  L 16510     10                                               132   25    
+ 22NE  L 6860      10  1+                                                       
+ 22NE cL $(d|s/d|W)exp=381 {I32}                                                
+ 22NE  L 8890      10                                                           
+ 22NE cL $(d|s/d|W)exp=197 {I20}                                                
+ 22NE  L 9180      10  1+                                                       
+ 22NE cL $(d|s/d|W)exp=1.86E3 {I12}                                             
+ 22NE  L 10890     10  1+                                                       
+ 22NE cL $(d|s/d|W)exp=266 {I26}                                                
+ 22NE  L 11870     50  1+                                                       
+ 22NE cL $(d|s/d|W)exp=101 {I19}                                                
+ 22NE  L 12000     10  1+                                                       
+ 22NE cL $(d|s/d|W)exp=224 {I27}                                                
+ 22NE  L 13460     10                                                           
+ 22NE cL $(d|s/d|W)exp=90 {I23}                                                 
+ 22NE  L 13890     20                                                           
+ 22NE cL $(d|s/d|W)exp=77 {I20}                                                 
+ 22NE  L 14060     20                                                           
+ 22NE cL $(d|s/d|W)exp=95 {I18}                                                 
+ 22NE  L 14450     30                                                          ?
+ 22NE cL $(d|s/d|W)exp=90 {I25}                                                 
+ 22NE  L 15580     40                                                           
+ 22NE cL $(d|s/d|W)exp=185 {I36}                                                
+ 22NE  L 16510     10                                                           
+ 22NE cL $(d|s/d|W)exp=132 {I25}                                                
                                                                                 
  22NE    COULOMB EXCITATION                                      15NDS    201507
  22NE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 127, 69(2015)$              
@@ -2207,49 +2218,109 @@
  22NE cL E(B),J(B),T(B),L(B)$From 2001Ro29                                      
  22NE cL J$From double differential cross section measurements and fitting      
  22NE2cL (2004Go03,2001Ro29).                                                   
- 22NE CL T$LABEL=|G{-tot}                                                       
  22NE cL T         From 2004Go03, except otherwise noted. In center-of-mass     
  22NE2cL system. The uncertainty of the widths for the low-spin (broad) states  
  22NE3cL is 20%, and for high-spin (narrow) states up to 70% (2004Go03).        
  22NE cL T(C)      The precision of the evaluated width is better than 25%,     
  22NE2cL except for states with J|p=7- (2001Ro29).                              
- 22NE CL L$LABEL=|G{-|a}/|G{-tot}%                                              
- 22NE  L 11700        2+               5 KEV           10                   A   
- 22NE  L 11760        1-               11 KEV          28                   A   
- 22NE  L 11880     10 1-               10 KEV          56                       
- 22NE  L 12020     10 0+               68 KEV          66                       
- 22NE  L 12250     10 0+               76 KEV          100                      
- 22NE  L 12280     10 1-               51 KEV          10                       
- 22NE  L 12390     10 2+               99 KEV          6                        
- 22NE  L 12570     10 1-               105 KEV         35                       
+ 22NE  L 11700        2+                                                    A   
+ 22NE cL $|G{-tot}=5 keV                                                        
+ 22NE cL $|G{-|a}/|G{-tot}%=10                                                  
+ 22NE  L 11760        1-                                                    A   
+ 22NE cL $|G{-tot}=11 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=28                                                  
+ 22NE  L 11880     10 1-                                                        
+ 22NE cL $|G{-tot}=10 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=56                                                  
+ 22NE  L 12020     10 0+                                                        
+ 22NE cL $|G{-tot}=68 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=66                                                  
+ 22NE  L 12250     10 0+                                                        
+ 22NE cL $|G{-tot}=76 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=100                                                 
+ 22NE  L 12280     10 1-                                                        
+ 22NE cL $|G{-tot}=51 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=10                                                  
+ 22NE  L 12390     10 2+                                                        
+ 22NE cL $|G{-tot}=99 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=6                                                   
+ 22NE  L 12570     10 1-                                                        
+ 22NE cL $|G{-tot}=105 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=35                                                  
  22NE cL E$Other: 12580 keV {i20} (2001Ro29)                                    
- 22NE  L 12610     10 (2+)             124 KEV         4                        
- 22NE  L 12700     10 3-               15 KEV          6                        
- 22NE  L 12800     10 2+               50 KEV          12                       
- 22NE  L 12820     10 1-               170 KEV         53                       
+ 22NE  L 12610     10 (2+)                                                      
+ 22NE cL $|G{-tot}=124 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=4                                                   
+ 22NE  L 12700     10 3-                                                        
+ 22NE cL $|G{-tot}=15 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=6                                                   
+ 22NE  L 12800     10 2+                                                        
+ 22NE cL $|G{-tot}=50 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=12                                                  
+ 22NE  L 12820     10 1-                                                        
+ 22NE cL $|G{-tot}=170 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=53                                                  
  22NE cL E$Other: 12840 keV {i20} (2001Ro29)                                    
- 22NE  L 12890     10 3-               39 KEV          9                        
- 22NE  L 12990     10 0+               80 KEV          40                       
- 22NE  L 13030     10 2+               90 KEV          29                       
- 22NE  L 13190     10   3-             79 KEV          39                       
- 22NE  L 13210     10 0+               81 KEV          39                       
- 22NE  L 13400     10   3-             58 KEV          39                       
- 22NE  L 13490     10  4+              29 KEV          10                       
- 22NE  L 13540     10  0+              96 KEV          77                       
- 22NE  L 13570     10  3-              136 KEV         12                       
- 22NE  L 13650     10  (3-)            48 KEV          16                       
- 22NE  L 13670     10  (2+)            41 KEV          12                       
- 22NE  L 13690     10  (5-)            50 KEV          4                        
- 22NE  L 13730     10  4+              57 KEV          7                        
- 22NE  L 13820     10  (2+)            51 KEV          7                        
- 22NE  L 13880     10  4+              46 KEV          7                        
- 22NE  L 19280     20  (7-)            88 KEV          25                   B   
+ 22NE  L 12890     10 3-                                                        
+ 22NE cL $|G{-tot}=39 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=9                                                   
+ 22NE  L 12990     10 0+                                                        
+ 22NE cL $|G{-tot}=80 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=40                                                  
+ 22NE  L 13030     10 2+                                                        
+ 22NE cL $|G{-tot}=90 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=29                                                  
+ 22NE  L 13190     10   3-                                                      
+ 22NE cL $|G{-tot}=79 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=39                                                  
+ 22NE  L 13210     10 0+                                                        
+ 22NE cL $|G{-tot}=81 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=39                                                  
+ 22NE  L 13400     10   3-                                                      
+ 22NE cL $|G{-tot}=58 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=39                                                  
+ 22NE  L 13490     10  4+                                                       
+ 22NE cL $|G{-tot}=29 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=10                                                  
+ 22NE  L 13540     10  0+                                                       
+ 22NE cL $|G{-tot}=96 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=77                                                  
+ 22NE  L 13570     10  3-                                                       
+ 22NE cL $|G{-tot}=136 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=12                                                  
+ 22NE  L 13650     10  (3-)                                                     
+ 22NE cL $|G{-tot}=48 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=16                                                  
+ 22NE  L 13670     10  (2+)                                                     
+ 22NE cL $|G{-tot}=41 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=12                                                  
+ 22NE  L 13690     10  (5-)                                                     
+ 22NE cL $|G{-tot}=50 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=4                                                   
+ 22NE  L 13730     10  4+                                                       
+ 22NE cL $|G{-tot}=57 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=7                                                   
+ 22NE  L 13820     10  (2+)                                                     
+ 22NE cL $|G{-tot}=51 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=7                                                   
+ 22NE  L 13880     10  4+                                                       
+ 22NE cL $|G{-tot}=46 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=7                                                   
+ 22NE  L 19280     20  (7-)                                                 B   
+ 22NE cL $|G{-tot}=88 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=25                                                  
  22NE2 L FLAG=C                                                                 
- 22NE  L 19560     20  (7-)            75 KEV          23                   B   
+ 22NE  L 19560     20  (7-)                                                 B   
+ 22NE cL $|G{-tot}=75 keV                                                       
+ 22NE cL $|G{-|a}/|G{-tot}%=23                                                  
  22NE2 L FLAG=C                                                                 
- 22NE  L 20850     20   9-             110 KEV         15                   B   
+ 22NE  L 20850     20   9-                                                  B   
+ 22NE cL $|G{-tot}=110 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=15                                                  
  22NE2 L FLAG=C                                                                 
- 22NE  L 21840     20   9-             170 KEV         22                   B   
+ 22NE  L 21840     20   9-                                                  B   
+ 22NE cL $|G{-tot}=170 keV                                                      
+ 22NE cL $|G{-|a}/|G{-tot}%=22                                                  
  22NE2 L FLAG=C                                                                 
                                                                                 
  22NE    20NE(T,PG)                    1972HO52                  15NDS    201507
