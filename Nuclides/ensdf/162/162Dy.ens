@@ -2,7 +2,7 @@
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
 162DY  Q -2139     4 8196.99 6 8008.3  1483.8    13    2012WA38                 
 162DY cQ $Note: Current evaluation has used the following Q record              
-162DY cQ $   -2140  {I3} 8196.99  {I6} 8007.6 {I13}  85.0  {I12}    2003Au03    
+162DY2cQ $   -2140  {I3} 8196.99  {I6} 8007.6 {I13}  85.0  {I12}    2003Au03    
 162DY D   DATA SET UPDATED (SEPTEMBER, 2005) BY CW REICH TO INCLUDE NEW Q       
 162DY2D   VALUES, RMS CHARGE RADIUS, DATA FROM NEW EXPERIMENTS, BE3 VALUE,      
 162DY3D   AND COMMENTS.                                                         
@@ -3967,29 +3967,42 @@
 162DY cL J         From 1988Bu08, but, except for the 0+ states, are based      
 162DY2cL on previous studies. These assignments agree with those for            
 162DY3cL the Adopted Levels except where noted.                                 
-162DY CL S$LABEL=DS/DW(UB/SR)                                                   
 162DY cL S         Values at |q=30|'                                            
 162DY cL S         The uncertainties in the absolute cross sections are         
 162DY2cL estimated to be |?20% for the largest peaks.                           
 162DY CL BAND(A)   KPI=0+ ground-state band                                     
 162DY CL BAND(B)   KPI=2+ G-vibrational band                                    
-162DY  L    0         0+                                0          260      A   
-162DY  L   81         2+                                            27      A   
-162DY  L  266         4+                                             4      A   
-162DY  L  545         6+                                             5    LEA   
-162DY  L  890         2+                                             4    LEB   
-162DY  L 1062         4+                                             9      B   
-162DY  L 1208                                                        5          
+162DY  L    0         0+                                0                   A   
+162DY cL $d|s/d|W(|mb/sr)=260                                                   
+162DY  L   81         2+                                                    A   
+162DY cL $d|s/d|W(|mb/sr)=27                                                    
+162DY  L  266         4+                                                    A   
+162DY cL $d|s/d|W(|mb/sr)=4                                                     
+162DY  L  545         6+                                                    A   
+162DY cL $d|s/d|W(|mb/sr)=5 {ILE}                                               
+162DY  L  890         2+                                                    B   
+162DY cL $d|s/d|W(|mb/sr)=4 {ILE}                                               
+162DY  L 1062         4+                                                    B   
+162DY cL $d|s/d|W(|mb/sr)=9                                                     
+162DY  L 1208                                                                   
+162DY cL $d|s/d|W(|mb/sr)=5                                                     
 162DY cL J         Adopted Level has J|p=3-.                                    
-162DY  L 1359         3-                                             2          
-162DY  L 1397         0+                                0            8          
-162DY  L 1533         4+                                             1          
-162DY  L 1574                                                        2          
+162DY  L 1359         3-                                                        
+162DY cL $d|s/d|W(|mb/sr)=2                                                     
+162DY  L 1397         0+                                0                       
+162DY cL $d|s/d|W(|mb/sr)=8                                                     
+162DY  L 1533         4+                                                        
+162DY cL $d|s/d|W(|mb/sr)=1                                                     
+162DY  L 1574                                                                   
+162DY cL $d|s/d|W(|mb/sr)=2                                                     
 162DY cL J         Adopted Levels near this energy have J|p=4+ and 6-.          
-162DY  L 1746                                                        3          
+162DY  L 1746                                                                   
+162DY cL $d|s/d|W(|mb/sr)=3                                                     
 162DY cL J         Adopted Levels near this energy have J|p=1+ and 6+.          
-162DY  L 2104         3-                                             8          
-162DY  L 2126         (0+)                              0           21          
+162DY  L 2104         3-                                                        
+162DY cL $d|s/d|W(|mb/sr)=8                                                     
+162DY  L 2126         (0+)                              0                       
+162DY cL $d|s/d|W(|mb/sr)=21                                                    
                                                                                 
 162DY    161DY(N,G) E=TH               2006AP01,1995BE02,1967BA3407NDS    200708
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
@@ -6295,7 +6308,6 @@
 162DY3cL to |?2 MeV, is that of the evaluator. 1995Be02 do not list these       
 162DY4cL assignments in their (d,p) data table. Their assignments are based     
 162DY5cL on data from (n,|g), (n,n'|g), (d,t), and (d,p) reactions.             
-162DY CL S$LABEL=Relative I{-p}                                                 
 162DY cL S         Values are for E(d)=22 MeV and for |q=30|'.                  
 162DY CL BAND(A)   KPI=0+ ground-state band.                                    
 162DY CL BAND(B)   KPI=2+ G-vibrational band.                                   
@@ -6315,104 +6327,190 @@
 162DY2cL Configuration=(|n 5/2[642])+(|n 1/2[521])                              
 162DY CL BAND(O)   KPI=2- band.                                                 
 162DY2cL Configuration=(|n 5/2[642])-(|n 1/2[521])                              
-162DY  L -0.3      6    0+                                        0.67    8 A   
-162DY  L 80.67     16   2+                                        12      3 A   
-162DY  L 265.65    10   4+                                        33      4 A   
-162DY  L 548.55    18   6+                                        23      4 A   
-162DY  L 888.15    16   2+                                        5.74    22B   
-162DY  L 921.30    23   8+                                        2.75    17A   
-162DY  L 963.4     3    3+                                        2.15    20B   
-162DY  L 1060.5    4    4+                                        1.31    14B   
-162DY  L 1091.6    3                                              1.52    15    
+162DY  L -0.3      6    0+                                                  A   
+162DY cL $Relative=0.67 {I8}                                                    
+162DY  L 80.67     16   2+                                                  A   
+162DY cL $Relative=12 {I3}                                                      
+162DY  L 265.65    10   4+                                                  A   
+162DY cL $Relative=33 {I4}                                                      
+162DY  L 548.55    18   6+                                                  A   
+162DY cL $Relative=23 {I4}                                                      
+162DY  L 888.15    16   2+                                                  B   
+162DY cL $Relative=5.74 {I22}                                                   
+162DY  L 921.30    23   8+                                                  A   
+162DY cL $Relative=2.75 {I17}                                                   
+162DY  L 963.4     3    3+                                                  B   
+162DY cL $Relative=2.15 {I20}                                                   
+162DY  L 1060.5    4    4+                                                  B   
+162DY cL $Relative=1.31 {I14}                                                   
+162DY  L 1091.6    3                                                            
+162DY cL $Relative=1.52 {I15}                                                   
 162DY cL           Level reported only by 1995Be02. It has not been included    
 162DY2cL in the Adopted Levels.                                                 
-162DY  L 1148.16   15   2-                                        11.1    4 C   
-162DY  L 1183.1    7    5+                                        0.48    14B   
-162DY  L 1210.22   14   3-                                        10.3    4 C   
-162DY  L 1275.80   20   1-                                        14.5    5 E   
-162DY  L 1296.9    3    4-                                        2.01    21C   
-162DY  L 1324.3    6    6+                                        0.58    11B   
-162DY  L 1357.87   11   3-                                        25.9    6 E   
-162DY  L 1390.11   23   5-                                        1.12    14C   
-162DY  L 1400.18   25   0+                                        0.56    15F   
-162DY  L 1453.47   12   2+                                        4.8     9 F   
-162DY  L 1485.96   24   5-                                        41.4    25G   
-162DY  L 1518.31   8    5-                                        16.8    20E   
-162DY  L 1535.61   8    4+                                        7.1     13H   
-162DY  L 1572.0    4    3-                                        27      4 I   
-162DY  L 1576.5    4    6-                                        44      9 G   
-162DY  L 1637.40   15                                             8.0     9     
+162DY  L 1148.16   15   2-                                                  C   
+162DY cL $Relative=11.1 {I4}                                                    
+162DY  L 1183.1    7    5+                                                  B   
+162DY cL $Relative=0.48 {I14}                                                   
+162DY  L 1210.22   14   3-                                                  C   
+162DY cL $Relative=10.3 {I4}                                                    
+162DY  L 1275.80   20   1-                                                  E   
+162DY cL $Relative=14.5 {I5}                                                    
+162DY  L 1296.9    3    4-                                                  C   
+162DY cL $Relative=2.01 {I21}                                                   
+162DY  L 1324.3    6    6+                                                  B   
+162DY cL $Relative=0.58 {I11}                                                   
+162DY  L 1357.87   11   3-                                                  E   
+162DY cL $Relative=25.9 {I6}                                                    
+162DY  L 1390.11   23   5-                                                  C   
+162DY cL $Relative=1.12 {I14}                                                   
+162DY  L 1400.18   25   0+                                                  F   
+162DY cL $Relative=0.56 {I15}                                                   
+162DY  L 1453.47   12   2+                                                  F   
+162DY cL $Relative=4.8 {I9}                                                     
+162DY  L 1485.96   24   5-                                                  G   
+162DY cL $Relative=41.4 {I25}                                                   
+162DY  L 1518.31   8    5-                                                  E   
+162DY cL $Relative=16.8 {I20}                                                   
+162DY  L 1535.61   8    4+                                                  H   
+162DY cL $Relative=7.1 {I13}                                                    
+162DY  L 1572.0    4    3-                                                  I   
+162DY cL $Relative=27 {I4}                                                      
+162DY  L 1576.5    4    6-                                                  G   
+162DY cL $Relative=44 {I9}                                                      
+162DY  L 1637.40   15                                                           
+162DY cL $Relative=8.0 {I9}                                                     
 162DY cL           Possible doublet, consisting of the 7- member of the 2-      
 162DY2cL octupole band and the bandhead of the 1- octupole band.                
-162DY  L 1669.20   11   4-                                        16.1    12I   
-162DY  L 1683.52   8    7-                                        21.5    15G   
-162DY  L 1691.61   17   2-                                        14.1    12J   
-162DY  L 1739.24   10   3-                                        18.8    14J   
-162DY  L 1755.12   20  (7-)                                       17.4    14E   
-162DY  L 1766.81   9    3-                                       100      9 M   
-162DY  L 1807.51   11                                             7.3     12    
+162DY  L 1669.20   11   4-                                                  I   
+162DY cL $Relative=16.1 {I12}                                                   
+162DY  L 1683.52   8    7-                                                  G   
+162DY cL $Relative=21.5 {I15}                                                   
+162DY  L 1691.61   17   2-                                                  J   
+162DY cL $Relative=14.1 {I12}                                                   
+162DY  L 1739.24   10   3-                                                  J   
+162DY cL $Relative=18.8 {I14}                                                   
+162DY  L 1755.12   20  (7-)                                                 E   
+162DY cL $Relative=17.4 {I14}                                                   
+162DY  L 1766.81   9    3-                                                  M   
+162DY cL $Relative=100 {I9}                                                     
+162DY  L 1807.51   11                                                           
+162DY cL $Relative=7.3 {I12}                                                    
 162DY cL           Possible doublet, consisting of the 8- member of the 5-      
 162DY2cL band and the bandhead of the (6-) band.                                
-162DY  L 1826.48   25   4-                                        34      4 M   
-162DY  L 1833.25   19  (5-)                                       8       3 I   
-162DY  L 1851.56   15   4-                                        25.3    19J   
-162DY  L 1863.84   10   2-                                        75      3 O   
-162DY  L 1894.3    5    2+                                        2.9     8     
-162DY  L 1904.13   11                                             34      3     
+162DY  L 1826.48   25   4-                                                  M   
+162DY cL $Relative=34 {I4}                                                      
+162DY  L 1833.25   19  (5-)                                                 I   
+162DY cL $Relative=8 {I3}                                                       
+162DY  L 1851.56   15   4-                                                  J   
+162DY cL $Relative=25.3 {I19}                                                   
+162DY  L 1863.84   10   2-                                                  O   
+162DY cL $Relative=75 {I3}                                                      
+162DY  L 1894.3    5    2+                                                      
+162DY cL $Relative=2.9 {I8}                                                     
+162DY  L 1904.13   11                                                           
+162DY cL $Relative=34 {I3}                                                      
 162DY cL J         assigned as the 4+ member of the K|p=1+ band at 1745 keV by  
 162DY2cL 1995Be02. However, the lower-spin band members are not observably      
 162DY3cL populated in (d,p), which casts doubt on such a band assignment. It    
 162DY4cL is not adopted in this evaluation.                                     
-162DY  L 1910.84   11   3-                                        42      3 O   
-162DY  L 1951.9    7    5-                                        2.0     8 M   
+162DY  L 1910.84   11   3-                                                  O   
+162DY cL $Relative=42 {I3}                                                      
+162DY  L 1951.9    7    5-                                                  M   
+162DY cL $Relative=2.0 {I8}                                                     
 162DY cL           May be a part of an unresolved doublet, from                 
 162DY2cL resonance-averaged n capture.                                          
-162DY  L 1972.77   17   4-                                        23.8    24O   
-162DY  L 1984.4    4    8+                                        10.8    14F   
-162DY  L 1999.16   13   2+                                        14.6          
-162DY  L 2053.8    3                                              14.3    19    
-162DY  L 2071.0    3                                              3.6     12    
-162DY  L 2080.6    3                                              29      3     
-162DY  L 2102.8    4                                              3.7     10    
-162DY  L 2112.6    3                                              3.5     10    
-162DY  L 2119.57   11                                             30      3     
-162DY  L 2128.64   10                                             6.5     15    
-162DY  L 2163.83   12                                             5.9     10    
-162DY  L 2185.22   17                                             38      3     
-162DY  L 2192.6    3                                              13.4    19    
-162DY  L 2215.6    6                                              6.2     11    
-162DY  L 2230.75   21                                             26      3     
-162DY  L 2239.4    4                                              65      4     
-162DY  L 2245.6    3                                              20      4     
-162DY  L 2269.5    3                                              55      5     
-162DY  L 2280.5    3                                              20      3     
-162DY  L 2291.4    3                                              34      4     
-162DY  L 2314.1    5                                              10      3     
-162DY  L 2318.2    8                                              11      3     
-162DY  L 2324.85   21                                             32      4     
-162DY  L 2338.7    5                                              18      4     
-162DY  L 2344.4    3                                              21      5     
-162DY  L 2348.8    3                                              13      4     
-162DY  L 2355.7    3                                              15      4     
-162DY  L 2362.94   20                                             20      4     
-162DY  L 2369.1    8                                              19      4     
-162DY  L 2375.6    3                                              34      5     
-162DY  L 2386.3    6                                              15      4     
-162DY  L 2427.9    6                                              11      3     
-162DY  L 2437.1    4                                              20      5     
-162DY  L 2451.8    5                                              16      6     
-162DY  L 2459.0    3                                              22      5     
-162DY  L 2480.2    5                                              17      3     
-162DY  L 2488.3    4                                              54      8     
-162DY  L 2509.9    5                                              21      4     
-162DY  L 2517.0    6                                              30      5     
-162DY  L 2524.1    4                                              43      7     
-162DY  L 2529.4    6                                              35      7     
-162DY  L 2535.6    5                                              8.4     10    
-162DY  L 2553.7    6                                              45      6     
-162DY  L 2569.8    3                                              33      6     
-162DY  L 2584.0    4                                              64      7     
-162DY  L 2614.8    4                                              39      6     
+162DY  L 1972.77   17   4-                                                  O   
+162DY cL $Relative=23.8 {I24}                                                   
+162DY  L 1984.4    4    8+                                                  F   
+162DY cL $Relative=10.8 {I14}                                                   
+162DY  L 1999.16   13   2+                                                      
+162DY cL $Relative=14.6                                                         
+162DY  L 2053.8    3                                                            
+162DY cL $Relative=14.3 {I19}                                                   
+162DY  L 2071.0    3                                                            
+162DY cL $Relative=3.6 {I12}                                                    
+162DY  L 2080.6    3                                                            
+162DY cL $Relative=29 {I3}                                                      
+162DY  L 2102.8    4                                                            
+162DY cL $Relative=3.7 {I10}                                                    
+162DY  L 2112.6    3                                                            
+162DY cL $Relative=3.5 {I10}                                                    
+162DY  L 2119.57   11                                                           
+162DY cL $Relative=30 {I3}                                                      
+162DY  L 2128.64   10                                                           
+162DY cL $Relative=6.5 {I15}                                                    
+162DY  L 2163.83   12                                                           
+162DY cL $Relative=5.9 {I10}                                                    
+162DY  L 2185.22   17                                                           
+162DY cL $Relative=38 {I3}                                                      
+162DY  L 2192.6    3                                                            
+162DY cL $Relative=13.4 {I19}                                                   
+162DY  L 2215.6    6                                                            
+162DY cL $Relative=6.2 {I11}                                                    
+162DY  L 2230.75   21                                                           
+162DY cL $Relative=26 {I3}                                                      
+162DY  L 2239.4    4                                                            
+162DY cL $Relative=65 {I4}                                                      
+162DY  L 2245.6    3                                                            
+162DY cL $Relative=20 {I4}                                                      
+162DY  L 2269.5    3                                                            
+162DY cL $Relative=55 {I5}                                                      
+162DY  L 2280.5    3                                                            
+162DY cL $Relative=20 {I3}                                                      
+162DY  L 2291.4    3                                                            
+162DY cL $Relative=34 {I4}                                                      
+162DY  L 2314.1    5                                                            
+162DY cL $Relative=10 {I3}                                                      
+162DY  L 2318.2    8                                                            
+162DY cL $Relative=11 {I3}                                                      
+162DY  L 2324.85   21                                                           
+162DY cL $Relative=32 {I4}                                                      
+162DY  L 2338.7    5                                                            
+162DY cL $Relative=18 {I4}                                                      
+162DY  L 2344.4    3                                                            
+162DY cL $Relative=21 {I5}                                                      
+162DY  L 2348.8    3                                                            
+162DY cL $Relative=13 {I4}                                                      
+162DY  L 2355.7    3                                                            
+162DY cL $Relative=15 {I4}                                                      
+162DY  L 2362.94   20                                                           
+162DY cL $Relative=20 {I4}                                                      
+162DY  L 2369.1    8                                                            
+162DY cL $Relative=19 {I4}                                                      
+162DY  L 2375.6    3                                                            
+162DY cL $Relative=34 {I5}                                                      
+162DY  L 2386.3    6                                                            
+162DY cL $Relative=15 {I4}                                                      
+162DY  L 2427.9    6                                                            
+162DY cL $Relative=11 {I3}                                                      
+162DY  L 2437.1    4                                                            
+162DY cL $Relative=20 {I5}                                                      
+162DY  L 2451.8    5                                                            
+162DY cL $Relative=16 {I6}                                                      
+162DY  L 2459.0    3                                                            
+162DY cL $Relative=22 {I5}                                                      
+162DY  L 2480.2    5                                                            
+162DY cL $Relative=17 {I3}                                                      
+162DY  L 2488.3    4                                                            
+162DY cL $Relative=54 {I8}                                                      
+162DY  L 2509.9    5                                                            
+162DY cL $Relative=21 {I4}                                                      
+162DY  L 2517.0    6                                                            
+162DY cL $Relative=30 {I5}                                                      
+162DY  L 2524.1    4                                                            
+162DY cL $Relative=43 {I7}                                                      
+162DY  L 2529.4    6                                                            
+162DY cL $Relative=35 {I7}                                                      
+162DY  L 2535.6    5                                                            
+162DY cL $Relative=8.4 {I10}                                                    
+162DY  L 2553.7    6                                                            
+162DY cL $Relative=45 {I6}                                                      
+162DY  L 2569.8    3                                                            
+162DY cL $Relative=33 {I6}                                                      
+162DY  L 2584.0    4                                                            
+162DY cL $Relative=64 {I7}                                                      
+162DY  L 2614.8    4                                                            
+162DY cL $Relative=39 {I6}                                                      
                                                                                 
 162DY    161DY(A,3HE)                  1992AN15                  07NDS    200708
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
@@ -6433,7 +6531,6 @@
 162DY6cL configuration and rotational-band assignments.                         
 162DY cL L         Values are from comparison of the measured and DWBA          
 162DY2cL calculated angular distributions.                                      
-162DY CL S$LABEL=DS/DW (UB/SR)                                                  
 162DY cL S         Values at 15|' and normalized by comparison with elastic     
 162DY2cL angular distributions.                                                 
 162DY CL BAND(A)   KPI=0+ ground-state band                                     
@@ -6444,37 +6541,68 @@
 162DY CL BAND(F)   KPI=6+ band, CONF=(|n 5/2[642])+(|n 7/2[633])                
 162DY CL BAND(G)   KPI=1+ band, CONF=(|n 7/2[633])-(|n 5/2[642])                
 162DY  L     0        0+                                                    A   
-162DY  L    81        2+                                6         8         A   
-162DY  L   266        4+                                6        64         A   
-162DY  L   548        6+                                6       169         A   
-162DY  L   922        8+                                6        28         A   
-162DY  L  1363        3-                                5(,6)    12         B   
-162DY  L  1488        5-                                5(,6)    12         C   
-162DY  L  1521        5-                                5        14         B   
-162DY  L  1578        4+                                         44         D   
-162DY  L  1682        7-                                5,6      54         C   
-162DY  L  1759        3-                                5,6      57         E   
-162DY  L  1828        4-                                5        14         E   
-162DY  L  1990        8+                                         17         D   
-162DY  L  2085                                          5,4      19             
-162DY  L  2260                                          4        21             
-162DY  L  2292                                          5,6      14             
-162DY  L  2351                                          6,5      11             
-162DY  L  2381                                          3        10             
-162DY  L  2429                                          4        17             
-162DY  L  2455                                                   10             
-162DY  L  2505       (7+)                               6,5      18         F   
-162DY  L  2532                                          4        22             
-162DY  L  2623       (6+)                               6        33         G   
-162DY  L  2647                                          5        37             
-162DY  L  2697                                          4(,5)    21             
-162DY  L  2726                                          4,5      27             
-162DY  L  2755       (8+)                               6        47         F   
-162DY  L  2785                                          4,5      27             
-162DY  L  2812                                          5        24             
-162DY  L  2847       (7+)                               6        35         G   
-162DY  L  2901                                          5        21             
-162DY  L  2930       (9+)                               6        37         F   
+162DY  L    81        2+                                6                   A   
+162DY cL $d|s/d|W=8                                                             
+162DY  L   266        4+                                6                   A   
+162DY cL $d|s/d|W=64                                                            
+162DY  L   548        6+                                6                   A   
+162DY cL $d|s/d|W=169                                                           
+162DY  L   922        8+                                6                   A   
+162DY cL $d|s/d|W=28                                                            
+162DY  L  1363        3-                                5(,6)               B   
+162DY cL $d|s/d|W=12                                                            
+162DY  L  1488        5-                                5(,6)               C   
+162DY cL $d|s/d|W=12                                                            
+162DY  L  1521        5-                                5                   B   
+162DY cL $d|s/d|W=14                                                            
+162DY  L  1578        4+                                                    D   
+162DY cL $d|s/d|W=44                                                            
+162DY  L  1682        7-                                5,6                 C   
+162DY cL $d|s/d|W=54                                                            
+162DY  L  1759        3-                                5,6                 E   
+162DY cL $d|s/d|W=57                                                            
+162DY  L  1828        4-                                5                   E   
+162DY cL $d|s/d|W=14                                                            
+162DY  L  1990        8+                                                    D   
+162DY cL $d|s/d|W=17                                                            
+162DY  L  2085                                          5,4                     
+162DY cL $d|s/d|W=19                                                            
+162DY  L  2260                                          4                       
+162DY cL $d|s/d|W=21                                                            
+162DY  L  2292                                          5,6                     
+162DY cL $d|s/d|W=14                                                            
+162DY  L  2351                                          6,5                     
+162DY cL $d|s/d|W=11                                                            
+162DY  L  2381                                          3                       
+162DY cL $d|s/d|W=10                                                            
+162DY  L  2429                                          4                       
+162DY cL $d|s/d|W=17                                                            
+162DY  L  2455                                                                  
+162DY cL $d|s/d|W=10                                                            
+162DY  L  2505       (7+)                               6,5                 F   
+162DY cL $d|s/d|W=18                                                            
+162DY  L  2532                                          4                       
+162DY cL $d|s/d|W=22                                                            
+162DY  L  2623       (6+)                               6                   G   
+162DY cL $d|s/d|W=33                                                            
+162DY  L  2647                                          5                       
+162DY cL $d|s/d|W=37                                                            
+162DY  L  2697                                          4(,5)                   
+162DY cL $d|s/d|W=21                                                            
+162DY  L  2726                                          4,5                     
+162DY cL $d|s/d|W=27                                                            
+162DY  L  2755       (8+)                               6                   F   
+162DY cL $d|s/d|W=47                                                            
+162DY  L  2785                                          4,5                     
+162DY cL $d|s/d|W=27                                                            
+162DY  L  2812                                          5                       
+162DY cL $d|s/d|W=24                                                            
+162DY  L  2847       (7+)                               6                   G   
+162DY cL $d|s/d|W=35                                                            
+162DY  L  2901                                          5                       
+162DY cL $d|s/d|W=21                                                            
+162DY  L  2930       (9+)                               6                   F   
+162DY cL $d|s/d|W=37                                                            
                                                                                 
 162DY    161DY(61NI,60NIG)             1995CR05                  07NDS    200708
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
@@ -7528,7 +7656,6 @@
 162DY3cL to |?2 MeV, is that of the evaluator. 1995Be02 do not list these       
 162DY4cL assignments in their (d,t) data table. Their assignments are based     
 162DY5cL on data from (n,|g), (n,n'|g), (d,t), and (d,p) reactions.             
-162DY CL S$LABEL=Relative I{-t}                                                 
 162DY cL S         Values are for E(d)=22 MeV and at |q=30|'.                   
 162DY CL BAND(A)   KPI=0+ ground-state band.                                    
 162DY CL BAND(B)   KPI=2+ G-vibrational band.                                   
@@ -7546,125 +7673,241 @@
 162DY2cL Configuration=(|n 5/2[523])-(|n 3/2[521])                              
 162DY CL BAND(M)   KPI=3- band.                                                 
 162DY2cL Configuration=(|n 5/2[642])+(|n 1/2[521])                              
-162DY  L -0.3      6    0+                                        9       3 A   
-162DY  L 80.67     16   2+                                        33      7 A   
-162DY  L 265.65    10   4+                                        25.3    22A   
-162DY  L 548.55    18   6+                                        6.2     8 A   
-162DY  L 888.15    16   2+                                        0.41    11B   
-162DY  L 921.30    23   8+                                        0.33    11A   
-162DY  L 1148.16   15   2-                                        1.75    21C   
-162DY  L 1210.22   14   3-                                        1.3     3 C   
-162DY  L 1275.80   20   1-                                        0.88    17E   
-162DY  L 1296.9    3    4-                                        1.11    20C   
-162DY  L 1357.87   11   3-                                        8.1     5 E   
-162DY  L 1390.11   23   5-                                        1.88    22C   
-162DY  L 1400.18   25   0+                                        2.4     3 F   
-162DY  L 1453.47   12   2+                                        13.1    6 F   
-162DY  L 1485.96   24   5-                                        8.09    12G   
-162DY  L 1518.31   8    5-                                        14.6    6 E   
-162DY  L 1535.61   8    4+                                        100.0   9 H   
-162DY  L 1574.78   9    3-                                        34.4    9 I   
-162DY  L 1634.97   8    5+                                        81.6    20H   
-162DY  L 1669.20   11   4-                                        13.1    6 I   
-162DY  L 1683.52   8    7-                                        25.4    10G   
-162DY  L 1745.48   13   1+                                        24.7    11L   
-162DY  L 1752.10   10   6+                                        44.4    16H   
-162DY  L 1766.81   9    3-                                        25.0    11M   
-162DY  L 1782.55   8    2+                                        34.5    9 L   
-162DY  L 1833.25   19  (5-)                                       19.9    9 I   
-162DY  L 1840.55   9    3+                                        42.6    14L   
-162DY  L 1888.32   11   7+                                        9.2     3 H   
-162DY  L 1904.13   11                                             2.4     4     
+162DY  L -0.3      6    0+                                                  A   
+162DY cL $Relative=9 {I3}                                                       
+162DY  L 80.67     16   2+                                                  A   
+162DY cL $Relative=33 {I7}                                                      
+162DY  L 265.65    10   4+                                                  A   
+162DY cL $Relative=25.3 {I22}                                                   
+162DY  L 548.55    18   6+                                                  A   
+162DY cL $Relative=6.2 {I8}                                                     
+162DY  L 888.15    16   2+                                                  B   
+162DY cL $Relative=0.41 {I11}                                                   
+162DY  L 921.30    23   8+                                                  A   
+162DY cL $Relative=0.33 {I11}                                                   
+162DY  L 1148.16   15   2-                                                  C   
+162DY cL $Relative=1.75 {I21}                                                   
+162DY  L 1210.22   14   3-                                                  C   
+162DY cL $Relative=1.3 {I3}                                                     
+162DY  L 1275.80   20   1-                                                  E   
+162DY cL $Relative=0.88 {I17}                                                   
+162DY  L 1296.9    3    4-                                                  C   
+162DY cL $Relative=1.11 {I20}                                                   
+162DY  L 1357.87   11   3-                                                  E   
+162DY cL $Relative=8.1 {I5}                                                     
+162DY  L 1390.11   23   5-                                                  C   
+162DY cL $Relative=1.88 {I22}                                                   
+162DY  L 1400.18   25   0+                                                  F   
+162DY cL $Relative=2.4 {I3}                                                     
+162DY  L 1453.47   12   2+                                                  F   
+162DY cL $Relative=13.1 {I6}                                                    
+162DY  L 1485.96   24   5-                                                  G   
+162DY cL $Relative=8.09 {I12}                                                   
+162DY  L 1518.31   8    5-                                                  E   
+162DY cL $Relative=14.6 {I6}                                                    
+162DY  L 1535.61   8    4+                                                  H   
+162DY cL $Relative=100.0 {I9}                                                   
+162DY  L 1574.78   9    3-                                                  I   
+162DY cL $Relative=34.4 {I9}                                                    
+162DY  L 1634.97   8    5+                                                  H   
+162DY cL $Relative=81.6 {I20}                                                   
+162DY  L 1669.20   11   4-                                                  I   
+162DY cL $Relative=13.1 {I6}                                                    
+162DY  L 1683.52   8    7-                                                  G   
+162DY cL $Relative=25.4 {I10}                                                   
+162DY  L 1745.48   13   1+                                                  L   
+162DY cL $Relative=24.7 {I11}                                                   
+162DY  L 1752.10   10   6+                                                  H   
+162DY cL $Relative=44.4 {I16}                                                   
+162DY  L 1766.81   9    3-                                                  M   
+162DY cL $Relative=25.0 {I11}                                                   
+162DY  L 1782.55   8    2+                                                  L   
+162DY cL $Relative=34.5 {I9}                                                    
+162DY  L 1833.25   19  (5-)                                                 I   
+162DY cL $Relative=19.9 {I9}                                                    
+162DY  L 1840.55   9    3+                                                  L   
+162DY cL $Relative=42.6 {I14}                                                   
+162DY  L 1888.32   11   7+                                                  H   
+162DY cL $Relative=9.2 {I3}                                                     
+162DY  L 1904.13   11                                                           
+162DY cL $Relative=2.4 {I4}                                                     
 162DY cL           Assigned by 1995Be02 as the 4+ member of the K|p=1+ band at  
 162DY2cL 1745 keV. However, population of this level in (d,p) is not            
 162DY3cL consistent with such an assignment.                                    
-162DY  L 1913.83   9    5-                                        34.9    8 M   
-162DY  L 1939.9    18   9-                                        6.6     4 G   
-162DY  L 1959.19   22                                             3.6     4     
-162DY  L 1983.25   16   2+                                        6.9     4     
-162DY  L 1999.16   13   2+                                        6.9     7     
-162DY  L 2001.7    2                                              8.4     7     
-162DY  L 2009.97   13                                             19.8    9     
-162DY  L 2041.45   20                                             5.9     4     
-162DY  L 2065.79   21                                             6.3     7     
-162DY  L 2071.0    3                                              5.8     8     
-162DY  L 2080.6    3                                              13.4    9     
-162DY  L 2087.27   17                                             13.7    9     
-162DY  L 2102.8    4                                              15      3     
-162DY  L 2108.5    6                                              5.4     14    
-162DY  L 2112.6    3                                              8.8     16    
-162DY  L 2119.57   11                                             10.5    10    
-162DY  L 2128.64   10                                             11.9    23    
-162DY  L 2138.5    3                                              86      8     
-162DY  L 2163.83   12                                             2.6     9     
-162DY  L 2174.61   24                                             76      8     
-162DY  L 2199.2    3                                              59      4     
-162DY  L 2207.5    3                                              32      4     
-162DY  L 2230.75   21                                             36      4     
-162DY  L 2245.6    3                                              25      3     
-162DY  L 2261.8    5                                              11      2     
-162DY  L 2269.5    3                                              17      2     
-162DY  L 2291.4    3                                              31      4     
-162DY  L 2299.09   23                                             93      8     
-162DY  L 2311.3    3                                              25      3     
-162DY  L 2324.85   21                                             25      3     
-162DY  L 2348.8    3                                              25      3     
-162DY  L 2362.94   20                                             128     11    
-162DY  L 2375.6    3                                              70.7    10    
-162DY  L 2381.4    5                                              36      8     
-162DY  L 2403.4    3                                              41      5     
-162DY  L 2413.1    4                                              20      3     
-162DY  L 2437.1    4                                              10.7    23    
-162DY  L 2459.0    3                                              43      5     
-162DY  L 2469.7    7                                              27      6     
-162DY  L 2483.7    8                                              17      3     
-162DY  L 2494.4    9                                              32      4     
-162DY  L 2513.6    6                                              54      5     
-162DY  L 2524.1    4                                              33      4     
-162DY  L 2535.6    5                                              149     12    
-162DY  L 2551.3    11                                             16      2     
-162DY  L 2565.2    11                                             5.6     10    
-162DY  L 2579.6    11                                             9.7     13    
-162DY  L 2593.2    11                                             51      4     
-162DY  L 2617.3    5                                              43      4     
-162DY  L 2630.6    3                                              12.5    24    
-162DY  L 2641.3    11                                             6.9     17    
-162DY  L 2663.6    10                                             9.3     13    
-162DY  L 2680.6    9                                              22      3     
-162DY  L 2688.5    11                                             6.4     15    
-162DY  L 2708.9    12                                             3.0     8     
-162DY  L 2718.2    10                                             3.5     9     
-162DY  L 2730.6    9                                              24      3     
-162DY  L 2742.2    11                                             4.2     10    
-162DY  L 2750.8    9                                              9.2     15    
-162DY  L 2768.7    8                                              22      3     
-162DY  L 2779.8    9                                              7.4     13    
-162DY  L 2788.8    9                                              7.6     13    
-162DY  L 2801.7    8                                              6.2     10    
-162DY  L 2818.2    8                                              4.8     8     
-162DY  L 2848.4    8                                              6.0     9     
-162DY  L 2861.5    7                                              11.7    15    
-162DY  L 2880.0    7                                              6.5     9     
-162DY  L 2898.1    7                                              9.7     13    
-162DY  L 2911.0    7                                              9.7     13    
-162DY  L 2928.9    7                                              11.1    14    
-162DY  L 2940.4    7                                              7.2     10    
-162DY  L 2959.8    7                                              6.2     9     
-162DY  L 2971.8    6                                              8.2     11    
-162DY  L 2989.2    7                                              2.4     4     
-162DY  L 3012.3    6                                              10.2    12    
-162DY  L 3029.3    6                                              5.6     8     
-162DY  L 3040.3    6                                              9.3     12    
-162DY  L 3059.9    6                                              8.8     11    
-162DY  L 3070.8    6                                              8.6     11    
-162DY  L 3085.8    6                                              6.4     8     
-162DY  L 3105.9    9                                              4.1     13    
-162DY  L 3115.7    7                                              7.8     17    
-162DY  L 3127      7                                              9.1     17    
-162DY  L 3139.5    7                                              6.4     14    
-162DY  L 3151.9    5                                              13.2    21    
-162DY  L 3171.4    6                                              6.7     13    
-162DY  L 3187.8    5                                              40      5     
+162DY  L 1913.83   9    5-                                                  M   
+162DY cL $Relative=34.9 {I8}                                                    
+162DY  L 1939.9    18   9-                                                  G   
+162DY cL $Relative=6.6 {I4}                                                     
+162DY  L 1959.19   22                                                           
+162DY cL $Relative=3.6 {I4}                                                     
+162DY  L 1983.25   16   2+                                                      
+162DY cL $Relative=6.9 {I4}                                                     
+162DY  L 1999.16   13   2+                                                      
+162DY cL $Relative=6.9 {I7}                                                     
+162DY  L 2001.7    2                                                            
+162DY cL $Relative=8.4 {I7}                                                     
+162DY  L 2009.97   13                                                           
+162DY cL $Relative=19.8 {I9}                                                    
+162DY  L 2041.45   20                                                           
+162DY cL $Relative=5.9 {I4}                                                     
+162DY  L 2065.79   21                                                           
+162DY cL $Relative=6.3 {I7}                                                     
+162DY  L 2071.0    3                                                            
+162DY cL $Relative=5.8 {I8}                                                     
+162DY  L 2080.6    3                                                            
+162DY cL $Relative=13.4 {I9}                                                    
+162DY  L 2087.27   17                                                           
+162DY cL $Relative=13.7 {I9}                                                    
+162DY  L 2102.8    4                                                            
+162DY cL $Relative=15 {I3}                                                      
+162DY  L 2108.5    6                                                            
+162DY cL $Relative=5.4 {I14}                                                    
+162DY  L 2112.6    3                                                            
+162DY cL $Relative=8.8 {I16}                                                    
+162DY  L 2119.57   11                                                           
+162DY cL $Relative=10.5 {I10}                                                   
+162DY  L 2128.64   10                                                           
+162DY cL $Relative=11.9 {I23}                                                   
+162DY  L 2138.5    3                                                            
+162DY cL $Relative=86 {I8}                                                      
+162DY  L 2163.83   12                                                           
+162DY cL $Relative=2.6 {I9}                                                     
+162DY  L 2174.61   24                                                           
+162DY cL $Relative=76 {I8}                                                      
+162DY  L 2199.2    3                                                            
+162DY cL $Relative=59 {I4}                                                      
+162DY  L 2207.5    3                                                            
+162DY cL $Relative=32 {I4}                                                      
+162DY  L 2230.75   21                                                           
+162DY cL $Relative=36 {I4}                                                      
+162DY  L 2245.6    3                                                            
+162DY cL $Relative=25 {I3}                                                      
+162DY  L 2261.8    5                                                            
+162DY cL $Relative=11 {I2}                                                      
+162DY  L 2269.5    3                                                            
+162DY cL $Relative=17 {I2}                                                      
+162DY  L 2291.4    3                                                            
+162DY cL $Relative=31 {I4}                                                      
+162DY  L 2299.09   23                                                           
+162DY cL $Relative=93 {I8}                                                      
+162DY  L 2311.3    3                                                            
+162DY cL $Relative=25 {I3}                                                      
+162DY  L 2324.85   21                                                           
+162DY cL $Relative=25 {I3}                                                      
+162DY  L 2348.8    3                                                            
+162DY cL $Relative=25 {I3}                                                      
+162DY  L 2362.94   20                                                           
+162DY cL $Relative=128 {I11}                                                    
+162DY  L 2375.6    3                                                            
+162DY cL $Relative=70.7 {I10}                                                   
+162DY  L 2381.4    5                                                            
+162DY cL $Relative=36 {I8}                                                      
+162DY  L 2403.4    3                                                            
+162DY cL $Relative=41 {I5}                                                      
+162DY  L 2413.1    4                                                            
+162DY cL $Relative=20 {I3}                                                      
+162DY  L 2437.1    4                                                            
+162DY cL $Relative=10.7 {I23}                                                   
+162DY  L 2459.0    3                                                            
+162DY cL $Relative=43 {I5}                                                      
+162DY  L 2469.7    7                                                            
+162DY cL $Relative=27 {I6}                                                      
+162DY  L 2483.7    8                                                            
+162DY cL $Relative=17 {I3}                                                      
+162DY  L 2494.4    9                                                            
+162DY cL $Relative=32 {I4}                                                      
+162DY  L 2513.6    6                                                            
+162DY cL $Relative=54 {I5}                                                      
+162DY  L 2524.1    4                                                            
+162DY cL $Relative=33 {I4}                                                      
+162DY  L 2535.6    5                                                            
+162DY cL $Relative=149 {I12}                                                    
+162DY  L 2551.3    11                                                           
+162DY cL $Relative=16 {I2}                                                      
+162DY  L 2565.2    11                                                           
+162DY cL $Relative=5.6 {I10}                                                    
+162DY  L 2579.6    11                                                           
+162DY cL $Relative=9.7 {I13}                                                    
+162DY  L 2593.2    11                                                           
+162DY cL $Relative=51 {I4}                                                      
+162DY  L 2617.3    5                                                            
+162DY cL $Relative=43 {I4}                                                      
+162DY  L 2630.6    3                                                            
+162DY cL $Relative=12.5 {I24}                                                   
+162DY  L 2641.3    11                                                           
+162DY cL $Relative=6.9 {I17}                                                    
+162DY  L 2663.6    10                                                           
+162DY cL $Relative=9.3 {I13}                                                    
+162DY  L 2680.6    9                                                            
+162DY cL $Relative=22 {I3}                                                      
+162DY  L 2688.5    11                                                           
+162DY cL $Relative=6.4 {I15}                                                    
+162DY  L 2708.9    12                                                           
+162DY cL $Relative=3.0 {I8}                                                     
+162DY  L 2718.2    10                                                           
+162DY cL $Relative=3.5 {I9}                                                     
+162DY  L 2730.6    9                                                            
+162DY cL $Relative=24 {I3}                                                      
+162DY  L 2742.2    11                                                           
+162DY cL $Relative=4.2 {I10}                                                    
+162DY  L 2750.8    9                                                            
+162DY cL $Relative=9.2 {I15}                                                    
+162DY  L 2768.7    8                                                            
+162DY cL $Relative=22 {I3}                                                      
+162DY  L 2779.8    9                                                            
+162DY cL $Relative=7.4 {I13}                                                    
+162DY  L 2788.8    9                                                            
+162DY cL $Relative=7.6 {I13}                                                    
+162DY  L 2801.7    8                                                            
+162DY cL $Relative=6.2 {I10}                                                    
+162DY  L 2818.2    8                                                            
+162DY cL $Relative=4.8 {I8}                                                     
+162DY  L 2848.4    8                                                            
+162DY cL $Relative=6.0 {I9}                                                     
+162DY  L 2861.5    7                                                            
+162DY cL $Relative=11.7 {I15}                                                   
+162DY  L 2880.0    7                                                            
+162DY cL $Relative=6.5 {I9}                                                     
+162DY  L 2898.1    7                                                            
+162DY cL $Relative=9.7 {I13}                                                    
+162DY  L 2911.0    7                                                            
+162DY cL $Relative=9.7 {I13}                                                    
+162DY  L 2928.9    7                                                            
+162DY cL $Relative=11.1 {I14}                                                   
+162DY  L 2940.4    7                                                            
+162DY cL $Relative=7.2 {I10}                                                    
+162DY  L 2959.8    7                                                            
+162DY cL $Relative=6.2 {I9}                                                     
+162DY  L 2971.8    6                                                            
+162DY cL $Relative=8.2 {I11}                                                    
+162DY  L 2989.2    7                                                            
+162DY cL $Relative=2.4 {I4}                                                     
+162DY  L 3012.3    6                                                            
+162DY cL $Relative=10.2 {I12}                                                   
+162DY  L 3029.3    6                                                            
+162DY cL $Relative=5.6 {I8}                                                     
+162DY  L 3040.3    6                                                            
+162DY cL $Relative=9.3 {I12}                                                    
+162DY  L 3059.9    6                                                            
+162DY cL $Relative=8.8 {I11}                                                    
+162DY  L 3070.8    6                                                            
+162DY cL $Relative=8.6 {I11}                                                    
+162DY  L 3085.8    6                                                            
+162DY cL $Relative=6.4 {I8}                                                     
+162DY  L 3105.9    9                                                            
+162DY cL $Relative=4.1 {I13}                                                    
+162DY  L 3115.7    7                                                            
+162DY cL $Relative=7.8 {I17}                                                    
+162DY  L 3127      7                                                            
+162DY cL $Relative=9.1 {I17}                                                    
+162DY  L 3139.5    7                                                            
+162DY cL $Relative=6.4 {I14}                                                    
+162DY  L 3151.9    5                                                            
+162DY cL $Relative=13.2 {I21}                                                   
+162DY  L 3171.4    6                                                            
+162DY cL $Relative=6.7 {I13}                                                    
+162DY  L 3187.8    5                                                            
+162DY cL $Relative=40 {I5}                                                      
                                                                                 
 162DY    163DY(3HE,A)                  1992AN15                  07NDS    200708
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
@@ -7686,7 +7929,6 @@
 162DY cL J(D)      1992An15 report 7-                                           
 162DY cL L         Values are from comparison of the measured and DWBA          
 162DY2cL calculated angular distributions.                                      
-162DY CL S$LABEL=DS/DW (UB/SR)                                                  
 162DY cL S         Values at |q=16|' and normalized by comparison with          
 162DY2cL elastic angular distributions.                                         
 162DY CL BAND(A)   KPI=0+ ground-state band                                     
@@ -7696,35 +7938,63 @@
 162DY CL BAND(K)   KPI=8+ band, CONF=(|n 5/2[523])+(|n 11/2[505])               
 162DY CL BAND(L)   KPI=3+ band, CONF=(|n 5/2[523])-(|n 11/2[505])               
 162DY  L     0        0+                                                    A   
-162DY  L    80        2+                                5,6      26         A   
-162DY  L   265        4+                                5,6      71         A   
-162DY  L   549        6+                                5,6      26         A   
-162DY  L   920        8+                                5,6       5         A   
-162DY  L  1364        3-                                (4)      11         B   
-162DY  L  1397                                          (4)      10             
-162DY  L  1461                                          (3)      16             
-162DY  L  1493        5-                                (5)      14         C   
-162DY  L  1529        5-                                (5)      122        B   
-162DY  L  1581        6-                                (5)      114        C   
-162DY  L  1644        5+                                (4)      135            
-162DY  L  1691        7-                                5,6      224        C   
-162DY  L  1765       (7)-                               5,6      202        B   
+162DY  L    80        2+                                5,6                 A   
+162DY cL $d|s/d|W=26                                                            
+162DY  L   265        4+                                5,6                 A   
+162DY cL $d|s/d|W=71                                                            
+162DY  L   549        6+                                5,6                 A   
+162DY cL $d|s/d|W=26                                                            
+162DY  L   920        8+                                5,6                 A   
+162DY cL $d|s/d|W=5                                                             
+162DY  L  1364        3-                                (4)                 B   
+162DY cL $d|s/d|W=11                                                            
+162DY  L  1397                                          (4)                     
+162DY cL $d|s/d|W=10                                                            
+162DY  L  1461                                          (3)                     
+162DY cL $d|s/d|W=16                                                            
+162DY  L  1493        5-                                (5)                 C   
+162DY cL $d|s/d|W=14                                                            
+162DY  L  1529        5-                                (5)                 B   
+162DY cL $d|s/d|W=122                                                           
+162DY  L  1581        6-                                (5)                 C   
+162DY cL $d|s/d|W=114                                                           
+162DY  L  1644        5+                                (4)                     
+162DY cL $d|s/d|W=135                                                           
+162DY  L  1691        7-                                5,6                 C   
+162DY cL $d|s/d|W=224                                                           
+162DY  L  1765       (7)-                               5,6                 B   
+162DY cL $d|s/d|W=202                                                           
 162DY2 L FLAG=D                                                                 
-162DY  L  1816        8-                                5,6      238        C   
-162DY  L  1843        3+                                (4)      217        J   
-162DY  L  1955        9-                                5,6      178        C   
-162DY  L  2024                                          4         53            
-162DY  L  2079       (6+)                               5,6      127        J   
-162DY  L  2140                                          (3)       63            
-162DY  L  2203       (8+)                               5,6      729        K   
-162DY  L  2283       (5+)                               5,6      116        L   
-162DY  L  2374       (6+)                               5,6      297        L   
-162DY  L  2458                                          (4)      71             
-162DY  L  2506                                          (4)      88             
-162DY  L  2562       (7+)                               5,6      187        L   
-162DY  L  2704                                          5,6      141            
-162DY  L  2848                                          5,6      145            
-162DY  L  3303                                          (4)      170            
+162DY  L  1816        8-                                5,6                 C   
+162DY cL $d|s/d|W=238                                                           
+162DY  L  1843        3+                                (4)                 J   
+162DY cL $d|s/d|W=217                                                           
+162DY  L  1955        9-                                5,6                 C   
+162DY cL $d|s/d|W=178                                                           
+162DY  L  2024                                          4                       
+162DY cL $d|s/d|W=53                                                            
+162DY  L  2079       (6+)                               5,6                 J   
+162DY cL $d|s/d|W=127                                                           
+162DY  L  2140                                          (3)                     
+162DY cL $d|s/d|W=63                                                            
+162DY  L  2203       (8+)                               5,6                 K   
+162DY cL $d|s/d|W=729                                                           
+162DY  L  2283       (5+)                               5,6                 L   
+162DY cL $d|s/d|W=116                                                           
+162DY  L  2374       (6+)                               5,6                 L   
+162DY cL $d|s/d|W=297                                                           
+162DY  L  2458                                          (4)                     
+162DY cL $d|s/d|W=71                                                            
+162DY  L  2506                                          (4)                     
+162DY cL $d|s/d|W=88                                                            
+162DY  L  2562       (7+)                               5,6                 L   
+162DY cL $d|s/d|W=187                                                           
+162DY  L  2704                                          5,6                     
+162DY cL $d|s/d|W=141                                                           
+162DY  L  2848                                          5,6                     
+162DY cL $d|s/d|W=145                                                           
+162DY  L  3303                                          (4)                     
+162DY cL $d|s/d|W=170                                                           
                                                                                 
 162DY    163DY(3HE,AG)                 1994GU04                  07NDS    200708
 162DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 108,1807 (2007)$CUT=1-Mar-2007$        
