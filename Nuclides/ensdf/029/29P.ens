@@ -3,7 +3,7 @@
  29P 2 H CUT=1-Jan-2012$                                                        
  29P   Q -1.380E4  5 17876.0 132748.6  6 -10461.28     2012WA38                 
  29P  cQ $Note: Current evaluation has used the following Q record              
- 29P  cQ -13795    5017875   1 {I2748}.8  {I6} -10461.4 {I8}                    
+ 29P 2cQ -13795    5017875   1 {I2748}.8  {I6} -10461.4 {I8}                    
  29P xcQ 2011AuZZ,2003Au03                                                      
  29P  cQ $2003Au03: S(n)=17865(3)                                               
  29P  c                                                                         
@@ -416,7 +416,6 @@
  29P 4c  were used for detecting the decay of {+31}Ar and its daughters;        
  29P 5c  Measured proton energy and intensity; summed proton energies.          
  29P 6c  Additional unassigned 2p intensity=5.1%                                
- 29P  CDPE$LABEL=E(2p)                                                          
  31AR  P  0.0             5/2+         14.4 MS   6               13670    SY    
  29P   N  1                     0.072  11               0.072 11                
  29P   L 0           1/2+              4.142 S   15                             
@@ -480,7 +479,6 @@
  29P 2cL 1975Ka36, 1975Al24, 1974By01, 1973Ba35, 1972Ba26, 1969Te02,            
  29P 2cL 1964Ej02, 1962Br29, 1960Od01, 1959Vo29                                 
  29P  cL T(D),S(D)$From 1969Te02                                                
- 29P  CL S$LABEL=E{-p}                                                          
  29P  cL S$In units of keV. From 1962Br29, except otherwise noted.              
  29P  cL S(C)$From 1974By01                                                     
  29P  PN                                                                     7  
@@ -506,7 +504,8 @@
  29P   G 1039.1        12    2                                                  
  29P   G 2422.5        83    3 D+Q       +0.29   7                              
  29P  cG MR$Other: +0.23 {I3} (1973Ba35)                                        
- 29P   L 3105.9    3                   23 FS     10             370.7     8 B   
+ 29P   L 3105.9    3                   23 FS     10                         B   
+ 29P  cL $E{-p}=370.7 {I8}                                                      
  29P 2 L FLAG=C                                                                 
  29P  cL T$From mean lifetime 33 fs {I15} (1974By01)                            
  29P  cL           (2J+1)|G{-p}|G{-|g}/|G=2.7 meV 6 (1974By01)                  
@@ -575,13 +574,19 @@
  29P   L 7361      10                                                           
  29P   L 7456      5                   8.4 KEV   7                              
  29P   L 7523      5                   7 KEV     3                              
- 29P   L 7641      40                  165 KEV   25             5070      40    
+ 29P   L 7641      40                  165 KEV   25                             
+ 29P  cL $E{-p}=5070 {I40}                                                      
  29P   L 7755      5                   2 KEV     AP                             
- 29P   L 7950      15                  14 KEV    4              5390      15    
- 29P   L 7998      30                  125 KEV   25             5440      30    
- 29P   L 8104      15                  36 KEV    10             5550      15    
- 29P   L 8220      15                  20 KEV    4              5670      15    
- 29P   L 8297      15                  40 KEV    AP             5750      15    
+ 29P   L 7950      15                  14 KEV    4                              
+ 29P  cL $E{-p}=5390 {I15}                                                      
+ 29P   L 7998      30                  125 KEV   25                             
+ 29P  cL $E{-p}=5440 {I30}                                                      
+ 29P   L 8104      15                  36 KEV    10                             
+ 29P  cL $E{-p}=5550 {I15}                                                      
+ 29P   L 8220      15                  20 KEV    4                              
+ 29P  cL $E{-p}=5670 {I15}                                                      
+ 29P   L 8297      15                  40 KEV    AP                             
+ 29P  cL $E{-p}=5750 {I15}                                                      
  29P   L 8379      3                   0.17 KEV  5                              
  29P  cL T$From 1969Te02. Other: 0.36 keV 5 (1976Ik03)                          
  29P   G 5956             31 2 D+Q       +0.02    3                         Z   
@@ -591,28 +596,50 @@
  29P   G 6995             15 2 D+Q       +0.09   5                          Z   
  29P  cG           A{-2}=-0.38 {I10}, A{-4}=+0.06 {I10} (1972Ba26)              
  29P   L 8432                                                                   
- 29P   L 8510      15                  36 KEV    10             5970      15    
- 29P   L 8529      15                  25 KEV    7              5990      15    
- 29P   L 8645      15                  10 KEV    AP             6110      15    
- 29P   L 8693      30                  120 KEV   30             6160      30    
- 29P   L 8780      15                  14 KEV    3              6250      15    
- 29P   L 8867      15                  9 KEV     3              6340      15    
- 29P   L 8915      15                  33 KEV    6              6390      15    
- 29P   L 9002      15                  50 KEV    AP             6480      15    
- 29P   L 9079      15                  23 KEV    5              6560      15    
- 29P   L 9118      40                  150 KEV   AP             6600      40    
- 29P   L 9301      15                  7 KEV     3              6790      15    
- 29P   L 9369      15                                           6860      15    
- 29P   L 9388      15                  13 KEV    5              6880      15    
- 29P   L 9455      15                  20 KEV    5              6950      15    
- 29P   L 9548                          50 KEV    10             7046        D   
- 29P   L 9625                          40 KEV    10             7126        D   
- 29P   L 9660                          8.6 KEV   3              7162        D   
- 29P   L 9743                          6.5 KEV   3              7248        D   
- 29P   L 9760                          7.6 KEV   3              7266        D   
- 29P   L 9773                          7.6 KEV   3              7279        D   
- 29P   L 9815                          19.8 KEV  10             7322        D   
- 29P   L 9871                          11.7 KEV  5              7381        D   
+ 29P   L 8510      15                  36 KEV    10                             
+ 29P  cL $E{-p}=5970 {I15}                                                      
+ 29P   L 8529      15                  25 KEV    7                              
+ 29P  cL $E{-p}=5990 {I15}                                                      
+ 29P   L 8645      15                  10 KEV    AP                             
+ 29P  cL $E{-p}=6110 {I15}                                                      
+ 29P   L 8693      30                  120 KEV   30                             
+ 29P  cL $E{-p}=6160 {I30}                                                      
+ 29P   L 8780      15                  14 KEV    3                              
+ 29P  cL $E{-p}=6250 {I15}                                                      
+ 29P   L 8867      15                  9 KEV     3                              
+ 29P  cL $E{-p}=6340 {I15}                                                      
+ 29P   L 8915      15                  33 KEV    6                              
+ 29P  cL $E{-p}=6390 {I15}                                                      
+ 29P   L 9002      15                  50 KEV    AP                             
+ 29P  cL $E{-p}=6480 {I15}                                                      
+ 29P   L 9079      15                  23 KEV    5                              
+ 29P  cL $E{-p}=6560 {I15}                                                      
+ 29P   L 9118      40                  150 KEV   AP                             
+ 29P  cL $E{-p}=6600 {I40}                                                      
+ 29P   L 9301      15                  7 KEV     3                              
+ 29P  cL $E{-p}=6790 {I15}                                                      
+ 29P   L 9369      15                                                           
+ 29P  cL $E{-p}=6860 {I15}                                                      
+ 29P   L 9388      15                  13 KEV    5                              
+ 29P  cL $E{-p}=6880 {I15}                                                      
+ 29P   L 9455      15                  20 KEV    5                              
+ 29P  cL $E{-p}=6950 {I15}                                                      
+ 29P   L 9548                          50 KEV    10                         D   
+ 29P  cL $E{-p}=7046                                                            
+ 29P   L 9625                          40 KEV    10                         D   
+ 29P  cL $E{-p}=7126                                                            
+ 29P   L 9660                          8.6 KEV   3                          D   
+ 29P  cL $E{-p}=7162                                                            
+ 29P   L 9743                          6.5 KEV   3                          D   
+ 29P  cL $E{-p}=7248                                                            
+ 29P   L 9760                          7.6 KEV   3                          D   
+ 29P  cL $E{-p}=7266                                                            
+ 29P   L 9773                          7.6 KEV   3                          D   
+ 29P  cL $E{-p}=7279                                                            
+ 29P   L 9815                          19.8 KEV  10                         D   
+ 29P  cL $E{-p}=7322                                                            
+ 29P   L 9871                          11.7 KEV  5                          D   
+ 29P  cL $E{-p}=7381                                                            
                                                                                 
  29P     28SI(POL P,P') E=6.4-7.7 KEV  1992WI13                  12NDS    201205
  29P   H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 113, 909 (2012)$            
