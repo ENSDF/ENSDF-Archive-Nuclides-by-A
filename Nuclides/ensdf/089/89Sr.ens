@@ -2,7 +2,7 @@
  89SR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 114, 1 (2013)$CUT=20-Oct-2012$        
  89SR  Q 1500.4    246358.72 9 10888.7 11-7153.3 23    2012WA38                 
  89SR cQ $Note: Current evaluation has used the following Q record              
- 89SR cQ 1500.9    256358.72 {I9} 10888.8 {I11} -7153.423    2011AuZZ           
+ 89SR2cQ 1500.9    256358.72 {I9} 10888.8 {I11} -7153.423    2011AuZZ           
  89SR cQ $S(2n)=17471.35 {I18}, S(2p)=20077.2 {I11} (2011AuZZ)                  
  89SR cQ $Values in 2003Au03: Q(|b{+-})=1492.6 {I26}, S(n)=6358.72 {I9},        
  89SR2cQ S(p)=10889.1 {I11}, Q(|a)=-7153.8 {I22}, S(2n)=17471.36 {I18},         
@@ -708,55 +708,95 @@
  89SR c  E=20 MeV, FWHM=20 keV, magnetic spectrograph, measured                 
  89SR2c  |s(|q), DWBA analysis.                                                 
  89SR cL L$From DWBA analysis of |s(|q).                                        
- 89SR CL S$LABEL=SIGMA(MAX) (UB/SR)                                             
  89SR cL S$At 12|', unless otherwise stated                                     
  89SR cL L(A)$Not L=2                                                           
  89SR cL S(B)$At 18|'                                                           
  89SR cL S(C)$At 30|'                                                           
  89SR cL S(D)$At 24|'                                                           
- 89SR  L 0                                             2+4          95      B   
- 89SR  L 1040      10                                  4            21      B   
- 89SR  L 1473      10                                  2            20          
- 89SR  L 1948      10                                  2            37          
- 89SR  L 2013      10                                               10      A   
+ 89SR  L 0                                             2+4                  B   
+ 89SR cL $|s(MAX)=95                                                            
+ 89SR  L 1040      10                                  4                    B   
+ 89SR cL $|s(MAX)=21                                                            
+ 89SR  L 1473      10                                  2                        
+ 89SR cL $|s(MAX)=20                                                            
+ 89SR  L 1948      10                                  2                        
+ 89SR cL $|s(MAX)=37                                                            
+ 89SR  L 2013      10                                                       A   
+ 89SR cL $|s(MAX)=10                                                            
  89SRF L FLAG=C                                                                 
- 89SR  L 2073      10                                  2            37          
- 89SR  L 2454      10                                               10      A   
+ 89SR  L 2073      10                                  2                        
+ 89SR cL $|s(MAX)=37                                                            
+ 89SR  L 2454      10                                                       A   
+ 89SR cL $|s(MAX)=10                                                            
  89SRF L FLAG=B                                                                 
- 89SR  L 2694      10                                               17          
- 89SR  L 2974      10                                  0            551         
- 89SR  L 3116      10                                               20          
- 89SR  L 3448      10                                               31          
- 89SR  L 3528      10                                               17          
- 89SR  L 3566      10                                               27          
- 89SR  L 3633      10                                               24      B   
- 89SR  L 3673      10                                  2            90          
- 89SR  L 3763      10                                  2            54          
- 89SR  L 3858      10                                  2            89          
- 89SR  L 3922      10                                  2            663         
- 89SR  L 4072      10                                  (2)          40          
- 89SR  L 4192      10                                  2+3,4        286         
- 89SR  L 4264      10                                  3,4          99      B   
- 89SR  L 4443      10                                  3,4          277         
- 89SR  L 4539      10                                  3,4          52          
- 89SR  L 4659      10                                  3,4          239         
- 89SR  L 4763      10                                  3,4          60      B   
- 89SR  L 4809      10                                  3,4          55          
- 89SR  L 4862      10                                  3,4          249     B   
- 89SR  L 5049      10                                  3,4          166         
- 89SR  L 5096      10                                  2            584         
- 89SR  L 5207      10                                  (3,4)        429     B  ?
- 89SR  L 5316      10                                  (3,4)        160         
- 89SR  L 5394      10                                  (3,4)        95      D   
- 89SR  L 5482      10                                               55      B   
- 89SR  L 5526      10                                  (3,4)        102     B  ?
- 89SR  L 5632      10                                               22      B   
- 89SR  L 5670      10                                               42          
- 89SR  L 5762      10                                               170     B   
- 89SR  L 5925      10                                               26          
- 89SR  L 5995      10                                               50      B   
- 89SR  L 6115      10                                               118         
- 89SR  L 6188      10                                               81      B   
+ 89SR  L 2694      10                                                           
+ 89SR cL $|s(MAX)=17                                                            
+ 89SR  L 2974      10                                  0                        
+ 89SR cL $|s(MAX)=551                                                           
+ 89SR  L 3116      10                                                           
+ 89SR cL $|s(MAX)=20                                                            
+ 89SR  L 3448      10                                                           
+ 89SR cL $|s(MAX)=31                                                            
+ 89SR  L 3528      10                                                           
+ 89SR cL $|s(MAX)=17                                                            
+ 89SR  L 3566      10                                                           
+ 89SR cL $|s(MAX)=27                                                            
+ 89SR  L 3633      10                                                       B   
+ 89SR cL $|s(MAX)=24                                                            
+ 89SR  L 3673      10                                  2                        
+ 89SR cL $|s(MAX)=90                                                            
+ 89SR  L 3763      10                                  2                        
+ 89SR cL $|s(MAX)=54                                                            
+ 89SR  L 3858      10                                  2                        
+ 89SR cL $|s(MAX)=89                                                            
+ 89SR  L 3922      10                                  2                        
+ 89SR cL $|s(MAX)=663                                                           
+ 89SR  L 4072      10                                  (2)                      
+ 89SR cL $|s(MAX)=40                                                            
+ 89SR  L 4192      10                                  2+3,4                    
+ 89SR cL $|s(MAX)=286                                                           
+ 89SR  L 4264      10                                  3,4                  B   
+ 89SR cL $|s(MAX)=99                                                            
+ 89SR  L 4443      10                                  3,4                      
+ 89SR cL $|s(MAX)=277                                                           
+ 89SR  L 4539      10                                  3,4                      
+ 89SR cL $|s(MAX)=52                                                            
+ 89SR  L 4659      10                                  3,4                      
+ 89SR cL $|s(MAX)=239                                                           
+ 89SR  L 4763      10                                  3,4                  B   
+ 89SR cL $|s(MAX)=60                                                            
+ 89SR  L 4809      10                                  3,4                      
+ 89SR cL $|s(MAX)=55                                                            
+ 89SR  L 4862      10                                  3,4                  B   
+ 89SR cL $|s(MAX)=249                                                           
+ 89SR  L 5049      10                                  3,4                      
+ 89SR cL $|s(MAX)=166                                                           
+ 89SR  L 5096      10                                  2                        
+ 89SR cL $|s(MAX)=584                                                           
+ 89SR  L 5207      10                                  (3,4)                B  ?
+ 89SR cL $|s(MAX)=429                                                           
+ 89SR  L 5316      10                                  (3,4)                    
+ 89SR cL $|s(MAX)=160                                                           
+ 89SR  L 5394      10                                  (3,4)                D   
+ 89SR cL $|s(MAX)=95                                                            
+ 89SR  L 5482      10                                                       B   
+ 89SR cL $|s(MAX)=55                                                            
+ 89SR  L 5526      10                                  (3,4)                B  ?
+ 89SR cL $|s(MAX)=102                                                           
+ 89SR  L 5632      10                                                       B   
+ 89SR cL $|s(MAX)=22                                                            
+ 89SR  L 5670      10                                                           
+ 89SR cL $|s(MAX)=42                                                            
+ 89SR  L 5762      10                                                       B   
+ 89SR cL $|s(MAX)=170                                                           
+ 89SR  L 5925      10                                                           
+ 89SR cL $|s(MAX)=26                                                            
+ 89SR  L 5995      10                                                       B   
+ 89SR cL $|s(MAX)=50                                                            
+ 89SR  L 6115      10                                                           
+ 89SR cL $|s(MAX)=118                                                           
+ 89SR  L 6188      10                                                       B   
+ 89SR cL $|s(MAX)=81                                                            
                                                                                 
  89SR    88SR(N,G) E=TH                1989WI05                  13NDS    201302
  89SR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 114, 1 (2013)$CUT=20-Oct-2012$        
@@ -1456,214 +1496,314 @@
  89SR3cL The excitation energies range from 6370.99 to 7296.26 keV corresponding
  89SR4cL to 439 resonances from 12.41 to 948.2 keV                              
  89SR cL J$ Parity=(-1){+L}                                                     
- 89SR CL S$LABEL=g|G{-n}|G{-|g}/|G (eV)                                         
  89SR cL S$ g=statistical weight factor=(2J(resonance)+1)/[2(2J(target)+1)];    
  89SR2cL with target spin=0, g=[2J(resonance)+1]/2. Thus g=1 for spin 1/2       
  89SR3cL resonance and 2 for spin 3/2 resonance                                 
  89SR  L SN-73.77  1  1/2+                             0                       ?
  89SR cL E$ fictitious level                                                    
  89SR cL $|G{-|g}=(220) meV                                                     
- 89SR  L SN+12.41  1  (1/2)-                           1        0.437     6     
+ 89SR  L SN+12.41  1  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.437 {I6}                                          
  89SR cL $g|G{-n}=20.86 eV {I16}, |G{-|g}=446 meV {I6}                          
- 89SR  L SN+12.91  1  (1/2)-                           1        0.0047    8     
+ 89SR  L SN+12.91  1  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.0047 {I8}                                         
  89SR cL $g|G{-n}=0.0048 eV {I9}, |G{-|g}=(220) meV                             
- 89SR  L SN+13.84  1  1/2+                             0        0.081     7     
+ 89SR  L SN+13.84  1  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.081 {I7}                                          
  89SR cL $g|G{-n}=194.2 eV {I6}, |G{-|g}=81 meV {I7}                            
- 89SR  L SN+18.21  2  (3/2)-                           1        0.0017    8     
+ 89SR  L SN+18.21  2  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.0017 {I8}                                         
  89SR cL $g|G{-n}=0.0017 eV {I8}, |G{-|g}=(280) meV                             
- 89SR  L SN+20.81  2  (1/2)-                           1        0.064     3     
+ 89SR  L SN+20.81  2  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.064 {I3}                                          
  89SR cL $g|G{-n}=0.089 eV {I5}, |G{-|g}=(220) meV                              
- 89SR  L SN+23.61  2  3/2-                             1        0.263     10    
+ 89SR  L SN+23.61  2  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.263 {I10}                                         
  89SR cL $g|G{-n}=132.1 eV {I9}, |G{-|g}=132 meV {I5}                           
- 89SR  L SN+26.98  3  (1/2)-                           1        0.0101    22    
+ 89SR  L SN+26.98  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.0101 {I22}                                        
  89SR cL $g|G{-n}=0.010 eV {I3}, |G{-|g}=(220) meV                              
- 89SR  L SN+29.52  3  3/2-                             1        0.397     13    
+ 89SR  L SN+29.52  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.397 {I13}                                         
  89SR cL $g|G{-n}=137 eV {I1}, |G{-|g}=199 meV {I7}                             
- 89SR  L SN+36.78  4  (1/2)-                           1        0.052     5     
+ 89SR  L SN+36.78  4  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.052 {I5}                                          
  89SR cL $g|G{-n}=0.067 eV {I8}, |G{-|g}=(220) meV                              
- 89SR  L SN+39.07  4  (1/2)-                           1        0.082     6     
+ 89SR  L SN+39.07  4  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.082 {I6}                                          
  89SR cL $g|G{-n}=3.9 eV {I5}, |G{-|g}=84 meV {I6}                              
- 89SR  L SN+40.15  4  (1/2)-                           1        0.068     6     
+ 89SR  L SN+40.15  4  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.068 {I6}                                          
  89SR cL $g|G{-n}=0.099 eV {I12}, |G{-|g}=(220) meV                             
- 89SR  L SN+46.47  5  (1/2)-                           1        0.077     7     
+ 89SR  L SN+46.47  5  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.077 {I7}                                          
  89SR cL $g|G{-n}=0.118 eV {I18}, |G{-|g}=(220) meV                             
- 89SR  L SN+47.95  5  (3/2)-                           1        0.119     9     
+ 89SR  L SN+47.95  5  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.119 {I9}                                          
  89SR cL $g|G{-n}=0.151 eV {I14}, |G{-|g}=(280) meV                             
- 89SR  L SN+48.57  5  1/2+                             0        0.066     8     
+ 89SR  L SN+48.57  5  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.066 {I8}                                          
  89SR cL $g|G{-n}=8.0 eV {I7}, |G{-|g}=66 meV {I8}                              
- 89SR  L SN+53.79  5  (1/2)-                           1        0.105     10    
+ 89SR  L SN+53.79  5  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.105 {I10}                                         
  89SR cL $g|G{-n}=2.2 eV {I6}, |G{-|g}=110 meV {I11}                            
- 89SR  L SN+54.66  6  (3/2)-                           1        0.437     15    
+ 89SR  L SN+54.66  6  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.437 {I15}                                         
  89SR cL $g|G{-n}=38.5 eV {I14}, |G{-|g}=221 meV {I8}                           
- 89SR  L SN+55.95  6  1/2-                             1        0.079     12    
+ 89SR  L SN+55.95  6  1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.079 {I12}                                         
  89SR cL $g|G{-n}=146.3 eV {I2}, |G{-|g}=79 meV {I12}                           
- 89SR  L SN+56.99  6  (3/2)-                           1        0.103     8     
+ 89SR  L SN+56.99  6  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.103 {I8}                                          
  89SR cL $g|G{-n}=0.126 eV {I12}, |G{-|g}=(280) meV                             
- 89SR  L SN+58.90  6  (1/2+)                           (0)      0.023     5     
+ 89SR  L SN+58.90  6  (1/2+)                           (0)                      
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.023 {I5}                                          
  89SR cL $g|G{-n}=2.0 eV {I6}, |G{-|g}=23 meV {I5}                              
- 89SR  L SN+65.48  7  (1/2)-                           1        0.060     7     
+ 89SR  L SN+65.48  7  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.060 {I7}                                          
  89SR cL $g|G{-n}=0.083 eV {I14}, |G{-|g}=(220) meV                             
- 89SR  L SN+73.77  7  (3/2)-                           1        0.078     10    
+ 89SR  L SN+73.77  7  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.078 {I10}                                         
  89SR cL $g|G{-n}=0.09 eV {I1}, |G{-|g}=(280) meV                               
- 89SR  L SN+75.50  8  (3/2)-                           1        0.224     13    
+ 89SR  L SN+75.50  8  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.224 {I13}                                         
  89SR cL $g|G{-n}=0.36 eV {I10}, |G{-|g}=0.30 eV {I13}                          
- 89SR  L SN+76.89  8  (3/2)-                           1        0.098     12    
+ 89SR  L SN+76.89  8  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.098 {I12}                                         
  89SR cL $g|G{-n}=0.120 eV {I18}, |G{-|g}=(280) meV                             
- 89SR  L SN+88.56  9  3/2-                             1        0.197     22    
+ 89SR  L SN+88.56  9  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.197 {I22}                                         
  89SR cL $g|G{-n}=422 eV {I6}, |G{-|g}=99 meV {I11}                             
- 89SR  L SN+91.34  9  1/2+                             0        0.27      3     
+ 89SR  L SN+91.34  9  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.27 {I3}                                           
  89SR cL $g|G{-n}=953 eV {I13}, |G{-|g}=0.27 eV {I3}                            
- 89SR  L SN+93.08  9  (3/2)-                           1        0.111     14    
+ 89SR  L SN+93.08  9  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.111 {I14}                                         
  89SR cL $g|G{-n}=0.140 eV {I21}, |G{-|g}=(280) meV                             
- 89SR  L SN+95.37  10 3/2-                             1        0.45      4     
+ 89SR  L SN+95.37  10 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.45 {I4}                                           
  89SR cL $g|G{-n}=448 eV {I8}, |G{-|g}=227 meV {I20}                            
- 89SR  L SN+101.95 10 (3/2)-                           1        0.100     16    
+ 89SR  L SN+101.95 10 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.100 {I16}                                         
  89SR cL $g|G{-n}=0.120 eV {I24}, |G{-|g}=(280) meV                             
- 89SR  L SN+105.46 10 1/2+                             0        0.31      3     
+ 89SR  L SN+105.46 10 1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.31 {I3}                                           
  89SR cL $g|G{-n}=256 eV {I7}, |G{-|g}=0.31 eV {I3}                             
- 89SR  L SN+107.45 10 (3/2)-                           1        0.114     16    
+ 89SR  L SN+107.45 10 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.114 {I16}                                         
  89SR cL $g|G{-n}=0.140 eV {I24}, |G{-|g}=(280) meV                             
- 89SR  L SN+110.15 11 1/2-                             1        0.15      3     
+ 89SR  L SN+110.15 11 1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.15 {I3}                                           
  89SR cL $g|G{-n}=285 eV {I8}, |G{-|g}=0.15 eV {I3}                             
- 89SR  L SN+115.92 12 (3/2)-                           1        0.118     19    
+ 89SR  L SN+115.92 12 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.118 {I19}                                         
  89SR cL $g|G{-n}=0.15 eV {I3}, |G{-|g}=(280) meV                               
- 89SR  L SN+117.15 12 (1/2)-                           1        0.064     17    
+ 89SR  L SN+117.15 12 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.064 {I17}                                         
  89SR cL $g|G{-n}=0.09 eV {I3}, |G{-|g}=(220) meV                               
- 89SR  L SN+120.10 12 (1/2)-                           1        0.046     16    
+ 89SR  L SN+120.10 12 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.046 {I16}                                         
  89SR cL $g|G{-n}=0.06 eV {I3}, |G{-|g}=(220) meV                               
- 89SR  L SN+122.29 12 3/2-                             1        1.25      8     
+ 89SR  L SN+122.29 12 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=1.25 {I8}                                           
  89SR cL $g|G{-n}=3.111 keV {I23}, |G{-|g}=0.63 eV {I4}                         
- 89SR  L SN+125.95 13 (3/2)-                           1        0.105     19    
+ 89SR  L SN+125.95 13 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.105 {I19}                                         
  89SR cL $g|G{-n}=0.13 eV {I3}, |G{-|g}=(280) meV                               
- 89SR  L SN+126.40 13 (3/2)-                           1        0.141     22    
+ 89SR  L SN+126.40 13 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.141 {I22}                                         
  89SR cL $g|G{-n}=0.19 eV {I4}, |G{-|g}=(280) meV                               
- 89SR  L SN+127.90 13 (3/2)-                           1        0.20      3     
+ 89SR  L SN+127.90 13 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.20 {I3}                                           
  89SR cL $g|G{-n}=0.30 eV {I6}, |G{-|g}=(280) meV                               
- 89SR  L SN+132.85 13 (3/2)-                           1        0.119     23    
+ 89SR  L SN+132.85 13 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.119 {I23}                                         
  89SR cL $g|G{-n}=0.15 eV {I4}, |G{-|g}=(280) meV                               
- 89SR  L SN+137.35 14 (3/2)-                           1        0.099     21    
+ 89SR  L SN+137.35 14 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.099 {I21}                                         
  89SR cL $g|G{-n}=0.12 eV {I3}, |G{-|g}=(280) meV                               
- 89SR  L SN+141.68 14 1/2+                             0        0.08      3     
+ 89SR  L SN+141.68 14 1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.08 {I3}                                           
  89SR cL $g|G{-n}=501 eV {I13}, |G{-|g}=0.08 eV {I3}                            
- 89SR  L SN+147.30 15 (3/2)-                           1        0.161     23    
+ 89SR  L SN+147.30 15 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.161 {I23}                                         
  89SR cL $g|G{-n}=0.23 eV {I4}, |G{-|g}=(280) meV                               
- 89SR  L SN+150.20 15 (3/2)-                           1        0.17      4     
+ 89SR  L SN+150.20 15 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.17 {I4}                                           
  89SR cL $g|G{-n}=43 eV {I7}, |G{-|g}=84 meV {I20}                              
- 89SR  L SN+150.87 15 1/2-                             1        0.70      9     
+ 89SR  L SN+150.87 15 1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.70 {I9}                                           
  89SR cL $g|G{-n}=1.205 keV {I24}, |G{-|g}=0.70 eV {I9}                         
- 89SR  L SN+153.89 15 3/2-                             1        0.17      4     
+ 89SR  L SN+153.89 15 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.17 {I4}                                           
  89SR cL $g|G{-n}=558 eV {I12}, |G{-|g}=85 meV {I21}                            
- 89SR  L SN+156.00 16 (3/2)-                           1        0.142     25    
+ 89SR  L SN+156.00 16 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.142 {I25}                                         
  89SR cL $g|G{-n}=0.19 eV {I4}, |G{-|g}=(280) meV                               
- 89SR  L SN+160.85 16 (3/2)-                           1        0.16      3     
+ 89SR  L SN+160.85 16 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.16 {I3}                                           
  89SR cL $g|G{-n}=0.23 eV {I7}, |G{-|g}=(280) meV                               
- 89SR  L SN+169.85 10 (3/2)-                           1        0.09      3     
+ 89SR  L SN+169.85 10 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.09 {I3}                                           
  89SR cL $g|G{-n}=0.11 eV {I4}, |G{-|g}=(280) meV                               
- 89SR  L SN+170.38 17 (3/2)-                           1        0.51      5     
+ 89SR  L SN+170.38 17 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.51 {I5}                                           
  89SR cL $g|G{-n}=210.0 eV {I3}, |G{-|g}=0.34 eV {I4}                           
- 89SR  L SN+173.38 17 3/2-                             1        0.18      5     
+ 89SR  L SN+173.38 17 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.18 {I5}                                           
  89SR cL $g|G{-n}=663 eV {I5}, |G{-|g}=91 meV {I24}                             
- 89SR  L SN+177.85 18 (3/2)-                           1        0.37      4     
+ 89SR  L SN+177.85 18 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.37 {I4}                                           
  89SR cL $g|G{-n}=6.3 eV {I11}, |G{-|g}=196 meV {I21}                           
- 89SR  L SN+181.06 18 1/2+                             0        0.10      4     
+ 89SR  L SN+181.06 18 1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.10 {I4}                                           
  89SR cL $g|G{-n}=176 eV {I3}, |G{-|g}=0.10 eV {I4}                             
- 89SR  L SN+186.87 19 (1/2)-                           1        0.11      3     
+ 89SR  L SN+186.87 19 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.11 {I3}                                           
  89SR cL $g|G{-n}=4.9 eV {I5}, |G{-|g}=0.11 eV {I4}                             
- 89SR  L SN+187.62 19 (3/2)-                           1        0.38      5     
+ 89SR  L SN+187.62 19 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.38 {I5}                                           
  89SR cL $g|G{-n}=5.4 eV {I5}, |G{-|g}=0.20 eV {I3}                             
- 89SR  L SN+192.85 19 (3/2)-                           1        0.15      3     
+ 89SR  L SN+192.85 19 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.15 {I3}                                           
  89SR cL $g|G{-n}=0.20 eV {I6}, |G{-|g}=(280) meV                               
- 89SR  L SN+194.81 20 1/2+                             0        0.17      5     
+ 89SR  L SN+194.81 20 1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.17 {I5}                                           
  89SR cL $g|G{-n}=47 eV {I3}, |G{-|g}=0.17 eV {I5}                              
- 89SR  L SN+195.23 20 3/2-                             1        0.35      9     
+ 89SR  L SN+195.23 20 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.35 {I9}                                           
  89SR cL $g|G{-n}=2.215 keV {I9}, |G{-|g}=0.17 eV {I4}                          
- 89SR  L SN+200.67 20 1/2-                             1        0.08      3     
+ 89SR  L SN+200.67 20 1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.08 {I3}                                           
  89SR cL $g|G{-n}=425 eV {I5}, |G{-|g}=0.08 eV {I3}                             
- 89SR  L SN+202.53 20 (1/2)-                           1        0.080     23    
+ 89SR  L SN+202.53 20 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.080 {I23}                                         
  89SR cL $g|G{-n}=16 eV {I2}, |G{-|g}=81 meV {I23}                              
- 89SR  L SN+204.21 20 3/2-                             1        0.48      4     
+ 89SR  L SN+204.21 20 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.48 {I4}                                           
  89SR cL $g|G{-n}=151 eV {I3}, |G{-|g}=240 meV {I22}                            
- 89SR  L SN+212.13 21 (3/2)-                           1        0.22      3     
+ 89SR  L SN+212.13 21 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.22 {I3}                                           
  89SR cL $g|G{-n}=0.37 eV {I8}, |G{-|g}=(280) meV                               
- 89SR  L SN+214.29 21 3/2-                             1        0.38      5     
+ 89SR  L SN+214.29 21 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.38 {I5}                                           
  89SR cL $g|G{-n}=1.000 keV {I6}, |G{-|g}=191 meV {I24}                         
- 89SR  L SN+224.76 23 (3/2)-                           1        0.28      4     
+ 89SR  L SN+224.76 23 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.28 {I4}                                           
  89SR cL $g|G{-n}=3.8 eV {I5}, |G{-|g}=153 meV {I14}                            
- 89SR  L SN+225.19 23 (1/2)-                           1        0.06      3     
+ 89SR  L SN+225.19 23 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.06 {I3}                                           
  89SR cL $g|G{-n}=8.5 eV {I8}, |G{-|g}=58 meV {I26}                             
- 89SR  L SN+227.69 23 1/2-                             1        0.42      5     
+ 89SR  L SN+227.69 23 1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.42 {I5}                                           
  89SR cL $g|G{-n}=365 eV {I7}, |G{-|g}=0.42 eV {I6}                             
- 89SR  L SN+228.29 23 3/2-                             1        0.19      7     
+ 89SR  L SN+228.29 23 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.19 {I7}                                           
  89SR cL $g|G{-n}=1.885 keV {I10}, |G{-|g}=0.09 eV {I3}                         
- 89SR  L SN+230.20 23 1/2+                             0        0.42      7     
+ 89SR  L SN+230.20 23 1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.42 {I7}                                           
  89SR cL $g|G{-n}=1.452 keV {I10}, |G{-|g}=0.42 eV {I7}                         
- 89SR  L SN+232.93 23 (1/2)-                           1        0.13      3     
+ 89SR  L SN+232.93 23 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.13 {I3}                                           
  89SR cL $g|G{-n}=0.9 eV {I5}, |G{-|g}=0.15 eV {I3}                             
- 89SR  L SN+235.76 24 (1/2)-                           1        0.056     23    
+ 89SR  L SN+235.76 24 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.056 {I23}                                         
  89SR cL $g|G{-n}=15.7 eV {I11}, |G{-|g}=56 meV {I23}                           
- 89SR  L SN+241.08 24 (1/2)-                           1        0.12      3     
+ 89SR  L SN+241.08 24 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.12 {I3}                                           
  89SR cL $g|G{-n}=10.2 eV {I9}, |G{-|g}=0.12 eV {I3}                            
- 89SR  L SN+245.11 25 (1/2)-                           1        0.27      4     
+ 89SR  L SN+245.11 25 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.27 {I4}                                           
  89SR cL $g|G{-n}=9.3 eV {I15}, |G{-|g}=0.28 eV {I5}                            
- 89SR  L SN+246.06 25 (1/2)-                           1        0.12      4     
+ 89SR  L SN+246.06 25 (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.12 {I4}                                           
  89SR cL $g|G{-n}=10.9 eV {I19}, |G{-|g}=0.13 eV {I4}                           
- 89SR  L SN+247.03 25 3/2-                             1        1.14      9     
+ 89SR  L SN+247.03 25 3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=1.14 {I9}                                           
  89SR cL $g|G{-n}=3.620 keV {I11}, |G{-|g}=0.52 eV {I5}                         
- 89SR  L SN+252.02 25 (3/2)-                           1        0.15      3     
+ 89SR  L SN+252.02 25 (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.15 {I3}                                           
  89SR cL $g|G{-n}=0.20 eV {I5}, |G{-|g}=(280) meV                               
- 89SR  L SN+256.2  3  (1/2)-                           1        0.19      4     
+ 89SR  L SN+256.2  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.19 {I4}                                           
  89SR cL $g|G{-n}=29.0 eV {I15}, |G{-|g}=0.19 eV {I4}                           
- 89SR  L SN+258.7  3  1/2+                             0        0.34      9     
+ 89SR  L SN+258.7  3  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.34 {I9}                                           
  89SR cL $g|G{-n}=476 eV {I5}, |G{-|g}=0.34 eV {I9}                             
- 89SR  L SN+259.0  3  3/2-                             1        0.63      9     
+ 89SR  L SN+259.0  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.63 {I9}                                           
  89SR cL $g|G{-n}=48.1 eV {I21}, |G{-|g}=0.32 eV {I4}                           
- 89SR  L SN+265.1  3  1/2+                             0        0.10      3     
+ 89SR  L SN+265.1  3  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.10 {I3}                                           
  89SR cL $g|G{-n}=154 eV {I3}, |G{-|g}=0.10 eV {I3}                             
- 89SR  L SN+266.5  3  3/2+                             2        0.24      7     
+ 89SR  L SN+266.5  3  3/2+                             2                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.24 {I7}                                           
  89SR cL $g|G{-n}=51 eV {I2}, |G{-|g}=0.12 eV {I4}                              
- 89SR  L SN+268.0  3  (1/2)-                           1        0.07      3     
+ 89SR  L SN+268.0  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.07 {I3}                                           
  89SR cL $g|G{-n}=7 eV {I2}, |G{-|g}=0.067 eV {I33}                             
- 89SR  L SN+270.6  3  (3/2)-                           1        0.14      3     
+ 89SR  L SN+270.6  3  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.14 {I3}                                           
  89SR cL $g|G{-n}=0.19 eV {I5}, |G{-|g}=(280) meV                               
- 89SR  L SN+277.6  3  (1/2)-                           1        0.57      6     
+ 89SR  L SN+277.6  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.57 {I6}                                           
  89SR cL $g|G{-n}=7.1 eV {I15}, |G{-|g}=0.62 eV {I7}                            
- 89SR  L SN+278.8  3  3/2-                             1        0.26      5     
+ 89SR  L SN+278.8  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.26 {I5}                                           
  89SR cL $g|G{-n}=72 eV {I3}, |G{-|g}=128 meV {I24}                             
- 89SR  L SN+281.6  3  (3/2)-                           1        0.32      8     
+ 89SR  L SN+281.6  3  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.32 {I8}                                           
  89SR cL $g|G{-n}=0.8 eV {I3}, |G{-|g}=0.28 eV {I8}                             
- 89SR  L SN+287.5  3  (3/2)-                           1        1.24      22    
+ 89SR  L SN+287.5  3  (3/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=1.24 {I22}                                          
  89SR cL $g|G{-n}=15 eV {I7}, |G{-|g}=0.68 eV {I13}                             
- 89SR  L SN+289.5  3  3/2-                             1        1.44      19    
+ 89SR  L SN+289.5  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=1.44 {I19}                                          
  89SR cL $g|G{-n}=24.93 keV {I3}, |G{-|g}=0.72 eV {I10}                         
- 89SR  L SN+297.8  3  (1/2)-                           1        0.07      3     
+ 89SR  L SN+297.8  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.07 {I3}                                           
  89SR cL $g|G{-n}=11.8 eV {I18}, |G{-|g}=0.07 eV {I3}                           
- 89SR  L SN+298.0  3  (1/2)-                           1        0.054     21    
+ 89SR  L SN+298.0  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.054 {I21}                                         
  89SR cL $g|G{-n}=12.5 eV {I17}, |G{-|g}=54 meV {I21}                           
- 89SR  L SN+302.1  3  1/2+                             0        0.30      7     
+ 89SR  L SN+302.1  3  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.30 {I7}                                           
  89SR cL $g|G{-n}=233 eV {I4}, |G{-|g}=0.30 eV {I7}                             
- 89SR  L SN+303.0  3  3/2-                             1        0.96      12    
+ 89SR  L SN+303.0  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.96 {I12}                                          
  89SR cL $g|G{-n}=2.517 keV {I9}, |G{-|g}=0.48 eV {I6}                          
- 89SR  L SN+308.1  3  (1/2)-                           1        0.07      3     
+ 89SR  L SN+308.1  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.07 {I3}                                           
  89SR cL $g|G{-n}=96.5 eV {I25}, |G{-|g}=0.07 eV {I3}                           
- 89SR  L SN+311.0  3  (1/2)-                           1        0.27      5     
+ 89SR  L SN+311.0  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.27 {I5}                                           
  89SR cL $g|G{-n}=5.8 eV {I12}, |G{-|g}=0.29 meV {I5}                           
- 89SR  L SN+318.8  3  1/2+                             0        0.18      4     
+ 89SR  L SN+318.8  3  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.18 {I4}                                           
  89SR cL $g|G{-n}=21.2 eV {I16}, |G{-|g}=0.18 eV {I4}                           
- 89SR  L SN+322.7  3  1/2-                             1        0.18      4     
+ 89SR  L SN+322.7  3  1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.18 {I4}                                           
  89SR cL $g|G{-n}=184 eV {I5}, |G{-|g}=0.18 meV {I4}                            
- 89SR  L SN+325.3  3  3/2-                             1        1.14      19    
+ 89SR  L SN+325.3  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=1.14 {I19}                                          
  89SR cL $g|G{-n}=22.082 keV {I29}, |G{-|g}=0.57 eV {I10}                       
- 89SR  L SN+329.4  3  3/2+                             2        0.05      3     
+ 89SR  L SN+329.4  3  3/2+                             2                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.05 {I3}                                           
  89SR cL $g|G{-n}=211 eV {I6}, |G{-|g}=27 meV {I6}                              
- 89SR  L SN+330.0  3  (1/2)-                           1        0.029     18    
+ 89SR  L SN+330.0  3  (1/2)-                           1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.029 {I18}                                         
  89SR cL $g|G{-n}=23.4 eV {I30}, |G{-|g}=29 meV {I18}                           
- 89SR  L SN+334.3  3  1/2-                             1        0.09      3     
+ 89SR  L SN+334.3  3  1/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.09 {I3}                                           
  89SR cL $g|G{-n}=90 eV {I3}, |G{-|g}=0.09 eV {I3}                              
- 89SR  L SN+340.1  3  (1/2+)                           (0)      0.10      4     
+ 89SR  L SN+340.1  3  (1/2+)                           (0)                      
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.10 {I4}                                           
  89SR cL $g|G{-n}=3.2 eV {I12}, |G{-|g}=0.10 eV {I5}                            
- 89SR  L SN+344.3  3  3/2-                             1        0.18      7     
+ 89SR  L SN+344.3  3  3/2-                             1                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.18 {I7}                                           
  89SR cL $g|G{-n}=4.053 keV {I12}, |G{-|g}=0.09 eV {I3}                         
- 89SR  L SN+347.3  4  1/2+                             0        0.064     23    
+ 89SR  L SN+347.3  4  1/2+                             0                        
+ 89SR cL $g|G{-n}|G{-|g}/|G=0.064 {I23}                                         
  89SR cL $g|G{-n}=202 eV {I4}, |G{-|g}=64 meV {I23}                             
  89SR  L SN+350.9  4  1/2-                             1                        
  89SR cL $g|G{-n}=47.7 eV {I25}                                                 
