@@ -3,7 +3,7 @@
 132XE2 H CIT=NDS 104, 497 (2005)$CUT=10-Feb-2005$                               
 132XE  Q -2122.7   208936.65 229125.2  7 -2710.1 9     2012WA38                 
 132XE cQ $Note: Current evaluation has used the following Q record              
-132XE cQ -2124.6   21 {I8936}.5922 {I9125}.1 {I6} -2713.3 {I20}    2003Au03     
+132XE2cQ -2124.6   21 {I8936}.5922 {I9125}.1 {I6} -2713.3 {I20}    2003Au03     
 132XE c  Hyperfine structure, isotope-shift measurements:                       
 132XE2c  2001Br28, 1999Da22 (also 2000Da33), 1993Wa26, 1989Pl03, 1989Bo03,      
 132XE2c  1988Ge05, 1987Al25, 1981Ge06, 1981Bo07, 1978Hu04, 1974Fi15             
@@ -1367,12 +1367,14 @@
 132XE2 H CIT=NDS 104, 497 (2005)$CUT=10-Feb-2005$                               
 132XE c  1979Al14: E=25.4 MeV, enriched target, measured |s(|q); DWBA analysis, 
 132XE2c  organic scintillation detectors, time-of-flight method                 
-132XE CL S$LABEL=ENHANCEMENT FACTOR                                             
-132XE  L 0.0           0+                              0         1.93           
+132XE  L 0.0           0+                              0                        
+132XE cL $ENHANCEMENT=1.93                                                      
 132XE cL $d|s/d|w=255 |mb/sr (0|')                                              
-132XE  L 1850      80 0+&2+                            0+2       0.65,0.77      
+132XE  L 1850      80 0+&2+                            0+2                      
+132XE cL $ENHANCEMENT=0.65,0.77                                                 
 132XE cL $d|s/d|w=98 |mb/sr (0|') for J=0; 23 |mb/sr (14|') for J=2             
-132XE  L 2490      50 0+&2+                            0+2       0.39,1.01      
+132XE  L 2490      50 0+&2+                            0+2                      
+132XE cL $ENHANCEMENT=0.39,1.01                                                 
 132XE cL $d|s/d|w=62 |mb/sr (0|') for J=0; 40 |mb/sr (14|') for J=2             
                                                                                 
 132XE    130TE(A,2NG)                  1986LI23,1983BA64,1971KE1305NDS    200504
