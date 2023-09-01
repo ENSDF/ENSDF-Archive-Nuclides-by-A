@@ -4,7 +4,7 @@
 110RU DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110RU  Q 2758      207406    1313079   13-6355   13    2012WA38                 
 110RU cQ $Note: Current evaluation has used the following Q record              
-110RU cQ 2774      20 {I7406}   12 {I13079}  13 -6350  {I13}    2011AuZZ        
+110RU2cQ 2774      20 {I7406}   12 {I13079}  13 -6350  {I13}    2011AuZZ        
 110RU  XA110TC B- DECAY                                                         
 110RU  XB252CF SF DECAY                                                         
 110RU  XC248CM SF DECAY                                                         
@@ -882,7 +882,6 @@
 110RU CL BAND(F)$ Band based on 6- at 2242.9 keV                                
 110RU CL BAND(I)$ Band based on (5-) at 2145.3 keV                              
 110RU CL BAND(H)$ Band based on (4-) at 2016.3 keV                              
-110RU CG MR$LABEL=RI                                                            
 110RU cG E,RI$From 2009Zh24 and 2009Lu18. I|g normalized to the strongest branch
 110RU2cG from each level                                                        
 110RU cG MR$Relative intensities from 1995Lu10, normalized to I|g(240.8|g)=100  
@@ -913,36 +912,49 @@
 110RU cL MOMM1$+0.88 {I14}, from g-factor=+0.44 {I7} measured using             
 110RU2cL time-integral perturbed angular correlation technique (T{-1/2}=0.30 ns 
 110RU3cL 2 from 1980ChZM, {+254}Cf decay) in 2005Sm08 and 2004Sm04              
-110RU  G 240.8       100        E2       100                                    
+110RU  G 240.8       100        E2                                              
+110RU cG $I|g=100                                                               
 110RU cG M$A{-2}=0.229 {I101}, A{-4}=0.195 {I153} from |g(|q) in 1972Wi15;      
 110RU2cG |a(K)exp/|a(L)exp|?4.0 in 1970Wa05                                     
 110RU  L 612.7      7 2+                                                    B   
-110RU  G 371.9       100                 14                                     
-110RU  G 612.7       81.9    10          12                                     
+110RU  G 371.9       100                                                        
+110RU cG $I|g=14                                                                
+110RU  G 612.7       81.9    10                                                 
+110RU cG $I|g=12                                                                
 110RU  L 663.4      84+                15.4 PS   17                         A   
 110RU cL T$From 2001Kr13, using differential recoil distance method. Others:    
 110RU3cL 13.4 ps 10 (1986Ma22). However, this is a combined value for           
 110RU4cL {+108}Ru and {+110}Ru since the 4+ to 2+ transitions for both isotopes 
 110RU5cL can not be resolved                                                    
-110RU  G 422.6       100                 74                                     
+110RU  G 422.6       100                                                        
+110RU cG $I|g=74                                                                
 110RU  L 859.9      73+                                                     C   
-110RU  G 196.5       1.5     2           0.5                                    
-110RU  G 247.3       20.6    3           6                                      
-110RU  G 619.1       100                 25                                     
+110RU  G 196.5       1.5     2                                                  
+110RU cG $I|g=0.5                                                               
+110RU  G 247.3       20.6    3                                                  
+110RU cG $I|g=6                                                                 
+110RU  G 619.1       100                                                        
+110RU cG $I|g=25                                                                
 110RU  L 1084.5     84+                                                     B   
 110RU  G 224.5       2.7     2                                                  
-110RU  G 421.0       50.6    15          4                                      
-110RU  G 471.7       100                 12                                     
-110RU  G 843.6       15.9    10          3                                      
+110RU  G 421.0       50.6    15                                                 
+110RU cG $I|g=4                                                                 
+110RU  G 471.7       100                                                        
+110RU cG $I|g=12                                                                
+110RU  G 843.6       15.9    10                                                 
+110RU cG $I|g=3                                                                 
 110RU  L 1137.2    120+                                                         
 110RU  G 896.4       100                                                        
 110RU  L 1239.2     96+                2.4 PS    10                         A   
 110RU cL T$From 2001Kr13, using differential recoil distance method             
-110RU  G 575.7       100                 44                                     
+110RU  G 575.7       100                                                        
+110RU cG $I|g=44                                                                
 110RU  L 1375.5     85+                                                     C   
 110RU  G 291.0       3.6     2                                                  
-110RU  G 515.5       100                 23                                     
-110RU  G 711.9       20.3    6           4                                      
+110RU  G 515.5       100                                                        
+110RU cG $I|g=23                                                                
+110RU  G 711.9       20.3    6                                                  
+110RU cG $I|g=4                                                                 
 110RU  L 1396.9     72+                                                         
 110RU  G 259.6                                                                 ?
 110RU  G 537.2       33.3    27                                                 
@@ -961,9 +973,12 @@
 110RU  G 1415.4      88      4                                                  
 110RU  L 1684.3     96+                                                     B   
 110RU  G 308.7       7.7     4                                                  
-110RU  G 445.2       11.1    7           0.8                                    
-110RU  G 599.8       100                 10                                     
-110RU  G 1021.0      23      4           2                                      
+110RU  G 445.2       11.1    7                                                  
+110RU cG $I|g=0.8                                                               
+110RU  G 599.8       100                                                        
+110RU cG $I|g=10                                                                
+110RU  G 1021.0      23      4                                                  
+110RU cG $I|g=2                                                                 
 110RU  L 1820.5     8(2+,3+)                                                    
 110RU  G 164.5       31      2                                                  
 110RU  G 423.5       100                                                        
@@ -974,14 +989,16 @@
 110RU  G 776.4       12.5    8                                                  
 110RU  G 1000.9      12.5    11                                                 
 110RU  L 1944.5    10 8+                                                    A   
-110RU  G 705.3       100                 16                                     
+110RU  G 705.3       100                                                        
+110RU cG $I|g=16                                                                
 110RU  L 2016.3     8(4-)                                                   H   
 110RU  G 398.0       22.5    LT                                                 
 110RU  G 931.8       27      4                                                  
 110RU  G 1156.4      100                                                        
 110RU  G 1353.0      29      3                                                  
 110RU  L 2020.9    10 7+                                                    C   
-110RU  G 645.5       100                 8                                      
+110RU  G 645.5       100                                                        
+110RU cG $I|g=8                                                                 
 110RU  G 781.7       7.4     7                                                  
 110RU  L 2042.4    13                                                           
 110RU  G 221.9       100                                                        
@@ -997,7 +1014,8 @@
 110RU  G 1481.9      100                                                        
 110RU  L 2242.9     9 6-                                                    F   
 110RU  G 226.5       21.5    11                                                 
-110RU  G 867.5       100       D         9                                      
+110RU  G 867.5       100       D                                                
+110RU cG $I|g=9                                                                 
 110RU cG M$From 2009Lu18:(867.5|g)(515.5|g)(|q): A{-2}=-0.052 {I14},            
 110RU2cG A{-4}=-0.002 {I21}. In 2009Lu01, A{-4} = +0.002 {I21} is quoted.       
 110RU3cG The theoretical values for a pure dipole                               
@@ -1015,11 +1033,13 @@
 110RU  G 1088.8      41      13                                                 
 110RU  L 2397.0    118+                                                     B   
 110RU  G 452.5       12.9    19                                                 
-110RU  G 712.7       100                 4                                      
+110RU  G 712.7       100                                                        
+110RU cG $I|g=4                                                                 
 110RU  L 2426.5    10 7-                                                    G   
 110RU  G 183.6       6.0     20                                                 
 110RU  G 742.3       20      3                                                  
-110RU  G 1187.2      100       D         7                                      
+110RU  G 1187.2      100       D                                                
+110RU cG $I|g=7                                                                 
 110RU cG M$From 2009Lu18: (1187.2|g)(575.5|g)(|q): A{-2}=-0.086 {I11},          
 110RU2cG A{-4}=+0.010 {I17}. The theoretical values for a pure dipole           
 110RU5cG transition are: A{-2}=-0.071, A{-4}=0; and for a pure quadrupole       
@@ -1035,17 +1055,20 @@
 110RU  G 394.5       100                                                        
 110RU  G 616.5       38.1    13                                                 
 110RU  L 2759.6    11 10+                                                   A   
-110RU  G 815.0       100                 6                                      
+110RU  G 815.0       100                                                        
+110RU cG $I|g=6                                                                 
 110RU  L 2764.7    10(8-)                                                   H   
 110RU  G 247.9       34      3                                                  
 110RU  G 436.7        100                                                       
 110RU  G 820.2       12.5    21                                                 
 110RU  L 2777.0    12 9+                                                    C   
-110RU  G 756.0       100                 2                                      
+110RU  G 756.0       100                                                        
+110RU cG $I|g=2                                                                 
 110RU  L 2892.8    10(9-)                                                   G   
 110RU  G 255.4       15.2    11                                                 
 110RU  G 466.3       47.1    18                                                 
-110RU  G 948.2       100                 4                                      
+110RU  G 948.2       100                                                        
+110RU cG $I|g=4                                                                 
 110RU  L 3041.4    10(9-)                                                   I   
 110RU  G 276.8       5.8     13                                                 
 110RU  G 524.7       41      4                                                  
@@ -1072,13 +1095,15 @@
 110RU  L 3627.2    16 11+                                                   C   
 110RU  G 850.2       100                                                        
 110RU  L 3647.2    14 12+                                                   A   
-110RU  G 887.6       100                 2                                      
+110RU  G 887.6       100                                                        
+110RU cG $I|g=2                                                                 
 110RU  L 3689.9    11(11-)                                                  I   
 110RU  G 352.8       8.6     23                                                 
 110RU  G 648.5       100                                                        
 110RU  G 930.3       37      9                                                  
 110RU  L 3700.1    13(12+)                                                      
-110RU  G 940.5       100                 2                                      
+110RU  G 940.5       100                                                        
+110RU cG $I|g=2                                                                 
 110RU  L 3719.1    12(12+)                                                  E   
 110RU  G 464.9       2.9     LE                                                 
 110RU  G 525.7       100                                                        
@@ -1098,7 +1123,8 @@
 110RU  G 710.2       100                                                        
 110RU  L 4351.0    14 14+                                                   A   
 110RU  G 650.9       14.0    4                                                  
-110RU  G 703.9       100                 1                                      
+110RU  G 703.9       100                                                        
+110RU cG $I|g=1                                                                 
 110RU  L 4370.6    13(14+)                                                  E   
 110RU  G 651.5       100                                                        
 110RU  G 670.4       1.8     LE                                                 
@@ -1116,7 +1142,8 @@
 110RU  L 5143.1    17(16+)                                                  E   
 110RU  G 772.5       100                                                        
 110RU  L 5150.7    18 16+                                                   A   
-110RU  G 799.7       100                 0.7                                    
+110RU  G 799.7       100                                                        
+110RU cG $I|g=0.7                                                               
 110RU  L 5302.5    18(15-)                                                  I   
 110RU  G 856.2       100                                                        
 110RU  L 5412.8    17(16-)                                                  F   
