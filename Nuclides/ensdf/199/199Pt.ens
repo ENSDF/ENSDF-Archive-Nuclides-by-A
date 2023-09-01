@@ -2,7 +2,7 @@
 199PT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199PT  Q 1704.6    225556.0  5 8.86E3  SY-3.0E2  6     2012WA38                 
 199PT cQ $Note: Current evaluation has used the following Q record              
-199PT cQ $ 1703     3  {I5556}.0 {I5}  8860   syst -1.3e{++}250    2003Au03     
+199PT2cQ $ 1703     3  {I5556}.0 {I5}  8860   syst -1.3e{++}250    2003Au03     
 199PT cQ $|D(S(p))=200 (syst,2003Au03)                                          
 199PT c  1985Ma50: L1 subshell fluorescence yield, Coster Kronig yield          
 199PT2c  determined                                                             
@@ -278,7 +278,6 @@
 199PT2D  1981He03 (E=0.5-1.3 MEV), 1981Ga03 (E=475 KEV), 1976Sc16 (E=14.6 MEV), 
 199PT3D  1975Ve11 (E=THERMAL AND RES), 1960Bi04 (E=KEV REGION, 1953Hu86 (E=fast)
 199PT cG E(A)$From level energy difference (evaluator)                          
-199PT CG RI$LABEL=IG/EG{+5}                                                     
 199PT cL E$Observed at both resonances, unless otherwise noted                  
 199PT cL J$From 1983Ca04 based on the following criterion for reduced           
 199PT2cL gamma-ray intensities: 1/2-,3/2- if I(reduced) at 2 keV>100 and        
@@ -320,32 +319,54 @@
 199PT cL E$5558.0, S(n)=5556.0 {I5} (2003Au03)                                  
 199PT cL J$at 2 keV, s-wave capture predominates (capturing state               
 199PT2cL J|p=1/2+)                                                              
-199PT  G 4597.4    4  190    25                                                 
-199PT  G 4620.2    4  301    25                                                 
-199PT  G 4648.6    5   99    22                                                 
-199PT  G 4670.2    7  83     18                                                 
-199PT  G 5083.5    4  362    21                                                 
-199PT  G 5174.6    3  375    20                                                 
-199PT  G 5425.6    3  173    13                                                 
-199PT  G 5470.0    3  676    30                                                 
-199PT  G 5516.1    3  205    15                                                 
-199PT  G 5522.6    4  100    5                                                  
+199PT  G 4597.4    4                                                            
+199PT cG $I|g/E|g{+5}=190 {I25}                                                 
+199PT  G 4620.2    4                                                            
+199PT cG $I|g/E|g{+5}=301 {I25}                                                 
+199PT  G 4648.6    5                                                            
+199PT cG $I|g/E|g{+5}=99 {I22}                                                  
+199PT  G 4670.2    7                                                            
+199PT cG $I|g/E|g{+5}=83 {I18}                                                  
+199PT  G 5083.5    4                                                            
+199PT cG $I|g/E|g{+5}=362 {I21}                                                 
+199PT  G 5174.6    3                                                            
+199PT cG $I|g/E|g{+5}=375 {I20}                                                 
+199PT  G 5425.6    3                                                            
+199PT cG $I|g/E|g{+5}=173 {I13}                                                 
+199PT  G 5470.0    3                                                            
+199PT cG $I|g/E|g{+5}=676 {I30}                                                 
+199PT  G 5516.1    3                                                            
+199PT cG $I|g/E|g{+5}=205 {I15}                                                 
+199PT  G 5522.6    4                                                            
+199PT cG $I|g/E|g{+5}=100 {I5}                                                  
 199PT  L SN+24         (1/2,3/2-)                                              S
 199PT cL E$5580.0, S(n)=5556.0 {I5} (2003Au03). 1983Ca04 give S(n)=5556.1 {I5}  
 199PT cL J$at 24 keV, both s-wave and p-wave captures contribute, but the latter
 199PT2cL contributing more strongly (capturing states J|p=1/2-,3/2- and 1/2+)   
-199PT  G 4619         146    37                                             A   
-199PT  G 4642         200    40                                             A   
-199PT  G 4671         185    37                                             A   
-199PT  G 4692         125    AP                                             A   
-199PT  G 4933         103    29                                             A   
-199PT  G 5105         129    26                                             A   
-199PT  G 5197         287    26                                             A   
-199PT  G 5448         236    20                                             A   
-199PT  G 5492         277    20                                             A   
-199PT  G 5538         142    18                                             A   
-199PT  G 5545.6       100                                                       
-199PT  G 5580         85     22                                             A  ?
+199PT  G 4619                                                               A   
+199PT cG $I|g/E|g{+5}=146 {I37}                                                 
+199PT  G 4642                                                               A   
+199PT cG $I|g/E|g{+5}=200 {I40}                                                 
+199PT  G 4671                                                               A   
+199PT cG $I|g/E|g{+5}=185 {I37}                                                 
+199PT  G 4692                                                               A   
+199PT cG $I|g/E|g{+5}=125 {IAP}                                                 
+199PT  G 4933                                                               A   
+199PT cG $I|g/E|g{+5}=103 {I29}                                                 
+199PT  G 5105                                                               A   
+199PT cG $I|g/E|g{+5}=129 {I26}                                                 
+199PT  G 5197                                                               A   
+199PT cG $I|g/E|g{+5}=287 {I26}                                                 
+199PT  G 5448                                                               A   
+199PT cG $I|g/E|g{+5}=236 {I20}                                                 
+199PT  G 5492                                                               A   
+199PT cG $I|g/E|g{+5}=277 {I20}                                                 
+199PT  G 5538                                                               A   
+199PT cG $I|g/E|g{+5}=142 {I18}                                                 
+199PT  G 5545.6                                                                 
+199PT cG $I|g/E|g{+5}=100                                                       
+199PT  G 5580                                                               A  ?
+199PT cG $I|g/E|g{+5}=85 {I22}                                                  
                                                                                 
 199PT    198PT(POL D,P),(D,P)          1990BU26,1965MU05,1980ATZZ07NDS    200703
 199PT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
