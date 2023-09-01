@@ -1571,30 +1571,39 @@
  52CR2c  |= 213 liquid scintillators of thickness 2.5 cm or 3.8 cm mounted      
  52CR3c  on 12.7 cm photomultipliers, flight path of 4 m.                       
  52CR c  All data are from 1975Bo14, except as noted.                           
- 52CR CL S$LABEL=|s                                                             
  52CR cL S         Cross section (|mb/sr c.m.) at |q=0|' for L=0,               
  52CR2cL at |q=20|' for L=2. From 1975Bo14.                                     
  52CR cL L         From DWBA analysis, 1975Bo14, except as noted.               
  52CR cL E(D)      Pair of close-lying levels, unresolved in energy spectra     
  52CR2cL but contributions separated in DWBA fits due to different              
  52CR3cL angular distributions.                                                 
- 52CR  L 0.0                                            0       410       30    
- 52CR  L 1400      30                                   2        54       7     
- 52CR  L 3700      50                                  (2)       30       7     
- 52CR  L 4710      30                                   2        70       10    
- 52CR  L 5650      20                                   0       133       15    
+ 52CR  L 0.0                                            0                       
+ 52CR cL $|s=410 {I30}                                                          
+ 52CR  L 1400      30                                   2                       
+ 52CR cL $|s=54 {I7}                                                            
+ 52CR  L 3700      50                                  (2)                      
+ 52CR cL $|s=30 {I7}                                                            
+ 52CR  L 4710      30                                   2                       
+ 52CR cL $|s=70 {I10}                                                           
+ 52CR  L 5650      20                                   0                       
+ 52CR cL $|s=133 {I15}                                                          
  52CR cL           E: Doublet. |s consistent with composite of 5600 and 5755    
  52CR2cL 0+ levels.                                                             
- 52CR  L 6100      30                                   0        38       4     
- 52CR  L 6670      20                                   0        47       7     
+ 52CR  L 6100      30                                   0                       
+ 52CR cL $|s=38 {I4}                                                            
+ 52CR  L 6670      20                                   0                       
+ 52CR cL $|s=47 {I7}                                                            
  52CR  L 7450      50                                   0+2                 D   
  52CR  L 7930      50                                   0                       
  52CR cL           E: Seen only by 1975Al05. Probably 7450+8710.                
  52CR cL L         from 1975Al05, |q=0|'.                                       
- 52CR  L 8710      50                                   0+2      96       5 D   
- 52CR  L 9580      20                                   0        67       7     
+ 52CR  L 8710      50                                   0+2                 D   
+ 52CR cL $|s=96 {I5}                                                            
+ 52CR  L 9580      20                                   0                       
+ 52CR cL $|s=67 {I7}                                                            
  52CR  L 9870      50                                                           
- 52CR  L 11280     20                                            86       7     
+ 52CR  L 11280     20                                                           
+ 52CR cL $|s=86 {I7}                                                            
  52CR2 L ISPIN=3                                                                
  52CR cL S         |q at 35|'.                                                  
  52CR cL           E: Identified as unresolved triplet of IAS of the three      
@@ -1602,14 +1611,17 @@
  52CR3cL Angular distribution can be well fit by L=2+4 (can also be             
  52CR4cL fit with L=3, but existence of an additional state with                
  52CR5cL J|p=3- seems unlikely).                                                
- 52CR  L 13420     10                                   0       230       20    
+ 52CR  L 13420     10                                   0                       
+ 52CR cL $|s=230 {I20}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2170 keV)?                         
- 52CR  L 13630     10                                   0       220       20    
+ 52CR  L 13630     10                                   0                       
+ 52CR cL $|s=220 {I20}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2390 keV)?                         
  52CR  L 13950     50                                                           
- 52CR  L 14110     20                                   2       102       15    
+ 52CR  L 14110     20                                   2                       
+ 52CR cL $|s=102 {I15}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2880 keV)?                         
                                                                                 
@@ -1681,26 +1693,43 @@
  52CR cL E(A)      From 1971Ca19.                                               
  52CR cL L         Deduced by 1968Ch20 by comparison of |s(|q) with             
  52CR2cL those for states of known J|p in {+52}Cr, {+54}Cr, {+56}Cr.            
- 52CR CL S$LABEL=DS/DW                                                          
  52CR cL S$arbitrary units.                                                     
- 52CR  L 0.0                                            0        550            
- 52CR  L 1442      20                                   2          7            
- 52CR  L 2660      10                                   0        646        A   
- 52CR  L 2974      20                                              6            
- 52CR  L 3175      15                                   2        117            
- 52CR  L 3781      20                                   2         15            
- 52CR  L 3957      20                                              4            
- 52CR  L 4572      20                                  (3,4)      11            
- 52CR  L 4745      10                                   0        150        A   
- 52CR  L 5423      15                                  (2)        97            
- 52CR  L 5443      20                                             14            
- 52CR  L 5600      15                                   0         43            
- 52CR  L 5755      15                                   0         82            
- 52CR  L 5869      20                                  (2)         8            
- 52CR  L 5973      15                                  (2)        49            
- 52CR  L 6028      20                                             22            
- 52CR  L 6069      20                                             12            
- 52CR  L 6154      20                                   2         44            
+ 52CR  L 0.0                                            0                       
+ 52CR cL $d|s/d|W=550                                                           
+ 52CR  L 1442      20                                   2                       
+ 52CR cL $d|s/d|W=7                                                             
+ 52CR  L 2660      10                                   0                   A   
+ 52CR cL $d|s/d|W=646                                                           
+ 52CR  L 2974      20                                                           
+ 52CR cL $d|s/d|W=6                                                             
+ 52CR  L 3175      15                                   2                       
+ 52CR cL $d|s/d|W=117                                                           
+ 52CR  L 3781      20                                   2                       
+ 52CR cL $d|s/d|W=15                                                            
+ 52CR  L 3957      20                                                           
+ 52CR cL $d|s/d|W=4                                                             
+ 52CR  L 4572      20                                  (3,4)                    
+ 52CR cL $d|s/d|W=11                                                            
+ 52CR  L 4745      10                                   0                   A   
+ 52CR cL $d|s/d|W=150                                                           
+ 52CR  L 5423      15                                  (2)                      
+ 52CR cL $d|s/d|W=97                                                            
+ 52CR  L 5443      20                                                           
+ 52CR cL $d|s/d|W=14                                                            
+ 52CR  L 5600      15                                   0                       
+ 52CR cL $d|s/d|W=43                                                            
+ 52CR  L 5755      15                                   0                       
+ 52CR cL $d|s/d|W=82                                                            
+ 52CR  L 5869      20                                  (2)                      
+ 52CR cL $d|s/d|W=8                                                             
+ 52CR  L 5973      15                                  (2)                      
+ 52CR cL $d|s/d|W=49                                                            
+ 52CR  L 6028      20                                                           
+ 52CR cL $d|s/d|W=22                                                            
+ 52CR  L 6069      20                                                           
+ 52CR cL $d|s/d|W=12                                                            
+ 52CR  L 6154      20                                   2                       
+ 52CR cL $d|s/d|W=44                                                            
                                                                                 
  52CR    50CR(A,2HE)                   1990FI07                  15NDS    201509
  52CR  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
