@@ -979,25 +979,31 @@
  42SC cL E(C)$doublet: 610+620                                                  
  42SC cL E(D)$doublet: 1500+1520                                                
  42SC cL E(F)$2200 {I10} (1968Pu04) is a composite of 2186+2220                 
- 42SC CL S$LABEL=Relative intensity                                             
  42SC cL S$From 1968Pu04. Cross section for L=2 at 15|',                        
  42SC2cL unless otherwise stated                                                
  42SC cL S(A)$Cross section for L=0 at 5'                                       
- 42SC  L 0                                             0         100        A   
- 42SC  L 615       10                                  0+2       200        A   
+ 42SC  L 0                                             0                    A   
+ 42SC cL $Relative=100                                                          
+ 42SC  L 615       10                                  0+2                  A   
+ 42SC cL $Relative=200                                                          
  42SCF L FLAG=C                                                                 
- 42SC  L 1510      10                                  2+4       120        D   
- 42SC  L 1590      10                                  2          45            
+ 42SC  L 1510      10                                  2+4                  D   
+ 42SC cL $Relative=120                                                          
+ 42SC  L 1590      10                                  2                        
+ 42SC cL $Relative=45                                                           
  42SC  L 1704      15                                                       B  ?
  42SC  L 1847      15                                                       B   
- 42SC  L 1890      10                                  0          17        A   
+ 42SC  L 1890      10                                  0                    A   
+ 42SC cL $Relative=17                                                           
  42SC  L 2186      15                                                       B   
- 42SC  L 2220      15                                  2          17        B   
+ 42SC  L 2220      15                                  2                    B   
+ 42SC cL $Relative=17                                                           
  42SCF L FLAG=F                                                                 
  42SC  L 2297      15                                                       B   
  42SC  L 2401      15                                                       B   
  42SC  L 2461      15                                                       B   
- 42SC  L 2500      10                                  2          18            
+ 42SC  L 2500      10                                  2                        
+ 42SC cL $Relative=18                                                           
  42SC  L 2544      15                                                       B   
  42SC  L 2598      15                                                       B   
  42SC  L 2655      15                                                       B   
@@ -1011,21 +1017,30 @@
  42SC  L 3149      15                                                       B  ?
  42SC  L 3250      10                                  6                        
  42SC  L 3330      10                                                           
- 42SC  L 3390      10                                  2         130            
+ 42SC  L 3390      10                                  2                        
+ 42SC cL $Relative=130                                                          
  42SC  L 3483      15                                                       B   
  42SC  L 3525      15                                                       B   
  42SC  L 3605      15                                                       B   
- 42SC  L 3690      10                                  0+2       130        A   
- 42SC  L 3780      10                                  2          30            
- 42SC  L 3860      10                                  0+2        38        A   
- 42SC  L 3930      10                                  2          90            
- 42SC  L 4720      10                                             45            
- 42SC  L 4830      10                                             35            
+ 42SC  L 3690      10                                  0+2                  A   
+ 42SC cL $Relative=130                                                          
+ 42SC  L 3780      10                                  2                        
+ 42SC cL $Relative=30                                                           
+ 42SC  L 3860      10                                  0+2                  A   
+ 42SC cL $Relative=38                                                           
+ 42SC  L 3930      10                                  2                        
+ 42SC cL $Relative=90                                                           
+ 42SC  L 4720      10                                                           
+ 42SC cL $Relative=45                                                           
+ 42SC  L 4830      10                                                           
+ 42SC cL $Relative=35                                                           
  42SC  L 5440      10                                                           
  42SC  L 5480      10                                                           
  42SC  L 5640      10                                                           
- 42SC  L 5810      10                                             65        A   
- 42SC  L 5970      10                                             30        A   
+ 42SC  L 5810      10                                                       A   
+ 42SC cL $Relative=65                                                           
+ 42SC  L 5970      10                                                       A   
+ 42SC cL $Relative=30                                                           
  42SC  L 6090      10                                                           
  42SC  L 6180      10                                                           
                                                                                 
@@ -1261,38 +1276,61 @@
  42SC cL E$From 1973Th11 for levels below 3050, above this                      
  42SC2cL values are from 1977Na25, unless otherwise stated                      
  42SC cL L$From 1977Na25                                                        
- 42SC CL S$LABEL=Relative intensity                                             
  42SC cL S$ From 1973Th11                                                       
  42SC cL E(A)$From 1994Fi01, probably unresolved structures                     
  42SC cL E(B)$Doublet                                                           
  42SC cL S(D)$740 combined for 611+619                                          
  42SC  L  0                                                                     
- 42SC  L 611       6                                               740      B   
+ 42SC  L 611       6                                                        B   
+ 42SC cL $Relative=740                                                          
  42SCF L FLAG=D                                                                 
- 42SC  L 619       6                                   6           740      B   
+ 42SC  L 619       6                                   6                    B   
+ 42SC cL $Relative=740                                                          
  42SCF L FLAG=D                                                                 
- 42SC  L  1491     6                                               90       B   
- 42SC  L 1511      6                                   4           296      B   
- 42SC  L 1846      6                                               3.3      B   
- 42SC  L 1889      6                                               5.8      B   
- 42SC  L 2189      6                                   2          11.3      B   
- 42SC  L 2223      6                                              12.1      B   
- 42SC  L 2270      6                                               9.9      B   
- 42SC  L 2390      6                                   2          13.8      B   
- 42SC  L 2439      6                                              3.5       B   
- 42SC  L 2459      6                                              4.2       B   
- 42SC  L 2540      6                                              3.7       B   
- 42SC  L 2588      6                                              2.0       B   
- 42SC  L 2653      6                                              5.0       B   
- 42SC  L 2726      6                                              3.1       B   
- 42SC  L 2795      6                                              4.8       B   
- 42SC  L 2832      6                                              4.7       B   
- 42SC  L 2846      6                                   2          6.8       B   
- 42SC  L 2883      6                                              1.1       B   
- 42SC  L 2914      6                                   4         20.1       B   
- 42SC  L 2964      6                                              4.6       B   
- 42SC  L 2997      6                                   4          5.2       B   
- 42SC  L 3024      6                                             14.1       B   
+ 42SC  L  1491     6                                                        B   
+ 42SC cL $Relative=90                                                           
+ 42SC  L 1511      6                                   4                    B   
+ 42SC cL $Relative=296                                                          
+ 42SC  L 1846      6                                                        B   
+ 42SC cL $Relative=3.3                                                          
+ 42SC  L 1889      6                                                        B   
+ 42SC cL $Relative=5.8                                                          
+ 42SC  L 2189      6                                   2                    B   
+ 42SC cL $Relative=11.3                                                         
+ 42SC  L 2223      6                                                        B   
+ 42SC cL $Relative=12.1                                                         
+ 42SC  L 2270      6                                                        B   
+ 42SC cL $Relative=9.9                                                          
+ 42SC  L 2390      6                                   2                    B   
+ 42SC cL $Relative=13.8                                                         
+ 42SC  L 2439      6                                                        B   
+ 42SC cL $Relative=3.5                                                          
+ 42SC  L 2459      6                                                        B   
+ 42SC cL $Relative=4.2                                                          
+ 42SC  L 2540      6                                                        B   
+ 42SC cL $Relative=3.7                                                          
+ 42SC  L 2588      6                                                        B   
+ 42SC cL $Relative=2.0                                                          
+ 42SC  L 2653      6                                                        B   
+ 42SC cL $Relative=5.0                                                          
+ 42SC  L 2726      6                                                        B   
+ 42SC cL $Relative=3.1                                                          
+ 42SC  L 2795      6                                                        B   
+ 42SC cL $Relative=4.8                                                          
+ 42SC  L 2832      6                                                        B   
+ 42SC cL $Relative=4.7                                                          
+ 42SC  L 2846      6                                   2                    B   
+ 42SC cL $Relative=6.8                                                          
+ 42SC  L 2883      6                                                        B   
+ 42SC cL $Relative=1.1                                                          
+ 42SC  L 2914      6                                   4                    B   
+ 42SC cL $Relative=20.1                                                         
+ 42SC  L 2964      6                                                        B   
+ 42SC cL $Relative=4.6                                                          
+ 42SC  L 2997      6                                   4                    B   
+ 42SC cL $Relative=5.2                                                          
+ 42SC  L 3024      6                                                        B   
+ 42SC cL $Relative=14.1                                                         
  42SC  L 3091      10                                  4                        
  42SC  L 3182      10                                  4                        
  42SC  L 3307      10                                  4                        
@@ -2282,7 +2320,6 @@
  42SC3cG of calibration curve), systematic uncertainties can be 1-2 keV.        
  42SC cG E(Y)$Actual energy should be slightly higher because of the shift      
  42SC2cG caused by the lifetime of the 4118 level.                              
- 42SC CG RI$LABEL=I|g(Mg+Mg)                                                    
  42SC cG RI$ From {+24}Mg({+24}Mg,|apn|g)                                       
  42SC cG TI$ From {+28}Si({+20}Ne,|apn|g)                                       
  42SC cG M$2007Ch40 assign multipolarities for most of the transitions,         
@@ -2316,7 +2353,8 @@
  42SC PN                                                                     5  
  42SC  L 0.0           0+                                                   B   
  42SC  L 611.12    10 1+                                                    B   
- 42SC  G 611.1     1  66     5  D                                               
+ 42SC  G 611.1     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=66 {I5}                                                    
  42SC cG $I|g(Si+Ne)=55 {I5}                                                    
  42SC2 G DCO=1.03 2 $ A2=-0.12 2 $ A4=-0.02 3                                   
  42SC dG M$ 2007Ch40 assign M1                                                  
@@ -2324,113 +2362,140 @@
  42SCF L FLAG=F                                                                 
  42SC2 L %EC+%B+=100                                                            
  42SC  L 1491.10   14 3+                                                    B   
- 42SC  G 880.0     1  18.1   8                                                  
+ 42SC  G 880.0     1                                                            
+ 42SC cG $I|g(Mg+Mg)=18.1 {I8}                                                  
  42SC cG $I|g(Si+Ne)=15.6 {I6}                                                  
  42SC  L 1510.92   24 5+                                                        
- 42SC  G 893.9     1  32     5  (Q)                                         Z   
+ 42SC  G 893.9     1            (Q)                                         Z   
+ 42SC cG $I|g(Mg+Mg)=32 {I5}                                                    
  42SC cG $I|g(Si+Ne)=32 {I5}                                                    
  42SC2 G DCO=0.81 11                                                            
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 1586.57   14 2+                                                    A   
- 42SC  G 975.4     1  42.7   14 D                                               
+ 42SC  G 975.4     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=42.7 {I14}                                                 
  42SC cG $I|g(Si+Ne)=33.8 {I11}                                                 
  42SC2 G DCO=0.98 2 $ A2=-0.12 2 $ A4=0.00 3                                    
  42SC dG M$ 2007Ch40 assign M1                                                  
- 42SC  G 1587.1    7  2.1    4                                                  
+ 42SC  G 1587.1    7                                                            
+ 42SC cG $I|g(Mg+Mg)=2.1 {I4}                                                   
  42SC cG $I|g(Si+Ne)=2.7 {I3}                                                   
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 1845.07   17 3(+)                                                  A   
- 42SC  G 258.5     1  18.0   6  D                                               
+ 42SC  G 258.5     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=18.0 {I6}                                                  
  42SC cG $I|g(Si+Ne)=15.0 {I5}                                                  
  42SC2 G DCO=0.93 3 $ A2=-0.11 4 $ A4=+0.01 5                                   
  42SC dG M$ 2007Ch40 assign E1 or M1                                            
  42SC  L 2187.67   17 3+                                                        
- 42SC  G 601.1     1  4.4    3  D                                               
+ 42SC  G 601.1     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=4.4 {I3}                                                   
  42SC cG $I|g(Si+Ne)=4.30 {I22}                                                 
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC2 G DCO=0.90 12 $ A2=-0.30 16 $ A4=-0.02 23                                
  42SC  L 2223.50   17 3+                                                        
- 42SC  G 636.9     1  14.3   5  D                                               
+ 42SC  G 636.9     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=14.3 {I5}                                                  
  42SC cG $I|g(Si+Ne)=11.5 {I4}                                                  
  42SC2 G DCO=0.96 4 $ A2=-0.12 3 $ A4=+0.03 4                                   
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 2269.48   25 (1+)                                                      
- 42SC  G 682.9     2  3.04   24 (D)                                             
+ 42SC  G 682.9     2            (D)                                             
+ 42SC cG $I|g(Mg+Mg)=3.04 {I24}                                                 
  42SC cG $I|g(Si+Ne)=2.72 {I19}                                                 
  42SC2 G DCO=1.11 12                                                            
  42SC dG M$ 2007Ch40 assign (M1)                                                
  42SC  L 2295.98   25                                                           
- 42SC  G 709.4     2  2.82   22                                                 
+ 42SC  G 709.4     2                                                            
+ 42SC cG $I|g(Mg+Mg)=2.82 {I22}                                                 
  42SC cG $I|g(Si+Ne)=2.38 {I18}                                                 
  42SC  L 2389.2     3 3+                                                        
- 42SC  G 878.1     2  8.0    5                                                  
+ 42SC  G 878.1     2                                                            
+ 42SC cG $I|g(Mg+Mg)=8.0 {I5}                                                   
  42SC cG $I|g(Si+Ne)=6.7 {I4}                                                   
  42SC  L 2433.89   23 4+                                                    B   
- 42SC  G 922.7     3  4.9    6  D                                           Z   
+ 42SC  G 922.7     3            D                                           Z   
+ 42SC cG $I|g(Mg+Mg)=4.9 {I6}                                                   
  42SC cG $I|g(Si+Ne)=3.5 {I3}                                                   
  42SC2 G DCO=1.27 13                                                            
  42SC dG M$ 2007Ch40 assign M1                                                  
- 42SC  G 942.9     2  4.1    3  D                                               
+ 42SC  G 942.9     2            D                                               
+ 42SC cG $I|g(Mg+Mg)=4.1 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.47 {I21}                                                 
  42SC2 G DCO=1.03 15                                                            
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 2607.19   20 4(+)                                                  A   
- 42SC  G 762.1     1  11.3   4  D                                               
+ 42SC  G 762.1     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=11.3 {I4}                                                  
  42SC cG $I|g(Si+Ne)=9.4 {I3}                                                   
  42SC2 G DCO=1.00 5 $ A2=-0.36 6 $ A4=+0.10 9                                   
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 2651.97   23 (2)                                                       
- 42SC  G 1065.4    2  4.1    3                                                  
+ 42SC  G 1065.4    2                                                            
+ 42SC cG $I|g(Mg+Mg)=4.1 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.06 {I20}                                                 
  42SC dG M$ 2007Ch40 assign (M1)                                                
  42SC  L 2816.22   21 4+                                                        
- 42SC  G 1305.6    3  3.3    3  D                                           Z   
+ 42SC  G 1305.6    3            D                                           Z   
+ 42SC cG $I|g(Mg+Mg)=3.3 {I3}                                                   
  42SC cG $I|g(Si+Ne)=2.58 {I22}                                                 
  42SC2 G DCO=0.64 10                                                            
  42SC dG M$ 2007Ch40 assign M1                                                  
- 42SC  G 1325.2    2  3.9    3                                                  
+ 42SC  G 1325.2    2                                                            
+ 42SC cG $I|g(Mg+Mg)=3.9 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.33 {I21}                                                 
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 2996.11   20 (4)+                                                      
- 42SC  G 772.6     1  7.9    4  D                                               
+ 42SC  G 772.6     1            D                                               
+ 42SC cG $I|g(Mg+Mg)=7.9 {I4}                                                   
  42SC cG $I|g(Si+Ne)=6.0 {I3}                                                   
  42SC2 G DCO=1.07 5                                                             
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 3174.90   20 (5+)                                                      
- 42SC  G 1329.8    1  5.1    3  (Q)                                             
+ 42SC  G 1329.8    1            (Q)                                             
+ 42SC cG $I|g(Mg+Mg)=5.1 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.92 {I20}                                                 
  42SC2 G DCO=1.57 11                                                            
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 3224.58   23 (5+)                                                      
- 42SC  G 408.6     2  2.29   24                                                 
+ 42SC  G 408.6     2                                                            
+ 42SC cG $I|g(Mg+Mg)=2.29 {I24}                                                 
  42SC cG $I|g(Si+Ne)=2.09 {I19}                                                 
  42SC dG M$ 2007Ch40 assign (M1)                                                
- 42SC  G 834.9     4  1.95   24                                                 
+ 42SC  G 834.9     4                                                            
+ 42SC cG $I|g(Mg+Mg)=1.95 {I24}                                                 
  42SC cG $I|g(Si+Ne)=1.70 {I19}                                                 
  42SC dG M$ 2007Ch40 assign (E2)                                                
- 42SC  G 1000.8    3  1.44   15                                                 
+ 42SC  G 1000.8    3                                                            
+ 42SC cG $I|g(Mg+Mg)=1.44 {I15}                                                 
  42SC cG $I|g(Si+Ne)=1.46 {I12}                                                 
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 3286.2     3 7+                                                        
- 42SC  G 1775.2    4  5.7    8                                                  
+ 42SC  G 1775.2    4                                                            
+ 42SC cG $I|g(Mg+Mg)=5.7 {I8}                                                   
  42SC cG $I|g(Si+Ne)=6.4 {I6}                                                   
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 2668.4    2  16     3  D+Q                                             
+ 42SC  G 2668.4    2            D+Q                                             
+ 42SC cG $I|g(Mg+Mg)=16 {I3}                                                    
  42SC cG $I|g(Si+Ne)=14.7 {I18}                                                 
  42SC2 G A2=+0.09 5 $ A4=-0.15 7                                                
  42SC cG M$ |DJ=0, dipole transition                                            
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 3324.1     3                                                           
- 42SC  G 1813.9    6  2.1    3                                                  
+ 42SC  G 1813.9    6                                                            
+ 42SC cG $I|g(Mg+Mg)=2.1 {I3}                                                   
  42SC cG $I|g(Si+Ne)=1.61 {I21}                                                 
- 42SC  G 1832.6    4  1.98   24                                                 
+ 42SC  G 1832.6    4                                                            
+ 42SC cG $I|g(Mg+Mg)=1.98 {I24}                                                 
  42SC cG $I|g(Si+Ne)=1.98 {I19}                                                 
  42SC  L 3546.3     7 (5+)                                                      
- 42SC  G 1358.6    6  1.00   18                                                 
+ 42SC  G 1358.6    6                                                            
+ 42SC cG $I|g(Mg+Mg)=1.00 {I18}                                                 
  42SC cG $I|g(Si+Ne)=0.90 {I13}                                                 
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 3603.9     3 8-                                                    D   
- 42SC  G 2986.4    1  100    4  D                                           Y   
+ 42SC  G 2986.4    1            D                                           Y   
+ 42SC cG $I|g(Mg+Mg)=100 {I4}                                                   
  42SC cG $I|g(Si+Ne)=100 {I4}                                                   
  42SC2 G A2=-0.36 7  $ A4=-0.03 10                                              
  42SC dG M$ 2007Ch40 assign E1                                                  
@@ -2438,44 +2503,53 @@
  42SC2cG position. Fitting skewed distributions gives A{-2}=-0.32 {I3},         
  42SCxcG A{-4}=-0.01 {I4}                                                       
  42SC  L 3710.9     3 (5+)                                                      
- 42SC  G 894.7     2  3.8    3  D                                               
+ 42SC  G 894.7     2            D                                               
+ 42SC cG $I|g(Mg+Mg)=3.8 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.7 {I3}                                                   
  42SC2 G DCO=0.70 12                                                            
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 3719.1     4 (5)+                                                      
- 42SC  G 723.0     3  1.74   17                                                 
+ 42SC  G 723.0     3                                                            
+ 42SC cG $I|g(Mg+Mg)=1.74 {I17}                                                 
  42SC cG $I|g(Si+Ne)=1.46 {I12}                                                 
  42SC dG M$ 2007Ch40 assign (M1)                                                
  42SC  L 3752.6     3 7+                                                        
- 42SC  G 2241.5    1  12.9   6   (Q)                                            
+ 42SC  G 2241.5    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=12.9 {I6}                                                  
  42SC cG $I|g(Si+Ne)=11.1 {I4}                                                  
  42SC2 G A2=+0.38 6 $ A4=-0.05 8                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 3797.6     4 (3+)                                                      
- 42SC  G 473.5     2  3.5    3                                                  
+ 42SC  G 473.5     2                                                            
+ 42SC cG $I|g(Mg+Mg)=3.5 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.20 {I22}                                                 
- 42SC  G 1145.7    4  1.80   18                                                 
+ 42SC  G 1145.7    4                                                            
+ 42SC cG $I|g(Mg+Mg)=1.80 {I18}                                                 
  42SC cG $I|g(Si+Ne)=1.20 {I13}                                                 
  42SC dG M$ 2007Ch40 assign (M1)                                                
  42SC  L 3884.31   22 6(+)                                                  A   
- 42SC  G 1277.1    1  8.7    3  Q                                               
+ 42SC  G 1277.1    1            Q                                               
+ 42SC cG $I|g(Mg+Mg)=8.7 {I3}                                                   
  42SC cG $I|g(Si+Ne)=7.0 {I3}                                                   
  42SC2 G DCO=1.61 11 $ A2=+0.29 11 $ A4=-0.16 16                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 4062.2     4 (6+)                                                  B   
- 42SC  G 1628.3    3  3.5    4                                                  
+ 42SC  G 1628.3    3                                                            
+ 42SC cG $I|g(Mg+Mg)=3.5 {I4}                                                   
  42SC cG $I|g(Si+Ne)=3.2 {I3}                                                   
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 4118.0     3 10-              0.5 NS    AP                         D   
  42SCF L FLAG=G                                                                 
- 42SC  G 514.0     1  89     3   (Q)                                        Y   
+ 42SC  G 514.0     1             (Q)                                        Y   
+ 42SC cG $I|g(Mg+Mg)=89 {I3}                                                    
  42SC cG $I|g(Si+Ne)=90 {I3}                                                    
  42SC2 G A2=+0.24 6  $ A4=-0.07 8                                               
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC cG $The A{-2} and A{-4} values assume that the decay occurs at the target 
  42SC2cG position. Fitting skewed distributions gives A{-2}=+0.27 {I3},         
  42SCxcG A{-4}=-0.03 {I4}                                                       
- 42SC  G 3500.7    3  18.5   10 (O)                                         Y   
+ 42SC  G 3500.7    3            (O)                                         Y   
+ 42SC cG $I|g(Mg+Mg)=18.5 {I10}                                                 
  42SC cG $I|g(Si+Ne)=19.9 {I9}                                                  
  42SC2 G A2=+0.53 6  $ A4=+0.08 8                                               
  42SC cG M$ 2007Ch40 assign E3                                                  
@@ -2483,202 +2557,252 @@
  42SC2cG position. Fitting skewed distributions gives A{-2}=+0.59 {I5},         
  42SCxcG A{-4}=+0.13 {I7}                                                       
  42SC  L 4246.2     3 9-                                                        
- 42SC  G 642.2     1  10.9   5  D+Q                                             
+ 42SC  G 642.2     1            D+Q                                             
+ 42SC cG $I|g(Mg+Mg)=10.9 {I5}                                                  
  42SC cG $I|g(Si+Ne)=10.3 {I4}                                                  
  42SC2 G DCO=0.99 20 $ A2=-0.49 16 $ A4=+0.34 20                                
  42SC dG M$ 2007Ch40 assign M1                                                  
- 42SC  G 3629.7    1  31.9   18 Q                                           Z   
+ 42SC  G 3629.7    1            Q                                           Z   
+ 42SC cG $I|g(Mg+Mg)=31.9 {I18}                                                 
  42SC cG $I|g(Si+Ne)=32.8 {I15}                                                 
  42SC2 G DCO=1.04 14                                                            
  42SC cG M$ 2007Ch40 assign M2                                                  
  42SC  L 4884.1     3 (8)+                                                      
- 42SC  G 1597.8    1  9.2    7                                                  
+ 42SC  G 1597.8    1                                                            
+ 42SC cG $I|g(Mg+Mg)=9.2 {I7}                                                   
  42SC cG $I|g(Si+Ne)=7.4 {I4}                                                   
  42SC dG M$ 2007Ch40 assign (M1)                                                
- 42SC  G 4267.3    2  20.0   18 D+Q                                             
+ 42SC  G 4267.3    2            D+Q                                             
+ 42SC cG $I|g(Mg+Mg)=20.0 {I18}                                                 
  42SC cG $I|g(Si+Ne)=15.3 {I11}                                                 
  42SC2 G A2=-0.08 7 $ A4=+0.24 9                                                
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 4992.7     3 9+                                                    C   
- 42SC  G 1239.8    2  4.4    3  Q                                           Z   
+ 42SC  G 1239.8    2            Q                                           Z   
+ 42SC cG $I|g(Mg+Mg)=4.4 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.59 {I21}                                                 
  42SC2 G DCO=1.24 17                                                            
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 4375.8    1  89     7   (Q)                                            
+ 42SC  G 4375.8    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=89 {I7}                                                    
  42SC cG $I|g(Si+Ne)=75 {I6}                                                    
  42SC2 G A2=+0.35 5 $ A4=+0.03 7                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 5402.4    14 (7+)                                                      
- 42SC  G 1856.1    12 0.31   17                                                 
+ 42SC  G 1856.1    12                                                           
+ 42SC cG $I|g(Mg+Mg)=0.31 {I17}                                                 
  42SC cG $I|g(Si+Ne)=0.33 {I12}                                                 
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 5452.1     3 11-                                                   D   
- 42SC  G 1206.0    1  35.1   12  (Q)                                            
+ 42SC  G 1206.0    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=35.1 {I12}                                                 
  42SC cG $I|g(Si+Ne)=34.8 {I11}                                                 
  42SC2 G A2=+0.36 7 $ A4=+0.02 9                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 1334.1    1  48.1   15 D+Q                                             
+ 42SC  G 1334.1    1            D+Q                                             
+ 42SC cG $I|g(Mg+Mg)=48.1 {I15}                                                 
  42SC cG $I|g(Si+Ne)=45.0 {I14}                                                 
  42SC2 G A2=-0.38 7 $ A4=+0.25 9                                                
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 5507.55   24 8(+)                                                  A   
- 42SC  G 1623.2    1  6.4    3  Q                                               
+ 42SC  G 1623.2    1            Q                                               
+ 42SC cG $I|g(Mg+Mg)=6.4 {I3}                                                   
  42SC cG $I|g(Si+Ne)=4.91 {I20}                                                 
  42SC2 G DCO=1.53 13 $ A2=+0.39 12 $ A4=-0.03 16                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 5963.2     4 9+                                                        
- 42SC  G 2209.8    3  4.4    3   (Q)                                            
+ 42SC  G 2209.8    3             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=4.4 {I3}                                                   
  42SC cG $I|g(Si+Ne)=3.30 {I22}                                                 
  42SC2 G A2=+0.51 15$ A4=0                                                      
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 5346.5    7  3.6    6                                                  
+ 42SC  G 5346.5    7                                                            
+ 42SC cG $I|g(Mg+Mg)=3.6 {I6}                                                   
  42SC cG $I|g(Si+Ne)=4.0 {I5}                                                   
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 6118.0     8 (8+)                                                  B   
- 42SC  G 2055.7    7  1.7    3                                                  
+ 42SC  G 2055.7    7                                                            
+ 42SC cG $I|g(Mg+Mg)=1.7 {I3}                                                   
  42SC cG $I|g(Si+Ne)=1.66 {I22}                                                 
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 6824.8     3 (10+)                                                     
- 42SC  G 1830.3    5  2.04   25                                                 
+ 42SC  G 1830.3    5                                                            
+ 42SC cG $I|g(Mg+Mg)=2.04 {I25}                                                 
  42SC cG $I|g(Si+Ne)=1.88 {I17}                                                 
  42SC dG M$ 2007Ch40 assign (M1)                                                
- 42SC  G 1940.6    1  18.0   8   (Q)                                            
+ 42SC  G 1940.6    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=18.0 {I8}                                                  
  42SC cG $I|g(Si+Ne)=15.7 {I6}                                                  
  42SC2 G A2=+0.34 7 $ A4=-0.10 10                                               
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 6922.0     3 11+                                                   C   
- 42SC  G 1929.3    1  66.9   22  Q                                              
+ 42SC  G 1929.3    1             Q                                              
+ 42SC cG $I|g(Mg+Mg)=66.9 {I22}                                                 
  42SC cG $I|g(Si+Ne)=63.5 {I20}                                                 
  42SC2 G A2=+0.34 2 $ A4=-0.07 3                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 7184.5     4 10(+)                                                 A   
- 42SC  G 1676.8    4  1.36   17 Q                                               
+ 42SC  G 1676.8    4            Q                                               
+ 42SC cG $I|g(Mg+Mg)=1.36 {I17}                                                 
  42SC cG $I|g(Si+Ne)=1.57 {I13}                                                 
  42SC2 G DCO=1.5 3                                                              
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 2300.2    5  3.4    6                                                  
+ 42SC  G 2300.2    5                                                            
+ 42SC cG $I|g(Mg+Mg)=3.4 {I6}                                                   
  42SC cG $I|g(Si+Ne)=3.9 {I4}                                                   
  42SC  L 7307.7     3 11+                                                       
- 42SC  G 2315.1    2  12.3   6   (Q)                                            
+ 42SC  G 2315.1    2             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=12.3 {I6}                                                  
  42SC cG $I|g(Si+Ne)=11.9 {I5}                                                  
  42SC2 G A2=+0.49 6 $ A4=-0.05 9                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 3188.9    2  11.6   6                                                  
+ 42SC  G 3188.9    2                                                            
+ 42SC cG $I|g(Mg+Mg)=11.6 {I6}                                                  
  42SC cG $I|g(Si+Ne)=12.5 {I5}                                                  
  42SC dG M$ 2007Ch40 assign E1                                                  
  42SC  L 7676.8     3 11+                                                       
- 42SC  G 1713.3    2  3.6    3                                                  
+ 42SC  G 1713.3    2                                                            
+ 42SC cG $I|g(Mg+Mg)=3.6 {I3}                                                   
  42SC cG $I|g(Si+Ne)=2.92 {I18}                                                 
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 2684.0    2  7.7    5  Q                                               
+ 42SC  G 2684.0    2            Q                                               
+ 42SC cG $I|g(Mg+Mg)=7.7 {I5}                                                   
  42SC cG $I|g(Si+Ne)=7.8 {I4}                                                   
  42SC2 G A2=+0.24 9 $ A4=-0.22 12                                               
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 8094.9     3 (10-)                                                     
- 42SC  G 1270.1    1  13.2   5  (D)                                             
+ 42SC  G 1270.1    1            (D)                                             
+ 42SC cG $I|g(Mg+Mg)=13.2 {I5}                                                  
  42SC cG $I|g(Si+Ne)=10.5 {I4}                                                  
  42SC2 G A2=+0.40 10 $ A4=-0.15 13                                              
  42SC cG M$ |DJ=(0), dipole transition                                          
  42SC dG M$ 2007Ch40 assign (E1)                                                
- 42SC  G 2642.7    1  27.5   9  D+Q                                             
+ 42SC  G 2642.7    1            D+Q                                             
+ 42SC cG $I|g(Mg+Mg)=27.5 {I9}                                                  
  42SC cG $I|g(Si+Ne)=22.2 {I7}                                                  
  42SC2 G A2=-0.36 7 $ A4=+0.16 9                                                
  42SC dG M$ 2007Ch40 assign M1                                                  
  42SC  L 8205.2     6                                                           
- 42SC  G 4087.0    5  2.67   24                                                 
+ 42SC  G 4087.0    5                                                            
+ 42SC cG $I|g(Mg+Mg)=2.67 {I24}                                                 
  42SC cG $I|g(Si+Ne)=3.14 {I18}                                                 
  42SC  L 8798.7     3 13+                                                       
- 42SC  G 1491.0    1  10.7   5                                                  
+ 42SC  G 1491.0    1                                                            
+ 42SC cG $I|g(Mg+Mg)=10.7 {I5}                                                  
  42SC cG $I|g(Si+Ne)=9.9 {I4}                                                   
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 1876.6    1  22.8   8   (Q)                                            
+ 42SC  G 1876.6    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=22.8 {I8}                                                  
  42SC cG $I|g(Si+Ne)=20.9 {I7}                                                  
  42SC2 G A2=+0.30 3 $ A4=0.00 3                                                 
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 8886.9     7                                                           
- 42SC  G 4640.4    6  3.0    3                                                  
+ 42SC  G 4640.4    6                                                            
+ 42SC cG $I|g(Mg+Mg)=3.0 {I3}                                                   
  42SC cG $I|g(Si+Ne)=2.66 {I20}                                                 
  42SC  L 8921.1     4                                                           
- 42SC  G 1736.4    6  1.6    4                                                  
+ 42SC  G 1736.4    6                                                            
+ 42SC cG $I|g(Mg+Mg)=1.6 {I4}                                                   
  42SC cG $I|g(Si+Ne)=1.95 {I25}                                                 
- 42SC  G 2096.3    2  4.4    3                                                  
+ 42SC  G 2096.3    2                                                            
+ 42SC cG $I|g(Mg+Mg)=4.4 {I3}                                                   
  42SC cG $I|g(Si+Ne)=4.06 {I22}                                                 
  42SC  L 9004.9     6                                                           
- 42SC  G 2180.1    5  2.7    3                                                  
+ 42SC  G 2180.1    5                                                            
+ 42SC cG $I|g(Mg+Mg)=2.7 {I3}                                                   
  42SC cG $I|g(Si+Ne)=1.96 {I20}                                                 
  42SC  L 9511.4     3 13+                                                   C   
- 42SC  G 1834.3    2  6.6    4   (Q)                                            
+ 42SC  G 1834.3    2             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=6.6 {I4}                                                   
  42SC cG $I|g(Si+Ne)=6.1 {I3}                                                   
  42SC2 G A2=+0.32 6 $ A4=+0.02 9                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 2589.4    1  23.4   8   (Q)                                            
+ 42SC  G 2589.4    1             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=23.4 {I8}                                                  
  42SC cG $I|g(Si+Ne)=22.8 {I8}                                                  
  42SC2 G A2=+0.35 5 $ A4=-0.03 7                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 9620.9     4 12                                                        
- 42SC  G 5502.6    2  8.5    4  Q                                               
+ 42SC  G 5502.6    2            Q                                               
+ 42SC cG $I|g(Mg+Mg)=8.5 {I4}                                                   
  42SC cG $I|g(Si+Ne)=9.4 {I3}                                                   
  42SC2 G DCO=1.8 3 $ A2=+0.27 10 $ A4=+0.04 13                                  
  42SC dG M$ 2007Ch40 assign E2 or M2                                            
  42SC  L 10013.5   11 (13+)                                                     
- 42SC  G 3091.4    10 3.7    3   (Q)                                            
+ 42SC  G 3091.4    10            (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=3.7 {I3}                                                   
  42SC cG $I|g(Si+Ne)=4.17 {I21}                                                 
  42SC2 G A2=+0.39 19 $ A4=+0.15 25                                              
  42SC dG M$ 2007Ch40 assign (E2)                                                
  42SC  L 10451.3    4 13+                                                       
- 42SC  G 3529.1    3  4.9    3   (Q)                                            
+ 42SC  G 3529.1    3             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=4.9 {I3}                                                   
  42SC cG $I|g(Si+Ne)=5.6 {I3}                                                   
  42SC2 G A2=+0.49 15 $ A4=-0.06 23                                              
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 10537.0    3 (12-)                                                     
- 42SC  G 2442.0    1  20.2   8  Q                                               
+ 42SC  G 2442.0    1            Q                                               
+ 42SC cG $I|g(Mg+Mg)=20.2 {I8}                                                  
  42SC cG $I|g(Si+Ne)=19.1 {I7}                                                  
  42SC2 G A2=+0.24 9 $ A4=-0.21 12                                               
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 10583.3    4 13                                                    D   
- 42SC  G 5130.8    2  11.2   4  Q                                               
+ 42SC  G 5130.8    2            Q                                               
+ 42SC cG $I|g(Mg+Mg)=11.2 {I4}                                                  
  42SC cG $I|g(Si+Ne)=12.4 {I4}                                                  
  42SC2 G A2=+0.30 6 $ A4=-0.11 9                                                
  42SC dG M$ 2007Ch40 assign E2 or M2                                            
  42SC  L 10939.5    8                                                           
- 42SC  G 3262.5    7  1.18   23                                                 
+ 42SC  G 3262.5    7                                                            
+ 42SC cG $I|g(Mg+Mg)=1.18 {I23}                                                 
  42SC cG $I|g(Si+Ne)=1.39 {I4}                                                  
  42SC  L 11854.0    3 15+                                                   C   
- 42SC  G 2342.5    1  15.2   6  Q                                               
+ 42SC  G 2342.5    1            Q                                               
+ 42SC cG $I|g(Mg+Mg)=15.2 {I6}                                                  
  42SC cG $I|g(Si+Ne)=14.2 {I5}                                                  
  42SC2 G A2=+0.20 4 $ A4=-0.12 6                                                
  42SC dG M$ 2007Ch40 assign E2                                                  
- 42SC  G 3054.9    5  2.2    3                                                  
+ 42SC  G 3054.9    5                                                            
+ 42SC cG $I|g(Mg+Mg)=2.2 {I3}                                                   
  42SC cG $I|g(Si+Ne)=2.59 {I19}                                                 
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 11931.8    4                                                           
- 42SC  G 2310.8    2  5.1    3                                                  
+ 42SC  G 2310.8    2                                                            
+ 42SC cG $I|g(Mg+Mg)=5.1 {I3}                                                   
  42SC cG $I|g(Si+Ne)=6.3 {I3}                                                   
  42SC  L 12401.7    7                                                           
- 42SC  G 3480.4    6  1.71   22                                                 
+ 42SC  G 3480.4    6                                                            
+ 42SC cG $I|g(Mg+Mg)=1.71 {I22}                                                 
  42SC cG $I|g(Si+Ne)=1.97 {I16}                                                 
  42SC  L 12450.2    6                                                           
- 42SC  G 3651.3    5  1.84   19                                                 
+ 42SC  G 3651.3    5                                                            
+ 42SC cG $I|g(Mg+Mg)=1.84 {I19}                                                 
  42SC cG $I|g(Si+Ne)=2.04 {I15}                                                 
  42SC  L 13022.5    5                                                           
- 42SC  G 3510.9    4  3.32   24                                                 
+ 42SC  G 3510.9    4                                                            
+ 42SC cG $I|g(Mg+Mg)=3.32 {I24}                                                 
  42SC cG $I|g(Si+Ne)=2.94 {I17}                                                 
  42SC  L 13026.4    7                                                           
- 42SC  G 4227.5    6  2.14   22                                                 
+ 42SC  G 4227.5    6                                                            
+ 42SC cG $I|g(Mg+Mg)=2.14 {I22}                                                 
  42SC cG $I|g(Si+Ne)=2.33 {I18}                                                 
  42SC  L 13094.4    4 15                                                        
- 42SC  G 2511.0    2  7.0    4   (Q)                                            
+ 42SC  G 2511.0    2             (Q)                                            
+ 42SC cG $I|g(Mg+Mg)=7.0 {I4}                                                   
  42SC cG $I|g(Si+Ne)=7.9 {I3}                                                   
  42SC2 G A2=+0.40 12 $ A4=-0.04 17                                              
  42SC dG M$ 2007Ch40 assign E2                                                  
  42SC  L 13419.1    6                                                           
- 42SC  G 3907.5    5  2.36   20                                                 
+ 42SC  G 3907.5    5                                                            
+ 42SC cG $I|g(Mg+Mg)=2.36 {I20}                                                 
  42SC cG $I|g(Si+Ne)=2.32 {I14}                                                 
  42SC  L 13620.7    8                                                       D   
- 42SC  G 3037.3    7  0.72   15                                                 
+ 42SC  G 3037.3    7                                                            
+ 42SC cG $I|g(Mg+Mg)=0.72 {I15}                                                 
  42SC cG $I|g(Si+Ne)=0.99 {I11}                                                 
  42SC  L 15967.1    5 17                                                        
- 42SC  G 2872.6    3  1.90   17 (Q)                                         Z   
+ 42SC  G 2872.6    3            (Q)                                         Z   
+ 42SC cG $I|g(Mg+Mg)=1.90 {I17}                                                 
  42SC cG $I|g(Si+Ne)=2.34 {I14}                                                 
  42SC2 G DCO=1.0 3                                                              
  42SC dG M$ 2007Ch40 assign E2                                                  
