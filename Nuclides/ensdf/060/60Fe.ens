@@ -645,40 +645,68 @@
  60FE c  Other: 1971Ca19                                                        
  60FE cL E$For levels below 3 MeV, 1978No05 values are about 10 keV higher      
  60FE cL L         From comparison of |s(|q) with DWBA calculations.            
- 60FE CL S$ LABEL=EPSILON                                                       
  60FE cL S$The enhancement factor is defined as                                 
  60FExcL (d|s/d|W)(exp)/(d|s/d|W)(DWBA)/230                                     
  60FE cL           See 1986Wa03 for configurations used in DWBA                 
  60FE2cL calculations.                                                          
- 60FE  L 0.0                                           0        1.05            
- 60FE  L 824       4                                   2        0.13            
- 60FE  L 1974      6                                   0        0.08            
- 60FE  L 2112      8                                   4        0.05            
- 60FE  L 2294      6                                   2        0.16            
- 60FE  L 2348      9                                   0        0.16            
- 60FE  L 2664      4                                   2        0.59            
- 60FE  L 2745      7                                   2        0.24            
- 60FE  L 3027      3                                   2        0.25            
- 60FE  L 3062      4                                   4        0.29            
- 60FE  L 3293      4                                   3        8.77            
- 60FE  L 3502      4                                   4        0.17            
- 60FE  L 3562      5                                   (3)      1.94            
- 60FE  L 3635      4                                   2        0.33            
- 60FE  L 3698      5                                   0        0.20            
- 60FE  L 3867      5                                   3        7.53            
- 60FE  L 3929      10                                  2        0.15            
- 60FE  L 4053      8                                   3        9.18            
- 60FE  L 4176      8                                   2        0.15            
- 60FE  L 4280      8                                   3        1.19            
- 60FE  L 4352      8                                   5        2.04            
- 60FE  L 4440      10                                  3        7.51            
- 60FE  L 4503      10                                  4        0.04            
- 60FE  L 4650      10                                  2        0.14            
- 60FE  L 4755      9                                   (3)      5.25            
- 60FE  L 4958      9                                   4        0.11            
- 60FE  L 5029      10                                  4        0.09            
- 60FE  L 5103      10                                  2        0.35            
- 60FE  L 5218      16                                  3        13.04           
+ 60FE  L 0.0                                           0                        
+ 60FE cL $S$ =1.05                                                              
+ 60FE  L 824       4                                   2                        
+ 60FE cL $S$ =0.13                                                              
+ 60FE  L 1974      6                                   0                        
+ 60FE cL $S$ =0.08                                                              
+ 60FE  L 2112      8                                   4                        
+ 60FE cL $S$ =0.05                                                              
+ 60FE  L 2294      6                                   2                        
+ 60FE cL $S$ =0.16                                                              
+ 60FE  L 2348      9                                   0                        
+ 60FE cL $S$ =0.16                                                              
+ 60FE  L 2664      4                                   2                        
+ 60FE cL $S$ =0.59                                                              
+ 60FE  L 2745      7                                   2                        
+ 60FE cL $S$ =0.24                                                              
+ 60FE  L 3027      3                                   2                        
+ 60FE cL $S$ =0.25                                                              
+ 60FE  L 3062      4                                   4                        
+ 60FE cL $S$ =0.29                                                              
+ 60FE  L 3293      4                                   3                        
+ 60FE cL $S$ =8.77                                                              
+ 60FE  L 3502      4                                   4                        
+ 60FE cL $S$ =0.17                                                              
+ 60FE  L 3562      5                                   (3)                      
+ 60FE cL $S$ =1.94                                                              
+ 60FE  L 3635      4                                   2                        
+ 60FE cL $S$ =0.33                                                              
+ 60FE  L 3698      5                                   0                        
+ 60FE cL $S$ =0.20                                                              
+ 60FE  L 3867      5                                   3                        
+ 60FE cL $S$ =7.53                                                              
+ 60FE  L 3929      10                                  2                        
+ 60FE cL $S$ =0.15                                                              
+ 60FE  L 4053      8                                   3                        
+ 60FE cL $S$ =9.18                                                              
+ 60FE  L 4176      8                                   2                        
+ 60FE cL $S$ =0.15                                                              
+ 60FE  L 4280      8                                   3                        
+ 60FE cL $S$ =1.19                                                              
+ 60FE  L 4352      8                                   5                        
+ 60FE cL $S$ =2.04                                                              
+ 60FE  L 4440      10                                  3                        
+ 60FE cL $S$ =7.51                                                              
+ 60FE  L 4503      10                                  4                        
+ 60FE cL $S$ =0.04                                                              
+ 60FE  L 4650      10                                  2                        
+ 60FE cL $S$ =0.14                                                              
+ 60FE  L 4755      9                                   (3)                      
+ 60FE cL $S$ =5.25                                                              
+ 60FE  L 4958      9                                   4                        
+ 60FE cL $S$ =0.11                                                              
+ 60FE  L 5029      10                                  4                        
+ 60FE cL $S$ =0.09                                                              
+ 60FE  L 5103      10                                  2                        
+ 60FE cL $S$ =0.35                                                              
+ 60FE  L 5218      16                                  3                        
+ 60FE cL $S$ =13.04                                                             
  60FE  L 5434      17                                                           
  60FE  L 5596      18                                                           
                                                                                 
@@ -734,11 +762,12 @@
  60FE c  E=55.7 MeV. FWHM=200-300 keV. |s(|q) from 17.5|' to                    
  60FE2c  40|' (lab). DWBA calculations for two-neutron configurations.          
  60FE cL L$From comparison of |s(|q) with DWBA calculations.                    
- 60FE CL S$ LABEL=N                                                             
  60FE cL S$The normalization factor N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)           
- 60FE  L 0.0                                           0        2.6E+2    10    
+ 60FE  L 0.0                                           0                        
+ 60FE cL $S$ =260 {I10}                                                         
  60FE cL           Configuration (p3/2){+2}0+                                   
- 60FE  L 3080      50                                  4        60        20    
+ 60FE  L 3080      50                                  4                        
+ 60FE cL $S$ =60 {I20}                                                          
  60FE cL           Configuration ((p3/2)(f5/2))4+                               
  60FE  L 3520      50                                  4,5                      
  60FE cL S         N=60 {I30} for L=4; N=40 {I20} for L=5.                      
@@ -746,7 +775,8 @@
  60FE2cL comparison to DWBA computations for both L=4 and L=5. The 4+           
  60FE3cL configuration results in a more reasonable normalization constant.     
  60FE cL           Configuration ((p3/2)(f5/2))4+, ((p1/2)(g9/2))5-             
- 60FE  L 4350      50                                  7        70        10    
+ 60FE  L 4350      50                                  7                        
+ 60FE cL $S$ =70 {I10}                                                          
  60FE cL           Configuration ((f5/2)(g9/2))7-                               
  60FE  L 5310      50                                  5,7                      
  60FE cL S         N=60 {I20} for L=5; N=30 {I15} for L=7.                      
@@ -758,7 +788,8 @@
  60FE  L 5620      50                                  7,5                      
  60FE cL S         N=20 {I5} for L=7; N=40 {I10} for L=5.                       
  60FE cL           Configuration ((f5/2)(g9/2))7-, ((f5/2)(d5/2))5-             
- 60FE  L 6620      50                                  8+6      70        20    
+ 60FE  L 6620      50                                  8+6                      
+ 60FE cL $S$ =70 {I20}                                                          
  60FE cL           Unresolved doublet, can be fitted with a pure L=6            
  60FExcL configuration.                                                         
  60FE cL           N=70 {I20} for configuration (g9/2){+2}8+ +                  
