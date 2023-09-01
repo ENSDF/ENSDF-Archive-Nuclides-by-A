@@ -3825,15 +3825,21 @@
  58NI c  E=18 MeV, FWHM=200-500 keV (1972Ev02); E=15 MeV, FWHM=720 keV          
  58NIxc  (1975Al05)                                                             
  58NI c  Measured: |s(E(n),|q), DWBA analysis                                   
- 58NI CL S$LABEL=DS/DW(max) (MB/SR)                                             
  58NI cL S$At 0|' for g.s. and 9940 levels and 20|' for other levels            
- 58NI  L 0.0                                           0        0.77       8    
- 58NI  L 3550      30                                  0        1.01      10    
- 58NI  L 4260      80                                  2        0.17       2    
- 58NI  L 6900      50                                  (2,3)    0.15       2    
- 58NI  L 7570      30                                           0.17       2    
- 58NI  L 9940      60                                           0.33       3    
- 58NI  L 10590     50                                  0        1.06      10    
+ 58NI  L 0.0                                           0                        
+ 58NI cL $d|s/d|W(max)=0.77 {I8}                                                
+ 58NI  L 3550      30                                  0                        
+ 58NI cL $d|s/d|W(max)=1.01 {I10}                                               
+ 58NI  L 4260      80                                  2                        
+ 58NI cL $d|s/d|W(max)=0.17 {I2}                                                
+ 58NI  L 6900      50                                  (2,3)                    
+ 58NI cL $d|s/d|W(max)=0.15 {I2}                                                
+ 58NI  L 7570      30                                                           
+ 58NI cL $d|s/d|W(max)=0.17 {I2}                                                
+ 58NI  L 9940      60                                                           
+ 58NI cL $d|s/d|W(max)=0.33 {I3}                                                
+ 58NI  L 10590     50                                  0                        
+ 58NI cL $d|s/d|W(max)=1.06 {I10}                                               
                                                                                 
  58NI    56FE(A,2NG)                   1976BA10                  10NDS    201004
  58NI  H TYP=FUL$AUT=CAROLINE D. NESARAJA, SCOTT D. GERAEDTS AND BALRAJ SINGH$  
@@ -5802,7 +5808,6 @@
  58NI c  1974GrZK: E=40 MeV, measured |s(|q), DWBA analysis                     
  58NI c  1974Ko08: E=46.5 MeV, FWHM|?50 keV; measured |s(|q), DWBA              
  58NI2c  analysis                                                               
- 58NI CL S$ LABEL=DS/DW(max) (UB/SR)                                            
  58NI cL S$From 1974GrZK                                                        
  58NI cL S(A)      |s(total) in |mb (1974Ko08)                                  
  58NI cL E,L$E and L for levels with E>5590 and E(5170,5410) are from           
@@ -5811,45 +5816,78 @@
  58NI4cL to {+58}Ni, the J|p values for the 3620 and 3898 levels were taken from
  58NI5cL the literature, and |s(3898,5410) were not integrated values but       
  58NI6cL maximum cross sections.                                                
- 58NI  L 0.0                                           0        806             
- 58NI  L 1459       6                                  2        123             
- 58NI  L 2461       7                                  4        27              
- 58NI  L 2774       9                                  (2)      5               
- 58NI  L 2939      20                                  0        15              
- 58NI  L 3037       9                                  (1,2)    37              
+ 58NI  L 0.0                                           0                        
+ 58NI cL $S$ =806                                                               
+ 58NI  L 1459       6                                  2                        
+ 58NI cL $S$ =123                                                               
+ 58NI  L 2461       7                                  4                        
+ 58NI cL $S$ =27                                                                
+ 58NI  L 2774       9                                  (2)                      
+ 58NI cL $S$ =5                                                                 
+ 58NI  L 2939      20                                  0                        
+ 58NI cL $S$ =15                                                                
+ 58NI  L 3037       9                                  (1,2)                    
+ 58NI cL $S$ =37                                                                
  58NI cL L         2 in 1974Ko08                                                
- 58NI  L 3266       9                                  (1,2)    23              
+ 58NI  L 3266       9                                  (1,2)                    
+ 58NI cL $S$ =23                                                                
  58NI cL L         2 in 1974Ko08                                                
- 58NI  L 3421      20                                           1               
- 58NI  L 3618       6                                  4        8               
- 58NI  L 3773       7                                           1         LT    
- 58NI  L 3889      10                                  (2)      3               
- 58NI  L 4103      10                                  (2)      3               
- 58NI  L 4298      20                                           1               
- 58NI  L 4337      20                                           2               
- 58NI  L 4397       8                                  4        22              
- 58NI  L 4471      20                                  (3,4)    12              
+ 58NI  L 3421      20                                                           
+ 58NI cL $S$ =1                                                                 
+ 58NI  L 3618       6                                  4                        
+ 58NI cL $S$ =8                                                                 
+ 58NI  L 3773       7                                                           
+ 58NI cL $S$ =1 {ILT}                                                           
+ 58NI  L 3889      10                                  (2)                      
+ 58NI cL $S$ =3                                                                 
+ 58NI  L 4103      10                                  (2)                      
+ 58NI cL $S$ =3                                                                 
+ 58NI  L 4298      20                                                           
+ 58NI cL $S$ =1                                                                 
+ 58NI  L 4337      20                                                           
+ 58NI cL $S$ =2                                                                 
+ 58NI  L 4397       8                                  4                        
+ 58NI cL $S$ =22                                                                
+ 58NI  L 4471      20                                  (3,4)                    
+ 58NI cL $S$ =12                                                                
  58NI cL L         3 in 1974Ko08                                                
- 58NI  L 4515      20                                           3               
- 58NI  L 4750       7                                  4        33              
- 58NI  L 5156      11                                  2        44              
+ 58NI  L 4515      20                                                           
+ 58NI cL $S$ =3                                                                 
+ 58NI  L 4750       7                                  4                        
+ 58NI cL $S$ =33                                                                
+ 58NI  L 5156      11                                  2                        
+ 58NI cL $S$ =44                                                                
  58NI cL E         probable doublet at 5170 {I40} with L=2(+6) (1974Ko08)       
- 58NI  L 5488      11                                  4        11.7        A   
- 58NI  L 5585      13                                  (3)      14.3        A   
+ 58NI  L 5488      11                                  4                    A   
+ 58NI cL $S$ =11.7                                                              
+ 58NI  L 5585      13                                  (3)                  A   
+ 58NI cL $S$ =14.3                                                              
  58NI cL L         2 in 1974Ko08                                                
- 58NI  L 5960      40                                  (0)      12.5        A   
- 58NI  L 6400      40                                  (2)      12.8        A   
- 58NI  L 6560      40                                  (4)      11.7        A   
+ 58NI  L 5960      40                                  (0)                  A   
+ 58NI cL $S$ =12.5                                                              
+ 58NI  L 6400      40                                  (2)                  A   
+ 58NI cL $S$ =12.8                                                              
+ 58NI  L 6560      40                                  (4)                  A   
+ 58NI cL $S$ =11.7                                                              
  58NI  L 6740      40                                                           
- 58NI  L 6860      40                                  3        12.6        A   
- 58NI  L 7220      40                                  (3)      16.0        A   
- 58NI  L 8830      40                                  2        33.0        A   
- 58NI  L 9310      40                                  4        21.4        A   
- 58NI  L 9890      40                                  2        23.0        A   
- 58NI  L 10630     40                                  4        25.7        A   
- 58NI  L 11510     40                                  (3)      13.7        A   
- 58NI  L 11850     40                                  (3)      11.1        A   
- 58NI  L 14470     40                                  (0)      15.5        A   
+ 58NI  L 6860      40                                  3                    A   
+ 58NI cL $S$ =12.6                                                              
+ 58NI  L 7220      40                                  (3)                  A   
+ 58NI cL $S$ =16.0                                                              
+ 58NI  L 8830      40                                  2                    A   
+ 58NI cL $S$ =33.0                                                              
+ 58NI  L 9310      40                                  4                    A   
+ 58NI cL $S$ =21.4                                                              
+ 58NI  L 9890      40                                  2                    A   
+ 58NI cL $S$ =23.0                                                              
+ 58NI  L 10630     40                                  4                    A   
+ 58NI cL $S$ =25.7                                                              
+ 58NI  L 11510     40                                  (3)                  A   
+ 58NI cL $S$ =13.7                                                              
+ 58NI  L 11850     40                                  (3)                  A   
+ 58NI cL $S$ =11.1                                                              
+ 58NI  L 14470     40                                  (0)                  A   
+ 58NI cL $S$ =15.5                                                              
                                                                                 
  58NI    NI(K-,XG)                     1972BA55                  10NDS    201004
  58NI  H TYP=FUL$AUT=CAROLINE D. NESARAJA, SCOTT D. GERAEDTS AND BALRAJ SINGH$  
