@@ -2,7 +2,7 @@
 161GD  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161GD  Q 1955.8    155635.4  109314    10-1252   5     2012WA38                 
 161GD cQ $Note: Current evaluation has used the following Q record              
-161GD cQ $  1955.5  {I14} 5635.4 {I10}  9433  syst -1204  {I50}    2009AuZZ     
+161GD2cQ $  1955.5  {I14} 5635.4 {I10}  9433  syst -1204  {I50}    2009AuZZ     
 161GD cQ SP        The uncertainty to be associated with this estimated value   
 161GD2cQ is 200 keV (2009AuZZ).                                                 
 161GD cQ           2003Au03 report the same values for Q(|b{+-}) and S(n). For  
@@ -312,7 +312,6 @@
 161GD4cL The authors' comments on the degree to which the data support          
 161GD5cL these band assignments are summarized in footnotes for each band.      
 161GD6cL These assignments agree with those in the {+161}Gd Adopted Levels.     
-161GD CL S$LABEL=d|s/d|W(|mb/sr)                                                
 161GD cL S         Measured at 90|'                                             
 161GD DL               Levels are 5/2(0), 7/2(73), 9/2(163), and 11/2(276).     
 161GD DL               Levels are 3/2(313) 7/2(part of 438), and 11/2(645).     
@@ -354,46 +353,83 @@
 161GD CL BAND(E)   5/2[512] band                                                
 161GD CL BAND(F)   1/2[510] band                                                
 161GD CL BAND(G)   1/2[651] band                                                
-161GD  L  0          5/2-                                        20         A   
-161GD  L 73        3 7/2-                                        20       APA   
-161GD  L 163       3 9/2-                                        22         A   
-161GD  L 276       3 11/2-                                        7         A   
-161GD  L 313       3 3/2-                                        52         B   
-161GD  L 356       3 1/2-                                       168         C   
-161GD  L 397       3 3/2-                                        15         C   
-161GD  L 438       3                                            195         M   
+161GD  L  0          5/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=20                                                    
+161GD  L 73        3 7/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=20 {IAP}                                              
+161GD  L 163       3 9/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=22                                                    
+161GD  L 276       3 11/2-                                                  A   
+161GD cL $d|s/d|W(|mb/sr)=7                                                     
+161GD  L 313       3 3/2-                                                   B   
+161GD cL $d|s/d|W(|mb/sr)=52                                                    
+161GD  L 356       3 1/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=168                                                   
+161GD  L 397       3 3/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=15                                                    
+161GD  L 438       3                                                        M   
+161GD cL $d|s/d|W(|mb/sr)=195                                                   
 161GD3 L FLAG=H                                                                 
-161GD  L 510       3 9/2+                                        24         D   
+161GD  L 510       3 9/2+                                                   D   
+161GD cL $d|s/d|W(|mb/sr)=24                                                    
 161GD3 L FLAG=H                                                                 
-161GD  L 529       3 7/2-                                        67         C   
+161GD  L 529       3 7/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=67                                                    
 161GD3 L FLAG=K                                                                 
 161GD  L 585       AP11/2+                                                  D   
-161GD  L 604       3 9/2-                                        13         C   
-161GD  L 645       3 11/2-                                       15         B   
-161GD  L 681       3 13/2+                                       51         D   
-161GD  L 753       AP11/2-                                        2       APC   
-161GD  L 809       AP5/2-                                         3       APE   
-161GD  L 834       3 (1/2,3/2)-                                  82         Q   
+161GD  L 604       3 9/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=13                                                    
+161GD  L 645       3 11/2-                                                  B   
+161GD cL $d|s/d|W(|mb/sr)=15                                                    
+161GD  L 681       3 13/2+                                                  D   
+161GD cL $d|s/d|W(|mb/sr)=51                                                    
+161GD  L 753       AP11/2-                                                  C   
+161GD cL $d|s/d|W(|mb/sr)=2 {IAP}                                               
+161GD  L 809       AP5/2-                                                   E   
+161GD cL $d|s/d|W(|mb/sr)=3 {IAP}                                               
+161GD  L 834       3 (1/2,3/2)-                                             Q   
+161GD cL $d|s/d|W(|mb/sr)=82                                                    
 161GD  L 889       3 7/2-                                                   E   
-161GD  L 925       3                                             28             
-161GD  L 972       3 13/2+                                       64         L   
-161GD  L 994       3 9/2-                                        16         E   
-161GD  L 1049      5                                             16             
-161GD  L 1097      5                                              9             
-161GD  L 1123      5 11/2-                                       11         E   
-161GD  L 1177      5                                             35             
-161GD  L 1309      5 1/2-                                         5         F   
-161GD  L 1339      5 3/2-                                       300         F   
-161GD  L 1378      5                                             79             
-161GD  L 1403      5 5/2-                                        98         F   
-161GD  L 1413      5                                             93             
-161GD  L 1466      5 7/2-                                        46         F   
-161GD  L 1489      5 1/2+                                       157         G   
-161GD  L 1501      5 3/2+                                       137         G   
-161GD  L 1520      5                                             33             
-161GD  L 1556      5 5/2+                                       309         G   
-161GD  L 1591      5 7/2+                                        37         G   
-161GD  L 1615      5                                             50             
-161GD  L 1643      5                                             19             
-161GD  L 1664      5                                             27             
+161GD  L 925       3                                                            
+161GD cL $d|s/d|W(|mb/sr)=28                                                    
+161GD  L 972       3 13/2+                                                  L   
+161GD cL $d|s/d|W(|mb/sr)=64                                                    
+161GD  L 994       3 9/2-                                                   E   
+161GD cL $d|s/d|W(|mb/sr)=16                                                    
+161GD  L 1049      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=16                                                    
+161GD  L 1097      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=9                                                     
+161GD  L 1123      5 11/2-                                                  E   
+161GD cL $d|s/d|W(|mb/sr)=11                                                    
+161GD  L 1177      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=35                                                    
+161GD  L 1309      5 1/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=5                                                     
+161GD  L 1339      5 3/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=300                                                   
+161GD  L 1378      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=79                                                    
+161GD  L 1403      5 5/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=98                                                    
+161GD  L 1413      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=93                                                    
+161GD  L 1466      5 7/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=46                                                    
+161GD  L 1489      5 1/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=157                                                   
+161GD  L 1501      5 3/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=137                                                   
+161GD  L 1520      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=33                                                    
+161GD  L 1556      5 5/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=309                                                   
+161GD  L 1591      5 7/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=37                                                    
+161GD  L 1615      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=50                                                    
+161GD  L 1643      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=19                                                    
+161GD  L 1664      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=27                                                    
                                                                                 
