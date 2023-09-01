@@ -4,7 +4,7 @@
  63CU  H TYP=FUL$AUT=BAI ERJUN, HUO JUNDE$CIT=NDS 92, 147 (2001)$CUT=1-Mar-1999$
  63CU  Q -3366.2   1610863.7 5 6122.41 6 -5775.1 4     2012WA38                 
  63CU cQ $Note: Current evaluation has used the following Q record              
- 63CU cQ -3366.5   1610853.0 {I416122}.41 {I6} -5776.0333    2003Au03           
+ 63CU2cQ -3366.5   1610853.0 {I416122}.41 {I6} -5776.0333    2003Au03           
  63CU c  Other: {+45}Sc({+18}O,|g) (1995Dr05).                                  
  63CU2c  E=54-149 MeV, gnr energy spectra and angular distribution              
  63CU3c  measurements for decay of excited {+63}Cu compound nucleus populated   
@@ -2636,17 +2636,24 @@
  63CU c  E=28.1, 30.1, 32.1 MeV                                                 
  63CU cL L         From DWBA analysis of |s(|q)                                 
  63CU cL J         Values assumed by the authors for the extraction of S        
- 63CU CL S$LABEL=C2S'                                                           
  63CU cL S         C{+2}S({+7}Li)=0.59 from S({+7}Li)=0.8884 (Cohen and Kurath) 
  63CUxcL assumed                                                                
- 63CU  L 0           3/2-                              1        2.4             
- 63CU  L 670         1/2-                              1        1.4             
- 63CU  L 960         5/2-                              3        2.8             
- 63CU  L 1330        7/2-                              3        0.80            
- 63CU  L 1410        5/2-                              3        3.5             
- 63CU  L 2060        1/2-                              1        0.60            
- 63CU  L 2350        5/2-                              3        0.78            
- 63CU  L 2510        9/2+                              4        5.2             
+ 63CU  L 0           3/2-                              1                        
+ 63CU cL $C{+2}S'=2.4                                                           
+ 63CU  L 670         1/2-                              1                        
+ 63CU cL $C{+2}S'=1.4                                                           
+ 63CU  L 960         5/2-                              3                        
+ 63CU cL $C{+2}S'=2.8                                                           
+ 63CU  L 1330        7/2-                              3                        
+ 63CU cL $C{+2}S'=0.80                                                          
+ 63CU  L 1410        5/2-                              3                        
+ 63CU cL $C{+2}S'=3.5                                                           
+ 63CU  L 2060        1/2-                              1                        
+ 63CU cL $C{+2}S'=0.60                                                          
+ 63CU  L 2350        5/2-                              3                        
+ 63CU cL $C{+2}S'=0.78                                                          
+ 63CU  L 2510        9/2+                              4                        
+ 63CU cL $C{+2}S'=5.2                                                           
                                                                                 
  63CU    62NI(12C,11B)                 1977PE05,1974BE58         ENSDF    200906
  63CU  H TYP=FUL$AUT=HUO JUNDE, YANG DONG, HUO MEIRONG,$CIT=ENSDF$              
@@ -2657,17 +2664,24 @@
  63CU cL E         From 1977Pe05, except where noted otherwise                  
  63CU cL E(A)      From 1974Be58                                                
  63CU cL J         Values assumed by the authors for the extraction of S        
- 63CU CL S$LABEL=S'                                                             
  63CU cL S         From 1977Pe05 assuming S({+12}C)=2.44, except as noted       
  63CU cL S(A)      From 1974Be58 assuming S({+12}C)=2.98                        
- 63CU  L 0           3/2-                              1        2.0             
- 63CU  L 671         1/2-                              1        0.80            
- 63CU  L 962         5/2-                              3        2.5             
- 63CU  L 1412        5/2-                              3        3.3             
- 63CU  L 2509        9/2+                              4        5.3             
- 63CU  L 3280        5/2-                              3        0.42        A   
- 63CU  L 3500        5/2+                              2        0.24        A   
- 63CU  L 3970        9/2+                              4        1.3         A   
+ 63CU  L 0           3/2-                              1                        
+ 63CU cL $S'=2.0                                                                
+ 63CU  L 671         1/2-                              1                        
+ 63CU cL $S'=0.80                                                               
+ 63CU  L 962         5/2-                              3                        
+ 63CU cL $S'=2.5                                                                
+ 63CU  L 1412        5/2-                              3                        
+ 63CU cL $S'=3.3                                                                
+ 63CU  L 2509        9/2+                              4                        
+ 63CU cL $S'=5.3                                                                
+ 63CU  L 3280        5/2-                              3                    A   
+ 63CU cL $S'=0.42                                                               
+ 63CU  L 3500        5/2+                              2                    A   
+ 63CU cL $S'=0.24                                                               
+ 63CU  L 3970        9/2+                              4                    A   
+ 63CU cL $S'=1.3                                                                
                                                                                 
  63CU    62NI(16O,15N)                 1977PE05,1974BE58         ENSDF    200906
  63CU  H TYP=FUL$AUT=HUO JUNDE, YANG DONG, HUO MEIRONG,$CIT=ENSDF$              
@@ -2679,19 +2693,28 @@
  63CU cL E         From 1977Pe05, except as noted                               
  63CU cL E(A)      From 1974Be58                                                
  63CU cL J         Value assumed by the authors for the extraction of S         
- 63CU CL S$LABEL=S'                                                             
  63CU cL S         From 1977Pe05 assuming S({+16}O)=2, except as noted          
  63CU cL S(A)      From 1974Be58 assuming S({+16}O)=2.14                        
- 63CU  L 0           3/2-                              1        2.6             
- 63CU  L 671         1/2-                              1        1.0             
- 63CU  L 962         5/2-                              3        3.7             
- 63CU  L 1412        5/2-                              3        2.8             
- 63CU  L 2030        1/2-                              1        0.60        A   
- 63CU  L 2509        9/2+                              4        4.9             
- 63CU  L 3280        5/2-                              3        0.60        A   
- 63CU  L 3500        5/2+                              2        0.42        A   
- 63CU  L 3970        9/2+                              4        0.80        A   
- 63CU  L 4890        9/2+                              4        0.30        A   
+ 63CU  L 0           3/2-                              1                        
+ 63CU cL $S'=2.6                                                                
+ 63CU  L 671         1/2-                              1                        
+ 63CU cL $S'=1.0                                                                
+ 63CU  L 962         5/2-                              3                        
+ 63CU cL $S'=3.7                                                                
+ 63CU  L 1412        5/2-                              3                        
+ 63CU cL $S'=2.8                                                                
+ 63CU  L 2030        1/2-                              1                    A   
+ 63CU cL $S'=0.60                                                               
+ 63CU  L 2509        9/2+                              4                        
+ 63CU cL $S'=4.9                                                                
+ 63CU  L 3280        5/2-                              3                    A   
+ 63CU cL $S'=0.60                                                               
+ 63CU  L 3500        5/2+                              2                    A   
+ 63CU cL $S'=0.42                                                               
+ 63CU  L 3970        9/2+                              4                    A   
+ 63CU cL $S'=0.80                                                               
+ 63CU  L 4890        9/2+                              4                    A   
+ 63CU cL $S'=0.30                                                               
                                                                                 
  63CU    63CU(G,G')                    1976SW01,1981CA10         ENSDF    200906
  63CU  H TYP=FUL$AUT=HUO JUNDE, YANG DONG, HUO MEIRONG,$CIT=ENSDF$              
@@ -3453,18 +3476,21 @@
  63CU cL L         From comparison of |s(|q) with shapes for levels             
  63CU2cL with known J|p (1965Ha27), except as noted                             
  63CU cL J         From 1961Sa03, except as noted.                              
- 63CU CL S$LABEL=BEL                                                            
  63CU cL S         Deduced from data given in 1965Ha27 assuming adopted J|p     
  63CU  L 0           3/2-                                                       
  63CU cL J         |s(|q), coupled channel analysis, see 1990Ba23.              
- 63CU  L 668         1/2-                              2        0.009           
+ 63CU  L 668         1/2-                              2                        
+ 63CU cL $B(EL)=0.009                                                           
  63CU cL           Fitted |b{-L}=0.04 (1990Ba23)                                
- 63CU  L 961                                           2        0.0297          
+ 63CU  L 961                                           2                        
+ 63CU cL $B(EL)=0.0297                                                          
  63CU cL           Fitted |b{-L}=0.08 (1990Ba23)                                
- 63CU  L 1327                                          2        0.0324          
+ 63CU  L 1327                                          2                        
+ 63CU cL $B(EL)=0.0324                                                          
  63CU  L 1412                                          (2)                      
  63CU cL E         weakly excited                                               
- 63CU  L 1547                                          (2)      0.00144         
+ 63CU  L 1547                                          (2)                      
+ 63CU cL $B(EL)=0.00144                                                         
  63CU cL E         weakly excited                                               
  63CU  L 2510        9/2+                              3                        
  63CU  L 3320                                          3                        
