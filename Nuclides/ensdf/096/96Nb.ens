@@ -3,7 +3,7 @@
  96NB2 H CUT=1-Apr-2008$                                                        
  96NB  Q 3187      4 6893    4 7234    4 -3215   10    2012WA38                 
  96NB cQ $Note: Current evaluation has used the following Q record              
- 96NB cQ 3187      3 {I6893}    3 {I7235}    4 -3215   10    2003Au03           
+ 96NB2cQ 3187      3 {I6893}    3 {I7235}    4 -3215   10    2003Au03           
  96NB cL E$From least-squares fit to E|g, unless otherwise noted.               
  96NB cL E(C)$From ({+3}He,t).                                                  
  96NB cL J$From Hauser-Feshbach analysis and mult of |g's. Additionally,        
@@ -297,16 +297,23 @@
  96NB c  J|p({+97}Mo)=5/2+                                                      
  96NB c  E=17 MeV; FWHM|?18 keV                                                 
  96NB c  Measured: |s(E, |q); DWBA analysis                                     
- 96NB CL S$LABEL=d|s/d|W(50|')(|mb/sr)                                          
  96NB cL J$Adopted values                                                       
- 96NB  L 0.0         6+                                4        102             
- 96NB  L 40        8 (5+)                              4        92              
- 96NB  L 147       8 (4+)                              4        56              
- 96NB  L 192       8 (3+)                              4        44              
- 96NB  L 230       8 (7+)                              4        62              
- 96NB  L 521       8 (2-)                              1        177             
- 96NB  L 644       8 (2+)                              4        18              
- 96NB  L 876       8 (3-)                              1        258             
+ 96NB  L 0.0         6+                                4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=102                                             
+ 96NB  L 40        8 (5+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=92                                              
+ 96NB  L 147       8 (4+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=56                                              
+ 96NB  L 192       8 (3+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=44                                              
+ 96NB  L 230       8 (7+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=62                                              
+ 96NB  L 521       8 (2-)                              1                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=177                                             
+ 96NB  L 644       8 (2+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=18                                              
+ 96NB  L 876       8 (3-)                              1                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=258                                             
  96NB cL J$from DWBA analysis in 1984Cl01                                       
                                                                                 
  96NB    98MO(D,A)                     1974SCYV                  08NDS    200810
@@ -319,31 +326,55 @@
  96NBacL large by |?10 keV.                                                     
  96NB cL J$Adopted values                                                       
  96NB cL L$From DWBA.                                                           
- 96NB CL S$LABEL=|s(45|')(mb/sr)                                                
  96NB  L 0           6+                                                         
- 96NB  L 49        10(5+)                              5        12.6      11    
- 96NB  L 152       10(4+)                              3        2.2       6     
- 96NB  L 192       10(3+)                              3        5.4       9     
- 96NB  L 233       5 (7+)                              6        30.3      16    
- 96NB  L 521       5 (2-)                              2        61.0      22    
- 96NB  L 644       10(2+)                              3        4.6       7     
- 96NB  L 696       10(3-)                              2        3.3       8     
- 96NB  L 874       5                                            24.9      14    
- 96NB  L 1001      10                                           3.2       6     
- 96NB  L 1041      10                                           3.1       6     
- 96NB  L 1116      10                                           2.3       8     
- 96NB  L 1159      10                                           2.2       7     
- 96NB  L 1250      10                                           3.8       7     
- 96NB  L 1321      10                                           8.0       14    
- 96NB  L 1368      10                                           5.2       10    
- 96NB  L 1427      5                                            76.6      31    
- 96NB  L 1488      10                                           9.0       15    
- 96NB  L 1537      10                                           6.0       13    
- 96NB  L 1607      10                                           8.7       14    
- 96NB  L 1652      10                                           13.0      28    
- 96NB  L 1720      10                                           21.3      19    
- 96NB  L 1810      10                                           21.3      18    
- 96NB  L 1872      10                                           13.1      15    
- 96NB  L 1937      10                                           9.9       21    
- 96NB  L 1973      10                                           4.5       15    
+ 96NB  L 49        10(5+)                              5                        
+ 96NB cL $|s(45|')(mb/sr)=12.6 {I11}                                            
+ 96NB  L 152       10(4+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=2.2 {I6}                                              
+ 96NB  L 192       10(3+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=5.4 {I9}                                              
+ 96NB  L 233       5 (7+)                              6                        
+ 96NB cL $|s(45|')(mb/sr)=30.3 {I16}                                            
+ 96NB  L 521       5 (2-)                              2                        
+ 96NB cL $|s(45|')(mb/sr)=61.0 {I22}                                            
+ 96NB  L 644       10(2+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=4.6 {I7}                                              
+ 96NB  L 696       10(3-)                              2                        
+ 96NB cL $|s(45|')(mb/sr)=3.3 {I8}                                              
+ 96NB  L 874       5                                                            
+ 96NB cL $|s(45|')(mb/sr)=24.9 {I14}                                            
+ 96NB  L 1001      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.2 {I6}                                              
+ 96NB  L 1041      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.1 {I6}                                              
+ 96NB  L 1116      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=2.3 {I8}                                              
+ 96NB  L 1159      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=2.2 {I7}                                              
+ 96NB  L 1250      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.8 {I7}                                              
+ 96NB  L 1321      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=8.0 {I14}                                             
+ 96NB  L 1368      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=5.2 {I10}                                             
+ 96NB  L 1427      5                                                            
+ 96NB cL $|s(45|')(mb/sr)=76.6 {I31}                                            
+ 96NB  L 1488      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=9.0 {I15}                                             
+ 96NB  L 1537      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=6.0 {I13}                                             
+ 96NB  L 1607      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=8.7 {I14}                                             
+ 96NB  L 1652      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=13.0 {I28}                                            
+ 96NB  L 1720      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=21.3 {I19}                                            
+ 96NB  L 1810      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=21.3 {I18}                                            
+ 96NB  L 1872      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=13.1 {I15}                                            
+ 96NB  L 1937      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=9.9 {I21}                                             
+ 96NB  L 1973      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=4.5 {I15}                                             
                                                                                 
