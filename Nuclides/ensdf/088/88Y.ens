@@ -592,7 +592,7 @@
  88Y  PN                                                                     3  
  88Y   L 0            4-                106.626 D 21                            
  88Y   L 392.86    9  1+                0.301 MS  3                          M1 
- 88Y   G 392.87    9            E3                      0.0279   100            
+ 88Y   G 392.87    9 97.3    1  E3                      0.0279   100            
  88Y X G EKC=0.025 10$K/T=0.0233 4$L/T=0.00322 5$M/T=0.000554 8$N/T=7.14E-5 10$ 
  88Y X G O/T=3.91E-6 6                                                          
  88Y S G KC=0.0239 4$LC=0.00331 5$MC=0.000569 8$NC=7.34E-5 11$OC=4.01E-6 6      
@@ -1245,19 +1245,23 @@
  88Y  cL L$From DWBA (1973Da10).                                                
  88Y  cL S$Enhancement factor |e defined by |s(exp)=|e|*|s(DWBA) from           
  88Y 2cL 1973Da10. Uncertainty in absolute cross sections is 20%.               
- 88Y  CL S$LABEL=EPSILON                                                        
  88Y  cL E(C)$Energetically not resolved but L=1+2 indicates doublet.           
  88Y  cL L(A)$For the unresolved doublet.                                       
  88Y  cL E(B)$Broadened peak indicates unresolved doublet.                      
- 88Y   L 0            4-                                3        2              
+ 88Y   L 0            4-                                3                       
+ 88Y  cL $|e=2                                                                  
  88Y  cL $d|s/d|W{-max}=195 |mb/sr (1973Da10)                                   
- 88Y   L 233       2  5-                                5        0.8            
+ 88Y   L 233       2  5-                                5                       
+ 88Y  cL $|e=0.8                                                                
  88Y  cL $d|s/d|W{-max}=45 |mb/sr (1973Da10)                                    
- 88Y   L 393       2                                    0+2      5              
+ 88Y   L 393       2                                    0+2                     
+ 88Y  cL $|e=5                                                                  
  88Y  cL $d|s/d|W{-max}=307 |mb/sr (1973Da10)                                   
- 88Y   L 706       3                                    1        2          C   
+ 88Y   L 706       3                                    1                   C   
+ 88Y  cL $|e=2                                                                  
  88Y  cL $d|s/d|W{-max}=40 |mb/sr (1973Da10)                                    
- 88Y   L 707       3                                    2        0.5        C   
+ 88Y   L 707       3                                    2                   C   
+ 88Y  cL $|e=0.5                                                                
  88Y  cL $d|s/d|W{-max}=98 |mb/sr (1973Da10)                                    
  88Y   L 844       2                                                            
  88Y  cL $d|s/d|W{-max}=16 |mb/sr (1973Da10)                                    
@@ -1265,45 +1269,59 @@
  88Y  cL $d|s/d|W{-max}=8 |mb/sr (1973Da10)                                     
  88Y   L 1127      3                                                            
  88Y  cL $d|s/d|W{-max}=5 |mb/sr (1973Da10)                                     
- 88Y   L 1264      6                                    (3)      2              
+ 88Y   L 1264      6                                    (3)                     
+ 88Y  cL $|e=2                                                                  
  88Y  cL $d|s/d|W{-max}=30 |mb/sr (1973Da10)                                    
- 88Y   L 1274      3                                    2+0      0.9            
+ 88Y   L 1274      3                                    2+0                     
+ 88Y  cL $|e=0.9                                                                
  88Y  cL $d|s/d|W{-max}=70 |mb/sr (1973Da10)                                    
- 88Y   L 1315      6                                    5        0.7            
+ 88Y   L 1315      6                                    5                       
+ 88Y  cL $|e=0.7                                                                
  88Y  cL $d|s/d|W{-max}=174 |mb/sr for combined 1315- and 1325-keV levels       
  88Y 2cL (1973Da10)                                                             
  88Y   L 1325      6                                                            
  88Y  cL $d|s/d|W{-max}=174 |mb/sr for combined 1315- and 1325-keV levels       
  88Y 2cL (1973Da10)                                                             
- 88Y   L 1460      3                                    (7)      0.7            
+ 88Y   L 1460      3                                    (7)                     
+ 88Y  cL $|e=0.7                                                                
  88Y  cL $d|s/d|W{-max}=21 |mb/sr (1973Da10)                                    
- 88Y   L 1475      4                                    3        0.5            
+ 88Y   L 1475      4                                    3                       
+ 88Y  cL $|e=0.5                                                                
  88Y  cL $d|s/d|W{-max}=50 |mb/sr (1973Da10)                                    
- 88Y   L 1562      4                                    0+2      1        APA   
+ 88Y   L 1562      4                                    0+2                 A   
+ 88Y  cL $|e=1 {IAP}                                                            
  88Y  cL $d|s/d|W{-max}=111 |mb/sr for combined 1562- and 1573-keV levels       
  88Y 2cL (1973Da10)                                                             
- 88Y   L 1573      4                                    0+2      1        APA   
+ 88Y   L 1573      4                                    0+2                 A   
+ 88Y  cL $|e=1 {IAP}                                                            
  88Y  cL $d|s/d|W{-max}=111 |mb/sr for combined 1562- and 1573-keV levels       
  88Y 2cL (1973Da10)                                                             
- 88Y   L 1598      4                                    3        2.3            
+ 88Y   L 1598      4                                    3                       
+ 88Y  cL $|e=2.3                                                                
  88Y  cL $d|s/d|W{-max}=35 |mb/sr (1973Da10)                                    
- 88Y   L 1702      4                                    4        1.2            
+ 88Y   L 1702      4                                    4                       
+ 88Y  cL $|e=1.2                                                                
  88Y  cL $d|s/d|W{-max}=64 |mb/sr (1973Da10)                                    
  88Y   L 1735      4                                                            
  88Y  cL $d|s/d|W{-max}=10 |mb/sr (1973Da10)                                    
- 88Y   L 1762      4                                    5        2              
+ 88Y   L 1762      4                                    5                       
+ 88Y  cL $|e=2                                                                  
  88Y  cL $d|s/d|W{-max}=30 |mb/sr (1973Da10)                                    
- 88Y   L 1827      4                                    3        1.0        B   
+ 88Y   L 1827      4                                    3                   B   
+ 88Y  cL $|e=1.0                                                                
  88Y  cL $d|s/d|W{-max}=122 |mb/sr (1973Da10)                                   
  88Y   L 1900      4                                                            
  88Y  cL $d|s/d|W{-max}=20 |mb/sr (1973Da10)                                    
- 88Y   L 1948      4                                    2        2.4            
+ 88Y   L 1948      4                                    2                       
+ 88Y  cL $|e=2.4                                                                
  88Y  cL $d|s/d|W{-max}=50 |mb/sr (1973Da10)                                    
  88Y   L 1971      6                                                            
  88Y  cL $d|s/d|W{-max}=15 |mb/sr (1973Da10)                                    
- 88Y   L 2056      4                                             (0.5)      B   
+ 88Y   L 2056      4                                                        B   
+ 88Y  cL $|e=(0.5)                                                              
  88Y  cL $d|s/d|W{-max}=10 |mb/sr (1973Da10)                                    
- 88Y   L 2127      4                                    (4)      (0.7)      B   
+ 88Y   L 2127      4                                    (4)                 B   
+ 88Y  cL $|e=(0.7)                                                              
  88Y  cL $d|s/d|W{-max}=67 |mb/sr (1973Da10)                                    
                                                                                 
  88Y     91ZR(POL P,A)                 1997GU01                  14NDS    201401
