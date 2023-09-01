@@ -3,7 +3,7 @@
 132BA2 H CIT=NDS 104, 497 (2005)$CUT=10-Feb-2005$                               
 132BA  Q -4.71E3   4 9822    3 7665    5 -999.6  15    2012WA38                 
 132BA cQ $Note: Current evaluation has used the following Q record              
-132BA cQ -4690     40 {I9822}.4 {I30} 7664   5 -999.7  {I18}    2003Au03        
+132BA2cQ -4690     40 {I9822}.4 {I30} 7664   5 -999.7  {I18}    2003Au03        
 132BA c  Measured mass: 1966Be10, 1968De17, 1986Au02                            
 132BA c  Measured isotope shifts, charge radii, moments by atomic spectroscopy  
 132BA2c  methods: 1974Fi06, 1976Ho13, 1980Si14, 1981Wa19, 1982ReZV, 1983Mu12,   
@@ -3805,21 +3805,23 @@
 132BA c  1958Fa01: (|a,|a'|g) E=5.6 MeV                                         
 132BA c  1985Bu01: ({+12}C,{+12}C') E=40 MeV                                    
 132BA c  1980Br01: ({+32}S,{+32}S'|g). Measured |g(|q,H). Deduced g factor      
-132BA CL S$ LABEL=EXCITATION PROBABILITY                                        
 132BA cL J$From adopted levels                                                  
 132BA cL T$From B(E2) and adopted branching ratios of |g rays                   
 132BA  L 0.0          0+                                                        
-132BA  L 465          2+               15.1 PS   11             0.0750    14    
+132BA  L 465          2+               15.1 PS   11                             
+132BA cL $EXCITATION PROBABILITY=0.0750 {I14}                                   
 132BA2 L BE2=0.86 6 $                                                           
 132BA2 L G=+0.34 3 (1980Br01)                                                   
 132BA cL $B(E2)=0.821 {I16} or 0.897 {I16}, depending on whether the sign       
 132BA2cL of product of four matrix elements is negative or positive.            
 132BA3cL Other: 0.73 {i18} (1958Fa01). 2001Ra27 adopt B(E2)=0.86 {I6}           
 132BA  G  465                                                                   
-132BA  L 1032         2+               1.08 PS   10              0.00458  14    
+132BA  L 1032         2+               1.08 PS   10                             
+132BA cL $EXCITATION PROBABILITY=0.00458 {I14}                                  
 132BA2 L BE2=0.073 3                                                            
 132BA cL $B(E2)(W.u.)(from 465,2+)=0.58 {I6}                                    
-132BA  L 2070         3-                                        0.00051   4     
+132BA  L 2070         3-                                                        
+132BA cL $EXCITATION PROBABILITY=0.00051 {I4}                                   
 132BA2 L BE3=0.176 22                                                           
                                                                                 
 132BA    133CS(P,2NG)                  1975KU05                  05NDS    200504
@@ -3934,41 +3936,52 @@
 132BA c  Other: 1972TaYR                                                        
 132BA cL E,L$From 1996Ca32, unless otherwise stated. Uncertainty                
 132BA2cL assigned as 8 keV from FWHM stated by 1996Ca32                         
-132BA CL S$LABEL=ENHANCEMENT FACTORS                                            
 132BA cL S$From 1996Ca32, uncertainties are 15%. See also 1980Ku10              
 132BA2cL for enhancement factors for 7 levels assuming different                
 132BA3cL configurations                                                         
 132BA cL E(A),L(B)$From 1980Ku10                                                
-132BA  L  0                                            0          100           
+132BA  L  0                                            0                        
+132BA cL $ENHANCEMENT=100                                                       
 132BA  L 465       8                                   2                        
 132BA  L 1032      10                                  2                    A   
 132BAF L FLAG=B                                                                 
 132BA  L 1129      10                                  4                    A   
 132BAF L FLAG=B                                                                 
-132BA  L 1504      8                                   0          2.12          
-132BA  L 1659      8                                   0          0.55          
+132BA  L 1504      8                                   0                        
+132BA cL $ENHANCEMENT=2.12                                                      
+132BA  L 1659      8                                   0                        
+132BA cL $ENHANCEMENT=0.55                                                      
 132BA  L 1685      10                                                       A   
 132BA  L 1948      8                                   4                        
 132BA  L 2068      8                                   3                        
 132BA  L 2119      8                                   5                        
-132BA  L 2271      8                                   0         3.37           
+132BA  L 2271      8                                   0                        
+132BA cL $ENHANCEMENT=3.37                                                      
 132BA  L 2384      10                                                       A   
-132BA  L 2406      8                                   0         11.2           
+132BA  L 2406      8                                   0                        
+132BA cL $ENHANCEMENT=11.2                                                      
 132BA  L 2482      10                                  7                    A   
 132BAF L FLAG=B                                                                 
 132BA  L 2660      10                                  (4)                  A   
 132BAF L FLAG=B                                                                 
-132BA  L 2736      8                                   0         1.29           
+132BA  L 2736      8                                   0                        
+132BA cL $ENHANCEMENT=1.29                                                      
 132BA  L 2768      10                                                       A   
-132BA  L 2886      8                                   0         0.75           
+132BA  L 2886      8                                   0                        
+132BA cL $ENHANCEMENT=0.75                                                      
 132BA  L 3228      10                                                       A   
-132BA  L 3412      8                                   0         1.15           
+132BA  L 3412      8                                   0                        
+132BA cL $ENHANCEMENT=1.15                                                      
 132BA cL E$3420 (1980Ku10)                                                      
-132BA  L 3445      8                                   0          1.98          
+132BA  L 3445      8                                   0                        
+132BA cL $ENHANCEMENT=1.98                                                      
 132BA  L 3697      10                                                       A   
-132BA  L 3751      8                                   0         1.50           
-132BA  L 3812      8                                   0         2.19           
-132BA  L 3882      8                                   0         0.92           
+132BA  L 3751      8                                   0                        
+132BA cL $ENHANCEMENT=1.50                                                      
+132BA  L 3812      8                                   0                        
+132BA cL $ENHANCEMENT=2.19                                                      
+132BA  L 3882      8                                   0                        
+132BA cL $ENHANCEMENT=0.92                                                      
 132BA  L 3904      10                                                       A   
 132BA  L 4083      10                                                       A   
                                                                                 
