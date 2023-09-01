@@ -1429,7 +1429,6 @@
  69GA cL J         From |s(E) and p'|g|g(|q) (1971St27), unless indicated       
  69GA2cL otherwise                                                              
  69GA cL L         From |s(E) (1971St27)                                        
- 69GA CL S$LABEL=(2J+1)^S                                                       
  69GA cL S         S=(N+1-Z)|G(p)P(n), where P(n) is the                        
  69GA2cL penetration factor (1971St27)                                          
  69GA  L 0                                                                     S
@@ -1439,9 +1438,11 @@
  69GA cL           E(p)(lab)=4035, |G(p)=0.03 keV, component of 10615           
  69GA  L 10597                         2.5 KEV                              A   
  69GA cL           E(p)(lab)=4046, |G(p)=0.10 keV, component of 10615           
- 69GA  L 10621       3/2-              30 KEV          1        0.28            
+ 69GA  L 10621       3/2-              30 KEV          1                        
+ 69GA cL $(2J+1)S=0.28                                                          
  69GA cL           E(p)(lab)=4070, |G(p)=2.0 keV, IAS(834 {+69}Zn)              
- 69GA  L 10655        5/2+             30 KEV          (2)      0.73            
+ 69GA  L 10655        5/2+             30 KEV          (2)                      
+ 69GA cL $(2J+1)S=0.73                                                          
  69GA cL           E(p)(lab)=4105, |G(p)=1.1 keV, IAS(872 {+69}Zn)              
  69GA  L 10686       (5/2+)            2.5 KEV                              A   
  69GA cL           E(p)(lab)=4136, |G(p)=0.07 keV, component of 10650           
@@ -1449,19 +1450,26 @@
  69GA cL           E(p)(lab)=4148, |G(p)=0.07 keV, component of 10650           
  69GA  L 10717       (5/2+)            2.5 KEV                              A   
  69GA cL           E(p)(lab)=4167, |G(p)=0.07 keV, component of 10650           
- 69GA  L 11404       5/2+              30 KEV          2        0.55            
+ 69GA  L 11404       5/2+              30 KEV          2                        
+ 69GA cL $(2J+1)S=0.55                                                          
  69GA cL           E(p)(lab)=4865, |G(p)=2.2 keV, IAS(1633 {+69}Zn)             
- 69GA  L 11483       1/2+              60 KEV          0        0.47            
+ 69GA  L 11483       1/2+              60 KEV          0                        
+ 69GA cL $(2J+1)S=0.47                                                          
  69GA cL           E(p)(lab)=4945, |G(p)=20.0 keV, IAS(1696 {+69}Zn)            
- 69GA  L 11601       (1/2-)            30 KEV          (1)      0.05            
+ 69GA  L 11601       (1/2-)            30 KEV          (1)                      
+ 69GA cL $(2J+1)S=0.05                                                          
  69GA cL           E(p)(lab)=5065, |G(p)=2.0 keV, IAS(1828 {+69}Zn)             
- 69GA  L 12028       1/2+              40 KEV          0        0.08            
+ 69GA  L 12028       1/2+              40 KEV          0                        
+ 69GA cL $(2J+1)S=0.08                                                          
  69GA cL           E(p)(lab)=5498, |G(p)=4.0 keV, IAS(2262 {+69}Zn)             
- 69GA  L 12178       5/2+              30 KEV          2        0.52            
+ 69GA  L 12178       5/2+              30 KEV          2                        
+ 69GA cL $(2J+1)S=0.52                                                          
  69GA cL           E(p)(lab)=5650, |G(p)=4.0 keV, IAS(2410 {+69}Zn)             
- 69GA  L 12331       5/2+              30 KEV          2        0.27            
+ 69GA  L 12331       5/2+              30 KEV          2                        
+ 69GA cL $(2J+1)S=0.27                                                          
  69GA cL           E(p)(lab)=5805, |G(p)=2.3 keV, IAS(2562 {+69}Zn)             
- 69GA  L 12434       1/2+              50 KEV          0        0.43            
+ 69GA  L 12434       1/2+              50 KEV          0                        
+ 69GA cL $(2J+1)S=0.43                                                          
  69GA cL           E(p)(lab)=5910, |G(p)=24.0 keV, IAS(2663 {+69}Zn)            
                                                                                 
  69GA    68ZN(D,N)                     1970CO17                  14NDS    201401
@@ -2269,91 +2277,138 @@
  69GA2c  to 60|' in steps of 5|'; DWBA analysis                                 
  69GA cL E         Uncertainties are upper limits                               
  69GA cL E(A)      Deduced from the analysis of a broad peak                    
- 69GA CL S$LABEL=EPSILON                                                        
  69GA cL S         Enhancement factor |e defined                                
  69GA2cL by: d|s/d|W(exp)=9.7N|e\                                               
  69GA3cL d|s/d|W(DWUCK) (1/(2L+1)); where the normalization factor N=25. The    
  69GA4cL enhancement factor for dominant transfer is given without parentheses; 
  69GA5cL it is given for the second L-transfer when the improved fit is         
  69GA6cL suspected to be artificial.                                            
- 69GA  L 0                                             0        2.4             
- 69GA  L 318       2                                   2        0.28            
+ 69GA  L 0                                             0                        
+ 69GA cL $|e=2.4                                                                
+ 69GA  L 318       2                                   2                        
+ 69GA cL $|e=0.28                                                               
  69GA  L 574       2                                                           ?
  69GA cL S         (<0.015) for L=2 and (<0.21) for L=4                         
- 69GA  L 870       2                                   0        0.20            
- 69GA  L 1027      2                                   2        0.22            
- 69GA  L 1107      2                                   2+(4)    0.70            
+ 69GA  L 870       2                                   0                        
+ 69GA cL $|e=0.20                                                               
+ 69GA  L 1027      2                                   2                        
+ 69GA cL $|e=0.22                                                               
+ 69GA  L 1107      2                                   2+(4)                    
+ 69GA cL $|e=0.70                                                               
  69GA cL S         (3.25) for a L=(4) component                                 
- 69GA  L 1337      2                                   2        1.60            
- 69GA  L 1488      2                                   2        1.125           
- 69GA  L 1527      2                                   0+(2)    0.040           
+ 69GA  L 1337      2                                   2                        
+ 69GA cL $|e=1.60                                                               
+ 69GA  L 1488      2                                   2                        
+ 69GA cL $|e=1.125                                                              
+ 69GA  L 1527      2                                   0+(2)                    
+ 69GA cL $|e=0.040                                                              
  69GA cL S         (0.07) for a L=(2) component                                 
- 69GA  L 1725      2                                   (2)+(4)  (0.075)         
+ 69GA  L 1725      2                                   (2)+(4)                  
+ 69GA cL $|e=(0.075)                                                            
  69GA cL S         (0.36) for a L=(4) component                                 
  69GA  L 1764      2                                                            
  69GA cL S$<0.36 for L=4                                                        
- 69GA  L 1893      2                                   2        0.34            
+ 69GA  L 1893      2                                   2                        
+ 69GA cL $|e=0.34                                                               
  69GA cL S         (0.01) for a L=(0) component                                 
  69GA  L 1925      2                                                            
  69GA cL S$(0.2) for L=(2), (0.045) for L=(4), and <0.035 for L=(3)             
- 69GA  L 1976      2                                   2        0.30            
- 69GA  L 2027      2                                   2        0.24            
- 69GA  L 2048      2                                   2        0.155           
- 69GA  L 2253      2                                   2        0.19            
- 69GA  L 2321      2                                   (3)      (0.15)          
+ 69GA  L 1976      2                                   2                        
+ 69GA cL $|e=0.30                                                               
+ 69GA  L 2027      2                                   2                        
+ 69GA cL $|e=0.24                                                               
+ 69GA  L 2048      2                                   2                        
+ 69GA cL $|e=0.155                                                              
+ 69GA  L 2253      2                                   2                        
+ 69GA cL $|e=0.19                                                               
+ 69GA  L 2321      2                                   (3)                      
+ 69GA cL $|e=(0.15)                                                             
  69GA  L 2355      2                                                            
  69GA cL S         (0.02) for L=(2) and (0.45) for L=(4)                        
- 69GA  L 2428      2                                   4        0.9             
+ 69GA  L 2428      2                                   4                        
+ 69GA cL $|e=0.9                                                                
  69GA  L 2460      2                                                            
- 69GA  L 2487      2                                   (3)      (0.085)         
+ 69GA  L 2487      2                                   (3)                      
+ 69GA cL $|e=(0.085)                                                            
  69GA  L 2530      5                                                            
  69GA cL S         (0.003) for L=(0) and (0.05) for L=(3)                       
- 69GA  L 2573      5                                   0        0.056           
- 69GA  L 2600      5                                   4        1.6             
- 69GA  L 2614      5                                   2        0.065           
- 69GA  L 2661      5                                   2        0.22            
+ 69GA  L 2573      5                                   0                        
+ 69GA cL $|e=0.056                                                              
+ 69GA  L 2600      5                                   4                        
+ 69GA cL $|e=1.6                                                                
+ 69GA  L 2614      5                                   2                        
+ 69GA cL $|e=0.065                                                              
+ 69GA  L 2661      5                                   2                        
+ 69GA cL $|e=0.22                                                               
  69GA  L 2722      5                                                            
- 69GA  L 2749      5                                   2        0.11            
+ 69GA  L 2749      5                                   2                        
+ 69GA cL $|e=0.11                                                               
  69GA  L 2766      5                                                           ?
- 69GA  L 2796      5                                   2        0.18            
- 69GA  L 2841      5                                   3        0.12            
- 69GA  L 2964      5                                   4        2.3             
- 69GA  L 2981      5                                   2        0.19            
+ 69GA  L 2796      5                                   2                        
+ 69GA cL $|e=0.18                                                               
+ 69GA  L 2841      5                                   3                        
+ 69GA cL $|e=0.12                                                               
+ 69GA  L 2964      5                                   4                        
+ 69GA cL $|e=2.3                                                                
+ 69GA  L 2981      5                                   2                        
+ 69GA cL $|e=0.19                                                               
  69GA  L 2995      5                                                            
  69GA  L 3054      5                                                            
  69GA cL S$0.12 for L=(2), 2.2 for L=(4)                                        
- 69GA  L 3098      5                                   4        5.4             
+ 69GA  L 3098      5                                   4                        
+ 69GA cL $|e=5.4                                                                
  69GA  L 3119      5                                                            
  69GA  L 3135      5                                                            
- 69GA  L 3192      5                                   (2)      (0.16)      A   
- 69GA  L 3202      5                                   (0)      (0.036)     A   
+ 69GA  L 3192      5                                   (2)                  A   
+ 69GA cL $|e=(0.16)                                                             
+ 69GA  L 3202      5                                   (0)                  A   
+ 69GA cL $|e=(0.036)                                                            
  69GA  L 3211      5                                                        A   
- 69GA  L 3240      5                                   4        7.6             
- 69GA  L 3280      5                                   0(+2)    0.006           
+ 69GA  L 3240      5                                   4                        
+ 69GA cL $|e=7.6                                                                
+ 69GA  L 3280      5                                   0(+2)                    
+ 69GA cL $|e=0.006                                                              
  69GA cL S         (0.022) for L=(2)                                            
- 69GA  L 3299      5                                   2        0.075           
- 69GA  L 3315      5                                   2        0.15            
- 69GA  L 3328      5                                   2        0.135           
- 69GA  L 3371      5                                   0(+2)    0.0077          
+ 69GA  L 3299      5                                   2                        
+ 69GA cL $|e=0.075                                                              
+ 69GA  L 3315      5                                   2                        
+ 69GA cL $|e=0.15                                                               
+ 69GA  L 3328      5                                   2                        
+ 69GA cL $|e=0.135                                                              
+ 69GA  L 3371      5                                   0(+2)                    
+ 69GA cL $|e=0.0077                                                             
  69GA cL S         (0.03) for L=(2)                                             
- 69GA  L 3490      5                                   4        2.4             
- 69GA  L 3578      5                                   2        0.105           
- 69GA  L 3655      5                                   2        0.365           
+ 69GA  L 3490      5                                   4                        
+ 69GA cL $|e=2.4                                                                
+ 69GA  L 3578      5                                   2                        
+ 69GA cL $|e=0.105                                                              
+ 69GA  L 3655      5                                   2                        
+ 69GA cL $|e=0.365                                                              
  69GA  L 3693      5                                                            
  69GA cL S$(0.005) for L=(0) and (0.105) for L=(2)                              
- 69GA  L 3757      5                                   0        0.025           
- 69GA  L 3795      5                                   (2)      (0.12)          
- 69GA  L 3881      5                                   2        0.26            
- 69GA  L 3928      5                                   (2)      (0.18)          
+ 69GA  L 3757      5                                   0                        
+ 69GA cL $|e=0.025                                                              
+ 69GA  L 3795      5                                   (2)                      
+ 69GA cL $|e=(0.12)                                                             
+ 69GA  L 3881      5                                   2                        
+ 69GA cL $|e=0.26                                                               
+ 69GA  L 3928      5                                   (2)                      
+ 69GA cL $|e=(0.18)                                                             
  69GA  L 3950      5                                                            
  69GA cL S$(0.105) for L=(2)                                                    
  69GA  L 3966      5                                                            
  69GA cL S         (0.0045) for L=(0) and (0.16) for L=(2)                      
  69GA  L 3993      5                                                            
- 69GA  L 4032      5                                   2        0.25            
- 69GA  L 4106      5                                   (2)      (0.11)          
- 69GA  L 4160      5                                   4        2.4             
- 69GA  L 4191      5                                   (4)      (1.9)           
- 69GA  L 4251      5                                   0        0.040           
- 69GA  L 4291      5                                   (2)      (0.2)           
+ 69GA  L 4032      5                                   2                        
+ 69GA cL $|e=0.25                                                               
+ 69GA  L 4106      5                                   (2)                      
+ 69GA cL $|e=(0.11)                                                             
+ 69GA  L 4160      5                                   4                        
+ 69GA cL $|e=2.4                                                                
+ 69GA  L 4191      5                                   (4)                      
+ 69GA cL $|e=(1.9)                                                              
+ 69GA  L 4251      5                                   0                        
+ 69GA cL $|e=0.040                                                              
+ 69GA  L 4291      5                                   (2)                      
+ 69GA cL $|e=(0.2)                                                              
                                                                                 
