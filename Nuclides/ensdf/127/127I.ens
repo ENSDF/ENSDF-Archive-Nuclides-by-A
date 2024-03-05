@@ -1,5 +1,6 @@
 127I     ADOPTED LEVELS, GAMMAS                                  11NDS    201108
 127I   H TYP=FUL$AUT=A. HASHIZUME$CIT=NDS 112, 1647 (2011)$CUT=1-Oct-2009$      
+127I   H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 127I   XA127TE B- DECAY (9.35 H)                                                
 127I   XB127TE B- DECAY (106.1 D)                                               
 127I   XC127XE EC DECAY (36.4 D)                                                
@@ -18,10 +19,10 @@
 127I 3c  energies, spin and parities, B(E2), B(M1), branching ratios, IBFM);    
 127I 4c  others: 2007Ji14, 2004So06, 2002Ma44, 2000Vo12, 1998To02,              
 127I 5c  1996Ar09, 1985Ha34                                                     
-127I  CL BAND(U,A) 2d{-5/2} band                                                
-127I  CL BAND(VBY) 1h{-11/2} band                                               
-127I  CL BAND(W,C) 1g{-9/2} |DJ=1 band                                          
-127I  CL BAND(X,D) 1g{-7/2} band                                                
+127I  cL $Band(U) 2d{-5/2} band                                                 
+127I  cL $Band(V) 1h{-11/2} band                                                
+127I  cL $Band(W) 1g{-9/2} |DJ=1 band                                           
+127I  cL $Band(x) 1g{-7/2} band                                                 
 127I  cL E         Energies of levels connected by |g's are from a              
 127I 2cL least-squares fit to adopted E(|g's). Others from                      
 127I 3cL ({+3}He,d),(|a,t), unless otherwise noted                              
@@ -179,13 +180,14 @@
 127I B G BE2W=3.6 5                                                             
 127I S G CC=0.00423 6$KC=0.00362 5$LC=0.000488 7$MC=9.85E-5 14$NC+=2.21E-5 3    
 127I S G NC=1.98E-5 3$OC=2.26E-6 4                                              
-127I   L     716.50 6(11/2+)           3.0 PS    6                          D   
+127I   L     716.50 6(11/2+)           3.0 PS    6                          X   
 127I X L XREF=BDEI                                                              
+127I X FLAG=D                                                                   
 127I   G 658.89    6 100       (E2)                                         O   
 127I B G BE2W=40 8                                                              
 127I S G CC=0.00410 6$KC=0.00351 5$LC=0.000472 7$MC=9.53E-5 14$NC+=2.13E-5 3    
 127I S G NC=1.92E-5 3$OC=2.19E-6 3                                              
-127I   L     744.71 89/2(+)            2.79 PS   18                         B   
+127I   L     744.71 89/2(+)            2.79 PS   18                         V   
 127I X L XREF=DEFHI                                                             
 127I  cL J         D+Q |g to 7/2+; 9/2 supported by |g(|q) in Coul. ex.         
 127I  cL T         from B(E2) in Coul. ex., others: 1.6 ps {I3} from DSA,       
@@ -271,8 +273,9 @@
 127I   G 490.36    10100       (E1+M2)                  0.019 17                
 127I S G KC=0.016 14$LC=0.0022 20$MC=0.0005 4$NC+=0.00010 9                     
 127I S G NC=9.E-5 8$OC=1.1E-5 10                                                
-127I   L     1266.6 3(13/2+)                                                A   
+127I   L     1266.6 3(13/2+)                                                U   
 127I X L XREF=E                                                                 
+127I F FLAG=A                                                                   
 127I   G 550.1     3 100     9 D+Q       -0.40   15                         K   
 127I  cG MR        from ({+6}Li,3n|g)                                           
 127I   G 615.5     1063      6 Q                                            K   
@@ -331,8 +334,9 @@
 127I  cL E         doublet in ({+3}He,d),(|a,t)                                 
 127I  cL J         from L=0+2 in ({+3}He,d),(|a,t)                              
 127I   G 1442.9    12100                                                       ?
-127I   L     1480.0 3(15/2+)                                                D   
+127I   L     1480.0 3(15/2+)                                                X   
 127I X L XREF=E                                                                 
+127I X FLAG=D                                                                   
 127I   G 763.5     3 100       (E2)                                         K   
 127I S G CC=0.00285 4$KC=0.00245 4$LC=0.000321 5$MC=6.47E-5 9$NC+=1.453E-5 21   
 127I S G NC=1.303E-5 19$OC=1.499E-6 21                                          
@@ -361,8 +365,9 @@
 127I  cL J         L=2 in ({+3}He,d),(|a,t)                                     
 127I   G 1601.1    8 46      13                                                 
 127I   G 1658.6    3 100     7                                                  
-127I   L     1675.8 9(11/2+)                                                C   
+127I   L     1675.8 9(11/2+)                                                W   
 127I X L XREF=E                                                                 
+127I X FLAG=C                                                                   
 127I   G 325.6     10100                                                    K   
 127I   L 1696      6                                                            
 127I X L XREF=F                                                                 
@@ -387,8 +392,9 @@
 127I   G 1869.5    9 100                                                        
 127I   L 1873      8                                                            
 127I X L XREF=F                                                                 
-127I   L     1876.7 5(17/2+)                                                A   
+127I   L     1876.7 5(17/2+)                                                U   
 127I X L XREF=E                                                                 
+127I X FLAG=A                                                                   
 127I   G 610.1     4 100       (E2)                                         K   
 127I S G CC=0.00500 7$KC=0.00427 6$LC=0.000583 9$MC=0.0001177 17$NC+=2.63E-5 4  
 127I S G NC=2.36E-5 4$OC=2.69E-6 4                                              
@@ -396,7 +402,7 @@
 127I X L XREF=FH(1890)                                                          
 127I  cL E         from (|g,|g')                                                
 127I  cL J         L=2 in ({+3}He,d),(|a,t)                                     
-127I   L     1894.010(15/2)-                                                B   
+127I   L     1894.010(15/2)-                                                V   
 127I X L XREF=E                                                                 
 127I   G 658.9     10100       (E2)                                         K   
 127I S G CC=0.00410 6$KC=0.00351 5$LC=0.000472 7$MC=9.53E-5 14$NC+=2.13E-5 4    
@@ -410,8 +416,9 @@
 127I X L XREF=F                                                                 
 127I   L 2060      8                                                            
 127I X L XREF=F                                                                 
-127I   L     2072.2 9(13/2+)                                                C   
+127I   L     2072.2 9(13/2+)                                                W   
 127I X L XREF=E                                                                 
+127I X FLAG=C                                                                   
 127I   G 396.5     4 100     25                                             K   
 127I   G 722.0     1025      13                                             K   
 127I   L     2075.4 8                                                          ?
@@ -437,16 +444,18 @@
 127I   L 2355      3                                                            
 127I X L XREF=F(2359)H                                                          
 127I  cL E         from (|g,|g')                                                
-127I   L     2360.1 6(19/2+)                                                D   
+127I   L     2360.1 6(19/2+)                                                X   
 127I X L XREF=E                                                                 
+127I X FLAG=D                                                                   
 127I   G 880.1     5 100       (E2)                                         K   
 127I S G CC=0.00204 3$KC=0.001757 25$LC=0.000226 4$MC=4.55E-5 7$NC+=1.023E-5 15 
 127I S G NC=9.17E-6 13$OC=1.062E-6 15                                           
 127I   L 2399      3                                                            
 127I X L XREF=FH                                                                
 127I  cL E         from (|g,|g')                                                
-127I   L     2412.3 9(15/2+)                                                C   
+127I   L     2412.3 9(15/2+)                                                W   
 127I X L XREF=E                                                                 
+127I X FLAG=C                                                                   
 127I   G 340.1     4 100     25                                             K   
 127I   G 736.0     10 25     13                                             K   
 127I   L 2431      8                                                            
@@ -457,7 +466,7 @@
 127I X L XREF=F                                                                 
 127I   L 2524      8                                                            
 127I X L XREF=F                                                                 
-127I   L     2545.815(19/2)-                                                B   
+127I   L     2545.815(19/2)-                                                V   
 127I X L XREF=E                                                                 
 127I   G 651.8     10100       (E2)                                         K   
 127I 2 G FL=1894.0                                                              
@@ -475,8 +484,9 @@
 127I X L XREF=F                                                                 
 127I   L 2792      8                                                            
 127I X L XREF=F                                                                 
-127I   L     2810.212(21/2+)                                                A   
+127I   L     2810.212(21/2+)                                                U   
 127I X L XREF=E                                                                 
+127I X FLAG=A                                                                   
 127I   G 933.5     10100       (E2)                                         K   
 127I 2 G FL=1876.7                                                              
 127I S G CC=0.00178 3$KC=0.001539 22$LC=0.000197 3$MC=3.95E-5 6$NC+=8.90E-6 13  
@@ -489,7 +499,7 @@
 127I X L XREF=F                                                                 
 127I   L 2947      8                                                            
 127I X L XREF=F                                                                 
-127I   L     2975.818(23/2)-                                                B   
+127I   L     2975.818(23/2)-                                                V   
 127I X L XREF=E                                                                 
 127I   G 430.0     10100       (E2)                    0.0132121            K   
 127I S G KC=0.01115 18$LC=0.00165 3$MC=0.000335 6$NC+=7.44E-5 12                
@@ -508,7 +518,7 @@
 127I X L XREF=F                                                                 
 127I   L 3335      8                                                            
 127I X L XREF=F                                                                 
-127I   L     3350.318                                                       Y   
+127I   L     3350.318                                                       V   
 127I X L XREF=E                                                                 
 127I   G 374.5     5 100                                                    K   
 127I   L 3372      8                                                            
