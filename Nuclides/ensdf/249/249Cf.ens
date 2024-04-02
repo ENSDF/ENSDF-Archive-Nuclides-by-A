@@ -1,790 +1,1013 @@
-249CF    ADOPTED LEVELS, GAMMAS                                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
-249CF  Q -1.45E3   SY5585    6 5.64E3  SY6296.1  7     2012WA38                 
-249CF cQ $Note: Current evaluation has used the following Q record              
-249CF2cQ -1451     syst 5585   5  {I5643}   syst 6296.0 {I7}     2011AuZZ       
-249CF cQ $-1451 syst 5585 {I5} {I5643} syst 6296.0 {I7} 2009AuZZ                
-249CF cQ           Estimated |DQ(|b{+-})=30, |DS(p)=71 (2011AuZZ)               
+249CF    ADOPTED LEVELS, GAMMAS                                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF  Q -1450     SY 5587   5 5700    50 6293.3 5     2021WA16                 
+249CF cQ $|DQ(|b{+-})=30 (syst,2021Wa16)                                        
+249CF cQ $S(2n)=12529 {I14}, S(2p)=10388 {I4} (2021Wa16)                        
 249CF c                                                                         
-249CF c  Calculations, compilations:                                            
-249CF c  |a decay: 2009Sa25, 2008Bi10, 1996St28, 1993Bu09, 1992Bu03, 1992Ro05   
-249CF c  Delayed neutron yield: 1989Br25                                        
-249CF c  Ground state properties: 1997Mo25, 2006Sh19                            
-249CF c  Pion decay: 1988Io05                                                   
-249CF c  Single-particle Nilsson levels: 2004Pa04, 1994Cw02                     
-249CF c                                                                         
-249CF c  1994Cw02 calculate the following single-particle level sequence:       
-249CF2c  g.s. 9/2[734], 0.22 MeV {I7}/2[624], 0.49 MeV {I5}/2[622], 0.62 MeV    
-249CF3c  {I1}/2[620], 0.78 MeV {I3}/2[622], 0.79 MeV {I7}/2[613], 0.98 MeV      
-249CF4c  {I1}/2[631], 1.05 MeV 11/2[725]                                        
-249CF c                                                                         
-249CF c  Measured relative L and M x-ray intensities: 1990Po14                  
-249CF DG CC$ FROM BrIcc v2.2a (13-Jul-2008) 2008Ki07, "Frozen Orbitals" appr.   
-249CF cG           All |g data are from {+249}Es |e decay, unless otherwise     
-249CFxcG noted                                                                  
-249CF cG E(B),M(D)$From {+253}Fm |a decay                                       
-249CF cG RI        Relative photon intensity deexciting level.                  
-249CF cG M(A)      For analysis of anomalous M2 conversion coefficients, see    
-249CF2cG 1993Li52                                                               
-249CF cL E         From least-squares fit to E|g for levels seen in decays,     
-249CF2cL others from (d,d').                                                    
-249CF cL J(B)      Strong E2 transitions from 813 and 852                       
-249CF2cL levels to g.s. band, as well as high cross-sections in (d,d') suggest  
-249CF3cL that these levels are members of a 2+ collective vibration built       
-249CF4cL on the 9/2[734] g.s. of {+249}Cf.                                      
-249CF cL J(A)      Member of rotational band 9/2[734]                           
-249CF CL BAND(D)   9/2[734].                                                    
-249CF2cL A=5.77 keV {I4}, B=-0.0019 eV {I6}, E{-0}=-71.8 keV {I5}.              
-249CF CL BAND(E)   5/2[622].                                                    
-249CF2cL A=6.24 keV {I12}, B=-0.002 eV {I3}, E{-0}=129.15 keV {I96},            
-249CF3cL A{-5}=0.001 {I1}.                                                      
-249CF CL BAND(M)   7/2[624].                                                    
-249CF2cL A=6.447 keV, (B=0.0), E{-0}=278.01 keV                                 
-249CF CL BAND(L)   1/2[620].                                                    
-249CF2cL A=4.6 keV, a=0.54, B=0.158 keV, E{-0}=416.96 keV                       
-249CF CL BAND(N)   7/2[613].                                                    
-249CF2cL A=6.40 keV {I3} (B=0.0), E{-0}=342.2 keV                               
-249CF CL BAND(S)   9/2[615].                                                    
-249CF CL BAND(F)   9/2[734]+2+ KPI=13/2-.                                       
-249CF2cL A=5.53 keV, (B=0.0), E{-0}=398.25 keV                                  
-249CF CL BAND(R)   9/2[734]-2+ KPI=5/2-.                                        
-249CF2cL A=5.54 keV {I2}, B=-0.005 {I3}, E{-0}=877.4 keV {I3}                   
-249CF CL BAND(H)   9/2[734]+1- KPI=11/2+.                                       
-249CF2cL A=5.54 keV {I23} (B=0.0), E{-0}=722 keV {I8}                           
-249CF CL BAND(I)   9/2[734]+2- KPI=13/2+.                                       
-249CF2cL A=5.41 keV {I54}, B=0.0002 eV {I52}, E{-0}=909 keV {I12}               
-249CF CL BAND(J)   9/2[734]+3- KPI=15/2+.                                       
-249CF2cL A=5.88 keV, (B=0.0), E{-0}=703 keV                                     
-249CF CL BAND(K)   9/2[734]-1- KPI=7/2+.                                        
-249CF2cL A=5.75 keV {I30}, B=0.001 keV {I11}, E{-0}=1439.1 keV {I18}            
-249CF CL BAND(T)   KPI=7/2- THREE-QUASIPARTICLE STATE.                          
-249CF2cL A=5.47 keV (if B=0.0), E{-0}= 1132.4                                   
-249CF  XA249BK B- DECAY (330 D)                                                 
+249CF cG E(B),RI(b)$From {+249}Es |e decay                                      
+249CF cG E(E)$From ({+208}Pb,{+208}Pb'|g)                                       
+249CF cG M,MR$From conversion coefficient data in {+249}Es |e decay             
+249CF2cG (1976Ah07), except as noted                                            
+249CF cL E$From least-squares fit to E|g by the evaluator. Gammas without       
+249CF2cL uncertainty have been assigned a 1 keV uncertainty during              
+249CF3cL the fit                                                                
+249CF CL BAND(A)$|n9/2[734],|a=+1/2                                             
+249CF CL BAND(a)$|n9/2[734],|a=-1/2                                             
+249CF CL BAND(B)$|n5/2[622],|a=+1/2                                             
+249CF CL BAND(b)$|n5/2[622],|a=-1/2                                             
+249CF CL BAND(M)$1/2+[620]                                                      
+249CF CL BAND(N)$7/2+[624]                                                      
+249CF CL BAND(O)$7/2[613]                                                       
+249CF CL BAND(I)$9/2[734]-2+                                                    
+249CF CL BAND(J)$9/2[734]+2+                                                    
+249CF CL BAND(K)$9/2[734]+2-                                                    
+249CF CL BAND(L)$9/2[734]-1-                                                    
+249CF CL BAND(P)$9/3[734]+1-                                                    
+249CF CL BAND(G)$9/2[734]+3-                                                    
+249CF  XA249BK B- DECAY                                                         
 249CF  XB249ES EC DECAY                                                         
 249CF  XC253FM A DECAY                                                          
 249CF  XD249CF(D,D')                                                            
-249CF  XE249CF(207PB,207PB'G)                                                   
+249CF  XE249CF(208PB,208PB'G)                                                   
+249CF DG CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 249CF PN                                                                     6  
-249CF  L 0            9/2-             351 Y     2                          D   
-249CF2 L %A=100$  %SF=5.0E-7 4                                                  
-249CF3 L MOMM1=-0.28 (1989Ra17)                                                 
+249CF  L 0.0          9/2-             351 Y     2                          A   
 249CFX L XREF=ABCDE                                                             
-249CF cL J         favored |a to 9/2-, 9/2[734] level in {+245}Cm.              
-249CF cL T         weighted average of 350.6 y {I21} (1973St15), 352 y {I6}     
-249CF2cL (1969Me01), 345 y {I15} (1969Mi08). Other: 360 y {I40} (1957Ea01)      
-249CF cL %SF       from T{-1/2}(SF)=7.0|*10{+10} {I6}; weighted average of      
-249CF2cL 8.5|*10{+10} y {I5} (1987Ta26), 6.9|*10{+10} y {I3} (1969Mi08),        
-249CFxcL 6.2|*10{+10} y {I4} (1966Rg04)                                         
-249CF  L 62.48      5 11/2-                                                 D   
+249CF2 L %A=100$  %SF=5.0E-7 5                                                  
+249CF2 L MOMM1=-0.395 17$MOME2=6.27 33                                          
+249CF cL MOMM1,MOME2$Deduced from the weighted mean values for the ground       
+249CF2cL state HFS parameters (2023We04)                                        
+249CF cL J$From favored |a to 9/2-, 9/2[734] level in {+245}Cm.                 
+249CF cL T$From weighted average of 350.6 y {I21} (1973St15), 352 y {I6}        
+249CF2cL (1969Me01), 345 y {I15} (1969Mi08) and 360 y {I40} (1957Ea01)          
+249CF cL %SF$fom T{-1/2}(SF)=7.2|*10{+10} {I7}; unweighted average of           
+249CF2cL 8.5|*10{+10} y {I5} (1987Ta26), 6.87|*10{+10} y {I33} (1969Mi08),      
+249CFxcL 6.14|*10{+10} y {I37} (1966Rg04)                                       
+249CF  L 62.48     5  11/2-                                                 a   
 249CFX L XREF=BCDE                                                              
-249CF cL J         M1+E2 |g to g.s.; band structure                             
-249CF  G 62.47     5           M1+E2     0.29    3     47     3                 
-249CFS G LC=34.6 20$MC=9.0 6$NC+=3.25 21                                        
-249CFS G NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                           
-249CF  L 136.2      3 (13/2-)                                               D   
+249CF cL J$M1+E2 62.47|g to 9/2{+-}g.s.; band member                            
+249CF  G 62.47     5  100      M1+E2     0.29    3     46.8   27                
+249CFS G  LC=34.6 19$MC=9.0 6                                                   
+249CFS G  NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                          
+249CF cG E$from {+249}Es |e decay                                               
+249CF  L 136.2      3 13/2-                                                 A   
 249CFX L XREF=BDE                                                               
-249CF cL J         from (d,d'); band structure                                  
-249CF  G   73.7                                                                S
-249CF  G  136.2                                                                S
-249CF  L 144.98     5 5/2+              45 US    5                          E   
-249CFX L XREF=BC                                                                
-249CF cL J         M2+E3 |g to g.s., E2 |g from 1/2+ level.                     
-249CF cL T         from {+253}Fm |a decay                                       
-249CF  G 144.99    6  100      M2+E3     0.39    +6-8  64.7   10            A   
-249CFB G BM2W=0.0034 5$ BE3W=10 4                                               
-249CFS G KC=31.3 17$LC=24.0 14$MC=6.9 5$NC+=2.55 17                             
-249CFS G NC=1.96 14$OC=0.50 4$PC=0.089 5$QC=0.00356 15                          
-249CF  L 187.97     6 7/2+                                                  E   
-249CFX L XREF=BCD                                                               
-249CF cL J         M1 |g to 5/2+ level; band structure                          
-249CF  G 43.00     5  100      M1                      100.4                    
-249CFS G LC=75.2 11$MC=18.5 3$NC+=6.74 10                                       
-249CFS G NC=5.14 8$OC=1.334 20$PC=0.258 4$QC=0.01529 22                         
-249CF  L 220.6     10 (15/2-)                                               D   
+249CF cL J$From (d,d'); band member                                             
+249CF  G 73.7                  [M1,E2]                 6.E1    4               S
+249CFS G  LC=41 26$MC=11 8                                                      
+249CFS G  NC=3.2 22$OC=0.8 5$PC=0.13 8$QC=0.0019 13                             
+249CF cG E$From level energy difference                                         
+249CF  G 136.2                 [E2]                    5.53    8               S
+249CFS G  KC=0.1179 17$LC=3.90 5$MC=1.110 16                                    
+249CFS G  NC=0.312 4$OC=0.0774 11$PC=0.01250 17$QC=6.14E-5 9                    
+249CF cG E$From level energy difference                                         
+249CF  L 144.98    5  5/2+             45 US     5                          BM  
+249CFX L XREF=BCE                                                               
+249CF cL J$M2+E3 234.6|g to 9/2{+-}g.s., E2 271.8|g from 1/2+ 416.8-keV level.  
+249CF cL T$From |a|g(t) in {+253}Fm |a decay (1967Ah02)                         
+249CF  G 144.99    6  100      M2+E3     0.42    +11-1264.9   11                
+249CFS G  KC=30.7 25$LC=24.5 21$MC=7.1 7                                        
+249CFS G  NC=2.01 21$OC=0.51 5$PC=0.091 7$QC=0.00350 22                         
+249CF cG M$From analysis of anomalous M2 conversion coefficients (1993Li52)     
+249CF cG E$Other: 144.8 {I4} from {+253}Fm |a decay                             
+249CFB G BM2W=0.0035 +5-4 $BE3W=12 6                                            
+249CF  L 187.97    6  7/2+                                                  b   
+249CFX L XREF=BCDE                                                              
+249CF cL J$M1+E2 43.00|g to 5/2+ 144.98-kev level; band member                  
+249CF  G 43.00     5  100      M1+E2     0.27          177.5  26            B   
+249CFF G FLAG=b                                                                 
+249CFS G  LC=130.5 19$MC=34.5 5                                                 
+249CFS G  NC=9.63 14$OC=2.44 4$PC=0.427 6$QC=0.01466 21                         
+249CF  L 221.7     10  15/2-                                                a   
 249CFX L XREF=CDE                                                               
-249CF cL J         from (d,d'); band structure (E=221 {I6} from band parameters)
-249CF  G 158          100       E2                                              
-249CF  L 243.13     7 9/2+                                                  E   
-249CFX L XREF=BCD                                                               
-249CF cL J         M1 |g to 7/2+ level; band structure                          
-249CF  G 55.14     5 100       M1                      48.3                     
-249CFS G LC=36.2 6$MC=8.92 13$NC+=3.24 5                                        
-249CFS G NC=2.47 4$OC=0.642 10$PC=0.1240 18$QC=0.00735 11                       
-249CF  L 315       3  (11/2+)                                               E   
-249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure (E=310 {I3} from band parameters)
-249CF  L 317.1     10 (17/2-)                                               D   
-249CFX L XREF=DE                                                                
-249CF cL J         from (d,d'); band structure (E=317 {I8} from band parameters)
-249CF  G 181           100      E2                                              
-249CF  L 379.54     5  7/2+                                                 M   
-249CFX L XREF=B                                                                 
-249CF cL J         E1 |g to 9/2- g.s., E2+M1 |g to 5/2+ level;                  
-249CF2cL configuration=7/2[624] suggested by 1976Ah07 on the basis of log|      
-249CFxcL {Ift} from {+249}Es |e decay.                                          
-249CF  G 136.37    8    0.16 4                                                  
-249CF  G 191.6     1    1.00 8 M1+E2     0.52    12    5.0    4                 
-249CFS G KC=3.7 4$LC=0.963 17$MC=0.244 4$NC+=0.0885 13                          
-249CFS G NC=0.0677 10$OC=0.01740 25$PC=0.00326 7$QC=0.000160 14                 
-249CF  G 234.6     1    0.64 8 E2+M1     3.6     +13-6 0.83   9                 
-249CFS G KC=0.30 8$LC=0.384 8$MC=0.1066 19$NC+=0.0387 7                         
-249CFS G NC=0.0299 5$OC=0.00748 14$PC=0.00126 3$QC=1.9E-5 4                     
-249CF  G 379.5     1  100    6 E1                      0.0281                   
-249CFS G KC=0.0221 4$LC=0.00451 7$MC=0.001100 16$NC+=0.000395 6                 
-249CFS G NC=0.000303 5$OC=7.73E-5 11$PC=1.422E-5 20$QC=6.86E-7 10               
-249CF  L 384       4  (13/2+)                                               E   
-249CFX L XREF=D                                                                 
-249CF cL J         (d,d'); band structure (E=390 {I4} from band parameters)     
-249CF  L 416.8      4  1/2+                                                 L   
-249CFX L XREF=C                                                                 
-249CF cL J         E2 |g to 5/2+ level, no |g's to J>5/2. Band structure.       
-249CF2cL HF=3.0 for favored |a-decay from {+253}Fm indicates that the           
-249CF3cL configuration of this level is same as that of g.s. {+253}Fm.          
-249CF  G 271.8     4  100      E2                      0.377                B   
-249CF2 G FLAG=D                                                                 
-249CFS G KC=0.0954 14$LC=0.204 3$MC=0.0571 9$NC+=0.0207 4                       
-249CFS G NC=0.01603 25$OC=0.00400 6$PC=0.000669 11$QC=7.75E-6 12                
-249CF  L 425.7     12 (19/2-)                                               D   
-249CFX L XREF=DE                                                                
-249CF cL E$E=424 {i12} from band parameters                                     
-249CF cL J$(d,d'); band structure                                               
-249CF  G 205          100                                                       
-249CF  L 437.56     6 9/2+                                                  M   
-249CFX L XREF=B                                                                 
-249CF cL J         E1 |g's to 9/2- g.s. and to 11/2- level, M1+E2 |g to 7/2+    
-249CFxcL level                                                                  
-249CF  G 58.01     5  1.33   21M1+E2     0.53    6     96     10                
-249CFS G LC=70 7$MC=19.1 21$NC+=6.9 8                                           
-249CFS G NC=5.4 6$OC=1.34 15$PC=0.227 22$QC=0.00531 20                          
-249CF  G 375.1     1  100    9 E1                      0.0288                   
-249CFS G KC=0.0226 4$LC=0.00462 7$MC=0.001128 16$NC+=0.000405 6                 
-249CFS G NC=0.000310 5$OC=7.93E-5 12$PC=1.457E-5 21$QC=7.01E-7 10               
-249CF  G 437.6     1  22.7   15E1                      0.0212                   
-249CFS G KC=0.01675 24$LC=0.00333 5$MC=0.000812 12$NC+=0.000292 4               
-249CFS G NC=0.000223 4$OC=5.72E-5 8$PC=1.059E-5 15$QC=5.25E-7 8                 
-249CF  L 440       4  (3/2+)                                                L   
-249CFX L XREF=C                                                                 
-249CF cL J         band structure                                               
-249CF  L 442.99     6 (7/2)+                                                N   
-249CFX L XREF=B                                                                 
-249CF cL J         M1 |g to 7/2+ level, M1+E2 |g to 5/2+ level, |g to 9/2- g.s. 
-249CF  G 63.45     5  10.4   13M1(+E2)   0.18    LT    35     3                 
-249CFS G LC=25.8 18$MC=6.4 6$NC+=2.34 19                                        
-249CFS G NC=1.78 15$OC=0.46 4$PC=0.088 6$QC=0.00481 9                           
-249CF  G 255.0     2  20     5 M1                      2.69                     
-249CFS G KC=2.10 3$LC=0.441 7$MC=0.1084 16$NC+=0.0394 6                         
-249CFS G NC=0.0300 5$OC=0.00779 11$PC=0.001505 22$QC=8.82E-5 13                 
-249CF  G 298.0     1  100    7 M1+E2     0.40    17    1.54   16                
-249CFS G KC=1.18 14$LC=0.266 16$MC=0.066 4$NC+=0.0239 13                        
-249CFS G NC=0.0183 10$OC=0.0047 3$PC=0.00090 6$QC=5.0E-5 6                      
-249CF  G 443.1     3  5.5    16                                                 
-249CF  L 460       4  (5/2+)                                                L   
-249CFX L XREF=C                                                                 
-249CF cL J         band structure                                               
-249CF  L 500.6      3 (9/2+)                                                N  ?
-249CFX L XREF=B                                                                 
-249CF cL J         band structure                                               
-249CF  L 545.0     12 (21/2-)                                               D   
+249CF cL J$From (d,d'); 159.3|g to 11/2{+-} 62.47-keV level; band member        
+249CF  G 159.3                                                              E   
+249CF  L 243.13    7  9/2+                                                  B   
+249CFX L XREF=BCDE                                                              
+249CF cL J$M1+E2 55.14|g to 7/2+ level; band member                             
+249CF  G 55.14     5  100      M1+E2     0.14          54.6    8            B   
+249CFF G FLAG=b                                                                 
+249CFS G  LC=40.6 6$MC=10.21 15                                                 
+249CFS G  NC=2.84 4$OC=0.731 10$PC=0.1377 20$QC=0.00724 10                      
+249CF  G 98.2                                                                  S
+249CF cG E$From level energy difference                                         
+249CF  L 310.1     10 11/2+                                                 b   
+249CF cL J$122.0|g to 7/2+ 187.97-keV level; band member                        
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 228          100                                                       
-249CFF G FL=317.1                                                               
+249CF  G 122.0                                                                 S
+249CF cG E$From level energy difference                                         
+249CF  L 318.4      6 17/2-                                                 A   
+249CFX L XREF=DE                                                                
+249CF cL J$From (d,d'); 182.2|g to 13/2{+-} 136-keV level; band member          
+249CF  G 182.2     5                                                        E   
+249CF  L 379.54    5  7/2+                                                  N   
+249CFX L XREF=B                                                                 
+249CF cL J$E1 379.5|g to 9/2- g.s., E2+M1 |g to 5/2+ 144.98-keV level           
+249CF  G 136.37    8  0.16   4 [M1]                    15.50  22            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=12.01 17$LC=2.61 4$MC=0.641 9                                      
+249CFS G  NC=0.1777 25$OC=0.0461 7$PC=0.00891 13$QC=0.000525 7                  
+249CF  G 191.6     1  0.99   7 M1+E2     0.53    +18-195.0     5            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=3.7 5$LC=0.962 19$MC=0.2436 34                                     
+249CFS G  NC=0.0677 10$OC=0.01740 25$PC=0.00325 8$QC=0.000159 21                
+249CF  G 234.6     1  0.64   7 M1+E2     4.7     15    0.75   13            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.23 12$LC=0.378 10$MC=0.1057 21                                   
+249CFS G  NC=0.0297 6$OC=0.00740 16$PC=0.00124 4$QC=1.6E-5 5                    
+249CF  G 379.5     1  100    6 E1                      0.0281  4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.02213 31$LC=0.00451 6$MC=0.001100 15                             
+249CFS G  NC=0.000303 4$OC=7.73E-5 11$PC=1.422E-5 20$QC=6.86E-7 10              
+249CF  L 390.0     10 13/2+                                                 B   
+249CFX L XREF=DE                                                                
+249CF cL J$From (d,d'); 416.8|g to 9/2+ 243.13-keV level; band member           
+249CF  G 147                                                                *   
+249CFF G FLAG=E                                                                 
+249CF  L 416.8      4  1/2+                                                 M   
+249CFX L XREF=C                                                                 
+249CF cL J$From favored |a-decay with HF=3.0 from 1/2+ {+253}Fm parent          
+249CF  G 271.8     4  100      E2                      0.377   6            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.0954 14$LC=0.2039 31$MC=0.0571 9                                 
+249CFS G  NC=0.01603 24$OC=0.00400 6$PC=0.000669 10$QC=7.75E-6 11               
+249CF cG M$From conversion electron data in {+253}Fm |a decay                   
+249CF  L 426.9     12 19/2-                                                 a   
+249CFX L XREF=DE                                                                
+249CF cL J$From (d,d'); 205.2|g to 15/2{+-} 221.7-keV level; band member        
+249CF  G 205.2                                                              E   
+249CF  L 437.56    6  9/2+                                                  N   
+249CFX L XREF=B                                                                 
+249CF cL J$E1 375.1|g to 11/2{+-} 62.48-keV level; E1 437.6|g to 9/2- g.s.;     
+249CF2cL M1+E2 58.01|g to 7/2+ 379.54-keV level                                 
+249CF  G 58.01     5  1.33   21M1+E2     0.52    9     95     15            B   
+249CFF G FLAG=b                                                                 
+249CFS G  LC=69 10$MC=18.8 31                                                   
+249CFS G  NC=5.3 9$OC=1.32 21$PC=0.224 32$QC=0.00534 28                         
+249CF  G 375.1     1  100    9 E1                      0.0288  4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.02265 32$LC=0.00462 6$MC=0.001128 16                             
+249CFS G  NC=0.000310 4$OC=7.93E-5 11$PC=1.457E-5 20$QC=7.01E-7 10              
+249CF  G 437.6     1  22.7   15E1                      0.0211930            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01675 23$LC=0.00333 5$MC=0.000812 11                             
+249CFS G  NC=0.0002235 31$OC=5.72E-5 8$PC=1.059E-5 15$QC=5.25E-7 7              
+249CF  L 440          (3/2+)                                                M   
+249CFX L XREF=C                                                                 
+249CF cL J$band member                                                          
+249CF  L 442.99    6   7/2+                                                 O   
+249CFX L XREF=B                                                                 
+249CF cL J$M1 255.0|g to 7/2+ 187.97-keV level ; M1 298.0|g to 5/2+ 144.98-keV  
+249CF2cL level; 443.1|g to 9/2- g.s                                             
+249CF  G 63.45     5  10.4   13M1                      32.0    5            B   
+249CFF G FLAG=b                                                                 
+249CFS G  LC=23.99 34$MC=5.91 8                                                 
+249CFS G  NC=1.637 23$OC=0.425 6$PC=0.0822 12$QC=0.00486 7                      
+249CF  G 255.0     2  20     5 M1                      2.69    4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=2.097 30$LC=0.441 6$MC=0.1084 15                                   
+249CFS G  NC=0.0300 4$OC=0.00779 11$PC=0.001505 21$QC=8.82E-5 12                
+249CF  G 298.0     1  100    7 M1                      1.741  24            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=1.360 19$LC=0.286 4$MC=0.0701 10                                   
+249CFS G  NC=0.01941 27$OC=0.00504 7$PC=0.000973 14$QC=5.69E-5 8                
+249CF  G 443.1     3  5.5    16[E1]                    0.0206829            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01635 23$LC=0.00325 5$MC=0.000791 11                             
+249CFS G  NC=0.0002177 31$OC=5.57E-5 8$PC=1.032E-5 15$QC=5.13E-7 7              
+249CF  L 460          (5/2+)                                                M   
+249CF cL J$band member                                                          
+249CFX L XREF=C                                                                 
+249CF  L 480.2     12 15/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$170|g to 11/2+ 310.1-keV level; band member                          
+249CF  G 170                                                                E   
+249CF  L 500.6     3  (9/2+)                                                O  ?
+249CFX L XREF=B                                                                 
+249CF cL J$63|g to 9/2+ 437.56-keV level; band member                           
+249CF  G 63.0                  [M1,E2]                 1.1E+2  8               S
+249CFS G  LC=8.E1 6$MC=23 17                                                    
+249CFS G  NC=7 5$OC=1.6 12$PC=0.26 18$QC=0.0031 19                              
+249CF cG E$From level energy difference                                         
+249CF  L 546.3     11 21/2-                                                 A   
+249CFX L XREF=E                                                                 
+249CF cL J$227.8|g to 17/2{+-} 318.4-keV level; band member                     
+249CF  G 227.8                                                              E   
 249CF  L 550.6     10 (1/2+,3/2,5/2+)                                           
 249CFX L XREF=C                                                                 
-249CF cL J         |g's to (1/2)+ and 5/2+ levels                               
-249CF  G   134                                                              B   
-249CF  G 405       2                                                        B   
+249CF cL J$405|g to 5/2+ 144.98-keV level; 134|g to 1/2+ 416.8-keV level        
+249CF  G 134                                                                B   
+249CF  G 405       2  100    AP                                             B   
+249CFF G FLAG=b                                                                 
+249CF  L 583.6     12   17/2+                                               B   
+249CFX L XREF=E                                                                 
+249CF cL J$193.7|g to 13/2+ 390.0-keV level; band member                        
+249CF  G 193.7                                                              E   
 249CF  L 606       AP                                                           
 249CFX L XREF=C                                                                 
-249CF  L 668       2 (13/2-)                                                F   
+249CF  L 668       2  (13/2-)                                               J   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d')                                                  
-249CF  L 675.8     13 (23/2-)                                               D   
+249CF cL J$From (d,d')                                                          
+249CF  L 677.2     13 23/2-                                                 a   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 250          100                                                       
-249CF  L 751       3 (15/2-)                                                F   
-249CFX L XREF=D                                                                 
-249CF cL J         from (d,d')                                                  
-249CF  L 813.21     8 (5/2)-                                                R   
-249CF2 L FLAG=B                                                                 
-249CFX L XREF=BD                                                                
-249CF cL J         E2 |g to 9/2- g.s.; log| {Ift}=6.3 from 7/2+ {+249}Es; K from
-249CF2cL (d,d'), band structure                                                 
-249CF  G 370.1     2 1.5     5                                                  
-249CF  G 433.7     3 0.67    11                                                 
-249CF  G 625.3     2 1.41    14                                                 
-249CF  G 668.3     2 2.6     2                                                  
-249CF  G 813.2     1  100    7 E2                      0.0231                   
-249CFS G KC=0.01578 22$LC=0.00540 8$MC=0.001398 20$NC+=0.000507 8               
-249CFS G NC=0.000389 6$OC=9.92E-5 14$PC=1.81E-5 3$QC=6.87E-7 10                 
-249CF  L 817.9     13  (25/2-)                                              D   
+249CF cL J$250.4|g to 19/2{+-} 426.9-keV level; band member                     
+249CF  G 250.4                                                              E   
+249CF  L 697.4     13 19/2+                                                 b   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 142                                                                    
-249CF  G 273                                                                    
-249CF  L 852.19    8  (7/2)-                                                R   
-249CF2 L FLAG=B                                                                 
-249CFX L XREF=BD                                                                
-249CF cL J         E2 |g's to 9/2- g.s. and 11/2- level. |g to 5/2+.            
-249CF  G 609.2     4    3    AP                                                 
-249CF  G 664.0     5    1    AP                                                 
-249CF  G 707.0     5    3    AP                                                 
-249CF  G 789.7     1  100    8 E2                      0.0245                   
-249CFS G KC=0.01658 24$LC=0.00583 9$MC=0.001515 22$NC+=0.000549 8               
-249CFS G NC=0.000422 6$OC=0.0001074 15$PC=1.96E-5 3$QC=7.27E-7 11               
-249CF  G 852.2     1  77     6 E2                      0.0210                   
-249CFS G KC=0.01459 21$LC=0.00478 7$MC=0.001234 18$NC+=0.000447 7               
-249CFS G NC=0.000343 5$OC=8.75E-5 13$PC=1.603E-5 23$QC=6.27E-7 9                
-249CF  L 902.51    17 (9/2-)                                                R   
-249CFX L XREF=BD                                                                
-249CF cL J         |g's to 9/2- g.s., 11/2- and (13/2-) levels; band structure  
-249CF  G 766.3     3   103   10                                             &   
-249CF  G 840.0     2   100   9                                                  
-249CF  G 902.6     3    19   6                                                  
-249CF  L 920       2 (11/2+)                                                H   
+249CF cL J$217.2|g to 15/2+ 480.2-keV level; band member                        
+249CF  G 217.2                                                              E   
+249CF  L 751       3  (15/2-)                                               J   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure                                  
-249CF  L 962       3 (11/2-)                                                R   
-249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure (E=964.3 {I7} from band          
-249CFxcL parameters)                                                            
-249CF  L 970.8     14 (27/2-)                                               D   
+249CF cL J$From (d,d'); band member                                             
+249CF  L 813.21    8  (5/2)-                                                I   
+249CFX L XREF=BD                                                                
+249CF cL J$E2 813.2|g to 9/2- g.s.; log{Ift}=6.3 for |e branch from 7/2+;       
+249CF2cL from (d,d')                                                            
+249CF  G 370.1     2  1.5    4 [E1]                    0.0296  4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.02326 33$LC=0.00476 7$MC=0.001161 16                             
+249CFS G  NC=0.000320 4$OC=8.16E-5 11$PC=1.499E-5 21$QC=7.19E-7 10              
+249CF  G 433.7     3  0.67   11[E1]                    0.0215630            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01704 24$LC=0.00340 5$MC=0.000827 12                             
+249CFS G  NC=0.0002277 32$OC=5.83E-5 8$PC=1.078E-5 15$QC=5.34E-7 8              
+249CF  G 625.3     2  1.41   14[E1]                    0.0108015            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00862 12$LC=0.001634 23$MC=0.000396 6                            
+249CFS G  NC=0.0001089 15$OC=2.80E-5 4$PC=5.25E-6 7$QC=2.78E-7 4                
+249CF  G 668.3     2  2.61   21 E1                     0.0095713            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00766 11$LC=0.001440 20$MC=0.000348 5                            
+249CFS G  NC=9.59E-5 13$OC=2.466E-5 35$PC=4.64E-6 6$QC=2.476E-7 35              
+249CF  G 813.2     1  100    7 E2                      0.0230932            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01578 22$LC=0.00540 8$MC=0.001398 20                             
+249CFS G  NC=0.000389 5$OC=9.92E-5 14$PC=1.810E-5 25$QC=6.87E-7 10              
+249CF  L 819.2     12 25/2-                                                 A   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 153                                                                    
-249CF  G 295                                                                    
-249CF  L 992       2 (13/2+)                                                H   
-249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure                                  
-249CF  L 1007.92    7 9/2+                                                  S   
+249CF cL J$272.9|g to 21/2{+-} 546.3-keV level; 142|g to 23/2{+-} 677.2-keV     
+249CF2cL level; band member                                                     
+249CF  G 142                                                                E   
+249CF  G 272.9                                                                  
+249CF  L 823.3     13 21/2+                                                 B   
+249CFX L XREF=E                                                                 
+249CF cL J$126|g to 19/2+ 697.4-keV level; 239.7|g to 17+ 583.6 keV level;      
+249CF2cL band member                                                            
+249CF  G 126                                                                E   
+249CF  G 239.7                                                              E   
+249CF  L 852.19    8  (7/2)-                                                I   
 249CFX L XREF=BD                                                                
-249CF cL J         (E1) |g's to 9/2- g.s. and 11/2- level, M1 |g's to 7/2+      
-249CF2cL and 9/2+ levels. configuration=9/2[615] from Nilsson model             
-249CF  G 507.3     3  5.5    14                                                 
-249CF  G 565.0     2  28.8   23M1                      0.302                    
-249CFS G KC=0.236 4$LC=0.0490 7$MC=0.01200 17$NC+=0.00436 7                     
-249CFS G NC=0.00332 5$OC=0.000862 12$PC=0.0001664 24$QC=9.73E-6 14              
-249CF  G 570.3     3  7.4    19M1                      0.294                    
-249CFS G KC=0.230 4$LC=0.0477 7$MC=0.01170 17$NC+=0.00425 6                     
-249CFS G NC=0.00324 5$OC=0.000840 12$PC=0.0001622 23$QC=9.48E-6 14              
-249CF  G 628.5     2  28.8   23M1(+E2)   0.8     5     0.15   6                 
-249CFS G KC=0.12 5$LC=0.027 8$MC=0.0066 19$NC+=0.0024 7                         
-249CFS G NC=0.0018 6$OC=0.00047 14$PC=9.E-5 3$QC=4.9E-6 19                      
-249CF  G 766.3     3  14     2                                              &  ?
-249CF3 G FL=243.13                                                              
-249CF cG $Poor fit in the level                                                 
-249CF  G 820.5     5  1.4    AP                                                 
-249CF  G 862.8     3  2.5    8                                                  
-249CF  G 945.4     1  33     3  (E1)                                            
-249CFS G CC=0.00521 8$KC=0.00420 6$LC=0.000762 11$MC=0.000184 3$NC+=6.62E-5 10  
-249CFS G NC=5.05E-5 7$OC=1.303E-5 19$PC=2.48E-6 4$QC=1.385E-7 20                
-249CF  G 1007.9    1  100    8  (E1)                                            
-249CFS G CC=0.00467 7$KC=0.00377 6$LC=0.000681 10$MC=0.0001637 23$NC+=5.90E-5 9 
-249CFS G NC=4.51E-5 7$OC=1.163E-5 17$PC=2.21E-6 3$QC=1.247E-7 18                
+249CF cL J$E2 789.7|g to 11/2{+-} 62.48-keV level; log{Ift}=6.9 for |e branch   
+249CF2cL from 7/2+; band member                                                 
+249CF  G 609.2     4  2.6    AP[E1]                    0.0113216            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00904 13$LC=0.001719 24$MC=0.000416 6                            
+249CFS G  NC=0.0001146 16$OC=2.94E-5 4$PC=5.52E-6 8$QC=2.91E-7 4                
+249CF  G 664.0     5  0.87   AP[E1]                    0.0096814            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00775 11$LC=0.001457 21$MC=0.000353 5                            
+249CFS G  NC=9.70E-5 14$OC=2.496E-5 35$PC=4.69E-6 7$QC=2.504E-7 35              
+249CF  G 707.0     5  2.6    AP[E1]                    0.0086512            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00693 10$LC=0.001295 18$MC=0.000313 4                            
+249CFS G  NC=8.61E-5 12$OC=2.217E-5 31$PC=4.18E-6 6$QC=2.249E-7 32              
+249CF  G 789.7     1  100    8 E2                      0.0244834            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01658 23$LC=0.00583 8$MC=0.001515 21                             
+249CFS G  NC=0.000422 6$OC=0.0001074 15$PC=1.956E-5 27$QC=7.27E-7 10            
+249CF  G 852.2     1  77     6 E2                      0.0210529            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01459 20$LC=0.00478 7$MC=0.001234 17                             
+249CFS G  NC=0.000343 5$OC=8.75E-5 12$PC=1.603E-5 22$QC=6.27E-7 9               
+249CF  L 902.52    17 (9/2-)                                                I   
+249CFX L XREF=BD                                                                
+249CF cL J$902.6|g to 9/2- g.s., 766.3|g to 13/2{+-} 136.2-keV level;           
+249CF2cL log{Ift}=7.8 from 7/2+ {+249}Es |e decay; band member                  
+249CF  G 766.3     3  113    LT[E2]                    0.0260  4            &   
+249CFF G FLAG=B                                                                 
+249CFS G  KC=0.01744 24$LC=0.00632 9$MC=0.001645 23                             
+249CFS G  NC=0.000458 6$OC=0.0001166 16$PC=2.119E-5 30$QC=7.71E-7 11            
+249CF  G 840.0     2  100    9 [M1,E2]                 0.06    4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.048 33$LC=0.011 6$MC=0.0027 14                                   
+249CFS G  NC=7.E-4 4$OC=1.9E-4 10$PC=3.7E-5 20$QC=2.0E-6 13                     
+249CF  G 902.6     3  19     6 [M1,E2]                 0.052  33            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.040 27$LC=0.009 5$MC=0.0022 11                                   
+249CFS G  NC=6.1E-4 32$OC=1.6E-4 8$PC=3.0E-5 16$QC=1.6E-6 11                    
+249CF  L 920       2  (11/2+)                                               P   
+249CFX L XREF=D                                                                 
+249CF cL J$From (d,d')                                                          
+249CF  L 960.2     14 23/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$137|g to 21/2+ 823.3-keV level; 262.5|g to 19/2+ 697.4-keV level;    
+249CF2cL band member                                                            
+249CF  G 137                                                                E   
+249CF  G 262.5                                                              E   
+249CF  L 962       3  (11/2-)                                               I   
+249CFX L XREF=D                                                                 
+249CF cL J$From (d,d'); band member                                             
+249CF  L 972.3     13 27/2-                                                 a   
+249CFX L XREF=E                                                                 
+249CF cL J$153|g to 25/2{+-} 819-keV level; 295.2|g to 23/2{+-}                 
+249CF2cL 677.2-keV level; band member                                           
+249CF  G 153                                                                E   
+249CF  G 295.2                                                              E   
+249CF  L 992       2  13/2+                                                 P   
+249CFX L XREF=D                                                                 
+249CF cL J$From (d,d'); band member                                             
+249CF  L 1007.92   7  (9/2+)                                                    
+249CFX L XREF=BD                                                                
+249CF cL $Configuration=9/2[615] (1976Ah07)                                     
+249CF cL J$M1 570.3|g 9/2+ 437.56-keV level; (E1) 1007.9|g to 9/2- g.s.         
+249CF  G 507.3     3  5.5    14[M1,E2]                 0.23   17            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.18 14$LC=0.044 22$MC=0.011 5                                     
+249CFS G  NC=0.0030 14$OC=8.E-4 4$PC=1.5E-4 8$QC=7.E-6 6                        
+249CF  G 565.0     2  28.8   23M1                      0.302   4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.2362 33$LC=0.0490 7$MC=0.01200 17                                
+249CFS G  NC=0.00332 5$OC=0.000862 12$PC=0.0001664 23$QC=9.73E-6 14             
+249CF  G 570.3     3  7.4    19M1                      0.294   4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.2303 32$LC=0.0477 7$MC=0.01170 16                                
+249CFS G  NC=0.00324 5$OC=0.000840 12$PC=0.0001622 23$QC=9.48E-6 13             
+249CF  G 628.5     2  28.8   23M1(+E2)   0.71    +31-280.163  34            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.126 27$LC=0.028 5$MC=0.0069 11                                   
+249CFS G  NC=0.00192 30$OC=0.00050 8$PC=9.5E-5 16$QC=5.2E-6 11                  
+249CF  G 766.3     3  15.1   LT                                             &  ?
+249CFF G FL=243.13                                                              
+249CF cG E$Poor fit. Level energy difference=764.79 {I13}                       
+249CFF G FLAG=B                                                                 
+249CF  G 820.5     5  1.37   AP[M1,E2]                 0.07    4            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.051 35$LC=0.012 6$MC=0.0029 15                                   
+249CFS G  NC=8.E-4 4$OC=2.0E-4 11$PC=3.9E-5 21$QC=2.1E-6 14                     
+249CF  G 862.8     3  2.5    8 [E2]                    0.0205429            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.01428 20$LC=0.00463 6$MC=0.001194 17                             
+249CFS G  NC=0.000332 5$OC=8.47E-5 12$PC=1.553E-5 22$QC=6.12E-7 9               
+249CF  G 945.4     1  32.9   28(E1)                    0.00521 7            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00420 6$LC=0.000762 11$MC=0.0001835 26                           
+249CFS G  NC=5.05E-5 7$OC=1.303E-5 18$PC=2.475E-6 35$QC=1.385E-7 19             
+249CF  G 1007.9    1  100    8 (E1)                    0.00467 7            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.00377 5$LC=0.000681 10$MC=0.0001637 23                           
+249CFS G  NC=4.51E-5 6$OC=1.163E-5 16$PC=2.213E-6 31$QC=1.247E-7 17             
 249CF  L 1031      5                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1063      2 (13/2+)                                                I   
+249CF  L 1063      2  (13/2+)                                               K   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
-249CF  L 1078      3 (15/2+)                                                J   
+249CF cL J$From (d,d')                                                          
+249CF  L 1078      3  15/2+                                                 G   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
-249CF  L 1115      4                                                            
-249CFX L XREF=D                                                                 
-249CF  L 1134.9    15 (29/2-)                                               D   
+249CF cL J$From (d,d')                                                          
+249CF  L 1107.4    15 25/2+                                                 B   
+249CFX L XREF=DE                                                                
+249CF cL J$147|g to 23/2+ 960.2-keV; 284.4|g to 21/2+ 823.3-keV;                
+249CF2cL band member                                                            
+249CF  G 147                                                                *   
+249CFF G FLAG=E                                                                 
+249CFF G FL=960.2                                                               
+249CF  G 284.4                                                              E   
+249CF  L 1136.1    14 29/2-                                                 A   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 164                                                                    
-249CF  G 317                                                                    
-249CF  L 1145      3 (15/2+)                                                I   
+249CF cL J$164|g to 27/2{+-} 972.3-keV level; 316.8|g to 25/2{+-}               
+249CF2cL 819.2-keV level; band member                                           
+249CF  G 164                                                                E   
+249CF  G 316.8                                                              E   
+249CF  L 1145      3  (15/2+)                                               K   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
+249CF cL J$From (d,d'); band member                                             
 249CF  L 1164      4                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1178      3 (17/2+)                                                J   
+249CF  L 1178      3  (17/2+)                                               G   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
-249CF  L  1192     4                                                            
-249CFX L XREF=D                                                                 
+249CF cL J$From (d,d'); band member                                             
 249CF  L 1199.8    4  (7/2-,9/2)                                                
-249CFX L XREF=B                                                                 
-249CF cL J         |g's to 9/2- g.s. and 11/2- level; log| {Ift}=7.8 (log|      
-249CF2cL {If{+1u}t}=7.4) from 7/2+ {+249}Es |e decay                            
-249CF  G 1137.3    5  63     AP                                                 
-249CF  G 1199.8    5  100    38                                                 
-249CF  L 1218.50   10 (7/2)-                                                T   
 249CFX L XREF=BD                                                                
-249CF cL J         M1(+E2) |g to 9/2- g.s.; log| {Ift}=5.9 (log|                
-249CF2cL {If{+1u}t}=5.5) from 7/2+ {+249}Es |e decay. The low log| {Ift}        
+249CF cL J$1137.3|g to 11/2{+-} 62.48-keV level; 1199.8|g to 9/2- g.s.;         
+249CF2cL log{Ift}=7.8 from 7/2+ {+249}Es |e decay.                              
+249CF  G 1137.3    5  63     AP                                             B   
+249CFF G FLAG=b                                                                 
+249CF  G 1199.8    5  100    38                                             B   
+249CFF G FLAG=b                                                                 
+249CF  L 1218.50   10 (7/2)-                                                    
+249CFX L XREF=BD                                                                
+249CF cL J$M1+E2 1218.5|g to 9/2- g.s.; log{Ift}=5.9                            
+249CF2cL from 7/2+ {+249}Es |e decay. The low log{Ift}                          
 249CF3cL indicates that this is not the 7/2[743] hole state. 1976Ah07 has       
 249CF4cL suggested that this is a 3-quasiparticle state with                    
-249CF5cL configuration=((|p 7/2[633])(|p 3/2[521])(|n 3/2[622])) (see 1976Ah07) 
-249CF  G 1218.5    1           M1(+E2)   0.8     3     0.027  6                 
-249CFS G KC=0.021 5$LC=0.0045 8$MC=0.00111 19$NC+=0.00041 7                     
-249CFS G NC=0.00031 6$OC=7.9E-5 14$PC=1.5E-5 3$QC=8.6E-7 17$IPC=9.9E-6 19       
-249CF  L 1236      3 (17/2+)                                                I   
+249CF5cL configuration=((|p 7/2[633])(|p 3/2[521])(|n 3/2[622]))                
+249CF  G 1218.5    1  100      M1+E2     0.62    +29-280.030   5            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.024 4$LC=0.0050 7$MC=0.00122 17                                  
+249CFS G  NC=0.00034 5$OC=8.7E-5 12$PC=1.68E-5 24$QC=9.6E-7 16$IPC=1.10E-5 17   
+249CF  L 1236      3  (17/2+)                                               K   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
+249CF cL J$From (d,d'); band member                                             
 249CF  L 1238.06   17 (5/2-,7/2,9/2+)                                           
 249CFX L XREF=B                                                                 
-249CF cL J         |g's to 9/2- g.s. and 5/2+ level                             
-249CF  G 1093.2    3 100     19                                                 
-249CF  G 1238.0    2 74      10                                                 
+249CF cL J$1093.2|g to 5/2+ 144.98-keV level;                                   
+249CF2cL 1238.0|g to 9/2- g.s.; band member                                     
+249CF  G 1093.2    3  100    19                                             B   
+249CFF G FLAG=b                                                                 
+249CF  G 1238.0    2  74     10                                             B   
+249CFF G FLAG=b                                                                 
 249CF  L 1251      5                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1267.7    4  (9/2-)                                                T   
+249CF  L 1266.1    15 27/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$159|g to 25/2+ 1107.4-keV; 305.8|g to 23/2+ 960.2-keV level;         
+249CF2cL log{Ift}=7.2 from 7/2+ {+249}Es |e decay; band member                  
+249CF  G 159                                                                E   
+249CF  G 305.8                                                              E   
+249CFF G FL=960.2                                                               
+249CF  L 1267.7    4  (9/2-)                                                    
 249CFX L XREF=B                                                                 
-249CF cL J         |g's to 9/2- g.s., 11/2- level; log| {Ift}=7.2 from 7/2+     
-249CF2cL {+249}Es |e decay; energy spacing from the 1218.50 level.              
-249CF  G 1205.1    5 100     20                                                 
-249CF  G 1267.8    5 20      7                                                  
+249CF cL J$1205.1|g to 11/2{+-} 62.48-keV level; 1267.8|g to 9/2- g.s.;         
+249CF2cL log{Ift}= 7.2 from 7/2+ {+249}Es |e decay                              
+249CF  G 1205.1    5  100    20[M1,E2]                 0.025  14            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.019 11$LC=0.0042 21$MC=1.0E-3 5                                  
+249CFS G  NC=2.8E-4 14$OC=7.E-5 4$PC=1.4E-5 7$QC=8.E-7 5$IPC=7.E-6 4            
+249CF  G 1267.8    5  20     7 [M1,E2]                 0.022  12            B   
+249CFF G FLAG=b                                                                 
+249CFS G  KC=0.017 10$LC=0.0037 18$MC=9.E-4 4                                   
+249CFS G  NC=2.5E-4 12$OC=6.4E-5 31$PC=1.2E-5 6$QC=7.E-7 4$IPC=1.8E-5 10        
 249CF  L 1304.3    3                                                            
 249CFX L XREF=BD                                                                
-249CF  G 1304.3    3                                                            
-249CF  L 1308.9    16 (31/2-)                                               D   
+249CF  G 1304.3    3  100                                                   B   
+249CFF G FLAG=b                                                                 
+249CF  L 1310.8    15 31/2-                                                 a   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 174                                                                    
-249CF  G 338                                                                    
-249CF  L 1340      4 (19/2+)                                                I   
+249CF cL J$175|g to 29/2{+-} 1136.1-keV level; 338.3|g to 27/2{+-}              
+249CF2cL 972.3-keV level;                                                       
+249CF2cL band member                                                            
+249CF  G 175                                                                E   
+249CF  G 338.3                                                              E   
+249CF  L 1340      4  (19/2+)                                               K   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure (E|?1332 from band parameters)   
-249CF  L 1415      3 (7/2+)                                                 K   
+249CF cL J$From (d,d'); band member                                             
+249CF  L 1415      3  (7/2+)                                                L   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
-249CF  L 1463      3 (9/2+)                                                 K   
+249CF cL J$From (d,d')                                                          
+249CF  L 1434.1    16 29/2+                                                 B   
+249CFX L XREF=E                                                                 
+249CF cL J$168|g to 27/2+ 1266.1-keV level; 326.5|g to 25/2+ 1107.4-keV level;  
+249CF2cL band member                                                            
+249CF  G 168                                                                E   
+249CFF G FL=1266.1                                                              
+249CF  G 326.5                                                              E   
+249CF  L 1463      3  (9/2+)                                                L   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
+249CF cL J$From (d,d'); band member                                             
 249CF  L 1482      4                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1493.9    16 (33/2-)                                               D   
-249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 185                                                                    
-249CF  G 359                                                                    
-249CF  L 1498      4                                                            
+249CF  L 1495.7    15 33/2-                                                 A   
+249CFX L XREF=DE                                                                
+249CF cL J$185|g to 31/2{+-} 1310.8-keV level; 359.6|g to 29/2{+-}              
+249CF2cL 1136.1-keV level; band member                                          
+249CF  G 185                                                                E   
+249CF  G 359.6                                                              E   
+249CF  L 1530      3  (11/2+)                                               L   
 249CFX L XREF=D                                                                 
-249CF  L 1530      3 (11/2+)                                                K   
-249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'), band structure                                  
+249CF cL J$From (d,d'); band member                                             
 249CF  L 1541      4                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1603      3 (13/2+)                                                K   
+249CF  L 1603      3  (13/2+)                                               L   
 249CFX L XREF=D                                                                 
-249CF cL J         from (d,d'); band structure (E|?1620 from band parameters)   
+249CF cL J$From (d,d'); band member                                             
+249CF  L 1613.2    17 31/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$179|g to 29/2+ 1434-keV level, 347.4|g to 27/2+ 1266.1-keV level;    
+249CF2cL band member                                                            
+249CF  G 179                                                                E   
+249CF  G 347.4                                                              E   
+249CFF G FL=1266.1                                                              
 249CF  L 1648      4                                                            
 249CFX L XREF=D                                                                 
 249CF  L 1674      4                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1688.9    19 (35/2-)                                               D   
+249CF  L 1690.8    16 35/2-                                                 a   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 195                                                                    
-249CFF G FL=1493.9                                                              
-249CF  G 380          100                                                       
+249CF cL J$195|g to 33/2{+-} 1495.7-keV level;                                  
+249CF2cL 379.9|g to 31/2{+-} 1310.9-keV level; band member                      
+249CF  G 195                                                                E   
+249CF  G 379.9                                                              E   
 249CF  L 1709      4                                                            
 249CFX L XREF=D                                                                 
-249CF  L 1894.9    19 (37/2-)                                               D   
+249CF  L 1801.0    17 33/2+                                                 B   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 401          100                                                       
-249CFF G FL=1493.9                                                              
+249CF cL J$188|g to 31/2+ 1613.2-keV level; 366.7|g to 29/2+ 1434-keV level;    
+249CF2cL band member                                                            
+249CF  G 188                                                                E   
+249CF  G 366.7                                                              E   
+249CF  L 1896.1    17 37/2-                                                 A   
+249CFX L XREF=E                                                                 
+249CF cL J$205|g to 35/2{+-} 1690.8-keV level; 400.5|g to 33/2{+-}              
+249CF2cL 1495.8-keV level; band member                                          
+249CF  G 205                                                                E   
+249CF  G 400.5                                                              E   
 249CF  L 1914      3                                                            
 249CFX L XREF=D                                                                 
-249CF  L 2107.9    21 (39/2-)                                               D   
+249CF  L 2000.0    18 35/2+                                                 b   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 419          100                                                       
-249CF  L 2333.9    22 (41/2-)                                               D   
+249CF cL J$199|g to 33/2+ 1801.0-keV level; 386.7|g to 31/2+ 1613.2-keV level;  
+249CF2cL band member                                                            
+249CF  G 199                                                                E   
+249CF  G 386.7                                                              E   
+249CF  L 2110.3    17 39/2-                                                 a   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 439          100                                                       
-249CF  L 2564.9    23 (43/2-)                                               D   
+249CF cL J$214|g to 37/2{+-} 1896.1-keV level; 419.6|g to 35/2{+-}              
+249CF2cL 1690.8-keV level; band member                                          
+249CF  G 214                                                                E   
+249CF  G 419.6                                                              E   
+249CF  L 2205.6    20 37/2+                                                 B   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 457          100                                                       
-249CF  L 2808.9    24 (45/2-)                                               D   
+249CF cL J$404.6|g to 33/2+ 1801.0-keV level; band member                       
+249CF  G 404.6                                                              E   
+249CF  L 2335.2    18 41/2-                                                 A   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 475          100                                                       
-249CF  L 3055       3 (47/2-)                                               D   
+249CF cL J$225|g to 33/2+ 1801.0-keV level; 439|g to 39/2{+-} 2110.3-keV level; 
+249CF2cL band member                                                            
+249CF  G 225                                                                E   
+249CF  G 439.2                                                              E   
+249CF  L 2422.7    21 39/2+                                                 b   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 490          100                                                       
-249CF  L 3315       3 (49/2-)                                               D   
+249CF cL J$422.7|g to 35/2+ 2000.0-keV level; band member                       
+249CF  G 422.7                                                              E   
+249CF  L 2567.0    19 43/2-                                                 a   
 249CFX L XREF=E                                                                 
-249CF2 L FLAG=A                                                                 
-249CF  G 506          100                                                       
+249CF cL J$232|g to 41/2{+-} 2335.2-keV level; 456.6|g to 39/2{+-}              
+249CF2cL 2110.3-keV level; band member                                          
+249CF  G 232                                                                E   
+249CF  G 456.6                                                              E   
+249CF  L 2645.1    23 41/2+                                                 B   
+249CFX L XREF=E                                                                 
+249CF cL J$439.5|g to 37/2+ 2205.6-keV; band member                             
+249CF  G 439.5                                                              E   
+249CF  L 2810.3    21 45/2-                                                 A   
+249CFX L XREF=E                                                                 
+249CF cL J$475.1|g to 41/2{+-} 2335.2-keV level; band member                    
+249CF  G 475.1                                                              E   
+249CF  L 2879.1    23 43/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$456.4|g to 39/2+ 2442.7-keV level; band member                       
+249CF  G 456.4                                                              E   
+249CF  L 3057.5    21 47/2-                                                 a   
+249CFX L XREF=E                                                                 
+249CF cL J$490.5|g to 43/2{+-} 2567.0-keV; band member                          
+249CF  G 490.5                                                              E   
+249CF  L 3116.5    25 45/2+                                                 B   
+249CFX L XREF=E                                                                 
+249CF cL J$4471.4|g to 41/2+ 2645.1-keV level; band member                      
+249CF  G 471.4                                                              E   
+249CF  L 3317.8    23 49/2-                                                 A   
+249CFX L XREF=E                                                                 
+249CF cL J$507.5|g to 45/2{+-} 2810.3-keV level; band member                    
+249CF  G 507.5                                                              E   
+249CF  L 3365.2    25 47/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$486.1|g to 43/2+ 2879.1-keV level; band member                       
+249CF  G 486.1                                                              E   
+249CF  L 3577.7    24 51/2-                                                 a   
+249CFX L XREF=E                                                                 
+249CF cL J$520.2|g to 47/2{+-} 3057.5-keV level; band member                    
+249CF  G 520.2                                                              E   
+249CF  L 3615       3 49/2+                                                 B   
+249CFX L XREF=E                                                                 
+249CF cL J$498|g to 45/2+ 3116.5-keV level; band member                         
+249CF  G 498                                                                E   
+249CF  L 3852.8    25 53/2-                                                 A   
+249CFX L XREF=E                                                                 
+249CF cL J$535|g to 49/2{+-} 3317.8-keV level; band member                      
+249CF  G 535                                                                E   
+249CF  L 3875       3 51/2+                                                 b   
+249CFX L XREF=E                                                                 
+249CF cL J$510|g to 47/2+ 3385.2-keV level; band member                         
+249CF  G 510                                                                E  ?
+249CF  L 4125       3 55/2-                                                 a   
+249CFX L XREF=E                                                                 
+249CF cL J$547|g to 51/2{+-} 3577.7-keV level; band member                      
+249CF  G 547                                                                E  ?
                                                                                 
-249CF    249BK B- DECAY (330 D)        1959VA02                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
-249CF c  Others: 1956Ch77, 1957Ea01, 1974Gl10                                   
-249CF c  No internal conversion lines with E|g>40 keV observed                  
-249CF2c  (1959Va02).                                                            
-249CF cB           From adopted J|p, the |b transition to the 62.5 level        
-249CF2cB would be first forbidden unique with log| {If{+1u}t}>8.5, which gives  
-249CF3cB I|b<0.06%                                                              
-249BK  P 0            7/2+             330 D     4              124.0     14    
-249BK cP QP$from 2009AuZZ                                                       
-249CF  N                       1.00                                             
-249CF  L 0.0          9/2-                                                      
-249CF  B              100                  7.03  2                              
-249CFS B EAV=32.4 4                                                             
-249CF cB E         123 {I3} (1974Gl10), 125 {I2} (1959Va02), 114 {I15}          
-249CFxcB (1957Ea01)                                                             
-                                                                                
-249CF    249ES EC DECAY                1976AH07                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
-249CF c  Mass-separated sources, |g's Ge(Li), ce Si(Li)                         
-249CF cE           Q(|e)=1450 syst, estimated |DQ(|e)=30 (1995Au04)             
-249CF cE           J|p({+249}Es)=7/2+                                           
-249CF DG CC$ FROM BrIcc v2.2a (13-Jul-2008) 2008Ki07, "Frozen Orbitals" appr.   
-249CF cG           I(K| x ray)=81.8 {I50} (K|a{-2}| x ray=24.4 {I15}, K|a{-1}|  
-249CF2cG x ray=38.0 {I23}, K|b| x ray=18.2 {I8}) (1976Ah07); from the adopted   
-249CF3cG decay scheme: I(K| x ray)(from ce(K))=10.6 {I8}, I(K| x ray)(from |e   
-249CF4cG to excited states)=52.5 {I27}, I(K| x ray)(from |e to g.s.)=18.7 {I57} 
-249CF cG           The authors normalized the ce and |g spectra through         
-249CF2cG comparison with {+137}Cs and {+203}Hg standards, |a used not stated.   
-249CF cG M,MR      From 1976Ah07, based on conversion coefficients and ce ratios
-249CF cG M(A)      For analysis of anomalous M2 conversion coefficients, see    
+249CF    249ES EC DECAY                1976AH07                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF c  1976Ah07: {+249}Es was produced by bombarding 18 MeV deuterons         
+249CF2c  on {+249}Cf target at the Argonne 60 inch cyclotron. The irradiated    
+249CF3c  target was mass separated. Low-energy gammas from the decay            
+249CF4c  of {+249}Es were measured with a planar Ge(Li) with FWHM=600 eV at     
+249CF5c  E|g=100 keV, high-energy gammas were measured with a coaxial           
+249CF6c  Ge(Li) detector, and conversion electrons were measured with a Si(Li)  
+249CF7c  detector with FWHM=1.0 keV at E(electron)=100 keV and FWHM=1.6 keV     
+249CF8c  at E(electron)=600 keV. Measured E|g, I|g, conversion electron spectra,
+249CF9c  E(ce), I(ce), |a, T{-1/2}({+249}Es), branching ratio.                  
+249CFac  Deduced level scheme and multipolarity                                 
+249CF c  1970Ah01: {+249}Es was produced from {+249}Bk(|a,4n) reaction with     
+249CF2c  E({+4}He)= 45 MeV from the Argonne cyclotron. The target was purified  
+249CF3c  prior to irradiation to remove {+249}Cf that formed from the decay of  
+249CF4c  {+249}Bk. Chemical separation was done after the irradiation to remove 
+249CF5c  fission products. Gamma rays were measured with Ge(Li) and NaI(Tl)     
+249CF6c  detectors. Measured |g|g coincidence and Cf(Xrays).                    
+249CF c                                                                         
+249CF tG $ ----------------------------------------------                       
+249CF tG $   The Cf x-ray intensities (1970Ah01):                               
+249CF tG $  E(x ray)      I(x ray)     Cf x ray                                 
+249CF tG $ 109.6          0.67 {I7}    K{-|a2}                                  
+249CF tG $ 114.8          0.98 {I1}    K{-|a1}                                  
+249CF tG $ 129.3 +133.4   0.55 {I6}    K{-|b}+K{-|b2}                           
+249CF tG $ ----------------------------------------------                       
+249CF c                                                                         
+249CF tG $ ----------------------------------------------                       
+249CF tG $   The Cf x-ray intensities (1976Ah07):                               
+249CF tG $  E(x ray)      I(x ray)     Cf x ray                                 
+249CF tG $ 109.83 {I5}    24.4 {I15}    K{-|a2}                                 
+249CF tG $ 115.04 {I5}    38.0 {I23}    K{-|a1}                                 
+249CF tG $ 128.61 {I5}    4.8 {I3}      K{-|b3}                                 
+249CF tG $ 129.84 {I5}    9.5 {I6}      K{-|b1}                                 
+249CF tG $ 133.59 {I5}    3.9 {I3}      K{-|b2}+K{-|b4}                         
+249CF tG $ 134.73 {I5}    1.23 {I9}     K{-O2,3}                                
+249CF tG $ ----------------------------------------------                       
+249CF c                                                                         
+249CF cE TI$Deduced by evaluator from intensity balance at each level           
+249CF cG M,MR$From conversion coefficients deduced by the evaluator             
+249CF2cG from Ice and I|g data measured by 1976Ah07. The evaluator              
+249CF3cG has normalized the experimental conversion coefficient values          
+249CF4cG using the Normalized to Peak Gamma Method (NPG).                       
+249CF3cG Three well-known E2 gamma transistions were used in the                
+249CF4cG normalization N(|g)=|a(K)(BrICC)/|a(K)(exp): 789.7, 813.2 and 852.2    
+249CF5cG transitions with 1.00(18), 1.04 (13), 0.99 (17), respectively giving   
+249CF6cG a weighted average N=1.02 {I13}. |a(normalized)=N*(Ice/I|g)            
+249CF7cG are given in comments. All values are given in the Adopted Gammas      
+249CF8cG as well.                                                               
+249CF cG M(A)$From analysis of anomalous M2 conversion coefficients, see        
 249CF2cG 1993Li52                                                               
-249CF cL E         From least-squares fit to E|g                                
-249CF cL J         From adopted levels. Band assignments are from 1976Ah07.     
-249CF CL BAND(A)   9/2-[734] BAND                                               
-249CF CL BAND(B)   5/2+[622] BAND                                               
-249CF CL BAND(C)   7/2+[624] BAND                                               
-249CF CL BAND(D)   7/2+[613] BAND                                               
-249CF CL BAND(E)   KPI=5/2-; GAMMA VIBRATIONAL BAND BUILT ON 9/2[734]           
-249CF CL BAND(F)   9/2+[615] ^Nilsson state                                     
-249CF CL BAND(G)   KPI=7/2-; THREE-QUASIPARTICLE STATE                          
-249CF2cL configuration=((|p 7/2[633])(|p 3/2[521])(|n 3/2[622]))                
-249ES  P 0            7/2+              102.2 M   6               1450    SY    
-249ES cP QP$from 2003Au02; -2443 {I106} (sys,2011AuZZ and 2009AuZZ)             
-249CF  N 1.01      9 1.01    9  0.9943 8 1.0057                                 
-249CF PN                                 1.0                                    
-249CF cN NR        from |S' (I(|g+ce) + I|e) to g.s. =100                       
+249CF cL E$From least-squares fit to E|g data by the evaluator                  
+249CF cL J$From Adopted Levels. Band assignments are from 1976Ah07.             
+249CF cL T$From Adopted Levels                                                  
+249CF CL BAND(A)$9/2-[734] Band                                                 
+249CF CL BAND(B)$5/2+[622] Band                                                 
+249CF CL BAND(C)$7/2+[624] Band                                                 
+249CF CL BAND(D)$7/2+[613] Band                                                 
+249CF CL BAND(E)$K|p=5/2-                                                       
+249CF2cL Gamma vibrational band built on 9/2[734]                               
+249CF DG CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
+249ES  P 0            7/2+              102.2 M   6             1450      SY    
+249ES cP T$From Adopted Levels. Note that 1976Ah07 measured                     
+249ES2cP t{-1/2}= 102.3 min {I6} for {+249}Es from decay of the 379.5|g         
+249ES3cP that was measured with a Ge(Li) detector                               
+249ES cP QP$1450 {I30} (2021Wa16)                                               
+249CF  N 1.01      131.01    130.9943  8 1.0057                                 
+249CF PN                                 1.0                                 3  
+249CF cN NR$From (100-I|e to g.s.)/(|SI(|g+ce)to g.s.)                          
 249CF  G 1000.5    5 0.020   8                                                  
 249CF  G 1021.4    5 0.01    AP                                                 
-249CF  L 0            9/2-                                                  A   
-249CF  E              0.0024 11   25   8   6.74  14             25        8     
-249CFS E EAV=222 14 $CK=0.7428 $CL=0.1884 5 $CM+=0.06871 23                     
-249CF cE IE        calculated by evaluator from measured I(K| x ray) - (I(K| x  
-249CF2cE ray) from ce(K) + I(K| x ray) from |e to excited levels from level     
-249CFxcE scheme)                                                                
-249CF  L 62.49      5 11/2-                                                 A   
-249CF  E                          1.4  8    8.7   3             1.4       8  1U 
-249CFS E  CK=0.7038 19 $CL=0.2152 13 $CM+=0.0810 6                              
-249CF  G 62.47     5  0.127  10M1+E2     0.29    3     47     3                 
-249CFS G LC=34.6 20$MC=9.0 6$NC+=3.25 21                                        
-249CFS G NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                           
-249CF cG M,MR      |a(L1)exp=20.5, L1/L3=4.3 {I7}. Theory: |a(L1)=22.5 {I3},    
-249CFxcG L1/L3=4.6 {I11}                                                        
-249CF  L 136.2      3(13/2-)                                                A   
-249CF  G 73.7                  [M1,E2]                 6.E1   4  0.1      LT   S
-249CFS G L/T=0.7 4$M/T=0.20 16$N+/T=0.07 7                                      
-249CFS G N/T=0.06 5$O/T=0.014 13$P/T=0.0023 20$Q/T=3.E-5 3                      
-249CF cG TI        from intensity balance at 136.2 level                        
-249CF  G 136.2                 [E2]                    5.53      0.1      LT   S
-249CFS G K/T=0.0181 4$L/T=0.597 6$M/T=0.170 3$N+/T=0.0616 11                    
-249CFS G N/T=0.0478 9$O/T=0.01186 22$P/T=0.00191 4$Q/T=9.40E-6 18               
-249CF cG TI        from intensity balance at 136.2 level                        
-249CF  L 144.96     5 5/2+                                                  B   
-249CF  E                          6.7  18  7.21  12             6.7       18    
-249CFS E  CK=0.7391 9 $CL=0.1910 7 $CM+=0.0699 3                                
-249CF  G 144.99    6  0.18   2 M2+E3     0.39    +6-8  64.7   10            A   
-249CFS G KC=31.3 17$LC=24.0 14$MC=6.9 5$NC+=2.55 17                             
-249CFS G NC=1.96 14$OC=0.50 4$PC=0.089 5$QC=0.00356 15                          
-249CF cG M,MR      |a(L1)exp=12.8, L:M:N=4.2 {I3}:1.25 {I10}: 0.28 {I3},        
-249CF2cG L1:L2:L3=2.30 {I25}:1.07 {I10}:0.83 {I7}, M12:M345=0.97 {I10}: 0.28    
-249CF3cG {I3}. Theory: |a(L1)=14.2 {I6}, L1:L2:L3=2.30 {I10}: 1.02 {I20}: 0.73  
-249CFxcG {I8}                                                                   
-249CF  L 187.94     6 7/2+                                                  B   
-249CF  G 43.00     5  0.033  7 M1                      100.4                    
-249CFS G LC=75.2 11$MC=18.5 3$NC+=6.74 10                                       
-249CFS G NC=5.14 8$OC=1.334 20$PC=0.258 4$QC=0.01529 22                         
-249CF cG M         |a(N+...)exp=9.1 {I20}. Theory: |a(N+..)=7.7 (1978Ro21)      
-249CF  L 243.07     7 9/2+                                                  B   
-249CF  E                          0.5  5    8.3   5             0.5       5     
-249CFS E  CK=0.7359 11 $CL=0.1932 8 $CM+=0.0709 4                               
-249CF  G 55.14     5  0.032  7 M1                      48.3                     
-249CFS G LC=36.2 6$MC=8.92 13$NC+=3.24 5                                        
-249CFS G NC=2.47 4$OC=0.642 10$PC=0.1240 18$QC=0.00735 11                       
-249CF cG M         |a(L12)exp=31, L12:M=1.0 {I2}: 0.36 {I5}. Theory: L12=39.1,  
-249CF2cG L12:M=1.0: 0.25                                                        
-249CF  L 379.52     5 7/2+                                                  C   
-249CF  E                          39   5   6.26   7             39        5     
-249CFS E  CK=0.7304 15 $CL=0.1970 10 $CM+=0.0726 5                              
-249CF  G 136.37    8  0.065  15[M1]                    15.50                    
-249CFS G KC=12.01 17$LC=2.61 4$MC=0.641 9$NC+=0.233 4                           
-249CFS G NC=0.178 3$OC=0.0461 7$PC=0.00891 13$QC=0.000525 8                     
-249CF  G 191.6     1  0.40   3 M1+E2     0.52    12    5.0    4                 
-249CFS G KC=3.7 4$LC=0.963 17$MC=0.244 4$NC+=0.0885 13                          
-249CFS G NC=0.0677 10$OC=0.01740 25$PC=0.00326 7$QC=0.000160 14                 
-249CF cG M,MR      |a(L2)exp=0.80, L12/L3=15 {I5}, L/M=3.9 {I8}, |a(K)exp|?4.2  
-249CF2cG (conversion peak corrected for ce(M) of 62.47+63.45 |g's)              
-249CF3cG theory: |a(L12)=0.97, L12/L3=18 {I9}, |a(K)=4.0 {I4}                   
-249CF  G 234.6     1  0.26   3 E2+M1     3.6     +13-6 0.83   9                 
-249CFS G KC=0.30 8$LC=0.384 8$MC=0.1066 19$NC+=0.0387 7                         
-249CFS G NC=0.0299 5$OC=0.00748 14$PC=0.00126 3$QC=1.9E-5 4                     
-249CF cG M,MR      |a(K)exp=0.20, K/L=0.50 {I21}, L12/L3=3.5 {I19}. Theory:     
-249CF2cG |a(K)=0.32 {I9}, K/L=0.80 {I20}, L12/L3=3.54 {I23}                     
-249CF  G 379.5     1  40.6   25E1                      0.0281                   
-249CFS G KC=0.0221 4$LC=0.00451 7$MC=0.001100 16$NC+=0.000395 6                 
-249CFS G NC=0.000303 5$OC=7.73E-5 11$PC=1.422E-5 20$QC=6.86E-7 10               
-249CF cG M         |a(K)exp=0.025, K:L:M=1.02 {I9}: 0.21 {I2}: 0.06 {I1},       
-249CF2cG L12/L3=10 {I3}.                                                        
-249CF2cG Theory: |a(K)=0.0223, K:L:M=1.02: 0.208: 0.0508, L12/L3=8.79           
-249CF  L 437.56     6 9/2+                                                  C   
-249CF  E                          8.6  12  6.86   7             8.6       12    
-249CFS E  CK=0.7276 17 $CL=0.1990 12 $CM+=0.0734 5                              
-249CF  G 58.01     5  0.044  7 M1+E2     0.53    6     96     10                
-249CFS G LC=70 7$MC=19.1 21$NC+=6.9 8                                           
-249CFS G NC=5.4 6$OC=1.34 15$PC=0.227 22$QC=0.00531 20                          
-249CF cG M,MR      |a(L1)exp=23 {I5}, L/M=3.4 {I4}, L1:L2:L3=1.00 {I15}: 1.39   
-249CF2cG {I17}: 0.72 {I9}, M12/M345=2.5 {I5}. Theory: |a(L1)=24.5 {I10},        
-249CFxcG L1:L2:L3=1.00 {I4}:1.20 {I18}:0.80 {I10}                               
-249CF  G 375.1     1  3.3    3 E1                      0.0288                   
-249CFS G KC=0.0226 4$LC=0.00462 7$MC=0.001128 16$NC+=0.000405 6                 
-249CFS G NC=0.000310 5$OC=7.93E-5 12$PC=1.457E-5 21$QC=7.01E-7 10               
-249CF cG M         |a(K)exp=0.025, K/L12=4.6 {I14}. Theory: |a(K)=0.0228,       
-249CFxcG K/L12=5.45                                                             
-249CF  G 437.6     1  0.75   5 E1                      0.0212                   
-249CFS G KC=0.01675 24$LC=0.00333 5$MC=0.000812 12$NC+=0.000292 4               
-249CFS G NC=0.000223 4$OC=5.72E-5 8$PC=1.059E-5 15$QC=5.25E-7 8                 
-249CF cG M         |a(K)exp=0.024. Theory: |a(K)=0.0168                         
-249CF  L 442.98     6(7/2)+                                                 D   
-249CF  E                          3.8  5   7.21   7             3.8       5     
-249CFS E  CK=0.7273 17 $CL=0.1992 12 $CM+=0.0735 6                              
-249CF  G 63.45     5  0.058  7 M1(+E2)   0.18    LT    35     3                 
-249CFS G LC=25.8 18$MC=6.4 6$NC+=2.34 19                                        
-249CFS G NC=1.78 15$OC=0.46 4$PC=0.088 6$QC=0.00481 9                           
-249CF cG M         |a(L1)exp|?22 (ce-line adjusted for the contribution from the
-249CF2cG 62.447 L2 line), |a(L3)exp<1.4. Theory: |a(L1)=22.7 {I3}, |a(L3)=1.0   
-249CFxcG {I9}                                                                   
-249CF  G 255.0     2  0.11   3 M1                      2.69                     
-249CFS G KC=2.10 3$LC=0.441 7$MC=0.1084 16$NC+=0.0394 6                         
-249CFS G NC=0.0300 5$OC=0.00779 11$PC=0.001505 22$QC=8.82E-5 13                 
-249CF cG M         |a(L12)exp=0.55 {I20}. Theory: |a(L12)=0.478                 
-249CF  G 298.0     1  0.56   4 M1+E2     0.40    17    1.54   16                
-249CFS G KC=1.18 14$LC=0.266 16$MC=0.066 4$NC+=0.0239 13                        
-249CFS G NC=0.0183 10$OC=0.0047 3$PC=0.00090 6$QC=5.0E-5 6                      
-249CF cG M,MR      |a(K)exp=1.27 {I20}, K:L:M:N=0.71 {I7}: 0.17 {I2}: 0.045     
-249CF2cG {I6}: 0.020 {I6}, L12/L3|?12. Theory: |a(K)=1.28 {I15}, K/L=4.4 {I2}   
-249CF  G 443.1     3 0.031   9  [E1]                    0.0207                  
-249CFS G KC=0.01635 23$LC=0.00325 5$MC=0.000791 12$NC+=0.000284 4               
-249CFS G NC=0.000218 3$OC=5.57E-5 8$PC=1.032E-5 15$QC=5.13E-7 8                 
-249CF  L 500.7      3 (9/2+)                                                D  ?
-249CF  G 63.1                  [M1,E2]                 1.1E2  9  0.050    15   S
-249CFS G L/T=0.7 4$M/T=0.20 19$N+/T=0.07 8                                      
-249CFS G N/T=0.06 6$O/T=0.014 15$P/T=0.0023 23$Q/T=3.E-5 3                      
-249CF cG TI        from intensity balance at 500.6 level                        
-249CF  L 813.20     8(5/2)-                                                 E   
-249CF  E                         10.0  11  6.33   7             10.0      11    
-249CFS E  CK=0.693 5 $CL=0.223 4 $CM+=0.0841 16                                 
-249CF  G 370.1     2 0.14    4 [E1]                    0.0296                   
-249CFS G KC=0.0233 4$LC=0.00476 7$MC=0.001161 17$NC+=0.000417 6                 
-249CFS G NC=0.000320 5$OC=8.16E-5 12$PC=1.499E-5 21$QC=7.19E-7 10               
-249CF  G 433.7     3 0.062   10[E1]                    0.0216                   
-249CFS G KC=0.01704 24$LC=0.00340 5$MC=0.000827 12$NC+=0.000297 5               
-249CFS G NC=0.000228 4$OC=5.83E-5 9$PC=1.078E-5 16$QC=5.34E-7 8                 
-249CF  G 625.3     2 0.130   13[E1]                    0.01080                  
-249CFS G KC=0.00862 12$LC=0.001634 23$MC=0.000396 6$NC+=0.0001424 20            
-249CFS G NC=0.0001089 16$OC=2.80E-5 4$PC=5.25E-6 8$QC=2.78E-7 4                 
-249CF  G 668.3     2 0.240   19 [E1]                                            
-249CFS G CC=0.00957 14$KC=0.00766 11$LC=0.001440 21$MC=0.000348 5$NC+=0.0001254 
-249CFS G NC=9.59E-5 14$OC=2.47E-5 4$PC=4.64E-6 7$QC=2.48E-7 4                   
-249CF cG M         |a(K)exp|?0.038. Theory: |a(K)(E1)=0.00769, |a(K)(E2)=0.0223 
-249CF  G 813.2     1  9.2    6 E2                      0.0231                   
-249CFS G KC=0.01578 22$LC=0.00540 8$MC=0.001398 20$NC+=0.000507 8               
-249CFS G NC=0.000389 6$OC=9.92E-5 14$PC=1.81E-5 3$QC=6.87E-7 10                 
-249CF cG M         |a(K)exp=0.015, K:L:M:N+=0.140 {I15}: 0.051 {I5}: 0.014      
-249CF2cG {I3}: |?0.006. L12/L3=9 {I4}. Theory: |a(K)=0.0160, L12/L3=14.8        
-249CF  L  852.19   8 (7/2)-                                                 E   
-249CF  E                          2.2  3   6.92   8              2.2      3     
-249CFS E  CK=0.687 6 $CL=0.227 4 $CM+=0.0862 19                                 
-249CF  G 609.2     4 0.03    AP[E1]                    0.01132                  
-249CFS G KC=0.00904 13$LC=0.001719 25$MC=0.000416 6$NC+=0.0001498 21            
-249CFS G NC=0.0001146 17$OC=2.94E-5 5$PC=5.52E-6 8$QC=2.91E-7 4                 
-249CF  G 664.0     5 0.01    AP [E1]                                            
-249CFS G CC=0.00968 14$KC=0.00775 11$LC=0.001457 21$MC=0.000353 5$NC+=0.0001269 
-249CFS G NC=9.70E-5 14$OC=2.50E-5 4$PC=4.69E-6 7$QC=2.50E-7 4                   
-249CF  G 707.0     5 0.03    AP [E1]                                            
-249CFS G CC=0.00865 13$KC=0.00693 10$LC=0.001295 19$MC=0.000313 5$NC+=0.0001127 
-249CFS G NC=8.61E-5 13$OC=2.22E-5 4$PC=4.18E-6 6$QC=2.25E-7 4                   
-249CF  G 789.7     1  1.15   9 E2                      0.0245                   
-249CFS G KC=0.01658 24$LC=0.00583 9$MC=0.001515 22$NC+=0.000549 8               
-249CFS G NC=0.000422 6$OC=0.0001074 15$PC=1.96E-5 3$QC=7.27E-7 11               
-249CF cG M         |a(K)exp=0.017. Theory: |a(K)=0.0168                         
-249CF  G 852.2     1  0.88   7 E2                      0.0210                   
-249CFS G KC=0.01459 21$LC=0.00478 7$MC=0.001234 18$NC+=0.000447 7               
-249CFS G NC=0.000343 5$OC=8.75E-5 13$PC=1.603E-5 23$QC=6.27E-7 9                
-249CF cG M         |a(K)exp=0.015, K/L12=2.2 {I8}. Theory: |a(K)=0.0148,        
-249CFxcG K/L12=3.21                                                             
+249CF  L 0            9/2-             351 Y     2                          A   
+249CF  E              0.0025 12   26   9   6.72  16             26        9     
+249CFS E EAV=222 14$CK=0.7428 7$CL=0.1884 5$CM+=0.06871 23                      
+249CF cE IE$Calculated by evaluator from measured I(K x ray) - [I(K x           
+249CF2cE ray (from ce(K))) + I(K x ray (from |e to excited levels))].           
+249CF3cE The observed K x ray intensities were converted into K shell           
+249CF4cE vacancies with K-shell fluorescence |w= 0.973 {I4} (1979Ah01).         
+249CF5cE With I(K x ray)=81.8 {I50} (1976Ah07)                                  
+249CF6cE from the adopted decay scheme;                                         
+249CF7cE I(K x ray (from ce(K)))=3.88 {I23};                                    
+249CF8cE I(K x ray (from |e to excited levels))=51.1 {I79};                     
+249CF9cE |w= 0.973 {I4} (1979Ah01);                                             
+249CFacE I((|e to g.s.))=26 {I9} is deduced                                     
+249CF  L 62.49     4  11/2-                                                 A   
+249CF  E                          1.1  7    8.9   3             1.1       7  1U 
+249CFS E CK=0.7038 19$CL=0.2152 13$CM+=0.0810 6                                 
+249CF  G 62.47     5  0.127  10M1+E2     0.291   +29-3146.9   26                
+249CFS G  LC=34.6 19$MC=9.0 5                                                   
+249CFS G  NC=2.50 15$OC=0.64 4$PC=0.115 6$QC=0.00479 9                          
+249CF cG M,MR$From |a(L1)exp=20.9 {I39}, |a(L3)exp=4.8 {I9}                     
+249CF  L 136.22    35 13/2-                                                 A   
+249CF  G 73.7                  [M1,E2]                 6.E1    40.1       LT   S
+249CFS G  L/T=0.71 34$M/T=0.20 16                                               
+249CFS G  N/T=0.06 5$O/T=0.014 12$P/T=0.0023 20$Q/T=3.3E-5 30                   
+249CFS G  LC=41 26$MC=11 8                                                      
+249CFS G  NC=3.2 22$OC=0.8 5$PC=0.13 8$QC=0.0019 13                             
+249CF  G 136.2                 [E2]                    5.53    80.1       LT   S
+249CFS G  K/T=0.01806 33$L/T=0.597 6$M/T=0.1700 28                              
+249CFS G  N/T=0.0478 9$O/T=0.01186 22$P/T=0.001914 35$Q/T=9.40E-6 17            
+249CFS G  KC=0.1179 17$LC=3.90 5$MC=1.110 16                                    
+249CFS G  NC=0.312 4$OC=0.0774 11$PC=0.01250 17$QC=6.14E-5 9                    
+249CF  L 144.96    5  5/2+             45 US     5                          BM  
+249CF  E                          3.6  25   7.5   3             3.6       25    
+249CFS E CK=0.7391 9$CL=0.1910 7$CM+=0.0699 3                                   
+249CF  G 144.99    6  0.18   2 M2+E3     0.42    +11-1264.9   11            A   
+249CFS G  KC=30.7 25$LC=24.5 21$MC=7.1 7                                        
+249CFS G  NC=2.01 21$OC=0.51 5$PC=0.091 7$QC=0.00350 22                         
+249CF cG M,MR$From |a(L1)exp=13.0 {I26}, |a(L2)exp=6.1 {I12}, |a(L3)exp=4.7 {I9}
+249CF2cG |a(M1+M2)exp=5.5 {I11}, |a(M3+M4+M5)exp=1.59 {I32}, |a(N)exp=2.89 {I57}
+249CF  L 187.94    6  7/2+                                                  B   
+249CF  G 43.00     5  0.033  7 M1+E2     0.27    +8-10 1.8E+2  5                
+249CFS G  LC=1.30E+2 34$MC=34 10                                                
+249CFS G  NC=9.6 27$OC=2.4 7$PC=0.43 10$QC=0.0147 4                             
+249CF cG M,MR$From |a(N+)exp=9.6 {I27}.                                         
+249CF  L 243.07    6  9/2+                                                  B   
+249CF  E                          0.6  7    8.2   5             0.6       7     
+249CFS E CK=0.7359 11$CL=0.1932 8$CM+=0.0709 4                                  
+249CF  G 55.14     5  0.032  7 M1+E2     0.14    12    55     14                
+249CFS G  LC=41 10$MC=10.2 30                                                   
+249CFS G  NC=2.8 8$OC=0.73 21$PC=0.138 31$QC=0.00724 25                         
+249CF cG M,MR$From |a(L12)exp=32 {I10},|a(M)exp=11.5 {I33}.                     
+249CF  L 379.52    5  7/2+                                                  C   
+249CF  E                         39.2  28  6.25   5             39.2      28    
+249CFS E CK=0.7304 15$CL=0.1970 10$CM+=0.0726 5                                 
+249CF  G 136.37    8  0.065  15[M1]                    15.50  22                
+249CFS G  KC=12.01 17$LC=2.61 4$MC=0.641 9                                      
+249CFS G  NC=0.1777 25$OC=0.0461 7$PC=0.00891 13$QC=0.000525 7                  
+249CF  G 191.6     1  0.40   3 M1+E2     0.53    +18-195.0     5                
+249CFS G  KC=3.7 5$LC=0.962 19$MC=0.2436 34                                     
+249CFS G  NC=0.0677 10$OC=0.01740 25$PC=0.00325 8$QC=0.000159 21                
+249CF cG M,MR$From |a(L1+L2)exp=0.82 {I14}, |a(L3)exp=0.054 {I20},              
+249CF2cG |a(M)exp=0.222 {I50}                                                   
+249CF  G 234.6     1  0.26   3 M1+E2     4.7     15    0.75   13                
+249CFS G  KC=0.23 12$LC=0.378 10$MC=0.1057 21                                   
+249CFS G  NC=0.0297 6$OC=0.00740 16$PC=0.00124 4$QC=1.6E-5 5                    
+249CF cG M,MR$From |a(K)exp=0.200 {I86}, |a(L1+L2)exp=0.314 {I72},              
+249CF2cG |a(L3)exp=0.054 {I20}                                                  
+249CF  G 379.5     1  40.6   25E1                      0.0281  4                
+249CFS G  KC=0.02213 31$LC=0.00451 6$MC=0.001100 15                             
+249CFS G  NC=0.000303 4$OC=7.73E-5 11$PC=1.422E-5 20$QC=6.86E-7 10              
+249CF cG M$From |a(K)exp=0.026 {I4}, |a(L1+L2)exp=0.005 {I1},                   
+249CF2cG |a(K)exp=0.00048 {I14}, |a(M)exp=0.0015 {I3}                           
+249CF  L 437.56    5  9/2+                                                  C   
+249CF  E                          8.3  10  6.87   6             8.3       10    
+249CFS E CK=0.7276 17$CL=0.1990 12$CM+=0.0734 5                                 
+249CF  G 58.01     5  0.044  7 M1+E2     0.52    9     95     15                
+249CFS G  LC=69 10$MC=18.8 31                                                   
+249CFS G  NC=5.3 9$OC=1.32 21$PC=0.224 32$QC=0.00534 28                         
+249CF cG M,MR$From |a(L1)exp=23.2 {I59}, |a(L2)exp=32.2 {I77},                  
+249CF2cG |a(L3)exp=16.7 {I33}, |a(M1+M2)exp=15.0 {I40},                         
+249CF3cG |a(M3+M4+M5)exp=6.0 {I15}                                              
+249CF  G 375.1     1  3.3    3 E1                      0.0288  4                
+249CFS G  KC=0.02265 32$LC=0.00462 6$MC=0.001128 16                             
+249CFS G  NC=0.000310 4$OC=7.93E-5 11$PC=1.457E-5 20$QC=7.01E-7 10              
+249CF cG M$From |a(K)exp=0.0257 {I49},|a(L1+L2)exp=0.0056 {I18}                 
+249CF  G 437.6     1  0.75   5 E1                      0.0211930                
+249CFS G  KC=0.01675 23$LC=0.00333 5$MC=0.000812 11                             
+249CFS G  NC=0.0002235 31$OC=5.72E-5 8$PC=1.059E-5 15$QC=5.25E-7 7              
+249CF cG M$From |a(K)exp=0.0245 {I54}.                                          
+249CF  L 442.98    6  7/2+                                                  D   
+249CF  E                         3.47  29  7.25   5             3.47      29    
+249CFS E CK=0.7273 17$CL=0.1992 12$CM+=0.0735 6                                 
+249CF  G 63.45     5  0.058  7 M1                      32.0    5                
+249CFS G  LC=23.99 34$MC=5.91 8                                                 
+249CFS G  NC=1.637 23$OC=0.425 6$PC=0.0822 12$QC=0.00486 7                      
+249CF cG M$From |a(L1)exp=22.8 {I49}                                            
+249CF  G 255.0     2  0.11   3 M1                      2.69    4                
+249CFS G  KC=2.097 30$LC=0.441 6$MC=0.1084 15                                   
+249CFS G  NC=0.0300 4$OC=0.00779 11$PC=0.001505 21$QC=8.82E-5 12                
+249CF cG M$From |a(L1+L2)exp=0.56 {I20}.                                        
+249CF  G 298.0     1  0.56   4 M1                      1.741  24                
+249CFS G  KC=1.360 19$LC=0.286 4$MC=0.0701 10                                   
+249CFS G  NC=0.01941 27$OC=0.00504 7$PC=0.000973 14$QC=5.69E-5 8                
+249CF cG M$From |a(K)exp=1.29 {I23}, |a(L1+L2)exp=0.291 {I56}                   
+249CF2cG |a(M)exp=0.082 {I16}, |a(N)exp=0.036 {I12}                             
+249CF  G 443.1     3 0.031   9  [E1]                   0.0206829                
+249CFS G  KC=0.01635 23$LC=0.00325 5$MC=0.000791 11                             
+249CFS G  NC=0.0002177 31$OC=5.57E-5 8$PC=1.032E-5 15$QC=5.13E-7 7              
+249CF  L 500.67    31 (9/2+)                                                D  ?
+249CF  G 63.1                  [M1,E2]                 1.1E+2  80.050     15   S
+249CFS G  L/T=0.7 4$M/T=0.20 18                                                 
+249CFS G  N/T=0.06 6$O/T=0.014 14$P/T=0.0023 22$Q/T=2.7E-5 25                   
+249CFS G  LC=8.E1 6$MC=23 17                                                    
+249CFS G  NC=6 5$OC=1.6 12$PC=0.26 18$QC=0.0031 19                              
+249CF  L 813.20    8 (5/2)-                                                 E   
+249CF  E                         10.0  6   6.33   6             10.0      6     
+249CFS E CK=0.693 5$CL=0.223 4$CM+=0.0841 16                                    
+249CF  G 370.1     2 0.14    4 [E1]                    0.0296  4                
+249CFS G  KC=0.02326 33$LC=0.00476 7$MC=0.001161 16                             
+249CFS G  NC=0.000320 4$OC=8.16E-5 11$PC=1.499E-5 21$QC=7.19E-7 10              
+249CF  G 433.7     3 0.062   10[E1]                    0.0215630                
+249CFS G  KC=0.01704 24$LC=0.00340 5$MC=0.000827 12                             
+249CFS G  NC=0.0002277 32$OC=5.83E-5 8$PC=1.078E-5 15$QC=5.34E-7 8              
+249CF  G 625.3     2 0.130   13[E1]                    0.0108015                
+249CFS G  KC=0.00862 12$LC=0.001634 23$MC=0.000396 6                            
+249CFS G  NC=0.0001089 15$OC=2.80E-5 4$PC=5.25E-6 7$QC=2.78E-7 4                
+249CF  G 668.3     2 0.240   19 E1                     0.0095713                
+249CFS G  KC=0.00766 11$LC=0.001440 20$MC=0.000348 5                            
+249CFS G  NC=9.59E-5 13$OC=2.466E-5 35$PC=4.64E-6 6$QC=2.476E-7 35              
+249CF cG M$From |a(K)exp|?0.038.                                                
+249CF  G 813.2     1  9.2    6 E2                      0.0230932                
+249CFS G  KC=0.01578 22$LC=0.00540 8$MC=0.001398 20                             
+249CFS G  NC=0.000389 5$OC=9.92E-5 14$PC=1.810E-5 25$QC=6.87E-7 10              
+249CF cG M$From |a(K)exp=0.016 {I3}, |a(L1+L2)exp=0.0051 {I9},                  
+249CF2cG |a(L3)exp=0.00055 {I24}, |a(M)exp=0.00155 {I40}                        
+249CF  L 852.19    7 (7/2)-                                                 E   
+249CF  E                         2.15  12  6.93   6             2.15      12    
+249CFS E CK=0.687 6$CL=0.227 4$CM+=0.0862 19                                    
+249CF  G 609.2     4 0.03    AP[E1]                    0.0113216                
+249CFS G  KC=0.00904 13$LC=0.001719 24$MC=0.000416 6                            
+249CFS G  NC=0.0001146 16$OC=2.94E-5 4$PC=5.52E-6 8$QC=2.91E-7 4                
+249CF  G 664.0     5 0.01    AP [E1]                   0.0096814                
+249CFS G  KC=0.00775 11$LC=0.001457 21$MC=0.000353 5                            
+249CFS G  NC=9.70E-5 14$OC=2.496E-5 35$PC=4.69E-6 7$QC=2.504E-7 35              
+249CF  G 707.0     5 0.03    AP [E1]                   0.0086512                
+249CFS G  KC=0.00693 10$LC=0.001295 18$MC=0.000313 4                            
+249CFS G  NC=8.61E-5 12$OC=2.217E-5 31$PC=4.18E-6 6$QC=2.249E-7 32              
+249CF  G 789.7     1  1.15   9 E2                      0.0244834                
+249CFS G  KC=0.01658 23$LC=0.00583 8$MC=0.001515 21                             
+249CFS G  NC=0.000422 6$OC=0.0001074 15$PC=1.956E-5 27$QC=7.27E-7 10            
+249CF cG M$From |a(K)exp=0.017 {I4}.                                            
+249CF  G 852.2     1  0.88   7 E2                      0.0210529                
+249CFS G  KC=0.01459 20$LC=0.00478 7$MC=0.001234 17                             
+249CFS G  NC=0.000343 5$OC=8.75E-5 12$PC=1.603E-5 22$QC=6.27E-7 9               
+249CF cG M$From |a(K)exp=0.0151 {I32}, |a(L1+L2)exp=0.0070 {I25}                
 249CF  L 902.52    17(9/2-)                                                 E   
-249CF  E                         0.23  3   7.81   9              0.23     3     
-249CFS E  CK=0.676 8 $CL=0.234 6 $CM+=0.0895 24                                 
-249CF  G 766.3     3 0.10    1 [E2]                    0.0260               &   
-249CFS G KC=0.01744 25$LC=0.00632 9$MC=0.001645 24$NC+=0.000597 9               
-249CFS G NC=0.000458 7$OC=0.0001166 17$PC=2.12E-5 3$QC=7.71E-7 11               
-249CF  G 840.0     2 0.097   9 [M1,E2]                 0.06   4                 
-249CFS G KC=0.05 4$LC=0.011 6$MC=0.0027 14$NC+=0.0010 5                         
-249CFS G NC=0.0007 4$OC=0.00019 11$PC=3.7E-5 20$QC=2.0E-6 14                    
-249CF  G 902.6     3 0.018   6 [M1,E2]                 0.05   4                 
-249CFS G KC=0.04 3$LC=0.009 5$MC=0.0022 12$NC+=0.0008 5                         
-249CFS G NC=0.0006 4$OC=0.00016 9$PC=3.0E-5 17$QC=1.6E-6 11                     
-249CF  L 1007.97    7 (9/2+)                                                F   
-249CF  E                          1.7  2   6.70  10              1.7      2     
-249CFS E  CK=0.644 14 $CL=0.257 10 $CM+=0.100 5                                 
+249CF  E                         0.18  6   7.91  16             0.18      6     
+249CFS E CK=0.676 8$CL=0.234 6$CM+=0.0895 24                                    
+249CF  G 766.3     3 0.10    1 [E2]                    0.0260  4            &   
+249CFS G  KC=0.01744 24$LC=0.00632 9$MC=0.001645 23                             
+249CFS G  NC=0.000458 6$OC=0.0001166 16$PC=2.119E-5 30$QC=7.71E-7 11            
+249CF  G 840.0     2 0.097   9 [M1,E2]                 0.06    4                
+249CFS G  KC=0.048 33$LC=0.011 6$MC=0.0027 14                                   
+249CFS G  NC=7.E-4 4$OC=1.9E-4 10$PC=3.7E-5 20$QC=2.0E-6 13                     
+249CF  G 902.6     3 0.018   6 [M1,E2]                 0.052  33                
+249CFS G  KC=0.040 27$LC=0.009 5$MC=0.0022 11                                   
+249CFS G  NC=6.1E-4 32$OC=1.6E-4 8$PC=3.0E-5 16$QC=1.6E-6 11                    
+249CF  L 1007.97   6  (9/2+)                                                    
+249CF cL $Configuration=9/2[615] (1976Ah07)                                     
+249CF  E                         1.70  10  6.70   9             1.70      10    
+249CFS E CK=0.643 14$CL=0.257 10$CM+=0.100 5                                    
 249CF  G 507.3     3 0.04    1 [M1,E2]                 0.23   17                
-249CFS G KC=0.18 14$LC=0.044 23$MC=0.011 6$NC+=0.0040 19                        
-249CFS G NC=0.0030 15$OC=0.0008 4$PC=0.00015 8$QC=7.E-6 6                       
-249CF  G 565.0     2  0.210  17M1                      0.302                    
-249CFS G KC=0.236 4$LC=0.0490 7$MC=0.01200 17$NC+=0.00436 7                     
-249CFS G NC=0.00332 5$OC=0.000862 12$PC=0.0001664 24$QC=9.73E-6 14              
-249CF cG M         |a(K)exp=0.23 {I3}, K/L12=4.8 {I16}. Theory: |a(K)=0.257,    
-249CFxcG K/L12=4.81                                                             
-249CF  G 570.3     3  0.054  14M1                      0.294                    
-249CFS G KC=0.230 4$LC=0.0477 7$MC=0.01170 17$NC+=0.00425 6                     
-249CFS G NC=0.00324 5$OC=0.000840 12$PC=0.0001622 23$QC=9.48E-6 14              
-249CF cG M         |a(K)exp=0.19 {I7}. Theory: |a(K)=0.251                      
-249CF  G 628.5     2  0.210  17M1(+E2)   0.8     5     0.15   6                 
-249CFS G KC=0.12 5$LC=0.027 8$MC=0.0066 19$NC+=0.0024 7                         
-249CFS G NC=0.0018 6$OC=0.00047 14$PC=9.E-5 3$QC=4.9E-6 19                      
-249CF cG M         |a(K)exp=0.12 {I3}. Theory: |a(K)(M1)=0.193, |a(K)(E2)=0.0247
-249CF  G 766.3     3 0.10    1 [M1,E2]                 0.08   6             &  ?
+249CFS G  KC=0.18 14$LC=0.044 22$MC=0.011 5                                     
+249CFS G  NC=0.0030 14$OC=8.E-4 4$PC=1.5E-4 8$QC=7.E-6 6                        
+249CF  G 565.0     2  0.210  17M1                      0.302   4                
+249CFS G  KC=0.2362 33$LC=0.0490 7$MC=0.01200 17                                
+249CFS G  NC=0.00332 5$OC=0.000862 12$PC=0.0001664 23$QC=9.73E-6 14             
+249CF cG M$From |a(K)exp=0.233 {I46}, |a(L1+L2)exp=0.049 {I16}                  
+249CF  G 570.3     3  0.054  14M1                      0.294   4                
+249CFS G  KC=0.2303 32$LC=0.0477 7$MC=0.01170 16                                
+249CFS G  NC=0.00324 5$OC=0.000840 12$PC=0.0001622 23$QC=9.48E-6 13             
+249CF cG M$From |a(K)exp=0.189 {I79}.                                           
+249CF  G 628.5     2  0.210  17M1(+E2)   0.71    +31-280.163  34                
+249CFS G  KC=0.126 27$LC=0.028 5$MC=0.0069 11                                   
+249CFS G  NC=0.00192 30$OC=0.00050 8$PC=9.5E-5 16$QC=5.2E-6 11                  
+249CF cG M$From |a(K)exp=0.126 {I27}.                                           
+249CF  G 766.3     3 0.10    1 [M1,E2]                 0.08    5            &  ?
 249CF3 G FL=243.07                                                              
-249CF cG $Poor fit in the level                                                 
-249CFS G KC=0.06 5$LC=0.014 8$MC=0.0034 18$NC+=0.0012 7                         
-249CFS G NC=0.0010 5$OC=0.00025 13$PC=5.E-5 3$QC=2.5E-6 18                      
-249CF  G 820.5     5 0.01    AP [M1,E2]                 0.07  5                 
-249CFS G KC=0.05 4$LC=0.012 7$MC=0.0029 15$NC+=0.0010 6                         
-249CFS G NC=0.0008 5$OC=0.00020 11$PC=3.9E-5 22$QC=2.1E-6 15                    
-249CF  G 862.8     3 0.018   6 [E2]                    0.0205                   
-249CFS G KC=0.01428 20$LC=0.00463 7$MC=0.001194 17$NC+=0.000433 6               
-249CFS G NC=0.000332 5$OC=8.47E-5 12$PC=1.553E-5 22$QC=6.12E-7 9                
-249CF  G 945.4     1 0.24    2  (E1)                                            
-249CFS G CC=0.00521 8$KC=0.00420 6$LC=0.000762 11$MC=0.000184 3$NC+=6.62E-5 10  
-249CFS G NC=5.05E-5 7$OC=1.303E-5 19$PC=2.48E-6 4$QC=1.385E-7 20                
-249CF cG M         deduced from upper limit set for ce(K)                       
-249CF  G 1007.9    1 0.73    6  (E1)                                            
-249CFS G CC=0.00467 7$KC=0.00377 6$LC=0.000681 10$MC=0.0001637 23$NC+=5.90E-5 9 
-249CFS G NC=4.51E-5 7$OC=1.163E-5 17$PC=2.21E-6 3$QC=1.247E-7 18                
-249CF cG M         deduced from upper limit set for ce(K)                       
+249CFS G  KC=0.06 4$LC=0.014 8$MC=0.0034 18                                     
+249CFS G  NC=1.0E-3 5$OC=2.5E-4 13$PC=4.7E-5 26$QC=2.5E-6 17                    
+249CF cG E$Poor fit in the level. Level-energy difference=764.9 {I1}            
+249CF  G 820.5     5 0.01    AP [M1,E2]                0.07    4                
+249CFS G  KC=0.051 35$LC=0.012 6$MC=0.0029 15                                   
+249CFS G  NC=8.E-4 4$OC=2.0E-4 11$PC=3.9E-5 21$QC=2.1E-6 14                     
+249CF  G 862.8     3 0.018   6 [E2]                    0.0205429                
+249CFS G  KC=0.01428 20$LC=0.00463 6$MC=0.001194 17                             
+249CFS G  NC=0.000332 5$OC=8.47E-5 12$PC=1.553E-5 22$QC=6.12E-7 9               
+249CF  G 945.4     1 0.24    2  (E1)                   0.00521 7                
+249CFS G  KC=0.00420 6$LC=0.000762 11$MC=0.0001835 26                           
+249CFS G  NC=5.05E-5 7$OC=1.303E-5 18$PC=2.475E-6 35$QC=1.385E-7 19             
+249CF cG M$Deduced by authors (1976Ah07) from upper limit set for               
+249CF2cG ce(K)                                                                  
+249CF  G 1007.9    1 0.73    6  (E1)                   0.00467 7                
+249CFS G  KC=0.00377 5$LC=0.000681 10$MC=0.0001637 23                           
+249CFS G  NC=4.51E-5 6$OC=1.163E-5 16$PC=2.213E-6 31$QC=1.247E-7 17             
+249CF cG M$Deduced by authors (1976Ah07) from upper limit set for               
+249CF2cG ce(K)                                                                  
 249CF  L 1199.8    4  (7/2-,9/2)                                                
-249CF  E                         0.026 7   7.81  22              0.026    7     
-249CFS E  CK=0.46 8 $CL=0.38 6 $CM+=0.16 3                                      
+249CF  E                         0.026 AP   7.8  AP             0.026     AP    
+249CFS E CK=0.46 8$CL=0.38 6$CM+=0.16 3                                         
 249CF  G 1137.3    5 0.01    AP                                                 
 249CF  G 1199.8    5 0.016   6                                                  
-249CF  L 1218.50   10(7/2)-                                                 G   
-249CF  E                          1.6  2   5.91  21              1.6      2     
-249CFS E  CK=0.41 11 $CL=0.41 7 $CM+=0.18 4                                     
-249CF  G 1218.5    1  1.51   10M1(+E2)   0.8     3     0.027  6                 
-249CFS G KC=0.021 5$LC=0.0045 8$MC=0.00111 19$NC+=0.00041 7                     
-249CFS G NC=0.00031 6$OC=7.9E-5 14$PC=1.5E-5 3$QC=8.6E-7 17$IPC=9.9E-6 19       
-249CF cG M         |a(K)exp=0.023 {I3}, K/L12=4.3 {I12}. Theory: |a(K)=0.023,   
-249CFxcG K/L12=4.75 {I9}                                                        
+249CF  L 1218.50   10(7/2)-                                                     
+249CF cL E$K|p=7/2-. Three-quasiparticle state.                                 
+249CF cL $Configuration=((|p 7/2[633])(|p 3/2[521])(|n 3/2[622])) (1976Ah07)    
+249CF  E                         1.56  10  5.92  21             1.56      10    
+249CFS E CK=0.41 11$CL=0.41 7$CM+=0.18 4                                        
+249CF  G 1218.5    1  1.51   10M1+E2     0.62    +29-280.030   5                
+249CFS G  KC=0.024 4$LC=0.0050 7$MC=0.00122 17                                  
+249CFS G  NC=0.00034 5$OC=8.7E-5 12$PC=1.68E-5 24$QC=9.6E-7 16$IPC=1.10E-5 17   
+249CF cG M$From |a(K)exp=0.0230 {I43}, |a(L1+L2)exp=0.0054 {I16}                
 249CF  L 1238.05   17 (5/2-,7/2,9/2+)                                           
-249CF  E                         0.054 9   7.25  24              0.054    9     
-249CFS E  CK=0.35 14 $CL=0.45 9 $CM+=0.20 5                                     
+249CF  E                         0.054 7   7.25  24             0.054     7     
+249CFS E CK=0.35 14$CL=0.45 9$CM+=0.20 5                                        
 249CF  G 1093.2    3 0.031   6                                                  
 249CF  G 1238.0    2 0.023   3                                                  
 249CF  L 1267.7    4  (9/2-)                                                    
-249CF  E                         0.037 8    7.2   3              0.037    8     
-249CFS E  CK=0.22 17 $CL=0.54 11 $CM+=0.24 7                                    
+249CF  E                         0.037 7    7.2   3             0.037     7     
+249CFS E CK=0.22 17$CL=0.54 11$CM+=0.24 7                                       
 249CF  G 1205.1    5 0.030   6 [M1,E2]                 0.025  14                
-249CFS G KC=0.019 12$LC=0.0042 21$MC=0.0010 5$NC+=0.00038 19                    
-249CFS G NC=0.00028 14$OC=7.E-5 4$PC=1.4E-5 8$QC=8.E-7 5$IPC=7.E-6 4            
+249CFS G  KC=0.019 11$LC=0.0042 21$MC=1.0E-3 5                                  
+249CFS G  NC=2.8E-4 14$OC=7.E-5 4$PC=1.4E-5 7$QC=8.E-7 5$IPC=7.E-6 4            
 249CF  G 1267.8    5 0.006   2 [M1,E2]                 0.022  12                
-249CFS G KC=0.017 10$LC=0.0037 18$MC=0.0009 5$NC+=0.00034 17                    
-249CFS G NC=0.00025 12$OC=6.E-5 4$PC=1.2E-5 7$QC=7.E-7 4$IPC=1.8E-5 11          
-249CF  L 1304.3    3                                                            
-249CF  E                         0.038 6    6.9   3              0.038    6     
-249CFS E  CK=0.02 17 $CL=0.66 10 $CM+=0.32 7                                    
+249CFS G  KC=0.017 10$LC=0.0037 18$MC=9.E-4 4                                   
+249CFS G  NC=2.5E-4 12$OC=6.4E-5 31$PC=1.2E-5 6$QC=7.E-7 4$IPC=1.8E-5 10        
+249CF  L 1304.30   30                                                           
+249CF  E                         0.038 4    6.9   3             0.038     4     
+249CFS E CK=0.02 17$CL=0.66 10$CM+=0.32 7                                       
 249CF  G 1304.3    3 0.038   4                                                  
                                                                                 
-249CF    253FM A DECAY                 1967AH02                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
+249CF    253FM A DECAY                 1967AH02                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF c  1967Ah02: {+253}Fm was produced from the {+252}Cf(|a,3n)               
+249CF2c  nuclear reaction at Argonne cyclotron and was chemically separated     
+249CF3c  from the fission products. It was noted that the high-energy |a groups 
+249CF5c  from the decay of {+253}Fm are masked by the {+255}Fm and {+252}Fm     
+249CF6c  |a peaks, whereas the |a groups below 6.682 MeV are obscured by the    
+249CF7c  {+253}Es |a peaks which grows from the electron-capture decay of       
+249CF8c  {+253}Fm during the measurement. Hence the sample was allowed to       
+249CF9c  decay for approximately 10 days so that {+252}Fm (t{-1/2}= 25.39 h)    
+249CFac  and {+255}Fm (t{-1/2}= 20.07 h) would decay to a very low              
+249CFbc  level, allowing the |a decay from {+253}Fm to be measured without      
+249CFcc  impurities. |a-particles were measured with a Au-Si                    
+249CFdc  surface-barrier detector, the |g rays were measured with a NaI(Tl)     
+249CFec  detector and the conversion electrons were detected with a Si(Li)      
+249CFfc  detector. Measured |a, |g, |a|g-coin, conversion electrons and t{-1/2}.
+249CF c  Others: 1959Si88, 1990Po14 (measured relative L and M x-ray            
+249CF2c  intensities from the decay using the x-ray spectrometer)               
 249CF cA E$Adjusted by evaluator with correction recommended by 1991Ry01        
-249CF2cA (-8.8 keV) from measurements of 1967Ah02. Other: 1959Si88              
-249CF cA HF        r{-0}({+249}Cf)=1.4779 {I12}                                 
-249CF DG CC$ FROM BrIcc v2.2a (13-Jul-2008) 2008Ki07, "Frozen Orbitals" appr.   
-249CF cG           Measured relative L and M x-ray intensities: 1990Po14        
-249CF cG M,MR,E(A)$From adopted gammas                                          
-249CF cL E         From adopted levels                                          
-249CF cL J         From adopted levels. Band assignments are those of 1967Ah02  
-249CF CL BAND(A)   9/2-[734] BAND                                               
-249CF CL BAND(B)   5/2+[622] BAND                                               
-249CF CL BAND(C)   1/2+[620] BAND                                               
-253FM  P 0.0          1/2+             3.00 D    12             7199      3     
-253FM cP $Q(|a) from 2011AuZZ and 2009AuZZ; (7197 {I4}) 2003Au03                
+249CF2cA (-8.8 keV) from measurements of 1967Ah02.                              
+249CF cA IA$From 1967Ah02                                                       
+249CF cG M,MR$From Adopted Gammas, except as noted. Conversion coefficient      
+249CF2cG data measured by 1967Ah02 in this dataset are provided in comments     
+249CF cL E$From Adopted levels                                                  
+249CF cL J$From Adopted levels. Band assignments are from 1967Ah02              
+249CF CL BAND(A)$9/2-[734] Band                                                 
+249CF CL BAND(B)$5/2+[622] Band                                                 
+249CF CL BAND(C)$1/2+[620] Band                                                 
+249CF cA HF$The nuclear radius parameter r{-0}({+249}Cf)=1.47787 {I78}          
+249CF2cA is deduced from interpolation (or unweighted average) of radius        
+249CF3cA parameters of the adjacent even-even nuclides.                         
+249CF DG CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
+253FM  P 0.0          1/2+             3.00 D    12             7197.9    10    
+253FM cP QP$From 2021Wa16                                                       
+253FM cP J,T$From Adopted Levels in {+253}Fm in the ENSDF database (2013Br09)   
 249CF  N 1.00      15           0.12   1                                        
 249CF PN                                                                    C   
-249CF2PN IA PER 100 A DECAYS OF PARENT                                          
-249CF cN NR        I(271.8|g)=22 {I3} per 100 |a (1967Ah02)                     
-249CF  L 0             9/2-                                                 A   
-249CF  A 7083      4  1.3    2  3.2E+3 6                                        
-249CF  L 62.5      10  11/2-                                                A   
-249CF  A 7023      4  6.7    4  3.5E+2 4                                        
-249CF  G 62.47                 M1+E2     0.29    3     47     3             A  S
-249CFS G LC=34.6 20$MC=9.0 6$NC+=3.25 21                                        
-249CFS G NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                           
-249CF  L 144.8      4  5/2+            45 US     5                          B   
-249CF cL T         |a|g(t) (1967Ah02)                                           
-249CF  A 6943      3  42.7   11  25    3                                        
-249CF  G 144.8     4  1.6    2 M2+E3     0.39    +6-8  65.1   12                
-249CFS G KC=31.5 17$LC=24.1 15$MC=6.9 5$NC+=2.57 18                             
-249CFS G NC=1.97 14$OC=0.50 4$PC=0.090 5$QC=0.00358 16                          
-249CF cG M         L12/M+=2.7 {I6} (1967Ah02). Theory: L12/M+(M2)=2.19,         
-249CF2cG L12/M+(E3)=1.65                                                        
-249CF  L 187.8     11  7/2+                                                 B   
-249CF  A 6901      4  9.8    5   72    8                                        
-249CF  G 43.00                 M1                      100.4                A  S
-249CFS G LC=75.2 11$MC=18.5 3$NC+=6.74 10                                       
-249CFS G NC=5.14 8$OC=1.334 19$PC=0.258 4$QC=0.01529 22                         
-249CF  L  220         (15/2-)                                                   
-249CF  A 6867      AP 0.9    AP  560   AP                                       
-249CF  L 242.9     15  9/2+                                                 B   
-249CF  A 6846      3  8.4    5   48    6                                        
-249CF  G 55.14                 M1                      48.3                 A  S
-249CFS G LC=36.2 5$MC=8.92 13$NC+=3.24 5                                        
-249CFS G NC=2.47 4$OC=0.642 9$PC=0.1240 18$QC=0.00735 11                        
-249CF  L 416.6      6 (1/2)+                                                C   
-249CF  A 6673      3  23.2   9    3.0  3                                        
-249CF  G 271.8     4  22     3 E2                      0.377                    
-249CFS G KC=0.0954 14$LC=0.204 3$MC=0.0571 9$NC+=0.0207 4                       
-249CFS G NC=0.01603 25$OC=0.00400 6$PC=0.000669 11$QC=7.75E-6 12                
-249CF cG RI        absolute intensity per 100 |a decays=22 {I3} (1967Ah02)      
-249CF cG M         K:L12:M=0.9 {I2}: 2.0 {I2}: 0.8 {I1} (1967Ah02). Theory:     
-249CF2cG K:L12:M=0.90: 1.50: 0.540                                              
+249CF2PN I|a per 100 |a decays of the parent                                    
+249CF cN NR$From I(271.8|g)=22 {I3} per 100 |a (1967Ah02)                       
+249CF cN BR$%|a=12 {I1} (1967Ah02)                                              
+249CF  L 0             9/2-            351 Y     2                          A   
+249CF cL T$From Adopted Levels                                                  
+249CF  A 7083      4  1.3    2  3.21E3 58                                       
+249CF  L 62.48     5   11/2-                                                A   
+249CF  A 7023      4  6.7    4   345   38                                       
+249CF  G 62.47                 M1+E2     0.29    3     46.8   27               S
+249CFS G  LC=34.6 19$MC=9.0 6                                                   
+249CFS G  NC=2.50 16$OC=0.64 4$PC=0.115 6$QC=0.00479 9                          
+249CF cG E$From Adopted Gammas                                                  
+249CF  L 144.98     5  5/2+            45 US     5                          BM  
+249CF cL T$From |a|g(t) (1967Ah02)                                              
+249CF  A 6943      3  42.7   11  24.5  24                                       
+249CF  G 144.8     4  1.6    2 M2+E3     0.42    +11-1265.2   13                
+249CFS G  KC=30.8 26$LC=24.7 22$MC=7.1 7                                        
+249CFS G  NC=2.03 21$OC=0.52 5$PC=0.092 8$QC=0.00352 22                         
+249CF cG M$Other: E2 from L12/M+=2.7 {I6} (1967Ah02).                           
+249CF  L 187.97     6 7/2+                                                  B   
+249CF  A 6901      4  9.8    5    70   8                                        
+249CF  G 43.00                 M1+E2     0.27          177.5  25                
+249CFS G  LC=130.5 18$MC=34.5 5                                                 
+249CFS G  NC=9.63 13$OC=2.437 34$PC=0.427 6$QC=0.01466 21                       
+249CF cG E$From Adopted Gammas                                                  
+249CF  L  221.7    10  15/2-                                                    
+249CF  A 6867      AP 0.9    AP  550   AP                                       
+249CF  L 243.13    7   9/2+                                                 B   
+249CF  A 6846      3  8.4    5    48   6                                        
+249CF  G 55.14                 M1+E2     0.14          54.6    8               S
+249CFS G  LC=40.6 6$MC=10.21 14                                                 
+249CFS G  NC=2.84 4$OC=0.731 10$PC=0.1377 19$QC=0.00724 10                      
+249CF cG E$From Adopted Gammas                                                  
+249CF  L 416.8      4 1/2+                                                  C   
+249CF  A 6673      3  23.2   9   3.0   3                                        
+249CF  G 271.8     4  22     3 E2                      0.377   6                
+249CFS G  KC=0.0954 14$LC=0.2039 31$MC=0.0571 9                                 
+249CFS G  NC=0.01603 24$OC=0.00400 6$PC=0.000669 10$QC=7.75E-6 11               
+249CF cG RI$Absolute intensity per 100 |a decays= 22 {I3} (1967Ah02)            
+249CF cG M$From K:L12:M=0.9 {I2}: 2.0 {I2}: 0.8 {I1} (1967Ah02)                 
 249CF  L 440          (3/2+)                                                C   
-249CF  A 6650      4  2.4    4   23    5                                        
+249CF  A 6650      4  2.4    4    23   5                                        
 249CF  L 460          (5/2+)                                                C   
-249CF  A 6630      4  2.6    5   17    4                                        
-249CF  L 550.4     11 (1/2+,3/2,5/2+)                                           
-249CF  A 6541      5  1.5    4   11    4                                        
+249CF  A 6630      4  2.6    5    17   4                                        
+249CF  L 550.6     10 (1/2+,3/2,5/2+)                                           
+249CF  A 6541      5  1.5    4    11   4                                        
 249CF  G 134                                                                    
-249CF cG           Existence of |g deduced from (|a,|g) coin (1967Ah02)         
-249CF  G 405       2  0.7    AP[E2]                    0.1131 22                
-249CFS G KC=0.0506 9$LC=0.0455 11$MC=0.0125 3$NC+=0.00452 11                    
-249CFS G NC=0.00349 8$OC=0.000877 20$PC=0.000151 4$QC=2.94E-6 6                 
+249CF cG E$Existence of |g deduced from (|a,|g) coin (1967Ah02)                 
+249CF  G 405       2  0.7    AP                                                 
 249CF  L 606       AP                                                           
-249CF  A 6487      AP 0.3    AP  31    AP                                       
+249CF  A 6487      AP 0.3    AP   32   AP                                       
                                                                                 
-249CF    249CF(D,D')                   1975YA11                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
-249CF c  E(d)=15-MeV. Measured |s(|q); |q from 20|' to 140|' at                 
-249CF2c  10|' intervals. (FWHM|?10 keV, private communication).                 
-249CF cL           All the observed levels were analyzed on the assumption      
+249CF    249CF(D,D')                   1975YA11                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF c  1975Ya11: Deuteron beam (E(d)=15 MeV) from the Argonne FN              
+249CF2c  tandem Van de Graaff accelerator bombarded a {+249}Cf target.          
+249CF3c  Deuterons scattered from the target were analyzed with the Enge        
+249CF4c  split-pole magnetic spectrograph and recorded on emulsion plates       
+249CF5c  with FWHM|?7 keV. Measured spectra at 90|', 125|' and 140|'            
+249CF6c  with respect to beam direction. Angular distribution of                
+249CF7c  the scattered deuterons were measured at |q from 20|' to 140|' at      
+249CF2c  10|' intervals.                                                        
+249CF cL $All the observed levels were analyzed on the assumption               
 249CF2cL that they belong to collective states coupled to the 9/2-[734]         
-249CF3cL neutron state. Previously reported single-particle states,             
-249CF4cL 7/2[624] and 1/2[620], were not seen (1975Ya11)                        
-249CF cL J         The J|p assignments are from 1975Ya11 and are based on       
+249CF3cL neutron state.                                                         
+249CF cL J$The J|p assignments are from 1975Ya11 and are based on               
 249CF2cL rotational structure, deduced K-value from the level spacing,          
 249CF3cL and previously identified level assignments according to:              
 249CF4cL (E{-K+1}-E{-k})/(E{-k+2}-E{-k+1})=(K+1)/(K+2)                          
@@ -793,15 +1016,14 @@
 249CF tL $                             d|s/d|W (|mb/sr)                         
 249CF tL $  E_level(keV)     (90|')            (125|')             (140|')      
 249CF tL $----------------------------------------------------------------------
-249CF tL $  0           8.97|*10{+4} {i45}     11910 {i10}          1.24|*10{+4}
-249CF+tL  {i7}                                                                  
-249CF tL $  61          206 {i21}          1310 {14}        1210 {i13}          
+249CF tL $  0           8.97E+4 {I45}      11910 {I10}          1.24E+4 {I7}    
+249CF tL $  61          206 {I21}          1310 {I14}           1210 {I13}      
 249CF tL $  135         640 {I64}          330 {I33}            340 {I34}       
 249CF tL $  186         17 {I9}            13{I2}               8 {I3}          
 249CF tL $  220         41 {I6}            44 {I5}              30 {I3}         
 249CF tL $  241         19 {I5}            8 {I2}               6 {I2}          
 249CF tL $  315         23 {I7}            22 {I3}              19 {I4}         
-249CF tL $  384         |a               |a                 2 {I2}              
+249CF tL $  384          a                  a                   2 {I2}          
 249CF tL $  425         6 {I3}             7 {I2}               8 {I2}          
 249CF tL $  668         15 {I5}            9 {I2}               8 {I3}          
 249CF tL $  751         5 {I3}             5 {I1}               4 {I1}          
@@ -811,21 +1033,21 @@
 249CF tL $  920         31 {I3}            17 {I2}              19 {I3}         
 249CF tL $  962         4 {I2}             4 {I1}               2 {I1}          
 249CF tL $  992         18 {I6}            13 {I4}              13 {I2}         
-249CF tL $  1007        |a               6 {I2}               7 {I2}            
-249CF tL $  1031        12 {I4}            |a                 6 {I2}            
+249CF tL $  1007         a                 6 {I2}               7 {I2}          
+249CF tL $  1031        12 {I4}            a                    6 {I2}          
 249CF tL $  1063        42 {I7}            20 {I4}              16 {I2}         
 249CF tL $  1078        21 {I5}            16 {I4}              17 {I2}         
 249CF tL $  1115        4  {I1}            4 {I1}               1 {I1}          
 249CF tL $  1145        17 {I4}            12 {I4}              11 {I2}         
-249CF tL $  1164        |a               7 {I3}               5 {I1}            
+249CF tL $  1164         a                 7 {I3}               5 {I1}          
 249CF tL $  1178        20 {I3}            19 {I2}              13 {I2}         
 249CF tL $  1192        15 {I3}            6 {I2}               4 {I1}          
 249CF tL $  1218        18 {I3}            5 {I2}               |a              
 249CF tL $  1236        17 {I5}            6 {I1}               5 {I1}          
 249CF tL $  1251        10 {I3}            2 {I1}               3 {I1}          
-249CF tL $  1304        |a               3 {I1}               4 {I1}            
-249CF tL $  1340        |a               4 {I1}               3 {I1}            
-249CF tL $  1415        |b               19 {I3}              18 {I2}           
+249CF tL $  1304         a                 3 {I1}               4 {I1}          
+249CF tL $  1340         a                 4 {I1}               3 {I1}          
+249CF tL $  1415         b                 19 {I3}              18 {I2}         
 249CF tL $  1463        22 {I8}            23 {I3}              17 {I2}         
 249CF tL $  1482        8 {I5}             7 {I2}               4 {I1}          
 249CF tL $  1498        7 {I4}             9 {I2}               6 {I1}          
@@ -834,129 +1056,272 @@
 249CF tL $  1603        19 {I4}            17 {I4}              11 {I2}         
 249CF tL $  1648        4 {I2}             6 {I3}               4 {I1}          
 249CF tL $  1674        8 {I3}             8 {I3}               6 {I1}          
-249CF tL $  1709        |a               6 {I2}               6 {I2}            
+249CF tL $  1709         a                 6 {I2}               6 {I2}          
 249CF tL $  1914        20 {I4}            21 {I4}              18 {I2}         
+249CF tL $ Footnote:                                                            
+249CF tL $ a- Insufficient population of the state for identification in the    
+249CF tL $ spectrum (1975Ya11)                                                  
+249CF tL $ b- Obscured by impurity                                              
 249CF tL $ ---------------------------------------------------------------      
-249CF CL BAND(D)   9/2[734]                                                     
-249CF CL BAND(E)   5/2[622] + 9/2[734]-2-                                       
-249CF CL BAND(F)   9/2[734]+2+                                                  
-249CF CL BAND(G)   9/2[734]-2+                                                  
-249CF CL BAND(H)   9/2[734]+1-                                                  
-249CF CL BAND(I)   9/2[734]+2-                                                  
-249CF CL BAND(J)   9/2[734]+3-                                                  
-249CF CL BAND(K)   9/2[734]-1-                                                  
-249CF  L 0            9/2-                                      1.91E+4   10D   
-249CF  L 61        1  11/2-                                     1.31E+3   14D   
-249CF  L 135       2  13/2-                                      330      33D   
+249CF CL BAND(D)$9/2[734]                                                       
+249CF CL BAND(F)$9/2[734]+2+                                                    
+249CF CL BAND(G)$9/2[734]-2+                                                    
+249CF CL BAND(H)$9/2[734]+1-                                                    
+249CF CL BAND(I)$9/2[734]+2-                                                    
+249CF CL BAND(J)$9/2[734]+3-                                                    
+249CF CL BAND(K)$9/2[734]-1-                                                    
+249CF cL SEQ(E)$5/2[622] + 9/2[734]-2-                                          
+249CF  L 0            9/2-                                                  D   
+249CF  L 61        1  11/2-                                                 D   
+249CF  L 135       2  13/2-                                                 D   
 249CF  L 145          5/2+                                                  E  S
-249CF cL J$ From |g to 5/2{++} state                                            
-249CF cL           Level obscured by the strong 13/2- member of g.s. band       
-249CF  L 186       3  7/2+                                        13      2 E   
-249CF  L 220       2  15/2-                                       44      5 D   
-249CF  L 241       3  9/2+                                         8      2 E   
-249CF  L 315       3  17/2-                                       22      3 D   
-249CF cL           Probably includes the weaker 11/2+ member of the 5/2+ band   
+249CF cL E$Level obscured by the strong 13/2- member of g.s. band               
+249CF  L 186       3  7/2+                                                  E   
+249CF  L 220       2  15/2-                                                 D   
+249CF  L 241       3  9/2+                                                  E   
+249CF  L 315       3  17/2-                                                 D   
+249CF cL E$Probably includes the weaker 11/2+ member of the 5/2+ band           
 249CF  L 384       4  13/2+                                                 E   
-249CF cL           Level not identified at 125|'.                               
-249CF2cL d|s/d|W (140|')=2 {I1}                                                 
-249CF  L 425       4  19/2-                                        7      2 D   
-249CF  L 668       2  13/2-                                        9      2 F   
-249CF  L 751       3  15/2-                                        5      1 F   
-249CF  L 812       2  5/2-                                        10      2 G   
-249CF cL J$ From |g to 5/2{+-} state                                            
-249CF  L 851       2  7/2-                                         5      1 G   
-249CF  L 902       3  9/2-                                         5      2 G   
-249CF  L 920       2  11/2+                                       17      2 H   
-249CF  L 962       3  11/2-                                        4      1 G   
-249CF  L 992       2  13/2+                                       13      4 H   
-249CF  L 1007      4                                               6      2     
+249CF cL $Level not identified at 125|'                                         
+249CF  L 425       4  19/2-                                                 D   
+249CF  L 668       2  13/2-                                                 F   
+249CF  L 751       3  15/2-                                                 F   
+249CF  L 812       2  5/2-                                                  G   
+249CF  L 851       2  7/2-                                                  G   
+249CF  L 902       3  9/2-                                                  G   
+249CF  L 920       2  11/2+                                                 H   
+249CF  L 962       3  11/2-                                                 G   
+249CF  L 992       2  13/2+                                                 H   
+249CF  L 1007      4                                                            
 249CF  L 1031      5                                                            
-249CF cL           Level not identified at 125|'.                               
-249CF2cL d|s/d|W (140|')=6 {I2}                                                 
-249CF  L 1063      2  13/2+                                       20      4 I   
-249CF  L 1078      3  15/2+                                       16      4 J   
-249CF  L 1115      4                                               4      1     
-249CF  L 1145      3  15/2+                                       12      4 I   
-249CF  L 1164      4                                               7      3     
-249CF  L 1178      3  17/2+                                       19      2 J   
-249CF  L 1192      4                                               6      2     
-249CF  L 1218      4                                               5      2     
-249CF  L 1236      3  17/2+                                        6      1 I   
-249CF  L 1251      5                                               2      1     
-249CF  L 1304      5                                               3      1     
-249CF  L 1340      4  19/2+                                        4      1 I   
-249CF  L 1415      3  7/2+                                        19      3 K   
-249CF  L 1463      3  9/2+                                        23      3 K   
-249CF  L 1482      4                                               7      2     
-249CF  L 1498      4                                               9      2     
-249CF  L 1530      3  11/2+                                       19      2 K   
-249CF  L 1541      4                                               8      2     
-249CF  L 1603      3  13/2+                                       17      4 K   
-249CF  L 1648      4                                               6      3     
-249CF  L 1674      4                                               8      3     
-249CF  L 1709      4                                               6      2     
-249CF  L 1914      3                                              21      4     
+249CF cL E$Level not identified at 125|'                                        
+249CF  L 1063      2  13/2+                                                 I   
+249CF  L 1078      3  15/2+                                                 J   
+249CF  L 1115      4                                                            
+249CF  L 1145      3  15/2+                                                 I   
+249CF  L 1164      4                                                            
+249CF  L 1178      3  17/2+                                                 J   
+249CF  L 1192      4                                                            
+249CF  L 1218      4                                                            
+249CF  L 1236      3  17/2+                                                 I   
+249CF  L 1251      5                                                            
+249CF  L 1304      5                                                            
+249CF  L 1340      4  19/2+                                                 I   
+249CF  L 1415      3  7/2+                                                  K   
+249CF  L 1463      3  9/2+                                                  K   
+249CF  L 1482      4                                                            
+249CF  L 1498      4                                                            
+249CF  L 1530      3  11/2+                                                 K   
+249CF  L 1541      4                                                            
+249CF  L 1603      3  13/2+                                                 K   
+249CF  L 1648      4                                                            
+249CF  L 1674      4                                                            
+249CF  L 1709      4                                                            
+249CF  L 1914      3                                                            
                                                                                 
-249CF    249CF(207PB,207PB'G)          2010TA22                  11NDS    201108
-249CF  H TYP=FUL$AUT=KHALIFEH ABUSALEEM$CIT=NDS 112, 2129 (2011)$               
-249CF2 H CUT=31-Dec-2010$                                                       
-249CF c  E=1430-MeV from ATLAS. |g-rays were detected with Gammasphere          
-249CF c  Measured: E|g, I|g, |g|g, (x ray)|g coin and |g|g|g                    
-249CF cG E$ Uncertainty is 0.3 keV for strong |g-rays and 1 keV for weak        
-249CF2cG |g-rays, as communicated in an e-mail reply of Oct 18, 2010 from       
-249CF3cG P. Chowdhury the second author.                                        
-249CF cL E$ From E|g's, assuming 1 keV uncertainty for each E|g                 
-249CF cL J$ Adopted by the evaluator since the two bands are signature          
-249CF2cL partners of a rotational band.                                         
-249CF CL BAND(A)$|n9/2[734], |a=+1/2                                            
-249CF CL BAND(a)$|n9/2[734], |a=-1/2                                            
-249CF  L 0               9/2-                                               A   
+249CF    249BK B- DECAY                2014CH47                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF c  2014Ch47: Half-life and |b end-point energy for {+249}Bk was           
+249CF2c  measured at Argonne National Laboratory. The {+249}Bk source was       
+249CF2c  produced at High Flux reactor of Oak Ridge National Laboratory followed
+249CF3c  by chemical separation. For {+249}Bk half-life measurement, the sample 
+249CF4c  of {+249}Bk source was mixed with 0.10 |mCi of {+137}Cs source and     
+249CF5c  measured using |g-ray spectroscopy. An open thin source was used in    
+249CF6c  electron counting to measure the |b end-point energy. |g-rays were     
+249CF7c  measured with a Ge detector with FWHM=1.8 keV at 1332.5 keV. The |b-   
+249CF8c  spectrum was collected using the PIPS detector with FWHM=3.0 keV.      
+249CF7c  For half-life measurement, intensities of the Cm K|a{-2} and K|a{-1}   
+249CF8c  x rays, 333.37|g and 388.17|g rays from the |a decay of {+249}Cf,      
+249CF9c  and the 661.66-keV |g ray from {+137}Cs decay were measured for 62.5 h 
+249CFac  once a week for 728 days. The half-life was deduced from the growth    
+249CFbc  of 351-y {+249}Cf activity, and the ratios of the intensities of       
+249CFcc  x rays and |g rays.                                                    
+249CF c  1990Po14: Measured relative L and M x-ray intensities from the decay   
+249CF2c  using the x-ray spectrometer                                           
+249CF c  1974Gl10: |b spectrum was measured with stiblenn crystal detector.     
+249CF2c  Maximum beta energy was determined via two different methods;          
+249CF3c  curie graph and absorption method. {+249}Bk half-life was              
+249CF4c  from decay curve.                                                      
+249CF c  1959Va02: Measured beta spectrum from the decay of {+249}Bk using a    
+249CF2c  beta spectrometer, sodium iodide and anthracene                        
+249CF3c  crystal spectrometers. Determined maximum end-point energy from        
+249CF4c  Fermi-Kurie plot                                                       
+249CF c  1957Ea01: Determined half-life from decay data and estimated           
+249CF2c  maximum |b-particle from absorption curve                              
+249CF c  Other: 1956Ch77                                                        
+249BK  P 0            7/2+             327.2 D     3            123.6     4     
+249BK cP QP$From 2021Wa16                                                       
+249BK cP J,T$From Adopted Levels.                                               
+249CF  N 1.0                   0.999986 1                                       
+249CF cN BR$From Adopted Levels                                                 
+249CF  L 0.0          9/2-             351 Y     2                              
+249CF cL J,T$From Adopted Levels                                                
+249CF  B              100                  7.019  5                             
+249CFS B EAV=32.28 11                                                           
+249CF cB E$123.6 keV {I4} (2014Ch47),123 {I3} (1974Gl10), 125 {I2} (1959Va02),  
+249CFxcB 114 {I15}(1957Ea01)                                                    
+                                                                                
+249CF    249CF(208PB,208PB'G)          2014HO16                  24NDS    202403
+249CF  H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 195, 718 (2024)$CUT=12-Oct-2023$     
+249CF c  Includes {+249}Cf({+207}Pb,{+207}Pb|g)                                 
+249CF c  2014Ho16: {+207}Pb beam at energy of |?15% above the Coulomb barrier   
+249CF2c  from ATLAS accelerator at ANL was scattered off {+249}Cf. The target   
+249CF3c  was sandwiched between layers of {+197}Au, 150 |mg/cm{+2} in front and 
+249CF4c  50 mg/cm{+2} in the back. The |g-rays were detected using the          
+249CF5c  Gammasphere array with 100 Compton-suppressed Ge detectors. Measured   
+249CF6c  E|g, |g|g, (x ray)|g coin and |g|g|g. Deduced high-spin levels, J|p,   
+249CF7c  bands, alignment plots, configurations, (g{-K}-g{-R})/Q{-0} ratios.    
+249CF8c  Comparisons were made with Woods-Saxon Cranked shell model calculations
+249CF c  2010Ta22: Single-neutron transfer experiment was carried out           
+249CF2c  at the ATLAS facility of Argonne National Laboratory.                  
+249CF3c  A target of {+249}Cf of 200 |mg/cm{+2} was bombarded with              
+249CF4c  {+209}Bi beam at energy of 1430 MeV. The target was backed on a        
+249CF5c  50 mg/cm{+2} Au substrate and covered with a 200 |mg/cm{+2} Au foil.   
+249CF6c  x-ray and |g coincidences along with cross coincidence with the 569    
+249CF7c  and 319 keV transition in {+207}Pb and {+210}Bi allowed unambiguous    
+249CF8c  band assignments. The |g-rays were detected using the Gammasphere      
+249CF9c  array with 100 Compton-suppressed Ge detectors. Measured E|g, I|g,     
+249CFac  |g|g, (x ray)|g coin and |g|g|g. E|g>180 keV are from email            
+249CFbc  reply on 14 May, 2021 to the evaluator from first author (S. Tandel)   
+249CFbc  in 2010Ta22. E|g<181 keV were not observed by 2010Ta22                 
+249CF cG E$From 2014Ho16. Data from 2010Ta22 for E|g>180 keV are provided       
+249CF2cG in the comments.                                                       
+249CF cG E(X)$From Adopted Gammas, |g not observed by 2014Ho16                  
+249CF cL E$From least-squares fit to E|g data by the evaluator, assuming 0.5 keV
+249CF2cL uncertainty when E|g stated to tenth of a keV, 1 keV otherwise.        
+249CF CL BAND(A)$|n9/2[734],|a=+1/2                                             
+249CF CL BAND(a)$|n9/2[734],|a=-1/2                                             
+249CF CL BAND(B)$|n5/2[622],|a=+1/2                                             
+249CF CL BAND(b)$|n5/2[622],|a=-1/2                                             
+249CF  L 0              9/2-                                                A   
 249CF  L 62.47      5   11/2-                                               a   
-249CF DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-249CF  G 62.47                                                                  
-249CF cG E${+249}Es |e decay in 1976Ah07                                        
-249CF  L 135.9     10  (13/2-)                                              A   
-249CF  G 136        1                                                          S
-249CF  L 220.5     10  (15/2-)                                              a   
-249CF  G 158        1                                                           
-249CF  L 316.9     13  (17/2-)                                              A   
-249CF  G 181        1                                                           
-249CF  L 425.6     13  (19/2-)                                              a   
-249CF  G 205        1                                                           
-249CF  L 544.8     14  (21/2-)                                              A   
-249CF  G 228        1                                                           
-249CF  L 675.7     14  (23/2-)                                              a   
-249CF  G 250        1                                                           
-249CF  L 817.7     14  (25/2-)                                              A   
-249CF  G 142        1                                                           
-249CF  G 273        1                                                           
-249CF  L 970.7     15  (27/2-)                                              a   
+249CF  G 62                                                                     
+249CF  L 136.2      8   13/2-                                               A   
+249CF  G 136.2                                                              X  S
+249CF  L 144.99     6   5/2+                                                B   
+249CF  G 144.99     6                                                       X  S
+249CF  L 187.99     8    7/2+                                               b   
+249CF  G 43.00      5                                                       X  S
+249CF  L 221.7      5   15/2-                                               a   
+249CF  G 159.3                                                                  
+249CF  L 243.13    10   9/2+                                                B   
+249CF  G 55.14      5                                                       X  S
+249CF  G 98.2                                                               X  S
+249CF  L 310.2      9   11/2+                                               b   
+249CF  G 122.0                                                              X  S
+249CF  L 318.4      9   17/2-                                               A   
+249CF  G 182.2     5                                                            
+249CF cG E$181 (2010Ta22)                                                       
+249CF  L 390.0      9   13/2+                                               B   
+249CF  G 147                                                                *   
+249CF  L 426.9      7   19/2-                                               a   
+249CF  G 205.2                                                                  
+249CF cG E$205.4 (2010Ta22)                                                     
+249CF  L 480.3     11   15/2+                                               b   
+249CF  G 170                                                                    
+249CF  L 546.3      9   21/2-                                               A   
+249CF  G 227.8                                                                  
+249CF cG E$228.1 (2010Ta22)                                                     
+249CF  L 583.6     10   17/2+                                               B   
+249CF  G 193.7                                                                  
+249CF  L 677.2      8   23/2-                                               a   
+249CF  G 250.4                                                                  
+249CF cG E$250.1 (2010Ta22)                                                     
+249CF  L 697.6     11   19/2+                                               b   
+249CF  G 217.2                                                                  
+249CF  L 819.2      9   25/2-                                               A   
+249CF  G 142                                                                    
+249CF  G 272.9                                                                  
+249CF cG E$272.9 (2010Ta22)                                                     
+249CF  L 823.3     10   21/2+                                               B   
+249CF  G 126                                                                    
+249CF  G 239.7                                                                  
+249CF  L 960.2     11   23/2+                                               b   
+249CF  G 137                                                                    
+249CF  G 262.5                                                                  
+249CF  L 972.4      9   27/2-                                               a   
 249CF  G 153                                                                    
-249CF  G 295                                                                    
-249CF  L 1134.7    16  (29/2-)                                              A   
+249CF  G 295.2                                                                  
+249CF cG E$295.2 (2010Ta22)                                                     
+249CF  L 1107.6    11   25/2+                                               B   
+249CF  G 147                                                                *   
+249CF  G 284.4                                                                  
+249CF  L 1136.0     9   29/2-                                               A   
 249CF  G 164                                                                    
-249CF  G 317                                                                    
-249CF  L 1308.7    16  (31/2-)                                              a   
-249CF  G 174                                                                    
-249CF  G 338                                                                    
-249CF  L 1493.7    17  (33/2-)                                              A   
+249CF  G 316.8                                                                  
+249CF cG E$316.7 (2010Ta22)                                                     
+249CF  L 1266.0    11   27/2+                                               b   
+249CF  G 159                                                                    
+249CF  G 305.8                                                                  
+249CF  L 1310.8     9   31/2-                                               a   
+249CF  G 175                                                                    
+249CF  G 338.3                                                                  
+249CF cG E$338.3 (2010Ta22)                                                     
+249CF  L 1434.2    11   29/2+                                               B   
+249CF  G 168                                                                    
+249CF  G 326.5                                                                  
+249CF  L 1495.6    10   33/2-                                               A   
 249CF  G 185                                                                    
-249CF  G 359                                                                    
-249CF  L 1688.7    18  (35/2-)                                              a   
+249CF  G 359.6                                                                  
+249CF cG E$359.4 (2010Ta22)                                                     
+249CF  L 1613.3    12   31/2+                                               b   
+249CF  G 179                                                                    
+249CF  G 347.4                                                                  
+249CF  L 1690.7    10   35/2-                                               a   
 249CF  G 195                                                                    
-249CF  G 380                                                                    
-249CF  L 1894.7    20  (37/2-)                                              A   
-249CF  G 401                                                                    
-249CF  L 2107.7    20  (39/2-)                                              a   
-249CF  G 419                                                                    
-249CF  L 2333.7    22  (41/2-)                                              A   
-249CF  G 439                                                                    
-249CF  L 2564.7    23  (43/2-)                                              a   
-249CF  G 457                                                                    
-249CF  L 2808.7    24  (45/2-)                                              A   
-249CF  G 475                                                                    
-249CF  L 3054.7    25  (47/2-)                                              a   
-249CF  G 490                                                                    
-249CF  L 3315       3  (49/2-)                                              A   
-249CF  G 506                                                                    
+249CF  G 379.9                                                                  
+249CF cG E$380.1 (2010Ta22)                                                     
+249CF  L 1801.0    12   33/2+                                               B   
+249CF  G 188                                                                    
+249CF  G 366.7                                                                  
+249CF  L 1896.1    10   37/2-                                               A   
+249CF  G 205                                                                    
+249CF  G 400.5                                                                  
+249CF cG E$400.8 (2010Ta22)                                                     
+249CF  L 2000.0    12   35/2+                                               b   
+249CF  G 199                                                                    
+249CF  G 386.7                                                                  
+249CF  L 2110.3    11   39/2-                                               a   
+249CF  G 214                                                                    
+249CF  G 419.6                                                                  
+249CF cG E$419.3 (2010Ta22)                                                     
+249CF  L 2205.6    13   37/2+                                               B   
+249CF  G 404.6                                                                  
+249CF  L 2335.2    11   41/2-                                               A   
+249CF  G 225                                                                    
+249CF  G 439.2                                                                  
+249CF cG E$438.9 (2010Ta22)                                                     
+249CF  L 2422.7    13   39/2+                                               b   
+249CF  G 422.7                                                                  
+249CF  L 2567.0    11   43/2-                                               a   
+249CF  G 232                                                                    
+249CF  G 456.6                                                                  
+249CF cG E$456.9 (2010Ta22)                                                     
+249CF  L 2645.1    14   41/2+                                               B   
+249CF  G 439.5                                                                  
+249CF  L 2810.3    12   45/2-                                               A   
+249CF  G 475.1                                                                  
+249CF cG E$474.8 (2010Ta22)                                                     
+249CF  L 2879.1    14   43/2+                                               b   
+249CF  G 456.4                                                                  
+249CF  L 3057.5    13   47/2-                                               a   
+249CF  G 490.5                                                                  
+249CF cG E$490.1 (2010Ta22)                                                     
+249CF  L 3116.5    15   45/2+                                               B   
+249CF  G 471.4                                                                  
+249CF  L 3317.8    13   49/2-                                               A   
+249CF  G 507.5                                                                  
+249CF cG E$506.3 (2010Ta22)                                                     
+249CF  L 3365.2    15   47/2+                                               b   
+249CF  G 486.1                                                                  
+249CF  L 3577.7    14   51/2-                                               a   
+249CF  G 520.2                                                                  
+249CF  L 3614.5    18   49/2+                                               B   
+249CF  G 498                                                                    
+249CF  L 3852.8    17   53/2-                                               A   
+249CF  G 535                                                                    
+249CF  L 3875.2    18   51/2+                                               b   
+249CF  G 510                                                                   ?
+249CF  L 4124.7    17   55/2-                                               a   
+249CF  G 547                                                                   ?
                                                                                 
