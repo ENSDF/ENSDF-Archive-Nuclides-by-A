@@ -162,8 +162,9 @@
  53FEX L XREF=DEG                                                               
  53FE2 L FLAG=b                                                                 
  53FE  G 287.1     1  100    3  M1                                          P   
- 53FE DG M         A2=-0.276 20, A4=+0.098 34; MR=+0.01 4 (A,NG)                
- 53FE2DG DCO=0.64 12, DG $R{-150-97}=0.74 {I3} (32S,A2PNG)                      
+ 53FE DG M$A2=-0.276 20, A4=+0.098 34; MR=+0.01 4 (A,NG)                        
+ 53FE2DG DCO=0.64 12                                                            
+ 53FE DG $R{-150-97}=0.74 {I3} (32S,A2PNG)                                      
  53FE  G 1123.6    6   23    2  E2                                          P   
  53FE DG $R{-150-97}=1.39 {I11}                                                 
  53FE  L 3567       37/2-                                                       
@@ -176,6 +177,7 @@
  53FEX L XREF=D                                                                 
  53FE cL J         |g to 11/2- is M1, |g to 9/2- is E2.                         
  53FE  G 931.0     5  100    6  M1+E2                                       P   
+ 53FE2 G FL=2842.8                                                              
  53FE  G 1434      1   32    5  M1                                          P   
  53FE  G 2445      1   99    12 E2                                          @   
  53FE2 G FLAG=P                                                                 
@@ -223,6 +225,7 @@
  53FE  G 1244      1    7     3 E2                                          P   
  53FE  G 1379.1    7   17     2 M1+E2                                       P   
  53FE  G 1712      1   32     4 E2                                          P   
+ 53FE2 G FL=2842.8                                                              
  53FE  G 2216      1   60     5 E2                                          P   
  53FE  L 4557       77/2-,5/2-                                                  
  53FE cL J         L(p,d)=3                                                     
@@ -261,6 +264,7 @@
  53FEX L XREF=D                                                                 
  53FE cL J         |g to 13/2- is (M1+E2), |g to 11/2- is (E2).                 
  53FE  G 1157      1  100    16 (M1+E2)                                     P   
+ 53FE2 G FL=3774.0                                                              
  53FE  G 2592      2   58    10 (E2)                                        P   
  53FE  L 5093       5                                                           
  53FEX L XREF=F                                                                 
@@ -430,7 +434,7 @@
  53FE  G 1217      1   8E1    3 M1+E2                                       P   
  53FE  G 1362      1  10E1    5 (M1+E2)                                     P   
  53FE  G 1715      1  10E1    3                                                 
- 53FE2 G FLAG=RQ                                                                
+ 53FE2 G FLAG=RQ$FL=6828.6                                                      
  53FE  G 2179      2  10E1    3 M1+E2                                       P   
  53FE  L 9098.3    13 27/2-            0.14 PS   LT                         d   
  53FEX L XREF=D                                                                 
@@ -438,6 +442,7 @@
  53FE cL J         |g to 25/2- is M1+E2, |g to 23/2- is E2.                     
  53FE  G 1771      1  100     6 M1+E2                                       P   
  53FE  G 2269      2   0.9    3 E2                                          P   
+ 53FE2 G FL=6828.6                                                              
  53FE  L 9287.8    12 (25/2-)                                                   
  53FEX L XREF=D                                                                 
  53FE  G 743       1   6E1    3 (M1)                                        P   
@@ -448,7 +453,8 @@
  53FE cL J         |g to 23/2- is (D), |g to 25/2-.                             
  53FE  G 1276      1   7      3                                             Q   
  53FE  G 2722      2  10E1    3 (D)                                         P   
- 53FE cG M         |DJ=(1) transition from R{-150-97}=0.72 {I22}                
+ 53FE2 G FL=6828.6                                                              
+ 53FE cG M$|DJ=(1) transition from R{-150-97}=0.72 {I22}                        
  53FE  L 9880.6    13 27/2-            0.14 PS   LT                         Z   
  53FEX L XREF=D                                                                 
  53FE cL J         |g's to 25/2- are M1+E2, |g to 27/2-.                        
@@ -461,6 +467,7 @@
  53FE cL J         |g to 25/2- is (M1+E2), |g to 23/2- is (E2).                 
  53FE  G 3548      3   75    25 (M1+E2)                                     P   
  53FE  G 4048      4  10E1    4 (E2)                                        P   
+ 53FE2 G FL=6828.6                                                              
  53FE  L 11192.1   14 (29/2-)          0.14 PS   LT                         D   
  53FEX L XREF=D                                                                 
  53FEF L FLAG=Z                                                                 
@@ -893,7 +900,7 @@
  53FE DG M         A2=-0.254 18, A4=+0.010 23; MR=+0.00 3                       
  53FE  L     3462.9 715/2-                                                      
  53FE  G 286.8      37.9       M1                                               
- 53FE DG M         A2=-0.276 20, A4=+0.098 34; MR=+0.01 4                       
+ 53FE DG M$A2=-0.276 20, A4=+0.098 34; MR=+0.01 4                               
  53FE  L 4813       3                                                          ?
  53FE  G 1350       2                                                          ?
  53FE cG E$observed only in |g|g-coin (1973Sa10)                                
