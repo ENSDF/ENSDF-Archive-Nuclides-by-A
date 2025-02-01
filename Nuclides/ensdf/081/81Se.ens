@@ -1,27 +1,34 @@
- 81SE    ADOPTED LEVELS, GAMMAS                                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
+ 81SE    ADOPTED LEVELS, GAMMAS                                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE dG $Transition strength is calculated by Java-RULER (version 19-Aug-2022) 
+ 81SE  Q 1588.0    14 6700.8 3 11463   3 -7601.1 10    2021WA16                 
+ 81SE cQ $S(2n)=16614.2 {I10}, S(2p)=21440 {I40} (2021Wa16)                     
  81SE c  {U Other Reactions:}                                                   
- 81SE c  D({+80}Se,p|g), E({+80}Se)|?320 MeV (2007Ci05); investigated           
+ 81SE c  {+2}H({+80}Se,p|g), E({+80}Se)|?320 MeV (2007Ci05); investigated       
  81SE2c  feasibility of measuring |g-rays in coincidence with (d,p) reaction    
  81SE3c  protons in inverse kinematics using Cd{-2} targets; observed           
  81SE4c  765|g-468|g cascade and 1233|g from 1233 level.                        
- 81SE c  Theory: 1973IkZU, 1974Ku09, 1975He19, 1976Ca16.                        
+ 81SE c  2015Al19: Isotopic yield cross section |s({+81}Se)=0.011 mb {I3}, in   
+ 81SE2c  spallation of {+136}Xe-induced reactions on deuterium at 500           
+ 81SE3c  MeV/nucleon.                                                           
  81SE cG E,RI      From {+80}Se(n,|g) E=thermal, except as noted                
- 81SE cG E(AB),RI(B)$Weighted average from (n,|g) E=thermal and |b{+-} decay.   
- 81SE cG E(D),RI(D)$From {+81}As |b{+-} decay.                                  
- 81SE cL E         From least-squares fit to E|g if |DE<1 keV; from (p,d) if    
+ 81SE cG E(D),RI(DG)$From {+81}As |b{+-} decay.                                 
+ 81SE cG E(CE),RI(E)$From ({+18}O,x|g)                                          
+ 81SE cG E(F)      Assumed to be of M1 (dipole) transition (by authors          
+ 81SE2cG ({+18}O,x|g)), based on the 1079|g crossover transition.               
+ 81SE cL E         From a least-squares fit to E|g if |DE<1 keV; from (p,d) if  
  81SE2cL |DE=25 keV; from (pol d,p) otherwise. Based on a comparison with       
  81SE3cL E(level) derived from E|g data for E(level)<3550, E(level) data from   
  81SE4cL 1978Mo12 and 1960Ca16 in (d,p) are reliable to better than 6 keV       
  81SE5cL (typically 0-2 keV), with the exception of the 635 level (which is 11  
  81SE6cL keV high). For E(level)>1400, E(level) values from (p,d) are 10-30 keV 
  81SE7cL higher than those from (d,p). The evaluator, therefore, adopts E(level)
- 81SE8cL from (d,p) in preference to E(level) from (p,d), and assigns |DE=6 keV 
- 81SE9cL to those data because the authors do not state |DE and only one energy 
- 81SEAcL deviates from adopted values by more than 6 keV. See also comment on   
- 81SEAcL |DE in (p,d) data set.                                                 
- 81SE cL J         From (pol d,p), unless noted otherwise.                      
- 81SE cL E(A)      Evaluator assigned |DE. See also general comment on E(level).
+ 81SE8cL from (d,p) in preference to E(level) from (p,d).                       
+ 81SE cL E(A)      Estimated |DE|?6 keV from level energy deviations of (d,p)   
+ 81SE2cL dataset from adopted values by more than 6 keV.                        
+ 81SE cL J         From (pol d,p), unless noted otherwise. From DWBA analysis of
+ 81SE2cL angular distribution and vector analyzing power (1978Mo12).            
  81SE cL J(B)      L(p,d)=(2+3) for 2763 {I25} state. Evaluator assumes this to 
  81SE2cL be 2770+2774 doublet, in which case the L=(2) component would          
  81SE3cL correspond to the 2774 level, leaving the L=(3) component to           
@@ -36,103 +43,146 @@
  81SE4cL correspond to an E|?2986 level and favoring J|p=7/2+,9/2+ for this     
  81SE5cL level. The L(d,p)=(0) state at E=2986 is then presumed to be a         
  81SE6cL different level.                                                       
- 81SE  Q 1586.6    176700.9  4 11464   4 -7601.1 13    2012WA38                 
- 81SE cQ $Note: Current evaluation has used the following Q record              
- 81SE2cQ 1585.3    226700.9   411519   23-7600.4 {I17}    2003Au03              
- 81SE cQ           A recent mass measurement for the {+81}Se 103.0-keV isomer   
- 81SE2cQ implies an {+81}Se(g.s.) mass excess of -76386.1 {I26} cf. -76389.5    
- 81SE3cQ {I20} from 2003Au03 (2007Bo50).                                        
- 81SE  XA80SE(POL D,P), (D,P)                                                   
- 81SE  XB80SE(N,G) E=THERMAL                                                    
- 81SE  XC82SE(P,D)                                                              
+ 81SE cL J(F)       Based on the assumption (by authors in 2009Po04             
+ 81SE2cL ({+18}O,x|g)) that in yrast decays spin values increase with excitation
+ 81SE3cL  energy. See the dataset for other assumptions.                        
+ 81SE CL BAND(C)$ Yrast sequence                                                
  81SE  XD81AS B- DECAY                                                          
- 81SE  XE80SE(N,G) E=RES                                                        
- 81SE  XF82SE(D,T)                                                              
  81SE  XG81SE IT DECAY (57.28 M)                                                
+ 81SE  XB80SE(N,G) E=THERMAL                                                    
+ 81SE  XE80SE(N,G) E=RES                                                        
+ 81SE  XA80SE(POL D,P),(D,P)                                                    
+ 81SE  XC82SE(P,D)                                                              
+ 81SE  XF82SE(D,T)                                                              
+ 81SE  XH208PB(18O,XG)                                                          
+ 81SE dG CC$From BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
  81SE PN                                                                     6  
- 81SE  L        0    1/2-              18.45 M   12                             
- 81SEX L XREF=ABCDEFG                                                           
+ 81SE  L        0    1/2-              18.5 M    1                              
+ 81SEX L XREF=ABCDEFGH                                                          
  81SE2 L %B-=100                                                                
  81SE cL T         weighted average of 18.2 min {I2} (1954Yt03), 18.6 min {I1}  
- 81SE2cL (1957Ap46), 17.9 min {I5} (1971Do09), 18.2 min {I2} (1975Fe07).        
- 81SE  L 103.00     67/2+              57.28 M   2                           M  
- 81SE2 L %IT=99.949 14$%B-=0.051 14                                             
- 81SEX L XREF=ABCDG                                                             
+ 81SE2cL (1957Ap46), 17.9 min {I5} (1971Do09), and 18.2 min {I2} (1975Fe07).    
+ 81SE  L 102.968   107/2+              57.28 M   2                          CM  
+ 81SE2 L %IT=99.913 15$%B-=0.087 15                                             
+ 81SEX L XREF=ABCDGH                                                            
  81SE cL J         L(d,p)=4, E3(+M4) |g to 1/2-.                                
- 81SE cL T         from 1989Ab18. Other: 57.28 min {I5} (1971Do09).             
- 81SE cL           %IT, %|b{+-}: from {+81}Se IT decay (57.28 min).             
- 81SE  G 103.01    6 100       E3(+M4)   0.0057  LT    6.79                     
- 81SEB G BE3W=9.5E-4 3$ BM4W<30                                                 
- 81SE cG E,M,RI    from {+81}Se IT decay.                                       
- 81SE cG MR        based on |a(K)exp=7.1 {I3} from {+81}Se IT decay,            
- 81SE2cG abs(|d)=0.178 {I15}; this violates RUL. |d<0.0057 if B(M4)(W.u.)<30.   
- 81SE  L 294.30    179/2+                                                       
- 81SEX L XREF=ABCF                                                              
- 81SE  G   191.05  20 100                                                       
- 81SE  L 467.74     8 3/2-                                                      
+ 81SE cL T         from 1989Ab18. Others: 57.28 min {I5} (1971Do09), 56.6 min   
+ 81SE2cL {I6} (1967Ra08). All measurements from 103|g(t).                       
+ 81SE cL $%|e+%|b{++} deduced by the evaluator using data of {+81}Se IT decay   
+ 81SE2cL and |b{+-} decay (57.28 m). See {+81}Se |b{+-} decay (57.28 m) dataset.
+ 81SE  G 102.968   10 100      E3(+M4)   0.0056  LT    6.80   10                
+ 81SEB G BE3W=9.47E-4 13                                                        
+ 81SES G  KC=5.30 7$LC=1.286 18$MC=0.2006 28                                    
+ 81SES G  NC=0.01349 19                                                         
+ 81SE cG E,RI,M    from {+81}Se IT decay.                                       
+ 81SE cG MR        <0.0056 if B(M4)(W.u.)<30. From |a(K)exp=7.1 {I3} and        
+ 81SE2cG |a(L)exp=1.6 {I3} ({+81}Se IT decay) using BriccMixing code, one gets  
+ 81SE2cG |d=0.171 {I1}; yields higher value compared to RUL.                    
+ 81SE  L 294.19    189/2+                                                   C   
+ 81SEX L XREF=ABCFH                                                             
+ 81SE  G   190.83  23 100                                                       
+ 81SE cG E$weighted average of 191.05 {I20} from (n,|g) E=thermal and 190.6 {I2}
+ 81SE2cG from ({+18}O,X|g)                                                      
+ 81SE  L 467.75     9 3/2-                                                      
  81SEX L XREF=ABCDEF(*)                                                         
- 81SE  G   467.72  10 100                                                       
- 81SE  L 491.06     9(5/2)-                                                     
+ 81SE  G   467.74  15 100                                                       
+ 81SE  L 491.05    10(5/2-)                                                     
  81SEX L XREF=BCDF(*)                                                           
- 81SE cL J         log| {Ift}|?5.88 from 3/2-; L(p,d)=(3);                      
- 81SE2cL D,E2 |g to 1/2-; L|<2 for |g to 7/2+.                                  
- 81SE  G   388.19  17  10.1  12                                             A   
- 81SE cG RI        from |b{+-} decay.                                           
+ 81SE cL J         log| {Ift}|?5.9 from 3/2-; L(p,d)=(3);                       
+ 81SE2cL E2 |g to 1/2-.                                                         
+ 81SE  G   388.2   2   10.6  8                                                  
+ 81SE cG E$weighted average of 388.1 {I2} from {+81}As |b{+-} decay and 388.4   
+ 81SE2cG {I3} from (n,|g) E=thermal                                             
+ 81SE cG RI$weighted average of 10.1 {I12} from {+81}As |b{+-} decay and 10.8   
+ 81SE2cG {I8} from (n,|g) E=thermal                                             
  81SE cG M         L|<2 from RUL and 40-ns coin resolving time in               
  81SE2cG (n,|g) E=thermal. Mult.=M2 implies T{-1/2}(491 level)>17 ns if         
  81SE3cG B(M2)(W.u.)<1, so is unlikely. If T{-1/2}(491 level)>40 ns,            
  81SE4cG B(E2)(W.u.)<0.007 (also unlikely).                                     
- 81SE  G   491.20  14 100.0  12 (E2)                   0.00291                  
+ 81SE  G   491.28  15 100.0  12 (E2)                   0.00291 4            G   
+ 81SES G  KC=0.00258 4$LC=0.000279 4$MC=4.33E-5 6                               
+ 81SES G  NC=3.64E-6 5                                                          
+ 81SE cG E$weighted average of 491.2 {I2} from {+81}As |b{+-} decay and 491.33  
+ 81SE2cG {I15} from (n,|g) E=thermal                                            
  81SE cG M         D,E2 from RUL and 40-ns coin resolving time in               
  81SE2cG (n,|g) E=thermal; |DJ>1 from level scheme.                             
- 81SE  L 615.8      4                                                          ?
+ 81SE  L 615.6      5                                                          ?
  81SEX L XREF=B                                                                 
- 81SE  G    126.0  10                                                          ?
- 81SE  G    148.0  10                                                          ?
- 81SE  L 624.11    115/2-                                                       
+ 81SE  G    126    1                                                           ?
+ 81SE  G    148    1                                                           ?
+ 81SE  L 624.10    12 5/2-                                                      
  81SEX L XREF=A(635)BCDF                                                        
- 81SE  G   156.12  18  20.3  29 [M1,E2]                0.09   7                 
+ 81SE  G   156.1   2   20.3  29 [M1,E2]                0.09    6            G   
+ 81SES G  KC=0.08 6$LC=0.010 7$MC=0.0015 11                                     
+ 81SES G  NC=1.2E-4 8                                                           
+ 81SE cG E$weighted average of 156.0 {I2} from {+81}As |b{+-} decay and 156.4   
+ 81SE2cG {I3} from (n,|g) E=thermal                                             
  81SE cG M         M1,E2 expected for 5/2- to 3/2- transition.                  
- 81SE  G   521.10  14  100    9                                                 
+ 81SE  G   521.1   2   100   10                                             D   
  81SE  L      782  25 7/2+,9/2+                                                 
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=4                                                     
- 81SE  L 889.43    20(3/2+,5/2,7/2+)                                            
+ 81SE  L 889.41    20(3/2+,5/2,7/2+)                                            
  81SEX L XREF=B                                                                 
  81SE cL J         |g from 3/2+, 786|g to 7/2+ 103. If 889|g to 1/2- g.s. is    
  81SE2cL correctly assigned, J|p=(3/2+,5/2-).                                   
- 81SE  G    264.8   3   23    6                                                 
- 81SE  G    399.8   6   26   LE                                             &   
- 81SE  G    786.4   4   80   21                                                 
- 81SE  G    889.0  10  100                                                     ?
- 81SE  L 1052.75   145/2+                                                       
+ 81SE  G    264.8   3   29    7                                                 
+ 81SE  G    399.8   6   32   LE                                             &   
+ 81SE  G    786.4   4  100   27                                                 
+ 81SE  G    889    1   125                                                     ?
+ 81SE  L 1052.73   13 5/2+                                                      
  81SEX L XREF=ABCDF                                                             
- 81SE  G    757.6   3 38     8                                                  
- 81SE  G   949.7    2 100    12                                                 
+ 81SE  G    757.6   3 100    12                                                 
+ 81SE  G   949.68  20  298   LT                                                 
+ 81SE cG E$weighted average of 949.7 {I2} from {+81}As |b{+-} decay and 949.65  
+ 81SE2cG {I25} from (n,|g) E=thermal                                            
  81SE cG RI        for doublet in (n,|g) E=thermal; undivided I|g given. Only   
  81SE2cG this branch is reported in |b{+-} decay.                               
+ 81SE  L 1059.0     3  (11/2+)                                              C   
+ 81SEX L XREF=H                                                                 
+ 81SE2 L FLAG=F                                                                 
+ 81SE  G  764.7    3  100                                                   F   
+ 81SE2 G FLAG=C                                                                 
  81SE  L     1109  253/2+,5/2+                                                  
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=2                                                     
- 81SE  L 1232.77   191/2+                                                       
+ 81SE  L 1232.79   221/2+                                                       
  81SEX L XREF=AB                                                                
  81SE cL J         L(d,p)=0.                                                    
  81SE  G   765.04  20  100    8                                                 
- 81SE  G   1232.7   4   25   LE                                             &   
- 81SE  L 1303.46   155/2+                                                       
+ 81SE  G   1232.7       25   LE                                             &   
+ 81SE  L 1303.41   165/2+                                                       
  81SEX L XREF=ABCDF                                                             
  81SE  G    812.5   6   29   LE                                             &   
- 81SE  G   835.92  18 100    10                                             A   
+ 81SE  G   835.92  20 100    11                                                 
+ 81SE cG E$weighted average of 836.1 {I2} from {+81}As |b{+-} decay and 835.74  
+ 81SE2cG {I20} from (n,|g) E=thermal                                            
  81SE  G   1201.0  10   36   27                                                 
- 81SE  L 1406.33   143/2-                                                       
+ 81SE  L 1373.0     3  (13/2+)                                              C   
+ 81SEX L XREF=H                                                                 
+ 81SE2 L FLAG=F                                                                 
+ 81SE  G 313.9     3   37    7                                              E   
+ 81SE2 G FLAG=F                                                                 
+ 81SE  G 1078.9    2  100    10                                             E   
+ 81SE  L 1406.28   143/2-                                                       
  81SEX L XREF=ABCDF                                                             
- 81SE  G   915.04  19   9.5  17                                             B   
- 81SE  G   938.84  17  29     3                                             B   
- 81SE  G  1406.14  28 100.0  12                                             B   
+ 81SE  G   915.0   2    9.5  20                                                 
+ 81SE cG E$weighted average of 915.0 {I2} from {+81}As |b{+-} decay and 915.4   
+ 81SE2cG {I6} from (n,|g) E=thermal                                             
+ 81SE cG RI$weighted average of 10.2 {I20} from {+81}As |b{+-} decay and 7.7    
+ 81SE2cG {I31} from (n,|g) E=thermal                                            
+ 81SE  G   938.8   2   28.8  31                                                 
+ 81SE cG E$weighted average of 938.9 {I2} from {+81}As |b{+-} decay and 938.7   
+ 81SE2cG {I3} from (n,|g) E=thermal                                             
+ 81SE cG RI$weighted average of 33 {I6} from {+81}As |b{+-} decay and 27.7 {I31}
+ 81SE2cG from (n,|g) E=thermal                                                  
+ 81SE  G  1406.1   3  100.0  12                                             G   
+ 81SE cG E$weighted average of 1406.0 {I2} from {+81}As |b{+-} decay and 1406.7 
+ 81SE2cG {I4} from (n,|g) E=thermal                                             
  81SE  L     1628  251/2-,3/2-                                                  
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=1                                                     
- 81SE  L 1702.59   253/2+                                                       
+ 81SE  L 1702.5     33/2+                                                       
  81SEX L XREF=AB                                                                
  81SE  G    399.8   6   26   LE                                             &   
  81SE  G    649.5   5   24    6                                                 
@@ -141,24 +191,24 @@
  81SE  G   1210.8  10  100   57                                                 
  81SE  G   1599.5   5   50    6                                                 
  81SE  G   1702.2  10   47   16                                                 
- 81SE  L 1711.25   21 (1/2,3/2,5/2-)                                            
+ 81SE  L 1711.25   21 (5/2-,1/2-,3/2)                                           
  81SEX L XREF=B                                                                 
- 81SE cL J         1711|g to 1/2- g.s.; absence of primary |g                   
- 81SE2cL from 1/2+ favors the 5/2- option.                                      
+ 81SE cL J         |gs to 1/2- and 5/2-; absence of primary |g from 1/2+ favors 
+ 81SE2cL the 5/2- option.                                                       
  81SE  G   1087.2   4   45   LE                                             &   
  81SE  G  1243.54  25  100    9                                                 
  81SE  G   1711.0   6   83   12                                                 
- 81SE  L 1724.89   15(3/2)+                                                     
+ 81SE  L 1724.99   15(3/2)+                                                     
  81SEX L XREF=BCE                                                               
  81SE cL J         primary |g from 1/2+; 1725|g to 1/2- g.s.; L(p,d)=2 for      
  81SE2cL level at 1753 {I25}, assumed by evaluator to be the same as this 1725  
  81SE3cL level.                                                                 
  81SE  G   491.33     10     LE                                                ?
- 81SEL G FL=1232.77                                                             
+ 81SEL G FL=1232.79                                                             
  81SE cG           E=491.33 {I15} for doublet in (n,|g) E=thermal; divided I|g  
  81SExcG given.                                                                 
  81SE  G   672.19  25 9.5    LE                                             &   
- 81SE  G   1232.7   4 6.6    LE                                             &   
+ 81SE  G   1232.7     6.6    LE                                             &   
  81SE  G  1257.14  20 18.8   15                                                 
  81SE  G   1725.4   3 100     8                                                 
  81SE  L     1812  257/2+,9/2+                                                  
@@ -170,7 +220,7 @@
  81SE cG           E|g is for doublet in (n,|g) E=thermal; divided I|g given.   
  81SE  G   1360.7  10   62   13                                                 
  81SE  G   1828.1   4  100   13                                                 
- 81SE  L 2029.64   15 1/2-,3/2-                                                 
+ 81SE  L 2029.65   15 1/2-,3/2-                                                 
  81SEX L XREF=A(2036)C(2056)D                                                   
  81SE cL J         L(p,d)=1 for E(level)=2056 {I25}; consistent with observed   
  81SE2cL gammas to 1/2- and 3/2-.                                               
@@ -185,15 +235,15 @@
  81SE2cL and/or 2179 level(s).                                                  
  81SE  G   1549.4   7   58   10                                                 
  81SE  G   1706.6   7  100   12                                                 
- 81SE  L 2179.33   17                                                           
+ 81SE  L 2179.32   17                                                           
  81SEX L XREF=A(*2175)C(*2199)D                                                 
- 81SE cL J         |g to (5/2)-. L=2 in (p,d) and (pol d,p) for 2174 and/or     
+ 81SE cL J         |g to (5/2-). L=2 in (p,d) and (pol d,p) for 2174 and/or     
  81SE2cL 2179 level(s).                                                         
  81SE  G  1688.4    2 100                                                   D   
- 81SE  L 2253.02   23(5/2+)                                                     
+ 81SE  L 2252.96   23(5/2+)                                                     
  81SEX L XREF=B                                                                 
- 81SE cL J         1785|g to 3/2- 468; 1960|g to 9/2+ 294. Assignment implies   
- 81SE2cL that primary |g from 1/2+ has mult.=E2.                                
+ 81SE cL J         1785|g to 3/2- 468; 1960|g to 9/2+ 294; primary |g from 1/2+.
+ 81SE2cL Assignment implies [E2] for primary |g from 1/2+.                      
  81SE  G   949.65  25  156   LE                                                 
  81SE cG E,RI      for doublet in (n,|g) E=thermal; undivided I|g given.        
  81SE  G   1627.1  10   31    6                                                 
@@ -204,136 +254,156 @@
  81SE  L     2282  25 1/2-,3/2-                                                 
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=1                                                     
- 81SE  L 2332.73   14 5/2+                                                      
+ 81SE  L 2333.07   20 5/2+                                                      
  81SEX L XREF=ABCD                                                              
  81SE cL J         5/2+ from (pol d,p), consistent with primary |g from 1/2+    
- 81SE2cL but not with 2332|g to 1/2- g.s.. L(p,d)=(2+4) for E=2325, so another  
- 81SE3cL |p=+ level may exist at approximately this energy.                     
- 81SE  G  1842.07  19   56    7                                             B   
- 81SE  G   1864.7   4  100    7                                             B   
- 81SE  G 2332.3     2   58   9                                              D  ?
- 81SE cG E         reported only in |b{+-} decay; placement inconsistent with   
- 81SE2cG J|p from (pol d,p) unless mult=M2, so it is shown as uncertain here.   
+ 81SE2cL but 2332|g to 1/2- g.s. implies level half-life > 1.7 ps for B(M2)     
+ 81SE3cL W.u. |< 1 (RUL). L(p,d)=(2+4) for E=2325, so another                   
+ 81SE4cL |p=+ level may exist at approximately this energy.                     
+ 81SE  G  1842.1   2    54    9                                                 
+ 81SE cG E$weighted average of 1842.1 {I2} from {+81}As |b{+-} decay and 1841.9 
+ 81SE2cG {I5} from (n,|g) E=thermal                                             
+ 81SE cG RI$weighted average of 61 {I9} from {+81}As |b{+-} decay and 46 {I9}   
+ 81SE2cG from (n,|g) E=thermal                                                  
+ 81SE  G   1864.9   4  100   11                                                 
+ 81SE cG E$unweighted average of 1864.5 {I2} from {+81}As |b{+-} decay and      
+ 81SE2cG 1865.3 {I3} from (n,|g) E=thermal                                      
+ 81SE cG RI$weighted average of 100 {I11} from {+81}As |b{+-} decay and 100     
+ 81SE2cG {I12} from (n,|g) E=thermal                                            
+ 81SE  G 2332.3     2   58   9                                              D   
+ 81SE cG E         reported only in |b{+-} decay; placement implies             
+ 81SE2cG mult=M2, see comments with the level for J{+|p}.                       
  81SE  L 2383.4     3(5/2-,7/2,9/2-)                                            
  81SEX L XREF=B                                                                 
- 81SE cL J         1892|g to (5/2)- 491, no primary |g from 1/2+.               
+ 81SE cL J         1892|g to (5/2-) 491, no primary |g from 1/2+.               
  81SE  G   672.19  25 233    LE                                             &   
  81SE  G   1892.0   8 100    21                                                 
  81SE  L     2475  25                                                           
  81SEX L XREF=C                                                                 
- 81SE  L     2532   6 (5/2)+                                                A   
+ 81SE  L     2532     (5/2)+                                                A   
  81SEX L XREF=AC                                                                
  81SE cL J         J|p=5/2+ from (pol d,p) is in conflict with L(p,d)=4.        
  81SE2cL The evaluator adopts (5/2)+ because the DWBA fit is better             
  81SE3cL and |s(|q) spans a greater angular range in the (d,p) measurement.     
  81SE4cL Alternatively, a different level with J|p=7/2+,9/2+ and similar        
  81SE5cL energy may be excited in (p,d).                                        
- 81SE  L 2568.9     9 (1/2,3/2)                                                 
+ 81SE  L 2568.8     9 (1/2,3/2)                                                 
  81SEX L XREF=B                                                                 
  81SE cL J         primary |g from 1/2+; 2570|g to 1/2- g.s. and 1162|g to 3/2- 
  81SExcL 1406.                                                                  
  81SE  G 1162.0    10  51    22                                                 
  81SE cG           |g reported in (n,|g) only.                                  
  81SE  G  2570.0   15 100    15                                                 
- 81SE  L 2570.18   16 1/2-,3/2-,5/2-                                            
+ 81SE  L 2569.97   13 (1/2-,3/2-,5/2-)                                          
  81SEX L XREF=D                                                                 
- 81SE cL J         log| {Ift}|?5.3 from 3/2-.                                   
+ 81SE cL J         log {Ift}=5.3 from 3/2-.                                     
  81SE  G  2079.3    2  18.6  27                                             D   
  81SE  G  2102.2    2  100   11                                             D   
  81SE  G  2569.5   2    47    5                                             D   
  81SE cG E         could be same as 2570|g in (n,|g) E=thermal or could be      
  81SE2cG doublet deexciting both 2569 and 2570 levels.                          
- 81SE  L 2596       6 1/2-,3/2-                                             A   
+ 81SE  L 2596         1/2-,3/2-                                             A   
  81SEX L XREF=AC                                                                
  81SE cL J         L(p,d)=1                                                     
- 81SE  L  2659.65  205/2-                                                       
+ 81SE  L  2659.65  20 (5/2)-                                                    
  81SEX L XREF=ACD                                                               
- 81SE cL J         log| {Ift}|?5.8 from 3/2-; L(p,d)=3.                         
- 81SE  G  2659.60  20 100                                                   D   
- 81SE  L 2734       6                                                       A   
+ 81SE cL J         log| {Ift}=5.8 from 3/2-; L(p,d)=3.                          
+ 81SE  G  2659.6   2  100                                                   D   
+ 81SE  L 2691.3     4  (15/2+,17/2+)                                        C   
+ 81SEX L XREF=H                                                                 
+ 81SE2 L FLAG=F                                                                 
+ 81SE  G 1318.2    3  100                                                   C   
+ 81SE  L 2734                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L  2769.76  16 (5/2)-                                                B   
- 81SEX L XREF=C(2763)D                                                          
- 81SE cL J         log| {Ift}|?5.3 from 3/2-; L(p,d)=(3+2)                      
+ 81SE  L 2769.76   17 (5/2-)                                                B   
+ 81SEX L XREF=C(2763*)D                                                         
+ 81SE cL J         log {Ift}=5.3 from 3/2-; L(p,d)=(3+2)                        
  81SE  G  2145.8    2   20    4                                             D   
  81SE  G  2301.8    2  100   10                                             D   
- 81SE  L 2773.7     55/2+                                                       
- 81SEX L XREF=ABC(2763)                                                         
+ 81SE  L 2773.6     55/2+                                                       
+ 81SEX L XREF=ABC(2763*)                                                        
  81SE  G   1367.2  10   66   10                                                 
  81SE  G   1884.2   5  100   12                                                 
- 81SE  G   2149.6   8   64   LT                                             &   
- 81SE  L 2891       6 (7/2+,9/2+)                                           A   
- 81SEX L XREF=AC(2893)                                                          
+ 81SE  G   2149.6   8   80   LT                                             &   
+ 81SE  L 2832.2     5  (17/2-)                                              F   
+ 81SEX L XREF=H                                                                 
+ 81SE cL J         negative parity assigned ({+18}O,x|g) based on               
+ 81SE2cL non-observation of a transition to (13/2+) state at 1372.              
+ 81SE  G 140.9     2  100                                                   C   
+ 81SE  L 2891         (7/2+,9/2+)                                           A   
+ 81SEX L XREF=AC(2893*)                                                         
  81SEF L FLAG=D                                                                 
- 81SE  L 2935.19   15(5/2)-                                                 D   
- 81SEX L XREF=DC(2893)                                                          
- 81SE cL J         log| {Ift}|?4.9 from 3/2-; 2832|g to 7/2+ 103. Consistent    
+ 81SE  L 2935.17   14(5/2)-                                                 D   
+ 81SEX L XREF=DC(2893*)                                                         
+ 81SE cL J         log {Ift}=4.9 from 3/2-; 2832|g to 7/2+ 103. Consistent      
  81SE2cL with L=(3) component of 2893 doublet in (p,d).                         
  81SE  G   756.0    2   61    7                                             D   
  81SE  G  1882.0    2    3   LT                                             D   
  81SE  G  2832.4    2  100   11                                             D   
- 81SE  L 2938       6 (1/2+)                                                    
+ 81SE  L 2938         (1/2+)                                                A   
  81SEX L XREF=A                                                                 
  81SE cL J         L(d,p)=(0).                                                  
  81SE  L   2953.4  201/2,3/2,5/2+                                               
  81SEX L XREF=B                                                                 
  81SE cL J         primary |g from 1/2+.                                        
  81SE  G 2485.6    20 100                                                       
- 81SE  L 2965.11   18 (5/2)-                                                E   
+ 81SE  L 2965.08   19 (5/2-)                                                E   
  81SEX L XREF=C(2985)D                                                          
- 81SE cL J         log| {Ift}|?5.2 from 3/2-; 1662|g to 5/2+ 1304; L(p,d)=(3).  
+ 81SE cL J         log {Ift}=5.2 from 3/2-; 1662|g to 5/2+ 1304; L(p,d)=(3).    
  81SE  G  1661.8    2  100   15                                             D   
  81SE  G  2340.8    2   59    9                                             D   
- 81SE  L 2985      25                                                       A   
- 81SEX L XREF=C(2985)                                                           
+ 81SE  L 2985      25 (7/2+,9/2+)                                               
+ 81SEX L XREF=C                                                                 
  81SEF L FLAG=E                                                                 
- 81SE cL J         L(pol d,p)=(0) in conflict with L(p,d)=(4).                  
- 81SE  L 2986       6 (1/2+)                                                    
+ 81SE  L 2986         (1/2+)                                                A   
  81SEX L XREF=A                                                                 
  81SE cL J         L(d,p)=(0).                                                  
  81SE  L 3053       6 3/2+                                                  A   
  81SEX L XREF=AC(3087)                                                          
- 81SE  L 3093       6                                                       A   
+ 81SE  L 3093                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3150      25 (-)                                                       
+ 81SE  L 3150      25 (-)                                                   A   
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=(1+3).                                                
- 81SE  L 3208       6                                                       A   
+ 81SE  L 3208                                                               A   
  81SEX L XREF=A                                                                 
  81SE  L  3222.7   16(5/2)-                                                    ?
  81SEX L XREF=AC(*3257)D                                                        
  81SE cL E         from |b{+-} decay; see comment in source data set.           
- 81SE cL J         log| {Ift}|?5.1 from 3/2- (if deexcitation |g rays placed    
- 81SE2cL correctly); 3118|g to 7/2+ 103.                                        
+ 81SE cL J         |g to (5/2-) and 7/2+, log| {Ift}>4.9 from 3/2-              
+ 81SE2cL (if deexcitation |g rays placed correctly).                            
  81SE  G  2733.3    2  100   15                                             D  ?
  81SE  G  3118.2    2   38   10                                             D  ?
- 81SE  L 3287       6                                                       A   
+ 81SE  L 3287                                                               A   
  81SEX L XREF=AC(*3257)                                                         
- 81SE  L 3308       6                                                       A   
+ 81SE  L 3308                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3349      25 1/2-,3/2-                                                 
+ 81SE  L 3349      25 1/2-,3/2-                                             A   
  81SEX L XREF=C                                                                 
  81SE cL J         L(p,d)=1                                                     
- 81SE  L 3379       6                                                       A   
+ 81SE  L 3379                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3411       6                                                       A   
+ 81SE  L 3411                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3435       6                                                       A   
+ 81SE  L 3435                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3477       6                                                       A   
+ 81SE  L 3477                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3525.7    121/2,3/2,5/2+                                               
+ 81SE  L 3525.7    111/2,3/2,5/2+                                               
  81SEX L XREF=AB                                                                
- 81SE cL E         from primary E|g in (n,|g) and S(n).                         
+ 81SE cL E         from (n,|g) E=Thermal                                        
  81SE cL J         primary |g from 1/2+.                                        
- 81SE  L 3562       6                                                       A   
+ 81SE  L 3562                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 3682       6 3/2+                                                  A   
+ 81SE  L 3682         3/2+                                                  A   
  81SEX L XREF=A                                                                 
- 81SE  L 3774       6 3/2+,5/2+                                             A   
+ 81SE  L 3774         3/2+,5/2+                                             A   
  81SEX L XREF=A                                                                 
  81SE cL J         L(d,p)=2                                                     
- 81SE  L 3830       6 1/2+                                                  A   
+ 81SE  L 3801.1                                                                 
+ 81SEX L XREF=H                                                                 
+ 81SE  G 968.9     4  100                                                   C   
+ 81SE  L 3830         1/2+                                                  A   
  81SEX L XREF=A                                                                 
  81SE  L 3920        (1/2+)                                                    ?
  81SEX L XREF=A                                                                 
@@ -341,204 +411,225 @@
  81SE  L 3970        (1/2+)                                                    ?
  81SEX L XREF=A                                                                 
  81SE cL J         L(d,p)=(0)                                                   
- 81SE  L 4095       6                                                       A   
+ 81SE  L 4095                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4137       6                                                       A   
+ 81SE  L 4137                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4164       6                                                       A   
+ 81SE  L 4164                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4215       6 (3/2+,5/2+)                                           A   
- 81SEX L XREF=A                                                                 
- 81SE cL J         L(d,p)=(2)                                                   
- 81SE  L 4260       6 (3/2+,5/2+)                                           A   
+ 81SE  L 4215         (3/2+,5/2+)                                           A   
  81SEX L XREF=A                                                                 
  81SE cL J         L(d,p)=(2)                                                   
- 81SE  L 4437       6                                                       A   
+ 81SE  L 4260         (3/2+,5/2+)                                           A   
  81SEX L XREF=A                                                                 
- 81SE  L 4559       6                                                       A   
+ 81SE cL J         L(d,p)=(2)                                                   
+ 81SE  L 4437                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4656       6                                                       A   
+ 81SE  L 4559                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4708       6                                                       A   
+ 81SE  L 4656                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4845       6                                                       A   
+ 81SE  L 4708                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 4958       6                                                       A   
+ 81SE  L 4845                                                               A   
  81SEX L XREF=A                                                                 
- 81SE  L 5080       6                                                       A   
+ 81SE  L 4958                                                               A   
+ 81SEX L XREF=A                                                                 
+ 81SE  L 5080                                                               A   
  81SEX L XREF=A                                                                 
  81SE  L 5180                                                                  ?
  81SEX L XREF=A                                                                 
  81SE  L 5330                                                                  ?
  81SEX L XREF=A                                                                 
                                                                                 
- 81SE    81AS B- DECAY                 1974CH11,1975KR08         08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  Others: 1960Mo01, 1972De43.                                            
+ 81SE    81AS B- DECAY                 1974CH11,1975KR08         25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  Others: 1960Mo01, 1972De43, 1990Ru05.                                  
  81SE c  1974Ch11: {+81}As produced by {+82}Se(|g,p), Ge(Li) detectors          
  81SE2c  (FWHM=1.6 keV at 574 keV for Ge(Li) used for E|g<1300); measured E|g,  
  81SE3c  I|g, T{-1/2}.                                                          
  81SE c  1975Kr08: {+81}As produced in {+233,235}U(thermal n,f) or              
  81SE2c  {+82}Se(n,pn), Ge(Li) detectors, FWHM=2.1 to 2.8 keV at E|g=1332;      
- 81SExc  measured E|g, I|g.                                                     
+ 81SE3c  measured E|g, I|g.                                                     
+ 81SE c  1960Mo01: Measured T{-1/2} of {+81}As, |b endpoint energy.             
+ 81SE c  1972De43: {+81}As was obtained from {+81}Ge decay, the latter was      
+ 81SE2c  produced from fast radiochemical separation at short time intervals    
+ 81SE3c  from fission products in {+235}U(n,f). NaI(Tl) crystal. Reported       
+ 81SE4c  partial level scheme.                                                  
  81SE cB           Measured average E|b=1600 {I30} (1990Ru05).                  
  81SE cB IB        Uncertainty shown excludes unknown (and possibly large)      
- 81SE2cB uncertainty in I|g normalization. Consequently, log| {Ift} values are  
- 81SExcB shown as approximate.                                                  
- 81SE cB E(B)      Measured |b endpoint energy from 1960Mo01.                   
+ 81SE2cB uncertainty in I|g normalization. Consequently, log {Ift} values are   
+ 81SE3cB shown as approximate.                                                  
  81SE cG           Measured average E|g=2040 {I100} (1990Ru05).                 
  81SE cG           1974Ch11 report additional |g rays whose I|g is very weak or 
  81SE2cG whose T{-1/2} differs somewhat from that for {+81}As(g.s.), as follows:
  81SE3cG 744.6, 788.8, 910, 992.5, 998, 1050.5, 1352.6. Also, impurity lines    
  81SE4cG would have masked {+81}As lines with E|g|?400 or 264, were they        
- 81SExcG present.                                                               
- 81SE cG E,RI      From 1974Ch11 (except as noted).                             
- 81SE cG M,MR      From Adopted Gammas.                                         
+ 81SE5cG present.                                                               
+ 81SE cG E,RI      From 1974Ch11, except where otherwise noted.                 
  81SE cG E(A),RI(A)$From 1975Kr08; absent in 1974Ch11.                          
- 81SE cG E(D),RI(D)$Weighted average of data from 1974Ch11 and 1975Kr08.        
+ 81SE cG E(F)      |g placement in 1974Ch11. However, E|g differs from the least
+ 81SE2cG squares adjusted value by at least 5|s. At least one |g deexciting the 
+ 81SE3cG 3223 level is presumably misplaced.                                    
  81SE cG RI(E)     Absolute I(468|g)|?20% deduced by 1972De43 based on measured 
  81SE2cG I(336|g, {+81}As), I(277|g, {+78}As) and I(336|g, {+81}As)/I(468|g,    
  81SE3cG {+81}Se)=0.83 {I5}, assuming I(277|g, {+78}As)=95% and an estimated    
  81SE4cG relative fission yield of 6.5 {I2} for {+81}Ge/{+78}Ge (1972De43).     
- 81SE cG E(F)      |g placed by 1974Ch11. However, E|g differs from the least   
- 81SE2cG squares adjusted value by at least 5|s. At least one |g                
- 81SE3cG deexciting the 3223 level is presumably misplaced.                     
  81SE cG RI(G)     1975Kr08 report I|g=15 {I10} for a T{-1/2}=57 min 103|g      
  81SE2cG which grows into their As fraction with T{-1/2}=30 s {I10} (1974Ch11   
  81SE2cG do not report I(103|g) because the isomeric state was produced         
  81SE3cG directly via the (|g,n) reaction during their source preparation).     
  81SE4cG However, if I|b(103)<1.3% as required for log| {If{+1u}t}>8.5,         
- 81SE5cG I(103|g)<2.7 {I1} is expected, assuming |a(103|g)=6.74.                
- 81SE cL E         From least-squares fit to E|g (by evaluator).                
- 81SE cL J         From Adopted Levels.                                         
- 81SE cL E(H)      Level proposed by 1974Ch11. However, the two deexciting |g   
- 81SE2cL rays have E|g differing by at least 5|s from least-squares adjusted    
- 81SE3cL value. E=3221.1 {I2} based on 3118|g alone and E=3224.2 {I3} based on  
- 81SE4cL 2733|g alone. Evaluator adopts unweighted average (3222.7 {I16}) in    
- 81SE5cL preference to least-squares adjusted value of 3222.75 {I17}.           
- 81SE cL T         From Adopted Levels.                                         
+ 81SE5cG I(103|g)<2.7 is expected, assuming |a(103|g)=6.8.                      
+ 81SE cG M,MR      From Adopted Gammas.                                         
+ 81SE cL E         From a least-squares fit to E|g.                             
+ 81SE cL E(H)      Level proposed by 1974Ch11. However, the two deexciting      
+ 81SE2cL E|g yield poor fit, differing by at least 5|s from the least-squares   
+ 81SE3cL adjusted value. E=3221.1 {I2} based on 3118|g alone and E=3224.2 {I2}  
+ 81SE4cL based on 2733|g alone. Evaluator adopts unweighted average (3222.7     
+ 81SE5cL {I16}) in preference to the least-squares adjusted value of 3222.75    
+ 81SE6cL {I17}.                                                                 
+ 81SE cL J,T       From Adopted Levels.                                         
  81SE  N 0.20      AP          1.0       1.0                                    
- 81SE cN NR        See comment on I|g(468|g).                                   
+ 81SE cN NR        from %I(468|g)|?20% deduced in 1972De43. For details, see    
+ 81SE2cN comment on I|g(468|g).                                                 
  81SE PN                                                                     3  
- 81AS  P 0            3/2-             33.3 S    8              3856       5    
+ 81AS  P 0            3/2-             33.3 S    10             3855.7    28    
+ 81AS cP QP$from 2021Wa16                                                       
  81SE  G 874.9     2 0.69    10                                                 
- 81SE  L        0    1/2-              18.45 M   12                             
- 81SE  B 3.8E+3     2  66.3   7              5.27AP                         B   
- 81SES B EAV=1685.3 24                                                          
- 81SE cB IB        assuming 0.65% {I65} |b{+-} feeding of 7/2+, 103-keV level.  
- 81SE  L   102.90  117/2+              57.28 M   2                           M  
- 81SE  B                1.3  LT              8.5 GT                          1U?
- 81SES B EAV=1638.3 24                                                          
- 81SE  G 102.95    14          E3(+M4)   0.0057  LT    6.80   11            G   
+ 81SE  L        0    1/2-              18.5 M    1                              
+ 81SE  B               65.7  AP          5.29    AP                             
+ 81SES B EAV=1681.6 13                                                          
+ 81SE cB E         3800 {I200} (1960Mo01 - from 3.8 MeV {I2}).                  
+ 81SE cB IB        from 100 - |SI{-|b} to excited states, assuming 0.65% {I65}  
+ 81SE2cB |b{+-} feeding of 7/2+, 102.86-keV level.                              
+ 81SE  L 102.86    137/2+              57.28 M   2                           M  
+ 81SE  B                1.3  LT          8.5     GT                          1U?
+ 81SE cB IB$as required for log {If{+1u}t}>8.5 and expected I(103|g)<2.7        
+ 81SE2cB assuming |a(103|g)=6.8. See footnote for 103|g.                        
+ 81SES B EAV=1632.4 13                                                          
+ 81SE  G 103.0     2           E3(+M4)   0.0056  LT    6.80   11            G   
  81SES G KC=5.30 8$LC=1.287 21$MC=0.201 4$NC+=0.01350 22                        
  81SES G NC=0.01350 22                                                          
- 81SE cG E         weighted average from 1975Kr08 and 1974Ch11.                 
- 81SE  L   467.69   9 3/2-                                                      
- 81SE  B              17.89  11              5.60AP                             
- 81SES B EAV=1460.9 24                                                          
- 81SE  G 467.70    14 100                                                   E   
- 81SE  L   490.91  10 (5/2)-                                                    
- 81SE  B              8.94   15              5.88AP                             
- 81SES B EAV=1449.8 24                                                          
+ 81SE cG E         weighted average of 103.0 {I2} (1974Ch11) and 102.9 {I2}     
+ 81SE2cG (1975Kr08).                                                            
+ 81SE  L 467.66    11 3/2-                                                      
+ 81SE  B              17.89  AP          5.61    AP                             
+ 81SES B EAV=1457.8 13                                                          
+ 81SE  G 467.7     2  100                                                   E   
+ 81SE cG E         weighted average of 467.6 {I2} (1974Ch11) and 467.8 {I2}     
+ 81SE2cG (1975Kr08).                                                            
+ 81SE  L 490.82    11 (5/2-)                                                    
+ 81SE  B              8.94   AP          5.90    AP                             
+ 81SES B EAV=1446.7 13                                                          
  81SE  G 388.1     2 4.3     5                                              A   
- 81SE  G 491.20    14 42.5   5 (E2)                    0.00291              D   
+ 81SE  G 491.2     2  42.5   5 (E2)                    0.00291                  
+ 81SE cG E         weighted average of 491.1 {I2} (1974Ch11) and 491.3 {I2}     
+ 81SE2cG (1975Kr08).                                                            
+ 81SE cG RI        weighted average of 42.5 {I5} (1974Ch11) and 42.7 {I23}      
+ 81SE2cG (1975Kr08).                                                            
  81SES G KC=0.00258 4$LC=0.000279 4$MC=4.33E-5 6$NC+=3.64E-6 6                  
  81SES G NC=3.64E-6 6                                                           
- 81SE  L   623.95  13 5/2-                                                      
- 81SE  B              1.58   13              6.56AP                             
- 81SES B EAV=1386.2 24                                                          
+ 81SE  L 623.89    16 5/2-                                                      
+ 81SE  B              1.58   AP          6.57    AP                             
+ 81SES B EAV=1383.3 13                                                          
  81SE  G 156.0     2 1.42    20 [M1,E2]                0.10   7                 
  81SES G KC=0.08 6$LC=0.010 7$MC=0.0015 11$NC+=0.00012 9                        
  81SES G NC=0.00012 9                                                           
- 81SE  G 521.10    147.0     6                                              D   
- 81SE  L  1052.87  19 5/2+                                                      
- 81SE  B                 0.36 6              6.94AP                             
- 81SES B EAV=1182.0 24                                                          
- 81SE  G 949.7     2 1.8     3                                                  
- 81SE  L  1303.52  195/2+                                                       
- 81SE  B                 0.20 5              7.02AP                             
- 81SES B EAV=1063.5 24                                                          
+ 81SE  G 521.1     2 7.0     7                                                  
+ 81SE cG E         weighted average of 521.1 {I2} (1974Ch11) and 521.1 {I2}     
+ 81SE2cG (1975Kr08).                                                            
+ 81SE cG RI        weighted average of 7.3 {I7} (1974Ch11) and 6.0 {I13}        
+ 81SE2cG (1975Kr08).                                                            
+ 81SE  L 1052.83   20 5/2+                                                      
+ 81SE  B                0.36 AP          6.95    AP                             
+ 81SES B EAV=1179.7 13                                                          
+ 81SE  G 949.7     2 1.75    30                                                 
+ 81SE  L 1303.48   205/2+                                                       
+ 81SE  B               0.20  AP          7.03    AP                             
+ 81SES B EAV=1061.5 13                                                          
  81SE  G 836.1     2 1.64    20                                                 
- 81SE  L  1406.18  133/2-                                                       
- 81SE  B                 1.44 7              6.09AP                             
- 81SES B EAV=1015.1 24                                                          
+ 81SE  L 1406.13   133/2-                                                       
+ 81SE  B               1.44  AP          6.10    AP                             
+ 81SES B EAV=1013.2 13                                                          
  81SE  G 915.0     2 0.51    10                                                 
- 81SE  G 938.9     2 1.7     3                                                  
+ 81SE  G 938.9     2 1.66    30                                                 
  81SE  G 1406.0    2 4.99    6                                                  
- 81SE  L  2029.62  151/2-,3/2-                                                  
- 81SE  B                0.60  5              5.94AP                             
- 81SES B EAV=725.3 23                                                           
+ 81SE  L 2029.60   161/2-,3/2-                                                  
+ 81SE  B                0.60 AP          5.95    AP                             
+ 81SES B EAV=724.1 13                                                           
  81SE  G 1561.9    2 1.88    20                                                 
  81SE  G 2029.6    2 1.12    10                                                 
- 81SE  L  2179.25  18                                                           
+ 81SE  L 2179.18   19                                                           
  81SE  G 1688.4    2 0.56    6                                                  
- 81SE  L  2332.53  135/2+                                                       
- 81SE  B              0.250  19              6.00AP                             
- 81SES B EAV=587.7 23                                                           
+ 81SE  L 2332.49   135/2+                                                       
+ 81SE  B              0.25   AP          6.01    AP                             
+ 81SES B EAV=586.8 13                                                           
  81SE  G 1842.1    2 0.35    5                                                  
  81SE  G 1864.5    2 0.57    6                                                  
  81SE  G 2332.3    2 0.33    5                                                  
- 81SE  L  2569.90  131/2-,3/2-,5/2-                                             
- 81SE  B                 0.61 5              5.32AP                             
- 81SES B EAV=482.1 22                                                           
+ 81SE  L 2569.86   13(1/2-,3/2-,5/2-)                                           
+ 81SE  B                 0.61AP          5.33    AP                             
+ 81SES B EAV=481.5 12                                                           
  81SE  G 2079.3    2 0.34    5                                                  
  81SE  G 2102.2    2 1.83    20                                                 
  81SE  G 2569.5    2 0.86    10                                                 
- 81SE  L  2659.65  205/2-                                                       
- 81SE  B              0.154  18              5.80AP                             
- 81SES B EAV=442.9 22                                                           
+ 81SE  L  2659.65  20 (5/2)-                                                    
+ 81SE  B              0.154  AP          5.81    AP                             
+ 81SES B EAV=442.3 12                                                           
  81SE  G 2659.6    2 0.77    9                                                  
- 81SE  L  2769.65  17 (5/2)-                                                    
- 81SE  B                 0.33 3              5.31AP                             
- 81SES B EAV=395.4 22                                                           
+ 81SE  L 2769.61   19 (5/2-)                                                    
+ 81SE  B               0.33  AP          5.32    AP                             
+ 81SES B EAV=394.9 12                                                           
  81SE  G 2145.8    2 0.28    5                                                  
  81SE  G 2301.8    2 1.37    14                                                 
- 81SE  L  2935.17  17(5/2)-                                                     
- 81SE  B              0.46    4              4.89AP                             
- 81SES B EAV=325.5 21                                                           
+ 81SE  L 2935.12   18(5/2)-                                                     
+ 81SE  B              0.46   AP          4.90    AP                             
+ 81SES B EAV=325.0 12                                                           
  81SE  G 756.0     2 0.86    10                                                 
  81SE  G 1882.0    2 0.04    LT                                                 
  81SE  G 2832.4    2 1.42    15                                                 
- 81SE  L  2965.06  20(5/2)-                                                     
- 81SE  B              0.210  24              5.18AP                             
- 81SES B EAV=313.0 21                                                           
+ 81SE  L 2965.01   21(5/2-)                                                     
+ 81SE  B              0.21   AP          5.19    AP                             
+ 81SES B EAV=312.6 12                                                           
  81SE  G 1661.8    2 0.66    10                                                 
  81SE  G 2340.8    2 0.39    6                                                  
- 81SE  L   3222.7  16(5/2)-                                                 H  ?
- 81SE  B              0.13   LT              4.8 GT                            ?
- 81SES B EAV=209.4 21                                                           
+ 81SE  L   3222.6  15(5/2)-                                                 H  ?
+ 81SE  B              0.13   LT          4.9     GT                            ?
+ 81SES B EAV=209.2 12                                                           
  81SE  G 2733.3    2 0.48    7                                              F  ?
  81SE  G 3118.2    2 0.18    5                                              F  ?
                                                                                 
- 81SE    81SE IT DECAY (57.28 M)       1971NA18                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  Others: 1949Be59, 1952Ru10, 1955Dr43, 1968Ra35, 1969Zo06,              
- 81SE2c  1971Do09, 1972De43, 1974Ch11, 1975Kr08.                                
+ 81SE    81SE IT DECAY (57.28 M)       1971NA18,2015KR02         25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  Others: 1949Be59, 1952Ru10, 1955Dr43, 1967Ra08, 1968Ra35, 1969Ba34,    
+ 81SE2c  1969Zo06, 1971Do09, 1972De43, 1974Ch11, 1975Kr08, 1977Kr18, 2015Kr02.  
  81SE cG E         Weighted average of 103.1 {I1} (1969Zo06), 103.0 {I2}        
  81SE2cG (1971Do09), 102.89 {I10} (1971Ra07), 103.0 {I2} (1974Ch11), 102.9 {I2} 
- 81SE3cG (1975Kr08), 103.3 {I2} (1967Pr06).                                     
+ 81SE3cG (1975Kr08), 103.3 {I2} (1967Pr06), 103.7 {I5} (1969Ba34), 102.7 {I5}   
+ 81SE2cG (1967Ra08), 102.966 {I10} (2015Kr02). Other: 102.02 {I7} (1977Kr18).   
  81SE cG M         From |a(K)exp, |a(L)exp (1971Na18).                          
- 81SE cG MR(A)     From |a(K)exp (1971Na18), abs(|d)=0.178 {I15}; however, this 
- 81SE2cG exceeds RUL. Evaluator assumes |a(K)exp datum is too large and adopts  
- 81SE3cG |d<0.0057 based on B(M4)(W.u.)<30. |a(L)exp from 1971Na18 gives        
- 81SE4cG abs(|d)=0.15 {I+6-10}.                                                 
+ 81SE cG MR(A)     From Adopted Gammas. From |a(K)exp=7.1 {I3} and |a(L)exp=1.6 
+ 81SE2cG {I3} (1971Na18) using BriccMixing code abs(|d)=0.171 {I1} was deduced; 
+ 81SE3cG however, this exceeds RUL. Evaluator assumes |a(exp) data are too large
+ 81SE4cG and adopts |d<0.0056 based on RUL for B(M4)(W.u.)<30.                  
  81SE cL E         From E|g.                                                    
  81SE cL J,T       From Adopted Levels.                                         
- 81SE  P   103.00   6 7/2+             57.28 M   2                              
- 81SE  N 0.128     3           0.99949 14                                       
- 81SE cN NR,BR     I|g normalization is from I(|g+ce)(103)=100. Branching is    
- 81SE2cN from (I(|g+ce)(IT) + |S(I(|g+ce) to {+81}Br g.s.))=100%, assuming      
- 81SE3cN |a(103|g)=6.79 and |a(260|g)=0.0456, and using                         
- 81SE4cN I(260|g, {+81}Br)/I(103|g, {+81}Se)=0.0038 {I10}, the weighted average 
- 81SE5cN of 0.0033 {I3} (1971Do09) and 0.0059 {I6} (1969Zo06). This leads       
- 81SE6cN to %|b{+-}=0.051 {I14}.                                                
- 81SE PN                                                                     3  
- 81SE  L        0    1/2-              18.45 M   12                             
- 81SE  L   103.01   67/2+              57.28 M   2                           M  
- 81SE  G 103.01    6 100       E3(+M4)   0.0057  LT    6.79                 A   
+ 81SE  P   102.968 10 7/2+             57.28 M   2                              
+ 81SE  N 0.1281    16          0.99913 15                                       
+ 81SE cN NR,BR     I|g normalization is from I(|g+ce)(102.968)=100 |*           
+ 81SE2cN (99.913 {I15}). Branching is from (I(|g+ce)(IT) + |SI(|g+ce) to        
+ 81SE3cN {+81}Br g.s.)=100%.                                                    
+ 81SE PN 0.1281    16                                                        3  
+ 81SE  L        0    1/2-              18.5 M    1                              
+ 81SE  L   102.968 107/2+              57.28 M   2                           M  
+ 81SE  G 102.968   10 100      E3(+M4)   0.0056  LT    6.80   10            A   
+ 81SE cG RI        100 {I2} in 2015Kr02                                         
  81SE3 G EKC=7.1 3$ELC=1.6 3                                                    
- 81SES G KC=5.29 8$LC=1.283 19$MC=0.200 3$NC+=0.01346 20                        
- 81SES G NC=0.01346 20                                                          
+ 81SES G  KC=5.30 7$LC=1.286 18$MC=0.2006 28                                    
+ 81SES G  NC=0.01349 19                                                         
  81SE cG           |a(K)exp, |a(L)exp: from simultaneous measurement of |g and  
  81SE2cG electron spectra, respectively, with Ge(Li) detector and Si(Li)        
  81SE3cG spectrometer; system calibrated against {+141}Ce(145 keV),             
@@ -548,24 +639,24 @@
  81SE7cG |a(K)exp/|a(L+...)exp=3.9 (1949Be59), 4.0 (1955Dr43);                  
  81SExcG |a(K)exp/|a(L)exp=3.0 (1952Ru10).                                      
                                                                                 
- 81SE    80SE(N,G) E=THERMAL           1971RA07                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  Other measurements:                                                    
- 81SE#c  2007ChZX 'Budapest' data: natural target; E|g                          
- 81SE2c  and elemental cross sections measured for 13 known secondary and 1     
- 81SE3c  known primary |g, E|g alone for several additional secondary           
- 81SE4c  transitions; same as 2003ChZS.                                         
- 81SE#c  1981En07: natural target, three primary |g-rays reported.              
- 81SE#c  1970Ba54: 95.7% {+80}Se target, four primary and three secondary       
- 81SE6c  |g-rays reported.                                                      
- 81SE c  |s{-n}=0.58 {I4} (2006MuZX; consistent with more recent measurement by 
- 81SE2c  2008Na01)). Abundance({+80}Se)=49.6% {I4}.                             
+ 81SE    80SE(N,G) E=THERMAL           1971RA07                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
  81SE c  1971Ra07: natural and 93.65% {+80}Se targets.                          
  81SE2c  Ge(Li)-NaI pair spectrometer, FWHM=2.45 keV for E|g|>2.5               
  81SE3c  MeV. Ge(Li) detectors for E|g=0-2.5 MeV, FWHM=1.05 keV at 122 keV      
  81SE4c  and FWHM=2.4 keV at 1.33 MeV. Measured E|g, I|g, |g|g (40-ns timing    
  81SE5c  resolution).                                                           
- 81SE c  S(n)=6101.1 {I6} measured by 1981En07 cf. 6700.9 {I4} from 2003Au03.   
+ 81SE c  Other measurements:                                                    
+ 81SE#c  2007ChZX 'Budapest' data: natural target; E|g                          
+ 81SE2c  and elemental cross sections measured for 13 known secondary and 1     
+ 81SE3c  known primary |g, E|g alone for several additional secondary           
+ 81SE4c  transitions; same as 2003ChZS.                                         
+ 81SE#c  1981En07: natural target, reported three primary |g-rays.              
+ 81SE#c  1970Ba54: 95.7% {+80}Se target, four primary and three secondary       
+ 81SE6c  |g-rays reported.                                                      
+ 81SE c  |s{-|g}=0.593 b {I46} {+81}Se{+m+g} (2018MuZY, 2008Na01)               
+ 81SE c  S(n)=6101.1 {I6} measured by 1981En07 cf. 6700.8 {I3} from 2021Wa16.   
  81SE cG           No capture state to g.s. transition was found (I|g<0.2%).    
  81SE cG           The relatively strong 521|g branch deexciting the 624 level  
  81SE2cG in {+81}As |b{+-} decay is not reported in (n,|g); however, it would   
@@ -575,13 +666,15 @@
  81SE2cG transitions listed in 2007ChZX, 'Budapest' data are not included       
  81SE3cG here because it is unclear whether these were actually observed or     
  81SE4cG merely expected (no I|g reported).                                     
+ 81SE cG E(A)      Uncertain |g-transition.                                     
+ 81SE cG E(E)      See comment on 3526 level concerning possible placement      
+ 81SE2cG of this |g.                                                            
  81SE cG RI        Photons per 100 captures in {+80}Se from 1971Ra07, except as 
  81SE2cG noted. Authors' uncertainties in relative I|g are shown;               
- 81SE3cG the additional uncertainty in absolute I|g                             
- 81SE4cG is |?10% for E|g|<2 MeV, 15% for E|g>2 MeV. Except for the 468|g and   
- 81SE5cG 4976|g, 'Budapest' data from 2007ChZX (which supersedes 2003ChZS) is in
- 81SE6cG poor agreement.                                                        
- 81SE cG E(A)      Uncertain |g-line.                                           
+ 81SE3cG the additional uncertainty in absolute I|g is |?10% for E|g|<2 MeV,    
+ 81SE4cG 15% for E|g>2 MeV noted in 1971Ra07 - the evaluator assigns 15% for    
+ 81SE5cG all. Except for the 468|g and 4976|g, 'Budapest' data from 2007ChZX    
+ 81SE5cG (which supersedes 2003ChZS) is in poor agreement.                      
  81SE cG RI(B)     I|g=6.2 {I5} for doublet. Assuming I(388|g)/I(491|g)=0.101   
  81SE2cG {I12} for 491 level branching (from |b{+-} decay), I|g=6.6 {I9} for    
  81SE3cG the 491 to g.s. component of 491|g in (n,|g), leaving I|g=-0.4 {I10}   
@@ -594,16 +687,13 @@
  81SE3cG 1407 to 468 transition in (n,|g), leaving I|g=-0.07 {I11} for 1828 to  
  81SE4cG 889 component. Evaluator, therefore assigns the entire doublet I|g to  
  81SE5cG the former transition and an upper limit of 0.04 to the latter.        
- 81SE cL E         From least-squares fit to E|g, excluding E|g for all         
+ 81SE cL E         From a least-squares fit to E|g, excluding E|g for all       
  81SE2cL multiply-placed lines.                                                 
  81SE cL J         From Adopted Levels.                                         
  81SE cL E(E)      1971Ra07 show no |g deexciting this level; however, the      
  81SE2cL unplaced 3056.5|g has plausible E|g and I|g for a 3526 to 468 level    
  81SE3cL transition.                                                            
- 81SE cG E(E)      See comment on 3526 level concerning possible placement      
- 81SE2cG of this |g.                                                            
- 81SE cL J(F),E(F)$E from S(n); least-squares fit of E|g gives 6701.1 {I5}.     
- 81SE2cL J|p based on s-wave thermal neutron capture by J|p=0+ target.          
+ 81SE cL J(F)$J|p based on s-wave thermal neutron capture by J|p=0+ target.     
  81SE cL T(G)      Since 468|g and 491|g are each coin with |g rays feeding the 
  81SE2cL 468 and 491 levels when the coin resolving time is 40 ns, T{-1/2} for  
  81SE3cL either level cannot be significantly greater than 40 ns.               
@@ -660,11 +750,11 @@
  81SE  G 102.89    101.11    8                                                  
  81SE  L   293.96  21 9/2+                                                      
  81SE  G 191.05    200.66    6                                                  
- 81SE  L   467.85  13 3/2-                                                  G   
+ 81SE  L   467.86  13 3/2-                                                  G   
  81SE  G 467.74    15 44      5                                              C  
  81SE cG           Other: E|g=467.77 {I4}, I|g=44 {I3} (2007ChZX, 'Budapest'    
  81SExcG data).                                                                 
- 81SE  L   491.24  25 (5/2)-                                                G   
+ 81SE  L   491.24  25 (5/2-)                                                G   
  81SE  G 388.4     3 0.67    5                                                  
  81SE  G 491.33    15 6.2     5                                             @C  
  81SEF G FLAG=B                                                                 
@@ -687,7 +777,7 @@
  81SE cG           Other: E|g=757.3 {I3}, I|g=3.0 {I8} (2007ChZX, 'Budapest'    
  81SExcG data).                                                                 
  81SE  G 949.65    251.25    15                                             &   
- 81SE  L  1232.85  24 1/2+                                                      
+ 81SE  L  1232.89  23 1/2+                                                      
  81SE  G 765.04    201.54    13                                              C  
  81SE cG           Other: E|g=765.48 {I9}, I|g=3.1 {I4} (2007ChZX, 'Budapest'   
  81SExcG data).                                                                 
@@ -714,13 +804,13 @@
  81SE  G 1210.8    100.7     4                                                  
  81SE  G 1599.5    5 0.35    4                                                  
  81SE  G 1702.2    100.33    11                                                 
- 81SE  L  1711.3    3 (1/2,3/2,5/2-)                                            
+ 81SE  L  1711.3    3 (5/2-,1/2-,3/2)                                           
  81SE  G 1087.2    4 0.24    6                                              &   
  81SE  G 1243.54   250.66    6                                               C  
  81SE  G 1711.0    6 0.55    8                                                  
- 81SE  L  1725.13  19 (3/2)+                                                    
+ 81SE  L  1725.11  19 (3/2)+                                                    
  81SE  G 491.33       0.6    LT                                             @  ?
- 81SEL G FL=1232.85                                                             
+ 81SEL G FL=1232.89                                                             
  81SEF G FLAG=B                                                                 
  81SE cG E         491.33 {I15} for doublet.                                    
  81SE cG           Other: E|g=491.16 {I9}, I|g=7.6 {I12} (2007ChZX, 'Budapest'  
@@ -777,6 +867,7 @@
  81SExcG data).                                                                 
  81SE  L   3525.7  11 1/2,3/2,5/2+                                          E   
  81SE  L   6701.1   4 1/2+                                                  F  S
+ 81SE cL E         from a least-squares fit. S(n)=6700.8 {I3} (2021Wa16)        
  81SE  G 3175.4    10 1.16   20                                                 
  81SE  G 3748.3    10 1.7     4                                                 
  81SE  G 4133.7    12 0.83   15                                                 
@@ -796,33 +887,104 @@
  81SE cG           Other I|g: 29 {I7} (1981En07), 21 (1970Ba54). However, |g is 
  81SE2cG absent in 2007ChZX.                                                    
                                                                                 
- 81SE    80SE(N,G) E=RES               1981EN07                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
+ 81SE    80SE(N,G) E=RES               1981EN07                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
  81SE c  E(n)=1.970 keV, Ge(Li) (FWHM=7 keV at 8.5 MeV), tof, natural target;   
  81SE2c  measured E|g, I|g.                                                     
+ 81SE cG E         From E|g(thermal capture, 1981En07) + E(res, c.m.).          
  81SE cG RI        Absolute intensities, calibrated against I|g from            
  81SE2cG the 27.1-eV resonance of {+74}Se (determined relative to I|g for       
  81SE3cG 4.91-eV resonance in {+197}Au). The uncertainties shown are            
  81SE4cG statistical; an additional 30% systematic uncertainty associated       
  81SE5cG with these data has not been included here.                            
  81SE cL E         From E(capture state) and E|g.                               
- 81SE cG E         From E|g(thermal capture, 1981En07) + E(res, c.m.).          
+ 81SE cL E(A)      From S(n)=6700.8 {I3} (2021Wa16) + E(res, c.m.).             
  81SE cL J         From Adopted Levels, except as noted.                        
- 81SE cL E(A)      From S(n)=6700.9 {I4} (2003Au03) + E(res, c.m.).             
  81SE  N 1.0                                                                    
  81SE PN                                                                    C   
  81SE2PN IG PER 100 N CAPTURES                                                  
  81SE  L        0     1/2-                                                      
- 81SE  L    467.8  12 3/2-                                                      
- 81SE  L   1724.9   6(3/2)+                                                     
- 81SE  L   6702.9   4(3/2+)                                                 A   
+ 81SE  L    467.9  11 3/2-                                                      
+ 81SE  L   1724.9   5(3/2)+                                                     
+ 81SE  L   6702.8   3(3/2+)                                                 A   
+ 81SE cL           E{-res}=1.97 keV (1970 eV in 1981En07)                       
  81SE cL J         from 1981En07.                                               
- 81SE  G 4977.8    4  4.4     3                                                 
- 81SE  G 6234.8    11 37.2   24                                                 
+ 81SE  G 4977.9    4  4.4     3                                                 
+ 81SE  G 6234.9    11 37.2   24                                                 
                                                                                 
- 81SE    80SE(POL D,P), (D,P)          1978MO12                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  Other measurements: 1968Li14 (E(d)=6.5 MeV), 1965Li08, 1960Ca16.       
+ 81SE    82SE(P,D)                     1979BA61                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  No significant change compared to the previous evaluation by           
+ 81SE2c  c.m. Baglin (2008Ba34).                                                
+ 81SE c  E=33 MeV, 97% {+82}Se target, surface-barrier detector telescopes,     
+ 81SE2c  FWHM|?40 keV, |q(lab)=15|' to |?65|'.                                  
+ 81SE cL E         |DE=10 keV for strong states, 25 keV for weaker states at    
+ 81SE2cL high excitation (1979Ba61). Evaluator assumes |DE=25 keV when          
+ 81SE3cL E from this reaction is utilized in Adopted Levels.                    
+ 81SE cL L,S       From ratio of |s(|q) to |s(DWBA),                            
+ 81SE2cL assuming normalization factor of 2.29. f{-5/2}, g{-9/2}                
+ 81SE3cL orbitals assumed for L=3, 4 transfer, respectively.                    
+ 81SE  L 0                                             1        0.57            
+ 81SE  L 100                                           (4)      0.08            
+ 81SE  L 294                                           4        2.42            
+ 81SE  L 470                                           (1)      0.26            
+ 81SE  L 491                                           (3)      0.75            
+ 81SE  L 624                                           3        1.02            
+ 81SE  L 782                                           4        0.06            
+ 81SE  L 1056                                          2        0.09            
+ 81SE  L 1109                                          2        0.02            
+ 81SE  L 1310                                          2        0.02            
+ 81SE  L 1417                                          1        0.97            
+ 81SE  L 1628                                          1        0.02            
+ 81SE  L 1753                                          2        0.07            
+ 81SE  L 1812                                          4        0.46            
+ 81SE  L 2056                                          1        0.07            
+ 81SE  L 2150                                          1        0.32            
+ 81SE  L 2199                                          2        0.02            
+ 81SE  L 2282                                          1        0.04            
+ 81SE  L 2325                                          (2+4)    .03,.05         
+ 81SE  L 2475                                                                   
+ 81SE  L 2531                                          4        0.15            
+ 81SE  L 2603                                          1        0.13            
+ 81SE  L 2656                                          3        0.20            
+ 81SE  L 2763                                          (2+3)    .012,.03        
+ 81SE  L 2893                                          (3+4)    .1,.06          
+ 81SE  L 2985                                          (3+4)    .09,.07         
+ 81SE  L 3087                                          (2)      0.07            
+ 81SE  L 3150                                          (1+3)    .02,.03         
+ 81SE  L 3257                                                                   
+ 81SE  L 3349                                          1        0.11            
+                                                                                
+ 81SE    82SE(D,T)                     1965LI08                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  E=15 MeV, 74.7% {+82}Se target, magnetic spectrograph with photographic
+ 81SE2c  plates, FWHM|?40 keV.                                                  
+ 81SE cL E         |DE not stated by authors.                                   
+ 81SE  L 0                                                                      
+ 81SE cL           |s(25|')=1.53 mb/sr (1965Li08)                               
+ 81SE  L 290                                                                    
+ 81SE cL           |s(25|')=1.06 mb/sr (1965Li08)                               
+ 81SE  L 480                                                                    
+ 81SE cL           |s(25|')=1.21 mb/sr (1965Li08)                               
+ 81SE  L 630                                                                    
+ 81SE cL           |s(25|')=0.75 mb/sr (1965Li08)                               
+ 81SE  L 1060                                                                   
+ 81SE cL           |s(25|')=0.59 mb/sr (1965Li08)                               
+ 81SE  L 1320                                                                   
+ 81SE cL           |s(25|')=0.38 mb/sr (1965Li08)                               
+ 81SE  L 1420                                                                   
+ 81SE cL           |s(25|')=1.63 mb/sr (1965Li08)                               
+                                                                                
+ 81SE    80SE(POL D,P),(D,P)           1978MO12                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  Other measurements: 1968Li14 (E(d)=6.5 MeV), 1965Li08, 1967Co21,       
+ 81SE2c  1960Ca16.                                                              
+ 81SE c  No significant change compared to the previous evaluation by           
+ 81SE2c  c.m. Baglin (2008Ba34).                                                
  81SE c  1978Mo12: E(pol d)=12.5 MeV, 99.45% {+80}Se target, magnetic           
  81SE2c  spectrograph with nuclear emulsions (FWHM=22 keV) or Si(Li) (FWHM=35   
  81SE3c  keV), |q(c.m.)|?15|'-110|'; measured |s(|q) and vector                 
@@ -834,12 +996,6 @@
  81SE2cL Uncertainties were not stated by the authors, but E deviates from      
  81SE3cL adopted values by |<6 keV (except for the 635 level whose energy is    
  81SE4cL 11 keV high) for levels with E|<2500.                                  
- 81SE cL L         From DWBA analysis of |s(|q) (1978Mo12).                     
- 81SE cL J         From DWBA analysis of angular distribution and vector        
- 81SE2cL analyzing power (1978Mo12).                                            
- 81SE cL S         (2J{-f}+1)S from DWBA analysis of |s(|q); agreement          
- 81SE2cL between 1965Li08 and 1978Mo12 is excellent.                            
- 81SE CL S$LABEL=(2JF+1)^S                                                      
  81SE cL E(A)      From 1965Li08; absent in both 1978Mo12 and 1960Ca16 and,     
  81SE2cL consequently, shown as doubtful here. Statistics are extremely poor    
  81SE3cL for 900 and 2260 levels, so these levels are not adopted. |DE is       
@@ -849,23 +1005,36 @@
  81SE2cL reported by 1978Mo12. |DE not stated by authors but, in general,       
  81SE3cL energies from 1960Ca16 deviate from adopted values based on E|g data   
  81SE4cL by |<3 keV for E|<2000, and by 3 to 11 keV for E>2000.                 
- 81SE cL L(D),S(D)$From 1965Li08. d{-5/2} and g{-9/2} orbitals assumed for      
- 81SE2cL L=2 and L=4 transfer, respectively.                                    
+ 81SE cL J         From DWBA analysis of angular distribution and vector        
+ 81SE2cL analyzing power (1978Mo12).                                            
  81SE cL J(F)      Adopted value is (5/2)+; L(d,p) disagrees with L(p,d)=4      
  81SE2cL unless one assumes that a different level is excited at this energy in 
  81SE3cL (p,d).                                                                 
+ 81SE cL L         From DWBA analysis of |s(|q) (1978Mo12).                     
+ 81SE cL L(D),S(D)$From 1965Li08. d{-5/2} and g{-9/2} orbitals assumed for      
+ 81SE2cL L=2 and L=4 transfer, respectively.                                    
+ 81SE CL S         LABEL=(2J{-f}+1)S                                            
+ 81SE cL S         (2J{-f}+1)S from DWBA analysis of |s(|q); agreement          
+ 81SE2cL between 1965Li08 and 1978Mo12 is excellent.                            
  81SE  L 0           1/2-                              1        0.62            
+ 81SE cL           |s(25|')=0.76 mb/sr (1965Li08)                               
  81SE  L 103                                           4        0.25        B   
  81SEF L FLAG=D                                                                 
  81SE  L 294         9/2+                              4        2.80            
+ 81SE cL           |s(25|')=0.42 mb/sr (1965Li08)                               
  81SE  L 468         3/2-                              1        0.18            
+ 81SE cL           |s(25|')=0.41 mb/sr (1965Li08)                               
  81SE  L 635         5/2-                              3        0.34            
+ 81SE cL           |s(25|')=0.24 mb/sr (1965Li08)                               
  81SE  L 900                                           (0)      0.039       A  ?
  81SEF L FLAG=D                                                                 
  81SE  L 1053        5/2+                              2        1.17            
+ 81SE cL           |s(25|')=4.30 mb/sr (1965Li08)                               
  81SE  L 1234        1/2+                              0        0.90            
  81SE  L 1303        5/2+                              2        1.99            
+ 81SE cL           |s(25|')=6.40 mb/sr (1965Li08)                               
  81SE  L 1408        3/2-                              1        0.26            
+ 81SE cL           |s(25|')=0.57 mb/sr (1965Li08)                               
  81SE  L 1700        3/2+                              2        0.27            
  81SE  L 1828        3/2+                              2        0.47            
  81SE  L 2036                                                                   
@@ -917,57 +1086,47 @@
  81SE  L 5180                                                               A  ?
  81SE  L 5330                                                               A  ?
                                                                                 
- 81SE    82SE(P,D)                     1979BA61                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  E=33 MeV, 97% {+82}Se target, surface-barrier detector telescopes,     
- 81SE2c  FWHM|?40 keV, |q(lab)=15|' to |?65|'.                                  
- 81SE cL E         |DE=10 keV for strong states, 25 keV for weaker states at    
- 81SE2cL high excitation (1979Ba61). Evaluator assumes |DE=25 keV when          
- 81SE3cL E from this reaction is utilized in Adopted Levels.                    
- 81SE cL L,S       From ratio of |s(|q) to |s(DWBA),                            
- 81SE2cL assuming normalization factor of 2.29. f{-5/2}, g{-9/2}                
- 81SE3cL orbitals assumed for L=3, 4 transfer, respectively.                    
- 81SE  L 0                                             1        0.57            
- 81SE  L 100                                           (4)      0.08            
- 81SE  L 294                                           4        2.42            
- 81SE  L 470                                           (1)      0.26            
- 81SE  L 491                                           (3)      0.75            
- 81SE  L 624                                           3        1.02            
- 81SE  L 782                                           4        0.06            
- 81SE  L 1056                                          2        0.09            
- 81SE  L 1109                                          2        0.02            
- 81SE  L 1310                                          2        0.02            
- 81SE  L 1417                                          1        0.97            
- 81SE  L 1628                                          1        0.02            
- 81SE  L 1753                                          2        0.07            
- 81SE  L 1812                                          4        0.46            
- 81SE  L 2056                                          1        0.07            
- 81SE  L 2150                                          1        0.32            
- 81SE  L 2199                                          2        0.02            
- 81SE  L 2282                                          1        0.04            
- 81SE  L 2325                                          (2+4)    .03,.05         
- 81SE  L 2475                                                                   
- 81SE  L 2531                                          4        0.15            
- 81SE  L 2603                                          1        0.13            
- 81SE  L 2656                                          3        0.20            
- 81SE  L 2763                                          (2+3)    .012,.03        
- 81SE  L 2893                                          (3+4)    .1,.06          
- 81SE  L 2985                                          (3+4)    .09,.07         
- 81SE  L 3087                                          (2)      0.07            
- 81SE  L 3150                                          (1+3)    .02,.03         
- 81SE  L 3257                                                                   
- 81SE  L 3349                                          1        0.11            
-                                                                                
- 81SE    82SE(D,T)                     1965LI08                  08NDS    200810
- 81SE  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 109, 2257 (2008)$CUT=15-Aug-2008$  
- 81SE c  E=15 MeV, 74.7% {+82}Se target, magnetic spectrograph with photographic
- 81SE2c  plates, FWHM|?40 keV.                                                  
- 81SE cL E         |DE not stated by authors.                                   
- 81SE  L 0                                                                      
- 81SE  L 290                                                                    
- 81SE  L 480                                                                    
- 81SE  L 630                                                                    
- 81SE  L 1060                                                                   
- 81SE  L 1320                                                                   
- 81SE  L 1420                                                                   
+ 81SE    208PB(18O,XG)                 2009PO04                  25NDS    202501
+ 81SE  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 199, 271 (2025)$            
+ 81SE2 H CUT=1-Sep-2024$                                                        
+ 81SE c  Adapted/Edited the XUNDL dataset compiled by B. Singh (McMaster):      
+ 81SE2c  Feb 20, 2009.                                                          
+ 81SE c  E=85 MeV beam provided by the Vivitron accelerator at Strasbourg.      
+ 81SE2c  Measured E|g, I|g, |g|g, |g|g(|q) using Euroball IV array spectrometer 
+ 81SE3c  of 15 Cluster Ge detectors, 26 Clovers and 30 tapered single-crystals, 
+ 81SE4c  Cluster detector consists of seven closely packed large volume         
+ 81SE5c  Ge crystals and each Clover detector consists of four smaller Ge       
+ 81SE6c  crystals. Comparisons with shell-model calculations.                   
+ 81SE cG E(X)      Assumed to be of M1 (dipole) transition (by authors), based  
+ 81SE2cG on the 1079|g crossover transition.                                    
+ 81SE cL E$From E|g's                                                           
+ 81SE cL J$Based on the assumption (by authors) that in yrast decays spin values
+ 81SE2cL increase with excitation energy. Other assumptions/observations (|g    
+ 81SE3cL transition multipolarity) are listed in footnote, as mentioned in the  
+ 81SE4cL text.                                                                  
+ 81SE cL J(B),T$From Adopted Levels                                             
+ 81SE CL BAND(A)$Yrast sequence                                                 
+ 81SE PN                                                                     5  
+ 81SE  L 0.0           1/2-             18.5 M   1                          B   
+ 81SE  L 103.01     6  7/2+             57.28 M  2                          AM  
+ 81SE2 L FLAG=B                                                                 
+ 81SE2 L %IT=99.913                                                             
+ 81SE cL $%IT from adopted dataset                                              
+ 81SE  G 102.968   10                                                           
+ 81SE cG E$ from Adopted Gammas                                                 
+ 81SE  L 293.6     2   9/2+                                                 A   
+ 81SE  G 190.6     2  100    10                                                 
+ 81SE  L 1058.4     4  (11/2+)                                              A   
+ 81SE  G  764.7    3  30     5                                              X   
+ 81SE  L 1372.5     3  (13/2+)                                              A   
+ 81SE  G 313.9     3  26     5                                              X   
+ 81SE  G 1078.9    2  70     7                                                  
+ 81SE  L 2690.7     4  (15/2+,17/2+)                                        A   
+ 81SE  G 1318.2    3  38     5                                                  
+ 81SE  L 2831.6     5  (17/2-)                                                  
+ 81SE cL J         negative parity assigned by the authors based on             
+ 81SE2cL non-observation of a transition to (13/2+) state at 1372.              
+ 81SE  G 140.9     2  26     7                                                  
+ 81SE  L 3800.5     6                                                           
+ 81SE  G 968.9     4  11     3                                                  
                                                                                 
