@@ -155,8 +155,10 @@
 196PB3cL 127 ns {I38} from B(E3)=5000 {I150} (1986Va03).                        
 196PB2 L MOMM1=0.490 15 (1985St16,1989Ra17)                                     
 196PB cL MOMM1     g=+0.098 {I3} (1985St16) from DPAD if T{-1/2}=185 ns {I20}.  
-196PB2 L BE1=1.16E-7 9 (1986Va03)  $ BE1=1.15E-7 (1973Pa03)                     
-196PB3 L BE3=5.0E-3 15 (1986Va03)   $ BE3=3.60E-3 70 (1986Pa18)                 
+196PB2 L BE1=1.16E-7 9 (1986Va03)                                               
+196PB cL BE1$other: 1.15|*10{+-7} (1973Pa03)                                    
+196PB3 L BE3=5.0E-3 15 (1986Va03)                                               
+196PB cL BE3$other: 3.60|*10{+-3} {I70} (1986Pa18)                              
 196PB  G 59.23     9 100     10E1                      0.375                    
 196PB cG M         from |a(exp)=0.53 {I15}, (L1+L2)/L3=2.0 {I4} (1986Pa18).     
 196PB cG ECC       From the intensity balance.                                  
@@ -258,10 +260,11 @@
 196PB2cL 50                                                                     
 196PBxcL ns 5 from B(E2)=8.3|*10{+-3} (1986Pa18), |DT{-1/2} estimated by        
 196PBxcL evaluator.                                                             
-196PB2 L BE2=7.4E-3 7 (1986Va03)  $ BE2=8.3E-3 (1986Pa18)  $                    
-196PBx L  BE2=5.91E-3 (1973Pa03)                                                
+196PB2 L BE2=7.4E-3 7 (1986Va03)                                                
 196PB2 L MOMM1=-0.33 9 (2004Vy01)                                               
 196PB cL MOMM1     From g=-0.037 {I10} by TDPAD (2004Vy01)                      
+196PB cL BE2$others: B(E2)=8.3|*10{+-3} (1986Pa18), B(E2)=5.91|*10{+-3}         
+196PBxcL (1973Pa03)                                                             
 196PB  G 138.41    7 100       E2                      1.67                     
 196PBS G KC=0.366 6$LC=0.971 14$MC=0.256 4$NC+=0.0766 11                        
 196PB cG M         from |a(L)exp=1.2 {I1}, |a(M)exp=0.28 {I3} (1987Va09),       
@@ -348,13 +351,14 @@
 196PB2cL (1983St15), and 273 ns {I6} (1989Su12). Other: 295 ns {I30} (1973Pa03),
 196PB3cL 238 ns {I62} (2003Gl05), 223 ns {I40} (2004Gl04).                      
 196PB cL           Neutron two-quasiparticle state.                             
-196PB2 L BE2=4.00E-3 9 (1989Su12)  $ BE2=4.095E-3 150 (1986Pa16)                
-196PB3 L BE2=3.9E-3 4 (1986Va03)   $ BE2=2.76E-3 (1973Pa03)                     
+196PB2 L BE2=4.00E-3 9 (1989Su12)                                               
 196PB2 L MOMM1=-1.920 18 (1983St15,1989Ra17)                                    
 196PB cL MOMM1     From g=-0.1600 {I15} from |g(|q,H,t) and TDPAD in 1983St15.  
 196PB2cL Other: g=-0.157 {I7} (1977Ro15).                                       
 196PB2 L MOME2=0.65 5 (1981Zy02,1989Ra17)                                       
 196PB cL MOME2     From TDPAD (1981Zy02).                                       
+196PB cL BE2$others: B(E2)=4.095|*10{+-3} {I150} (1986Pa16), 3.9|*10{+-3} {i4}  
+196PB2cL (1986Va03) B(E2)=2.76|*10{+-3} (1973Pa03)                              
 196PB  G 47.7      5 100       (E2)                        206                  
 196PBS G LC=151 9$MC=39.6 22$NC+=11.8 7                                         
 196PB cG CC        from 1989Su12. Other: 200.6 from 1986Pa16.                   
@@ -2329,7 +2333,7 @@
 196PBS E EAV=2391 13$CK=0.310 3$CL=0.0552 6$CM+=0.01791 17                      
 196PB  G 1049.4    2 54.3    19E2                      0.00608               C  
 196PBS G KC=0.00486 7$LC=0.000927 13$MC=0.000220 3$NC+=6.78E-5 10               
-196PB cG DRI       From 665.4|g of 3042 level (evaluators).                     
+196PB cG RI$Uncertainty from 665.4|g of 3042 level (evaluators).                
 196PB3 G ELC=0.00093 9   $ EMC=0.0004 1   $                                     
 196PB  L  1142.92  190+                                                         
 196PB cL J         1143|g is E0; t, coincidence with Pb K| x ray                
@@ -2919,8 +2923,10 @@
 196PB2 L FLAG=P                                                                 
 196PB cL J$ E3 |g to 2+,1049                                                    
 196PB cL           Neutron two-quasiparticle state.                             
-196PB2 L BE1=1.16E-7 9 (1986Va03)  $ BE1=1.15E-7 (1973Pa03)                     
-196PB3 L BE3=5.0E-3 15 (1986Va03)   $ BE3=3.60E-3 70 (1986Pa18)                 
+196PB2 L BE1=1.16E-7 9 (1986Va03)                                               
+196PB cL $ B(E1)=1.15|*10{+-7} (1973Pa03)                                       
+196PB3 L BE3=5.0E-3 15 (1986Va03)                                               
+196PB cL $ B(E3)=3.60|*10{+-3} {I70} (1986Pa18)                                 
 196PB cL T         from |g|g(t) (1986Pa16,1973Pa03).                            
 196PB  G 59.23     9 47      11E1                      0.375                    
 196PB3 G FLAG=Ww                                                                
@@ -2949,8 +2955,8 @@
 196PB2 L FLAG=P                                                                 
 196PB cL J$ E2 |g to 7-,2169                                                    
 196PB cL           Neutron two-quasiparticle state.                             
-196PB2 L BE2=7.4E-3 7 (1986Va03)  $ BE2=8.3E-3 (1986Pa18)  $                    
-196PBx L  BE2=5.91E-3 (1973Pa03)                                                
+196PB2 L BE2=7.4E-3 7 (1986Va03)                                                
+196PB cL$$ B(E2)=8.3|*10{+-3} (1986Pa18), B(E2)=5.91|*10{+-3} (1973Pa03)        
 196PB cL T         from |g|g(t) (1973Pa03).                                     
 196PB  G 138.41    7 16.9    1 E2                      1.670                    
 196PB3 G FLAG=Ww                                                                
@@ -3003,8 +3009,9 @@
 196PB  L 2694.6     312+               269 NS    5                              
 196PB cL J$ (E2) |g to 10+,2645                                                 
 196PB cL           Neutron two-quasiparticle state.                             
-196PB2 L BE2=4.00E-3 9 (1989Su12)  $ BE2=4.095E-3 150 (1986Pa16)                
-196PB3 L BE2=3.9E-3 4 (1986Va03)   $ BE2=2.76E-3 (1973Pa03)                     
+196PB2 L BE2=4.00E-3 9 (1989Su12)                                               
+196PB cL $B(E2)=4.095|*10{+-3} {I150} (1986Pa16), B(E2)=3.9|*10{+-3} {I4}       
+196PB2cL (1986Va03) B(E2)=2.76|*10{+-3} (1973Pa03)                              
 196PB cL T         from |g(|q,H,t) (1977Ro15). Others: T{-1/2}=295 ns {I30}     
 196PB2cL (1973Pa03); T{-1/2}=269 ns {I10} (1983St15); T{-1/2}=273 ns {I6}       
 196PBxcL (1989Su12).                                                            
