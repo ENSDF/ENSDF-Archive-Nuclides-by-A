@@ -1,98 +1,37 @@
-248      COMMENTS                                                14NDS    201411
-248    H TYP=FUL$AUT=M. J. MARTIN$CIT=NDS 122, 377 (2014)$CUT=1-Sep-2014$       
-248   c  AUTH$M. J. MARTIN                                                      
-248   c  INST$Oak Ridge National Laboratory                                     
-248  #c       Oak Ridge, Tennessee 37831-6371 USA                               
-248   c  ABST$Detailed level schemes, decay schemes, and the experimental data  
-248  2c  on which they are based are presented for all nuclei with mass number  
-248  3c  A=248. The experimental reaction and decay data are evaluated;         
-248  4c  inconsistencies and discrepancies are noted; and adopted values are    
-248  5c  given for various level properties (including spin and parity,         
-248  6c  halflife, and configuration), |g properties (including energy,         
-248  7c  intensity, and multipole character) and |a properties (including       
-248  8c  energy, intensity, and hindrance factor). This evaluation replaces the 
-248  9c  A=248 evaluation published by A. Akovali in Nuclear Data Sheets 87,    
-248  Ac  249 (1999).                                                            
-248   c  CUT$All data received by September 2014 have been included.            
-248   C  CIT$NDS 122, 377 (2014)                                                
-248   c  FUND$Research sponsored by the Office of Nuclear Physics, Office of    
+248      COMMENTS                                                25NDS    202507
+248    H TYP=FUL$AUT=C.D. Nesaraja$CIT=NDS 204, 374 (2025)$CUT=30-Jun-2024$     
+248   c  TITL$NUCLEAR DATA SHEETS FOR A=248                                     
+248   c  AUTH$C.D. Nesaraja                                                     
+248   C  CIT$NDS 204, 374 (2025)                                                
+248   c  INST$Physics Division,                                                 
+248  #c       Oak Ridge National Laboratory,                                    
+248  #c       Oak Ridge, Tennessee 37831-6354, USA                              
+248   c  ABST$Available information pertaining to the nuclear structure of      
+248  2c  ground and excited states for all known nuclei with mass numbers A=248 
+248  3c  has been compiled and evaluated. The adopted level and decay schemes,  
+248  4c  as well as the detailed nuclear properties and configuration           
+248  5c  assignments based on experimental data, are presented for these        
+248  6c  nuclides. When there are insufficient data, expected values from       
+248  8c  systematics of nuclear properties and/or theoretical calculations are  
+248  9c  utilized. Unexpected or discrepant experimental results are also       
+248  ac  noted.  This work supersedes the 2014 evaluation by M.J. Martin        
+248  bc  (2014Ma86).                                                            
+248   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+248  2c  is carried out through a suite of computer codes available at          
+248  3c  IAEA-Nuclear Data Section web page. The direct feedings to excited     
+248  4c  states in |b{+-} and |e decays have generally been computed from       
+248  5c  I(|g+ce) intensity balances at each level; the associated log {Ift}    
+248  6c  values are calculated using the BetaShape code.  Theoretical total     
+248  7c  conversion coefficients are calculated using the BrIcc code (2008Ki07) 
+248  8c  for the "Frozen-orbitals" option. The AlphaHF code has been used to    
+248  9c  calculate hindrance factors and nuclear radius parameters for alpha    
+248  ac  decay                                                                  
+248   c  CUT$All literature available up to June 30, 2024 have been considered. 
+248  2c  The NSR database (2014Pr09) (www.nndc.bnl.gov/nsr/) is the primary     
+248  3c  source for the bibliography.                                           
+248   c  ACKN$The use of the XUNDL database has greatly helped to reduce the    
+248  2c  evaluation time. The evaluator is appreciative of the reviewer's       
+248  3c  insightful comments offered in the review of this manuscript.          
+248   c  FUND$Research sponsored by Office of Nuclear Physics, Office of        
 248  xc  Science, US Department of Energy under contract DE-AC05-00OR22725.     
-                                                                                
-248      REFERENCES                                              14NDS    201411
-248    R 1955AS42 JOUR PHRVA 100 137                                            
-248    R 1956CH67 JOUR PHRVA 104 1314                                           
-248    R 1956CH77 REPT UCRL-3322                                                
-248    R 1956FR07 JOUR PHRVA 102 585                                            
-248    R 1956HO54 JOUR PHRVA 103 1590                                           
-248    R 1956HU27 JOUR PHRVA 102 182                                            
-248    R 1958AS64 REPT UCRL-8369,P27,Asaro                                      
-248    R 1963BJ03 JOUR PHRVA 130 2000                                           
-248    R 1963LE17 REPT UCRL-11028                                               
-248    R 1964AS10 PC F Asaro,quoted by 1967LE24 1967                            
-248    R 1964HA14 JOUR PHRVA 134 A24                                            
-248    R 1965MC11 THESIS W C McHarris,Univ California,UCRL-1178                 
-248    R 1965MI08 JOUR NUPHA 71 299                                             
-248    R 1966AK01 JOUR AENGA 21 243                                             
-248    R 1967CH17 JOUR PYLBB 25B 331                                            
-248    R 1967GH01 JOUR PRLTA 18 401                                             
-248    R 1967LE24 BOOK Table of Isotopes, 6th Ed., John Wiley and Sons          
-248    R 1967MI03 JOUR AENGA 22 90                                              
-248    R 1967NU01 JOUR PYLBB 26B 78                                             
-248    R 1968SK01 JOUR AENGA 24 65                                              
-248    R 1969ME01 JOUR JINCA 31 1245                                            
-248    R 1970AH01 JOUR NUPAB A140 141                                           
-248    R 1970BA18 JOUR YAFIA 11 701                                             
-248    R 1970DR05 JOUR YAFIA 12 44                                              
-248    R 1970TO08 JOUR NUPAB A155 235                                           
-248    R 1971FO17 JOUR PRLTA 27 1232                                            
-248    R 1971MA32 JOUR JINCA 33 1241                                            
-248    R 1971MC19 JOUR JINCA 33 3251                                            
-248    R 1971WA28 JOUR NUPAB A178 201                                           
-248    R 1972EL21 JOUR NDSBA B8 345                                             
-248    R 1973BE44 JOUR PRVCA C8 1466                                            
-248    R 1973ES01 JOUR PRVCA C7 280                                             
-248    R 1973FI06 JOUR NUPAB A208 269                                           
-248    R 1973HU01 JOUR RRALA 13 217                                             
-248    R 1973TA30 JOUR ADNDA 12 101                                             
-248    R 1974MC15 JOUR PRVCA C10 1146                                           
-248    R 1975ALYO CONF Leningrad,P192,Aldushchenkov                             
-248    R 1975TH11 JOUR PRVCA C12 1227                                           
-248    R 1975YA11 JOUR PRVCA C12 442                                            
-248    R 1975YA13 JOUR PRVCA C12 795                                            
-248    R 1976BAZZ REPT IAEA-186,P249                                            
-248    R 1977BE09 JOUR PRVCA C15 705                                            
-248    R 1977BE36 JOUR PRVCA C16 1146                                           
-248    R 1977FL06 JOUR PYLBB 67B 159                                            
-248    R 1978GR10 JOUR NUPAB A303 265                                           
-248    R 1980GA07 JOUR YAFIA 31 306                                             
-248    R 1984AH02 JOUR NUPAB 413 423                                            
-248    R 1986CZ02 JOUR NUPAB 458 123                                            
-248    R 1986RY04 JOUR NIMAE 253 47                                             
-248    R 1989HA27 JOUR NUPAB 500 90                                             
-248    R 1989HO24 JOUR PACHA 61 1483                                            
-248    R 1990PO14 JOUR RADKA 32 2                                               
-248    R 1991RY01 JOUR ADNDA 47 205                                             
-248    R 1993AN10 JOUR ZPAAD 345 389                                            
-248    R 1993PI07 JOUR JPGPE 19 849                                             
-248    R 1995AU04 JOUR NUPAB 595 409                                            
-248    R 1995HO27 JOUR RAACA 70/71 135                                          
-248    R 1997MO25 JOUR ADNDA 66 131                                             
-248    R 1997PI07 JOUR NUPAB 618 55                                             
-248    R 1998HA08 JOUR PRVCA 57 R1056                                           
-248    R 1999AK02 JOUR NDSBA 87 249                                             
-248    R 2000HO27 JOUR PACHA 72 1525                                            
-248    R 2001HE35 JOUR ZAANE 12 57                                              
-248    R 2001OG08 JOUR PRVCA 64 054606                                          
-248    R 2001SH09 JOUR PRVCA 63 037603                                          
-248    R 2002ABZV THESIS K Abu Saleem, Illinois Institute of Technology         
-248    R 2002HE01 JOUR PRVCA 65 014303                                          
-248    R 2003BE18 JOUR ZAANE 16 447                                             
-248    R 2008KA27 JOUR PRVCA 78 014301                                          
-248    R 2008NE01 JOUR PRLTA 100 022501                                         
-248    R 2010KEAA                                                *** MISSING ***
-248    R 2010KEZY THESIS S Ketelhut, Univ.of Jyvaskyla                          
-248    R 2010TA10 JOUR PRVCA 81 057303                                          
-248    R 2011GA19 JOUR PRVCA 83 054618                                          
-248    R 2012AU07 JOUR CPCHC 36 1157                                            
-248    R 2012WA38 JOUR CPCHC 36 1603                                            
                                                                                 
