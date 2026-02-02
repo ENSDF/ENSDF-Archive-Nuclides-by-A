@@ -1209,16 +1209,17 @@
  13C 2c  Identified J, |p and analog pairs of states in {+13}C and {+13}N. An   
  13C 3c  angular distribution is also reported for {+13}C*(9.50). See also      
  13C 4c  (1972HoZN,1974HoZW).                                                   
- 13C  CL T$LABEL=WIDTH                                                          
- 13C  CL S$LABEL={+13}C total cross sections (mb)                               
  13C  cL E(A)$Reported in (1965Ca05 and 1966Mc05: |DE|?50 keV).                 
  13C  cL E(B),T$Reported in (1974Ho06).                                         
  13C  cL J$From (1970Aj04) and comparison of mirror state pairs populated in    
  13C 2cL {+10}B({+6}Li,{+3}He) and ({+6}Li,t) in (1974Ho06).                    
- 13C  cL S$From (1966Mc05) based on data at five angles from 0|'-60|'.          
- 13C   L 0           1/2-                                       0.48            
+ 13C  cL $Total cross sections from (1966Mc05) based on data at five angles     
+ 13C 2cL from 0|'-60|'.                                                         
+ 13C   L 0           1/2-                                                       
+ 13C  cL ${+13}C total cross section (mb)=0.48                                  
  13C 2 L FLAG=A                                                                 
- 13C   L 3090        1/2+                                       0.42            
+ 13C   L 3090        1/2+                                                       
+ 13C  cL ${+13}C total cross section (mb)=0.42                                  
  13C 2 L FLAG=A                                                                 
  13C   L 3680        3/2-                                                       
  13C 2 L FLAG=A                                                                 
@@ -1275,12 +1276,14 @@
  13C 2c  absolute |s, reaction mechanism. Unresolved high-energy {+13}C states  
  13C 3c  up to 30 MeV; a detailed analysis of the angular                       
  13C 4c  distributions is not performed.                                        
- 13C  CL S$LABEL={+13}C total cross sections (mb)                               
- 13C  cL E,S$Values listed in (1966Mc05: |DE|?50 keV), except where noted.      
+ 13C  cL E$Values listed in (1966Mc05: |DE|?50 keV, also total cross sections), 
+ 13C 2cL except where noted.                                                    
  13C  cL E(A)$From (1965Ca05).                                                  
- 13C   L 0                                                      0.37            
+ 13C   L 0                                                                      
+ 13C  cL ${+13}C total cross section (mb)=0.37                                  
  13C 2 L FLAG=A                                                                 
- 13C   L 3090                                                   0.20            
+ 13C   L 3090                                                                   
+ 13C  cL ${+13}C total cross section (mb)=0.20                                  
  13C 2 L FLAG=A                                                                 
  13C   L 3680                                                                   
  13C 2 L FLAG=A                                                                 
@@ -1290,7 +1293,8 @@
  13C 2 L FLAG=A                                                                 
  13C  cL E$Unresolved with 3680.                                                
  13C  cL S$|s=1.42 mb for {+13}C*(3680+3850).                                   
- 13C   L 6860                                                   1.19            
+ 13C   L 6860                                                                   
+ 13C  cL ${+13}C total cross section (mb)=1.19                                  
  13C 2 L FLAG=A                                                                 
  13C   L 7500                                                                   
  13C  cL E$Unresolved with 7550, 7690.                                          
@@ -1328,7 +1332,6 @@
  13C 2c  levels deduced S-factors. See also (1976Na09: theory).                 
  13C  c  1979Mo14: {+10}B({+14}N,{+13}C){+11}C, S{-1}S{-2}=1.1 for {+11}C{-g.s.}
  13C  CL S$LABEL=C{-2}{+2}S{-2}                                                 
- 13C  CL L$LABEL=L transfer                                                     
  13C  cL E,J,L,S$From DWBA analysis of spectroscopic factors in (1975Na15).     
  13C   L 0           1/2-                              1,2      0.62            
  13C  cL E$also reported in (1966Co27).                                         
@@ -1350,12 +1353,13 @@
  13C 3c  states were observed. Analyzed |s dependence on J.                     
  13C  c  1966Mc05: {+11}B({+6}Li,|a) E=4.72 MeV; measured cross section.        
  13C 2c  {+13}C states have been observed.                                      
- 13C  cL E,S$From (1966Mc05)                                                    
+ 13C  cL E$From (1966Mc05)                                                      
  13C  cL E(A)$Reported in (1965Ca05)                                            
- 13C  CL S$LABEL=|s(mb)                                                         
- 13C   L 0                                                      0.36            
+ 13C   L 0                                                                      
+ 13C  cL $|s(mb)=0.36 from 1966Mc05                                             
  13C 2 L FLAG=A                                                                 
- 13C   L 3090                                                   0.23            
+ 13C   L 3090                                                                   
+ 13C  cL $|s(mb)=0.23 from 1966Mc05                                             
  13C 2 L FLAG=A                                                                 
  13C   L 3680                                                                   
  13C 2 L FLAG=A                                                                 
@@ -1365,7 +1369,8 @@
  13C 2 L FLAG=A                                                                 
  13C  cL E$Unresolved with 3680.                                                
  13C  cL S$|s=1.91 mb for {+13}C*(3680+3850).                                   
- 13C   L 6860                                                   1.16            
+ 13C   L 6860                                                                   
+ 13C  cL $|s(mb)=1.16 from 1966Mc05                                             
  13C 2 L FLAG=A                                                                 
  13C   L 7500                                                                   
  13C  cL E$Unresolved with 7550, 7690.                                          
@@ -2231,20 +2236,22 @@
  13C  c  Potential analog states in {+13}N and {+13}C are discussed.            
  13C  cL DICT$({+12}B,p)=({+12}|b,p)                                            
  13C  cL E$S(p)+E(c.m.), where S(p) of {+13}C=17533.4 {I13} (2021Wa16).         
- 13C  CL T$LABEL=WIDTH                                                          
- 13C  CL S$LABEL=E(c.m.) (MeV)                                                  
- 13C  cL J,T,L,S$From R-matrix analysis.                                        
- 13C   L 19110        (3/2,1/2,5/2)-   30 KEV    LT        1    1.58           ?
+ 13C  cL J,T,L$From R-matrix analysis.                                          
+ 13C   L 19110        (3/2,1/2,5/2)-   30 KEV    LT        1                   ?
+ 13C  cL $E(c.m.) (MeV)=1.58                                                    
  13C 2 L ISPIN=3/2                                                              
  13C  cL J$3/2{+-} is preferred.                                                
- 13C   L 19740        (3/2,5/2,7/2)+   200 KEV             0,2  2.20            
+ 13C   L 19740        (3/2,5/2,7/2)+   200 KEV             0,2                  
+ 13C  cL $E(c.m.) (MeV)=2.20                                                    
  13C 2 L ISPIN=3/2                                                              
  13C  cL J$3/2{++} is preferred                                                 
  13C  cL E$If J|p=5/2{++} or 7/2{++} then E{-c.m.}=2350 keV (E{-x}=19900 keV).  
- 13C   L 20130        (5/2,1/2,3/2)-   120 KEV             1    2.60            
+ 13C   L 20130        (5/2,1/2,3/2)-   120 KEV             1                    
+ 13C  cL $E(c.m.) (MeV)=2.60                                                    
  13C 2 L ISPIN=3/2                                                              
  13C  cL J$5/2{+-} is preferred                                                 
- 13C   L 20300        (5/2,3/2,7/2)+   170 KEV             0,2  2.77            
+ 13C   L 20300        (5/2,3/2,7/2)+   170 KEV             0,2                  
+ 13C  cL $E(c.m.) (MeV)=2.77                                                    
  13C 2 L ISPIN=3/2                                                              
  13C  cL J$5/2{++} is preferred                                                 
                                                                                 
@@ -2270,7 +2277,6 @@
  13C 3c  cluster potential.                                                     
  13C  c  2008Yo10: {+13}C; calculated low-lying negative parity state energies, 
  13C 2c  J, |p, B(E0); deduced |a-breaking effect. Microscopic cluster model.   
- 13C  CL T$LABEL=|G                                                             
  13C  cL E$From {+7}Li({+9}Be,{+9}Be+|a) (2003So24,2004So19,2004So35) except    
  13C 2cL where noted; {+13}C states                                             
  13C 3cL are |a-decaying to {+9}Be{-g.s.} (E{-thres.}=10.648 MeV).              
@@ -2361,9 +2367,7 @@
  13C  c                                                                         
  13C  c  1973Ku03: See for |a structure amplitudes in transfer reactions.       
  13C  c                                                                         
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=E{-|a}(res) (MeV)                                              
- 13C  cL E,J,T,L,S$From single-level approximation analysis in                  
+ 13C  cL E,J,T,L$From single-level approximation analysis in                    
  13C 2cL (1973Go15) except where noted.                                         
  13C 3cL Level energies are deduced using E{-|a}(res) and {+9}Be, {+4}He and    
  13C 4cL {+13}C masses from (2021Wa16: AME-2020).                               
@@ -2378,18 +2382,21 @@
  13C 7cL 16.91 MeV {I5} with |G=1079 keV {I200},                                
  13C 8cL 17.23 MeV {I5} with |G=393 keV {I200},                                 
  13C 9cL 17.52 MeV {I5} with |G=2153 keV {I290}.                                
- 13C   L 11990        5/2+             180 KEV           1           1.93       
+ 13C   L 11990        5/2+             180 KEV           1                      
+ 13C  cL $E{-|a}(res) (MeV)=1.93                                                
  13C  cL E,J,T,S$From (1974Sa16).                                               
  13C  cL T$|G{-|a}/|G=0.4; |G{-|a}=72 keV.                                      
  13C  cL $|g{+2}=0.36                                                           
- 13C   L 13280        3/2-             340 KEV           (0,2)  3.80            
+ 13C   L 13280        3/2-             340 KEV           (0,2)                  
+ 13C  cL $E{-|a}(res) (MeV)=3.80                                                
  13C  cL E$See also (2011Fr12: from E{-res}(c.m.)=2730 keV).                    
  13C  cL J$From (2011Fr12). See also (1973Go15: favored by the analysis but     
  13C 2cL the assignment is not certain and more than one state                  
  13C 3cL may be involved).                                                      
  13C  cL T$From (2011Fr12: |G{-|a}=294 keV; |G{-n}=46 keV); see also |G=343     
  13C 2cL keV (1973Go15).                                                        
- 13C   L 13420        (7/2+,9/2-)      58 KEV            (4,6)  4.00            
+ 13C   L 13420        (7/2+,9/2-)      58 KEV            (4,6)                  
+ 13C  cL $E{-|a}(res) (MeV)=4.00                                                
  13C  cL E$See also (2011Fr12: from E{-res}(c.m.)=2780 keV).                    
  13C  cL J$J|p=(9/2-) is reported in (1973Go15); this is confirmed in           
  13C 2cL (2017Lo04). This finding is in disagreement with (2002Mi32). In        
@@ -2397,21 +2404,24 @@
  13C  cL T$From (1973Go15);                                                     
  13C 2cL (1991Aj01) indicates a resonance with (9/2-) and |G=35                 
  13C 3cL keV {I3}.                                                              
- 13C   L 13560        7/2-             596 KEV           (1,3)  4.20            
+ 13C   L 13560        7/2-             596 KEV           (1,3)                  
+ 13C  cL $E{-|a}(res) (MeV)=4.20                                                
  13C  cL E$See also (2011Fr12: from E{-res}(c.m.)=2880 keV).                    
  13C  cL J$From (2011Fr12); see also J{+|p}=5/2+ (1973Go15), (1973De14:         
  13C 2cL {+9}Be(|a,n)) suggest the opposite ordering (3/2+,5/2+) for 13560 and  
  13C 3cL 13760 states.                                                          
  13C  cL T$From (2011Fr12: |G{-|a}=512 keV; |G{-n}=84 keV); see also |G=685     
  13C 2cL keV (1973Go15).                                                        
- 13C   L 13760        5/2+             337 KEV           (1,3)  4.50            
+ 13C   L 13760        5/2+             337 KEV           (1,3)                  
+ 13C  cL $E{-|a}(res) (MeV)=4.50                                                
  13C  cL E$See also (2011Fr12: from E{-res}(c.m.)=3280 keV).                    
  13C  cL J$From (2011Fr12); see also J{+|p}=3/2+ (1973Go15), (1973De14:         
  13C 2cL {+9}Be(|a,n)) suggest the opposite ordering (3/2+,5/2+) for 13560 and  
  13C 3cL 13760 states.                                                          
  13C  cL T$From (2011Fr12: |G{-|a}=103 keV; |G{-n}=334 keV);                    
  13C 2cL see also |G=247 keV (1973Go15).                                        
- 13C   L 14110        5/2-             124 KEV           (2,4)  5.00            
+ 13C   L 14110        5/2-             124 KEV           (2,4)                  
+ 13C  cL $E{-|a}(res) (MeV)=5.00                                                
  13C  cL E$See also (2011Fr12: from E{-res}(c.m.)=3480 keV).                    
  13C  cL J$an equally good fit to the data is obtained with a 7/2- state at     
  13C 2cL E{-|a}=5.0 MeV and a (3/2,5/2,7/2)+ state at E{-|a}=5.075 MeV          
@@ -2424,7 +2434,8 @@
  13C 6cL (1991Aj01) indicates a resonance with J{+|p}=3/2- and |G|?150 keV.     
  13C  cL T$From (2011Fr12: |G{-|a}=124 keV; |G{-n}=0 keV); see also |G=75 keV   
  13C 2cL (1973Go15).                                                            
- 13C   L 14162        7/2+             73 KEV            (3,5)  5.075          ?
+ 13C   L 14162        7/2+             73 KEV            (3,5)                 ?
+ 13C  cL $E{-|a}(res) (MeV)=5.075                                               
  13C  cL J$In (1973Go15) an equally good fit to the data is obtained            
  13C 2cL with a 7/2- state at E{-|a}=5.0 MeV and a (3/2,5/2,7/2)+ state         
  13C 3cL at E{-|a}=5.075 MeV. In (2011Fr12), the state appears not to be        
@@ -2434,7 +2445,8 @@
  13C  cL E$From (2011Fr12: E{-res}(c.m.)=3760 keV).                             
  13C  cL J,T$From (2011Fr12).                                                   
  13C  cL J$See also J|p=7/2{+(+)} (1973Go15) {+9}Be(|a,|a{-0}).                 
- 13C   L 14460        (5/2+)           400 KEV           (1,3)  (5.50)         ?
+ 13C   L 14460        (5/2+)           400 KEV           (1,3)                 ?
+ 13C  cL $E{-|a}(res) (MeV)=(5.50)                                              
  13C  cL E$This level was introduced by (1973Go15) mainly to improve the fit    
  13C 2cL near E{-|a}=5 MeV.                                                     
  13C   L 14580        9/2+             285 KEV                                  
@@ -2445,9 +2457,10 @@
  13C 2 L WIDTHA=238 KEV $ WIDTHN=168 KEV (2011Fr12)                             
  13C  cL E$From (2011Fr12: E{-res}(c.m.)=4310 keV).                             
  13C  cL J,T$From (2011Fr12).                                                   
- 13C   L 15109.3   14 3/2-             5.49 KEV  25             6.4435    20    
+ 13C   L 15109.3   14 3/2-             5.49 KEV  25                             
+ 13C  cL $E{-|a}(res) (MeV)=6.4435 {I20}                                        
  13C 3 L ISPIN=3/2                                                              
- 13C  cL E,J,T,S,ISPIN$From (1978Hi06).                                         
+ 13C  cL E,J,T,ISPIN$From (1978Hi06).                                           
  13C  cL T$weak anomaly. |G{-|a{-0}}/|G|>0.017 with |G{-|a{-0}}|>0.093 keV      
  13C 2cL (1978Hi06). See also |G{-|a{-0}}=0.104 keV {I28} (1978Hi06, 1969Ne12). 
  13C   L 15270        (5/2-)           493 KEV                                  
@@ -2560,123 +2573,133 @@
  13C 4c  |G{-|a0}, |G{-|a1}, |G{-n}, and compared with literature data.         
  13C 5c  Discussed possible existence of molecular bands associated to cluster  
  13C 6c  structures.                                                            
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=E{-|a}(res) (keV)                                              
  13C  cL E$Level energies are deduced using E{-|a}(res) and {+9}Be, {+4}He and  
  13C 2cL {+13}C masses from (2021Wa16: AME-2020) where E{-|a}(res) is           
  13C 3cL listed. E{-x}=S(|a)+E{-c.m.}(relativistic).                            
- 13C   L 10754                         50.9 KEV                 153             
+ 13C   L 10754                         50.9 KEV                                 
+ 13C  cL $E{-|a}(res) (keV)=153                                                 
  13C  cL E,T$From (1994Wr01)                                                    
- 13C   L 10815     2                   18.7 KEV  4              240       2     
+ 13C   L 10815     2                   18.7 KEV  4                              
+ 13C  cL $E{-|a}(res) (keV)=240 {I2}                                            
  13C  cL E,T$From (1994Wr01)                                                    
- 13C   L 11002     2 1/2+              56.43 KEV 7              511       2     
+ 13C   L 11002     2 1/2+              56.43 KEV 7                              
+ 13C  cL $E{-|a}(res) (keV)=511 {I2} from (1994Wr01), see also 511 keV {I7}     
+ 13C 2cL (1996Ku07) and 530 keV (1954Be08,1956Ja28), 520 keV (1968Da05), 540    
+ 13C 3cL keV (1968Le24).                                                        
  13C  cL J$From                                                                 
  13C 2cL the resonance phase analysis in (1956Ja28: E{-x}=11010 keV).           
- 13C  cL S$From (1994Wr01), see also 511 keV {I7} (1996Ku07) and                
- 13C 2cL 530 keV (1954Be08,1956Ja28), 520 keV (1968Da05), 540 keV (1968Le24).   
  13C  cL T$From (1994Wr01); see also 56 keV {I5} (1996Ku07), 70 keV (1969Kl09), 
  13C 2cL |?55 keV (1968Da05).                                                   
  13C  cL $|w|g(cm)=2.86 eV {I100} determined from S(cm)=2.0|*10{+5} MeV~*b {I3} 
  13C 2cL (1996Ku07); see also |w|g(cm)=3.97 eV (1968Da05).                      
- 13C   L 11076     2                   4.681 KEV 19             618       2     
+ 13C   L 11076     2                   4.681 KEV 19                             
+ 13C  cL $E{-|a}(res) (keV)=618 {I2}, from average of 618 keV {I2} (1994Wr01)   
+ 13C 2cL and 620 keV {I4} (1996Ku07). See also 610 keV (1954Be08,1956Ja28), 600 
+ 13C 3cL  keV (1968Da05), 618 keV (1982RaZP), 620 keV (1994Ha32).               
  13C  cL T$From (1994Wr01); see also |?5.3 keV (1994Ha32), <4 keV (1968Da05) and
  13C 2cL <4.8 keV (1996Ku07).                                                   
- 13C  cL S$From average of 618 keV {I2} (1994Wr01) and 620 keV {I4} (1996Ku07). 
- 13C 2cL See also 610 keV (1954Be08,1956Ja28), 600 keV (1968Da05), 618 keV      
- 13C 3cL (1982RaZP), 620 keV (1994Ha32).                                        
  13C  cL $|w|g(cm)=1.31 eV {I34} determined from S(cm)=1.4|*10{+5} MeV~*b {I3}  
  13C 2cL (1996Ku07); see also |w|g(cm)=0.88 eV (1968Da05).                      
- 13C   L 11188                                                  (780)          ?
- 13C  cL S$From (1968Le24).                                                     
- 13C   L 11410                                                  (1100)         ?
- 13C  cL S$From (1968Le24).                                                     
- 13C   L 11618                                                  (1400)         ?
- 13C  cL S$From (1968Le24).                                                     
- 13C   L 11726      2                  122.5 KEV  8             1557       2    
- 13C  cL S$From average of 1567 keV {I22} (1996Ku07) and 1557 keV {I2}          
- 13C 2cL (1994Wr01).                                                            
+ 13C   L 11188                                                                 ?
+ 13C  cL $E{-|a}(res) (keV)=(780) from (1968Le24).                              
+ 13C   L 11410                                                                 ?
+ 13C  cL $E{-|a}(res) (keV)=(1100) from (1968Le24).                             
+ 13C   L 11618                                                                 ?
+ 13C  cL $E{-|a}(res) (keV)=(1400) from (1968Le24).                             
+ 13C   L 11726      2                  122.5 KEV  8                             
+ 13C  cL $E{-|a}(res) (keV)=1557 {I2} from average of 1567 keV {I22} (1996Ku07) 
+ 13C 2cL and 1557 keV {I2} (1994Wr01).                                          
  13C  cL T$From (1994Wr01); see also 122 keV {I20} (1996Ku07).                  
  13C  cL $|w|g(cm)=2.7 keV {I9} determined from S(cm)=6.5|*10{+3} MeV~*b {I15}  
  13C 2cL (1996Ku07).                                                            
- 13C   L 11825     AP                                           1700      AP    
- 13C  cL S$From (1996Ku07).                                                     
- 13C   L 11947     3 (1/2-,7/2-)       148.7 KEV  4             1876       4    
+ 13C   L 11825     AP                                                           
+ 13C  cL $E{-|a}(res) (keV)|?1700 from (1996Ku07).                              
+ 13C   L 11947     3 (1/2-,7/2-)       148.7 KEV  4                             
+ 13C  cL $E{-|a}(res) (keV)=1876 {I4}, weighted average of 1905 keV {I10}       
+ 13C 2cL (1955Ta28), 1879 keV {I7}(1996Ku07) and 1874 keV {I2} (1994Wr01).      
+ 13C 3cL See also 1900 keV (1953Ta06,1954Be08,1956Bo61,1956Ja28),               
+ 13C 4cL 1920 keV (1965Gi02), 1910 keV (1970Va23).                              
  13C  cL J$See (1956Ja28,1970Va23: 7/2-, 1969Kl09 (neutron polarization): 1/2-).
  13C  cL T$From (1994Wr01); see also 150 keV {I13} (1996Ku07),                  
  13C 2cL 200 keV (1956Bo61,1965Gi02) and 70 keV (1969Kl09).                     
  13C  cL $|G{-n}/|G{-|a}|>12 where |G{-n} is width for neutron emission to      
  13C 2cL both {+12}C*(0,4.44 MeV) states and |G{-|a} is width for |a-particle   
  13C 3cL emission=0.09 MeV {I1} (1955Ta28).                                     
- 13C  cL S$Weighted average of 1905 keV {I10} (1955Ta28), 1879 keV {I7}         
- 13C 2cL (1996Ku07) and 1874 keV {I2} (1994Wr01).                               
- 13C 3cL See also 1900 keV (1953Ta06,1954Be08,1956Bo61,1956Ja28),               
- 13C 4cL 1920 keV (1965Gi02), 1910 keV (1970Va23).                              
  13C  cL $|w|g(cm)=50.3 keV {I80} determined from S(cm)=3.3|*10{+4} MeV~*b {I4} 
  13C 2cL (1996Ku07).                                                            
- 13C   L 12141     2 5/2-              370.2 KEV 17             2156      2     
+ 13C   L 12141     2 5/2-              370.2 KEV 17                             
+ 13C  cL $E{-|a}(res) (keV)=2156 {I2} from (1994Wr01); see also 2157 keV {I29}  
+ 13C 2cL (1996Ku07).                                                            
  13C  cL J$From (1969Kl09) (neutron polarization).                              
  13C 2cL Subsequent results show J|p=1/2+                                       
  13C  cL T$From (1994Wr01); see also 243 keV {I40} (1996Ku07) and 280 keV       
  13C 2cL (1969Kl09: E{-x}=12070 keV)                                            
- 13C  cL S$From (1994Wr01); see also 2157 keV {I29} (1996Ku07).                 
  13C  cL $|w|g(cm)=36.8 keV {I97} determined from S(cm)=6.9|*10{+3} MeV~*b      
  13C 2cL {I10} (1996Ku07).                                                      
  13C   L 12180       7/2+              120 KEV                                  
  13C  cL E,J,T$From (1969Kl09) (neutron polarization).                          
  13C  cL J$Subsequent results show J|p=3/2-                                     
- 13C   L 12229                         300 KEV   AP             2283            
+ 13C   L 12229                         300 KEV   AP                             
+ 13C  cL $E{-|a}(res) (keV)=2283, average of 2300 keV (1956Bo61,1968Le24) and   
+ 13C 2cL 2250 keV (1965Gi02).                                                   
  13C  cL T$Average of 400 keV (1965Gi02) and |?200 keV (1956Bo61).              
- 13C  cL S$Average of 2300 keV (1956Bo61,1968Le24) and 2250 keV (1965Gi02).     
- 13C   L 12420     2 (7/2-,1/2-)       226 KEV   3              2559      2     
+ 13C   L 12420     2 (7/2-,1/2-)       226 KEV   3                              
+ 13C  cL $E{-|a}(res) (keV)=2559 {I2}, from (1994Wr01); see also 2526 keV {I29} 
+ 13C 2cL  (1996Ku07), 2650 keV (1953Ta06), 2600 keV (1955Ta28,1956Bo61,1956Ja28)
+ 13C 3cL and 2580 keV (1959Gi47, 1965Gi02, 1965Gr22).                           
  13C  cL J$See (1956Ja28: (1/2-),1969Kl09 (neutron polarization):               
  13C 2cL 7/2- for E{-x}=12440 keV).                                             
  13C  cL T$From (1994Wr01); see also 336 keV {I50} (1996Ku07),                  
  13C 2cL |?200 keV (1956Bo61), 300 keV (1959Gi47, 1965Gi02), 90 keV             
  13C 2cL (1965Gr22: n{-0}), 400 keV (1969Kl09).                                 
- 13C  cL S$From (1994Wr01); see also 2526 keV {I29} (1996Ku07),                 
- 13C 2cL 2650 keV (1953Ta06), 2600 keV (1955Ta28,1956Bo61,1956Ja28)             
- 13C 3cL and 2580 keV (1959Gi47, 1965Gi02, 1965Gr22).                           
  13C  cL $|w|g(cm)=58.5 keV {I15} determined from S(cm)=3.5|*10{+3} MeV~*b {I6} 
  13C 2cL (1996Ku07).                                                            
- 13C   L 13002     AP                                           3400      AP    
- 13C  cL S$From (1996Ku07); see also 3200 keV (1968Le24: E{-x}=12864 keV).      
- 13C   L 13418       9/2-              45 KEV    7              4000            
+ 13C   L 13002     AP                                                           
+ 13C  cL $E{-|a}(res) (keV)|?3400 from (1996Ku07); see also 3200 keV (1968Le24: 
+ 13C 2cL E{-x}=12864 keV).                                                      
+ 13C   L 13418       9/2-              45 KEV    7                              
+ 13C  cL $E{-|a}(res) (keV)=4000 from 1959Gi47, 1965Gi02, 1965Gr22, 1968Le24.   
+ 13C 2cL See also 3980 keV (1956Bo61, 1957Ri38, 1963Se04: n{-1}|g{-4.43},       
+ 13C 3cL 1972Ob01).                                                             
  13C  cL J$From R-matrix analysis in (2017Lo04).                                
  13C  cL T$(1972Ob01). See also 60 keV (1956Bo61,1965Gr22: n{-1}), 80 keV       
  13C 2cL (1959Gi47,1965Gi02).                                                   
- 13C  cL E,S$From (1959Gi47, 1965Gi02, 1965Gr22, 1968Le24).                     
- 13C  cL S$See also 3980 keV (1956Bo61, 1957Ri38, 1963Se04:                     
- 13C 2cL n{-1}|g{-4.43}, 1972Ob01).                                             
- 13C   L 13542       (3/2+,5/2+)       570 KEV                  4180            
- 13C  cL E,S$From (1965Gr22: n{-0}, 1957Ri38, 1973De14).                        
+ 13C  cL E$From (1959Gi47, 1965Gi02, 1965Gr22, 1968Le24).                       
+ 13C   L 13542       (3/2+,5/2+)       570 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=4180 from (1965Gr22: n{-0}, 1957Ri38, 1973De14).    
+ 13C  cL E$From (1965Gr22: n{-0}, 1957Ri38, 1973De14).                          
  13C  cL J$From (1957Ri38); see also (1973De14: 3/2+ (neutron polarization)).   
  13C  cL T$From (1965Gr22: n{-0}).                                              
- 13C   L 13764       5/2+              500 KEV   AP             4500            
+ 13C   L 13764       5/2+              500 KEV   AP                             
+ 13C  cL $E{-|a}(res) (keV)=4500                                                
  13C  cL J$From (1973De14) (neutron polarization).                              
- 13C  cL E,S$From (1959Gi47, 1965Gi02, 1973De14); see also E{-|a}(res)=4400 keV 
+ 13C  cL E$From (1959Gi47, 1965Gi02, 1973De14); see also E{-|a}(res)=4400 keV   
  13C 2cL (1956Bo61), 4450 keV (1963Se04), 4480 keV (1965Gr22: n{-1}).           
  13C  cL T$From (1959Gi47,1965Gi02); see also |?400 keV (1956Bo61), 90 keV      
  13C 2cL (1965Gr22).                                                            
- 13C   L 14110                         300 KEV   AP             5000            
- 13C  cL E,S$From (1956Bo61, 1959Gi47, 1963Se04, 1965Gi02); see                 
+ 13C   L 14110                         300 KEV   AP                             
+ 13C  cL $E{-|a}(res) (keV)=5000                                                
+ 13C  cL $EFrom (1956Bo61, 1959Gi47, 1963Se04, 1965Gi02); see                   
  13C 2cL also E{-|a}(res)=4800 keV (1968Le24), 5020 keV (1965Gr22: n{-1}).      
  13C  cL T$From (1956Bo61,1959Gi47,1965Gi02); see also 90 keV (1965Gr22).       
- 13C   L 14387     69(1/2-,5/2-)       260 KEV                  5.4E3     1     
+ 13C   L 14387     69(1/2-,5/2-)       260 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=5.4E3 {I1} from (1966Mi12); see also 5300 keV       
+ 13C 2cL (1963Se04,1973De14), 5400 keV (1965Gr22).                              
  13C  cL J$From (1973De14) (neutron polarization).                              
  13C  cL T$Average of 280 keV (1965Gr22: n{-0}) and 240 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 5300 keV (1963Se04,1973De14), 5400 keV     
- 13C 2cL (1965Gr22).                                                            
- 13C   L 14595                         210 KEV                  5700            
+ 13C   L 14595                         210 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=5700, average of 5750 keV (1959Gi47, 1965Gi02,      
+ 13C 2cL 1965Gr22: n{-1}), 5700 keV (1963Se04), 5600 keV (1968Le24).            
  13C  cL T$From (1965Gr22: n{-1}).                                              
- 13C  cL S$Average of 5750 keV (1959Gi47, 1965Gi02, 1965Gr22: n{-1}), 5700 keV  
- 13C 2cL (1963Se04), 5600 keV (1968Le24).                                       
- 13C   L 14941     353/2+              375 KEV                  6200      50    
+ 13C   L 14941     353/2+              375 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=6200 {I50} from (1966Mi12); see also 6250 keV       
+ 13C 2cL (1965Gr22,1973De14).                                                   
  13C  cL J$From (1973De14) (neutron polarization).                              
  13C  cL T$Average of 350 keV (1965Gr22: n{-0}) and 400 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 6250 keV (1965Gr22,1973De14).              
- 13C   L 15109.4   143/2-              5.49 KEV  25             6443.5    20    
+ 13C   L 15109.4   143/2-              5.49 KEV  25                             
+ 13C  cL $E{-|a}(res) (keV)=6443.5 {I20} from (1978Hi06).                       
  13C 3 L ISPIN=3/2 (1978Hi06)                                                   
- 13C  cL J,S$From (1978Hi06).                                                   
+ 13C  cL J$From (1978Hi06).                                                     
  13C  cL T$From (1978Hi06); also used (1973Ad02: {+11}B({+3}He,np)) |G{-n}/|G   
  13C 2cL values to obtain |G{-n0}=0.38 keV {I10},                               
  13C 3cL |G{-n1}=1.43 keV {I18}, |G{-n2}=0.14 keV {I10}. Other analysis in the  
@@ -2684,37 +2707,44 @@
  13C  cL $Other discussion in (1978Hi06) finds reduced transition               
  13C 2cL strength, |d(M1)(W.u.)=-0.15 {I7} and                                  
  13C 3cL |d(E2)(W.u.)=1.0 {I6} where |d|&B({+13}C)/B({+13}N)-1.                 
- 13C   L 15280                                                  6690            
- 13C  cL S$From (1968Le24); see also (6700) keV; (broad) state (1965Gi02).      
- 13C   L 15564     35                  215 KEV                  7100      50    
+ 13C   L 15280                                                                  
+ 13C  cL $E{-|a}(res) (keV)=6690 from (1968Le24); see also (6700) keV; (broad)  
+ 13C 2cL state (1965Gi02).                                                      
+ 13C   L 15564     35                  215 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=7100 {I50} from (1966Mi12); see also 7100 keV       
+ 13C 2cL (1963Se04,1965Gr22: n{-0}), 7000 keV (1965Gr22: n{-1}).                
  13C  cL T$Average of 220 keV (1965Gr22: n{-0,1}) and 210 keV (1966Mi12).       
- 13C  cL S$From (1966Mi12); see also 7100 keV (1963Se04,1965Gr22: n{-0}), 7000  
- 13C 2cL keV (1965Gr22: n{-1}).                                                 
- 13C   L 16023                         210 KEV                  7763            
+ 13C   L 16023                         210 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=7763, average of 7800 keV (1959Gi47, 1965Gi02,      
+ 13C 2cL 1968Le24), 7700 keV (1963Se04) and 7750 keV (1965Gr22).                
  13C  cL T$From (1965Gr22: n{-1}).                                              
- 13C  cL S$Average of 7800 keV (1959Gi47, 1965Gi02, 1968Le24), 7700 keV         
- 13C 2cL (1963Se04) and 7750 keV (1965Gr22).                                    
- 13C   L 16152     35                  225 KEV                  7950      50    
+ 13C   L 16152     35                  225 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=7950 {I50} from (1966Mi12); see also 7940 keV       
+ 13C 2cL (1965Gr22).                                                            
  13C  cL T$Average of 210 keV (1965Gr22: n{-0}) and 240 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 7940 keV (1965Gr22).                       
- 13C   L 16948     35                  330 KEV                  9100      50    
+ 13C   L 16948     35                  330 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=9100 {I50} from (1966Mi12); see also 9100 keV       
+ 13C 2cL (1965Gi02), 9050 keV (1965Gr22).                                       
  13C  cL T$Average of 280 keV (1965Gr22: n{-0}) and 380 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 9100 keV (1965Gi02), 9050 keV (1965Gr22).  
- 13C   L 17363     69                  190 KEV                  9.7E3     1     
+ 13C   L 17363     69                  190 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=9.7E3 {I1} from (1966Mi12); see also (9600) keV     
+ 13C 2cL (1965Gr22: n{-0}), 9700 keV (1965Gr22: n{-1}), 9800 keV (1968Le24).    
  13C  cL T$Average of 240 keV (1965Gr22: n{-0,1}) and 140 keV (1966Mi12).       
- 13C  cL S$From (1966Mi12); see also (9600) keV (1965Gr22: n{-0}), 9700 keV     
- 13C 2cL (1965Gr22: n{-1}), 9800 keV (1968Le24).                                
- 13C   L 17709     35                  225 KEV                  10200     50    
+ 13C   L 17709     35                  225 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=10200 {I50} from (1966Mi12); see also 10110 keV     
+ 13C 2cL (1965Gr22).                                                            
  13C  cL T$Average of 170 keV (1965Gr22: n{-0}) and 280 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 10110 keV (1965Gr22).                      
- 13C   L 17986                         40 KEV                   10600          ?
- 13C  cL T,S$From (1965Gr22: n{-0}).                                            
- 13C   L 18332     35                  305 KEV                  11100     50    
+ 13C   L 17986                         40 KEV                                  ?
+ 13C  cL $E{-|a}(res) (keV)=10600                                               
+ 13C  cL T$From (1965Gr22: n{-0}).                                              
+ 13C   L 18332     35                  305 KEV                                  
+ 13C  cL $E{-|a}(res) (keV)=11100 {I50} from (1966Mi12); see also 10950 keV     
+ 13C 2cL (1965Gr22).                                                            
  13C  cL T$Average of 210 keV (1965Gr22: n{-0}) and 400 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 10950 keV (1965Gr22).                      
- 13C   L 18750     21                  70 KEV                   11700     30    
+ 13C   L 18750     21                  70 KEV                                   
+ 13C  cL $E{-|a}(res) (keV)=11700 {I30} from (1966Mi12); see also 11600 keV     
+ 13C 2cL (1965Gr22).                                                            
  13C  cL T$Average of 60 keV (1965Gr22: n{-0,1}) and 80 keV (1966Mi12).         
- 13C  cL S$From (1966Mi12); see also 11600 keV (1965Gr22).                      
                                                                                 
  13C     9BE(6LI,D),(7LI,T)                                      24NDS    202410
  13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
@@ -2927,8 +2957,7 @@
  13C 2c  products, E{-|g}, I{-|g}; deduced production yields. Comparison with   
  13C 3c  PACE, LisFus and GEMINI calculations.                                  
  13C  cL E,J$Values based on Adopted Levels                                     
- 13C  CL L$LABEL=L{-|a}                                                         
- 13C  cL L$From (1986Cu02)                                                      
+ 13C  cL L$L{-|a}, from (1986Cu02)                                              
  13C  PN                                                                     7  
  13C   L 0           1/2-                                                       
  13C  cL J$See (1997Mu04).                                                      
@@ -3327,7 +3356,6 @@
  13C 2c  deduced reaction mechanism. Large anticoincidence NaI detectors.       
  13C  c                                                                         
  13C  c  See also (1969Fr03) {+11}B(d,|a) E=0.7-2.2 MeV                         
- 13C  CL T$LABEL=|G                                                             
  13C  cL E$When not given in the manuscripts, E(level) are deduced              
  13C 2cL using {+13}C, {+11}B                                                   
  13C 3cL and d masses from (2021Wa16: AME-2020) and E{-d}(res).                 
@@ -3454,49 +3482,58 @@
  13C  c  1977Se09: {+11}B(pol. d,n); calculated A(|q).                          
  13C  c  2012Co01: {+11}B(d,n) E<10 MeV; calculated astrophysical reaction      
  13C 2c  rates. TALYS code, comparison with NACRE compilations.                 
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=E{-d}(res) (keV)                                               
  13C  cL E$Deduced from E{-d}(res), using {+13}C, {+11}B and d masses           
  13C 2cL from (2021Wa16: AME-2020).                                             
  13C 3cL E{-x}=S({+2}H)+E{-c.m.}(relativistic)                                  
- 13C   L 19692       5/2-                                       1200            
+ 13C   L 19692       5/2-                                                       
+ 13C  cL $E{-d}(res) (keV)=1200                                                 
  13C  cL E$From E{-d}=1200 keV (1967Di01: n{-1}); see also E{-d}|?1 MeV         
  13C 2cL (1972Se09).                                                            
  13C  cL J$From polarization data in (1971Ri19); see also                       
  13C 2cL (1971Ri19, 1972Se09, 1975Se07, 1977Se09).                              
- 13C   L 19904       (3/2+,5/2+)       600 KEV   AP             1450            
+ 13C   L 19904       (3/2+,5/2+)       600 KEV   AP                             
+ 13C  cL $E{-d}(res) (keV)=1450                                                 
  13C  cL E$From E{-d}=1450 keV (1967Di01: n{-0}).                               
  13C  cL J$From polarization data in (1971Ri19); see also (1977Se09).           
  13C  cL T$From |G{-lab}=700 keV (1967Di01).                                    
- 13C   L 20030                         200 KEV                  1600            
+ 13C   L 20030                         200 KEV                                  
+ 13C  cL $E{-d}(res) (keV)=1600                                                 
  13C  cL E$From E{-d}=1600 keV (1965Al17: n{-0}); see also (1977Se09).          
  13C  cL T$From (1977Se09: proposed).                                           
- 13C   L 20521     8                   116 KEV   10             2180      10    
+ 13C   L 20521     8                   116 KEV   10                             
+ 13C  cL $E{-d}(res) (keV)=2180 {I10}                                           
  13C  cL E$From E{-d}=2180 keV {I10} (1958Ka31: |g{-15.1 MeV}); see also        
  13C 2cL E{-d}=2180 keV {I20} (1964Ku09: |g{-15.1 MeV}), and 2200 keV           
  13C 3cL (1967Di01: n{-1}). See also E{-x}=20.2 MeV from                        
  13C 4cL E{-d}=1800 keV (1965Al17: n{-1}).                                      
  13C  cL T$Weighted value from (1958Ka31: |G{-cm}=115 keV {I10}) and            
  13C 2cL (1964Ku09: |G{-lab}=140 keV {I20}).                                    
- 13C   L 21281     13                  159 KEV   15             3080      15    
+ 13C   L 21281     13                  159 KEV   15                             
+ 13C  cL $E{-d}(res) (keV)=3080 {I15}                                           
  13C  cL E$From E{-d}=3080 keV {I15} (1958Ka31: |g{-15.1 MeV}); see also        
  13C 2cL 3080 keV {I20} (1964Ku09: |g{-15.1 MeV}).                              
  13C  cL T$Weighted value from (1958Ka31: |G{-cm}=160 keV {I15}) and            
  13C 2cL (1964Ku09: |G{-lab}=185 keV {I20}).                                    
- 13C   L 21721                                                  3600           ?
+ 13C   L 21721                                                                 ?
+ 13C  cL $E{-d}(res) (keV)=3600                                                 
  13C  cL E$From E{-d}=3600 keV (1965Al17: n{-0}).                               
- 13C   L 21814     17                  144 KEV   21             3710      20    
+ 13C   L 21814     17                  144 KEV   21                             
+ 13C  cL $E{-d}(res) (keV)=3710 {I20}                                           
  13C  cL E$From E{-d}=3710 keV {I20} (1964Ku09).                                
  13C  cL T$From |G{-lab}=170 keV {I25} (1964Ku09).                              
- 13C   L 22198                                                  4165            
+ 13C   L 22198                                                                  
+ 13C  cL $E{-d}(res) (keV)=4165                                                 
  13C  cL E$From average of E{-d}=4100 keV (1965Al17: n{-1},n{-2}) and 4230 keV  
  13C 2cL (1965Al17: n{-0}); see also 4400 keV (1964Ku09: |g{-15.1 MeV}).        
  13C  cL T$broad (1964Ku09).                                                    
- 13C   L 23073                                                  5200           ?
+ 13C   L 23073                                                                 ?
+ 13C  cL $E{-d}(res) (keV)=5200                                                 
  13C  cL E$From E{-d}=(5200) keV (1965Al17: n{-1}).                             
- 13C   L 26791                                                  9600            
+ 13C   L 26791                                                                  
+ 13C  cL $E{-d}(res) (keV)=9600                                                 
  13C  cL E$From E{-d}=9600 keV (1965Al17: n{-0},n{-1},n{-2},n{-3}).             
- 13C   L 27466                                                  10400           
+ 13C   L 27466                                                                  
+ 13C  cL $E{-d}(res) (keV)=10400                                                
  13C  cL E$From E{-d}=10400 keV (1965Al17: n{-0},n{-2},n{-3}).                  
                                                                                 
  13C     11B(3HE,P),(3HE,PG),(A,D)                               24NDS    202410
@@ -4178,8 +4215,6 @@
  13C 2c  optical model parameters.                                              
  13C  c  2019Bl07: {+12}C(n,n) E=0.050-1.040 MeV; calculated asymptotic         
  13C 2c  normalization coefficients (ANC) for excited s-states in {+13}C.       
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=E{-n}(res) (keV)                                               
  13C  cL E$Level energies are deduced using {+12}C, {+13}C and n masses         
  13C 2cL from (2021Wa16: AME-2020) and the resonance energy E{-n}(res) except   
  13C 3cL where noted. E{-x}=S{-n}+E{-c.m.}(relativistic)                        
@@ -4190,7 +4225,8 @@
  13C 2cL this bound 2s{-1/2} state; |q{+2}=0.20 {I2}. They also set upper       
  13C 3cL limits on widths for a proposed state at                               
  13C 2cL E{-x}=(5510) keV with |G{-n}|<0.01 keV.                                
- 13C   L 6864      3 5/2+              6.9 KEV         2        2079      3     
+ 13C   L 6864      3 5/2+              6.9 KEV         2                        
+ 13C  cL $E{-n}(res) (keV)=2079 {I3}                                            
  13C  cL E$From E{-res}=2079 keV {I3} (1975He02); see also E{-res}(keV)=2076    
  13C 2cL {I8} (1958Wi36), 2077 {I3} (revised value from 1968Da31) and           
  13C 3cL (1951Bo45,1963Pi03,1970CiZY,1973Ab07,1973Ho39).                        
@@ -4202,11 +4238,13 @@
  13C  cL L$From (1963Pi03,1970CiZY,1973Ab07); see also L>0 (1951Bo45).          
  13C  cL $The dimensionless single particle reduced width,                      
  13C 2cL |q{+2}=0.006 (1958Wi36).                                               
- 13C   L 7546      5 (5/2)             1.2 KEV   3     2        2819      5     
+ 13C   L 7546      5 (5/2)             1.2 KEV   3     2                        
+ 13C  cL $E{-n}(res) (keV)=2819 {I5}                                            
  13C  cL E$From E{-res}=2819 keV {I5} (1975He02); see also (1950Fr61,1970CiZY). 
  13C  cL J,L$From (1970CiZY).                                                   
  13C  cL T$From (1975He02). See also |G{-lab}=7 keV (1970CiZY).                 
- 13C   L 7658      9 3/2+              124 KEV   7     2        2940      10    
+ 13C   L 7658      9 3/2+              124 KEV   7     2                        
+ 13C  cL $E{-n}(res) (keV)=2940 {I10}                                           
  13C  cL E$From E{-res}=2940 keV {I10} (1973Fa06); see also (1951Bo45,          
  13C 2cL 1958Wi36, 1970CiZY, 1973Ab07, 1973Ho39).                               
  13C  cL J$From (1958Wi36,1973Ab07); see also J{+|p}=3/2 (1951Bo45,1970CiZY).   
@@ -4214,7 +4252,8 @@
  13C 2cL |G{-lab}=90 keV (1958Wi36).                                            
  13C  cL L$From (1973Ab07,1970CiZY); see also L=1,2 (1951Bo45).                 
  13C  cL $|q{+2}=0.038 (1958Wi36).                                              
- 13C   L 8220      403/2+              1026 KEV  15    2        3530      40    
+ 13C   L 8220      403/2+              1026 KEV  15    2                        
+ 13C  cL $E{-n}(res) (keV)=3530 {I40}                                           
  13C  cL E$From the unweighted average of E{-res}=3472 keV {I15} (1973Fa06)     
  13C 2cL 3520 keV {I50} (1960Ts02), 3600 keV {I50} (1966Li03).                  
  13C 3cL See other results in (1950Fr61, 1958Wi36,                              
@@ -4227,7 +4266,8 @@
  13C  cL $|G{-n}/|G>0.99 (1966Li03), |G{-n0}/|G=1.00 (1972Ga13).                
  13C  cL L$From (1970CiZY,1973Ab07).                                            
  13C  cL $|q{+2}=0.51 (1958Wi36), 0.35 (1966Li03).                              
- 13C   L 8874      141/2-              205 KEV   15    1        4259      15    
+ 13C   L 8874      141/2-              205 KEV   15    1                        
+ 13C  cL $E{-n}(res) (keV)=4259 {I15}                                           
  13C  cL E$From E{-res}=4259 keV {I15} (1973Fa06); see also E{-res}(keV)=4320   
  13C 2cL {I50} (1960Ts02), 4250 {I20} (1966Li03), 4260 {I20} (1972Ga13) and     
  13C 3cL (1950Fr61, 1961Fo07, 1970CiZY, 1973Ab07, 1973Ho39).                    
@@ -4240,7 +4280,8 @@
  13C  cL $|G{-n}/|G>0.99 (1966Li03), |G{-n0}/|G=1.00 (1972Ga13).                
  13C  cL L$From (1970CiZY,1973Ab07).                                            
  13C  cL $|q{+2}=0.03 (1966Li03).                                               
- 13C   L 9499.71   6 (9/2+)            1.72 KEV  8     1        4937.07   7     
+ 13C   L 9499.71   6 (9/2+)            1.72 KEV  8     1                        
+ 13C  cL $E{-n}(res) (keV)=4937.07 {I7}                                         
  13C  cL E$From E{-res}=4937.07 keV {I7} (1980Ci03: Table 2);                   
  13C 2cL see also E{-res}(keV)=4940 {I10} (1960Ts02), 4935 {I4} (1969Da13),     
  13C 3cL 4940 {I11} (1975He02) and (1956Be98, 1961Fo07, 1970CiZY, 1972Ga13).    
@@ -4250,7 +4291,8 @@
  13C 2cL |G{-lab}=14 keV (1970CiZY).                                            
  13C  cL $|G{-n0}=1.60 keV {I4} (1980Ci03), |G{-n0}/|G=1.00 (1972Ga13).         
  13C  cL L$From (1972Ga13), but this result is inconsistent with later results. 
- 13C   L 9894.50   173/2-              23.7 KEV  4     1        5365.21   18    
+ 13C   L 9894.50   173/2-              23.7 KEV  4     1                        
+ 13C  cL $E{-n}(res) (keV)=5365.21 {I18}                                        
  13C  cL E$From E{-res}=5365.21 keV {I18} (1980Ci03: Table 5b);                 
  13C 2cL see also E{-res}(keV)=5368 {I5} (1969Da13), 5378 {I13} (1975He02)      
  13C 3cL and (1956Be98, 1961Fo07, 1970CiZY, 1972Ga13).                          
@@ -4260,7 +4302,8 @@
  13C 2cL |G{-lab}=30 keV (1970CiZY).                                            
  13C  cL $|G{-n0}=20.6 keV {I5} (1980Ci03), |G{-n0}/|G=0.70 {I10} (1972Ga13).   
  13C  cL L$From (1970CiZY,1972Ga13).                                            
- 13C   L 10753.73  307/2-              50.9 KEV  6     3        6297.07   32    
+ 13C   L 10753.73  307/2-              50.9 KEV  6     3                        
+ 13C  cL $E{-n}(res) (keV)=6297.07 {I32}                                        
  13C  cL E$From E{-res}=6297.07 keV {I32} (1980Ci03: Table 5b);                 
  13C 2cL see also E{-res}(keV)=6294 {I5} (1969Da13), 6295 keV {I16} (1975He02)  
  13C 3cL and (1953Ne01, 1957Bo13, 1961Fo07, 1970CiZY, 1972Ga13).                
@@ -4270,70 +4313,84 @@
  13C 2cL (1970CiZY).                                                            
  13C  cL $|G{-n0}=43.4 keV {I9} (1980Ci03), |G{-n0}/|G=0.70 {I10} (1972Ga13).   
  13C  cL L$From (1972Ga13).                                                     
- 13C   L 10812.8   6                   18.1 KEV  10             6361.1    6     
+ 13C   L 10812.8   6                   18.1 KEV  10                             
+ 13C  cL $E{-n}(res) (keV)=6361.1 {I6}                                          
  13C  cL E$From E{-res}=6361.1 keV {I6} (1980Ci03: Table 5b).                   
  13C  cL T$From (1980Ci03). |G{-n0}=4.7 keV {I3} (1980Ci03).                    
- 13C   L 10941                                                  6500           ?
+ 13C   L 10941                                                                 ?
+ 13C  cL $E{-n}(res) (keV)=6500                                                 
  13C  cL E$From E{-res}=6500 keV (1961Fo07).                                    
- 13C   L 10994     7 (1/2+)                            0        6558      8     
+ 13C   L 10994     7 (1/2+)                            0                        
+ 13C  cL $E{-n}(res) (keV)=6558 {I8}                                            
  13C  cL E$From E{-res}=6558 keV {I8} (1972Ga13); see also E{-res}=6570 keV     
  13C 2cL (1961Fo07).                                                            
  13C  cL J,L$From (1972Ga13).                                                   
  13C  cL $|G{-n0}/|G=0.40 {I10} (1972Ga13).                                     
- 13C   L 11076.01  18                  4.0 KEV   4              6646.71   20    
+ 13C   L 11076.01  18                  4.0 KEV   4                              
+ 13C  cL $E{-n}(res) (keV)=6646.71 {I20}                                        
  13C  cL E$From E{-res}=6646.71 keV {i20} (1980Ci03: Table 5b);                 
  13C 2cL see also E{-res}=6700 keV (1961Fo07).                                  
  13C  cL J$(1980Ci03) identified with the E{-x}=11080 keV; J{+|p}=(1/2-) state  
  13C 2cL in (1976Aj04).                                                         
  13C  cL T$From (1980Ci03). |G{-n0}=2.52 keV {I16} (1980Ci03).                  
- 13C   L 11725     463/2-              129 KEV   40             7350      50    
+ 13C   L 11725     463/2-              129 KEV   40                             
+ 13C  cL $E{-n}(res) (keV)=7350 {I50}                                           
  13C  cL E$From E{-res}=7350 keV {I50} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
  13C  cL $|G{-n0}/|G=0.80 {I8} and |g{+2}=29 keV {I7} (1983To19).               
- 13C   L 11973     905/2+              494 KEV   80             7620      90    
+ 13C   L 11973     905/2+              494 KEV   80                             
+ 13C  cL $E{-n}(res) (keV)=7620 {I90}. See also E{-res}=(7400) keV (1961Fo07:   
+ 13C 2cL identified with the E{-x}=11870 keV; J{+|p}=(7/2-) state).             
  13C  cL E$From E{-res}=7620 keV {I90} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
- 13C  cL S$See also E{-res}=(7400) keV (1961Fo07: identified with the           
- 13C 2cL E{-x}=11870 keV; J{+|p}=(7/2-) state).                                 
  13C  cL J$See also J{+|p}=(|>5/2) (1961Fo07).                                  
  13C  cL T$See also |G=(250) keV (1961Fo07).                                    
  13C  cL $|G{-n0}/|G=0.51 {I6} and |g{+2}=100 keV {I12} (1983To19).             
- 13C   L 12071.9   19(3/2-)            81.5 KEV  33             7726.8    21    
+ 13C   L 12071.9   19(3/2-)            81.5 KEV  33                             
+ 13C  cL $E{-n}(res) (keV)=7726.8 {I21}                                         
  13C  cL E$From E{-res}=7726.8 keV {I21} (1980Ci03: Table 5b).                  
  13C  cL J,T$From (1980Ci03). |G{-n0}=69.0 keV {I30} (1980Ci03).                
- 13C   L 12120     70 3/2+             538 KEV   65             7759      8     
+ 13C   L 12120     70 3/2+             538 KEV   65                             
+ 13C  cL $E{-n}(res) (keV)=7759 {I8}                                            
  13C  cL E$From E{-res}=7780 keV {I80} (1983To19); see also                     
  13C 2cL E{-res}=7759 keV {I8} (1969Da13); 7730 (1961Fo07).                     
  13C  cL J$From (1983To19); see also J{+|p}=(|>7/2) (1961Fo07).                 
  13C  cL T$From (1983To19); see also |G=(200) keV (1961Fo07).                   
  13C  cL $|G{-n0}/|G=0.28 {I5} and |g{+2}=58 keV {I12} (1983To19).              
- 13C   L 12130     465/2-              77 KEV    30             7790      50    
+ 13C   L 12130     465/2-              77 KEV    30                             
+ 13C  cL $E{-n}(res) (keV)=7790 {I50}                                           
  13C  cL E$From E{-res}=7790 keV {I50} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
  13C  cL $|G{-n0}/|G=0.43 {I6} and |g{+2}=29 keV {I7} (1983To19).               
- 13C   L 12139     651/2+              426 KEV   70             7800      70    
+ 13C   L 12139     651/2+              426 KEV   70                             
+ 13C  cL $E{-n}(res) (keV)=7800 {I70}                                           
  13C  cL E$From E{-res}=7800 keV {I70} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
  13C  cL $|G{-n0}/|G=0.50 {I7} and |g{+2}=49 keV {I10} (1983To19).              
- 13C   L 12268     653/2-              186 KEV   50             7940      70    
+ 13C   L 12268     653/2-              186 KEV   50                             
+ 13C  cL $E{-n}(res) (keV)=7940 {I70}                                           
  13C  cL E$From E{-res}=7940 keV {I70} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
  13C  cL $|G{-n0}/|G=0.73 {I8} and |g{+2}=36 keV {I9} (1983To19).               
- 13C   L 12434     467/2-              114 KEV   40             8120      50    
+ 13C   L 12434     467/2-              114 KEV   40                             
+ 13C  cL $E{-n}(res) (keV)=8120 {I50}                                           
  13C  cL E$From E{-res}=8120 keV {I50} (1983To19).                              
  13C  cL J,T$From (1983To19).                                                   
  13C  cL $|G{-n0}/|G=0.42 {I6} and |g{+2}=39 keV {I9} (1983To19).               
  13C  cL $See also E{-res}=(8100) keV; J{+|p}=(|>1/2); |G=(150) keV (1961Fo07). 
- 13C   L 13568       7/2-              619 KEV   50             9350            
+ 13C   L 13568       7/2-              619 KEV   50                             
+ 13C  cL $E{-n}(res) (keV)=9350                                                 
  13C  cL E$From E{-res}=9350 keV (1985To02); see also E{-res}=9300 keV          
  13C 2cL (1961Fo07).                                                            
  13C  cL J$From (1985To02); see also J{+|p}=(|>1/2) (1961Fo07).                 
  13C  cL T$From (1985To02); see also |G=370 keV (1961Fo07).                     
  13C  cL $|G{-n0}/|G=0.18 {I3} (1985To02).                                      
- 13C   L 14167       3/2-                                       10000           
+ 13C   L 14167       3/2-                                                       
+ 13C  cL $E{-n}(res) (keV)=10000                                                
  13C  cL E$From E{-res}=10000 keV (1985To02).                                   
  13C  cL J$From (1985To02).                                                     
- 13C   L 14997       7/2-                                       10900           
+ 13C   L 14997       7/2-                                                       
+ 13C  cL $E{-n}(res) (keV)=10900                                                
  13C  cL E$From E{-res}=10900 keV (1985To02).                                   
  13C  cL J$From (1985To02).                                                     
  13C   L 15108.2   123/2-                                                       
@@ -4341,15 +4398,18 @@
  13C  cL E$From E{-res}(c.m.)=10161.9 keV {I12}(1987Hi03).                      
  13C  cL J$From (1987Hi03).                                                     
  13C  cL $|G{-n0}=0.34 keV {I9} (1987Hi03: weak resonance anomaly).             
- 13C   L 15273       9/2+                                       11200           
+ 13C   L 15273       9/2+                                                       
+ 13C  cL $E{-n}(res) (keV)=11200                                                
  13C  cL E$From E{-res}=11200 (1985To02).                                       
  13C  cL J$From (1985To02).                                                     
  13C  cL $See also E{-x}=15181 keV from E{-res}=11100 keV,                      
  13C 2cL |G=450 keV and J|>3/2 in (1961Fo07).                                   
- 13C   L 15458       3/2-                                       11400           
+ 13C   L 15458       3/2-                                                       
+ 13C  cL $E{-n}(res) (keV)=11400                                                
  13C  cL E$From E{-res}=11400 (1985To02).                                       
  13C  cL J$From (1985To02).                                                     
- 13C   L 16103       (GE1/2)           230 KEV                  12100           
+ 13C   L 16103       (GE1/2)           230 KEV                                  
+ 13C  cL $E{-n}(res) (keV)=12100                                                
  13C  cL E$From E{-res}=12100 keV (1961Fo07).                                   
  13C  cL J,T$From (1961Fo07). See discussion in (1985To02) where an             
  13C 2cL unresolved pair of states with J|p=7/2+ and 5/2- are suggested near    
@@ -4362,7 +4422,8 @@
  13C 2 L ISPIN=(3/2) (1987Hi03)                                                 
  13C  cL E$From E{-res}(c.m.)=13135 keV {I3} (1987Hi03).                        
  13C  cL T$From (1987Hi03); (J+1/2)|G{-n0}/|G=11% {I4} (1987Hi03).              
- 13C   L 19512        5/2-             500 KEV   GE    0,1      15800           
+ 13C   L 19512        5/2-             500 KEV   GE    0,1                      
+ 13C  cL $E{-n}(res) (keV)=15800                                                
  13C  cL E$From E{-res}=15800 keV (1968Bo34,1987To03).                          
  13C  cL J$From (1987To03); see also J{+|p}=1/2 (1968Bo34).                     
  13C  cL T$From (1987To03); see also |G=500 keV (1968Bo34).                     
@@ -4371,22 +4432,28 @@
  13C 2 L ISPIN=(3/2) (1987Hi03)                                                 
  13C  cL E$From E{-res}(c.m.)=15111 keV {I4} (1987Hi03).                        
  13C  cL T$From (1987Hi03); (J+1/2)|G{-n0}/|G=15% {I8} (1987Hi03).              
- 13C   L 20111        1/2-             1090 KEV                 16450           
+ 13C   L 20111        1/2-             1090 KEV                                 
+ 13C  cL $E{-n}(res) (keV)=16450                                                
  13C  cL E$From E{-res}=16450 keV (1987To03).                                   
  13C  cL J,T$From (1987To03). |G{-n0}/|G=0.16 (1987To03).                       
- 13C   L 20111        5/2+             440 KEV                  16450           
+ 13C   L 20111        5/2+             440 KEV                                  
+ 13C  cL $E{-n}(res) (keV)=16450                                                
  13C  cL E$From E{-res}=16450 keV (1987To03).                                   
  13C  cL J,T$From (1987To03). |G{-n0}/|G=0.05 (1987To03).                       
- 13C   L 20185        7/2+             630 KEV                  16530           
+ 13C   L 20185        7/2+             630 KEV                                  
+ 13C  cL $E{-n}(res) (keV)=16530                                                
  13C  cL E$From E{-res}=16530 keV (1987To03).                                   
  13C  cL J,T$From (1987To03). |G{-n0}/|G=0.11 (1987To03).                       
- 13C   L 20296        7/2-             1560 KEV                 16650           
+ 13C   L 20296        7/2-             1560 KEV                                 
+ 13C  cL $E{-n}(res) (keV)=16650                                                
  13C  cL E$From E{-res}=16650 keV (1987To03).                                   
  13C  cL J,T$From (1987To03). |G{-n0}/|G=0.08 (1987To03).                       
- 13C   L 20342        9/2+             320 KEV                  16700           
+ 13C   L 20342        9/2+             320 KEV                                  
+ 13C  cL $E{-n}(res) (keV)=16700                                                
  13C  cL E$From E{-res}=16700 keV (1987To03).                                   
  13C  cL J,T$From (1987To03). |G{-n0}/|G=0.06 (1987To03).                       
- 13C   L 20526        5/2-             500 KEV   AP             16900           
+ 13C   L 20526        5/2-             500 KEV   AP                             
+ 13C  cL $E{-n}(res) (keV)=16900                                                
  13C  cL E$From E{-res}=16900 keV (1987To03).                                   
  13C  cL J,T$From (1987To03).                                                   
  13C   L 21703     4                   18 KEV    9                              
@@ -4489,49 +4556,59 @@
  13C  c  2017HaZY: {+12}C(n,n') E=5.3-6.45 MeV; calculated |s, |s(|q),          
  13C 2c  analyzing power.                                                       
  13C  c  2017Lo02: {+12}C(n,n') E=17.29 MeV; analyzed differential |s(|q) data. 
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=E{-n}(res.) (keV)                                              
  13C  cL E$Level energies are deduced using {+12}C, {+13}C and n masses         
  13C 2cL from (2021Wa16: AME-2020) and the resonance energy E{-n}(res) except   
  13C 3cL where noted. E{-x}=S{-n}+E{-c.m.}(relativistic)                        
- 13C   L 9522                          80 KEV    LT             4960            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 9946                          80 KEV    LT             5420            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 10463                         200 KEV                  5980            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 10758                                                  6300            
- 13C  cL S$From (1959Ha13).                                                     
- 13C   L 10804                         120 KEV                  6350            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 10970                         80 KEV    LT             6530            
- 13C  cL S$From E{-res}=6530 keV which is the average of 6490 keV (1958Hu18)    
- 13C 2cL and 6570 keV (1959Ha13).                                               
+ 13C   L 9522                          80 KEV    LT                             
+ 13C  cL $E{-n}(res.) (keV)=4960 (1959Ha13).                                    
  13C  cL T$From (1959Ha13).                                                     
- 13C   L 11080                         80 KEV    LT             6650            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 11865                         260 KEV                  7500            
- 13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 11957                                                  7600            
- 13C  cL S$From (1958Hu18).                                                     
- 13C   L 12178                         180 KEV                  7840            
- 13C  cL S$From E{-res}=7840 keV which is the average of 7870 keV (1958Hu18)    
- 13C 2cL and 7810 keV (1959Ha13).                                               
+ 13C   L 9946                          80 KEV    LT                             
+ 13C  cL $E{-n}(res.) (keV)=5420 (1959Ha13)                                     
  13C  cL T$From (1959Ha13).                                                     
- 13C   L 12460                         220 KEV                  8145            
- 13C  cL S$From E{-res}=8145 keV which is the average of 8150 keV (1958Hu18)    
- 13C 2cL and 8140 keV (1959Ha13).                                               
- 13C  cL T$From (1959Ha13).                                                     
- 13C   L 13534                         500 KEV                  9310            
+ 13C   L 10463                         200 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=5980                                                
  13C  cL S,T$From (1959Ha13).                                                   
- 13C   L 19798     92                  100 KEV   AP    1        16.1E3    1     
- 13C  cL S$From E{-res}=16.1 MeV {I1} (1987BeYP: however authors deduced        
- 13C 2cL E{-x}=19.9 MeV {I1}).                                                  
+ 13C   L 10758                                                                  
+ 13C  cL $E{-n}(res.) (keV)=6300 (1959Ha13)                                     
+ 13C   L 10804                         120 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=6350 (1959Ha13)                                     
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 10970                         80 KEV    LT                             
+ 13C  cL $E{-n}(res.) (keV)=6530,                                               
+ 13C 2cL from E{-res}=6530 keV which is the average of 6490 keV (1958Hu18)      
+ 13C 3cL and 6570 keV (1959Ha13).                                               
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 11080                         80 KEV    LT                             
+ 13C  cL $E{-n}(res.) (keV)=6650 (1959Ha13)                                     
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 11865                         260 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=7500 (1959Ha13)                                     
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 11957                                                                  
+ 13C  cL $E{-n}(res.) (keV)=7600 (1958Hu18)                                     
+ 13C   L 12178                         180 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=7840,                                               
+ 13C 2cL from E{-res}=7840 keV which is the average of 7870 keV (1958Hu18)      
+ 13C 3cL and 7810 keV (1959Ha13).                                               
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 12460                         220 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=8145,                                               
+ 13C 2cL from E{-res}=8145 keV which is the average of 8150 keV (1958Hu18)      
+ 13C 3cL and 8140 keV (1959Ha13).                                               
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 13534                         500 KEV                                  
+ 13C  cL $E{-n}(res.) (keV)=9310 (1959Ha13)                                     
+ 13C  cL T$From (1959Ha13).                                                     
+ 13C   L 19798     92                  100 KEV   AP    1                        
+ 13C  cL $E{-n}(res.) (keV)=16.1E3 {I1},                                        
+ 13C 2cL from E{-res}=16.1 MeV {I1} (1987BeYP: however authors deduced          
+ 13C 3cL E{-x}=19.9 MeV {I1}).                                                  
  13C  cL T,L$From (1987BeYP). The observed |G corresponds to                    
  13C 2cL |t|?7|*10{+-21} sec.                                                   
- 13C   L 23.0E3    2                   1.6 MEV                  19600           
+ 13C   L 23.0E3    2                   1.6 MEV                                  
+ 13C  cL $E{-n}(res.) (keV)=19600 (1970De14)                                    
  13C 2 L J=(5/2-,1/2-,3/2+,7/2-)                                                
- 13C  cL E,J,T,S$From (1970De14).                                               
+ 13C  cL E,J,T$From (1970De14).                                                 
  13C  cL J$5/2- is concluded in (1970De14); yet they are unable to              
  13C 2cL eliminate (1/2-, 3/2+, 7/2-).                                          
                                                                                 
@@ -5687,7 +5764,6 @@
  13C  cL E,J$From the R-matrix analysis of (1980Ho11) and the                   
  13C 2cL Legendre polynomial analysis of (1979Wo06).                            
  13C 3cL See (1976Ko22, 1977Wo04, 1979Ju01, 1979Wo06, 1980Ho11).                
- 13C  CL T$LABEL=|G                                                             
  13C  cL T$From (1977Wo04) except where noted.                                  
  13C  cL T(A)$From (1977Wo04: system resolution).                               
  13C   L 7560        5/2-                                                       
@@ -5730,7 +5806,7 @@
  13C 2 L FLAG=A                                                                 
  13C   L 17920                         450 KEV   LT                             
  13C 2 L FLAG=A                                                                 
- 13C   L 20.8E3                        3.9 MeV                                  
+ 13C   L 20.8E3                        3.9 MEV                                  
  13C  cL E$(1979Ju01). See also E{-x}=20.5 MeV (1976Ko22).                      
  13C  cL T$From (1976Ko22). |G value is uncertain.                              
  13C   L 24E3      2                   10 MEV     2                             
@@ -5865,12 +5941,13 @@
  13C  c  2023Sa29: {+13}C(e,e),(e,e'); analyzed evidence for |a clustering in   
  13C 2c  {+12,13}C.                                                             
  13C  c                                                                         
- 13C  cL J,L$Deduced from fits to the experimental longitudinal and transverse  
- 13C 2cL form factors. The E|l and M|l components are obtained from the         
- 13C 3cL transverse form factors, whilst the C|l components are obtained        
- 13C 4cL from the longitudinal form factors and have a non-trivial relation     
- 13C 5cL to the E|l components. J is deduced from the E|l and M|l components.   
- 13C  cL L(A)$In some cases, mixing ratios have been obtained                   
+ 13C  cL J$(Also multipolarity) Deduced from fits to the experimental           
+ 13C 2cL longitudinal and transverse form factors. The E|l and M|l components   
+ 13C 3cL are obtained from the transverse form factors, whilst the C|l          
+ 13C 4cL components are obtained from the longitudinal form factors and have a  
+ 13C 5cL non-trivial relation to the E|l components. J is deduced from the E|l  
+ 13C 6cL and M|l components.                                                    
+ 13C  cL J(A)$In some cases, mixing ratios have been obtained                   
  13C 2cL from the B(E|l) and B(M|l)                                             
  13C 3cL strengths. These are listed amongst the level properties since         
  13C 4cL no |g rays are reported in these experiments.                          
@@ -5881,8 +5958,6 @@
  13C 5cL the later works, such as (1989Mi01, 1992Co07) presented transition     
  13C 6cL strengths in the expected upward formalism from inelastic scattering   
  13C 7cL reactions.                                                             
- 13C  CL T$LABEL=|G                                                             
- 13C  CL L$LABEL=Multipolarity                                                  
  13C   L 0           1/2-                                                       
  13C 2 L ISPIN=1/2 (1967Pe07,1989Mi01)                                          
  13C  cL J$From (1967Pe07,1989Mi01).                                            
@@ -5896,10 +5971,10 @@
  13C 2cL (1975La23).                                                            
  13C  cL $The form factor for M1 elastic scattering is discussed in             
  13C 2cL (1982Hi07, 1987Hi09, 1991Mi13).                                        
- 13C   L 3080      301/2+              0.39 EV   6       E1                     
+ 13C   L 3080      301/2+              0.39 EV   6                              
+ 13C  cL $Multipolarity=E1 from (1970Wi04,1987Hi09,1989Mi01).                   
  13C  cL E$From (1970Wi04).                                                     
  13C  cL J$From (1970Wi04,1989Mi01).                                            
- 13C  cL L$From (1970Wi04,1987Hi09,1989Mi01).                                   
  13C  cL T$From (1975Ra22)                                                      
  13C  cL $|G{-|g0}=0.68 eV {I23}; |G{-|g0}/|G{-W}(E1)=0.62                      
  13C 2cL W.u. (1970Wi04).                                                       
@@ -5908,22 +5983,23 @@
  13C 3cL |G{-|g0}=0.52 eV and B(E1,|_) W.u.=0.047 {I10}: noting the uncertainty 
  13C 4cL is double the statistical errors given in (1989Mi01); (DJM) does       
  13C 5cL not understand why the uncertainties were doubled.                     
- 13C   L 3690      203/2-                                M1+E2                  
+ 13C   L 3690      203/2-                                                       
+ 13C  cL $Multipolarity=M1+E2 from (1969Wi22,1970Wi04,1989Mi01); see also       
+ 13C 2cL (1992Co07: M1).                                                        
  13C 2 L ISPIN=1/2 (1971Ya02,1989Mi01)                                          
  13C 3 L FLAG=A                                                                 
  13C  cL E$From (1969Wi22,1970Wi04).                                            
  13C  cL J$From (1969Wi22,1970Wi04,1971Ya02,1989Mi01,1992Co07).                 
- 13C  cL L$From (1969Wi22,1970Wi04,1989Mi01); see also (1992Co07: M1).          
- 13C  cL L$|d (|d)=0.100 {I8} from (1969Wi22,1970Wi04).                         
+ 13C  cL $|d (|d)=0.100 {I8} from (1969Wi22,1970Wi04).                          
  13C  cL $|G{-|g0}(M1)=0.36 eV {I5}; |G{-|g0}(E2)=3.6|*10{+-3} eV {I4};         
  13C 3cL |G{-|g0}(M1)/|G{-W}=0.339 W.u.; |G{-|g0}(E2)/|G{-W}=3.52 W.u.          
  13C 4cL (1969Wi22,1970Wi04).                                                   
  13C  cL $B(M1,|^) W.u.=0.57 {I6}=1.02 |m{-N}{+2} {I11} (1992Co07: transition   
  13C 2cL radius=2.48 fm {I19}).                                                 
  13C  cL $B(C2,|^) W.u.=7.1 {I3} (1989Mi01).                                    
- 13C   L 3850        5/2+                                M2+E3                  
+ 13C   L 3850        5/2+                                                       
+ 13C  cL $Multipolarity=M2+E3 from (1989Mi01).                                  
  13C  cL E,J$From (1970Wi04,1989Mi01,1992Co07).                                 
- 13C  cL L$From (1989Mi01).                                                     
  13C  cL $B(M2,|^) W.u.=0.64 {I25}=5.8 |m{-N}{+2}fm{+2} {I22} (1992Co07:        
  13C 2cL transition radius=1.7 fm {I11}; alternate                              
  13C 3cL B(M2,|^) W.u.=1.16 {I20}=10.5 |m{-N}{+2}fm{+2}                         
@@ -5932,93 +6008,101 @@
  13C 2cL D.J. Millener (DJM), see Table 13.12 in (1991Aj01), indicates          
  13C 3cL |G{-|g0}=6|*10{+-8} eV and B(C3,|_) W.u.=1.3 {I2}: see comment on      
  13C 4cL {+13}C{+*}(3.09).                                                      
- 13C   L 6850      605/2+                                M2+E3                  
+ 13C   L 6850      605/2+                                                       
+ 13C  cL $Multipolarity=M2+E3 from (1989Mi01); see also (1969Wi22,1970Wi04: M2).
  13C  cL E$From (1969Wi22,1970Wi04); see also E{-x}=6860 keV (1989Mi01).        
  13C  cL J$From (1969Wi22,1970Wi04,1989Mi01).                                   
- 13C  cL L$From (1989Mi01); see also (1969Wi22,1970Wi04: M2).                   
  13C  cL $|G{-|g0}(M2)=6.9|*10{+-5} eV {I36}; |G{-|g0}(M2)/|G{-W}=0.055 W.u.    
  13C 2cL (1969Wi22,1970Wi04).                                                   
  13C  cL $B(C3,|^) W.u.=0.32 {I9} (1989Mi01). A priv. comm. with                
  13C 2cL D.J. Millener (DJM), see Table 13.12 in (1991Aj01), indicates          
  13C 3cL |G{-|g0}=3|*10{+-7} eV and B(C3,|_) W.u.=0.10 {I6}: see comment on     
  13C 4cL {+13}C{+*}(3.09).                                                      
- 13C   L 7490        7/2+                                E3+M4                  
- 13C  cL E,J,L$From (1989Mi01).                                                 
- 13C   L 7547      3 5/2-                                E2+M3                  
+ 13C   L 7490        7/2+                                                       
+ 13C  cL $Multipolarity=E3+M4 (1989Mi01)                                        
+ 13C  cL E,J$From (1989Mi01).                                                   
+ 13C   L 7547      3 5/2-                                                       
+ 13C  cL $Multipolarity=E2+M3 (1970Wi04,1989Mi01)                               
  13C 2 L ISPIN=1/2 (1971Ya02,1989Mi01)                                          
  13C  cL E$From (1989Mi01); see also E{-x}=7540 keV {I20} (1969Wi22,1970Wi04),  
  13C 2cL 7550 keV (1971Ya02).                                                   
  13C  cL J$From (1969Wi22,1970Wi04,1971Ya02,1989Mi01).                          
- 13C  cL L$From (1970Wi04,1989Mi01).                                            
  13C  cL $|G{-|g0}(E2)=0.115 eV {I7}; |G{-|g0}(M3)=1.01|*10{+-5} eV {I61};      
  13C 2cL |G{-|g0}(E2)/|G{-W}=3.15 W.u.;                                         
  13C 3cL |G{-|g0}(M3)/|G{-W}=35 W.u. (1969Wi22,1970Wi04).                       
  13C  cL $B(C2,|^) W.u.=10.8 {I3} (1989Mi01: the dominant 7.55 level is not     
  13C 2cL resolved from the much weaker 7.49 and 7.69 levels).                   
- 13C   L 7690        3/2+                                E1+M2                  
- 13C  cL E,J,L$From (1989Mi01); see also E{-x}=7680 keV (1970Wi04).             
+ 13C   L 7690        3/2+                                                       
+ 13C  cL $Multipolarity=E1+M2 (1989Mi01)                                        
+ 13C  cL E,J$From (1989Mi01); see also E{-x}=7680 keV (1970Wi04).               
  13C   L 7830                                                                   
  13C  cL E$From (1970Wi04) where a tail on the 7.54 MeV level is interpreted as 
  13C 2cL a new level; this is not reported in other studies and is not adopted. 
- 13C   L 8200        3/2+                                E1+M2                  
- 13C  cL E,J,L$From (1989Mi01).                                                 
- 13C   L 8860      201/2-              190 KEV   35      E0+M1                  
+ 13C   L 8200        3/2+                                                       
+ 13C  cL $Multipolarity=E1+M2 (1989Mi01)                                        
+ 13C  cL E,J$From (1989Mi01).                                                   
+ 13C   L 8860      201/2-              190 KEV   35                             
+ 13C  cL $Multipolarity=E0+M1 (1969Wi22,1970Wi04,1989Mi01)                      
  13C 2 L ISPIN=1/2 (1989Mi01)                                                   
  13C  cL E$From (1969Wi22,1970Wi04); see also E{-x}=8860 keV                    
  13C 2cL (1971Ya02,1989Mi01).                                                   
  13C  cL J$From (1969Wi22,1970Wi04,1989Mi01).                                   
  13C  cL T$From (1970Wi04).                                                     
- 13C  cL L$From (1969Wi22,1970Wi04,1989Mi01).                                   
  13C  cL $|G{-|g0}(E0)=2.09 fm{+2} {I38} (monopole matrix element in fm{+2});   
  13C 2cL |G{-|g0}(M1)=3.4 eV {I5}; |G{-|g0}(M1)/|G{-W}=0.23 W.u.                
  13C 3cL (1969Wi22,1970Wi04).                                                   
  13C  cL $B(C0,|^) W.u.=0.66 {I2} (1989Mi01).                                   
- 13C   L 9500      7 9/2+                                M4(+E5)                
+ 13C   L 9500      7 9/2+                                                       
+ 13C  cL $Multipolarity=M4(+E5) (1986Hi06,1987Hi09,1989Mi01). In (1986Hi06) the 
+ 13C 2cL electromagnetic components were deduced from the transverse form       
+ 13C 3cL factors. Only an upper limit on electromagnetic strength was obtained, 
+ 13C 4cL consistent with expectations for E5.                                   
  13C 2 L ISPIN=1/2 (1986Hi06,1987Hi09)                                          
  13C  cL E$From (1989Mi01); see also E{-x}=9500 keV (1971Ya02,1986Hi06,1987Hi09)
- 13C  cL J,L$From (1986Hi06,1987Hi09,1989Mi01).                                 
- 13C  cL L$In (1986Hi06) the electromagnetic components were deduced from the   
- 13C 2cL transverse form factors. Only an upper limit on electromagnetic        
- 13C 3cL strength was obtained, consistent with expectations for E5.            
+ 13C  cL J$From (1986Hi06,1987Hi09,1989Mi01).                                   
  13C  cL $B(M4,|^) W.u.=77 {I3} (1989Mi01).                                     
- 13C   L 9900      303/2-                                M1+E2                  
+ 13C   L 9900      303/2-                                                       
+ 13C  cL $Multipolarity=M1+E2 (1969Wi22,1970Wi04,1989Mi01).                     
  13C 2 L FLAG=A                                                                 
  13C  cL E$From (1969Wi22,1970Wi04); see also E{-x}=9900 keV (1989Mi01).        
- 13C  cL J,L$From (1969Wi22,1970Wi04,1989Mi01).                                 
- 13C  cL L$|d (|d)=0.44 {I8} from (1969Wi22).                                   
+ 13C  cL J$From (1969Wi22,1970Wi04,1989Mi01).                                   
+ 13C  cL $|d (|d)=0.44 {I8} from (1969Wi22).                                    
  13C  cL $|G{-|g0}(M1)=0.32 eV {I5}; |G{-|g0}(E2)=6.3|*10{+-3} eV {I21};        
  13C 2cL |G{-|g0}(M1)/|G{-W}=0.0159 W.u.;                                       
  13C 3cL |G{-|g0}(E2)/|G{-W}=0.045 W.u. (1969Wi22,1970Wi04).                    
  13C  cL $B(C2,|^) W.u.=0.11 {I2} (1989Mi01).                                   
- 13C   L 10460       5/2+                                M2+E3                 ?
- 13C  cL E,J,L$From (1989Mi01).                                                 
+ 13C   L 10460       5/2+                                                      ?
+ 13C  cL $Multipolarity=M2+E3 (1989Mi01)                                        
+ 13C  cL E,J$From (1989Mi01).                                                   
  13C   L 10860                                                                  
  13C  cL E$From (1970Wi04) where a slight enhancement is observed in the        
  13C 2cL cross section. This group is not reported in other measurements        
  13C 3cL and is not considered in the Adopted Levels.                           
- 13C   L 11080     5 1/2-                                E0+M1                  
+ 13C   L 11080     5 1/2-                                                       
+ 13C  cL $Multipolarity=E0+M1 from (1969Wi22,1970Wi04,1989Mi01). Results for    
+ 13C 2cL J{+|p}=3/2- are presented, but they are not relevant now.              
  13C  cL E$From (1989Mi01); see also E{-x}=11070 keV {I20} (1969Wi22,1970Wi04), 
  13C 2cL 11100 keV (1971Be51).                                                  
  13C  cL J$From (1989Mi01); see also J{+|p}=(1/2-,3/2-)                         
  13C 2cL (1969Wi22,1970Wi04,1971Be51).                                          
- 13C  cL L$From (1969Wi22,1970Wi04,1989Mi01). Results for J{+|p}=3/2- are       
- 13C 2cL presented, but they are not relevant now.                              
  13C  cL $|G{-|g0}(E0)=2.6 fm{+2} {I3} (monopole matrix element in fm{+2});     
  13C 2cL |G{-|g0}(M1)=1.0 eV {I2};                                              
  13C 3cL |G{-|g0}(M1)/|G{-W}=0.0359 (1969Wi22,1970Wi04).                        
- 13C   L 11750       3/2-                                M1                     
+ 13C   L 11750       3/2-                                                       
+ 13C  cL $Multipolarity=M1 from (1970Wi04); see also (1989Mi01: M1+E2).         
  13C 2 L ISPIN=1/2 (1989Mi01)                                                   
  13C  cL E$From (1989Mi01); see also E{-x}=11720 keV (1971Ya02), 11800 keV      
  13C 2cL (1969Wi22,1970Wi04,1971Be51).                                          
  13C  cL J$From (1969Wi22,1970Wi04,1971Be51,1989Mi01).                          
- 13C  cL L$From (1970Wi04); see also (1989Mi01: M1+E2).                         
  13C  cL $|G{-|g0}(M1)=3.45 eV {I86}; |G{-|g0}(M1)/|G{-W}=0.100                 
  13C 2cL (1970Wi04).                                                            
- 13C   L 11845     5 7/2+               144 KEV  5       E3+M4                  
- 13C  cL E,J,T,L$From (1989Mi01).                                               
+ 13C   L 11845     5 7/2+               144 KEV  5                              
+ 13C  cL $Multipolarity=E3+M4 (1989Mi01)                                        
+ 13C  cL E,J,T$From (1989Mi01).                                                 
  13C  cL $B(C3,|^) W.u.=27.5 for the unresolved doublet (11.85+11.95).          
- 13C   L 11950       5/2+                                M2+E3                  
- 13C  cL E,J,L$From (1989Mi01). See also E{-x}=11970 keV (1971Ya02).            
+ 13C   L 11950       5/2+                                                       
+ 13C  cL $Multipolarity=M2+E3 (1989Mi01)                                        
+ 13C  cL E,J$From (1989Mi01). See also E{-x}=11970 keV (1971Ya02).              
  13C  cL $B(C3,|^) W.u.=27.5 for the unresolved doublet (11.85+11.95).          
  13C   L 12187     10                  109 KEV   48                             
  13C  cL E,T$From (1989Mi01).                                                   
@@ -6033,7 +6117,9 @@
  13C  cL E,T$From (1989Mi01).                                                   
  13C   L 14983     10                  380 KEV   53                             
  13C  cL E,T$From (1989Mi01).                                                   
- 13C   L 15106     2 3/2-                                M1+E2                  
+ 13C   L 15106     2 3/2-                                                       
+ 13C  cL $Multipolarity=M1+E2 from (1969Wi22,1970Wi04,1989Mi01); see also       
+ 13C 2cL (1967Pe07: M1).                                                        
  13C 2 L ISPIN=3/2 (1967Pe07,1971Ya02,1989Mi01)                                 
  13C 3 L FLAG=A                                                                 
  13C  cL E$From (1989Mi01); see also E{-x}=15110 keV {I20} (1969Wi22,1970Wi04), 
@@ -6043,15 +6129,15 @@
  13C  cL $|G{-|g0}(M1)=22.7 eV {I27}; |G{-|g0}(E2)=0.59 eV {I11};               
  13C 2cL |G{-|g0}(M1)/|G{-W}=0.313 W.u.; |G{-|g0}(E2)/|G{-W}=0.50 W.u.          
  13C 3cL (1969Wi22,1970Wi04).                                                   
- 13C  cL L$From (1969Wi22,1970Wi04,1989Mi01); see also (1967Pe07: M1).          
- 13C  cL L$|d (|d)= 0.161 {I17} from (1969Wi22,1970Wi04).                       
+ 13C  cL $|d (|d)= 0.161 {I17} from (1969Wi22,1970Wi04).                        
  13C   L 15526     11                  147 KEV   23                             
  13C  cL E,T$From (1989Mi01).                                                   
- 13C   L 16080     7 7/2+              148 KEV   13      E3+M4                  
+ 13C   L 16080     7 7/2+              148 KEV   13                             
+ 13C  cL $Multipolarity=E3+M4 (1986Hi06)                                        
  13C 2 L ISPIN=1/2 (1986Hi06)                                                   
  13C  cL E,T$From (1989Mi01). See also E{-x}=16080 keV (1986Hi06: probably      
  13C 2cL unresolved).                                                           
- 13C  cL J,L$From (1986Hi06).                                                   
+ 13C  cL J$From (1986Hi06).                                                     
  13C   L 16183     28                  40 KEV    20                            ?
  13C  cL E,T$From (1989Mi01); see also E{-x}=16200 keV, |G=300 keV (1971Be51).  
  13C   L 16900                                                                 ?
@@ -6082,11 +6168,11 @@
  13C 2cL resonance components is somewhat smaller than expected (1971Be51).     
  13C   L 21300                         400 KEV                                  
  13C  cL E,T$From (1971Be51).                                                   
- 13C   L 21466     8 (7/2+,9/2+)       268 KEV   14      M4                     
+ 13C   L 21466     8 (7/2+,9/2+)       268 KEV   14                             
+ 13C  cL $Multipolarity=M4 (1986Hi06)                                           
  13C 2 L ISPIN=3/2 (1986Hi06)                                                   
  13C  cL E,T$From (1989Mi01). See also E{-x}=21470 keV (1986Hi06).              
  13C  cL J$From (1986Hi06).                                                     
- 13C  cL L$From (1986Hi06).                                                     
  13C   L 21800                                                                 ?
  13C  cL E$From (1971Sh09)                                                      
  13C   L 22200                         1100 KEV                                 
@@ -6425,7 +6511,6 @@
  13C 3c  potential, S-factors in the folding model, using a realistic density   
  13C 4c  dependent nucleon-nucleon interaction.                                 
  13C  c  2022Vo02: {+13}C(p,p) E=200 MeV; calculated |s(|q) and A{-y}(|q).      
- 13C  CL T$LABEL=T or |G                                                        
  13C  cL E$Level-energy values                                                  
  13C 2cL listed in, for example, (1982Co08,1988Co05). Angular distributions     
  13C 3cL were studied.                                                          
@@ -6641,32 +6726,35 @@
  13C  c  2016De39: {+13}C({+3}He,{+3}He') E=43.6 MeV; {+13}C({+3}He,{+3}He),    
  13C 2c  E=39.6 MeV; analyzed available data, discussed {+13}C*(3.09) radius.   
  13C  cL ISPIN$From (1969Ba06).                                                 
- 13C  CL S$LABEL=deformations |b                                                
  13C  cL E$E{-x} from (1969Ba06) except where noted.                            
  13C  cL J$From DWBA and shell model analysis in (2000Bu25,2002Th01),           
  13C 2cL except where noted.                                                    
- 13C  cL S$From (1981Pe08).                                                     
+ 13C  cL $Deformations |b from (1981Pe08).                                      
+ 13C 2cL The |b value for the unresolved states at                              
+ 13C 3cL E{-x}=10.8 MeV is 0.035 (1981Pe08).                                    
  13C  cL E(A)$Reported in (1981Pe08).                                           
  13C  cL E(B)$Also reported in (1986Dr03).                                      
  13C  cL E(C)$Also reported in (1981Pe08).                                      
  13C  cL E(D)$Also reported in (2000Bu25,2002Th01).                             
- 13C  cL S(E)$The deformations |b value for the unresolved states at            
- 13C 2cL E{-x}=10.8 MeV is 0.035 (1981Pe08).                                    
  13C  cL L$From (1981Pe08,2000Bu25).                                            
  13C   L 0                                                                      
  13C 3 L FLAG=B                                                                 
- 13C   L 3.09E3      1/2+                               1       0.113           
+ 13C   L 3.09E3      1/2+                               1                       
+ 13C  cL $deformations |b=0.113                                                 
  13C 3 L FLAG=BCD                                                               
  13C 2 L ISPIN=1/2                                                              
- 13C   L 3.68E3      3/2-                               2       0.166           
+ 13C   L 3.68E3      3/2-                               2                       
+ 13C  cL $deformations |b=0.166                                                 
  13C 3 L FLAG=BCD                                                               
  13C 2 L ISPIN=1/2                                                              
  13C  cL E$Unresolved with 3.85 MeV level in (1969Ba06).                        
- 13C   L 3.85E3      5/2+                               3       0.172           
+ 13C   L 3.85E3      5/2+                               3                       
+ 13C  cL $deformations |b=0.172                                                 
  13C 3 L FLAG=BCD                                                               
  13C 2 L ISPIN=1/2                                                              
  13C  cL E$Unresolved with 3.68 MeV level in (1969Ba06).                        
- 13C   L 6.86E3      5/2+                               3       0.055           
+ 13C   L 6.86E3      5/2+                               3                       
+ 13C  cL $deformations |b=0.055                                                 
  13C 3 L FLAG=BC                                                                
  13C   L 7.49E3                                                                 
  13C 3 L FLAG=C                                                                 
@@ -6676,33 +6764,40 @@
  13C 2 L ISPIN=1/2                                                              
  13C  cL E$Unresolved with 7.49 MeV level; the higher state is                  
  13C 2cL 5/2-; T=1/2 (1969Ba06). |DL=2&3 for the unresolved pair.               
- 13C   L 7.68E3      3/2+                               1       0.065           
+ 13C   L 7.68E3      3/2+                               1                       
+ 13C  cL $deformations |b=0.065                                                 
  13C 3 L FLAG=AB                                                                
- 13C   L 8860      301/2-                               0       0.050           
+ 13C   L 8860      301/2-                               0                       
+ 13C  cL $deformations |b=0.050                                                 
  13C 3 L FLAG=CD                                                                
  13C 2 L ISPIN=1/2                                                              
- 13C   L 9500      309/2+                               5       0.072           
+ 13C   L 9500      309/2+                               5                       
+ 13C  cL $deformations |b=0.072                                                 
  13C 3 L FLAG=BC                                                                
  13C   L 9.897E3                                        2                       
  13C 3 L FLAG=A                                                                 
  13C   L 10.75E3                                        2                       
- 13C 3 L FLAG=AE                                                                
+ 13C 3 L FLAG=A                                                                 
  13C  cL E$Unresolved with 10.82 MeV level (1981Pe08).                          
  13C   L 10.82E3                                        2                       
- 13C 3 L FLAG=AE                                                                
+ 13C 3 L FLAG=A                                                                 
  13C  cL E$Unresolved with 10.75 MeV level (1981Pe08).                          
- 13C   L 11.08E3     (3/2-,5/2-)                        2       0.046           
+ 13C   L 11.08E3     (3/2-,5/2-)                        2                       
+ 13C  cL $deformations |b=0.046                                                 
  13C  cL J$From the |DL=2 angular distributions seen in (1981Pe08).             
  13C 3 L FLAG=C                                                                 
  13C  cL E$Weakly populated (1969Ba06).                                         
- 13C   L 11840     30(7/2+)                                     0.12            
+ 13C   L 11840     30(7/2+)                                                     
+ 13C  cL $deformations |b=0.12                                                  
  13C 3 L FLAG=CD                                                                
  13C 2 L ISPIN=1/2                                                              
  13C  cL J$In (1981Pe08) this level is identified with L=2 and J{+|p}=(3/2-),   
  13C 2cL while in, for example (2000Bu25) it is identified with L=3 and 7/2+.   
- 13C   L 15.11E3                                        2       0.065           
+ 13C   L 15.11E3                                        2                       
+ 13C  cL $deformations |b=0.065                                                 
  13C 3 L FLAG=C                                                                 
- 13C   L 16.0E3                                         3       0.062           
+ 13C   L 16.0E3                                         3                       
+ 13C  cL $deformations |b=0.062                                                 
  13C 3 L FLAG=A                                                                 
                                                                                 
  13C     13C(A,A),(A,A'),(A,A'G)                                 24NDS    202410
@@ -6845,9 +6940,7 @@
  13C 2cL 1980Fu04, 1981Pe08, 1983Pi07, 1984De44, 1984DeZR, 1985De11, 2002Ar16,  
  13C 3cL 2006SaZP, 2007SaZS, 2008Ka44, 2010KaZO, 2010KaZZ, 2011DeZY, 2014DeZW,  
  13C 4cL 2015Og04, 2016Bu24, 2016DeZX, 2018Bu05).                               
- 13C  cL J,L,S$From DWBA analysis in (1981Pe08) except where noted.             
- 13C  CL T$LABEL=|G                                                             
- 13C  CL S$LABEL=deformation |b                                                 
+ 13C  cL J,L$From DWBA analysis in (1981Pe08) except where noted.               
  13C  cL E(A)$Unresolved in (1985De11) who determined                           
  13C 2cL |G{-|g}/|G|<3|*10{+-4} (1984DeZR,1985De11) for the unresolved          
  13C 3cL group. In their discussion, they considered various scenerios          
@@ -6860,29 +6953,32 @@
  13C   L 0           1/2-                                0                      
  13C  cL $R{-rms}=2.33 fm {I3} (2018Bu05: E{-|a}=29 MeV); see also              
  13C 2cL 2.31 fm (2011DeZY,2014DeZW) and 2.33 fm (2015Og04: E{-|a}=65,90 MeV).  
- 13C   L 3090        1/2+                                1      0.19            
+ 13C   L 3090        1/2+                                1                      
+ 13C  cL $deformation |b (1981Pe08)=0.19                                        
  13C 2 L BE1=0.096 5 (2021In04)                                                 
  13C  cL $R{-rms}(fm)=3.04 {I22} (2011DeZY), 2.92 {I7} (2014DeZW), 2.98 {I9}    
  13C 2cL (2016DeZX: E{-|a}=65 MeV), 2.88 {I19} and |>2.6 (NRM: Nuclear Rainbow  
  13C 3cL Method) (2016DeZX: E{-|a}=90 MeV), 2.7 {I4} (2018Bu05).                
- 13C   L 3680        3/2-                                2      0.17            
+ 13C   L 3680        3/2-                                2                      
+ 13C  cL $deformation |b (1981Pe08)=0.17. See also |b=0.54 (WS: Woods-Saxon     
+ 13C 2cL form), 0.51 (DF: double folding calculation) at E{-|a}=29 MeV and      
+ 13C 2cL |b=0.44 (WS), 0.4 (DF) at E{-|a}=50 MeV (2016Bu24).                    
  13C 2 L BE2=0.00560 20 (2021In04)                                              
  13C  cL $B(E2)|_|?6 e{+2}fm{+4} (1966Ha19); DWBA fit is rather poor.           
- 13C  cL S$See also |b=0.54 (WS: Woods-Saxon form), 0.51 (DF: double folding    
- 13C 2cL calculation) at E{-|a}=29 MeV and |b=0.44 (WS), 0.4 (DF) at E{-|a}=50  
- 13C 2cL MeV (2016Bu24).                                                        
  13C  cL $B(E2)|^|?13.7 e{+2}fm{+4}, |d{-2}=1.05 fm (2022Go16)                  
- 13C   L 3850        5/2+                                3      0.31            
+ 13C   L 3850        5/2+                                3                      
+ 13C  cL $deformation |b (1981Pe08)=0.31                                        
  13C 2 L BE3=0.000472 26 (2021In04)                                             
  13C  cL $B(E3)|^|?220 e{+2}fm{+6}, |d{-3}=0.82 fm (2022Go16)                   
  13C   G 169                                                                    
  13C 3 G FL=3680                                                                
- 13C   L 6860        5/2+                                3      0.042           
+ 13C   L 6860        5/2+                                3                      
+ 13C  cL $deformation |b (1981Pe08)=0.042. See also |b=0.54 (WS), 0.51 (DF) at  
+ 13C 2cL E{-|a}=29 MeV (2016Bu24).                                              
  13C  cL $|G{-|g}/|G|<3|*10{+-4} (1984DeZR,1985De11). |G{-|g}|<1.5 eV using     
  13C 2cL |G=5.2 keV from (1982Kn02: {+12}C(n,x)).                               
  13C  cL $(1985De11) indicates that the most probable channel for the decay of  
  13C 2cL this state is the E1 transition to the 3.69 MeV, 3/2- level.           
- 13C  cL S$See also |b=0.54 (WS), 0.51 (DF) at E{-|a}=29 MeV (2016Bu24).        
  13C   L 7490                                                                   
  13C 2 L FLAG=A                                                                 
  13C  cL E$Unresolved in (1966Ha19,1974Fe08,1981Pe08,1984DeZR,1985De11).        
@@ -6896,14 +6992,16 @@
  13C  cL E$Unresolved in (1966Ha19,1974Fe08,1981Pe08,1984DeZR,1985De11).        
  13C  cL $B(E2; IS(isoscalar transition))=77 fm{+4} {I8} (2007SaZS);            
  13C 2cL B(E2)|_|?6 e{+2}fm{+4} (1966Ha19); DWBA fit is rather poor.            
- 13C  cL S$See also |b=0.54 (WS), 0.51 (DF) at E{-|a}=29 MeV and |b=0.44 (WS),  
- 13C 2cL 0.4 (DF) at E{-|a}=50 (2016Bu24).                                      
+ 13C  cL $deformtaion |b: See also |b=0.54 (WS), 0.51 (DF) at E{-|a}=29 MeV and 
+ 13C 2cL |b=0.44 (WS), 0.4 (DF) at E{-|a}=50 (2016Bu24).                        
  13C  cL $B(E2)|^|?20.5 e{+2}fm{+4}, |d{-2}=1.02 fm (2022Go16)                  
- 13C   L 7686      6 3/2+              70 KEV    5       1      0.097           
+ 13C   L 7686      6 3/2+              70 KEV    5       1                      
+ 13C  cL $deformation |b (1981Pe08)=0.097                                       
  13C 2 L FLAG=A                                                                 
  13C  cL $T=1/2 (1980Fu04)                                                      
  13C  cL E,T$From (1980Fu04).                                                   
- 13C   L 8860        1/2-                                0      0.10            
+ 13C   L 8860        1/2-                                0                      
+ 13C  cL $deformation |b (1981Pe08)=0.10                                        
  13C  cL $B(E0)|^=29.6 {I23} (2021In04)                                         
  13C  cL $B(E0,IS)=55 fm{+4} {I6} (2007SaZS); see also preliminary results      
  13C 2cL B(E0,IS)=37 fm{+4} {I6} (2008Ka04) and 42 fm{+4} {I6}                  
@@ -6912,7 +7010,8 @@
  13C 2cL R{-|a}=65, 90 MeV) and 2.63 {I16} (E{-|a}=90 MeV) (2016DeZX),          
  13C 3cL 2.50 {I32} (exotic state) (2018Bu05).                                  
  13C  cL $B(E0)|^|?0.65 e{+2}, |d{-0}=0.14 fm (2022Go16)                        
- 13C   L 9500        9/2+                                5      0.16            
+ 13C   L 9500        9/2+                                5                      
+ 13C  cL $deformation |b (1981Pe08)=0.16                                        
  13C  cL $Intense neutron decay to the 1st excited state                        
  13C 2cL of {+12}C with probability 20% {I10} assuming the angular distribution 
  13C 3cL of the neutrons is isotropic.                                          
@@ -6926,13 +7025,15 @@
  13C   L 10753       (7/2-)                                                     
  13C  cL E,J$Unresolved doublet (1981Pe08,2021In04).                            
  13C 2 L BE4=0.0000037 14 (2021In04)                                            
- 13C   L 10820       (5/2-)                             2       0.18            
+ 13C   L 10820       (5/2-)                             2                       
+ 13C  cL $deformation |b (1981Pe08)=0.18                                        
  13C  cL E,J$Unresolved doublet (1981Pe08,2021In04).                            
  13C 2 L BE2=0.00017 1 (2021In04)                                               
  13C   L 11010                                                                  
  13C  cL E$From (2014DeZW).                                                     
  13C 2 L BE1 LT 0.023 (2021In04)                                                
- 13C   L 11080       (1/2-)                              0      0.15            
+ 13C   L 11080       (1/2-)                              0                      
+ 13C  cL $deformation |b (1981Pe08)=0.15                                        
  13C  cL $B(E0)|^=19.2 {I3} (2021In04)                                          
  13C  cL J$(1981Pe08) report a |DL=2 J{+|p}=(3/2-,5/2-) angular distribution,   
  13C 2cL but we take |DL=0 J{+|p}=(1/2-), which is reported                     
@@ -6941,7 +7042,8 @@
  13C 2cL 18 fm{+4} {I3} (2008Ka44) and 23 fm{+4} {I3} (2010KaZO,2010KaZZ).      
  13C   L 11748                                                                  
  13C 2 L BE2=0.00056 16 (2021In04)                                              
- 13C   L 11850       (7/2+)                              3      0.35            
+ 13C   L 11850       (7/2+)                              3                      
+ 13C  cL $deformation |b (1981Pe08)=0.35                                        
  13C 2 L BE3=0.00074 8 (2021In04)                                               
  13C  cL J$(1981Pe08) report a |DL=2 J{+|p}=(3/2-) angular distribution,        
  13C 2cL but we take |DL=3 J{+|p}=(7/2+), which is reported                     
@@ -6976,7 +7078,8 @@
  13C  cL E,J,L$From (2021In04)                                                  
  13C   L 15110       3/2-                                2                      
  13C 3 L ISPIN=3/2 (1981Pe08)                                                   
- 13C   L 16080       7/2+                                3      0.1       LT    
+ 13C   L 16080       7/2+                                3                      
+ 13C  cL $deformation |b (1981Pe08)=0.1 {ILT}                                   
  13C   L 16.1E3    1  (1/2+,3/2+)                        1                      
  13C 2 L BE1=2.1 8 (2021In04)                                                   
  13C 3 L FLAG=B                                                                 
@@ -7065,18 +7168,19 @@
  13C  c  1998Gr21: {+13}C({+9}Be,{+9}Be) E=27 MeV; calculated |s(|q); deduced   
  13C 2c  optical model parameters, nuclear compressibility constant.            
  13C  cL E,J,L,ISPIN$From DWBA analysis in (1990Ba16).                          
- 13C  CL S$LABEL=L{-|a}=2 |a-cluster spectroscopic strengths                    
- 13C   L 0           1/2-                                       0.407           
+ 13C   L 0           1/2-                                                       
+ 13C  cL $L{-|a}=2 |a-cluster spectroscopic strengths=0.407 (1990Ba16).         
  13C 2 L ISPIN=1/2                                                              
- 13C  cL S$From (1990Ba16).                                                     
  13C  cL $|s(7|'-90|')=1777 mb {I250} and |s(90|'-170|')= 0.39 mb {I12}         
- 13C   L 3680        3/2-                                       0.0214          
+ 13C   L 3680        3/2-                                                       
+ 13C  cL $L{-|a}=2 |a-cluster spectroscopic strengths=0.0214 (1990Ba16); see    
+ 13C 2cL also 0.235 for L{-|a}=0 (1990Ba16).                                    
  13C 2 L ISPIN=1/2                                                              
- 13C  cL S$From (1990Ba16); see also 0.235 for L{-|a}=0 (1990Ba16).             
  13C  cL $|s(10|'-90|')=6.5 mb {I98} and |s(90|'-170|')= 0.38 mb {I11}          
- 13C   L 7550        5/2-                                       0.0014          
+ 13C   L 7550        5/2-                                                       
+ 13C  cL $L{-|a}=2 |a-cluster spectroscopic strengths=0.0014 (1990Ba16); see    
+ 13C 2cL also 0.212 for L{-|a}=4 (1990Ba16).                                    
  13C 2 L ISPIN=1/2                                                              
- 13C  cL S$From (1990Ba16); see also 0.212 for L{-|a}=4 (1990Ba16).             
  13C  cL $|s(10|'-92|')=4.93 mb {I74} and |s(92|'-170|')= 0.31 mb {I12}         
                                                                                 
  13C     13C(11B,11B)                                            24NDS    202410
@@ -7569,7 +7673,6 @@
  13C 3c  cross sections. Compared with other |s models.                         
  13C  c  2023Pa09: Global analysis on (n,|a) systematics and reaction mechanism 
  13C  cL J$From Adopted Levels.                                                 
- 13C  CL T$LABEL=T{-1/2} or |G                                                  
  13C  cL T$Listed in (2001Ne09).                                                
  13C  cL E(A)$Also reported in (1968Ma10, 1968Si06, 1970Aj03, 1973Bo26:         
  13C 2cL unresolved triplet).                                                   
@@ -7644,10 +7747,10 @@
  13C  c  1966Pe08: {+20}Ne(n,2|a) E=14.2 MeV; gas-chamber study; analyzed Q.    
  13C  c  1971Ka18: {+20}Ne(n,2|a) E=14.3 MeV; ionization chamber active target; 
  13C 2c  measured Q.                                                            
- 13C  CL S$LABEL=Cross Section (mb)                                             
- 13C   L 0                                                      41.8      81    
+ 13C   L 0                                                                      
+ 13C  cL $Cross Section (mb)=41.8 {I81} (1971Ka18), relative to                 
+ 13C 2cL {+12}C(n,|a{-0})=76 mb {I11}.                                          
  13C  cL $Q{-0}=-7.00 MeV {I2} (1971Ka18); see also Q=-6.94 MeV (1966Pe08).     
- 13C  cL S$(1971Ka18: relative to {+12}C(n,|a{-0})=76 mb {I11}).                
                                                                                 
  13C     93NB(12C,13C)                 2020Na24                  24NDS    202410
  13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
@@ -7690,7 +7793,6 @@
  13C 4c  scintillators while Si |DE-E telescopes measured the {+12}C ions.      
  13C 5c  Deduced levels, |G.                                                    
  13C  cL DICT$({+14}N,n12c)=({+14}n,n{+12}C)                                    
- 13C  CL T$LABEL=|G                                                             
  13C   L 6864                          6 KEV                                    
  13C  cL E,T$From (1987Ki05).                                                   
  13C  cL ${+13}C*(6864)|)n+{+12}C{-g.s.} with E{-decay}=1.918 MeV.              
