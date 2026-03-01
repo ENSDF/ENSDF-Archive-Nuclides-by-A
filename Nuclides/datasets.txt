@@ -1,4 +1,4 @@
-#---/ensdf-20260202/----2026-12-04 03:59:54
+#---/ensdf-20260301/----2026-12-04 04:00:59
   1      COMMENTS                                                05NDS    200601|20051031|FUL|Balraj Singh
   1      REFERENCES                                              05NDS    200601|20060101
   1NN    ADOPTED LEVELS                                          05NDS    200601|20051031|FUL|Balraj Singh
@@ -43,7 +43,7 @@
   4H     ADOPTED LEVELS                1992TI02                  92NP     199807|20090304|ERR|J.H.Kelley|fixed typo
   4HE    ADOPTED LEVELS                1992TI02                  92NP     199807|20050411|FMT|J.Tuli|corrected typo/fmt
   4LI    ADOPTED LEVELS                1992TI02                  92NP     199807|19911008|FUL|J.H.Kelley+
-#----ensdf.004 19911008-20230925 nuc:4 ds:11 rec:258 lv:30 g:0 ln:813 lf:64973
+#----ensdf.004 19911008-20230925 nuc:4 ds:11 rec:253 lv:30 g:0 ln:810 lf:64730
   5      COMMENTS                                                02NP     200212|20010823|FUL|D.R.Tilley+
   5      REFERENCES                                                             
   5H     ADOPTED LEVELS                                          ENSDF    201903|20190228|FUL|J.E.Purcell+
@@ -189,7 +189,7 @@
   7B     7LI(PI+,PI-)                  1981SEZR                  ENSDF    201406|20140601|FUL|J.Kelley+
   7B     9BE(9C,7B)                    2011CH32                  ENSDF    201406|20140601|FUL|J.Kelley+
   7B     10B(3HE,6HE)                  1967MC14                  ENSDF    201406|20140601|FUL|J.Kelley+
-#----ensdf.007 20010823-20230928 nuc:5 ds:63 rec:1129 lv:226 g:9 ln:2305 lf:181665
+#----ensdf.007 20010823-20230928 nuc:5 ds:63 rec:1123 lv:226 g:9 ln:2304 lf:181584
   8      COMMENTS                                                04NP     200505|20040331|UPD|J.H.Kelley+|Using 2004Ti06, and references cited therein, updated data sets to generally conform with ENSDF policies and proceedures
   8      REFERENCES                                              04NP     200505|20050501
   8HE    ADOPTED LEVELS                                          04NP     200505|20040331|UPD|J.H.Kelley+|Using 2004Ti06, and references cited therein, updated data sets to generally conform with ENSDF policies and proceedures
@@ -782,7 +782,7 @@
  13B     13C(PI-,PI0)                  1994HA41                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     13C(N,P)                      1996WA06                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     13C(D,2HE)                    1986MO27                  24NDS    202410|20240801|FUL|J.H.Kelley+
- 13B     13C(T,3HE)                    2009GU23                  24NDS    202410|20240801|FUL|J.H.Kelley+
+ 13B     13C(T,3HE)                    2009GU23                  24NDS    202410|20260220|FMT|C.Morse|Format changes to comply with JSON format
  13B     14C(G,P)                      1991MC05                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     14C(D,3HE)                    2016BE08                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     14C(T,4HE)                    1979SE07                  24NDS    202410|20240801|FUL|J.H.Kelley+
@@ -797,13 +797,14 @@
  13B     232TH(18O,13B),232TH(22NE,13B)1969AR13,1977AR06         24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     U(P,13B),232TH(P,13B)         1973BO30                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13B     238U(18O,13B)                 2018ST06                  24NDS    202410|20240801|FUL|J.H.Kelley+
- 13C     ADOPTED LEVELS, GAMMAS                                  24NDS    202410|20240801|FUL|J.H.Kelley+
+ 13C     ADOPTED LEVELS, GAMMAS                                  24NDS    202410|20260227|MOD|C.Morse|Adjusted XREF d to match DSID of modified 12C(t,d) dataset
  13C     13B B- DECAY                                            24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     10B(6LI,3HE)                                            24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     10B(7LI,A)                                              24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     10B(14N,11C)                                            24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     11B(6LI,A)                                              24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(P,PI+)                                              24NDS    202410|20240801|FUL|J.H.Kelley+
+ 13C     12C(T,D)                      1966GL01,1988SI08         24NDS    202410|20260227|MOD|C.Morse|Adjusted DSID to facilitate dataset sorting during JSON conversion
  13C     12C(3HE,2P)                                             24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(A,3HE)                                              24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(14N,13N)                                            24NDS    202410|20240801|FUL|J.H.Kelley+
@@ -837,7 +838,6 @@
  13C     12C(N,P):RES                  1968RI02,1972Bo73         24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(N,N'),(N,N'G):RES                                   24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(D,P),(D,PG)                                         24NDS    202410|20240801|FUL|J.H.Kelley+
- 13C     12C(T,D),13C(T,T),(T,T')      1966GL01,1988SI08         24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(7LI,6LI),(8LI,7LI)                                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(9BE,8BE)                                            24NDS    202410|20240801|FUL|J.H.Kelley+
  13C     12C(11B,10B),(12C,11C)                                  24NDS    202410|20240801|FUL|J.H.Kelley+
@@ -942,7 +942,7 @@
  13O     208PB(13O,13O)                2022WA16                  24NDS    202410|20240801|FUL|J.H.Kelley+
  13F     ADOPTED LEVELS                                          24NDS    202410|20240801|FUL|J.H.Kelley+
  13F     9BE(13O,13F)                  2021CH19                  24NDS    202410|20240801|FUL|J.H.Kelley+
-#----ensdf.013 20240801-20240801 nuc:7 ds:211 rec:5714 lv:1562 g:156 ln:16568 lf:1325128
+#----ensdf.013 20240801-20260227 nuc:7 ds:211 rec:5714 lv:1562 g:156 ln:16584 lf:1326424
  14      COMMENTS                                                91NP     200110|19900701|FUL|F.Ajzenberg-Selove+
  14      REFERENCES                                                             
  14LI    ADOPTED LEVELS:UNOBSERVED     1991AJ01                  91NP     202205|20220501|FUL|F.Ajzenberg-Selove+
@@ -1314,7 +1314,7 @@
  17NE    PB(17NE,17NE)                 2016MA42                           202110|20180116|FUL|J.H.Kelley+
  17NA    ADOPTED LEVELS                                          ENSDF    201903|20170901|FUL|J.H.Kelley+
  17NA    9BE(17NE,17NA)                2017BR07                  ENSDF    201903|20170901|FUL|J.H.Kelley+
-#----ensdf.017 19921231-20210805 nuc:7 ds:124 rec:3815 lv:1610 g:146 ln:10618 lf:850138
+#----ensdf.017 19921231-20210805 nuc:7 ds:124 rec:3814 lv:1610 g:146 ln:10617 lf:850057
  18      COMMENTS                                                95NP     199607|19960701
  18      REFERENCES                                                             
  18HE    ADOPTED LEVELS:UNOBSERVED                               95NP     202205|20220501|FUL|Tilley+
@@ -1636,7 +1636,7 @@
  21MG    SI(P,X):MOMM1                 2009KR05                  15NDS    201507|20150115|FUL|R.B.Firestone
  21MG    U(P,X),SI(P,X):RADIUS         2012YO01                  15NDS    201507|20150115|FUL|R.B.Firestone
  21AL    ADOPTED LEVELS                                          15NDS    201507|20150115|FUL|R.B.Firestone
-#----ensdf.021 20150115-20220501 nuc:9 ds:68 rec:2489 lv:1104 g:634 ln:3941 lf:313781
+#----ensdf.021 20150115-20220501 nuc:9 ds:68 rec:2489 lv:1104 g:634 ln:3974 lf:316454
  22      COMMENTS                                                15NDS    201507|20150401|FUL|M.Shamsuzzoha Basunia
  22      REFERENCES                                              15NDS    201507|20150701
  22C     ADOPTED LEVELS                                          15NDS    201507|20150401|FUL|M.Shamsuzzoha Basunia
@@ -1714,7 +1714,7 @@
  22AL    ADOPTED LEVELS                                          15NDS    201507|20211222|ERR|M.S.Basunia|Revised DSID 22SI B+ DECAY to 22SI EC DECAY in XREF
  22AL    22SI EC DECAY                 1996BL11                  15NDS    201507|20211222|ERR|M.S.Basunia|Revised DSID 22SI B+ DECAY to 22SI EC DECAY.
  22SI    ADOPTED LEVELS                                          15NDS    201507|20150401|FUL|M.Shamsuzzoha Basunia
-#----ensdf.022 20150401-20250506 nuc:9 ds:77 rec:4561 lv:2093 g:1210 ln:7403 lf:593483
+#----ensdf.022 20150401-20250506 nuc:9 ds:77 rec:4559 lv:2093 g:1210 ln:7405 lf:593645
  23      COMMENTS                                                21NDS    202101|20200601|FUL|M.S.Basunia+
  23N     ADOPTED LEVELS                                          21NDS    202101|20200601|FUL|M.S.Basunia+
  23N     2H(24O,P)                     2017JO06                  21NDS    202101|20200601|FUL|M.S.Basunia+
@@ -1803,7 +1803,7 @@
  23AL    12C(23AL,P22MG)               2005GO33,2011BA27         21NDS    202101|20200601|FUL|M.S.Basunia+
  23SI    ADOPTED LEVELS                                          21NDS    202101|20200601|FUL|M.S.Basunia+
  23SI    9BE(24SI,23SI)                2008GA10                  21NDS    202101|20200601|FUL|M.S.Basunia+
-#----ensdf.023 20200601-20200601 nuc:8 ds:88 rec:5890 lv:2245 g:2462 ln:11558 lf:929158
+#----ensdf.023 20200601-20200601 nuc:8 ds:88 rec:5890 lv:2245 g:2462 ln:11559 lf:929239
  24      COMMENTS                                                22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24N     ADOPTED LEVELS                                          22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24O     ADOPTED LEVELS                                          22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
@@ -1868,7 +1868,7 @@
  24MG    20NE(A,A),(A,A'):Resonances   1991AB05,1992DA10,1954GO7022NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24MG    20NE(6LI,D),(7LI,T)           1977AN06,1973LE23         22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24MG    22NE(3HE,N)                   1975PE11,1969AD02         22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
- 24MG    23NA(P,G),(P,P'),(P,X),       1990EN02,1989KE04,1987VA2422NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
+ 24MG    23NA(P,G),(P,P'),(P,X),       1990EN02,1989KE04,1987VA2422NDS    202211|20260219|FMT|C.Morse|Moved S column to comments to comply with JSON format
  24MG    24MG(PI+,PI+'),(PI-,PI-')     1990BL04                  22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24MG    24MG(P,P'),(POL P,P'),        1976MO27,1978ZW01,1988BL0822NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24MG    24MG(3HE,3HE')                1978PE03                  22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
@@ -1896,7 +1896,7 @@
  24SI    2H(23AL,NG)                   2019WO01                  22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24SI    9BE(26SI,24SIG)               2006YO05,2020LO05         22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
  24SI    12C(24SI,23ALPG)              2012BA33                  22NDS    202211|20220331|FUL|M.Shamsuzzoha Basunia+
-#----ensdf.024 20220331-20220331 nuc:8 ds:92 rec:6014 lv:2424 g:2341 ln:12608 lf:1013888
+#----ensdf.024 20220331-20260219 nuc:8 ds:92 rec:6015 lv:2424 g:2341 ln:12708 lf:1021988
  25      COMMENTS                                                25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25N     ADOPTED LEVELS:UNOBSERVED                               25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25O     ADOPTED LEVELS                                          25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
@@ -1953,7 +1953,7 @@
  25MG    27AL(MU-,NU2NG)               2007ME18                  25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25MG    28SI(MU-,NUP2NG)              2007ME18                  25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25AL    ADOPTED LEVELS, GAMMAS                                  25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
- 25AL    24MG(P,G),(P,P'G)                                       25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
+ 25AL    24MG(P,G),(P,P'G)                                       25NDS    202508|20260226|FMT|C.Morse|Small adjustments for JSON translation
  25AL    24MG(D,N)                     1978BO14,1968FU03,1966BU0725NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25AL    24MG(3HE,D),(POL 3HE,D)       1973BR27,1975PE05,1981EN0425NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25AL    25MG(3HE,T)                   2004FU02,2006FU15         25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
@@ -1969,7 +1969,7 @@
  25SI    9BE(25AL,25SIG)               2018LO10                  25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25P     ADOPTED LEVELS                                          25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
  25P     9BE(32S,XG)                   2011FO08                  25NDS    202508|20250531|FUL|M.Shamsuzzoha Basunia+
-#----ensdf.025 20250531-20250531 nuc:9 ds:72 rec:3774 lv:1410 g:1321 ln:8345 lf:670185
+#----ensdf.025 20250531-20260226 nuc:9 ds:72 rec:3772 lv:1410 g:1321 ln:8357 lf:671157
  26      COMMENTS                                                16NDS    201604|20160201|FUL|M.S.Basunia+
  26      REFERENCES                                              16NDS    201604|20160401
  26O     ADOPTED LEVELS                                          16NDS    201604|20160201|FUL|M.S.Basunia+
@@ -2214,7 +2214,7 @@
  29CL    ADOPTED LEVELS                                          ENSDF    201602|20160131|FUL|Balraj Singh
  29CL    COMMENTS                                                ENSDF    201602|20160131|FUL|Balraj Singh
  29CL    30AR P DECAY:(2+) STATE       2015MU13                  ENSDF    201602|20160131|FUL|Balraj Singh
-#----ensdf.029 20120101-20160622 nuc:9 ds:47 rec:2747 lv:804 g:1023 ln:4194 lf:335954
+#----ensdf.029 20120101-20160622 nuc:9 ds:47 rec:2746 lv:804 g:1023 ln:4192 lf:335792
  30      COMMENTS                                                24NDS    202408|20240531|FUL|M.S.Basunia+
  30F     ADOPTED LEVELS:UNOBSERVED                               24NDS    202408|20240531|FUL|M.S.Basunia+
  30NE    ADOPTED LEVELS, GAMMAS                                  24NDS    202408|20240531|FUL|M.S.Basunia+
@@ -2258,7 +2258,7 @@
  30SI    29SI(D,P)                     1960BR17,1961ZH01,1963GU0224NDS    202408|20240531|FUL|M.S.Basunia+
  30SI    30SI(G,G'),(POL G,G')         1984BE26                  24NDS    202408|20240531|FUL|M.S.Basunia+
  30SI    30SI(E,E')                    1994PE08                  24NDS    202408|20240531|FUL|M.S.Basunia+
- 30SI    31P(E,E'P)                    1992WE08                  24NDS    202408|20240531|FUL|M.S.Basunia+
+ 30SI    31P(E,E'P)                    1992WE08                  24NDS    202408|20260226|FMT|C.Morse|Small adjustments for JSON translation
  30SI    30SI(P,P')                    1960WH04                  24NDS    202408|20240531|FUL|M.S.Basunia+
  30SI    30SI(N,N'G)                   1970DI10                  24NDS    202408|20240531|FUL|M.S.Basunia+
  30SI    30SI(POL 3HE,3HE),(3HE,3HE')  1986HA24                  24NDS    202408|20240531|FUL|M.S.Basunia+
@@ -2291,7 +2291,7 @@
  30AR    ADOPTED LEVELS                                          24NDS    202408|20240531|FUL|M.S.Basunia+
  30AR    9BE(31AR,30AR)                2018XU04,2015MU13         24NDS    202408|20240531|FUL|M.S.Basunia+
  30AR    31K P DECAY                   2019KO18                  24NDS    202408|20240531|FUL|M.S.Basunia+
-#----ensdf.030 20240531-20240531 nuc:10 ds:76 rec:6358 lv:2029 g:3051 ln:12509 lf:1007149
+#----ensdf.030 20240531-20260226 nuc:10 ds:76 rec:6354 lv:2029 g:3051 ln:12547 lf:1010227
  31      COMMENTS                                                22NDS    202209|20220624|FUL|Jun Chen+
  31F     ADOPTED LEVELS                                          ENSDF    202206|20220624|FUL|Jun Chen+
  31NE    ADOPTED LEVELS                                          22NDS    202209|20220624|FUL|Jun Chen+
@@ -2401,7 +2401,7 @@
  31AR    9BE(32AR,31AR)                2005GA54                  22NDS    202209|20220624|FUL|Jun Chen+
  31K     ADOPTED LEVELS                                          22NDS    202209|20221123|MOD|Jun Chen+|Decay mode: %3P to %1P; comments for g.s., excited states reworded
  31K     1H(31AR,31K)                  2019KO18                  22NDS    202209|20221123|MOD|Jun Chen+|Comments for g.s. and excited states reworded
-#----ensdf.031 20220624-20221123 nuc:11 ds:109 rec:8653 lv:2956 g:4097 ln:19648 lf:1582768
+#----ensdf.031 20220624-20221123 nuc:11 ds:109 rec:8651 lv:2956 g:4097 ln:19654 lf:1583254
  32      COMMENTS                                                25NDS    202503|20241031|FUL|Jun Chen
  32F     ADOPTED LEVELS:NOT OBSERVED                             25NDS    202503|20241031|FUL|Jun Chen
  32NE    9BE(33NA,32NEG)               2019MU03                  25NDS    202503|20241031|FUL|Jun Chen
@@ -2453,9 +2453,9 @@
  32P     34S(POL D,A),(D,A)            1977BA68,1982MA25         25NDS    202503|20241031|FUL|Jun Chen
  32P     2H(31P,PG)                    1997KA15                  25NDS    202503|20241031|FUL|Jun Chen
  32P     30SI(A,D)                     1976DE24,1986DA18         25NDS    202503|20241031|FUL|Jun Chen
- 32P     31P(N,N),(N,G),(N,X):RES      2018MUZY                  25NDS    202503|20241031|FUL|Jun Chen
+ 32P     31P(N,N),(N,G),(N,X):RES      2018MUZY                  25NDS    202503|20260219|FMT|C.Morse|Moved resonance widths to comments for JSON format
  32P     32S(MU-,G)                    1999GO23                  25NDS    202503|20241031|FUL|Jun Chen
- 32P     32S(D,2HE)                    2004GR18                  25NDS    202503|20241031|FUL|Jun Chen
+ 32P     32S(D,2HE)                    2004GR18                  25NDS    202503|20260220|FMT|C.Morse|Adjustment to comply with JSON formatx
  32P     34S(P,3HE)                    1969HA19,1970HA10         25NDS    202503|20241031|FUL|Jun Chen
  32P     35CL(K-,XG),37CL(K-,XG)       1972WI04                  25NDS    202503|20241031|FUL|Jun Chen
  32S     ADOPTED LEVELS, GAMMAS                                  25NDS    202503|20241031|FUL|Jun Chen
@@ -2508,7 +2508,7 @@
  32AR    32S(PI+,PI-)                  1988MO15                  25NDS    202503|20241031|FUL|Jun Chen
  32AR    COULOMB EXCITATION            2002CO09                  25NDS    202503|20241031|FUL|Jun Chen
  32AR    9BE(37CA,XG)                  2007BU15                  25NDS    202503|20241031|FUL|Jun Chen
-#----ensdf.032 20241031-20241031 nuc:10 ds:106 rec:7396 lv:2741 g:3003 ln:17410 lf:1401730
+#----ensdf.032 20241031-20260220 nuc:10 ds:106 rec:7380 lv:2741 g:3003 ln:17600 lf:1417120
  33      COMMENTS                                                25NDS    202501|20240930|FUL|Jun Chen+
  33F     ADOPTED LEVELS:NOT OBSERVED                             ENSDF    202409|20240930|FUL|Jun Chen+
  33NE    ADOPTED LEVELS:NOT OBSERVED                             25NDS    202501|20240930|FUL|Jun Chen+
@@ -2570,7 +2570,7 @@
  33S     29SI(A,N),(A,A),(A,G):RES     1975SA05,1975BA01,1978Ok0225NDS    202501|20240930|FUL|Jun Chen+
  33S     29SI(6LI,D)                   1979ES05                  25NDS    202501|20240930|FUL|Jun Chen+
  33S     32S(N,G) E=RES                1974KE18,1970LU15,1967BE3625NDS    202501|20240930|FUL|Jun Chen+
- 33S     32S(N,G),(N,N):RESONANCES     2018MUZY                  25NDS    202501|20240930|FUL|Jun Chen+
+ 33S     32S(N,G),(N,N):RESONANCES     2018MUZY                  25NDS    202501|20260219|FMT|C.Morse|Moved E{-n} and resonance widths to comments for JSON format
  33S     32S(D,P),(POL D,P)            1958EN51,1975LI09,1976BO1825NDS    202501|20240930|FUL|Jun Chen+
  33S     32S(D,PG)                     1977SO07,1966BE15,1966OD0125NDS    202501|20240930|FUL|Jun Chen+
  33S     32S(13C,12C)                  1976WE21                  25NDS    202501|20240930|FUL|Jun Chen+
@@ -2596,7 +2596,7 @@
  33AR    36AR(3HE,6HE)                 1974NA07                  25NDS    202501|20240930|FUL|Jun Chen+
  33AR    COULOMB EXCITATION            2014WE13                  25NDS    202501|20240930|FUL|Jun Chen+
  33K     ADOPTED LEVELS:NOT OBSERVED                             25NDS    202501|20240930|FUL|Jun Chen+
-#----ensdf.033 20240930-20240930 nuc:11 ds:87 rec:4727 lv:1835 g:1534 ln:12750 lf:1025790
+#----ensdf.033 20240930-20260219 nuc:11 ds:87 rec:4710 lv:1835 g:1534 ln:13063 lf:1051143
  34      COMMENTS                                                12NDS    201206|20120528|FUL|Ninel Nica+
  34      REFERENCES                                              12NDS    201206|20120601
  34NE    ADOPTED LEVELS                                          12NDS    201206|20120528|FUL|Ninel Nica+
@@ -2773,7 +2773,7 @@
  35K     35CA EC DECAY (25.7 MS)       1999TR04                  11NDS    201111|20111020|FUL|Jun Chen+
  35K     40CA(3HE,8LI)                 1976BE08                  11NDS    201111|20111020|FUL|Jun Chen+
  35CA    ADOPTED LEVELS                                          11NDS    201111|20111020|FUL|Jun Chen+
-#----ensdf.035 20111020-20171215 nuc:10 ds:79 rec:6256 lv:1793 g:2941 ln:11673 lf:939193
+#----ensdf.035 20111020-20171215 nuc:10 ds:79 rec:6256 lv:1793 g:2941 ln:11678 lf:939598
  36      COMMENTS                                                12NDS    201201|20111231|FUL|Ninel Nica+
  36      REFERENCES                                              12NDS    201201|20120101
  36NA    ADOPTED LEVELS:NOT OBSERVED                             12NDS    201201|20111231|FUL|Ninel Nica+
@@ -3066,7 +3066,7 @@
  38CA    40CA(P,T)                     2017LO05,1972PA02,1977KU0118NDS    201810|20170930|FUL|Jun Chen
  38SC    ADOPTED LEVELS:NOT OBSERVED                             18NDS    201810|20170930|FUL|Jun Chen
  38TI    ADOPTED LEVELS:NOT OBSERVED                             18NDS    201810|20170930|FUL|Jun Chen
-#----ensdf.038 20170930-20170930 nuc:11 ds:103 rec:8819 lv:2808 g:4676 ln:17563 lf:1414363
+#----ensdf.038 20170930-20170930 nuc:11 ds:103 rec:8819 lv:2808 g:4676 ln:17562 lf:1414282
  39      COMMENTS                                                18NDS    201803|20180101|FUL|Jun Chen
  39MG    ADOPTED LEVELS:NOT OBSERVED                             18NDS    201803|20180101|FUL|Jun Chen
  39AL    ADOPTED LEVELS, GAMMAS                                  18NDS    201803|20180101|FUL|Jun Chen
@@ -3126,14 +3126,14 @@
  39K     39K(P,P')                     1958SP88,1986ST02         18NDS    201803|20180101|FUL|Jun Chen
  39K     39K(P,P'G)                    1974DU01,1986ST02,1968LO0318NDS    201803|20180101|FUL|Jun Chen
  39K     39K(D,D')                     1972EL06                  18NDS    201803|20180101|FUL|Jun Chen
- 39K     39K(A,A')                     1977BO12,1968PE08         18NDS    201803|20180101|FUL|Jun Chen
+ 39K     39K(A,A')                     1977BO12,1968PE08         18NDS    201803|20260226|FMT|C.Morse|Small changes for JSON translation
  39K     40CA(G,PG')                   1974BR15                  18NDS    201803|20180101|FUL|Jun Chen
- 39K     40CA(E,E'P)                   2001DI23,2001KR01,1976NA2018NDS    201803|20180101|FUL|Jun Chen
+ 39K     40CA(E,E'P)                   2001DI23,2001KR01,1976NA2018NDS    201803|20260227|FMT|C.Morse|Small adjustments for JSON translation
  39K     40CA(N,D),(N,NP)              1968MI02,1968KA05         18NDS    201803|20180101|FUL|Jun Chen
  39K     40CA(P,2P),(POL P,2P)         2010YA05                  18NDS    201803|20180101|FUL|Jun Chen
  39K     40CA(D,3HE),(POL D,3HE)       1981DE19,1976DO05,1977BE7018NDS    201803|20180101|FUL|Jun Chen
  39K     40CA(T,A)                     1966HI06                  18NDS    201803|20180101|FUL|Jun Chen
- 39K     40CA(A,A'P)                   1987SA01,1982ZW01,1979BR0218NDS    201803|20180101|FUL|Jun Chen
+ 39K     40CA(A,A'P)                   1987SA01,1982ZW01,1979BR0218NDS    201803|20260227|FMT|C.Morse|Small adjustments for JSON translation
  39K     40CA(7LI,8BE)                 1979HU03,1979BO13         18NDS    201803|20180101|FUL|Jun Chen
  39K     41K(P,T)                      1977SEZR                  18NDS    201803|20180101|FUL|Jun Chen
  39K     41CA(D,A)                     1979SU04                  18NDS    201803|20180101|FUL|Jun Chen
@@ -3168,7 +3168,7 @@
  39SC    40CA(14N,15C)                 1988WO07                  18NDS    201803|20180101|FUL|Jun Chen
  39SC    39TI EC DECAY (28.5 MS)       2007DO17,2001GI01,1992MO1518NDS    201803|20180101|FUL|Jun Chen
  39TI    ADOPTED LEVELS                                          18NDS    201803|20180101|FUL|Jun Chen
-#----ensdf.039 20180101-20180101 nuc:11 ds:101 rec:5457 lv:1997 g:1963 ln:11128 lf:893288
+#----ensdf.039 20180101-20260227 nuc:11 ds:101 rec:5460 lv:1997 g:1963 ln:11139 lf:894179
  40      COMMENTS                                                17NDS    201702|20150930|FUL|Jun Chen
  40MG    COMMENTS                                                ENSDF    202106|20210601
  40MG    ADOPTED LEVELS, GAMMAS                                  ENSDF    202106|20210521|FUL|Balraj Singh
@@ -3200,7 +3200,7 @@
  40AR    38AR(T,P)                     1975FL08                  17NDS    201702|20150930|FUL|Jun Chen
  40AR    38AR(A,2HE)                   1978JA10                  17NDS    201702|20150930|FUL|Jun Chen
  40AR    40AR(G,G'),(POL G,G')         1988MO12,2006LI23,1986WI0817NDS    201702|20150930|FUL|Jun Chen
- 40AR    40AR(P,P'),(POL P,P')         1988BL04,1985DE03,1961KA2617NDS    201702|20150930|FUL|Jun Chen
+ 40AR    40AR(P,P'),(POL P,P')         1988BL04,1985DE03,1961KA2617NDS    201702|20260226|FMT|C.Morse|Small changes for JSON translation
  40AR    40AR(P,P'G)                   1976SO05,1976SO03         17NDS    201702|20150930|FUL|Jun Chen
  40AR    40AR(POL D,D'),(D,D')         1976SE09                  17NDS    201702|20150930|FUL|Jun Chen
  40AR    COULOMB EXCITATION            2005ST22,1998IB01,1992CU0417NDS    201702|20150930|FUL|Jun Chen
@@ -3262,13 +3262,13 @@
  40CA    40CA(PI+,PI+'),(PI-,PI-')     1981MO17,1984BO02,1982BL0917NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(N,N'G)                   1972DI10,1972NI05,1984EL1217NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(N,N'),(POL N,N')         1990OL02,1977BA49,1986HO0517NDS    201702|20150930|FUL|Jun Chen
- 40CA    40CA(P,P'),(POL P,P')         1975NO04,1981EJ02,1987YA1117NDS    201702|20150930|FUL|Jun Chen
+ 40CA    40CA(P,P'),(POL P,P')         1975NO04,1981EJ02,1987YA1117NDS    201702|20260226|FMT|C.Morse|Small changes for JSON translation
  40CA    40CA(P,P'G)                   1973TE04,1969PO04,1969AN0917NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(P,PA),(P,2P):RESONANCES  2001SC25                  17NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(D,D'),(POL D,D')         1966NI02,1968HA31,1989EC0117NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(T,T),(POL T,T)           1987EN06,1980HA08,1969FL0617NDS    201702|20150930|FUL|Jun Chen
  40CA    40CA(3HE,3HE')                1967GI05,1978TA05,1976MO0717NDS    201702|20150930|FUL|Jun Chen
- 40CA    40CA(A,A')                    1981VA09,1967LI13,1965SP0117NDS    201702|20150930|FUL|Jun Chen
+ 40CA    40CA(A,A')                    1981VA09,1967LI13,1965SP0117NDS    201702|20260226|FMT|C.Morse|Small changes for JSON translation
  40CA    40CA(A,A'G)                   1962BE23,1968KO02         17NDS    201702|20150930|FUL|Jun Chen
  40CA    41CA(D,T)                     1975BE45                  17NDS    201702|20150930|FUL|Jun Chen
  40CA    41CA(3HE,A)                   1974CL08                  17NDS    201702|20150930|FUL|Jun Chen
@@ -3286,7 +3286,7 @@
  40SC    40TI EC DECAY (52.4 MS)       1998BH12,1998LI46,1990DE4317NDS    201702|20150930|FUL|Jun Chen
  40TI    ADOPTED LEVELS                                          17NDS    201702|20150930|FUL|Jun Chen
  40TI    40CA(PI+,PI-)                 1997FO09,1995SI01,1990MO0217NDS    201702|20150930|FUL|Jun Chen
-#----ensdf.040 20150930-20210521 nuc:11 ds:117 rec:10161 lv:3927 g:3821 ln:21278 lf:1714158
+#----ensdf.040 20150930-20260226 nuc:11 ds:117 rec:10157 lv:3927 g:3821 ln:21309 lf:1716669
  41      COMMENTS                                                16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41      REFERENCES                                              16NDS    201603|20160301
  41AL    ADOPTED LEVELS                                          16NDS    201603|20150930|FUL|C.D.Nesaraja+
@@ -3366,7 +3366,7 @@
  41CA    40CA(28SI,27SI)               1986VI02                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41CA    40CA(32S,31S)                 1989DI06                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41CA    41K(P,NG)                     1970JO03,1971LA08         16NDS    201603|20150930|FUL|C.D.Nesaraja+
- 41CA    41K(3HE,T)                    2004FU08,1975GR14         16NDS    201603|20150930|FUL|C.D.Nesaraja+
+ 41CA    41K(3HE,T)                    2004FU08,1975GR14         16NDS    201603|20260220|FMT|C.Morse|Changes to comply with JSON format
  41CA    41CA(E,E)                     1990BA42,1988PL02         16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41CA    41CA(P,P')                    1977VO09                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41CA    41CA(A,A')                    1974DE42                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
@@ -3393,7 +3393,7 @@
  41SC    40CA(P,P),(P,P'G):RES         1980WA11,1975KO13,1974MI1616NDS    201603|20150930|FUL|C.D.Nesaraja+
  41TI    ADOPTED LEVELS, GAMMAS                                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
  41TI    42CR ECP DECAY:13.3 MS        2007DO17                  16NDS    201603|20150930|FUL|C.D.Nesaraja+
-#----ensdf.041 20150930-20150930 nuc:10 ds:106 rec:8965 lv:3864 g:3031 ln:17662 lf:1422142
+#----ensdf.041 20150930-20260220 nuc:10 ds:106 rec:8964 lv:3864 g:3031 ln:17680 lf:1423600
  42      COMMENTS                                                16NDS    201607|20160531|FUL|Jun Chen+
  42AL    ADOPTED LEVELS                                          16NDS    201607|20160531|FUL|Jun Chen+
  42SI    ADOPTED LEVELS, GAMMAS                                  16NDS    201607|20160531|FUL|Jun Chen+
@@ -3495,7 +3495,7 @@
  42TI    45FE EC3P DECAY (2.45 MS)     2007MI36,2007MI40,2009MI2916NDS    201607|20160531|FUL|Jun Chen+
  42V     ADOPTED LEVELS                                          16NDS    201607|20160531|FUL|Jun Chen+
  42CR    ADOPTED LEVELS                                          16NDS    201607|20160531|FUL|Jun Chen+
-#----ensdf.042 20160531-20160531 nuc:12 ds:101 rec:8904 lv:3912 g:3519 ln:16234 lf:1306874
+#----ensdf.042 20160531-20160531 nuc:12 ds:101 rec:8902 lv:3912 g:3519 ln:16253 lf:1308413
  43      COMMENTS                                                15NDS    201506|20150331|FUL|Balraj Singh+
  43      REFERENCES                                              15NDS    201506|20150601
  43AL    ADOPTED LEVELS                                          15NDS    201506|20150331|FUL|Balraj Singh+
@@ -3584,7 +3584,7 @@
  43V     NI(58NI,X)                    2007DO17                  15NDS    201506|20150331|FUL|Balraj Singh+
  43CR    ADOPTED LEVELS                                          15NDS    201506|20150723|ERR|B.Singh|Fixed decay mode
  43CR    45FE 2P DECAY (2.4 MS)        2012AU08,2009MI29,2007GI1015NDS    201506|20150331|FUL|Balraj Singh+
-#----ensdf.043 20150331-20150723 nuc:12 ds:88 rec:6644 lv:2793 g:2204 ln:12420 lf:998980
+#----ensdf.043 20150331-20150723 nuc:12 ds:88 rec:6643 lv:2793 g:2204 ln:12418 lf:998818
  44      COMMENTS                                                23NDS    202306|20230620|FUL|Jun Chen+
  44SI    ADOPTED LEVELS                                          23NDS    202306|20230620|FUL|Jun Chen+
  44P     ADOPTED LEVELS                                          23NDS    202306|20230620|FUL|Jun Chen+
@@ -3703,7 +3703,7 @@
  44V     10B(36AR,2NG)                 2011TA33                  23NDS    202306|20230620|FUL|Jun Chen+
  44CR    ADOPTED LEVELS                                          23NDS    202306|20230620|FUL|Jun Chen+
  44MN    ADOPTED LEVELS:UNOBSERVED                               23NDS    202306|20230620|FUL|Jun Chen+
-#----ensdf.044 20230620-20240129 nuc:12 ds:118 rec:6781 lv:2676 g:2317 ln:13971 lf:1122211
+#----ensdf.044 20230620-20240129 nuc:12 ds:118 rec:6780 lv:2676 g:2317 ln:13979 lf:1122859
  45      COMMENTS                                                08NDS    200802|20071030|FUL|T.W.Burrows
  45      REFERENCES                                              08NDS    200802|20080201
  45P     ADOPTED LEVELS:TENTATIVE                                08NDS    202205|20071030|FUL|T.W.Burrows
@@ -3750,7 +3750,7 @@
  45SC    45SC(G,G),(G,G') RES          1975ME09,1973AR04         08NDS    200802|20071030|FUL|T.W.Burrows
  45SC    45SC(E+,XG)                   1986BO06                  08NDS    200802|20071030|FUL|T.W.Burrows
  45SC    45SC(N,N'),(N,N'G)                                      08NDS    200802|20071030|FUL|T.W.Burrows
- 45SC    45SC(P,P'),(D,D')                                       08NDS    200802|20071030|FUL|T.W.Burrows
+ 45SC    45SC(P,P'),(D,D')                                       08NDS    200802|20260226|FMT|C.Morse|Small changes for JSON translation
  45SC    45SC(P,P'G)                                             08NDS    200802|20071030|FUL|T.W.Burrows
  45SC    45SC(3HE,3HEG) E=38 MEV       2007LA23                  08NDS    200802|20071030|FUL|T.W.Burrows
  45SC    COULOMB EXCITATION                                      08NDS    200802|20210501|MOD|B.Singh|Half-life of 12.4 level corrected
@@ -3781,7 +3781,7 @@
  45CR    46FE B+P DECAY: PARTIAL       2007DO17                  08NDS    200802|20150521|ERR|B.Singh|Fixed NP and NR on N record
  45MN    ADOPTED LEVELS: NOT OBSERVED                            08NDS    200802|20071030|FUL|T.W.Burrows
  45FE    ADOPTED LEVELS                                          08NDS    200802|20071030|FUL|T.W.Burrows
-#----ensdf.045 20071030-20210501 nuc:12 ds:77 rec:5221 lv:1512 g:2100 ln:11780 lf:948020
+#----ensdf.045 20071030-20260226 nuc:12 ds:77 rec:5219 lv:1512 g:2100 ln:11786 lf:948506
  46      COMMENTS                                                00NDS    200011|20001101
  46      REFERENCES                                              00NDS    200011|20001101
  46P     ADOPTED LEVELS                                          00NDS    200011|20000715|FUL|S.-C.Wu
@@ -3853,14 +3853,14 @@
  46TI    45SC(16O,15N)                 1973MA01                  00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    46TI(G,G')                    1976RA03                  00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    46TI(E,E'P)                   1977OI01                  00NDS    200011|20000715|FUL|S.-C.Wu
- 46TI    46TI(E,E')                    1990GU09                  00NDS    200011|20000715|FUL|S.-C.Wu
+ 46TI    46TI(E,E')                    1990GU09                  00NDS    200011|20260226|FMT|C.Morse|Small changes for JSON translation
  46TI    46TI(N,N'G)                   1994KOZZ,1974DI08         00NDS    200011|20070705|ERR|J.Tuli|Fixed FL value
  46TI    46TI(N,N')                    1974BA48,1973KO37         00NDS    200011|20000715|FUL|S.-C.Wu
- 46TI    46TI(P,P'), (POL P,P')        1987FU03,1989WI13         00NDS    200011|20000715|FUL|S.-C.Wu
+ 46TI    46TI(P,P'), (POL P,P')        1987FU03,1989WI13         00NDS    200011|20260226|FMT|C.Morse|Small changes for JSON translation
  46TI    46TI(P,P'G),(POL P,P'G)                                 00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    46TI(D,D')                    1968HA31                  00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    46TI(3HE,3HE')                1974MO13,1973MO25,1971MO3900NDS    200011|20000715|FUL|S.-C.Wu
- 46TI    46TI(A,A'),(A,A'G)                                      00NDS    200011|20000715|FUL|S.-C.Wu
+ 46TI    46TI(A,A'),(A,A'G)                                      00NDS    200011|20260226|FMT|C.Morse|Small changes for JSON translation
  46TI    COULOMB EXCITATION            2000ER01                  00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    47TI(P,D)                     1987FUZW,1964KA19         00NDS    200011|20000715|FUL|S.-C.Wu
  46TI    47TI(D,T)                     1971PO07,1962YN01         00NDS    200011|20000715|FUL|S.-C.Wu
@@ -3887,7 +3887,7 @@
  46FE    COMMENTS                                                         201002|20100215|FUL|Balraj Singh
  46FE    ADOPTED LEVELS                                          00NDS    201002|20100215|FUL|Balraj Singh
  46FE    48NI 2P DECAY (2.1 MS):?      2005DO20,2009BL06                  201002|20100220|FUL|Balraj Singh
-#----ensdf.046 20000715-20150521 nuc:12 ds:105 rec:5801 lv:2556 g:1800 ln:8539 lf:683259
+#----ensdf.046 20000715-20260226 nuc:12 ds:105 rec:5803 lv:2556 g:1800 ln:8558 lf:684798
  47      COMMENTS                                                25NDS    202507|20250401|FUL|S.Ota+
  47P     ADOPTED LEVELS                                          25NDS    202507|20250401|FUL|S.Ota+
  47S     ADOPTED LEVELS                                          25NDS    202507|20250401|FUL|S.Ota+
@@ -3969,7 +3969,7 @@
  47V     46TI(P,P),(P,P'):RES                                    25NDS    202507|20250401|FUL|S.Ota+
  47V     46TI(P,G)                     1993CA12,1991KI11,1986DE1325NDS    202507|20250401|FUL|S.Ota+
  47V     47TI(P,NG)                    1975TH10,1974SC25         25NDS    202507|20250401|FUL|S.Ota+
- 47V     47TI(3HE,T)                   2013GA04,1971BE29         25NDS    202507|20250401|FUL|S.Ota+
+ 47V     47TI(3HE,T)                   2013GA04,1971BE29         25NDS    202507|20260220|FMT|C.Morse|Changes to comply with JSON format
  47CR    ADOPTED LEVELS, GAMMAS                                  25NDS    202507|20250401|FUL|S.Ota+
  47CR    24MG(28SI,ANG),28SI(28SI,2ANG)1998BE69,2002TO05         25NDS    202507|20250401|FUL|S.Ota+
  47CR    50CR(3HE,6HE)                 1977MU03                  25NDS    202507|20250401|FUL|S.Ota+
@@ -3982,7 +3982,7 @@
  47MN    9BE(48MN,47MNG)               2022UT02,2024UT02         25NDS    202507|20250401|FUL|S.Ota+
  47FE    ADOPTED LEVELS                                          25NDS    202507|20250401|FUL|S.Ota+
  47FE    48NI ECP DECAY (2.1 MS)       2014PO05                  25NDS    202507|20250401|FUL|S.Ota+
-#----ensdf.047 20250401-20250401 nuc:12 ds:94 rec:7029 lv:2891 g:2880 ln:14200 lf:1142680
+#----ensdf.047 20250401-20260220 nuc:12 ds:94 rec:7024 lv:2891 g:2880 ln:14229 lf:1145029
  48      COMMENTS                                                22NDS    202201|20211130|FUL|Jun Chen
  48S     ADOPTED LEVELS                                          22NDS    202201|20211130|FUL|Jun Chen
  48CL    ADOPTED LEVELS                                          22NDS    202201|20211130|FUL|Jun Chen
@@ -4001,11 +4001,11 @@
  48CA    46CA(T,P)                     1967BJ06                  22NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(E,E')                    1985WI06,1983ST09         22NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(PI-,PI-'),(PI+,PI+')     1984DE19,1984BO02,1981BO2622NDS    202201|20211130|FUL|Jun Chen
- 48CA    48CA(P,P'),(POL P,P')         1988FU01,1972GR27,2017MA2822NDS    202201|20211130|FUL|Jun Chen
+ 48CA    48CA(P,P'),(POL P,P')         1988FU01,1972GR27,2017MA2822NDS    202201|20260226|FMT|C.Morse|Small changes for JSON translation
  48CA    48CA(P,P'G)                   1969TE03,1970BE39,1975TA1622NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(D,D'),(POL D,D')         1975BA41                  22NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(3HE,3HE'),(POL 3HE,3HE') 1985HA08                  22NDS    202201|20211130|FUL|Jun Chen
- 48CA    48CA(A,A')                    1967LI13,1965PE16         22NDS    202201|20211130|FUL|Jun Chen
+ 48CA    48CA(A,A')                    1967LI13,1965PE16         22NDS    202201|20260226|FMT|C.Morse|Small changes for JSON translation
  48CA    48CA(16O,16O')                1982RE03,1982HU10,1973BE1322NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(G,G'),(POL G,G')         2002HA13,2014DE04         22NDS    202201|20211130|FUL|Jun Chen
  48CA    48CA(N,N'G)                   1992VA06                  22NDS    202201|20211130|FUL|Jun Chen
@@ -4021,7 +4021,7 @@
  48SC    46CA(A,D)                     1972RI06                  22NDS    202201|20211130|FUL|Jun Chen
  48SC    48CA(P,N),(POL P,N)           1968MC10,1967MC08,1967MC0722NDS    202201|20211130|FUL|Jun Chen
  48SC    48CA(P,NG)                    1975AS07,1971RO27,1971CA3622NDS    202201|20211130|FUL|Jun Chen
- 48SC    48CA(3HE,T)                   2007GR22,1972RI07,1970OH0122NDS    202201|20211130|FUL|Jun Chen
+ 48SC    48CA(3HE,T)                   2007GR22,1972RI07,1970OH0122NDS    202201|20260220|FMT|C.Morse|Small adjustments for JSON format translation
  48SC    48CA(6LI,6HE)                 1973GA21,1990KAZH         22NDS    202201|20211130|FUL|Jun Chen
  48SC    48TI(T,3HE)                   1985AJ03                  22NDS    202201|20211130|FUL|Jun Chen
  48SC    48TI(7LI,7BE): ^IV GIANT RES  1987NA16                  22NDS    202201|20211130|FUL|Jun Chen
@@ -4083,7 +4083,7 @@
  48V     47TI(3HE,D)                   1968DO06                  22NDS    202201|20211130|FUL|Jun Chen
  48V     48TI(P,N)                     1962NE08                  22NDS    202201|20211130|FUL|Jun Chen
  48V     48TI(P,NG)                    1973SAZF,1973SAYJ,1976RI0122NDS    202201|20211130|FUL|Jun Chen
- 48V     48TI(3HE,T)                   2016GA23,1975MA13,1972BE3822NDS    202201|20211130|FUL|Jun Chen
+ 48V     48TI(3HE,T)                   2016GA23,1975MA13,1972BE3822NDS    202201|20260220|FMT|C.Morse|Small adjustments for translation to JSON
  48V     50CR(P,3HE)                   1971BR52                  22NDS    202201|20211130|FUL|Jun Chen
  48CR    ADOPTED LEVELS, GAMMAS                                  22NDS    202201|20211130|FUL|Jun Chen
  48CR    49FE B+P DECAY                2007DO17,1996FA09         22NDS    202201|20211130|FUL|Jun Chen
@@ -4106,7 +4106,7 @@
  48FE    9BE(49FE,XG)                  2021YA33                  22NDS    202201|20211130|FUL|Jun Chen
  48CO    ADOPTED LEVELS: NOT OBSERVED                            22NDS    202201|20211130|FUL|Jun Chen
  48NI    ADOPTED LEVELS                                          22NDS    202201|20211130|FUL|Jun Chen
-#----ensdf.048 20211130-20211130 nuc:13 ds:123 rec:8444 lv:3903 g:2718 ln:19154 lf:1541634
+#----ensdf.048 20211130-20260226 nuc:13 ds:123 rec:8443 lv:3903 g:2718 ln:19202 lf:1545522
  49      COMMENTS                                                08NDS    200809|20080714|FUL|T.W.Burrows
  49      REFERENCES                                              08NDS    200809|20080901
  49S     COMMENTS                                                ENSDF    202312|20230915|FUL|Balraj Singh
@@ -4140,7 +4140,7 @@
  49SC    48CA(15N,14C),(16O,15N),      1978KO01,1977HE02,1975HE0108NDS    200809|20080714|FUL|T.W.Burrows
  49SC    48CA(48CA,XG) E=210 MEV       2001BR35                  08NDS    200809|20080714|FUL|T.W.Burrows
  49SC    50TI(D,3HE)                   1979DO12                  08NDS    200809|20080714|FUL|T.W.Burrows
- 49TI    ADOPTED LEVELS, GAMMAS                                  08NDS    200809|20080714|FUL|T.W.Burrows
+ 49TI    ADOPTED LEVELS, GAMMAS                                  08NDS    200809|20260227|MOD|C.Morse|Adjusted XREF L to match DSID of modified coulex dataset
  49TI    49SC B- DECAY                 1971EI03                  08NDS    200809|20080714|FUL|T.W.Burrows
  49TI    49V EC DECAY                  1983HU03,1983BA08,1972KR1208NDS    200809|20080714|FUL|T.W.Burrows
  49TI    9BE(46AR,6NG)                 2005ID03                  08NDS    200809|20080714|FUL|T.W.Burrows
@@ -4153,12 +4153,12 @@
  49TI    49TI(G,G'),(G,N)              1988BEYX,1981BE44,1976RA0308NDS    200809|20080714|FUL|T.W.Burrows
  49TI    49TI(E,E) E=175-325, 500 MEV  1982PL04,1981DO03,1979PL0308NDS    200809|20080714|FUL|T.W.Burrows
  49TI    49TI(P,P'),(P,P'G) E=6-12 MEV 1981MA08,1972BA18,1969AN0408NDS    200809|20080714|FUL|T.W.Burrows
- 49TI    COULOMB EXCITATION (A,A'G)    1981MA08                  08NDS    200809|20080714|FUL|T.W.Burrows
  49TI    50TI(P,D),(D,T),(3HE,A)       1978FO34,1970PL03,1969AN0408NDS    200809|20080714|FUL|T.W.Burrows
  49TI    50V(T,A) E=12.88 MEV          1969AN04                  08NDS    200809|20080714|FUL|T.W.Burrows
  49TI    51V(D,A),(POL D,A)            1984SH20,1984NA24         08NDS    200809|20080714|FUL|T.W.Burrows
  49TI    TI(N,G) E=0.00057 EV RES      1993KO15                  08NDS    200809|20080714|FUL|T.W.Burrows
  49TI    TI(N,N'),(N,N'G) E=1.0-5.9 MEV1978SM04,1974DI08         08NDS    200809|20080714|FUL|T.W.Burrows
+ 49TI    COULOMB EXCITATION            1981MA08                  08NDS    200809|20260227|MOD|C.Morse|Adjusted DSID to facilitate dataset sorting during JSON conversion
  49V     ADOPTED LEVELS, GAMMAS                                  08NDS    200809|20080714|FUL|T.W.Burrows
  49V     49CR B+ DECAY                 1975JA17,1974TA11         08NDS    200809|20080714|FUL|T.W.Burrows
  49V     12C(40CA,3PG),24MG(32S,3PAG)  1991CA23,1978ME19,1978FO0908NDS    200809|20080714|FUL|T.W.Burrows
@@ -4187,7 +4187,7 @@
  49FE    50NI B+P DECAY: PARTIAL       2003MA34,2007DO17         08NDS    200809|20080714|FUL|T.W.Burrows
  49CO    ADOPTED LEVELS: NOT OBSERVED                            08NDS    200809|20080714|FUL|T.W.Burrows
  49NI    ADOPTED LEVELS                                          08NDS    200809|20080714|FUL|T.W.Burrows
-#----ensdf.049 20080714-20230915 nuc:13 ds:80 rec:7358 lv:2405 g:3225 ln:15126 lf:1218806
+#----ensdf.049 20080714-20260227 nuc:13 ds:80 rec:7360 lv:2405 g:3225 ln:15130 lf:1219130
  50      COMMENTS                                                19NDS    201906|20190415|FUL|Jun Chen+
  50CL    ADOPTED LEVELS                                          19NDS    201906|20190415|FUL|Jun Chen+
  50AR    ADOPTED LEVELS, GAMMAS                                  19NDS    201906|20190415|FUL|Jun Chen+
@@ -4228,8 +4228,8 @@
  50TI    50TI(G,G')                    1976RA03                  19NDS    201906|20190415|FUL|Jun Chen+
  50TI    50TI(E,E')                    1985SO05,1988SE02         19NDS    201906|20190415|FUL|Jun Chen+
  50TI    50TI(PI-,PI-'),(PI+,PI+')     1988OA01,1987OA01         19NDS    201906|20190415|FUL|Jun Chen+
- 50TI    50TI(P,P')                    1985FU10,1970PR08,1983Dj0519NDS    201906|20190415|FUL|Jun Chen+
- 50TI    50TI(3HE,3HE'),(A,A')         1970BR07,1967YN01         19NDS    201906|20190415|FUL|Jun Chen+
+ 50TI    50TI(P,P')                    1985FU10,1970PR08,1983Dj0519NDS    201906|20260226|FMT|C.Morse|Small changes for JSON translation
+ 50TI    50TI(3HE,3HE'),(A,A')         1970BR07,1967YN01         19NDS    201906|20260227|FMT|C.Morse|Small adjustments for JSON translation
  50TI    COULOMB EXCITATION            2000SP08,1975TO06,1970HA2419NDS    201906|20190415|FUL|Jun Chen+
  50TI    50V(D,2HE)                    2005BA14                  19NDS    201906|20190415|FUL|Jun Chen+
  50TI    51V(E,E'P)                    1988DE43,1986DE23         19NDS    201906|20190415|FUL|Jun Chen+
@@ -4285,7 +4285,7 @@
  50MN    40CA(12C,PNG)                 2002PI04                  19NDS    201906|20190415|FUL|Jun Chen+
  50MN    50CR(P,N)                     1971KI17,2008ER04         19NDS    201906|20190415|FUL|Jun Chen+
  50MN    50CR(P,NG)                    2000SC35                  19NDS    201906|20190415|FUL|Jun Chen+
- 50MN    50CR(3HE,T)                   1972MC02,1972FA01,2005FU1619NDS    201906|20190415|FUL|Jun Chen+
+ 50MN    50CR(3HE,T)                   1972MC02,1972FA01,2005FU1619NDS    201906|20260220|FMT|C.Morse|Small adjustments for JSON format translation
  50MN    50FE EC DECAY (152.0 MS)      2015MO01                  19NDS    201906|20190415|FUL|Jun Chen+
  50FE    ADOPTED LEVELS, GAMMAS                                  19NDS    201906|20190415|FUL|Jun Chen+
  50FE    50CO EC DECAY (38.8 MS)       2007DO17,1996FA09         19NDS    201906|20190415|FUL|Jun Chen+
@@ -4296,7 +4296,7 @@
  50CO    ADOPTED LEVELS                                          19NDS    201906|20190415|FUL|Jun Chen+
  50CO    50NI EC DECAY (18.5 MS)       2007Do17                  19NDS    201906|20190415|FUL|Jun Chen+
  50NI    ADOPTED LEVELS                                          19NDS    201906|20190415|FUL|Jun Chen+
-#----ensdf.050 20190415-20190415 nuc:12 ds:108 rec:5699 lv:2953 g:1200 ln:12415 lf:996975
+#----ensdf.050 20190415-20260227 nuc:12 ds:108 rec:5702 lv:2953 g:1200 ln:12428 lf:998028
  51      COMMENTS                                                17NDS    201709|20160301|FUL|Wang Jimin+
  51CL    ADOPTED LEVELS                                          17NDS    201709|20160301|FUL|Wang Jimin+
  51AR    ADOPTED LEVELS                                          17NDS    201709|20160301|FUL|Wang Jimin+
@@ -4326,7 +4326,7 @@
  51TI    50TI(D,P), (POL D,P)          1964BA39,1968GL04,1972KO4117NDS    201709|20160301|FUL|Wang Jimin+
  51TI    50TI(D,PG)                    1987TA03                  17NDS    201709|20160301|FUL|Wang Jimin+
  51TI    50TI(13C,12C)                 1979PO16                  17NDS    201709|20160301|FUL|Wang Jimin+
- 51TI    51V(D,2HE)                    2003Ba77                  17NDS    201709|20160301|FUL|Wang Jimin+
+ 51TI    51V(D,2HE)                    2003Ba77                  17NDS    201709|20260220|FMT|C.Morse|Small adjustments for translation to JSON
  51TI    9BE(46AR,4NG)                 2009NI17                  17NDS    201709|20160301|FUL|Wang Jimin+
  51V     ADOPTED LEVELS, GAMMAS                                  17NDS    201709|20160301|FUL|Wang Jimin+
  51V     51TI B- DECAY                 1976BEXW,1974HEYW,1969HA4617NDS    201709|20160301|FUL|Wang Jimin+
@@ -4347,7 +4347,7 @@
  51V     51V(PI,PI')                   1987OA02                  17NDS    201709|20160301|FUL|Wang Jimin+
  51V     51V(N,N'G)                    1980KA40,1982AB06,1970POZZ17NDS    201709|20160301|FUL|Wang Jimin+
  51V     51V(N,N')                     1968TO08                  17NDS    201709|20160301|FUL|Wang Jimin+
- 51V     51V(P,P')                     1970PR08,1969PE02,1958MA4617NDS    201709|20160301|FUL|Wang Jimin+
+ 51V     51V(P,P')                     1970PR08,1969PE02,1958MA4617NDS    201709|20260227|FMT|C.Morse|Small changes for JSON translation
  51V     51V(P,P'G)                    1980VA08,1976WH01         17NDS    201709|20160301|FUL|Wang Jimin+
  51V     51V(D,D'), (D,PN)             1968HA31,1961CO07         17NDS    201709|20160301|FUL|Wang Jimin+
  51V     51V(A,A')                     1968PE08                  17NDS    201709|20160301|FUL|Wang Jimin+
@@ -4397,7 +4397,7 @@
  51CO    NI(58NI,X)                    2007DO17                  17NDS    201709|20160301|FUL|Wang Jimin+
  51NI    ADOPTED LEVELS                                          17NDS    201709|20160301|FUL|Wang Jimin+
  51NI    NI(58NI,X)                    2012AU08,2007DO17         17NDS    201709|20160301|FUL|Wang Jimin+
-#----ensdf.051 20160301-20160301 nuc:12 ds:100 rec:8208 lv:2548 g:4272 ln:14565 lf:1171765
+#----ensdf.051 20160301-20260227 nuc:12 ds:100 rec:8209 lv:2548 g:4272 ln:14568 lf:1172008
  52      COMMENTS                                                15NDS    201509|20150710|FUL|Yang Dong+
  52      REFERENCES                                              15NDS    201509|20150901
  52CL    COMMENTS                                                ENSDF    202106|20210601
@@ -4455,11 +4455,11 @@
  52CR    52CR(PI+,PI+),(PI+,PI+')      1987OA01,1988OA01         15NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(N,N'G)                   1978KA21,2011AD14,1989GE0915NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(N,N')                    1965ST16,1973HOYG,1974KIZY15NDS    201509|20150710|FUL|Yang Dong+
- 52CR    52CR(P,P')                    1985FU10,1967KA11,1969PE0215NDS    201509|20150710|FUL|Yang Dong+
+ 52CR    52CR(P,P')                    1985FU10,1967KA11,1969PE0215NDS    201509|20260227|FMT|C.Morse|Small changes for JSON translation
  52CR    52CR(P,P'G)                   1968MO19,1971AS01,1965KA1215NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(D,D')                    1968HA31                  15NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(3HE,3HE')                1971MO39,1969AR10         15NDS    201509|20150710|FUL|Yang Dong+
- 52CR    52CR(A,A')                    1970BR07,1966ME07,1978RO1215NDS    201509|20150710|FUL|Yang Dong+
+ 52CR    52CR(A,A')                    1970BR07,1966ME07,1978RO1215NDS    201509|20260227|FMT|C.Morse|Small changes for JSON translation
  52CR    52CR(7LI,7LI')                1973FOXW                  15NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(12C,12C'),(13C,13C')     1979FU01,1979PO16,1976LE1215NDS    201509|20150710|FUL|Yang Dong+
  52CR    52CR(16O,16O'),(18O,18O')     1979PO08                  15NDS    201509|20150710|FUL|Yang Dong+
@@ -4504,7 +4504,7 @@
  52NI    ADOPTED LEVELS, GAMMAS                                  15NDS    201509|20150710|FUL|Yang Dong+
  52NI    54ZN 2P DECAY                 2011AS08,2005BL15         15NDS    201509|20150710|FUL|Yang Dong+
  52NI    9BE(54NI,XG)                  2013DA08                  15NDS    201509|20150710|FUL|Yang Dong+
-#----ensdf.052 20150710-20210521 nuc:12 ds:106 rec:5806 lv:2482 g:1634 ln:9731 lf:779731
+#----ensdf.052 20150710-20260227 nuc:12 ds:106 rec:5804 lv:2482 g:1634 ln:9748 lf:781108
  53      COMMENTS                                                09NDS    200910|20070331|FUL|Huo Junde
  53      REFERENCES                                              09NDS    200910|20091001
  53AR    ADOPTED LEVELS                                                   201105|20110515|FUL|Balraj Singh
@@ -4714,7 +4714,7 @@
  54CU    ADOPTED LEVELS                                          14NDS    201408|20140620|FUL|Yang Dong+
  54ZN    ADOPTED LEVELS                                          14NDS    201408|20140620|FUL|Yang Dong+
  54ZN    NI(58NI,X)                    2011AS08                  14NDS    201408|20140620|FUL|Yang Dong+
-#----ensdf.054 20140620-20230915 nuc:13 ds:127 rec:6022 lv:2695 g:1541 ln:9668 lf:772948
+#----ensdf.054 20140620-20230915 nuc:13 ds:127 rec:6020 lv:2695 g:1541 ln:9666 lf:772786
  55      COMMENTS                                                08NDS    200803|20070430|FUL|Huo Junde
  55      REFERENCES                                              08NDS    200803|20080301
  55K     COMMENTS                                                ENSDF    202204|20220430|FUL|Balraj Singh
@@ -4802,7 +4802,7 @@
  55CO    ADOPTED LEVELS, GAMMAS                                  08NDS    200803|20090814|ERR|Huo Junde|Added missing data
  55CO    55NI EC DECAY                 1977HO25,1973DI11         08NDS    200803|20070430|FUL|Huo Junde
  55CO    54FE(P,G)                     1989DI08,1980HA36,1980HA3708NDS    200803|20070430|FUL|Huo Junde
- 55CO    54FE(P,P),(P,P') RES          1971LI14,1977FL12         08NDS    200803|20070430|FUL|Huo Junde
+ 55CO    54FE(P,P),(P,P') RES          1971LI14,1977FL12         08NDS    200803|20260227|FMT|C.Morse|Small changes for JSON translation
  55CO    54FE(D,N)                     1970HA54,1974CO03         08NDS    200803|20070430|FUL|Huo Junde
  55CO    54FE(D,NG)                    1976LO09                  08NDS    200803|20070430|FUL|Huo Junde
  55CO    54FE(3HE,D),(POL 3HE,D)       1977FO06,1981KA38         08NDS    200803|20070430|FUL|Huo Junde
@@ -4827,7 +4827,7 @@
  55CU    COMMENTS                                                ENSDF    202204|20220430|FUL|Balraj Singh
  55ZN    ADOPTED LEVELS                                          ENSDF    202204|20220430|FUL|Balraj Singh
  55ZN    COMMENTS                                                ENSDF    202204|20220430|FUL|Balraj Singh
-#----ensdf.055 20070430-20220430 nuc:12 ds:112 rec:10410 lv:3280 g:5316 ln:15493 lf:1245973
+#----ensdf.055 20070430-20260227 nuc:12 ds:112 rec:10411 lv:3280 g:5316 ln:15549 lf:1250509
  56      COMMENTS                                                11NDS    201105|20091029|FUL|Huo Junde+
  56      REFERENCES                                              11NDS    201105|20110501
  56K     ADOPTED LEVELS                                          ENSDF    202203|20220325|FUL|Balraj Singh
@@ -4889,7 +4889,7 @@
  56FE    56FE(P,P'G)                   1969KR04,1969SE10,1967HI1011NDS    201105|20091029|FUL|Huo Junde+
  56FE    56FE(D,D')                    1970JO07,1968MA36,1996DE1611NDS    201105|20091029|FUL|Huo Junde+
  56FE    56FE(3HE,3HE')                1980LE25,1975AR16,1973MA0411NDS    201105|20091029|FUL|Huo Junde+
- 56FE    56FE(A,A')                    1989BA53,1970BR07,2006LU0411NDS    201105|20091029|FUL|Huo Junde+
+ 56FE    56FE(A,A')                    1989BA53,1970BR07,2006LU0411NDS    201105|20260227|FMT|C.Morse|Small changes for JSON translation
  56FE    56FE(A,A'G)                   1977BE27                  11NDS    201105|20091029|FUL|Huo Junde+
  56FE    COULOMB EXCITATION            1981LE02,1981HA23,1979AN0411NDS    201105|20091029|FUL|Huo Junde+
  56FE    57FE(D,T), (POL D,T), (3HE,A) 1981BI04,1971MA58,1969DA0411NDS    201105|20091029|FUL|Huo Junde+
@@ -4938,7 +4938,7 @@
  56ZN    COMMENTS                                                ENSDF    202203|20220325|FUL|Balraj Singh
  56ZN    ADOPTED LEVELS, GAMMAS                                  ENSDF    202203|20220325|FUL|Balraj Singh
  56ZN    9BE(57ZN,NG)                  2021FE11                  ENSDF    202203|20220325|FUL|Balraj Singh
-#----ensdf.056 20091029-20230908 nuc:12 ds:110 rec:8079 lv:2919 g:3183 ln:12482 lf:1002242
+#----ensdf.056 20091029-20260227 nuc:12 ds:110 rec:8075 lv:2919 g:3183 ln:12519 lf:1005239
  57      COMMENTS                                                98NDS    199812|19981201
  57      REFERENCES                                                             
  57K     COMMENTS                                                ENSDF    202312|20230915|FUL|Balraj Singh
@@ -5033,7 +5033,7 @@
  57CU    58NI(7LI,8HE), (14N,15C)      1987ST04,1985SH03         98NDS    199812|19980924|FUL|M.R.Bhat
  57ZN    ADOPTED LEVELS                                          98NDS    199812|20030612|FMT|J.Tuli|ADDED ADOPTED SET
  57ZN    40CA(20NE,3N) E=70 MEV        1976VI02                  98NDS    199812|19980924|FUL|M.R.Bhat
-#----ensdf.057 19980924-20230915 nuc:12 ds:94 rec:5348 lv:2161 g:1617 ln:8786 lf:704146
+#----ensdf.057 19980924-20230915 nuc:12 ds:94 rec:5347 lv:2161 g:1617 ln:8784 lf:703984
  58      COMMENTS                                                10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58      REFERENCES                                              10NDS    201004|20100401
  58CA    COMMENTS                                                ENSDF    202312|20230908|FUL|Balraj Singh
@@ -5077,7 +5077,7 @@
  58FE    58FE(P,P')                    1971MA35,1964SP03         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58FE    58FE(D,D'),(POL D,D')         1970JO07                  10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58FE    58FE(3HE,3HE')                1967FL02                  10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
- 58FE    58FE(A,A')                    1970BR07                  10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
+ 58FE    58FE(A,A')                    1970BR07                  10NDS    201004|20260227|FMT|C.Morse|Small changes for JSON translation
  58FE    COULOMB EXCITATION            1981LE02,2009EA02         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58FE    59CO(G,P)                     1957RO11,1975WE11         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58FE    59CO(MU-,NG)                  1971BA10,1973EV02,1971TEZR10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
@@ -5099,7 +5099,7 @@
  58CO    57FE(D,N),(D,NG)              1970BE33,1966OK02         ENSDF    201510|20151031|FUL|C.D.Nesaraja+
  58CO    57FE(3HE,D)                   1972SC13                  ENSDF    201510|20151031|FUL|C.D.Nesaraja+
  58CO    58FE(P,N),(P,NG)              1975BR05,1972HA61         ENSDF    201510|20151031|FUL|C.D.Nesaraja+
- 58CO    58FE(3HE,T)                   1971BE29,1970DZ01         ENSDF    201510|20151031|FUL|C.D.Nesaraja+
+ 58CO    58FE(3HE,T)                   1971BE29,1970DZ01         ENSDF    201510|20260220|FMT|C.Morse|Small changes for compatibility with JSON format
  58CO    58NI(D,2HE)                   2005HA03,2004HA01         ENSDF    201510|20151031|FUL|C.D.Nesaraja+
  58CO    58NI(T,3HE)                   1985AJ02                  ENSDF    201510|20151031|FUL|C.D.Nesaraja+
  58CO    59CO(N,2NG)                   1976PR16                  ENSDF    201510|20151031|FUL|C.D.Nesaraja+
@@ -5125,7 +5125,7 @@
  58NI    58NI(G,G'),(POL G,G')         2000BA63,1981AC02,1970ME1810NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58NI    58NI(E,E')                    1987ME16,1983KL09,1978LI0210NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58NI    58NI(N,N'),(N,N'G)            1978AHZX,1983EL03         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
- 58NI    58NI(P,P'),(POL P,P'),(P,P'G) 1988FU03,2007FU04,1969VA2410NDS    201004|20100112|FUL|Caroline D.Nesaraja+
+ 58NI    58NI(P,P'),(POL P,P'),(P,P'G) 1988FU03,2007FU04,1969VA2410NDS    201004|20260227|FMT|C.Morse|Small changes for JSON translation
  58NI    58NI(D,D')                    1962JO05,1971DU09         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58NI    58NI(3HE,3HE')                1967GI05,1967FL02,1968BI0410NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58NI    58NI(A,A')                    1972BR25,1967JA08         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
@@ -5140,12 +5140,12 @@
  58CU    28SI(36AR,APNG)               1999RU01,1998RU01,2001RU0210NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58CU    58NI(P,N)                     1983RA30,1967CO11         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58CU    58NI(P,NG)                    2003LI38                  10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
- 58CU    58NI(3HE,T),(3HE,TG)          2007FU04,2002FU07,1973RU0310NDS    201004|20100112|FUL|Caroline D.Nesaraja+
+ 58CU    58NI(3HE,T),(3HE,TG)          2007FU04,2002FU07,1973RU0310NDS    201004|20260220|FMT|C.Morse|Small adjustments for compatibility with JSON format
  58CU    58NI(6LI,6HE)                 1974GA11,1999UE03         10NDS    201004|20100112|FUL|Caroline D.Nesaraja+
  58ZN    COMMENTS                                                ENSDF    201407|20140731|FUL|Balraj Singh
  58ZN    ADOPTED LEVELS, GAMMAS                                  ENSDF    201407|20140731|FUL|Balraj Singh
  58ZN    2H(57CU,58ZNG)                2014LA16                  ENSDF    201407|20140731|FUL|Balraj Singh
-#----ensdf.058 20100112-20230908 nuc:11 ds:111 rec:8947 lv:3955 g:2718 ln:16080 lf:1293600
+#----ensdf.058 20100112-20260227 nuc:11 ds:111 rec:8947 lv:3955 g:2718 ln:16114 lf:1296354
  59      COMMENTS                                                18NDS    201808|20180401|FUL|M.Shamsuzzoha Basunia
  59K     COMMENTS                                                ENSDF    202312|20230915|FUL|Balraj Singh
  59K     ADOPTED LEVELS                                          ENSDF    202312|20230915|FUL|Balraj Singh
@@ -5243,7 +5243,7 @@
  59ZN    58NI(P,PI-)                   1983SH31                  18NDS    201808|20180401|FUL|M.Shamsuzzoha Basunia
  59GA    ADOPTED LEVELS: NOT OBSERVED                            18NDS    201808|20180401|FUL|M.Shamsuzzoha Basunia
  59GE    ADOPTED LEVELS                                          18NDS    201808|20180401|FUL|M.Shamsuzzoha Basunia
-#----ensdf.059 20180401-20230915 nuc:14 ds:97 rec:9385 lv:3582 g:4284 ln:18253 lf:1470733
+#----ensdf.059 20180401-20230915 nuc:14 ds:97 rec:9383 lv:3582 g:4284 ln:18250 lf:1470490
  60      COMMENTS                                                13NDS    201312|20121231|FUL|E.Browne+
  60      REFERENCES                                              13NDS    201312|20131201
  60CA    COMMENTS                                                ENSDF    202312|20230915|FUL|Balraj Singh
@@ -5368,7 +5368,7 @@
  60ZN    61GE ECP DECAY                2007BL09                  13NDS    201312|20121231|FUL|E.Browne+
  60GA    ADOPTED LEVELS                                          13NDS    201312|20121231|FUL|E.Browne+
  60GE    ADOPTED LEVELS                                          13NDS    201312|20121231|FUL|E.Browne+
-#----ensdf.060 20121231-20230915 nuc:13 ds:124 rec:9220 lv:3208 g:3726 ln:15239 lf:1224439
+#----ensdf.060 20121231-20230915 nuc:13 ds:124 rec:9214 lv:3208 g:3726 ln:15262 lf:1226302
  61      COMMENTS                                                15NDS    201503|20150125|FUL|Kazimierz Zuber+
  61      REFERENCES                                              15NDS    201503|20150301
  61SC    ADOPTED LEVELS                                          ENSDF    201911|20190325|FUL|Balraj Singh
@@ -5461,7 +5461,7 @@
  61GA    61GE EC DECAY (44 MS)         2007BL09,1987HO01         15NDS    201503|20150125|FUL|Kazimierz Zuber+
  61GA    24MG(40CA,P2NG)               2005AN03                  15NDS    201503|20150125|FUL|Kazimierz Zuber+
  61GE    ADOPTED LEVELS                                          15NDS    201503|20150125|FUL|Kazimierz Zuber+
-#----ensdf.061 20150125-20200120 nuc:12 ds:92 rec:9730 lv:4205 g:3642 ln:17444 lf:1405604
+#----ensdf.061 20150125-20200120 nuc:12 ds:92 rec:9730 lv:4205 g:3642 ln:17445 lf:1405685
  62      COMMENTS                                                25NDS    202507|20230630|FUL|Balraj Singh+
  62SC    ADOPTED LEVELS                                          25NDS    202507|20230630|FUL|Balraj Singh+
  62TI    ADOPTED LEVELS, GAMMAS                                  25NDS    202507|20230630|FUL|Balraj Singh+
@@ -5517,7 +5517,7 @@
  62NI    62NI(P,P'G)                   1969BE20,2019EV01         25NDS    202507|20230630|FUL|Balraj Singh+
  62NI    60NI(18O,16OG)                2019LEZW                  25NDS    202507|20230630|FUL|Balraj Singh+
  62NI    62NI(D,D'),(POL D,D')         1962JO05,1969JO01,1974BA7425NDS    202507|20230630|FUL|Balraj Singh+
- 62NI    61NI(N,G):RESONANCES          2018MUZY,2006KO28         25NDS    202507|20230630|FUL|Balraj Singh+
+ 62NI    61NI(N,G):RESONANCES          2018MUZY,2006KO28         25NDS    202507|20260219|FMT|C.Morse|Moved resonance widths to comments for JSON format
  62NI    62NI(A,A')                    1982KU18                  25NDS    202507|20230630|FUL|Balraj Singh+
  62NI    COULOMB EXCITATION            2001KE08,2014AL20,1970LE1725NDS    202507|20230630|FUL|Balraj Singh+
  62NI    63CU(N,NPG)                   1982SH28                  25NDS    202507|20230630|FUL|Balraj Singh+
@@ -5539,7 +5539,7 @@
  62CU    62NI(P,N):RESONANCES          1966BO26                  25NDS    202507|20230630|FUL|Balraj Singh+
  62CU    61NI(3HE,D)                   1967MO07,1976BO06         25NDS    202507|20230630|FUL|Balraj Singh+
  62CU    62NI(P,N)                     1966RI09,1975CA18,1983MA3725NDS    202507|20230630|FUL|Balraj Singh+
- 62CU    62NI(3HE,T)                   1973DA28                  25NDS    202507|20230630|FUL|Balraj Singh+
+ 62CU    62NI(3HE,T)                   1973DA28                  25NDS    202507|20260220|FMT|C.Morse|Adjustments for compatibility with JSON format
  62CU    63CU(D,T)                     1973DA28                  25NDS    202507|20230630|FUL|Balraj Singh+
  62CU    63CU(3HE,A)                   1973DA28                  25NDS    202507|20230630|FUL|Balraj Singh+
  62CU    64ZN(P,3HE)                   1970BRZI                  25NDS    202507|20230630|FUL|Balraj Singh+
@@ -5583,7 +5583,7 @@
  62GE    12C(67SE,XG)                  2024EL04                  25NDS    202507|20230630|FUL|Balraj Singh+
  62AS    ADOPTED LEVELS: NOT OBSERVED                            25NDS    202507|20230630|FUL|Balraj Singh+
  62SE    ADOPTED LEVELS:NOT OBSERVED                             25NDS    202507|20230630|FUL|Balraj Singh+
-#----ensdf.062 20230630-20230630 nuc:14 ds:121 rec:8313 lv:3321 g:3053 ln:18846 lf:1516846
+#----ensdf.062 20230630-20260220 nuc:14 ds:121 rec:8304 lv:3321 g:3053 ln:18929 lf:1523569
  63      COMMENTS                                                24NDS    202406|20230930|FUL|Jun Chen
  63TI    ADOPTED LEVELS                                          24NDS    202406|20230930|FUL|Jun Chen
  63V     ADOPTED LEVELS, GAMMAS                                  24NDS    202406|20230930|FUL|Jun Chen
@@ -5614,7 +5614,7 @@
  63NI    64NI(3HE,A)                   2013SC06,1968RU02         24NDS    202406|20230930|FUL|Jun Chen
  63NI    65CU(D,A)                     1967HJ01,1968DA01         24NDS    202406|20230930|FUL|Jun Chen
  63NI    26MG(48CA,2A3NG)              2013AL19                  24NDS    202406|20230930|FUL|Jun Chen
- 63NI    62NI(N,G):RESONANCES          2018MuZY                  24NDS    202406|20230930|FUL|Jun Chen
+ 63NI    62NI(N,G):RESONANCES          2018MuZY                  24NDS    202406|20260219|FMT|C.Morse|Moved E{-n} and resonance widths for JSON compatibility
  63NI    62NI(N,G),(POL N,G) E=TH      1992HA21,1977IS01,1970GAZQ24NDS    202406|20230930|FUL|Jun Chen
  63NI    62NI(D,P),(POL D,P)           1970AN25,1963FU04,1974HU0424NDS    202406|20230930|FUL|Jun Chen
  63NI    62NI(A,3HE)                   2013SCZZ                  24NDS    202406|20230930|FUL|Jun Chen
@@ -5671,7 +5671,7 @@
  63GE    64SE ECP DECAY (22.6 MS)      2019RU07                  24NDS    202406|20230930|FUL|Jun Chen
  63AS    ADOPTED LEVELS:NOT OBSERVED                             24NDS    202406|20230930|FUL|Jun Chen
  63SE    ADOPTED LEVELS                                          24NDS    202406|20230930|FUL|Jun Chen
-#----ensdf.063 20230930-20230930 nuc:13 ds:87 rec:8371 lv:3074 g:3925 ln:16913 lf:1362993
+#----ensdf.063 20230930-20260219 nuc:13 ds:87 rec:8364 lv:3074 g:3925 ln:17208 lf:1386888
  64      COMMENTS                                                21NDS    202112|20211112|FUL|Balraj Singh+
  64TI    ADOPTED LEVELS                                          21NDS    202112|20211112|FUL|Balraj Singh+
  64V     ADOPTED LEVELS, GAMMAS                                  21NDS    202112|20211112|FUL|Balraj Singh+
@@ -5693,7 +5693,7 @@
  64FE    64NI(238U,XG),197AU(64NI,XG)  2017KL01,2011RO02         21NDS    202112|20211112|FUL|Balraj Singh+
  64CO    ADOPTED LEVELS, GAMMAS                                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CO    64FE B- DECAY (2.0 S)         1985RU05,2000HAZL         21NDS    202112|20211112|FUL|Balraj Singh+
- 64CO    64NI(D,2HE)                   2007PO06                  21NDS    202112|20211112|FUL|Balraj Singh+
+ 64CO    64NI(D,2HE)                   2007PO06                  21NDS    202112|20260220|FMT|C.Morse|Small adjustments for JSON format
  64CO    64NI(T,3HE)                   1972FL17                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CO    198PT(76GE,XG)                2000AS05                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CO    238U(70ZN,XG)                 2012RE11                  21NDS    202112|20211112|FUL|Balraj Singh+
@@ -5739,7 +5739,7 @@
  64CU    63CU(D,PG)                    1972BL16                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CU    64NI(P,N)                     1970BA64                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CU    64NI(P,NG)                    1976GR13,1972GU17         21NDS    202112|20211112|FUL|Balraj Singh+
- 64CU    64NI(3HE,T)                   2009PO07                  21NDS    202112|20211112|FUL|Balraj Singh+
+ 64CU    64NI(3HE,T)                   2009PO07                  21NDS    202112|20260220|FMT|C.Morse|Small changes for JSON compatibility
  64CU    64NI(6LI,6HE)                 1974GA11                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CU    COULOMB EXCITATION            2003GU11                  21NDS    202112|20211112|FUL|Balraj Singh+
  64CU    64ZN(N,PG)                    1975DI11                  21NDS    202112|20211112|FUL|Balraj Singh+
@@ -5783,7 +5783,7 @@
  64ZN    64ZN(P,P'G)                   1975AN20,1985PA07         21NDS    202112|20211112|FUL|Balraj Singh+
  64ZN    64ZN(D,D'),(POL D,D)          1965LI10,1977PE07         21NDS    202112|20211112|FUL|Balraj Singh+
  64ZN    64ZN(3HE,3HE')                1971HA45                  21NDS    202112|20211112|FUL|Balraj Singh+
- 64ZN    64ZN(A,A')                    1988BA71,1970AL16,2019BU2621NDS    202112|20211112|FUL|Balraj Singh+
+ 64ZN    64ZN(A,A')                    1988BA71,1970AL16,2019BU2621NDS    202112|20260227|FMT|C.Morse|Small adjustments for JSON translation
  64ZN    64ZN(16O,16O'),(12C,12C')                               21NDS    202112|20211112|FUL|Balraj Singh+
  64ZN    COULOMB EXCITATION            2005LE12,1988SA32,1975TH0121NDS    202112|20211112|FUL|Balraj Singh+
  64ZN    66ZN(P,T)                     1974HI05                  21NDS    202112|20211112|FUL|Balraj Singh+
@@ -5797,7 +5797,7 @@
  64GA    54FE(12C,PNG)                 1984SCZO                  21NDS    202112|20211112|FUL|Balraj Singh+
  64GA    64ZN(P,N)                     1974HA42                  21NDS    202112|20211112|FUL|Balraj Singh+
  64GA    64ZN(P,NG)                    1974HA42,1974RO16         21NDS    202112|20211112|FUL|Balraj Singh+
- 64GA    64ZN(3HE,T)                   2019DI08,1974RO16         21NDS    202112|20211112|FUL|Balraj Singh+
+ 64GA    64ZN(3HE,T)                   2019DI08,1974RO16         21NDS    202112|20260220|FMT|C.Morse|Small changes for JSON format
  64GE    ADOPTED LEVELS, GAMMAS                                  21NDS    202112|20211112|FUL|Balraj Singh+
  64GE    12C(54FE,2NG),54FE(12C,2NG)   1991EN01                  21NDS    202112|20211112|FUL|Balraj Singh+
  64GE    40CA(32S,2AG)                 2003FA01,2002FAZW         21NDS    202112|20211112|FUL|Balraj Singh+
@@ -5805,7 +5805,7 @@
  64GE    65SE ECP DECAY (34.2 MS)      2017GOZT,2011RO47         21NDS    202112|20211112|FUL|Balraj Singh+
  64AS    ADOPTED LEVELS                                          21NDS    202112|20211112|FUL|Balraj Singh+
  64SE    ADOPTED LEVELS                                          21NDS    202112|20211112|FUL|Balraj Singh+
-#----ensdf.064 20211112-20211112 nuc:13 ds:133 rec:9540 lv:3898 g:3561 ln:17700 lf:1423060
+#----ensdf.064 20211112-20260227 nuc:13 ds:133 rec:9543 lv:3898 g:3561 ln:17708 lf:1423708
  65      COMMENTS                                                25NDS    202505|20250225|FUL|Jun Chen
  65V     ADOPTED LEVELS                                          25NDS    202505|20250507|FMT|C.Morse|Add explicit g.s. level record for conversion to JSON
  65CR    ADOPTED LEVELS                                          25NDS    202505|20250225|FUL|Jun Chen
@@ -5830,7 +5830,7 @@
  65NI    64NI(POL T,D)                 1979FL01                  25NDS    202505|20250225|FUL|Jun Chen
  65NI    64NI(A,3HE)                   1970RO22,2013SCZZ         25NDS    202505|20250225|FUL|Jun Chen
  65NI    65CO B- DECAY (1.16 S)        2009PA16                  25NDS    202505|20250225|FUL|Jun Chen
- 65NI    64NI(N,G):RESONANCES          2018MUZY                  25NDS    202505|20250225|FUL|Jun Chen
+ 65NI    64NI(N,G):RESONANCES          2018MUZY                  25NDS    202505|20260219|FMT|C.Morse|Moved E{-n} and resonance widths to comments for JSON format
  65NI    64NI(N,G),(POL N,G) E=TH      2020PO12,1977IS01,1978VE0625NDS    202505|20250225|FUL|Jun Chen
  65NI    64NI(D,P),(POL D,P)           1970AN25,2013SC06         25NDS    202505|20250225|FUL|Jun Chen
  65NI    64NI(18O,17O)                 2018LI59                  25NDS    202505|20250225|FUL|Jun Chen
@@ -5891,7 +5891,7 @@
  65GA    58NI(12C,APG)                 1980Ka08                  25NDS    202505|20250225|FUL|Jun Chen
  65GA    60NI(7LI,2NG)                 1980KA08                  25NDS    202505|20250225|FUL|Jun Chen
  65GA    64ZN(P,G),(P,P'G) E=RES       1975WE24,1979RA12,1982RA1125NDS    202505|20250225|FUL|Jun Chen
- 65GA    64ZN(P,P),(P,P'):IAR          1981SA24,1981RA23         25NDS    202505|20250225|FUL|Jun Chen
+ 65GA    64ZN(P,P),(P,P'):IAR          1981SA24,1981RA23         25NDS    202505|20260227|FMT|C.Morse|Small changes for JSON translation
  65GE    ADOPTED LEVELS, GAMMAS                                  25NDS    202505|20250225|FUL|Jun Chen
  65GE    12C(58NI,ANG)                 1997SO06                  25NDS    202505|20250225|FUL|Jun Chen
  65GE    40CA(28SI,2PNG)               1995HE27                  25NDS    202505|20250225|FUL|Jun Chen
@@ -5900,7 +5900,7 @@
  65AS    9BE(67AS,65ASG)               2011OB02                  25NDS    202505|20250225|FUL|Jun Chen
  65SE    ADOPTED LEVELS                                          25NDS    202505|20250225|FUL|Jun Chen
  65BR    ADOPTED LEVELS:UNOBSERVED                               25NDS    202505|20250225|FUL|Jun Chen
-#----ensdf.065 20250225-20250507 nuc:13 ds:94 rec:7856 lv:3266 g:2810 ln:17847 lf:1438087
+#----ensdf.065 20250225-20260227 nuc:13 ds:94 rec:7850 lv:3266 g:2810 ln:18542 lf:1494382
  66      COMMENTS                                                10NDS    201004|20090303|FUL|E.Browne+
  66      REFERENCES                                              10NDS    201004|20100401
  66V     ADOPTED LEVELS                                          10NDS    201004|20090303|FUL|E.Browne+
@@ -5978,7 +5978,7 @@
  66AS    (HI,XNG)                      1998GR12                  10NDS    201004|20090303|FUL|E.Browne+
  66SE    ADOPTED LEVELS, GAMMAS                                           201303|20110311|UPD|E.Browne+
  66SE    9BE(68SE,2NG)                 2011OB02                           201303|20110311|UPD|E.Browne+
-#----ensdf.066 20090303-20210330 nuc:12 ds:77 rec:5697 lv:1818 g:2515 ln:9423 lf:757103
+#----ensdf.066 20090303-20210330 nuc:12 ds:77 rec:5697 lv:1818 g:2515 ln:9435 lf:758075
  67      COMMENTS                                                05NDS    200512|20051201
  67      REFERENCES                                              05NDS    200512|20051201
  67V     COMMENTS                                                ENSDF    201306|20130624|FUL|Balraj Singh
@@ -6094,7 +6094,7 @@
  68ZN    66ZN(T,P)                     1972HU06                  12NDS    201206|20120301|FUL|E.A.Mccutchan
  68ZN    66ZN(A,2HE)                   1990Fi07                  12NDS    201206|20120301|FUL|E.A.Mccutchan
  68ZN    68ZN(P,P'G)                   1985PA07                  12NDS    201206|20120301|FUL|E.A.Mccutchan
- 68ZN    68ZN(A,A')                    1971Al18                  12NDS    201206|20120301|FUL|E.A.Mccutchan
+ 68ZN    68ZN(A,A')                    1971Al18                  12NDS    201206|20260227|FMT|C.Morse|Small changes for JSON format
  68ZN    68ZN(28SI,29SI),(28SI,30SI)   1997KA48                  12NDS    201206|20120301|FUL|E.A.Mccutchan
  68ZN    69GA(D,3HE)                   1977RO22                  12NDS    201206|20120301|FUL|E.A.Mccutchan
  68ZN    208PB(64NI,XG)                2000WI18,1997BE77         12NDS    201206|20120301|FUL|E.A.Mccutchan
@@ -6131,7 +6131,7 @@
  68BR    ADOPTED LEVELS                                          ENSDF    202205|20220501|FUL|E.A.Mccutchan
  68KR    COMMENTS                                                ENSDF    202203|20220318|FUL|Balraj Singh
  68KR    ADOPTED LEVELS                                          ENSDF    202203|20220318|FUL|Balraj Singh
-#----ensdf.068 20120301-20220501 nuc:13 ds:84 rec:5773 lv:1758 g:2583 ln:10226 lf:821586
+#----ensdf.068 20120301-20260227 nuc:13 ds:84 rec:5773 lv:1758 g:2583 ln:10229 lf:821829
  69      COMMENTS                                                26NDS    202601|20230401|FUL|C.D.Nesaraja
  69CR    ADOPTED LEVELS                                          26NDS    202601|20230401|FUL|C.D.Nesaraja
  69MN    ADOPTED LEVELS                                          26NDS    202601|20230401|FUL|C.D.Nesaraja
@@ -6193,7 +6193,7 @@
  69GA    70GE(D,3HE),(POL D,3HE)       1978RO14,1992RA05         26NDS    202601|20230401|FUL|C.D.Nesaraja
  69GA    U(N,X),U(P,X)                 2017FA09,2012PR11         26NDS    202601|20230401|FUL|C.D.Nesaraja
  69GA    71GA(P,T)                     1984RO24                  26NDS    202601|20230401|FUL|C.D.Nesaraja
- 69GE    ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20230401|FUL|C.D.Nesaraja
+ 69GE    ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20260227|MOD|C.Morse|Adjusted XREF J to match DSID of modified ({+3}He,|a) dataset
  69GE    69GE IT DECAY (5.1 US)        1964BR27                  26NDS    202601|20230401|FUL|C.D.Nesaraja
  69GE    69GE IT DECAY (2.81 US)       1969IV02                  26NDS    202601|20230401|FUL|C.D.Nesaraja
  69GE    69AS EC DECAY                 1979SU02,1978TEZY         26NDS    202601|20230401|FUL|C.D.Nesaraja
@@ -6204,7 +6204,7 @@
  69GE    (HI,XNG)                      1997BE65,1979ZO02,1979PA1326NDS    202601|20230401|FUL|C.D.Nesaraja
  69GE    70GE(G,N)                     2021HA10                  26NDS    202601|20230401|FUL|C.D.Nesaraja
  69GE    70GE(D,T),(POL D,T)           1977BI08                  26NDS    202601|20230401|FUL|C.D.Nesaraja
- 69GE    70GE(3HE,A),69GA(3HE,T)       1967FO05,1988CH38         26NDS    202601|20230401|FUL|C.D.Nesaraja
+ 69GE    70GE(3HE,A)                   1967FO05,1988CH38         26NDS    202601|20260227|MOD|C.Morse|Adjusted DSID for correct dataset sorting during JSON conversion
  69AS    ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20230401|FUL|C.D.Nesaraja
  69AS    69SE EC DECAY                 1988DE28,1977MA24         26NDS    202601|20230401|FUL|C.D.Nesaraja
  69AS    70GE(P,2NG)                   1978TEZY                  26NDS    202601|20230401|FUL|C.D.Nesaraja
@@ -6217,7 +6217,7 @@
  69BR    ADOPTED LEVELS                                          26NDS    202601|20230401|FUL|C.D.Nesaraja
  69BR    69KR EC DECAY (27.9 MS)       2014DE41,2011Ro47         26NDS    202601|20230401|FUL|C.D.Nesaraja
  69KR    ADOPTED LEVELS                                          26NDS    202601|20230401|FUL|C.D.Nesaraja
-#----ensdf.069 20230401-20230401 nuc:13 ds:85 rec:5694 lv:1838 g:2447 ln:13934 lf:1121854
+#----ensdf.069 20230401-20260227 nuc:13 ds:85 rec:5691 lv:1838 g:2447 ln:14121 lf:1137001
  70      COMMENTS                                                16NDS    201609|20160701|FUL|G.G~Urdal+
  70CR    ADOPTED LEVELS:TENTATIVE                                16NDS    201609|20160701|FUL|G.G~Urdal+
  70MN    ADOPTED LEVELS                                          16NDS    201609|20160701|FUL|G.G~Urdal+
@@ -6249,7 +6249,7 @@
  70ZN    70GA EC DECAY                 1977SC10                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    68ZN(T,P)                     1972HU06                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    70ZN(N,N'G)                   1982KO35                  16NDS    201609|20160701|FUL|G.G~Urdal+
- 70ZN    70ZN(A,A')                    1971AL18,1970CO31         16NDS    201609|20160701|FUL|G.G~Urdal+
+ 70ZN    70ZN(A,A')                    1971AL18,1970CO31         16NDS    201609|20260302|FMT|C.Morse|Small adjustments for JSON translation
  70ZN    COULOMB EXCITATION            2013Ce01,2009Mu06,2002KE0216NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    73GE(N,A)                     1965AI01                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    70ZN(P,P'),(POL P,P')         1987Ja05,1993Mo15         16NDS    201609|20160701|FUL|G.G~Urdal+
@@ -6259,7 +6259,7 @@
  70ZN    208PB(64NI,XG)                2000WI18                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    238U(76GE,XG)                 2013LO04                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70ZN    70ZN(D,D')                    1968AL20                  16NDS    201609|20160701|FUL|G.G~Urdal+
- 70ZN    70ZN(3HE,3HE')                1971HA45                  16NDS    201609|20160701|FUL|G.G~Urdal+
+ 70ZN    70ZN(3HE,3HE')                1971HA45                  16NDS    201609|20260302|FMT|C.Morse|Small adjustments for JSON translation
  70GA    ADOPTED LEVELS, GAMMAS                                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70GA    68ZN(A,PNG)                   1977MO01                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70GA    69GA(N,G) E=THERMAL           1970LI04,1971VE03         16NDS    201609|20160701|FUL|G.G~Urdal+
@@ -6315,7 +6315,7 @@
  70BR    40CA(36AR,APNG),(32S,PNG)     2002JE07                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70BR    9BE(71BR,70BRG)               2014NI09                  16NDS    201609|20160701|FUL|G.G~Urdal+
  70KR    ADOPTED LEVELS                                          16NDS    201609|20160701|FUL|G.G~Urdal+
-#----ensdf.070 20160701-20160701 nuc:13 ds:97 rec:5472 lv:2064 g:2108 ln:10569 lf:848329
+#----ensdf.070 20160701-20260302 nuc:13 ds:97 rec:5474 lv:2064 g:2108 ln:10573 lf:848653
  71      COMMENTS                                                NDS23    202303|20230117|FUL|Balraj Singh+
  71MN    ADOPTED LEVELS                                          NDS23    202303|20230117|FUL|Balraj Singh+
  71FE    ADOPTED LEVELS                                          NDS23    202303|20230117|FUL|Balraj Singh+
@@ -6343,7 +6343,7 @@
  71GA    71GE EC DECAY (11.43 D)                                 NDS23    202303|20230117|FUL|Balraj Singh+
  71GA    68ZN(A,P)                     1980RO09                  NDS23    202303|20230117|FUL|Balraj Singh+
  71GA    69GA(T,P)                     1979VE01                  NDS23    202303|20230117|FUL|Balraj Singh+
- 71GA    70ZN(POL P,P),(P,N):RES       1974IK01,1981AB03         NDS23    202303|20230117|FUL|Balraj Singh+
+ 71GA    70ZN(POL P,P),(P,N):RES       1974IK01,1981AB03         23NDS    202303|20230117|FUL|Balraj Singh+
  71GA    70ZN(3HE,D)                   1974RI08                  NDS23    202303|20230117|FUL|Balraj Singh+
  71GA    71GA(G,G')                    1973AR04                  NDS23    202303|20230117|FUL|Balraj Singh+
  71GA    71GA(E,E')                    1994RI07                  NDS23    202303|20230117|FUL|Balraj Singh+
@@ -6362,7 +6362,7 @@
  71GE    70GE(N,N),(N,G):RESONANCES    2018MUZY                  NDS23    202303|20230117|FUL|Balraj Singh+
  71GE    70GE(D,P),(POL D,P)           1977BI08,1976YO04,1968GO02NDS23    202303|20230117|FUL|Balraj Singh+
  71GE    71GA(P,N)                     1970MA09                  NDS23    202303|20230117|FUL|Balraj Singh+
- 71GE    71GA(P,NG)                    1974MA32,1975ON01,1993FE03NDS23    202303|20230117|FUL|Balraj Singh+
+ 71GE    71GA(P,NG)                    1974MA32,1975ON01,1993FE0323NDS    202303|20230117|FUL|Balraj Singh+
  71GE    71GA(3HE,T),(3HE,TG)          2015FR02,1998EJ03,1988CH25NDS23    202303|20230117|FUL|Balraj Singh+
  71GE    71GA(6LI,6HE)                 1991AS05                  NDS23    202303|20230117|FUL|Balraj Singh+
  71GE    72GE(P,D)                     1975SHYV,1973FO01         NDS23    202303|20230117|FUL|Balraj Singh+
@@ -6736,7 +6736,7 @@
  76GE    76GE(N,N'G)                   2017MU03                  24NDS    202401|20240108|FUL|Balraj Singh+
  76GE    76GE(N,N')                    1969LI12                  24NDS    202401|20240108|FUL|Balraj Singh+
  76GE    76GE(POL D,D')                1985SE05                  24NDS    202401|20240108|FUL|Balraj Singh+
- 76GE    76GE(A,A')                    1987SC31                  24NDS    202401|20240108|FUL|Balraj Singh+
+ 76GE    76GE(A,A')                    1987SC31                  24NDS    202401|20260302|FMT|C.Morse|Small adjustments for JSON translation
  76GE    COULOMB EXCITATION            2023AY02,1980LE24,2001TO1324NDS    202401|20240108|FUL|Balraj Singh+
  76GE    80SE(D,6LI)                   1982VA08                  24NDS    202401|20240108|FUL|Balraj Singh+
  76GE    76GA B- DECAY (30.5 S)        1971CA39                  24NDS    202401|20240108|FUL|Balraj Singh+
@@ -6755,7 +6755,7 @@
  76AS    76GE(P,NG)                    1983GA06,1980KI01,1980FE0424NDS    202401|20240108|FUL|Balraj Singh+
  76AS    75AS(N,G),(N,N):RESONANCES    2018MUZY                  24NDS    202401|20240108|FUL|Balraj Singh+
  76AS    75AS(N,G) E=2,24 KEV          1990HO10                  24NDS    202401|20240108|FUL|Balraj Singh+
- 76AS    76GE(3HE,T)                   2012TH06                  24NDS    202401|20240108|FUL|Balraj Singh+
+ 76AS    76GE(3HE,T)                   2012TH06                  24NDS    202401|20260220|FMT|C.Morse|Small changes for JSON translation
  76AS    76SE(MU-,G)                   2019ZI01                  24NDS    202401|20240108|FUL|Balraj Singh+
  76AS    76SE(N,P)                     1997HE06                  24NDS    202401|20240108|FUL|Balraj Singh+
  76AS    76SE(D,2HE)                   2008GR19                  24NDS    202401|20240108|FUL|Balraj Singh+
@@ -6782,7 +6782,7 @@
  76SE    76SE(POL G,G')                2013GO19                  24NDS    202401|20240108|FUL|Balraj Singh+
  76SE    76SE(P,P'),(POL P,P')         1986OG01,1974MUZB,1993MO0524NDS    202401|20240108|FUL|Balraj Singh+
  76SE    76SE(P,P'G),(A,A'G)           1974MUZB                  24NDS    202401|20240108|FUL|Balraj Singh+
- 76SE    76SE(D,D'),(POL D,D')         1965LI10                  24NDS    202401|20240108|FUL|Balraj Singh+
+ 76SE    76SE(D,D'),(POL D,D')         1965LI10                  24NDS    202401|20260302|FMT|C.Morse|Small adjustments for JSON translation
  76BR    ADOPTED LEVELS, GAMMAS                                  24NDS    202401|20240108|FUL|Balraj Singh+
  76BR    76BR IT DECAY (1.31 S)        1980HA23                  24NDS    202401|20240108|FUL|Balraj Singh+
  76BR    76SE(P,NG)                    1978LU04                  24NDS    202401|20240108|FUL|Balraj Singh+
@@ -6813,7 +6813,7 @@
  76SR    40CA(40CA,2P2NG)              2007DA04                  24NDS    202401|20240108|FUL|Balraj Singh+
  76SR    9BE(76RB,76SRG),(80Y,76SRG)   2012LE05,2020LL01         24NDS    202401|20240108|FUL|Balraj Singh+
  76Y     ADOPTED LEVELS                                          24NDS    202401|20240108|FUL|Balraj Singh+
-#----ensdf.076 20240108-20240108 nuc:14 ds:101 rec:13452 lv:4660 g:6639 ln:28000 lf:2259920
+#----ensdf.076 20240108-20260302 nuc:14 ds:101 rec:13453 lv:4660 g:6639 ln:28026 lf:2262026
  77      COMMENTS                                                ENSDF    202011|20200930|FUL|Balraj Singh
  77CO    ADOPTED LEVELS                                          ENSDF    202011|20200930|FUL|Balraj Singh
  77NI    ADOPTED LEVELS                                          ENSDF    202011|20200930|FUL|Balraj Singh
@@ -6870,7 +6870,7 @@
  77BR    74GE(6LI,3NG)                 1989NAZZ                  ENSDF    202011|20200930|FUL|Balraj Singh
  77BR    75AS(A,2NG) E=27 MEV          1993DO14                  ENSDF    202011|20200930|FUL|Balraj Singh
  77BR    75AS(A,2NG) E=28 MEV          1974DE51                  ENSDF    202011|20200930|FUL|Balraj Singh
- 77BR    76SE(P,P') IAR                1974GR35,1968BA23         ENSDF    202011|20200930|FUL|Balraj Singh
+ 77BR    76SE(P,P') IAR                1974GR35,1968BA23         ENSDF    202011|20260302|FMT|C.Morse|Small adjustments for JSON translation
  77BR    76SE(3HE,D)                   1983ZU01,1978KL10,2009KA06ENSDF    202011|20200930|FUL|Balraj Singh
  77BR    77SE(P,NG)                    1988FE07,1977FE13,1975MO20ENSDF    202011|20200930|FUL|Balraj Singh
  77BR    77KR EC DECAY (71.25 M)       1974HO37,1973BA22,1971BO30ENSDF    202011|20200930|FUL|Balraj Singh
@@ -6893,7 +6893,7 @@
  77SR    77Y EC DECAY (57 MS)          2001KI13,2002FA13         ENSDF    202011|20200930|FUL|Balraj Singh
  77Y     ADOPTED LEVELS                                          ENSDF    202011|20200930|FUL|Balraj Singh
  77ZR    ADOPTED LEVELS                                          ENSDF    202011|20200930|FUL|Balraj Singh
-#----ensdf.077 20120330-20200930 nuc:14 ds:79 rec:8681 lv:2203 g:4906 ln:14991 lf:1207951
+#----ensdf.077 20120330-20260302 nuc:14 ds:79 rec:8682 lv:2203 g:4906 ln:14999 lf:1208599
  78      COMMENTS                                                09NDS    200910|20090630|FUL|Ameenah R.Farhan+
  78      REFERENCES                                              09NDS    200910|20091001
  78CO    ADOPTED LEVELS                                          ENSDF    202312|20221217|FUL|Balraj Singh
@@ -7137,7 +7137,7 @@
  80Y     (HI,XNG)                      2002BU16,2004KA32,1998DO0405NDS    200508|20050622|FUL|Balraj Singh
  80ZR    ADOPTED LEVELS, GAMMAS                                  05NDS    200508|20050622|FUL|Balraj Singh
  80ZR    24MG(58NI,2NG)                2001FI13,1987LI14         05NDS    200508|20050622|FUL|Balraj Singh
-#----ensdf.080 20050531-20140831 nuc:13 ds:82 rec:7319 lv:2048 g:3430 ln:11872 lf:955072
+#----ensdf.080 20050531-20140831 nuc:13 ds:82 rec:7318 lv:2048 g:3430 ln:11871 lf:954991
  81      COMMENTS                                                25NDS    202501|20240901|FUL|M.Shamsuzzoha Basunia
  81NI    ADOPTED LEVELS                                          25NDS    202501|20240901|FUL|M.Shamsuzzoha Basunia
  81CU    ADOPTED LEVELS                                          25NDS    202501|20240901|FUL|M.Shamsuzzoha Basunia
@@ -7297,7 +7297,7 @@
  82NB    9BE(107AG,XG)                 2009GA40,2008GA04,2007RE1819NDS    201906|20190301|FUL|J.K.Tuli+
  82MO    ADOPTED LEVELS                                          19NDS    201906|20190301|FUL|J.K.Tuli+
  82MO    BE(124XE,X)                   2013SU23                  19NDS    201906|20190301|FUL|J.K.Tuli+
-#----ensdf.082 20190301-20190301 nuc:15 ds:77 rec:6092 lv:1713 g:3020 ln:10304 lf:828464
+#----ensdf.082 20190301-20190301 nuc:15 ds:77 rec:6090 lv:1713 g:3020 ln:10318 lf:829598
  83      COMMENTS                                                15NDS    201503|20141231|FUL|E.A.Mccutchan
  83      REFERENCES                                              15NDS    201503|20150301
  83CU    ADOPTED LEVELS                                          ENSDF    202312|20221217|FUL|Balraj Singh
@@ -7444,7 +7444,7 @@
  84NB    58NI(28SI,PNG)                1999MA23                  09NDS    200910|20090930|FUL|D.Abriola+
  84MO    ADOPTED LEVELS, GAMMAS                                  09NDS    200910|20090930|FUL|B.Singh
  84MO    58NI(28SI,2NG),28SI(58NI,2NG) 2002MA30,1991GE01         09NDS    200910|20090930|FUL|B.Singh
-#----ensdf.084 20090930-20220909 nuc:13 ds:77 rec:5223 lv:1483 g:2145 ln:9675 lf:777515
+#----ensdf.084 20090930-20220909 nuc:13 ds:77 rec:5221 lv:1483 g:2145 ln:9687 lf:778487
  85      COMMENTS                                                14NDS    201408|20131231|FUL|Balraj Singh+
  85      REFERENCES                                                             
  85ZN    ADOPTED LEVELS                                          14NDS    201408|20131231|FUL|Balraj Singh+
@@ -7610,7 +7610,7 @@
  86Y     86ZR EC DECAY (16.5 H)        1977LAZN,1966HY01         25NDS    202507|20250120|FUL|A.Negret+
  86Y     76GE(14N,4NG),86SR(D,2NG)     1984BU26,2000IO02         25NDS    202507|20250120|FUL|A.Negret+
  86Y     85RB(A,3NG)                   1984DA06                  25NDS    202507|20250120|FUL|A.Negret+
- 86Y     86SR(3HE,T)                   1983FI04                  25NDS    202507|20250120|FUL|A.Negret+
+ 86Y     86SR(3HE,T)                   1983FI04                  25NDS    202507|20260220|FMT|C.Morse|Small changes to facilitate translation to JSON
  86Y     86Y IT DECAY (47.4 M)         2010RU07,1972SI11,1962KI0425NDS    202507|20250120|FUL|A.Negret+
  86Y     52CR(37CL,2PNG)               2009RU03                  25NDS    202507|20250120|FUL|A.Negret+
  86Y     76GE(14N,4NG),73GE(16O,P2N)   2009RU03,2010RU07         25NDS    202507|20250120|FUL|A.Negret+
@@ -7634,7 +7634,7 @@
  86TC    ADOPTED LEVELS, GAMMAS                                  25NDS    202507|20250120|FUL|A.Negret+
  86TC    86TC IT DECAY (1.10 US)       2009GA40,2008GA04,2000CH0725NDS    202507|20250120|FUL|A.Negret+
  86RU    ADOPTED LEVELS                                          25NDS    202507|20250120|FUL|A.Negret+
-#----ensdf.086 20250120-20250120 nuc:14 ds:101 rec:7962 lv:3020 g:3092 ln:16672 lf:1342352
+#----ensdf.086 20250120-20260220 nuc:14 ds:101 rec:7958 lv:3020 g:3092 ln:16707 lf:1345187
  87      COMMENTS                                                15NDS    201510|20150727|FUL|T.D.Johnson+
  87      REFERENCES                                              15NDS    201510|20151001
  87GA    ADOPTED LEVELS                                          15NDS    201510|20150727|FUL|T.D.Johnson+
@@ -7658,7 +7658,7 @@
  87RB    ADOPTED LEVELS, GAMMAS                                  15NDS    201510|20150727|FUL|T.D.Johnson+
  87RB    87KR B- DECAY                 1971SH01,1973BLZH,1973GEYV15NDS    201510|20150727|FUL|T.D.Johnson+
  87RB    87SR EC DECAY (2.815 H)       1969ZO04                  15NDS    201510|20150727|FUL|T.D.Johnson+
- 87RB    86KR(P,P') IAR                1972HO15,1972HO16         15NDS    201510|20150727|FUL|T.D.Johnson+
+ 87RB    86KR(P,P') IAR                1972HO15,1972HO16         15NDS    201510|20260302|FMT|C.Morse|Small changes for JSON translation
  87RB    86KR(3HE,D)                   1975ME18                  15NDS    201510|20150727|FUL|T.D.Johnson+
  87RB    87RB(N,N'G)                   1980BA29                  15NDS    201510|20150727|FUL|T.D.Johnson+
  87RB    87RB(P,P')                    1975HU11                  15NDS    201510|20150727|FUL|T.D.Johnson+
@@ -7710,7 +7710,7 @@
  87TC    9BE(107AG,XG)                 2009GA40,2007RE18         15NDS    201510|20150727|FUL|T.D.Johnson+
  87TC    58NI(32S,2NPG)                1991RU06                  15NDS    201510|20150727|FUL|T.D.Johnson+
  87RU    ADOPTED LEVELS                                          15NDS    201510|20150727|FUL|T.D.Johnson+
-#----ensdf.087 20150727-20150727 nuc:14 ds:75 rec:7486 lv:2718 g:3182 ln:13993 lf:1127433
+#----ensdf.087 20150727-20260302 nuc:14 ds:75 rec:7486 lv:2718 g:3182 ln:14036 lf:1130916
  88      COMMENTS                                                14NDS    201401|20131101|FUL|E.A.Mccutchan+
  88      REFERENCES                                              14NDS    201401|20140101
  88GE    ADOPTED LEVELS                                          14NDS    201401|20131101|FUL|E.A.Mccutchan+
@@ -7805,7 +7805,7 @@
  88TC    9BE(107AG,XG)                 2009GA40,2007RE18         14NDS    201401|20131101|FUL|E.A.Mccutchan+
  88RU    ADOPTED LEVELS, GAMMAS                                  14NDS    201401|20131101|FUL|E.A.Mccutchan+
  88RU    58NI(32S,2NG)                 2001MA15                  14NDS    201401|20131101|FUL|E.A.Mccutchan+
-#----ensdf.088 20131101-20131101 nuc:13 ds:94 rec:7937 lv:2741 g:3567 ln:13512 lf:1086952
+#----ensdf.088 20131101-20131101 nuc:13 ds:94 rec:7933 lv:2741 g:3567 ln:13535 lf:1088815
  89      COMMENTS                                                13NDS    201302|20121020|FUL|Balraj Singh
  89      REFERENCES                                              13NDS    201302|20130201
  89GE    ADOPTED LEVELS                                          ENSDF    202201|20211130|FUL|Balraj Singh
@@ -7866,7 +7866,7 @@
  89Y     89Y(3HE,T) IAR                1971FA03                  13NDS    201302|20121020|FUL|Balraj Singh
  89Y     89Y(3HE,3HE')                 1967GI05                  13NDS    201302|20121020|FUL|Balraj Singh
  89Y     89Y(A,A')                     1966AL03,1969BI03         13NDS    201302|20121020|FUL|Balraj Singh
- 89Y     90ZR(E,E'P)                   1988DE43                  13NDS    201302|20121020|FUL|Balraj Singh
+ 89Y     90ZR(E,E'P)                   1988DE43                  13NDS    201302|20260302|FMT|C.Morse|Small adjustments for JSON translation
  89Y     90ZR(N,D)                     1987BH08                  13NDS    201302|20121020|FUL|Balraj Singh
  89Y     90ZR(A,A'P)                   1989BO34                  13NDS    201302|20121020|FUL|Balraj Singh
  89Y     90ZR(6LI,7BE)                 1983WA19                  13NDS    201302|20121020|FUL|Balraj Singh
@@ -7928,7 +7928,7 @@
  89RU    COMMENTS                                                ENSDF    202205|20211130|FUL|Balraj Singh
  89RH    COMMENTS                                                ENSDF    202205|20211130|FUL|Balraj Singh
  89RH    ADOPTED LEVELS:UNOBSERVED                               ENSDF    202205|20211130|FUL|Balraj Singh
-#----ensdf.089 20121020-20211130 nuc:14 ds:122 rec:9040 lv:3273 g:3034 ln:15860 lf:1274900
+#----ensdf.089 20121020-20260302 nuc:14 ds:122 rec:9034 lv:3273 g:3034 ln:15922 lf:1279922
  90      COMMENTS                                                20NDS    202005|20200301|FUL|S.K.Basu+
  90GE    ADOPTED LEVELS                                          20NDS    202205|20200301|FUL|S.K.Basu+
  90AS    ADOPTED LEVELS, GAMMAS                                  20NDS    202005|20200301|FUL|S.K.Basu+
@@ -7984,14 +7984,14 @@
  90ZR    90ZR(E,E'P),(G,P)             1973AS01,1974SH05         20NDS    202005|20200301|FUL|S.K.Basu+
  90ZR    90ZR(E,E')                    1975SI21,1980ME13,1984HE0220NDS    202005|20200301|FUL|S.K.Basu+
  90ZR    90ZR(N,N'G)                   2003GA23                  20NDS    202005|20200301|FUL|S.K.Basu+
- 90ZR    90ZR(N,N')                    1975GU20,1990WA13         20NDS    202005|20200301|FUL|S.K.Basu+
- 90ZR    90ZR(P,P')                    1983VA03,1981FU01         20NDS    202005|20200301|FUL|S.K.Basu+
+ 90ZR    90ZR(N,N')                    1975GU20,1990WA13         20NDS    202005|20260302|FMT|C.Morse|Small adjustments for JSON format
+ 90ZR    90ZR(P,P')                    1983VA03,1981FU01         20NDS    202005|20260302|FMT|C.Morse|Small adjustments for JSON translation
  90ZR    90ZR(P,P'G)                   1971RA08,1974CE03         20NDS    202005|20200301|FUL|S.K.Basu+
- 90ZR    90ZR(D,D')                    1973BA28                  20NDS    202005|20200301|FUL|S.K.Basu+
+ 90ZR    90ZR(D,D')                    1973BA28                  20NDS    202005|20260302|FMT|C.Morse|Small adjustments for JSON translation
  90ZR    90ZR(T,T')                    1968FL06,1994SO26         20NDS    202005|20200301|FUL|S.K.Basu+
  90ZR    90ZR(3HE,DP)                  1979FI02                  20NDS    202005|20200301|FUL|S.K.Basu+
- 90ZR    90ZR(3HE,3HE')                1967GI05                  20NDS    202005|20200301|FUL|S.K.Basu+
- 90ZR    90ZR(A,A')                    1986LA18                  20NDS    202005|20200301|FUL|S.K.Basu+
+ 90ZR    90ZR(3HE,3HE')                1967GI05                  20NDS    202005|20260302|FMT|C.Morse|Small adjustments for JSON translation
+ 90ZR    90ZR(A,A')                    1986LA18                  20NDS    202005|20260302|FMT|C.Morse|Small adjustments for JSON translation
  90ZR    COULOMB EXCITATION            1965GA05                  20NDS    202005|20200301|FUL|S.K.Basu+
  90ZR    91ZR(P,D)                     1968BA31                  20NDS    202005|20200301|FUL|S.K.Basu+
  90ZR    91ZR(D,T)                     1963CO10                  20NDS    202005|20200301|FUL|S.K.Basu+
@@ -8037,7 +8037,7 @@
  90RU    58NI(40CA,2AG)                2004BU13                  20NDS    202005|20200301|FUL|S.K.Basu+
  90RH    ADOPTED LEVELS                                          20NDS    202005|20200301|FUL|S.K.Basu+
  90PD    ADOPTED LEVELS                                          20NDS    202005|20200301|FUL|S.K.Basu+
-#----ensdf.090 20200301-20200301 nuc:15 ds:108 rec:8758 lv:3243 g:4032 ln:15210 lf:1223370
+#----ensdf.090 20200301-20260302 nuc:15 ds:108 rec:8761 lv:3243 g:4032 ln:15224 lf:1224504
  91      COMMENTS                                                13NDS    201310|20130901|FUL|Coral M.Baglin
  91      REFERENCES                                              13NDS    201310|20131001
  91AS    ADOPTED LEVELS                                          13NDS    201310|20130901|FUL|Coral M.Baglin
@@ -8083,7 +8083,7 @@
  91ZR    90ZR(20NE,19NE)               1990FO04                  13NDS    201310|20130901|FUL|Coral M.Baglin
  91ZR    91ZR(N,N'G)                   1979AV02,2013PE16         13NDS    201310|20130901|FUL|Coral M.Baglin
  91ZR    91ZR(N,N')                    1990WA13                  13NDS    201310|20130901|FUL|Coral M.Baglin
- 91ZR    91ZR(P,P')                    1976BL11                  13NDS    201310|20130901|FUL|Coral M.Baglin
+ 91ZR    91ZR(P,P')                    1976BL11                  13NDS    201310|20260302|FMT|C.Morse|Small adjustments for JSON translation
  91ZR    91ZR(D,D')                    1986HO09                  13NDS    201310|20130901|FUL|Coral M.Baglin
  91ZR    91ZR(3HE,3HE'), (POL 3HE,3HE) 1968RU01,1993FA09         13NDS    201310|20130901|FUL|Coral M.Baglin
  91ZR    91ZR(A,A')                    1974KU22                  13NDS    201310|20130901|FUL|Coral M.Baglin
@@ -8147,7 +8147,7 @@
  91RH    9BE(112SN,XG)                 2012LO08                  13NDS    201310|20130901|FUL|Coral M.Baglin
  91RH    54FE(40CA,P2NG)               2005MA55                  13NDS    201310|20130901|FUL|Coral M.Baglin
  91PD    ADOPTED LEVELS                                          13NDS    201310|20130901|FUL|Coral M.Baglin
-#----ensdf.091 20130901-20130901 nuc:14 ds:109 rec:7929 lv:3079 g:2721 ln:14646 lf:1177606
+#----ensdf.091 20130901-20260302 nuc:14 ds:109 rec:7923 lv:3079 g:2721 ln:14686 lf:1180846
  92      COMMENTS                                                12NDS    201210|20120915|FUL|Coral M.Baglin
  92      REFERENCES                                              12NDS    201210|20121001
  92AS    ADOPTED LEVELS                                          12NDS    201210|20120915|FUL|Coral M.Baglin
@@ -8195,13 +8195,13 @@
  92ZR    92ZR(G,XN), (G,PN)            1967BE69                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(E,E')                    1983SA11,2009SCZV,2010SC3212NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(N,N'G)                   2005FR17,1978GL04         12NDS    201210|20120915|FUL|Coral M.Baglin
- 92ZR    92ZR(N,N')                    1990WA13,1988WA27,1975GU2012NDS    201210|20120915|FUL|Coral M.Baglin
+ 92ZR    92ZR(N,N')                    1990WA13,1988WA27,1975GU2012NDS    201210|20260302|FMT|C.Morse|Small adjustments for JSON translation
  92ZR    92ZR(P,P'), (POL P,P')        1979DE11,1968DI05         12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(P,P'G)                   1981JU03                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(D,D'), (POL D,D)         1965JO11,1992SE02         12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(T,T')                    1970FL03                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    92ZR(3HE,3HE')                1967BI08,1968RU01         12NDS    201210|20120915|FUL|Coral M.Baglin
- 92ZR    92ZR(A,A')                    1986SI17                  12NDS    201210|20120915|FUL|Coral M.Baglin
+ 92ZR    92ZR(A,A')                    1986SI17                  12NDS    201210|20260302|FMT|C.Morse|Small changes for JSON translation
  92ZR    92ZR(16O,16O'), (18O,18O')    1990TA14                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    COULOMB EXCITATION            1999JA13,1981YO07         12NDS    201210|20120915|FUL|Coral M.Baglin
  92ZR    93NB(MU-,NG)                  1971BA10                  12NDS    201210|20120915|FUL|Coral M.Baglin
@@ -8253,7 +8253,7 @@
  92MO    92MO(D,D'), (POL D,D)         1978WA11,1966KI04         12NDS    201210|20120915|FUL|Coral M.Baglin
  92MO    92MO(3HE,DP)                  1980GA01                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92MO    92MO(3HE,3HE')                1979MO12,1988BU21         12NDS    201210|20120915|FUL|Coral M.Baglin
- 92MO    92MO(A,A')                    1988DU17,1975BU04,1968MA3012NDS    201210|20120915|FUL|Coral M.Baglin
+ 92MO    92MO(A,A')                    1988DU17,1975BU04,1968MA3012NDS    201210|20260302|FMT|C.Morse|Small changes for JSON translation
  92MO    92MO(A,A'G)                   1971YO02                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92MO    92MO(14C,14C'), (14N,14N')    1996LU02,1982MA30         12NDS    201210|20120915|FUL|Coral M.Baglin
  92MO    92MO(16O,16O')                1999AL23,1973ZI04         12NDS    201210|20120915|FUL|Coral M.Baglin
@@ -8281,7 +8281,7 @@
  92PD    58NI(36AR,2NG)                2011CE01                  12NDS    201210|20120915|FUL|Coral M.Baglin
  92AG    COMMENTS                                                ENSDF    201610|20160731|FUL|Balraj Singh
  92AG    ADOPTED LEVELS                                          ENSDF    201610|20160731|FUL|Balraj Singh
-#----ensdf.092 20120915-20160731 nuc:15 ds:133 rec:7986 lv:2874 g:2635 ln:15169 lf:1218049
+#----ensdf.092 20120915-20260302 nuc:15 ds:133 rec:7980 lv:2874 g:2635 ln:15218 lf:1222018
  93      COMMENTS                                                11NDS    201105|20101215|FUL|Coral M.Baglin
  93      REFERENCES                                              11NDS    201105|20110501
  93SE    ADOPTED LEVELS                                          11NDS    201105|20101215|FUL|Coral M.Baglin
@@ -8396,7 +8396,7 @@
  93PD    58NI(40CA,ANG)                2004RU02                  11NDS    201105|20101215|FUL|Coral M.Baglin
  93AG    ADOPTED LEVELS                                          11NDS    201610|20160731|FUL|Balraj Singh
  93AG    COMMENTS                                                ENSDF    201610|20160731|FUL|Balraj Singh
-#----ensdf.093 20101215-20240220 nuc:14 ds:114 rec:8440 lv:2721 g:3407 ln:16518 lf:1328838
+#----ensdf.093 20101215-20240220 nuc:14 ds:114 rec:8439 lv:2721 g:3407 ln:16518 lf:1328838
  94      COMMENTS                                                06NDS    200609|20060901
  94      REFERENCES                                              06NDS    200609|20060901
  94SE    ADOPTED LEVELS                                          06NDS    200609|20060101|FUL|D.Abriola+
@@ -8465,9 +8465,9 @@
  94MO    94MO(G,G')                    2003FR02                  06NDS    200609|20060101|FUL|D.Abriola+
  94MO    94MO(N,N'G)                   2003FR02                  06NDS    200609|20060101|FUL|D.Abriola+
  94MO    94MO(N,N'), (N,N'G)           1976SU04,1974MC02         06NDS    200609|20060101|FUL|D.Abriola+
- 94MO    94MO(P,P')                    1992PI08,1987FR07         06NDS    200609|20060101|FUL|D.Abriola+
+ 94MO    94MO(P,P')                    1992PI08,1987FR07         06NDS    200609|20260302|FMT|C.Morse|Small changes for JSON translation
  94MO    94MO(P,P'G)                   1981AD03                  06NDS    200609|20060101|FUL|D.Abriola+
- 94MO    94MO(D,D')                    1992PI08,1978WA11         06NDS    200609|20060101|FUL|D.Abriola+
+ 94MO    94MO(D,D')                    1992PI08,1978WA11         06NDS    200609|20260302|FMT|C.Morse|Small changes for JSON translation
  94MO    94MO(A,A')                    1975BU04                  06NDS    200609|20060101|FUL|D.Abriola+
  94MO    COULOMB EXCITATION            2001RA27,2002KI06         06NDS    200609|20060101|FUL|D.Abriola+
  94MO    95MO(D,T)                     1973HO16                  06NDS    200609|20060101|FUL|D.Abriola+
@@ -8499,7 +8499,7 @@
  94AG    ADOPTED LEVELS                                          06NDS    200609|20080604|ERR|A.A.Sonzogni|Fixed isomer decay modes
  94CD    COMMENTS                                                ENSDF    201610|20160731|FUL|Balraj Singh
  94CD    ADOPTED LEVELS                                          ENSDF    201610|20160731|FUL|Balraj Singh
-#----ensdf.094 20060101-20160731 nuc:15 ds:102 rec:7584 lv:2990 g:3040 ln:11507 lf:923907
+#----ensdf.094 20060101-20260302 nuc:15 ds:102 rec:7579 lv:2990 g:3040 ln:11549 lf:927309
  95      COMMENTS                                                10NDS    201010|20090630|FUL|S.K.Basu+
  95      REFERENCES                                              10NDS    201010|20101001
  95SE    COMMENTS                                                ENSDF    201204|20120424|FUL|Balraj Singh
@@ -8627,16 +8627,16 @@
  96ZR    94ZR(T,P)                     1974FL02                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    94ZR(T,PG)                    1986HEZP                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    96ZR(N,N'G)                   1989MO15,1989BE29         08NDS    200810|20080401|FUL|D.Abriola+
- 96ZR    96ZR(P,P')                    1984FUZY,1993HO01         08NDS    200810|20080401|FUL|D.Abriola+
+ 96ZR    96ZR(P,P')                    1984FUZY,1993HO01         08NDS    200810|20260302|FMT|C.Morse|Small adjustments for JSON translation
  96ZR    96ZR(P,P'G)                   1989MO15                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    96ZR(D,D'), (POL D,D')        1993HO01                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    96ZR(T,T')                    1970FL03                  08NDS    200810|20080401|FUL|D.Abriola+
- 96ZR    96ZR(A,A')                    1986LA18                  08NDS    200810|20080401|FUL|D.Abriola+
- 96ZR    96ZR(12C,12C')                1973BE13                  08NDS    200810|20080401|FUL|D.Abriola+
- 96ZR    96ZR(16O,16O')                1973BE13                  08NDS    200810|20080401|FUL|D.Abriola+
+ 96ZR    96ZR(A,A')                    1986LA18                  08NDS    200810|20260302|FMT|C.Morse|Small adjustments for JSON translation
+ 96ZR    96ZR(12C,12C')                1973BE13                  08NDS    200810|20260302|FMT|C.Morse|Small adjustments for JSON translation
+ 96ZR    96ZR(16O,16O')                1973BE13                  08NDS    200810|20260302|FMT|C.Morse|Small adjustments for JSON translation
  96ZR    96ZR(32S,32S'G)               1993HO19                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    COULOMB EXCITATION            1965GA05,2003KU11         08NDS    200810|20080401|FUL|D.Abriola+
- 96ZR    98MO(6LI,8B), 96ZR(6LI,6LI')  1980TI02,1992HO12,1993HO0208NDS    200810|20080401|FUL|D.Abriola+
+ 96ZR    98MO(6LI,8B), 96ZR(6LI,6LI')  1980TI02,1992HO12,1993HO0208NDS    200810|20260302|FMT|C.Morse|Small changes for JSON translation
  96ZR    100MO(D,6LI)                  1984VA31                  08NDS    200810|20080401|FUL|D.Abriola+
  96ZR    176YB(28SI,XG)                2005PA48                  08NDS    200810|20080401|FUL|D.Abriola+
  96NB    ADOPTED LEVELS, GAMMAS                                  08NDS    200810|20080401|FUL|D.Abriola+
@@ -8699,7 +8699,7 @@
  96CD    ADOPTED LEVELS                                                   201002|20100215|FUL|Balraj Singh
  96IN    COMMENTS                                                ENSDF    201610|20160731|FUL|Balraj Singh
  96IN    ADOPTED LEVELS                                          ENSDF    201610|20160731|FUL|Balraj Singh
-#----ensdf.096 20080401-20160731 nuc:15 ds:96 rec:6945 lv:2175 g:3241 ln:12984 lf:1044024
+#----ensdf.096 20080401-20260302 nuc:15 ds:96 rec:6945 lv:2175 g:3241 ln:13013 lf:1046373
  97      COMMENTS                                                10NDS    201004|20091119|FUL|N.Nica
  97      REFERENCES                                              10NDS    201004|20100401
  97BR    ADOPTED LEVELS                                          10NDS    201911|20190930|FUL|N.Nica
@@ -8799,7 +8799,7 @@
  97CD    ADOPTED LEVELS                                          10NDS    201004|20091119|FUL|N.Nica
  97IN    COMMENTS                                                ENSDF    202006|20191204|FUL|Balraj Singh
  97IN    ADOPTED LEVELS                                          ENSDF    202006|20191204|FUL|Balraj Singh
-#----ensdf.097 20091119-20191204 nuc:15 ds:99 rec:9191 lv:2790 g:4431 ln:15787 lf:1270827
+#----ensdf.097 20091119-20191204 nuc:15 ds:99 rec:9192 lv:2790 g:4431 ln:15794 lf:1271394
  98      COMMENTS                                                20NDS    202004|20200215|FUL|Jun Chen+
  98BR    ADOPTED LEVELS                                          20NDS    202004|20200215|FUL|Jun Chen+
  98KR    ADOPTED LEVELS, GAMMAS                                  20NDS    202004|20200215|FUL|Jun Chen+
@@ -8921,7 +8921,7 @@
  98CD    9BE(124XE,XG)                 2010BL13,2017PA35,2019HA2620NDS    202004|20200215|FUL|Jun Chen+
  98CD    58NI(46TI,A2NG)               2006VE09                  20NDS    202004|20200215|FUL|Jun Chen+
  98IN    ADOPTED LEVELS                                          20NDS    202004|20200215|FUL|Jun Chen+
-#----ensdf.098 20200215-20210506 nuc:15 ds:121 rec:11348 lv:3629 g:5322 ln:23436 lf:1888636
+#----ensdf.098 20200215-20210506 nuc:15 ds:121 rec:11343 lv:3629 g:5322 ln:23516 lf:1895116
  99      COMMENTS                                                201707   201709|20170701|FUL|E.Browne+
  99BR    ADOPTED LEVELS:NOT OBSERVED                             ENSDF    202102|20210131|FUL|Balraj Singh
  99KR    ADOPTED LEVELS                                          201707   201709|20170701|FUL|E.Browne+
@@ -8974,7 +8974,7 @@
  99TC    98MO(P,P),(P,P') IAR          1970KE03                  201707   201709|20170701|FUL|E.Browne+
  99TC    98MO(3HE,PNG)                 1998CR01                  201707   201709|20170701|FUL|E.Browne+
  99TC    98MO(3HE,D)                   1977CH06,1977PE18         201707   201709|20170701|FUL|E.Browne+
- 99TC    99TC(D,D')                    1977PE18                  201707   201709|20170701|FUL|E.Browne+
+ 99TC    99TC(D,D')                    1977PE18                  17NDS    201709|20170701|FUL|E.Browne+
  99TC    COULOMB EXCITATION            1976SV02                  201707   201709|20170701|FUL|E.Browne+
  99TC    99TC IT DECAY (6.0072 H)                                201707   201709|20170701|FUL|E.Browne+
  99TC    96ZR(7LI,4NG)                 2015LI17                  201707   201709|20170701|FUL|E.Browne+
@@ -9012,7 +9012,7 @@
  99IN    9BE(112SN,XG)                 2012LO08                  201707   201709|20170701|FUL|E.Browne+
  99SN    ADOPTED LEVELS                                          201707   201709|20170701|FUL|E.Browne+
  99SN    9BE(124XE,X)                  2016CE02                  201707   201709|20170701|FUL|E.Browne+
-#----ensdf.099 20170701-20210131 nuc:16 ds:90 rec:8052 lv:2476 g:3946 ln:15392 lf:1239552
+#----ensdf.099 20170701-20210131 nuc:16 ds:90 rec:8051 lv:2476 g:3946 ln:15400 lf:1240200
 100      COMMENTS                                                21NDS    202102|20210131|FUL|Balraj Singh+
 100BR    ADOPTED LEVELS:NOT OBSERVED                             21NDS    202102|20210131|FUL|Balraj Singh+
 100KR    ADOPTED LEVELS, GAMMAS                                  21NDS    202102|20210131|FUL|Balraj Singh+
@@ -9215,7 +9215,7 @@
 101SN    ADOPTED LEVELS, GAMMAS                                  ENSDF    200710|20071214|ERR|J.Tuli|Fixed typos noted by PNPI group
 101SN    105TE A DECAY (0.62 US)       2006LI41,2006SE08         ENSDF    200710|20071214|ERR|J.Tuli|Fixed typos noted by PNPI group
 101SN    46TI(58NI,3NG)                2007SE04                  ENSDF    200710|20071015|FUL|Balraj Singh
-#----ensdf.101 20060701-20210131 nuc:16 ds:85 rec:7459 lv:2338 g:3690 ln:10892 lf:875452
+#----ensdf.101 20060701-20210131 nuc:16 ds:85 rec:7459 lv:2338 g:3690 ln:10893 lf:875533
 102      COMMENTS                                                09NDS    200908|20081231|FUL|D.De Frenne
 102      REFERENCES                                              09NDS    200908|20090801
 102KR    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -9378,7 +9378,7 @@
 103SN    54FE(58NI,2ANG)               2001FA01                  09NDS    200910|20090301|FUL|D.De Frenne
 103SB    COMMENTS                                                         201504|20150331|FUL|Balraj Singh
 103SB    ADOPTED LEVELS:NOT OBSERVED                                      201504|20150331|FUL|Balraj Singh
-#----ensdf.103 20090301-20150531 nuc:15 ds:77 rec:7688 lv:2360 g:3830 ln:11897 lf:957497
+#----ensdf.103 20090301-20150531 nuc:15 ds:77 rec:7688 lv:2360 g:3830 ln:11900 lf:957740
 104      COMMENTS                                                07NDS    200709|20070901
 104      REFERENCES                                              07NDS    200709|20070901
 104RB    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -9763,7 +9763,7 @@
 108PD    106PD(T,P)                    1977AN01                  ENSDF    200810|20080701|FUL|Jean Blachot
 108PD    108PD(E,E')                   1978AR07                  ENSDF    200810|20080701|FUL|Jean Blachot
 108PD    108PD(N,N'G)                  1975GO11                  ENSDF    200810|20080701|FUL|Jean Blachot
-108PD    108PD(P,P')                                             ENSDF    200810|20080701|FUL|Jean Blachot
+108PD    108PD(P,P')                                             ENSDF    200810|20260223|FMT|C.Morse|Adjustments for JSON format
 108PD    108PD(D,D')                   1962JO05                  ENSDF    200810|20080701|FUL|Jean Blachot
 108PD    COULOMB EXCITATION                                      ENSDF    200810|20080701|FUL|Jean Blachot
 108PD    109AG(D,3HE)                  1979FRZT                  ENSDF    200810|20080701|FUL|Jean Blachot
@@ -9825,7 +9825,7 @@
 108I     ADOPTED LEVELS                                          ENSDF    200810|20080701|FUL|Jean Blachot
 108XE    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
 108XE    ADOPTED LEVELS:TENTATIVE                                ENSDF    202102|20210131|FUL|Balraj Singh
-#----ensdf.108 20080701-20230814 nuc:17 ds:102 rec:10628 lv:2969 g:5984 ln:15295 lf:1230735
+#----ensdf.108 20080701-20260223 nuc:17 ds:102 rec:10629 lv:2969 g:5984 ln:15299 lf:1231059
 109      COMMENTS                                                16NDS    201610|20160531|FUL|S.Kumar+
 109Y     ADOPTED LEVELS                                                   201611|20160531|FUL|S.Kumar+
 109ZR    ADOPTED LEVELS                                          16NDS    201610|20160531|FUL|S.Kumar+
@@ -10072,7 +10072,7 @@
 111IN    111SN EC DECAY (35.3 M)       1981BU17,1969RI05,1971RI0309NDS    200905|20080201|FUL|Jean Blachot
 111IN    96ZR(19F,4NG)                 1998VA03                  09NDS    200905|20080201|FUL|Jean Blachot
 111IN    109AG(A,2NG)                  1997LO09,1991VI08         09NDS    200905|20080201|FUL|Jean Blachot
-111IN    110CD(P,P),(P,P') IAR         1977SO10                  09NDS    200905|20080201|FUL|Jean Blachot
+111IN    110CD(P,P),(P,P') IAR         1977SO10                  09NDS    200905|20260226|FMT|C.Morse|Small changes for JSON translation
 111IN    110CD(3HE,D)                  1988TA01                  09NDS    200905|20080201|FUL|Jean Blachot
 111IN    111CD(P,N)                    1974KI02                  09NDS    200905|20080201|FUL|Jean Blachot
 111IN    111CD(P,NG)                   1990VI09,1976DI03         09NDS    200905|20080201|FUL|Jean Blachot
@@ -10098,7 +10098,7 @@
 111I     58NI(58NI,APG)                2000PA38,2001SP02         09NDS    200905|20080201|FUL|Jean Blachot
 111I     58NI(54FE,XNG)                1994KA32                  09NDS    200905|20080201|FUL|Jean Blachot
 111XE    ADOPTED LEVELS                                          09NDS    200905|20080201|FUL|Jean Blachot
-#----ensdf.111 20080201-20230906 nuc:16 ds:83 rec:8621 lv:2847 g:4363 ln:12505 lf:1006265
+#----ensdf.111 20080201-20260226 nuc:16 ds:83 rec:8622 lv:2847 g:4363 ln:12515 lf:1007075
 112      COMMENTS                                                15NDS    201412|20140801|FUL|S.Lalkovski+
 112      REFERENCES                                              15NDS    201412|20141201
 112ZR    ADOPTED LEVELS                                          15NDS    201412|20150612|UPD|Balraj Singh|HALF-LIFE FROM 2015Lo04 INCLUDED
@@ -10301,7 +10301,7 @@
 113CS    COMMENTS                                                ENSDF    201501|20150121|FUL|Balraj Singh
 113CS    ADOPTED LEVELS, GAMMAS                                  ENSDF    201501|20150121|FUL|Balraj Singh
 113CS    58NI(58NI,P2NG)               2015WA02,2003YUZW         ENSDF    201501|20150121|FUL|Balraj Singh
-#----ensdf.113 20090501-20210131 nuc:16 ds:98 rec:8269 lv:2990 g:3733 ln:12246 lf:984086
+#----ensdf.113 20090501-20210131 nuc:16 ds:98 rec:8267 lv:2990 g:3733 ln:12247 lf:984167
 114      COMMENTS                                                12NDS    201203|20120101|FUL|Jean Blachot
 114      REFERENCES                                              12NDS    201203|20120301
 114ZR    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -10367,7 +10367,7 @@
 114SN    114SN(N,N'G)                  1990AR32                  12NDS    201203|20120101|FUL|Jean Blachot
 114SN    114SN(P,P'G)                  1976BA32                  12NDS    201203|20120101|FUL|Jean Blachot
 114SN    114SN(D,D')                   1966KI04                  12NDS    201203|20120101|FUL|Jean Blachot
-114SN    114SN(A,A')                   1970BR07                  12NDS    201203|20120101|FUL|Jean Blachot
+114SN    114SN(A,A')                   1970BR07                  12NDS    201203|20260226|FMT|C.Morse|Small adjustments for JSON format
 114SN    COULOMB EXCITATION            2011JU01,2008DO19,1961AN0712NDS    201203|20120101|FUL|Jean Blachot
 114SN    115SN(D,T)                    1967SC12                  12NDS    201203|20120101|FUL|Jean Blachot
 114SN    116SN(P,T)                    2004GU01,1979BLZZ,1989GE0312NDS    201203|20120101|FUL|Jean Blachot
@@ -10400,7 +10400,7 @@
 114CS    114BA EC DECAY (0.43 S)                                 12NDS    201203|20120101|FUL|Jean Blachot
 114CS    58NI(58NI,PNG)                2006SM02                  12NDS    201203|20120101|FUL|Jean Blachot
 114BA    ADOPTED LEVELS                                          12NDS    201203|20120101|FUL|Jean Blachot
-#----ensdf.114 20120101-20230907 nuc:17 ds:98 rec:9594 lv:3018 g:4916 ln:14379 lf:1156859
+#----ensdf.114 20120101-20260226 nuc:17 ds:98 rec:9594 lv:3018 g:4916 ln:14380 lf:1156940
 115      COMMENTS                                                12NDS    201210|20120901|FUL|Jean Blachot
 115      REFERENCES                                              12NDS    201210|20121001
 115NB    COMMENTS                                                ENSDF    201505|20150531|FUL|Balraj Singh
@@ -10437,7 +10437,7 @@
 115IN    115CD B- DECAY (53.46 H)      1978HE08,1967BA18,1974BO2612NDS    201906|20190603|UPD|Balraj Singh
 115IN    115CD B- DECAY (44.56 D)      1973SE06,1975BO29,1978HE0812NDS    201210|20120901|FUL|Jean Blachot
 115IN    115IN IT DECAY (4.486 H)      1974HA39                  12NDS    201210|20161128|MOD|S.Basunia|Added %IG record for 336.241|g for accurate retrieval of absolute emission probability by ^NuDat
-115IN    114CD(P,P),(P,P') IAR         1970MI08                  12NDS    201210|20120901|FUL|Jean Blachot
+115IN    114CD(P,P),(P,P') IAR         1970MI08                  12NDS    201210|20260226|FMT|C.Morse|Small adjustments for JSON translation
 115IN    114CD(3HE,D)                  1970THZW                  12NDS    201210|20120901|FUL|Jean Blachot
 115IN    115IN(G,G')                   1995VO02                  12NDS    201210|20120901|FUL|Jean Blachot
 115IN    115IN(G,XN)                   1974LE03,1969FU10         12NDS    201210|20120901|FUL|Jean Blachot
@@ -10492,7 +10492,7 @@
 115XE    (HI,XNG)                      2000PA33,1996PA13         12NDS    201210|20120901|FUL|Jean Blachot
 115CS    ADOPTED LEVELS                                          12NDS    201210|20120901|FUL|Jean Blachot
 115BA    ADOPTED LEVELS                                          12NDS    201210|20120901|FUL|Jean Blachot
-#----ensdf.115 20120901-20190603 nuc:16 ds:91 rec:6168 lv:2005 g:2610 ln:9640 lf:773560
+#----ensdf.115 20120901-20260226 nuc:16 ds:91 rec:6169 lv:2005 g:2610 ln:9656 lf:774856
 116      COMMENTS                                                10NDS    201004|20091201|FUL|Jean Blachot
 116      REFERENCES                                              10NDS    201004|20100401
 116NB    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -10558,7 +10558,7 @@
 116SN    116SN(G,G')                   1998GO07                  10NDS    201004|20091201|FUL|Jean Blachot
 116SN    116SN(E,E')                   1986VA02,1973PH02         10NDS    201004|20091201|FUL|Jean Blachot
 116SN    116SN(N,N'G)                  1991RA01,1991GO07         10NDS    201004|20091201|FUL|Jean Blachot
-116SN    116SN(P,P')                   1983WI07                  10NDS    201004|20091201|FUL|Jean Blachot
+116SN    116SN(P,P')                   1983WI07                  10NDS    201004|20260223|FMT|C.Morse|Small adjustments for JSON format
 116SN    116SN(P,P'G)                  1976BA32,1978JU02,1981JO0310NDS    201004|20091201|FUL|Jean Blachot
 116SN    116SN(POL P,P')               1986VA02                  10NDS    201004|20091201|FUL|Jean Blachot
 116SN    116SN(D,D')                   1961CO07,1966KI04         10NDS    201004|20091201|FUL|Jean Blachot
@@ -10601,7 +10601,7 @@
 116CS    58NI(64ZN,APNG)               2006SM04                  10NDS    201004|20091201|FUL|Jean Blachot
 116BA    ADOPTED LEVELS                                          10NDS    201004|20091201|FUL|Jean Blachot
 116LA    ADOPTED LEVELS:UNOBSERVED                               ENSDF    202205|20220501|FUL|E.A.Mccutchan
-#----ensdf.116 20091201-20230907 nuc:17 ds:108 rec:9773 lv:3140 g:4682 ln:13838 lf:1112238
+#----ensdf.116 20091201-20260223 nuc:17 ds:108 rec:9774 lv:3140 g:4682 ln:13848 lf:1113048
 117      COMMENTS                                                ENSDF    201101|20090301|FUL|Jean Blachot
 117      REFERENCES                                                       201209|20120901
 117NB    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -10653,9 +10653,9 @@
 117SN    117SN(G,XN)                   1969FU10                  ENSDF    201101|20090301|FUL|Jean Blachot
 117SN    117SN(E,E'P)                  1972SU02                  ENSDF    201101|20090301|FUL|Jean Blachot
 117SN    117SN(P,P'G)                  1972DE15                  ENSDF    201101|20090301|FUL|Jean Blachot
-117SN    117SN(P,P') E=18 MEV          1979FL10                  ENSDF    201101|20090301|FUL|Jean Blachot
+117SN    117SN(P,P') E=18 MEV          1979FL10                  ENSDF    201101|20260223|FMT|C.Morse|Moved intensities in S column to comments for JSON format
 117SN    117SN(D,D')                   1966KI04                  ENSDF    201101|20090301|FUL|Jean Blachot
-117SN    117SN(A,A')                   1968KU20                  ENSDF    201101|20090301|FUL|Jean Blachot
+117SN    117SN(A,A')                   1968KU20                  ENSDF    201101|20260223|FMT|C.Morse|Small format changes for JSON translation
 117SN    COULOMB EXCITATION                                      ENSDF    201101|20090301|FUL|Jean Blachot
 117SN    118SN(P,D)                                              ENSDF    201101|20090301|FUL|Jean Blachot
 117SN    118SN(D,T)                                              ENSDF    201101|20090301|FUL|Jean Blachot
@@ -10704,7 +10704,7 @@
 117CS    (HI,XNG)                      1995SU08                  ENSDF    201101|20090301|FUL|Jean Blachot
 117BA    ADOPTED LEVELS                                          ENSDF    201101|20090301|FUL|Jean Blachot
 117LA    ADOPTED LEVELS                                          ENSDF    201101|20090301|FUL|Jean Blachot
-#----ensdf.117 20090301-20210131 nuc:17 ds:102 rec:7561 lv:2500 g:3386 ln:11500 lf:923340
+#----ensdf.117 20090301-20260223 nuc:17 ds:102 rec:7563 lv:2500 g:3386 ln:11534 lf:926094
 118      COMMENTS                                                95NDS    199509|19950901
 118      REFERENCES                                                             
 118MO    COMMENTS                                                ENSDF    202201|20220114|FUL|Balraj Singh
@@ -10823,7 +10823,7 @@
 119SN    118SN(D,PG)                   1976MA09                  09NDS    200910|20081201|FUL|D.M.Symochko+
 119SN    118SN(T,D)                    1979CH08                  09NDS    200910|20081201|FUL|D.M.Symochko+
 119SN    119SN(P,P')                   1979FL10                  09NDS    200910|20081201|FUL|D.M.Symochko+
-119SN    119SN(A,A'),(D,D')            1968KU20,1966KI04         09NDS    200910|20081201|FUL|D.M.Symochko+
+119SN    119SN(A,A'),(D,D')            1968KU20,1966KI04         09NDS    200910|20260223|FMT|C.Morse|Remove extraneous S comment for JSON translation, reformat tables
 119SN    COULOMB EXCITATION            1972ST16                  09NDS    200910|20081201|FUL|D.M.Symochko+
 119SN    120SN(P,D)                    1982DI04,1970CA01         09NDS    200910|20081201|FUL|D.M.Symochko+
 119SN    120SN(P,D),(3HE,A) IAS        1980TA04,1980GE01         09NDS    200910|20081201|FUL|D.M.Symochko+
@@ -10861,7 +10861,7 @@
 119CS    (HI,XNG)                      1992LI22,1979GA02         09NDS    200910|20081201|FUL|D.M.Symochko+
 119BA    ADOPTED LEVELS, GAMMAS                                  09NDS    200910|20081201|FUL|D.M.Symochko+
 119BA    58NI(64ZN,2PNG),              2000SM05                  09NDS    200910|20081201|FUL|D.M.Symochko+
-#----ensdf.119 20081201-20210131 nuc:15 ds:74 rec:7039 lv:2435 g:3139 ln:11152 lf:897392
+#----ensdf.119 20081201-20260223 nuc:15 ds:74 rec:7043 lv:2435 g:3139 ln:11154 lf:897554
 120      COMMENTS                                                02NDS    200209|20020901
 120      REFERENCES                                              02NDS    200209|20020901
 120TC    COMMENTS                                                ENSDF    201706|20170630|FUL|Balraj Singh
@@ -11225,7 +11225,7 @@
 123LA    92MO(34S,P2NG),52CR(74SE,P2NG)1989WY02                  21NDS    202105|20210415|FUL|Jun Chen
 123CE    ADOPTED LEVELS, GAMMAS                                  21NDS    202105|20210415|FUL|Jun Chen
 123CE    64ZN(64ZN,ANG)                2012SM04                  21NDS    202105|20210415|FUL|Jun Chen
-#----ensdf.123 20210415-20210827 nuc:15 ds:104 rec:11184 lv:4162 g:5166 ln:22915 lf:1847795
+#----ensdf.123 20210415-20210827 nuc:15 ds:104 rec:11183 lv:4162 g:5166 ln:22914 lf:1847714
 124      COMMENTS                                                08NDS    200807|20080401|FUL|J.Katakura+
 124      REFERENCES                                              08NDS    200807|20080701
 124RU    COMMENTS                                                ENSDF    201507|20150720|FUL|Balraj Singh
@@ -12460,8 +12460,8 @@
 138BA    137BA(D,P)                    1971VOZV,1967Mo15         17NDS    201711|20170930|FUL|Jun Chen
 138BA    138BA(E,E')                   1972LEYB                  17NDS    201711|20170930|FUL|Jun Chen
 138BA    138BA(N,N'G)                  2003GO02,1984DI03         17NDS    201711|20170930|FUL|Jun Chen
-138BA    138BA(P,P')                   1974LA06,1967MO15         17NDS    201711|20170930|FUL|Jun Chen
-138BA    138BA(A,A')                   1972BA98,1985BU13         17NDS    201711|20170930|FUL|Jun Chen
+138BA    138BA(P,P')                   1974LA06,1967MO15         17NDS    201711|20260226|FMT|C.Morse|Small adjustments for JSON translation
+138BA    138BA(A,A')                   1972BA98,1985BU13         17NDS    201711|20260226|FMT|C.Morse|Small adjustments for JSON translation
 138BA    COULOMB EXCITATION            1989BU07                  17NDS    201711|20170930|FUL|Jun Chen
 138BA    139LA(D,3HE)                  1971JO16                  17NDS    201711|20170930|FUL|Jun Chen
 138BA    138CS B- DECAY (32.5 M)       1974CA02,1975SCZZ,1995MA7517NDS    201711|20170930|FUL|Jun Chen
@@ -12516,7 +12516,7 @@
 138GD    106CD(35CL,P2NG)              1994PA14,1997BR02         17NDS    201711|20170930|FUL|Jun Chen
 138GD    106CD(36AR,2P2NG)             2011PR02,2011PR10,1998CU0317NDS    201711|20170930|FUL|Jun Chen
 138TB    ADOPTED LEVELS                                          17NDS    201711|20170930|FUL|Jun Chen
-#----ensdf.138 20170930-20170930 nuc:16 ds:90 rec:9493 lv:3056 g:4736 ln:19573 lf:1578213
+#----ensdf.138 20170930-20260226 nuc:16 ds:90 rec:9495 lv:3056 g:4736 ln:19577 lf:1578537
 139      COMMENTS                                                16NDS    201610|20161015|FUL|P.K.Joshi+
 139SN    ADOPTED LEVELS                                          16NDS    201610|20161015|FUL|P.K.Joshi+
 139SB    ADOPTED LEVELS                                          16NDS    201610|20161015|FUL|P.K.Joshi+
@@ -12823,7 +12823,7 @@
 141HO    ADOPTED LEVELS, GAMMAS                                  23NDS    202212|20221012|FUL|N.Nica
 141HO    92MO(54FE,P4N):P DATA         1998DA03,1999RY04,2001SE0323NDS    202212|20221012|FUL|N.Nica
 141HO    92MO(54FE,P4NG):G DATA        2001SE03                  23NDS    202212|20221012|FUL|N.Nica
-#----ensdf.141 20120101-20221012 nuc:17 ds:98 rec:9576 lv:2920 g:4981 ln:18123 lf:1460123
+#----ensdf.141 20120101-20221012 nuc:17 ds:98 rec:9576 lv:2920 g:4981 ln:18129 lf:1460609
 142      COMMENTS                                                11NDS    201108|20100601|FUL|T.D.Johnson+
 142      REFERENCES                                              11NDS    201108|20110801
 142SB    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -12904,7 +12904,7 @@
 142DY    ADOPTED LEVELS, GAMMAS                                  11NDS    201108|20100601|FUL|T.D.Johnson+
 142DY    92MO(54FE,2P2NG)              1987GO10                  11NDS    201108|20100601|FUL|T.D.Johnson+
 142HO    ADOPTED LEVELS                                          11NDS    201108|20100601|FUL|T.D.Johnson+
-#----ensdf.142 20100601-20210131 nuc:17 ds:80 rec:8725 lv:2824 g:4340 ln:14544 lf:1171664
+#----ensdf.142 20100601-20210131 nuc:17 ds:80 rec:8724 lv:2824 g:4340 ln:14543 lf:1171583
 143      COMMENTS                                                12NDS    201203|20110531|FUL|E.Browne+
 143      REFERENCES                                              12NDS    201203|20120301
 143TE    ADOPTED LEVELS                                          12NDS    201203|20110531|FUL|E.Browne+
@@ -12939,8 +12939,8 @@
 143ND    142ND(N,G) E=TH               1976MI19,1993BO29         12NDS    201203|20110531|FUL|E.Browne+
 143ND    142ND(D,P),(D,PG),(POL D,P)   1975VE08,1975BO03,1974BA4912NDS    201203|20110531|FUL|E.Browne+
 143ND    143ND(G,G')                   1995HE05                  12NDS    201203|20110531|FUL|E.Browne+
-143ND    143ND(P,P')                   1989TR03,1983TR16         12NDS    201203|20110531|FUL|E.Browne+
-143ND    143ND(D,D')                   1967CH16                  12NDS    201203|20110531|FUL|E.Browne+
+143ND    143ND(P,P')                   1989TR03,1983TR16         12NDS    201203|20260226|FMT|C.Morse|Small adjustments for JSON translation
+143ND    143ND(D,D')                   1967CH16                  12NDS    201203|20260226|FMT|C.Morse|Small adjustments for JSON translation
 143ND    COULOMB EXCITATION            1984DR03                  12NDS    201203|20110531|FUL|E.Browne+
 143ND    144ND(POL P,D)                1981TO05                  12NDS    201203|20110531|FUL|E.Browne+
 143ND    144ND(D,T)                    1973GA01,1978VAZS,1976BJZY12NDS    201203|20110531|FUL|E.Browne+
@@ -12988,7 +12988,7 @@
 143HO    ADOPTED LEVELS, GAMMAS                                  12NDS    201203|20110531|FUL|E.Browne+
 143ER    ADOPTED LEVELS                                          12NDS    201203|20110531|FUL|E.Browne+
 143ER    144TM P DECAY                 2005GR32,2005BI24         12NDS    201203|20110531|FUL|E.Browne+
-#----ensdf.143 20110531-20110531 nuc:17 ds:83 rec:9213 lv:3039 g:4452 ln:14874 lf:1198154
+#----ensdf.143 20110531-20260226 nuc:17 ds:83 rec:9215 lv:3039 g:4452 ln:14915 lf:1201475
 144      COMMENTS                                                01NDS    200108|20010801
 144      REFERENCES                                              01NDS    200108|20010801
 144TE    COMMENTS                                                ENSDF    201802|20180131|FUL|Balraj Singh
@@ -13082,7 +13082,7 @@
 144ER    145TM P DECAY (3.1 US)        2003KA04                           200610|20040901|FUL|A.A.Sonzogni
 144TM    COMMENTS                                                ENSDF    200802|20080221|FUL|Balraj Singh+
 144TM    ADOPTED LEVELS                                          ENSDF    200802|20080221|FUL|Balraj Singh+
-#----ensdf.144 20001201-20180131 nuc:18 ds:93 rec:7738 lv:2567 g:3560 ln:12549 lf:1009029
+#----ensdf.144 20001201-20180131 nuc:18 ds:93 rec:7737 lv:2567 g:3560 ln:12595 lf:1012755
 145      COMMENTS                                                09NDS    200902|20081001|FUL|E.Browne+
 145      REFERENCES                                              09NDS    200902|20090201
 145TE    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -13400,11 +13400,11 @@
 148SM    148PM B- DECAY (5.368 D)      1977KA14                  26NDS    202601|20260117|FUL|N.Nica
 148SM    148PM B- DECAY (41.29 D)      1977KA14                  26NDS    202601|20260117|FUL|N.Nica
 148SM    148EU EC DECAY                1985SI16,1987AD08         26NDS    202601|20260117|FUL|N.Nica
-148SM    152GD A DECAY                 1961MA05                  26NDS    202601|20260117|FUL|N.Nica
+148SM    152GD A DECAY                 1961MA05                  26NDS    202601|20260227|MOD|C.Morse|Filled in missing alpha energy needed for JSON converter
 148SM    147SM(N,G) E=THERMAL          1971GR37,1993JU01         26NDS    202601|20260117|FUL|N.Nica
 148SM    147SM(N,G) E=3.4 EV           1972GE12                  26NDS    202601|20260117|FUL|N.Nica
-148SM    147SM(N,G) E=0.020-1.0 KEV    1997GO20                  26NDS    202601|20260117|FUL|N.Nica
-148SM    147SM(N,G) E=0.1-10 KEV       1970BU19                  26NDS    202601|20260117|FUL|N.Nica
+148SM    147SM(N,G) E=0.020-1.0 KEV    1997GO20                  26NDS    202601|20260219|FMT|C.Morse|Adjustments made to facilitate translation to JSON
+148SM    147SM(N,G) E=0.1-10 KEV       1970BU19                  26NDS    202601|20260227|FMT|C.Morse|Fixed formatting of document record needed for JSON converter
 148SM    147SM(N,G) E=24.5 KEV         1979MUZR                  26NDS    202601|20260117|FUL|N.Nica
 148SM    147SM(D,P)                    1975OE01,1964KE03         26NDS    202601|20260117|FUL|N.Nica
 148SM    148SM(G,G')                   2005LI14,1993ZI05         26NDS    202601|20260117|FUL|N.Nica
@@ -13456,7 +13456,7 @@
 148TM    ADOPTED LEVELS                                          26NDS    202601|20260117|FUL|N.Nica
 148YB    ADOPTED LEVELS                                          26NDS    202601|20260117|FUL|N.Nica
 148YB    149LU P DECAY                 2022AU01                  26NDS    202601|20260117|FUL|N.Nica
-#----ensdf.148 20260117-20260120 nuc:17 ds:98 rec:10242 lv:3522 g:4956 ln:20421 lf:1646261
+#----ensdf.148 20260117-20260227 nuc:17 ds:98 rec:10235 lv:3522 g:4956 ln:20600 lf:1660760
 149      COMMENTS                                                22NDS    202210|20220823|FUL|Balraj Singh+
 149XE    ADOPTED LEVELS                                          22NDS    202210|20220823|FUL|Balraj Singh+
 149CS    ADOPTED LEVELS                                          22NDS    202210|20220823|FUL|Balraj Singh+
@@ -13622,7 +13622,7 @@
 150SM    150SM(G,G')                   1993ZI05                  13NDS    201306|20130401|FUL|S.K.Basu+
 150SM    150SM(P,P'),(P,P'G)           1964KE03,1983RA02         13NDS    201306|20130401|FUL|S.K.Basu+
 150SM    150SM(P,P'), (D,D')           1990PI14                  13NDS    201306|20130401|FUL|S.K.Basu+
-150SM    150SM(D,D')                   1968VE01                  13NDS    201306|20130401|FUL|S.K.Basu+
+150SM    150SM(D,D')                   1968VE01                  13NDS    201306|20260226|FMT|C.Morse|Small adjustments for JSON translation
 150SM    COULOMB EXCITATION            1968KE04                  13NDS    201306|20130401|FUL|S.K.Basu+
 150SM    151SM(D,T) E=12 MEV           1973NE16                  13NDS    201306|20130401|FUL|S.K.Basu+
 150SM    151SM(3HE,A) E=24 MEV         1973NE16                  13NDS    201306|20130401|FUL|S.K.Basu+
@@ -13678,7 +13678,7 @@
 150YB    151LU P DECAY (80.6 MS)       1993SE04,1982HO04         13NDS    201306|20130401|FUL|S.K.Basu+
 150YB    151LU P DECAY (16 US)         1999BI14                  13NDS    201306|20130401|FUL|S.K.Basu+
 150LU    ADOPTED LEVELS                                          13NDS    201306|20130401|FUL|S.K.Basu+
-#----ensdf.150 20130401-20250131 nuc:18 ds:100 rec:11914 lv:3773 g:6548 ln:18924 lf:1524844
+#----ensdf.150 20130401-20260226 nuc:18 ds:100 rec:11913 lv:3773 g:6548 ln:18925 lf:1524925
 151      COMMENTS                                                09NDS    200901|20081120|FUL|Balraj Singh
 151      REFERENCES                                              09NDS    200901|20090101
 151CS    ADOPTED LEVELS                                          ENSDF    201711|20170220|FUL|F.G.Kondev
@@ -13788,7 +13788,7 @@
 151LU    ADOPTED LEVELS, GAMMAS                                  09NDS    200901|20081120|FUL|Balraj Singh
 151LU    96RU(58NI,P2NG)               2007LIZR,1998YU05         09NDS    200901|20081120|FUL|Balraj Singh
 151HF    ADOPTED LEVELS:NOT OBSERVED                             09NDS    202001|20200103|FUL|Balraj Singh
-#----ensdf.151 20081120-20200103 nuc:18 ds:109 rec:14786 lv:4313 g:7719 ln:25569 lf:2062369
+#----ensdf.151 20081120-20200103 nuc:18 ds:109 rec:14784 lv:4313 g:7719 ln:25645 lf:2068525
 152      COMMENTS                                                13NDS    201311|20130831|FUL|M.J.Martin
 152      REFERENCES                                              13NDS    201311|20131101
 152CS    COMMENTS                                                ENSDF    201802|20170331|FUL|Balraj Singh
@@ -13843,7 +13843,7 @@
 152EU    151EU(N,G) E=TH: SECONDARY G'S1978VO05                  13NDS    201311|20130831|FUL|M.J.Martin
 152EU    151EU(N,G) E=RESONANCE        2006MUZX,1978VO05         13NDS    201311|20130831|FUL|M.J.Martin
 152EU    151EU(D,P)                    1978VO05                  13NDS    201311|20130831|FUL|M.J.Martin
-152EU    152EU(P,P')                   1978LA10                  13NDS    201311|20130831|FUL|M.J.Martin
+152EU    152EU(P,P')                   1978LA10                  13NDS    201311|20260226|FMT|C.Morse|Small adjustments for JSON translation
 152EU    153EU(P,D), 153EU(D,T)        1978VO05                  13NDS    201311|20130831|FUL|M.J.Martin
 152EU    154SM(P,3NG)                  1984PRZV                  13NDS    201311|20130831|FUL|M.J.Martin
 152EU    154EU(P,T)                    1981LA02                  13NDS    201311|20130831|FUL|M.J.Martin
@@ -13852,7 +13852,7 @@
 152GD    152TB EC DECAY (17.5 H)       2004ADZZ,2003AD25,1970AD0513NDS    201311|20130831|FUL|M.J.Martin
 152GD    152TB EC DECAY (4.2 M)        1980ZO02                  13NDS    201311|20130831|FUL|M.J.Martin
 152GD    150SM(A,2NG), 152SM(A,4NG)    2006SHZY,1980ZO02,1980GU1313NDS    201311|20130831|FUL|M.J.Martin
-152GD    152GD(D,D')                   1967BL05                  13NDS    201311|20130831|FUL|M.J.Martin
+152GD    152GD(D,D')                   1967BL05                  13NDS    201311|20260226|FMT|C.Morse|Small adjustments for JSON translation
 152GD    COULOMB EXCITATION            1999MA06,1982JO04,1970BE3613NDS    201311|20130831|FUL|M.J.Martin
 152GD    153EU(P,2NG)                  1970GO32                  13NDS    201311|20130831|FUL|M.J.Martin
 152GD    154GD(P,T)                    2006ME25,1973FL04         13NDS    201311|20130831|FUL|M.J.Martin
@@ -13891,7 +13891,7 @@
 152YB    156HF A DECAY (0.52 MS)       1996PA01                  13NDS    201311|20130831|FUL|M.J.Martin
 152YB    156HF A DECAY (23 MS)                                   13NDS    201311|20130831|FUL|M.J.Martin
 152LU    ADOPTED LEVELS                                          13NDS    202001|20200103|FUL|M.J.Martin
-#----ensdf.152 20130831-20200103 nuc:17 ds:102 rec:15319 lv:3540 g:9047 ln:26615 lf:2147655
+#----ensdf.152 20130831-20260226 nuc:17 ds:102 rec:15313 lv:3540 g:9047 ln:26677 lf:2152677
 153      COMMENTS                                                20NDS    202012|20200816|FUL|N.Nica
 153BA    ADOPTED LEVELS                                          20NDS    202012|20200816|FUL|N.Nica
 153LA    ADOPTED LEVELS                                          20NDS    202012|20200816|FUL|N.Nica
@@ -14030,7 +14030,7 @@
 154GD    153EU(3HE,D),153EU(A,T)       2001BU17                  25NDS    202503|20220822|FUL|N.Nica
 154GD    153GD(N,G) E=TH               1996SPZZ                  25NDS    202503|20220822|FUL|N.Nica
 154GD    154GD(E,E')                   1986HE09,1989HA20         25NDS    202503|20220822|FUL|N.Nica
-154GD    154GD(D,D'),154GD(P,P')       1967BL05                  25NDS    202503|20220822|FUL|N.Nica
+154GD    154GD(D,D'),154GD(P,P')       1967BL05                  25NDS    202503|20260226|FMT|C.Morse|Small adjustments for JSON translation
 154GD    COULOMB EXCITATION                                      25NDS    202503|20220822|FUL|N.Nica
 154GD    156GD(P,T)                    1973FL04,2006ME25         25NDS    202503|20220822|FUL|N.Nica
 154GD    154TB EC DECAY (9.973 H)      1975SO03,1972VY04,1973LA2025NDS    202503|20220822|FUL|N.Nica
@@ -14075,7 +14075,7 @@
 154HF    155TA P DECAY                 2007PA27                  25NDS    202503|20220822|FUL|N.Nica
 154HF    158W A DECAY (1.25 MS)        2000Ma95,1996PA01,1989HO1225NDS    202503|20220822|FUL|N.Nica
 154HF    158W A DECAY (0.143 MS)       2000Ma95,1996PA01,1989HO1225NDS    202503|20220822|FUL|N.Nica
-#----ensdf.154 20220822-20220822 nuc:17 ds:86 rec:12531 lv:3330 g:7026 ln:25811 lf:2083811
+#----ensdf.154 20220822-20260226 nuc:17 ds:86 rec:12530 lv:3330 g:7026 ln:25842 lf:2086322
 155      COMMENTS                                                19NDS    201911|20191021|FUL|N.Nica
 155LA    ADOPTED LEVELS                                          19NDS    201911|20191021|FUL|N.Nica
 155CE    ADOPTED LEVELS                                          19NDS    201911|20191021|FUL|N.Nica
@@ -14156,7 +14156,7 @@
 155HF    156TA P DECAY (106 MS)        1992PA05,1996PA01,2011DA1219NDS    201911|20191021|FUL|N.Nica
 155TA    ADOPTED LEVELS                                          19NDS    201911|20191021|FUL|N.Nica
 155TA    159RE A DECAY                 2007PA27                  19NDS    201911|20191021|FUL|N.Nica
-#----ensdf.155 20191021-20250131 nuc:17 ds:80 rec:10729 lv:3248 g:5733 ln:23204 lf:1873124
+#----ensdf.155 20191021-20250131 nuc:17 ds:80 rec:10728 lv:3248 g:5733 ln:23249 lf:1876769
 156      COMMENTS                                                12NDS    201210|20120301|FUL|C.W.Reich
 156      REFERENCES                                              12NDS    201210|20121001
 156LA    COMMENTS                                                ENSDF    201704|20170220|FUL|Filip G.Kondev
@@ -14194,8 +14194,8 @@
 156GD    155GD(D,P)                    1993KL03                  12NDS    201210|20120301|FUL|C.W.Reich
 156GD    156GD(G,G'),(E,E')            1985BO31,1989PI05,1986BO2512NDS    201210|20120301|FUL|C.W.Reich
 156GD    156GD(MU,G)                   1971KEZQ                  12NDS    201210|20120301|FUL|C.W.Reich
-156GD    156GD(N,N'G)                  1996KO41,1983BEZC         12NDS    201210|20120301|FUL|C.W.Reich
-156GD    156GD(P,P'),(D,D')            1981GO13,1967BL05         12NDS    201210|20120301|FUL|C.W.Reich
+156GD    156GD(N,N'G)                  1996KO41,1983BEZC         12NDS    201210|20260226|FMT|C.Morse|Small adjustments for JSON translation
+156GD    156GD(P,P'),(D,D')            1981GO13,1967BL05         12NDS    201210|20260226|FMT|C.Morse|Small adjustments for JSON format
 156GD    COULOMB EXCITATION            1981MC06,1977RO08         12NDS    201210|20120301|FUL|C.W.Reich
 156GD    157GD(P,D),(3HE,A)                                      12NDS    201210|20120301|FUL|C.W.Reich
 156GD    157GD(D,T)                    1993KL03                  12NDS    201210|20120301|FUL|C.W.Reich
@@ -14208,7 +14208,7 @@
 156TB    155GD(3HE,D),(A,T)            1974ELZW                  12NDS    201210|20120301|FUL|C.W.Reich
 156DY    ADOPTED LEVELS, GAMMAS                                  12NDS    201210|20120301|FUL|C.W.Reich
 156DY    156HO EC DECAY (56 M)         1976GR20,2002CA49         12NDS    201210|20120301|FUL|C.W.Reich
-156DY    156DY(D,D')                   1968GR08                  12NDS    201210|20120301|FUL|C.W.Reich
+156DY    156DY(D,D')                   1968GR08                  12NDS    201210|20260226|FMT|C.Morse|Small adjustments for JSON translation
 156DY    COULOMB EXCITATION            1982RO07,1977RO27,1963BJ0412NDS    201210|20120301|FUL|C.W.Reich
 156DY    158DY(P,T)                    1977KO04                  12NDS    201210|20120301|FUL|C.W.Reich
 156DY    159TB(P,4NG),156GD(A,4NG),    1977DE28,1976EL13         12NDS    201210|20120301|FUL|C.W.Reich
@@ -14242,7 +14242,7 @@
 156HF    156TA EC DECAY (106 MS)       2011DA12                  12NDS    201210|20120301|FUL|C.W.Reich
 156TA    ADOPTED LEVELS                                          12NDS    201210|20141028|FMT|J.Tuli|Added MS flag for isomers
 156TA    160RE A DECAY                 2011DA12,1992PA05         12NDS    201210|20120301|FUL|C.W.Reich
-#----ensdf.156 20120301-20170220 nuc:17 ds:85 rec:11517 lv:3334 g:5698 ln:21107 lf:1702867
+#----ensdf.156 20120301-20260226 nuc:17 ds:85 rec:11517 lv:3334 g:5698 ln:21175 lf:1708375
 157      COMMENTS                                                16NDS    201602|20151204|FUL|N.Nica
 157      REFERENCES                                              16NDS    201602|20160201
 157LA    COMMENTS                                                ENSDF    202102|20210131|FUL|Balraj Singh
@@ -14346,7 +14346,7 @@
 158GD    157GD(D,P)                    1971SH04                  17NDS    201704|20170201|FUL|N.Nica
 158GD    158GD(G,G'),158GD(E,E')       1989PI05,1984BE54,1984BO0917NDS    201704|20170201|FUL|N.Nica
 158GD    158GD(N,N'G)                  2001GO36                  17NDS    201704|20170201|FUL|N.Nica
-158GD    158GD(D,D')                   1967BL05                  17NDS    201704|20170201|FUL|N.Nica
+158GD    158GD(D,D')                   1967BL05                  17NDS    201704|20260226|FMT|C.Morse|Small adjustments for JSON translation
 158GD    COULOMB EXCITATION                                      17NDS    201704|20170201|FUL|N.Nica
 158GD    159TB(POL T,A)                1981BU10                  17NDS    201704|20170201|FUL|N.Nica
 158GD    160GD(P,T)                    1973FL04,2002LE34         17NDS    201704|20170201|FUL|N.Nica
@@ -14406,7 +14406,7 @@
 158W     162OS A DECAY (2.1 MS)        1996BI07,2000MA95,1989HO1217NDS    201712|20171231|FUL|N.Nica
 158W     ADOPTED LEVELS, GAMMAS                                  17NDS    201712|20171231|FUL|B.Singh+
 158W     159RE P DECAY (20 US)         2006JO10                  17NDS    201712|20171231|FUL|B.Singh+
-#----ensdf.158 20170201-20171231 nuc:17 ds:84 rec:9140 lv:2603 g:4972 ln:16991 lf:1369551
+#----ensdf.158 20170201-20260226 nuc:17 ds:84 rec:9140 lv:2603 g:4972 ln:17020 lf:1371900
 159      COMMENTS                                                12NDS    201201|20101231|FUL|C.W.Reich
 159      REFERENCES                                              12NDS    201201|20120101
 159PR    COMMENTS                                                ENSDF    202312|20230607|FUL|Balraj Singh
@@ -14899,7 +14899,7 @@
 164OS    165IR P DECAY (328 US)        1997DA07,2014DR02         18NDS    201712|20171130|FUL|Balraj Singh+
 164OS    168PT A DECAY (2.02 MS)       1996BI07,1981HO10         18NDS    201712|20171130|FUL|Balraj Singh+
 164IR    ADOPTED LEVELS                                          18NDS    201712|20171130|FUL|Balraj Singh+
-#----ensdf.164 20171130-20210131 nuc:17 ds:88 rec:11598 lv:3746 g:6056 ln:20129 lf:1623409
+#----ensdf.164 20171130-20210131 nuc:17 ds:88 rec:11596 lv:3746 g:6056 ln:20129 lf:1623409
 165      COMMENTS                                                24NDS    202401|20221031|FUL|Balraj Singh+
 165PM    ADOPTED LEVELS                                          ENSDF    202210|20221031|FUL|Balraj Singh+
 165SM    ADOPTED LEVELS                                          24NDS    202401|20221031|FUL|Balraj Singh+
@@ -16696,7 +16696,7 @@
 187BI    191AT A DECAY (2.1 MS)        2003KE08,2005KE10         09NDS    200905|20081101|FUL|M.S.Basunia
 187BI    107AG(83KR,3NG),              2004HU15,2002HU14,1999BA4509NDS    200905|20081101|FUL|M.S.Basunia
 187PO    ADOPTED LEVELS                                          09NDS    200905|20081101|FUL|M.S.Basunia
-#----ensdf.187 20081101-20220331 nuc:14 ds:73 rec:10897 lv:3049 g:6239 ln:20457 lf:1651177
+#----ensdf.187 20081101-20220331 nuc:14 ds:73 rec:10896 lv:3049 g:6239 ln:20456 lf:1651096
 188      COMMENTS                                                18NDS    201806|20180201|FUL|F.G.Kondev+
 188LU    ADOPTED LEVELS                                          18NDS    201806|20180201|FUL|F.G.Kondev+
 188HF    ADOPTED LEVELS                                          18NDS    201806|20180201|FUL|F.G.Kondev+
@@ -16787,7 +16787,7 @@
 189OS    188OS(D,P),190OS(D,T)         1976BE50,1975Mo29         201704   201704|20170415|FUL|T.D.Johnson+
 189OS    189OS(G,G):MOSSBAUER                                    201704   201704|20170415|FUL|T.D.Johnson+
 189OS    189OS(E,E')                   1978OT01                  201704   201704|20170415|FUL|T.D.Johnson+
-189OS    189OS(D,D')                   1975MO29                  201704   201704|20170415|FUL|T.D.Johnson+
+189OS    189OS(D,D')                   1975MO29                  17NDS    201704|20170415|FUL|T.D.Johnson+
 189OS    COULOMB EXCITATION            1997BR18,1983JH01         201704   201704|20170415|FUL|T.D.Johnson+
 189OS    189RE B- DECAY (24.3 H)       1973HO27,1979SA18         201704   201704|20170415|FUL|T.D.Johnson+
 189OS    189IR EC DECAY (13.2 D)       1970MA37,1969GR10,1962HA24201704   201704|20170415|FUL|T.D.Johnson+
@@ -16960,8 +16960,8 @@
 191IR    191IR(G,G): MOSSBAUER         1969OW02,1993WA05         24NDS    202403|20231201|FUL|M.S.Basunia
 191IR    191IR(G,G')                   1967SC25,1995KH02         24NDS    202403|20231201|FUL|M.S.Basunia
 191IR    191IR(N,N'G)                  1987PR10                  24NDS    202403|20231201|FUL|M.S.Basunia
-191IR    191IR(P,P') E=50 MEV          1980HA47                  24NDS    202403|20231201|FUL|M.S.Basunia
-191IR    191IR(D,D')                   1971NO01                  24NDS    202403|20231201|FUL|M.S.Basunia
+191IR    191IR(P,P') E=50 MEV          1980HA47                  24NDS    202403|20260226|FMT|C.Morse|Small changes for JSON translation
+191IR    191IR(D,D')                   1971NO01                  24NDS    202403|20260226|FMT|C.Morse|Small changes for JSON format
 191IR    COULOMB EXCITATION            2000BE07,1986MC01,1984MU1924NDS    202403|20231201|FUL|M.S.Basunia
 191IR    192OS(P,2NG),(D,3NG)          1979LU01                  24NDS    202403|20231201|FUL|M.S.Basunia
 191IR    193IR(P,T)                    1978ST09,1978LO07         24NDS    202403|20231201|FUL|M.S.Basunia
@@ -17010,7 +17010,7 @@
 191PO    195RN A DECAY (5 MS)          2001KE06                  24NDS    202403|20231201|FUL|M.S.Basunia
 191PO    (HI,XNG)                      2002AN19,1999AN36         24NDS    202403|20231201|FUL|M.S.Basunia
 191AT    ADOPTED LEVELS                                          24NDS    202403|20231201|FUL|M.S.Basunia
-#----ensdf.191 20231201-20231201 nuc:14 ds:75 rec:7433 lv:2375 g:3513 ln:17272 lf:1393032
+#----ensdf.191 20231201-20260226 nuc:14 ds:75 rec:7434 lv:2375 g:3513 ln:17296 lf:1394976
 192      COMMENTS                                                12NDS    201209|20120615|FUL|Coral M.Baglin
 192      REFERENCES                                              12NDS    201209|20120901
 192TA    ADOPTED LEVELS                                          12NDS    201209|20120615|FUL|Coral M.Baglin
@@ -17101,7 +17101,7 @@
 192PO    192PO IT DECAY                2003VA16                  12NDS    201209|20120615|FUL|Coral M.Baglin
 192AT    ADOPTED LEVELS                                          12NDS    201209|20120615|FUL|Coral M.Baglin
 192AT    144SM(51V,3N)                 2006AN04                  12NDS    201209|20120615|FUL|Coral M.Baglin
-#----ensdf.192 20120615-20120615 nuc:13 ds:90 rec:8781 lv:2637 g:4059 ln:17771 lf:1432251
+#----ensdf.192 20120615-20120615 nuc:13 ds:90 rec:8780 lv:2637 g:4059 ln:17771 lf:1432251
 193      COMMENTS                                                17NDS    201709|20170331|FUL|M.Shamsuzzoha Basunia
 193TA    ADOPTED LEVELS                                          17NDS    201709|20170331|FUL|M.Shamsuzzoha Basunia
 193W     ADOPTED LEVELS                                          17NDS    201709|20170331|FUL|M.Shamsuzzoha Basunia
@@ -17264,7 +17264,7 @@
 194AT    198FR A DECAY (15 MS)         2013KA16,2013UU01         21NDS    202109|20210903|FUL|Jun Chen+
 194AT    198FR A DECAY (1.1 MS):?      2013KA16                  21NDS    202109|20210903|FUL|Jun Chen+
 194RN    ADOPTED LEVELS                                          21NDS    202109|20210903|FUL|Jun Chen+
-#----ensdf.194 20210903-20210903 nuc:14 ds:83 rec:11139 lv:3471 g:5860 ln:29539 lf:2386019
+#----ensdf.194 20210903-20210903 nuc:14 ds:83 rec:11138 lv:3471 g:5860 ln:29538 lf:2385938
 195      COMMENTS                                                14NDS    201408|20140301|FUL|Huang Xiaolong+
 195      REFERENCES                                                             
 195W     COMMENTS                                                         201612|20161222|FUL|Balraj Singh
@@ -17427,7 +17427,7 @@
 196AT    200FR A DECAY                                           07NDS    200706|20060101|FUL|Huang Xiaolong
 196AT    165HO(36AR,5N)                2000Sm06                  07NDS    200706|20060101|FUL|Huang Xiaolong
 196RN    ADOPTED LEVELS                                          07NDS    200706|20060101|FUL|Huang Xiaolong
-#----ensdf.196 20060101-20210813 nuc:13 ds:83 rec:8104 lv:2607 g:3775 ln:16785 lf:1352945
+#----ensdf.196 20060101-20210813 nuc:13 ds:83 rec:8104 lv:2607 g:3775 ln:16812 lf:1355132
 197      COMMENTS                                                05NDS    200503|20050301
 197      REFERENCES                                              05NDS    200503|20050301
 197W     COMMENTS                                                ENSDF    201309|20130930|FUL|Balraj Singh+
@@ -17523,7 +17523,7 @@
 197RN    ADOPTED LEVELS                                          05NDS    200503|20020101|FUL|Huang Xiaolong+
 197FR    COMMENTS                                                         201401|20140120|FUL|Balraj Singh
 197FR    ADOPTED LEVELS                                                   201401|20140120|FUL|Balraj Singh
-#----ensdf.197 20020101-20151201 nuc:14 ds:95 rec:4936 lv:1476 g:1767 ln:10286 lf:825566
+#----ensdf.197 20020101-20151201 nuc:14 ds:95 rec:4934 lv:1476 g:1767 ln:10281 lf:825161
 198      COMMENTS                                                16NDS    201603|20151201|FUL|Huang Xiaolong+
 198      REFERENCES                                              16NDS    201603|20160301
 198RE    ADOPTED LEVELS                                          16NDS    201603|20151201|FUL|Huang Xiaolong+
@@ -17606,7 +17606,7 @@
 198RN    202RA A DECAY                 2014KA23,2005UU02         16NDS    201603|20151201|FUL|Huang Xiaolong+
 198RN    (HI,XNG)                                                16NDS    201603|20151201|FUL|Huang Xiaolong+
 198FR    ADOPTED LEVELS                                          16NDS    201603|20151201|FUL|Huang Xiaolong+
-#----ensdf.198 20151201-20151201 nuc:13 ds:82 rec:8900 lv:2749 g:4427 ln:15335 lf:1235575
+#----ensdf.198 20151201-20151201 nuc:13 ds:82 rec:8898 lv:2749 g:4427 ln:15343 lf:1236223
 199      COMMENTS                                                07NDS    200703|20070301
 199      REFERENCES                                              07NDS    200703|20070301
 199RE    COMMENTS                                                ENSDF    201309|20130930|FUL|Balraj Singh+
@@ -18026,7 +18026,7 @@
 204FR    208AC A DECAY (95 MS)         1994LE05                  10NDS    201002|20091001|FUL|C.J.Chiara+
 204FR    208AC A DECAY (25 MS)         1994LE05                  10NDS    201002|20091001|FUL|C.J.Chiara+
 204RA    ADOPTED LEVELS                                          10NDS    201002|20091001|FUL|C.J.Chiara+
-#----ensdf.204 20091001-20130930 nuc:12 ds:76 rec:5035 lv:1664 g:2094 ln:11453 lf:921613
+#----ensdf.204 20091001-20130930 nuc:12 ds:76 rec:5033 lv:1664 g:2094 ln:11471 lf:923071
 205      COMMENTS                                                20NDS    202006|20200420|FUL|F.G.Kondev
 205IR    ADOPTED LEVELS                                          20NDS    202006|20200420|FUL|F.G.Kondev
 205PT    ADOPTED LEVELS                                          20NDS    202006|20200420|FUL|F.G.Kondev
@@ -18186,7 +18186,7 @@
 206RA    210TH A DECAY                 2010HE25,1995UU01         25NDS    202503|20250121|FUL|F.G.Kondev
 206RA    170YB(40AR,4NG)               1999CO13                  25NDS    202503|20250121|FUL|F.G.Kondev
 206AC    ADOPTED LEVELS                                          25NDS    202503|20250121|FUL|F.G.Kondev
-#----ensdf.206 20250121-20250121 nuc:12 ds:81 rec:5580 lv:2233 g:2322 ln:12715 lf:1023435
+#----ensdf.206 20250121-20250121 nuc:12 ds:81 rec:5574 lv:2233 g:2322 ln:12763 lf:1027323
 207      COMMENTS                                                11NDS    201102|20100801|FUL|F.G.Kondev+
 207      REFERENCES                                              11NDS    201102|20110201
 207PT    COMMENTS                                                ENSDF    202208|20220831|FUL|Balraj Singh
@@ -18370,7 +18370,7 @@
 208AC    212PA A DECAY                 1997MI03                  07NDS    200707|20070601|FUL|M.J.Martin
 208TH    ADOPTED LEVELS                                          07NDS    201105|20110515|FUL|Balraj Singh+
 208TH    COMMENTS                                                         201105|20110515|FUL|Balraj Singh+
-#----ensdf.208 20070601-20220601 nuc:13 ds:100 rec:9447 lv:3781 g:3410 ln:18517 lf:1491877
+#----ensdf.208 20070601-20220601 nuc:13 ds:100 rec:9443 lv:3781 g:3410 ln:18598 lf:1498438
 209      COMMENTS                                                15NDS    201506|20130930|FUL|J.Chen+
 209      REFERENCES                                              15NDS    201506|20150601
 209AU    ADOPTED LEVELS                                          15NDS    201506|20130930|FUL|J.Chen+
@@ -18443,7 +18443,7 @@
 209BI    210PO(T,A)                    1972BA81                  15NDS    201506|20130930|FUL|J.Chen+
 209BI    208PB(P,G)                    2004LI58                  15NDS    201506|20130930|FUL|J.Chen+
 209BI    208PB(P,G): IAR               1971SN03                  15NDS    201506|20130930|FUL|J.Chen+
-209BI    208PB(P,P'),(POL P,P'): IAR   1985ME01,1968WH02,1969FI0115NDS    201506|20130930|FUL|J.Chen+
+209BI    208PB(P,P'),(POL P,P'): IAR   1985ME01,1968WH02,1969FI0115NDS    201506|20260226|FMT|C.Morse|Small adjustments for JSON translation
 209BI    208PB(D,N)                    1974AD11                  15NDS    201506|20130930|FUL|J.Chen+
 209BI    208PB(3HE,DG)                 2000TI04                  15NDS    201506|20130930|FUL|J.Chen+
 209BI    208PB(7LI,6HE),(POL 7LI,6HE)  1979ZE03,1993YO01,1998MO0215NDS    201506|20130930|FUL|J.Chen+
@@ -18485,7 +18485,7 @@
 209AC    ADOPTED LEVELS                                          15NDS    201506|20150707|ERR|J.Tuli|Fixed typo in T1/2(GS)
 209AC    213PA A DECAY                 2000HE17,1996AN21         15NDS    201506|20150707|ERR|J.Tuli|Fixed typo in T1/2(209AC)
 209TH    ADOPTED LEVELS                                          15NDS    201506|20130930|FUL|J.Chen+
-#----ensdf.209 20130930-20151102 nuc:12 ds:114 rec:6253 lv:2215 g:1974 ln:14094 lf:1132494
+#----ensdf.209 20130930-20260226 nuc:12 ds:114 rec:6252 lv:2215 g:1974 ln:14136 lf:1135896
 210      COMMENTS                                                14NDS    201408|20140331|FUL|M.Shamsuzzoha Basunia
 210      REFERENCES                                              14NDS    201408|20140801
 210AU    ADOPTED LEVELS                                          14NDS    201408|20140331|FUL|M.Shamsuzzoha Basunia
@@ -19359,7 +19359,7 @@
 234PA    ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20231201|FUL|S.Ota
 234PA    234TH B- DECAY                                          26NDS    202601|20231201|FUL|S.Ota
 234PA    234PA IT DECAY (1.159 M)                                26NDS    202601|20231201|FUL|S.Ota
-234U     ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20231201|FUL|S.Ota
+234U     ADOPTED LEVELS, GAMMAS                                  26NDS    202601|20260202|ERR|C.Morse|Fixed several errors in file
 234U     234PA B- DECAY (6.70 H)       1986AR05,1968BJ06         26NDS    202601|20231201|FUL|S.Ota
 234U     234PA B- DECAY (1.159 M)      1963Bj02,1967Wa09,1975Ar2326NDS    202601|20231201|FUL|S.Ota
 234U     234NP EC DECAY                1983Ar13                  26NDS    202601|20231201|FUL|S.Ota
@@ -19383,7 +19383,7 @@
 234AM    ADOPTED LEVELS                                          26NDS    202601|20231201|FUL|S.Ota
 234CM    ADOPTED LEVELS                                          26NDS    202601|20231201|FUL|S.Ota
 234BK    ADOPTED LEVELS                                          26NDS    202601|20231201|FUL|S.Ota
-#----ensdf.234 20231201-20231201 nuc:10 ds:37 rec:2774 lv:648 g:1420 ln:7256 lf:584777
+#----ensdf.234 20231201-20260202 nuc:10 ds:37 rec:2722 lv:648 g:1368 ln:7151 lf:576272
 235      COMMENTS                                                14NDS    201411|20140201|FUL|E.Browne+
 235      REFERENCES                                              14NDS    201411|20141101
 235AC    ADOPTED LEVELS                                          14NDS    201411|20140201|FUL|E.Browne+
