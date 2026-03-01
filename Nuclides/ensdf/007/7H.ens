@@ -408,19 +408,16 @@
   7H 9c  for |q{-c.m.}=5|'-9|' and |J7 |mb/sr for |q{-c.m.}=15|'-19|' (both for 
   7H ac  the ground state); and |J30 |mb/sr for |q{-c.m.}=5|'-18|' and |J11     
   7H bc  |mb/sr for |q{-c.m.}=18|'-30|' (both for the first excited state).     
-  7H  CL T$LABEL=|G                                                             
-  7H  CL S$LABEL=E{-res}({+3}H+4n)(MeV)                                         
   7H  cL E$E{-x} is deduced using E{-res}({+3}H+4n)=2.0 MeV {I4}.               
   7H  cL T(A)$From (2021Mu04, 2023Ni06).                                        
   7H  cL J$From (2020Be01) and (2021Mu04).                                      
-  7H  cL S(B)$From Fig. 15 in (2021Mu04) and Fig. 4 in (2023Ni06)               
-  7H  cL S(C)$From (2021Mu04).                                                  
   7H  cL E(D)$These states were unresolved in (2020Be01) and identified at      
   7H 2cL E{-T}=6.5 MeV {I5} with a width of |G=2.0 MeV {I5} and an              
   7H 3cL average cross section of 30 |mb/sr over |q{-c.m.}=10|'-45|'.           
-  7H   L 0           (1/2+)            300 KEV   LT             2.0       4     
-  7H  cL S$ the weighted average between 1.8 MeV {I5} (2020Be01) and 2.2 MeV    
-  7H 2cL {I5} from (2021Mu04).                                                  
+  7H   L 0           (1/2+)            300 KEV   LT                             
+  7H  cL $E{-res}({+3}H+4n)(MeV)=2.0 {I4},                                      
+  7H 2cL weighted average between 1.8 MeV {I5} (2020Be01) and 2.2 MeV           
+  7H 3cL {I5} from (2021Mu04).                                                  
   7H  cL T$The theoretical prediction is for |G|<1 keV (2011Gr13) and |G|?0.1   
   7H 2cL MeV (2021Li62). But the observed width in (2021Mu04) is dominated by   
   7H 3cL the experimental resolution, which improves with increasing the decay  
@@ -431,8 +428,10 @@
   7H  cL $The spectroscopic factors of |J0.08-0.12 are deduced in (2020Be01)    
   7H 2cL for the {+7}H ground state. However, due to very low statistics        
   7H 3cL (5 events), these results may not be reliable.                         
-  7H   L 3.4E3     5 (5/2+)            0.75 MEV                 5.45      3     
-  7H 2 L FLAG=ABD                                                               
+  7H   L 3.4E3     5 (5/2+)            0.75 MEV                                 
+  7H  cL $E{-res}({+3}H+4n)(MeV)=5.45 {I3} from Fig. 15 in (2021Mu04) and       
+  7H 2cL Fig. 4 in (2023Ni06)                                                   
+  7H 2 L FLAG=AD                                                                
   7H  cL $d|s/d|W=30 |mb/sr between |q{-c.m.}=5|'-18|' and |J11 |mb/sr between  
   7H 2cL |q{-c.m.}=18|'-30|' from (2021Mu04).                                   
   7H  cL $Spectroscopic factors of |J1 for the population of the {+7}H first    
@@ -441,14 +440,16 @@
   7H  cL $This state is expected (2021Mu04) to decay via {+5}H{-g.s.}+2n, where 
   7H 2cL {+5}H{-g.s.}, in turn, decays to {+3}H+2n. So, the decay may be        
   7H 3cL sequential.                                                            
-  7H   L 5.6E3     5 (3/2+)            0.9 MeV                  7.6       3    ?
-  7H 2 L FLAG=ABD                                                               
+  7H   L 5.6E3     5 (3/2+)            0.9 MEV                                 ?
+  7H  cL $E{-res}({+3}H+4n)(MeV)=7.6 {I3} from Fig. 15 in (2021Mu04) and        
+  7H 2cL Fig. 4 in (2023Ni06)                                                   
+  7H 2 L FLAG=AD                                                                
   7H  cL E$the existence of this state is uncertain (2021Mu04, 2023Ni06).       
   7H  cL T$ width of |G=2.7 MeV can also provide a reasonable fit but the       
   7H 2cL statistical arguments made by (2021Mu04) favors |G=0.9 MeV. Also,      
   7H 3cL there is no mention of |G=2.7 MeV fit in (2023Ni06).                   
-  7H   L 9.0E3     5                                            11.0       3    
-  7H 2 L FLAG=C                                                                 
+  7H   L 9.0E3     5                                                            
+  7H  cL $E{-res}({+3}H+4n)(MeV)=11.0 {I3} (2021Mu04)                           
   7H  cL $This state may have a structure of dissolved core, where {+3}H breaks 
   7H 2cL into p+n+n resulting in a p+6n configuration. But no experimental      
   7H 3cL evidence exists.                                                       
@@ -565,8 +566,7 @@
   7H jc  angular distributions is rather featureless, and the DWBA fits         
   7H kc  suffered from large statistical and systematic uncertainties, which    
   7H lc  prevented a clear assignment of spin and parity.                       
-  7H  CL T$LABEL=|G (MeV)                                                       
-  7H   L 0                             0.18 MeV  +41-12                         
+  7H   L 0                             0.18 MEV  +41-12                         
   7H  cL E$ The resonance is at 0.64 MeV {I+33-23} above the {+3}H+4n threshold.
   7H  cL $E{-res}({+3}H+4n)=0.64 MeV {I+33-23}: the weighted average of 0.73    
   7H 2cL MeV {I+58-47} from (2022Ca10) and 0.57 MeV {I+42-21} from (2007Ca28,   
@@ -623,13 +623,12 @@
   7H qc  differential cross sections to the experimental ones was observed to   
   7H rc  vary between 4.5 {I28} and 12.7 {I61}, depending on the nuclear        
   7H sc  density used for {+8}He.                                               
-  7H  CL T$LABEL=|G (MeV)                                                       
   7H  cL J,L$From L=0 in a DWBA fit to the measured angular distribution of the 
   7H 2cL {+19}F({+8}He,{+20}Ne){+7}H transfer reaction data from (2022Ca10).    
   7H 3cL The L=0 is inferred since the best fit for the DWBA calculation        
   7H 4cL assumes that {+20}Ne is in its ground state, and that the proton is    
   7H 5cL removed from the ground state of {+8}He (2022Ca10).                    
-  7H   L 0           1/2+              0.18 MeV  +47-16 0                       
+  7H   L 0           1/2+              0.18 MEV  +47-16 0                       
   7H  cL $E{-res}({+3}H+4n)=0.73 MeV {I+58-47} from (2022Ca10)                  
   7H  cL E$The missing mass spectrum displayed on Fig. 3 of (2022Ca10) shows    
   7H 2cL two wide peaks corresponding to the production of {+7}H from the       
