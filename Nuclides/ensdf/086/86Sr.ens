@@ -2392,15 +2392,19 @@
  86SR2 H CUT=20-Jan-2025$                                                       
  86SR c  1968De06: E=2.3-5.6 MeV, enriched targets. Long counter.               
  86SR cL E$E(p)(c.m.)+S(p)({+86}Sr), where S(p)=9644.8 {I11} (2012Wa38)         
- 86SR CL T$LABEL=|G                                                             
- 86SR CL S$LABEL=Ep(lab)                                                        
- 86SR  L 12066     10                  47 KEV    5               2450     10    
+ 86SR  L 12066     10                  47 KEV    5                              
+ 86SR cL $Ep(lab)=2450 {I10}                                                    
  86SR cL E$analog of {+86}Rb g.s.                                               
- 86SR  L 14329     10                  36 KEV    5               4740     10    
- 86SR  L 14438     10                  25 KEV    5               4850     10    
- 86SR  L 14858     10                  26 KEV    5               5275     10    
- 86SR  L 14962     10                                            5380     10    
- 86SR  L 15080     10                                            5500     10    
+ 86SR  L 14329     10                  36 KEV    5                              
+ 86SR cL $Ep(lab)=4740 {I10}                                                    
+ 86SR  L 14438     10                  25 KEV    5                              
+ 86SR cL $Ep(lab)=4850 {I10}                                                    
+ 86SR  L 14858     10                  26 KEV    5                              
+ 86SR cL $Ep(lab)=5275 {I10}                                                    
+ 86SR  L 14962     10                                                           
+ 86SR cL $Ep(lab)=5380 {I10}                                                    
+ 86SR  L 15080     10                                                           
+ 86SR cL $Ep(lab)=5500 {I10}                                                    
                                                                                 
  86SR    85RB(3HE,D)                   1975SC19                  25NDS    202507
  86SR  H TYP=FUL$AUT=A. Negret and B. Singh$CIT=NDS 203, 283 (2025)$            
@@ -2495,22 +2499,33 @@
  86SR2c  for elastic and inelastic scattering. DWBA analysis                    
  86SR3c  Deduced transition charge densities.                                   
  86SR cL J$From L(e,e')                                                         
- 86SR CL S$LABEL=B(E|l)                                                         
  86SR  L 0.0         0+                                                         
  86SR cL $The rms radius of the charge density derived is 4.183 fm {I33}.       
- 86SR  L 1077        2+                                2        0.121      5    
- 86SR  L 1854        2+                                2        0.0145     7    
- 86SR  L 2230        4+                                4        0.000308  22    
- 86SR  L 2482        3-                                3        0.0497    18    
- 86SR  L 2642        2+                                2        0.0121    13    
- 86SR  L 2673        5-                                5        0.000289  21    
- 86SR  L 2788        2+                                2        0.0038     3    
- 86SR  L 2857        6+                                6        8.3E-7    76    
+ 86SR  L 1077        2+                                2                        
+ 86SR cL $B(E|l)=0.121 {I5}                                                     
+ 86SR  L 1854        2+                                2                        
+ 86SR cL $B(E|l)=0.0145 {I7}                                                    
+ 86SR  L 2230        4+                                4                        
+ 86SR cL $B(E|l)=0.000308 {I22}                                                 
+ 86SR  L 2482        3-                                3                        
+ 86SR cL $B(E|l)=0.0497 {I18}                                                   
+ 86SR  L 2642        2+                                2                        
+ 86SR cL $B(E|l)=0.0121 {I13}                                                   
+ 86SR  L 2673        5-                                5                        
+ 86SR cL $B(E|l)=0.000289 {I21}                                                 
+ 86SR  L 2788        2+                                2                        
+ 86SR cL $B(E|l)=0.0038 {I3}                                                    
+ 86SR  L 2857        6+                                6                        
+ 86SR cL $B(E|l)=8.3|*10{+-7} {I76}                                             
  86SR  L 2955        8+                                8                        
- 86SR  L 2997        3-                                3        0.014      3    
- 86SR  L 3055        5-                                5        0.00061    6    
- 86SR  L 3362        4+                                4        0.00197   12    
- 86SR  L 3482        6+                                6        5.4E-6    14    
+ 86SR  L 2997        3-                                3                        
+ 86SR cL $B(E|l)=0.014 {I3}                                                     
+ 86SR  L 3055        5-                                5                        
+ 86SR cL $B(E|l)=0.00061 {I6}                                                   
+ 86SR  L 3362        4+                                4                        
+ 86SR cL $B(E|l)=0.00197 {I12}                                                  
+ 86SR  L 3482        6+                                6                        
+ 86SR cL $B(E|l)=5.4|*10{+-6} {I14}                                             
                                                                                 
  86SR    86SR(P,P'),(POL P,P')         1972RA32,1989VA02         25NDS    202507
  86SR  H TYP=FUL$AUT=A. Negret and B. Singh$CIT=NDS 203, 283 (2025)$            
@@ -2530,8 +2545,7 @@
  86SR cL E$From 1972Ra32. The authors quote energies from their |g-ray          
  86SR2cL data in {+86}Y decay (1970Ra06) and state that the energies from (p,p')
  86SR3cL agree within 10-15 keV                                                 
- 86SR CL S$LABEL=|b{-L}                                                         
- 86SR cL S$from DWBA and coupled-channel analysis (1989Va02).                   
+ 86SR cL $|b{-L} from DWBA and coupled-channel analysis (1989Va02).             
  86SR2cL For coupled-channel deformation parameters see 1972Ra32.               
  86SR cL L$From DWBA and coupled-channels analysis (1972Ra32).                  
  86SR cL E(A)$From Fig. 1 of 1972Ra32                                           
@@ -2541,8 +2555,8 @@
  86SR2cL matched with any known levels at low excitations, where the level      
  86SR3cL density is not too high.                                               
  86SR  L 0                                             0                        
- 86SR  L 1076                                          2        0.158     16    
- 86SR cL S$Other: 0.130 (1972Ra32)                                              
+ 86SR  L 1076                                          2                        
+ 86SR cL $|b{-L}=0.158 {I16}. Other: 0.130 (1972Ra32)                           
  86SR  L 1854                                          2                        
  86SR cL E$primarily a 2-phonon state from coupled-channels analysis.           
  86SR  L 2006                                                               A   
@@ -2553,8 +2567,8 @@
  86SRF L FLAG=X                                                                 
  86SR  L 2400                                                               A   
  86SRF L FLAG=X                                                                 
- 86SR  L 2482                                          3        0.185     19    
- 86SR cL S$other: 0.153 (1972Ra32)                                              
+ 86SR  L 2482                                          3                        
+ 86SR cL $|b{-L}=0.185 {I19}. Other: 0.153 (1972Ra32)                           
  86SR  L 2645                                                                   
  86SR  L 2671                                                                   
  86SR  L 2788                                                                   
