@@ -3054,15 +3054,17 @@
  47V 2c  telescopes (FWHM|?250 keV); DWBA calculations.                         
  47V  cL E$1973Ma01 take energies from 1967Ro13 in ({+3}He,d) reaction.         
  47V  cL J$Assumed by 1973Ma01 in DWBA analysis                                 
- 47V  CL S$LABEL=(2J{-f}+1)C{+2}S                                               
- 47V  cL S$From 1973Ma01                                                        
+ 47V  cL $(2J{-f}+1)C{+2}S: From 1973Ma01                                       
  47V  cL L$From 1973Ko01                                                        
  47V   L 0.0                                                                   S
- 47V   L 147       127/2                               4        4.3             
+ 47V   L 147       127/2                               4                        
+ 47V  cL $(2J{-f}+1)C{+2}S=4.3                                                  
  47V  cL E$only this state was populated with appreciable strength in           
  47V 2cL the work of 1973Ko01.                                                  
- 47V   L 2083      153/2                                        2.4             
- 47V   L 2548      157/2                                        5.4             
+ 47V   L 2083      153/2                                                        
+ 47V  cL $(2J{-f}+1)C{+2}S=2.4                                                  
+ 47V   L 2548      157/2                                                        
+ 47V  cL $(2J{-f}+1)C{+2}S=5.4                                                  
  47V  cL J$5/2 assumption of 1967Ro13 does not give reasonable C{+2}S           
  47V   L 4000                                                                   
  47V  cL E$broad peak indicated in spectral figure of 1973Ma01; not included    
@@ -4070,8 +4072,7 @@
  47V 2cL systematic uncertainty due to the stopping power has been added        
  47V 3cL quadratically with the statistical uncertainty. Lifetimes of           
  47V 4cL resonances from the resonance strength, except as noted.               
- 47V  CL S$LABEL=(2J+1)|G{-p}|G{-|g}/|G (meV)                                   
- 47V  cL S         Absolute strengths were deduced from relative strengths by   
+ 47V  cL $Absolute strengths were deduced from relative strengths by            
  47V 2cL normalizing to the absolute strengths of the E(p)=735, 1096, and 1127  
  47V 3cL resonances as obtained in a special experiment                         
  47V  cL J(A)$From the Adopted Levels, assumed by the 1986De13 in their         
@@ -4083,7 +4084,6 @@
  47V 5cL the high spin is observed in only one resonance).                      
  47V  cL J(D)      From decay RUL's                                             
  47V  cL E(E)      E(p) calibrated on 735-keV resonance                         
- 47V  cL S(F)      Absolute measurement serving as a secondary standard         
  47V  PN                                                                     7  
  47V   L 0.           3/2-                                                      
  47V F L FLAG=A                                                                 
@@ -4735,7 +4735,8 @@
  47V  cG           I|g<3% to other states (|<1.14 MeV)                          
  47V  cG MR        -0.03 {I8} or +1.8 {I4} if J{-i}=5/2                         
  47V F G FLAG=A                                                                 
- 47V   L 5635.8    3 3/2-              19 FS     LT             0.8       2     
+ 47V   L 5635.8    3 3/2-              19 FS     LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=0.8 {I2}                                 
  47V  cL $possible IAS({+47}Ti,1550) and possibly fragmented                    
  47V  cL E$E(p)=478.5 {I3} calculated by 1986De13 from measured Ex=5635.8 {I3}  
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
@@ -4752,7 +4753,8 @@
  47V 2 G A2=0.05 14                                                             
  47V  cG MR        -0.14 {I15} or -2.8 {I10}                                    
  47V   G 5635         19                                                        
- 47V   L 5738      3 1/2,3/2           7 FS      LT             1.5       3     
+ 47V   L 5738      3 1/2,3/2           7 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=1.5 {I3}                                 
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
  47V 2cL resonance                                                              
  47V  cL $E{-p}(lab)=583 {I3}                                                   
@@ -4765,7 +4767,8 @@
  47V 2 G A2=-0.16 9                                                             
  47V  cG MR        -0.38 {I8} or <-5                                            
  47V   G 5650         4                                                         
- 47V   L 5853.58   9 1/2(-)            8 FS      LT             27        4     
+ 47V   L 5853.58   9 1/2(-)            8 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=27 {I4}                                  
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
  47V 2cL resonance                                                              
  47V  cL E$from E{-p}(lab)=700.72 {I9} and Sp (2021Wa16)                        
@@ -4778,7 +4781,8 @@
  47V   G 3770         58                                                        
  47V   G 5593         2.8                                                       
  47V   G 5853         1.3                                                       
- 47V   L 5885.4    2 3/2               7 FS      LT             8         2     
+ 47V   L 5885.4    2 3/2               7 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=8 {I2}                                   
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
  47V 2cL resonance                                                              
  47V  cL E$from E{-p}(lab)=733.2 {I2} and Sp (2021Wa16)                         
@@ -4804,16 +4808,18 @@
  47V   G 5885         21        D+Q                                             
  47V 2 G A2=0.41 19                                                             
  47V  cG MR        -0.02 {I13} or +3.6 {I+33-13}                                
- 47V   L 5887.17   5 1/2(-)            2 FS      LT             124       17    
+ 47V   L 5887.17   5 1/2(-)            2 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=124 {I17}, absolute measurement serving  
+ 47V 2cL as a secondary standard                                                
  47V  cL           Fragment of IAS({+47}Ti,1794)?                               
  47V  cL E$E(p)=735.38 {I9} calculated by 1986De13 from measured Ex=5887.17 {I5}
- 47V F L FLAG=F                                                                 
  47V   G 3675         2.1                                                       
  47V  cG           |SI|g=3.4% to other bound states                             
  47V   G 3804         14                                                        
  47V   G 4226         3.5                                                       
  47V   G 5887         77                                                        
- 47V   L 5894.77   121/2               5 FS      LT             47        7     
+ 47V   L 5894.77   121/2               5 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=47 {I7}                                  
  47V F L FLAG=E                                                                 
  47V  cL E$from E{-p}(lab)=742.80 {I11} and Sp (2021Wa16)                       
  47V   G 2590         1.1                                                       
@@ -4823,7 +4829,8 @@
  47V   G 4233         37                                                        
  47V   G 5634         24                                                        
  47V   G 5894         20                                                        
- 47V   L 5961.4    4 1/2               8.3 FS    LT             28        4     
+ 47V   L 5961.4    4 1/2               8.3 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=28 {I4}                                  
  47V  cL E$from E{-p}(lab)=810.9 {I4} and Sp (2021Wa16)                         
  47V   G 1690.25      1.2                                                       
  47V  cG           |SI|g=4.0% to other bound states                             
@@ -4834,7 +4841,8 @@
  47V   G 4301         20                                                        
  47V   G 5702         7.0                                                       
  47V   G 5962         28                                                        
- 47V   L 5994.5    4 3/2               6 FS      LT             13        3     
+ 47V   L 5994.5    4 3/2               6 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=13 {I3}                                  
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
  47V 2cL resonance                                                              
  47V  cL E$from E{-p}(lab)=844.7 {I4} and Sp (2021Wa16)                         
@@ -4863,7 +4871,8 @@
  47V   G 5994         6        D+Q                                              
  47V 2 G A2=-0.33 9                                                             
  47V  cG MR        -0.54 {I10} or -4 {I1}                                       
- 47V   L 6024.17   8 1/2-              1.4 FS    LT             240       30    
+ 47V   L 6024.17   8 1/2-              1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=240 {I30}                                
  47V  cL E$from E{-p}(lab)=875.02 {I6} and Sp (2021Wa16)                        
  47V  cL $possible fragment of IAS({+47}Ti,1794)                                
  47V   G 1227          1.3                                                      
@@ -4875,7 +4884,8 @@
  47V   G 4054          1.5                                                      
  47V   G 5935          2.2                                                      
  47V   G 6023         63                                                        
- 47V   L 6087.60   8 5/2(+)            5 FS      LT             30        4     
+ 47V   L 6087.60   8 5/2(+)            5 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=30 {I4}                                  
  47V  cL T$based on the Doppler-shift of primary |g's deexciting the            
  47V 2cL resonance                                                              
  47V  cL E$from E{-p}(lab)=939.83 {I6} and S(p) (2021Wa16)                      
@@ -4904,7 +4914,8 @@
  47V 2 G A2=0.25 19                                                             
  47V   G 6087         5         D+Q      -0.07    6                             
  47V 2 G A2=-0.53 10                                                            
- 47V   L 6122.24   8 1/2(+)            3 FS      LT             89        11    
+ 47V   L 6122.24   8 1/2(+)            3 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=89 {I11}                                 
  47V  cL E$from E{-p}(lab)=975.22 {I6} and S(p) (2021Wa16)                      
  47V   G 2163         8.2                                                       
  47V  cG           |SI|g=5.2% to other bound states                             
@@ -4915,7 +4926,8 @@
  47V   G 4461         45                                                        
  47V   G 5862         18                                                        
  47V   G 6121         1.8                                                       
- 47V   L 6132.77   7 1/2+              1.4 FS    LT             180       20    
+ 47V   L 6132.77   7 1/2+              1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=180 {I20}                                
  47V  cL E$calibration point of all E(p) values, except as noted                
  47V  cL E$from E{-p}(lab)=985.98 {I5} and S(p) (2021Wa16)                      
  47V   G 2761.83       1.5                                                      
@@ -4931,7 +4943,8 @@
  47V   G 5472         11                                                        
  47V   G 5873         14                                                        
  47V   G 6132         35                                                        
- 47V   L 6157.69   8 (5/2+)            17 FS     LT             38        5     
+ 47V   L 6157.69   8 (5/2+)            17 FS     LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=38 {I5}                                  
  47V  cL E$from E{-p}(lab)=1011.44 {I6} and S(p) (2021Wa16)                     
  47V   G 2199          1.5                                                      
  47V  cG           |SI|g=3.0% to other bound states                             
@@ -4945,7 +4958,8 @@
  47V   G 6011          1.9                                                      
  47V   G 6069          3.5                                                      
  47V   G 6157          6.3                                                      
- 47V   L 6166.36   8 3/2(-)            1.4 FS    LT             460       60    
+ 47V   L 6166.36   8 3/2(-)            1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=460 {I60}                                
  47V  cL E$from E{-p}(lab)=1020.30 {I6} and S(p) (2021Wa16)                     
  47V   G 1656           1.0                                                     
  47V  cG           |SI|g=8.3% to other bound states                             
@@ -4964,7 +4978,8 @@
  47V   G 4083          3.1                                                      
  47V   G 5906          2.2                                                      
  47V   G 6078          7.7                                                      
- 47V   L 6190.76   8 (3/2)             2 FS      LT             240       30    
+ 47V   L 6190.76   8 (3/2)             2 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=240 {I30}                                
  47V  cL E$from E{-p}(lab)=1045.23 {I6} and S(p) (2021Wa16)                     
  47V   G 1622         1.3                                                       
  47V  cG           |SI|g=5.2% to other bound states                             
@@ -4977,7 +4992,8 @@
  47V   G 5930         47                                                        
  47V   G 6102          3.2                                                      
  47V   G 6190         23                                                        
- 47V   L 6229.72   8 5/2+              3 FS      LT             200       30    
+ 47V   L 6229.72   8 5/2+              3 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=200 {I30}                                
  47V  cL E$from E{-p}(lab)=1085.04 {I6} and Sn (2021Wa16)                       
  47V   G 1213         0.7       D(+Q)    +0.03   3                              
  47V  cG           |SI|g=2.8% to other bound states                             
@@ -5028,8 +5044,9 @@
  47V 2 G A2=0.27 6                                                              
  47V   G 6229         1.6      D+Q       -0.07   2                              
  47V 2 G A2=-0.53 4                                                             
- 47V   L 6240.11   8 3/2(-)            0.7 FS    LT             7.1E+2    10    
- 47V F L FLAG=F                                                                 
+ 47V   L 6240.11   8 3/2(-)            0.7 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=710 {I10}, absolute measurement          
+ 47V 2cL serving as a secondary standard                                        
  47V  cL E$from E{-p}(lab)=1095.66 {I6} and Sn (2021Wa16)                       
  47V   G 1241         0.3      D+Q                                              
  47V  cG           |SI|g=2.7% to other bound states                             
@@ -5093,8 +5110,9 @@
  47V   G 6239         4.9      D+Q                                              
  47V  cG MR        -0.39 {I3} or -8 {I2}                                        
  47V 2 G A2=-0.18 3                                                             
- 47V   L 6271.09   9 (3/2-)            0.4 FS    LT             1.22E+3   15    
- 47V F L FLAG=F                                                                 
+ 47V   L 6271.09   9 (3/2-)            0.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=1220 {I15}, absolute measurement         
+ 47V 2cL serving as a secondary standard                                        
  47V  cL E$from E{-p}(lab)=1127.31 {I7} and S(p) (2021Wa16)                     
  47V   G 1874          2.1                                                      
  47V  cG           |SI|g=4.9% to other bound states                             
@@ -5111,7 +5129,8 @@
  47V   G 6011          4.3                                                      
  47V   G 6183         46                                                        
  47V   G 6270         12                                                        
- 47V   L 6296.77   9 3/2-              1.4 FS    LT             510       60    
+ 47V   L 6296.77   9 3/2-              1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=510 {I60}                                
  47V  cL E$from E{-p}(lab)=1153.54 {I7} and S(p) (2021Wa16)                     
  47V   G 1154          0.3      D(+Q)     +0.02  15                             
  47V  cG           |SI|g=4% to other bound states                               
@@ -5160,7 +5179,8 @@
  47V   G 6296         52       M1+E2                                            
  47V 2 G A2=0.78 2                                                              
  47V  cG MR        +0.31 {I2} or +1.6 {I1}                                      
- 47V   L 6351.15   9 (3/2)                                      9.8E+2    13    
+ 47V   L 6351.15   9 (3/2)                                                      
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=980 {I13}                                
  47V  cL E$from E{-p}(lab)=1209.11 {I7} and S(p) (2021Wa16)                     
  47V   G 1209        0.1                                                        
  47V   G 1335        0.2                                                        
@@ -5200,7 +5220,8 @@
  47V   G 6204        0.6                                                        
  47V   G 6263        17                                                         
  47V   G 6350        28                                                         
- 47V   L 6373.99   9 (1/2)             2 FS      LT             116       14    
+ 47V   L 6373.99   9 (1/2)             2 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=116 {I14}                                
  47V  cL E$from E{-p}(lab)=1232.44 {I7} and S(p) (2021Wa16)                     
  47V   G 1831          3.5                                                      
  47V  cG           |SI|g=0.4% to other bound states                             
@@ -5221,7 +5242,8 @@
  47V   G 4713         32                                                        
  47V   G 6114         11                                                        
  47V   G 6373         15                                                        
- 47V   L 6387.44   9 (5/2+)            3 FS      LT             170       20    
+ 47V   L 6387.44   9 (5/2+)            3 FS      LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=170 {I20}                                
  47V  cL E$from E{-p}(lab)=1246.19 {I9} and S(p) (2021Wa16)                     
  47V  cL $possible fragment of IAS({+47}Ti,2260)                                
  47V   G 1147         1.1                                                       
@@ -5244,7 +5266,8 @@
  47V   G 5726         21                                                        
  47V   G 6299         3.1                                                       
  47V   G 6387         1.7                                                       
- 47V   L 6394.12   9 5/2+              1.4 FS    LT             440       60    
+ 47V   L 6394.12   9 5/2+              1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=440 {I60}                                
  47V  cL E$from E{-p}(lab)=1253.01 {I7} and S(p) (2021Wa16)                     
  47V  cL $possible fragment of IAS({+47}Ti,2260)                                
  47V   G 1154         1.2      D(+Q)     +0.02   3                              
@@ -5299,7 +5322,8 @@
  47V 2 G A2=0.08 5                                                              
  47V   G 6306         0.5      D+Q       +0.26   12                             
  47V 2 G A2=0.67 7                                                              
- 47V   L 6426.04   133/2(-)            1.4 FS    LT             470       60    
+ 47V   L 6426.04   133/2(-)            1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=470 {I60}                                
  47V  cL E$from E{-p}(lab)=1285.62 {I11} and S(p) (2021Wa16)                    
  47V   G 2275         2.4      D+Q                                              
  47V 2 G A2=-0.17 4                                                             
@@ -5342,7 +5366,8 @@
  47V  cG MR        -0.15 {I5} or -2.7 {I4}                                      
  47V   G 6425         3.1      D(+Q)     +0.1    LT                             
  47V 2 G A2=0.92 7                                                              
- 47V   L 6427.56   13 5/2              1.4 FS    LT             480       60    
+ 47V   L 6427.56   13 5/2              1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=480 {I60}                                
  47V  cL E$from E{-p}(lab)=1287.18 {I11} and S(p) (2021Wa16)                    
  47V   G 2346         1.1                                                       
  47V  cG           |SI|g=9.3% to other bound states                             
@@ -5354,7 +5379,8 @@
  47V   G 5766         26                                                        
  47V   G 6167         3.1                                                       
  47V   G 6339         25                                                        
- 47V   L 6475.47   9 5/2(+)            1.4 FS    LT             510       60    
+ 47V   L 6475.47   9 5/2(+)            1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=510 {I60}                                
  47V  cL E$from E{-p}(lab)=1336.13 {I7} and S(p) (2021Wa16)                     
  47V   G 1252         0.5                                                       
  47V 2 G A2=-0.23 5                                                             
@@ -5391,7 +5417,8 @@
  47V 2 G A2=-0.04 13                                                            
  47V   G 6475         7.0      D+Q       +0.07                                  
  47V 2 G A2=-0.25 1                                                             
- 47V   L 6679.38   18 7/2(-)           1.4 FS    LT             620       90    
+ 47V   L 6679.38   18 7/2(-)           1.4 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=620 {I90}                                
  47V  cL E$E(p)=1545.0 {i2} calculated from measured Ex=6679.38 {I18}           
  47V   G 1681         0.3                                                       
  47V  cG           |SI|g=0.9% to other bound states                             
@@ -5442,7 +5469,8 @@
  47V 2 G A2=0.27 2                                                              
  47V   G 6591         10       D+Q       -0.03   1                              
  47V 2 G A2=0.41 1                                                              
- 47V   L 6682.84   5  3/2(-)                                    1.50E+3   20    
+ 47V   L 6682.84   5  3/2(-)                                                    
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=1500 {I20}                               
  47V  cL E$E(p)=1548.51 {i9} calculated from measured Ex=6682.84 {I5}           
  47V  cL           Fragment of IAS({+47}Ti,2549) (1973Sc29)                     
  47V   G 1440         0.7      D+Q                                             ?
@@ -5516,7 +5544,8 @@
  47V   G 6683        14.1      D+Q                                              
  47V  cG MR        +0.13 {I1} or -7.9 {I8}                                      
  47V F G FLAG=1LMN                                                              
- 47V   L 6692.86   18 1/2+             0.9 FS    LT             290       50    
+ 47V   L 6692.86   18 1/2+             0.9 FS    LT                             
+ 47V  cL $(2J+1)|G{-p}|G{-|g}/|G (meV)=290 {I50}                                
  47V  cL E$E(p)=1558.8 {I2} calculated from measured Ex=6692.86 {I18}           
  47V   G 2486        1.4                                                        
  47V  cG           |SI|g=4.6% to other bound states                             
@@ -5606,9 +5635,6 @@
  47V  cG RI$Percent photon branching ratios from each state from 1975Th10       
  47V 2cG except where noted.                                                    
  47V  cG M,MR$From |g(|q) (1974Sc25), except where noted.                       
- 47V  CG CC$LABEL=ECC                                                           
- 47V  cG CC$From 1973Bl11. |a(exp) were normalized assuming |a(E1)=0.001726     
- 47V 2cG for 260|g from theory                                                  
  47V  cG RI(E)$From 1974Sc25                                                    
  47V  cL E$From 1975Th10, except as noted                                       
  47V  cL J$As proposed by 1974Sc25 and 1975Th10                                 
@@ -5619,10 +5645,12 @@
  47V  PN                                                                     7  
  47V   L 0.0          3/2-                                                      
  47V   L 87.5      1  5/2-              0.66 NS   4                             
- 47V   G 87.5      1  100       M1+E2     0.128  22     0.041128             C  
- 47V X G EKC=0.0372 27                                                          
+ 47V   G 87.5      1  100       M1+E2     0.128  22                          C  
+ 47V X G EKC=0.0372 27$ECC=0.0411 28                                            
  47V  cG M,MR$from |a(K)exp and |a(L)exp                                        
  47V  cG EKC$from 1967Me18                                                      
+ 47V  cG ECC$From 1973Bl11. |a(exp) were normalized assuming |a(E1)=0.001726    
+ 47V 2cG for 260|g from theory                                                  
  47V  cG E$other: 87.7 {I5} (1973Bl11)                                          
  47V  cG $|a(L+...)exp=0.00467 {I67} (1967Me18), K/(L+M+N)=7.95 {I48}           
  47V 2cG (1967Me18)                                                             
@@ -5725,6 +5753,8 @@
  47V F G FLAG=E                                                                 
                                                                                 
  47V     47TI(3HE,T)                   2013GA04,1971BE29         25NDS    202507
+ 47V   H TYP=FMT$AUT=C. Morse$DAT=20-Feb-2026$                                  
+ 47V 2 H COM=Changes to comply with JSON format                                 
  47V   H TYP=FUL$AUT=S. Ota and E.A. McCutchan$CIT=NDS 203, 1 (2025)$           
  47V 2 H CUT=1-Apr-2025$                                                        
  47V  c  Target J|p=5/2-                                                        
@@ -5746,8 +5776,8 @@
  47V 2cL levels. Evaluators assign a general uncertainty of 10 keV.             
  47V  cL J$For L=0 states, 3/2-,5/2-,7/2- are possible.                         
  47V  CL S$LABEL=B(GT)                                                          
- 47V  cL S(A)$0.005<B(>)<0.01                                                   
- 47V  cL S(B)$B(>)|<0.005                                                       
+ 47V  cL E(A)$0.005<B(>)<0.01                                                   
+ 47V  cL E(B)$B(>)|<0.005                                                       
  47V  cL E(D)$Contribution from {+48}V was subtracted                           
  47V  cL E(F)$Unresolved doublet. L-value and B(>) values are for doublet       
  47V  cL E(G)$Unresolved triplet. L-value and B(>) values are for triplet       
