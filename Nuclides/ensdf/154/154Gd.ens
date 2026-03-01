@@ -6579,6 +6579,8 @@
 154GD  L  3120        (1+)                                                  R   
                                                                                 
 154GD    154GD(D,D'),154GD(P,P')       1967BL05                  25NDS    202503
+154GD  H TYP=FMT$DAT=26-Feb-2026$AUT=C. Morse$                                  
+154GD2 H COM=Small adjustments for JSON translation                             
 154GD  H TYP=FUL$AUT=N. NICA$CIT=NDS 200, 2 (2025)$CUT=22-Aug-2022$             
 154GD c  Data are from (d,d') with E(d)=12 MeV on enriched target               
 154GD2c       (< 99%) with d' measured in magnetic spectrometer with FWHM |?    
@@ -6596,34 +6598,52 @@
 154GD3cL      values. Differences from authors' values are noted.               
 154GD cL J(X)$From the adopted values. Authors do not report a J{+|p} value for 
 154GD2cL this level.                                                            
-154GD CL S         LABEL=|s(|mb/sr)                                             
-154GD cL S         Cross section at 90|'.                                       
+154GD cL $Cross section at 90|' in |mb/sr.                                      
 154GD CL BAND(A)   K|p=0+ ground-state band.                                    
 154GD CL BAND(B)   K|p=0+ probable |b-vibrational band.                         
 154GD CL BAND(C)   K|p=2+ |g-vibrational band.                                  
 154GD CL BAND(D)   K|p=0- octupole-vibrational band.                            
 154GD CL BAND(H)   K|p=2- octupole-vibrational band.                            
-154GD  L    0         0+                                        47000       A   
-154GD  L  123         2+                                         4000       A   
-154GD  L  371         4+                                          182       A   
-154GD  L  679         0+                                            7       B   
-154GD  L  718         6+                                            8       A   
-154GD  L  816         2+                                           17       B   
-154GD  L  998         2+                                          136       C   
-154GD  L 1048         4+                                            6       B   
-154GD  L 1242         1-                                            8       D   
+154GD  L    0         0+                                                    A   
+154GD cL $|s(90|')=47000                                                        
+154GD  L  123         2+                                                    A   
+154GD cL $|s(90|')=4000                                                         
+154GD  L  371         4+                                                    A   
+154GD cL $|s(90|')=182                                                          
+154GD  L  679         0+                                                    B   
+154GD cL $|s(90|')=7                                                            
+154GD  L  718         6+                                                    A   
+154GD cL $|s(90|')=8                                                            
+154GD  L  816         2+                                                    B   
+154GD cL $|s(90|')=17                                                           
+154GD  L  998         2+                                                    C   
+154GD cL $|s(90|')=136                                                          
+154GD  L 1048         4+                                                    B   
+154GD cL $|s(90|')=6                                                            
+154GD  L 1242         1-                                                    D   
+154GD cL $|s(90|')=8                                                            
 154GD cL J$Authors show this value in parentheses.                              
-154GD  L 1253         3-                                          246       D   
-154GD  L 1265         4+                                           13       C   
-154GD  L 1365         5-                                           11       D   
+154GD  L 1253         3-                                                    D   
+154GD cL $|s(90|')=246                                                          
+154GD  L 1265         4+                                                    C   
+154GD cL $|s(90|')=13                                                           
+154GD  L 1365         5-                                                    D   
+154GD cL $|s(90|')=11                                                           
 154GD cL J$Authors show this value in parentheses.                              
-154GD  L 1534         2+                                            7       X   
-154GD  L 1618         3-                                           12       X   
-154GD  L 1700         4+                                           13       X   
-154GD  L 1794         3-                                           63       H   
-154GD  L 1950        (5-)                                           5       X   
-154GD  L 2101        (1,2)                                         13       X   
-154GD  L 2247        (3)                                            8       X   
+154GD  L 1534         2+                                                    X   
+154GD cL $|s(90|')=7                                                            
+154GD  L 1618         3-                                                    X   
+154GD cL $|s(90|')=12                                                           
+154GD  L 1700         4+                                                    X   
+154GD cL $|s(90|')=13                                                           
+154GD  L 1794         3-                                                    H   
+154GD cL $|s(90|')=63                                                           
+154GD  L 1950        (5-)                                                   X   
+154GD cL $|s(90|')=5                                                            
+154GD  L 2101        (1,2)                                                  X   
+154GD cL $|s(90|')=13                                                           
+154GD  L 2247        (3)                                                    X   
+154GD cL $|s(90|')=8                                                            
                                                                                 
 154GD    COULOMB EXCITATION                                      25NDS    202503
 154GD  H TYP=FUL$AUT=N. NICA$CIT=NDS 200, 2 (2025)$CUT=22-Aug-2022$             
@@ -7650,39 +7670,49 @@
 154GD7c  Deduced levels' E, J|p. DWBA analysis.                                 
 154GD cL E,J$As given in 2017Al11                                               
 154GD cL L$From comparisons of measured |s(|q) with DWBA calculations (2017Al11)
-154GD CL S$LABEL=|s{-rel}                                                       
-154GD cL S$At |q=33|'-51|', relative to cross sections normalized               
+154GD cL $|s{-rel}: At |q=33|'-51|', relative to cross sections normalized      
 154GD2cL to |s{-rel}=16 {I1} for 681 level (2017Al11)                           
 154GD PN                                                                     6  
 154GD  L 0.0         0+                                                         
-154GD  L 123         2+                                         19        2     
+154GD  L 123         2+                                                         
+154GD cL $|s{-rel}=19 {I2}                                                      
 154GD  G 123                                                                    
 154GD  L 371         4+                                                         
 154GD  G 247                                                                    
-154GD  L 681         0+                                0        16        1     
+154GD  L 681         0+                                0                        
+154GD cL $|s{-rel}=16 {I1}                                                      
 154GD dL E$687 {I6} from 558|g-gated triton spectrum.                           
 154GD  G 558                                                                    
 154GD  L 718         6+                                                         
 154GD  G 347                                                                    
-154GD  L 815         2+                                         8.7       6     
+154GD  L 815         2+                                                         
+154GD cL $|s{-rel}=8.7 {I6}                                                     
 154GD dL E$810 {I8} from 692|g-gated triton spectrum.                           
 154GD  G 692                                                                    
-154GD  L 996         2+                                2        15        1     
-154GD  L 1048        4+                                         1.6       1     
+154GD  L 996         2+                                2                        
+154GD cL $|s{-rel}=15 {I1}                                                      
+154GD  L 1048        4+                                                         
+154GD cL $|s{-rel}=1.6 {I1}                                                     
 154GD  L 1144        8+                                                         
 154GD  G 427                                                                    
-154GD  L 1241        1-                                         1.0       1     
-154GD  L 1252        3-                                         4.4       3     
-154GD  L 1264        4+                                         1.2       1     
-154GD  L 1404        5-                                         0.9       1     
-154GD  L 1531        2+                                2        12        1     
+154GD  L 1241        1-                                                         
+154GD cL $|s{-rel}=1.0 {I1}                                                     
+154GD  L 1252        3-                                                         
+154GD cL $|s{-rel}=4.4 {I3}                                                     
+154GD  L 1264        4+                                                         
+154GD cL $|s{-rel}=1.2 {I1}                                                     
+154GD  L 1404        5-                                                         
+154GD cL $|s{-rel}=0.9 {I1}                                                     
+154GD  L 1531        2+                                2                        
+154GD cL $|s{-rel}=12 {I1}                                                      
 154GD dL E$values from |g-gated triton spectra: 1533 {I9} from 558|g-t-coin,    
 154GD2dL 1535 {I7} from 851|g-t-coin, 1526 {I8} from 716|g-t-coin, 1520 {I16}   
 154GD3dL from 692|g-t-coin.                                                     
 154GD  G 535                                                                    
 154GD  G 716                                                                    
 154GD  G 851                                                                    
-154GD  L 1650        0+                                         2.4       3     
+154GD  L 1650        0+                                                         
+154GD cL $|s{-rel}=2.4 {I3}                                                     
 154GD cL E$This level could be a                                                
 154GD2cL doublet of the directly-populated 1650, 0+ state and the               
 154GD3cL indirectly-populated 1646, 4+ state that is fed by higher-lying states 
@@ -7693,5 +7723,6 @@
 154GD2cG a single peak for 654|g from 1650 level and 650|g from 1646 level)     
 154GD  G 835         23      9                                                  
 154GD  G 1527        100     17                                                 
-154GD  L 2137        7-                                         3.4       2     
+154GD  L 2137        7-                                                         
+154GD cL $|s{-rel}=3.4 {I2}                                                     
                                                                                 
