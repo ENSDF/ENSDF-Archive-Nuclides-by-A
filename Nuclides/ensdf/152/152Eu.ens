@@ -5752,10 +5752,6 @@
 152EU3c  a neutron strength function of 3.4|*10{+-4}~{I3}.  the                 
 152EU4c  maxwellian-averaged cross-section at KT=30~keV is 3.46~b~{I10}         
 152EU cL E$Resonance energies, in eV, are given in the lab coordinate system    
-152EU cL S$Label=g*WIDTHN                                                       
-152EU cL S$Reduced neutron widths in meV                                        
-152EU cL L$Label=|G{-|g0}                                                       
-152EU cL L$Units are meV                                                        
 152EU cL E(A)      Populated by primary |g's only from 3+ resonances            
 152EU cL E(B)      Populated by primary |g's only from 2+ resonance             
 152EU cL E(D)      Primary |g from 2+ resonance shows doublet structure         
@@ -5815,12 +5811,23 @@
 152EU  L 470.7      5                                                           
 152EU  L 491.6      5                                                       A   
 152EU  L 510.7      5                                                       A   
-152EU  L SN+0.321   1  3+                               79.5 20  0.0735   20    
-152EU  L SN+0.460   1  3+                               87 2     0.572    15    
-152EU  L SN+1.055   3  3+                               88 3     0.1095   25    
-152EU  L SN+1.815   7  2+,3+                                     0.012     3    
-152EU  L SN+2.717   5  3+                               94 3     0.075     5    
-152EU  L SN+3.368   6  2+                               93 3     0.498    25    
+152EU  L SN+0.321   1  3+                                                       
+152EU cL $g|G{-n} (meV)=0.0735 {I20}                                            
+152EU cL $|G{-|g0} (meV)=79.5 {I20}                                             
+152EU  L SN+0.460   1  3+                                                       
+152EU cL $g|G{-n} (meV)=0.572 {I15}                                             
+152EU cL $|G{-|g0} (meV)=87 {I2}                                                
+152EU  L SN+1.055   3  3+                                                       
+152EU cL $g|G{-n} (meV)=0.1095 {I25}                                            
+152EU cL $|G{-|g0} (meV)=88 {I3}                                                
+152EU  L SN+1.815   7  2+,3+                                                    
+152EU cL $g|G{-n} (meV)=0.012 {I3}                                              
+152EU  L SN+2.717   5  3+                                                       
+152EU cL $g|G{-n} (meV)=0.075 {I5}                                              
+152EU cL $|G{-|g0} (meV)=94 {I3}                                                
+152EU  L SN+3.368   6  2+                                                       
+152EU cL $g|G{-n} (meV)=0.498 {I25}                                             
+152EU cL $|G{-|g0} (meV)=93 {I3}                                                
                                                                                 
 152EU    151EU(D,P)                    1978VO05                  13NDS    201311
 152EU  H TYP=FUL$AUT=M. J. MARTIN$CIT=NDS 114, 1497 (2013)$CUT=31-Aug-2013$     
@@ -5906,6 +5913,8 @@
 152EU  L 992        3                                                           
                                                                                 
 152EU    152EU(P,P')                   1978LA10                  13NDS    201311
+152EU  H TYP=FMT$DAT=26-Feb-2026$AUT=C. Morse$                                  
+152EU2 H COM=Small adjustments for JSON translation                             
 152EU  H TYP=FUL$AUT=M. J. MARTIN$CIT=NDS 114, 1497 (2013)$CUT=31-Aug-2013$     
 152EU c  J|p({+152}Eu)=3-                                                       
 152EU c  E=12~MeV, FWHM|?7~keV                                                  
@@ -5915,18 +5924,23 @@
 152EU3cL proposed by 1978Vo05                                                   
 152EU cL J         Based on the assumption that (p,p') excites strongly         
 152EU2cL the g.s. band.                                                         
-152EU cL S$Label=|s(90|') in mb/sr                                              
+152EU cL $|s(90|') in mb/sr                                                     
 152EU CL BAND(A)$|p5/2[413]|n11/2[505] K{+|p}=3-                                
-152EU  L 0.0          3-                                        68.6      44A   
+152EU  L 0.0          3-                                                    A   
+152EU cL $|s(90|')=68.6 {I44}                                                   
 152EU cL J         from adopted levels                                          
-152EU  L 89.7       5 4-                                        1.44      14A   
-152EU  L 200.9     10 5-                                        0.51      5 A   
+152EU  L 89.7       5 4-                                                    A   
+152EU cL $|s(90|')=1.44 {I14}                                                   
+152EU  L 200.9     10 5-                                                    A   
+152EU cL $|s(90|')=0.51 {I5}                                                    
 152EU  L 281        3                                                           
 152EU  L 286        3                                                           
-152EU  L 333.0     15 6-                                        0.04      1 A   
+152EU  L 333.0     15 6-                                                    A   
+152EU cL $|s(90|')=0.04 {I1}                                                    
 152EU  L 406        4                                                          ?
 152EU  L 472        4                                                          ?
-152EU  L 490        2 7-                                        0.010     3 A   
+152EU  L 490        2 7-                                                    A   
+152EU cL $|s(90|')=0.010 {I3}                                                   
                                                                                 
 152EU    153EU(P,D), 153EU(D,T)        1978VO05                  13NDS    201311
 152EU  H TYP=FUL$AUT=M. J. MARTIN$CIT=NDS 114, 1497 (2013)$CUT=31-Aug-2013$     
