@@ -1,4 +1,6 @@
  69GE    ADOPTED LEVELS, GAMMAS                                  26NDS    202601
+ 69GE  H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 69GE2 H COM=Adjusted XREF J to match DSID of modified ({+3}He,|a) dataset      
  69GE  H TYP=FUL$AUT=C.D. NESARAJA$CIT=NDS 207, 1 (2026)$CUT=1-Apr-2023$        
  69GE dG $Transition strength is calculated by Java-RULER (version 21-Sep-2025) 
  69GE dL E$Least-squares fitting is done by GLSC (version 19-Aug-2025)          
@@ -29,7 +31,7 @@
  69GE  XG70GE(P,D)                                                              
  69GE  XH70GE(P,DG)                                                             
  69GE  XI70GE(D,T),(POL D,T)                                                    
- 69GE  XJ70GE(3HE,A),69GA(3HE,T)                                                
+ 69GE  XJ70GE(3HE,A)                                                            
  69GE  XK(HI,XNG)                                                               
  69GE DG CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
  69GE PN                                                                     6  
@@ -2020,7 +2022,7 @@
  69GEX L XREF=J                                                                 
  69GE cL J$from L({+3}He,|a)=1; 3/2- favored if analog of {+69}Ga g.s.          
  69GE cL $|G|a/|G|<0.01 at 95% confidence level from ({+3}He,t)                 
- 69GE2cL reaction.                                                              
+ 69GE2cL reaction (see ({+3}He,|a) dataset).                                    
  69GE  L 7147.54   13 29/2(+)                                                   
  69GEX L XREF=K                                                                 
  69GE cL J$from systematics (1997Be65)                                          
@@ -3296,8 +3298,7 @@
  69GE5c  Measured E|g, I|g, |a(exp) and excitation functions.                   
  69GE c  1970Ch05: |g(|q,H,t) and T{-1/2} for the 398 level by stroboscopic     
  69GE2c  observation of perturbed angular distributions                         
- 69GE CG TI$LABEL=Branching ratio                                               
- 69GE cG TI$Branching ratio from 1978Pa15                                       
+ 69GE cG $Branching ratio from 1978Pa15                                         
  69GE cG E$Placed |g's are from 1978Pa15, unplaced |g's are from                
  69GExcG 1973Is02.                                                              
  69GE cG RI$Relative intensity, mostly from 1973Is02 measured at                
@@ -3354,7 +3355,8 @@
  69GE cG MR$weighted average of 0.34 {I+8-9} from |a(exp) data                  
  69GE2cG and 0.27 {I4} in |g(|q) (1978Pa15)                                     
  69GE  L 373.9     103/2-                                                       
- 69GE  G 141.30    10          [M1]                    0.0315  42.0       4     
+ 69GE  G 141.30    10          [M1]                    0.0315  4                
+ 69GE cG $Branching ratio=2.0 {I4}                                              
  69GE cG RI$adopted gammas I|g(141): I|g(287)=4.6:100                           
  69GES G  K/T=0.0272 4$L/T=0.00288 4$M/T=0.000431 6                             
  69GES G  N/T=2.80E-5 4                                                         
@@ -3367,13 +3369,15 @@
  69GE5cG smaller than |a(E1 theory) and |a(M1 theory); evaluator has not        
  69GE2cG included |a(K)exp as it increases the reduced |h{+2}                   
  69GE2cG for a pure mulitpolarity.                                              
- 69GE  G 287.18    3 100       M1+E2     +0.11   1     0.00529 873        1     
+ 69GE  G 287.18    3 100       M1+E2     +0.11   1     0.00529 8                
+ 69GE cG $Branching ratio=73 {I1}                                               
  69GES G  K/T=0.00470 7$L/T=0.000490 7$M/T=7.32E-5 11                           
  69GES G  N/T=4.78E-6 7                                                         
  69GES G  KC=0.00472 7$LC=0.000493 7$MC=7.36E-5 11                              
  69GES G  NC=4.80E-6 7                                                          
  69GE cG $|a(K)exp=0.00443 {I34}, |a(L+M)exp=0.00060 {I9} (1973Is02)            
- 69GE  G 373.93    3 36        M1+E2     -0.17   9     0.002831225        1     
+ 69GE  G 373.93    3 36        M1+E2     -0.17   9     0.0028312                
+ 69GE cG $Branching ratio=25 {I1}                                               
  69GES G  K/T=0.00252 11$L/T=0.000261 12$M/T=3.90E-5 17                         
  69GES G  N/T=2.55E-6 11                                                        
  69GES G  KC=0.00253 11$LC=0.000262 12$MC=3.92E-5 18                            
@@ -3383,7 +3387,8 @@
  69GE2cG from |a(K)exp in 1973Is02                                              
  69GE  L 397.9     109/2+              2.84 US   7                           M  
  69GE cL T$from stroboscopic-resonance data (1970Ch05).                         
- 69GE  G 397.94    3 88        M2                      0.0087412100         @   
+ 69GE  G 397.94    3 88        M2                      0.0087412            @   
+ 69GE cG $Branching ratio=100                                                   
  69GES G  K/T=0.00770 11$L/T=0.000832 12$M/T=0.0001246 17                       
  69GES G  N/T=8.08E-6 11                                                        
  69GES G  KC=0.00777 11$LC=0.000839 12$MC=0.0001257 18                          
@@ -3391,21 +3396,25 @@
  69GE cG $|a(K)exp=0.0067 {I15}, |a(L+M)exp=0.00090 {I12} (1973Is02)            
  69GE  L 812.2     105/2+                                                       
  69GE cL J$5/2 from |g(|q) of 414|g and 438|g                                   
- 69GE  G 414.24    3 15        E2+M3      0.18   10    0.0050  918        1     
+ 69GE  G 414.24    3 15        E2+M3      0.18   10    0.0050  9                
+ 69GE cG $Branching ratio=18 {I1}                                               
  69GES G  K/T=0.0044 8$L/T=0.00047 9$M/T=7.0E-5 14                              
  69GES G  N/T=4.4E-6 9                                                          
  69GES G  KC=0.0044 8$LC=0.00047 9$MC=7.1E-5 14                                 
  69GES G  NC=4.5E-6 9                                                           
  69GE cG $|a(K)exp=0.0044 {I8} (1973Is02)                                       
  69GE cG MR$from |a(K)exp (1973Is02)                                            
- 69GE  G 438.25    7           (E1+M2)   -0.02   2     9.83E-41522        1     
+ 69GE  G 438.25    7           (E1+M2)   -0.02   2     9.83E-415                
+ 69GE cG $Branching ratio=22 {I1}                                               
  69GES G  K/T=0.000878 14$L/T=8.97E-5 14$M/T=1.337E-5 21                        
  69GES G  N/T=8.67E-7 14                                                        
  69GES G  KC=0.000879 14$LC=8.98E-5 14$MC=1.338E-5 21                           
  69GES G  NC=8.68E-7 14                                                         
  69GE cG RI$Seen by 1973Is02 but unresolved from impurity line                  
- 69GE  G 579.4     3                                            2.0       5     
- 69GE  G 812.16    3 62        (E1+M2)   -0.13   3     2.48E-4 958        2 @   
+ 69GE  G 579.4     3                                                            
+ 69GE cG $Branching ratio=2.0 {I5}                                              
+ 69GE  G 812.16    3 62        (E1+M2)   -0.13   3     2.48E-4 9            @   
+ 69GE cG $Branching ratio=58 {I2}                                               
  69GEF G FLAG=E                                                                 
  69GES G  K/T=0.000222 8$L/T=2.26E-5 8$M/T=3.37E-6 12                           
  69GES G  N/T=2.21E-7 8                                                         
@@ -3414,34 +3423,41 @@
  69GE  L 862.0     107/2-              2.8 PS    14                             
  69GE cL J$7/2 from |g(|q) of 862|g and 629|g; this agrees                      
  69GE2cL with excitation function data                                          
- 69GE  G 463.9     6                                            1.3       6     
- 69GE  G 629.38    7           E2(+M3)   +0.0    1     0.00118 54.3       4     
+ 69GE  G 463.9     6                                                            
+ 69GE cG $Branching ratio=1.3 {I6}                                              
+ 69GE  G 629.38    7           E2(+M3)   +0.0    1     0.00118 5                
+ 69GE cG $Branching ratio=4.3 {I4}                                              
  69GE2 G FLAG=A                                                                 
  69GES G  K/T=0.00106 5$L/T=0.000110 5$M/T=1.64E-5 8                            
  69GES G  N/T=1.05E-6 5                                                         
  69GES G  KC=0.00106 5$LC=0.000110 5$MC=1.64E-5 8                               
  69GES G  NC=1.06E-6 5                                                          
- 69GE  G 862.00    3 23        M1+E2     +2.4    3     4.96E-4 894.8      8 A   
+ 69GE  G 862.00    3 23        M1+E2     +2.4    3     4.96E-4 8            A   
+ 69GE cG $Branching ratio=94.8 {I8}                                             
  69GES G  K/T=0.000443 7$L/T=4.55E-5 7$M/T=6.79E-6 11                           
  69GES G  N/T=4.43E-7 7                                                         
  69GES G  KC=0.000443 7$LC=4.55E-5 7$MC=6.79E-6 11                              
  69GES G  NC=4.43E-7 7                                                          
  69GE  L 933.1     105/2-              1.5 PS    7                              
  69GE cL J$5/2 from |g(|q) of 559|g, 846|g and 933|g                            
- 69GE  G 559.14    4 6.9       M1+E2                   0.001383016.2      6 A   
+ 69GE  G 559.14    4 6.9       M1+E2                   0.0013830            A   
+ 69GE cG $Branching ratio=16.2 {I6}                                             
  69GES G  K/T=0.00123 26$L/T=0.000127 28$M/T=1.9E-5 4                           
  69GES G  N/T=1.23E-6 26                                                        
  69GES G  KC=0.00123 26$LC=0.000128 28$MC=1.9E-5 4                              
  69GES G  NC=1.23E-6 26                                                         
  69GE cG MR        -0.35 {I10} or +1.4 {I4}                                     
- 69GE  G 700.67    102.1                                        4.5       4     
- 69GE  G 846.43    8           E2(+M3)   +0.05   10    0.00054 418.7      9     
+ 69GE  G 700.67    102.1                                                        
+ 69GE cG $Branching ratio=4.5 {I4}                                              
+ 69GE  G 846.43    8           E2(+M3)   +0.05   10    0.00054 4                
+ 69GE cG $Branching ratio=18.7 {I9}                                             
  69GE2 G FLAG=A                                                                 
  69GES G  K/T=0.000480 34$L/T=4.9E-5 4$M/T=7.4E-6 5                             
  69GES G  N/T=4.8E-7 4                                                          
  69GES G  KC=0.000480 34$LC=4.9E-5 4$MC=7.4E-6 5                                
  69GES G  NC=4.8E-7 4                                                           
- 69GE  G 933.13    3 27        M1+E2                   3.88E-43160.6      9 A   
+ 69GE  G 933.13    3 27        M1+E2                   3.88E-431            A   
+ 69GE cG $Branching ratio=60.6 {I9}                                             
  69GES G  K/T=0.000346 27$L/T=3.55E-5 29$M/T=5.3E-6 4                           
  69GES G  N/T=3.47E-7 26                                                        
  69GES G  KC=0.000347 27$LC=3.55E-5 29$MC=5.3E-6 4                              
@@ -3449,18 +3465,21 @@
  69GE cG MR$+0.21 {I8} or +1.06 {I20} (1978Pa15)                                
  69GE  L 994.9     101/2-              1.2 PS    7                              
  69GE cL J$1/2 from isotropic |g(|q) of 621|g, 762|g, and 995|g                 
- 69GE  G 620.98    18          (M1)                    8.56E-41225        1     
+ 69GE  G 620.98    18          (M1)                    8.56E-412                
+ 69GE cG $Branching ratio=25 {I1}                                               
  69GES G  K/T=0.000765 11$L/T=7.84E-5 11$M/T=1.171E-5 16                        
  69GES G  N/T=7.71E-7 11                                                        
  69GES G  KC=0.000765 11$LC=7.84E-5 11$MC=1.172E-5 16                           
  69GES G  NC=7.72E-7 11                                                         
  69GE cG RI$I|g=18 for unresolved 620.98+620.42 |g's                            
- 69GE  G 762.22    3 13        (M1)                    5.48E-4 869        1     
+ 69GE  G 762.22    3 13        (M1)                    5.48E-4 8                
+ 69GE cG $Branching ratio=69 {I1}                                               
  69GES G  K/T=0.000490 7$L/T=5.00E-5 7$M/T=7.47E-6 10                           
  69GES G  N/T=4.93E-7 7                                                         
  69GES G  KC=0.000490 7$LC=5.01E-5 7$MC=7.48E-6 10                              
  69GES G  NC=4.93E-7 7                                                          
- 69GE  G 994.87    172.8       E2                      3.58E-4  56        1 A   
+ 69GE  G 994.87    172.8       E2                      3.58E-4              A   
+ 69GE cG $Branching ratio=56 {I1}                                               
  69GES G  K/T=0.000320 4$L/T=3.28E-5 5$M/T=4.89E-6 7                            
  69GES G  N/T=3.20E-7 4                                                         
  69GES G  KC=0.000320 4$LC=3.28E-5 5$MC=4.90E-6 7                               
@@ -3468,17 +3487,20 @@
  69GE  L 1159.9    101/2-,3/2-         1.2 PS    6                              
  69GE cL J$1/2 or 3/2 from |g(|q) of 1073|g and 927|g; excitation               
  69GE2cL functions indicate 3/2 or 5/2                                          
- 69GE  G 927.18    6 5.4       (M1+E2)   -0.6    +3-24 0.00038 414        1     
+ 69GE  G 927.18    6 5.4       (M1+E2)   -0.6    +3-24 0.00038 4                
+ 69GE cG $Branching ratio=14 {I1}                                               
  69GES G  K/T=0.000339 35$L/T=3.5E-5 4$M/T=5.2E-6 6                             
  69GES G  N/T=3.40E-7 34                                                        
  69GES G  KC=0.000339 35$LC=3.5E-5 4$MC=5.2E-6 6                                
  69GES G  NC=3.40E-7 34                                                         
- 69GE  G 1073.11   4 19.6      M1+E2     +0.31   6     2.71E-4 468        1 A   
+ 69GE  G 1073.11   4 19.6      M1+E2     +0.31   6     2.71E-4 4            A   
+ 69GE cG $Branching ratio=68 {I1}                                               
  69GES G  K/T=0.0002426 35$L/T=2.47E-5 4$M/T=3.69E-6 5                          
  69GES G  N/T=2.432E-7 35                                                       
  69GES G  KC=0.0002427 35$LC=2.47E-5 4$MC=3.69E-6 5                             
  69GES G  NC=2.433E-7 35                                                        
- 69GE  G 1159.94   6 5.5       (M1)                    2.32E-4 318        1     
+ 69GE  G 1159.94   6 5.5       (M1)                    2.32E-4 3                
+ 69GE cG $Branching ratio=18 {I1}                                               
  69GES G  K/T=0.0002054 29$L/T=2.086E-5 29$M/T=3.11E-6 4                        
  69GES G  N/T=2.059E-7 29$IPC/T=2.81E-6 4                                       
  69GES G  KC=0.0002055 29$LC=2.086E-5 29$MC=3.12E-6 4                           
@@ -3486,46 +3508,57 @@
  69GE  L 1195.7    105/2-              0.55 PS   14                             
  69GE cL J$5/2 consistent with |g(|q) of 822|g and 963|g; excitation            
  69GE2cL functions favor J=3/2 or 5/2                                           
- 69GE  G 821.75    3 19.5      M1+E2                   0.00052 567        1 A   
+ 69GE  G 821.75    3 19.5      M1+E2                   0.00052 5            A   
+ 69GE cG $Branching ratio=67 {I1}                                               
  69GES G  K/T=0.00046 5$L/T=4.8E-5 5$M/T=7.1E-6 8                               
  69GES G  N/T=4.7E-7 5                                                          
  69GES G  KC=0.00047 5$LC=4.8E-5 5$MC=7.1E-6 8                                  
  69GES G  NC=4.7E-7 5                                                           
  69GE cG MR$-0.50 {I5} or -1.1 {I1} (1978Pa15)                                  
- 69GE  G 963.08    118.1       M1+E2                   3.61E-4268.0       5 A   
+ 69GE  G 963.08    118.1       M1+E2                   3.61E-426            A   
+ 69GE cG $Branching ratio=8.0 {I5}                                              
  69GES G  K/T=0.000323 24$L/T=3.30E-5 25$M/T=4.9E-6 4                           
  69GES G  N/T=3.23E-7 23                                                        
  69GES G  KC=0.000323 24$LC=3.30E-5 25$MC=4.9E-6 4                              
  69GES G  NC=3.23E-7 23                                                         
  69GE cG MR$-0.27 {I15} or -1.6 {I+5-10} (1978Pa15)                             
- 69GE  G 1195.78   105.1       (M1+E2)                          25        1     
+ 69GE  G 1195.78   105.1       (M1+E2)                                          
+ 69GE cG $Branching ratio=25 {I1}                                               
  69GE cG MR$-0.1 {I4} or -2.0 {I+10-37} (1978Pa15)                              
  69GE  L 1210.1    107/2+                                                       
  69GE cL J$7/2 from |g(|q) of 812|g deexciting this level; excitation           
  69GE2cL function favors J|<7/2                                                 
- 69GE  G 397.9       0.6     AP                                 98        2 @  ?
+ 69GE  G 397.9       0.6     AP                                             @  ?
+ 69GE cG $Branching ratio=98 {I2}                                               
  69GEF G FLAG=E                                                                 
  69GE cG E$Given in decay scheme of 1978Pa15 but not in their Table             
  69GE  G 812.16    1012        (M1+E2)                                      @   
  69GEF G FLAG=E                                                                 
  69GE cG MR$-0.33 {I10} or -2.2 {I5} (1978Pa15)                                 
- 69GE  G 1210.0    5 0.6     AP                                 2         2 E   
+ 69GE  G 1210.0    5 0.6     AP                                             E   
+ 69GE cG $Branching ratio=2 {I2}                                                
  69GE  L 1278.4    101/2-,3/2-         1.8 PS    12                             
  69GE cL J$1/2 or 3/2 from |g(|q) of 904|g; J=1/2 from excitation               
  69GE2cL function                                                               
- 69GE  G 904.45    5 5.7                                        33        2     
- 69GE  G 1045.50   203.6                                        32        2     
- 69GE  G 1191.54   10                                           19        2     
- 69GE  G 1278.23   252.3                                        16        2     
+ 69GE  G 904.45    5 5.7                                                        
+ 69GE cG $Branching ratio=33 {I2}                                               
+ 69GE  G 1045.50   203.6                                                        
+ 69GE cG $Branching ratio=32 {I2}                                               
+ 69GE  G 1191.54   10                                                           
+ 69GE cG $Branching ratio=19 {I2}                                               
+ 69GE  G 1278.23   252.3                                                        
+ 69GE cG $Branching ratio=16 {I2}                                               
  69GE  L 1306.9    103/2-              0.50 PS   17                             
  69GE cL J$1/2, 3/2 from |g(|q) of 1220|g and 1306|g; excitation                
  69GE2cL function rules out 1/2 hence, prefer J=3/2                             
- 69GE  G 1220.12   5 10.2      M1+E2     +0.3    1     2.18E-4 349        1 A   
+ 69GE  G 1220.12   5 10.2      M1+E2     +0.3    1     2.18E-4 3            A   
+ 69GE cG $Branching ratio=49 {I1}                                               
  69GES G  K/T=0.0001870 28$L/T=1.899E-5 28$M/T=2.84E-6 4                        
  69GES G  N/T=1.873E-7 27$IPC/T=8.85E-6 21                                      
  69GES G  KC=0.0001871 28$LC=1.900E-5 28$MC=2.84E-6 4                           
  69GES G  NC=1.874E-7 27$IPC=8.86E-6 21                                         
- 69GE  G 1306.85   5 13.2      (M1(+E2)) +0.0    1     2.04E-4 351        1     
+ 69GE  G 1306.85   5 13.2      (M1(+E2)) +0.0    1     2.04E-4 3                
+ 69GE cG $Branching ratio=51 {I1}                                               
  69GES G  K/T=0.0001623 23$L/T=1.646E-5 23$M/T=2.457E-6 34                      
  69GES G  N/T=1.625E-7 23$IPC/T=2.223E-5 32                                     
  69GES G  KC=0.0001623 23$LC=1.646E-5 23$MC=2.458E-6 34                         
@@ -3533,7 +3566,8 @@
  69GE  L 1350.4    1011/2+             0.50 PS   11                             
  69GE cL J$11/2 or 13/2 from |g(|q) of 952|g; excitation function               
  69GE2cL rules out J=13/2; hence prefer J=11/2.                                 
- 69GE  G 952.45    7 6.1       M1+E2     +0.55   3     3.55E-4 5100         A   
+ 69GE  G 952.45    7 6.1       M1+E2     +0.55   3     3.55E-4 5            A   
+ 69GE cG $Branching ratio=100                                                   
  69GES G  K/T=0.000318 5$L/T=3.24E-5 5$M/T=4.84E-6 7                            
  69GES G  N/T=3.19E-7 5                                                         
  69GES G  KC=0.000318 5$LC=3.24E-5 5$MC=4.84E-6 7                               
@@ -3541,13 +3575,16 @@
  69GE  L 1414.8    105/2-              1.0 PS    4                              
  69GE cL J$5/2 from |g(|q) of 1414|g and 1182|g and excitation                  
  69GE2cL function                                                               
- 69GE  G 1041.6    3 3.6                                        19        2     
- 69GE  G 1182.10   113.4       M1+E2     +0.49   10    2.30E-4 415        1 A   
+ 69GE  G 1041.6    3 3.6                                                        
+ 69GE cG $Branching ratio=19 {I2}                                               
+ 69GE  G 1182.10   113.4       M1+E2     +0.49   10    2.30E-4 4            A   
+ 69GE cG $Branching ratio=15 {I1}                                               
  69GES G  K/T=0.0002013 30$L/T=2.046E-5 31$M/T=3.05E-6 5                        
  69GES G  N/T=2.015E-7 30$IPC/T=4.82E-6 13                                      
  69GES G  KC=0.0002013 30$LC=2.046E-5 31$MC=3.05E-6 5                           
  69GES G  NC=2.016E-7 30$IPC=4.82E-6 13                                         
- 69GE  G 1414.73   6 15.1      M1+E2     -0.65   10    2.06E-4 365        2 A   
+ 69GE  G 1414.73   6 15.1      M1+E2     -0.65   10    2.06E-4 3            A   
+ 69GE cG $Branching ratio=65 {I2}                                               
  69GES G  K/T=0.0001415 20$L/T=1.435E-5 21$M/T=2.143E-6 31                      
  69GES G  N/T=1.414E-7 20$IPC/T=4.80E-5 11                                      
  69GES G  KC=0.0001415 20$LC=1.436E-5 21$MC=2.143E-6 31                         
@@ -3555,7 +3592,8 @@
  69GE  L 1430.3    109/2-              0.54 PS   14                             
  69GE cL J$9/2, 7/2 from |g(|q) of 1430|g; excitation function excludes         
  69GE2cL J=7/2                                                                  
- 69GE  G 1430.28   107.8       E2(+M3)   -0.02   3     2.23E-4 3100         A   
+ 69GE  G 1430.28   107.8       E2(+M3)   -0.02   3     2.23E-4 3            A   
+ 69GE cG $Branching ratio=100                                                   
  69GES G  K/T=0.0001438 21$L/T=1.463E-5 22$M/T=2.183E-6 33                      
  69GES G  N/T=1.435E-7 21$IPC/T=6.21E-5 9                                       
  69GES G  KC=0.0001439 21$LC=1.463E-5 22$MC=2.184E-6 33                         
@@ -3563,21 +3601,28 @@
  69GE  L 1432.6    10 3/2(+)                                                    
  69GE cL J$1/2 or 3/2 suggested by |g(|q) of 620|g and 1059|g;                  
  69GE2cL excitation function favors J=3/2                                       
- 69GE  G 620.42    10          D+Q       -0.6    4              74        2     
+ 69GE  G 620.42    10          D+Q       -0.6    4                              
+ 69GE cG $Branching ratio=74 {I2}                                               
  69GE cG RI$I|g=18 for unresolved 620.98+620.42 |g's                            
- 69GE  G 1058.65   131.8                                        17        2     
- 69GE  G 1199.7    5                                            6         1     
- 69GE  G 1346.1    6                                            3         1     
+ 69GE  G 1058.65   131.8                                                        
+ 69GE cG $Branching ratio=17 {I2}                                               
+ 69GE  G 1199.7    5                                                            
+ 69GE cG $Branching ratio=6 {I1}                                                
+ 69GE  G 1346.1    6                                                            
+ 69GE cG $Branching ratio=3 {I1}                                                
  69GE  L 1466.0    109/2+              2.1 PS    14                             
  69GE cL J$9/2 from |g(|q) of 1068|g                                            
- 69GE  G 255.7     5                                            9         2     
- 69GE  G 653.7     3           E2                      1.06E-3  26        2     
+ 69GE  G 255.7     5                                                            
+ 69GE cG $Branching ratio=9 {I2}                                                
+ 69GE  G 653.7     3           E2                      1.06E-3                  
+ 69GE cG $Branching ratio=26 {I2}                                               
  69GE2 G FLAG=A                                                                 
  69GES G  K/T=0.000948 13$L/T=9.85E-5 14$M/T=1.469E-5 21                        
  69GES G  N/T=9.47E-7 13                                                        
  69GES G  KC=0.000949 13$LC=9.86E-5 14$MC=1.471E-5 21                           
  69GES G  NC=9.48E-7 13                                                         
- 69GE  G 1068.05   8 10.3      M1+E2     -1.43   10    2.93E-4 485        3 A   
+ 69GE  G 1068.05   8 10.3      M1+E2     -1.43   10    2.93E-4 4            A   
+ 69GE cG $Branching ratio=85 {I3}                                               
  69GES G  K/T=0.000262 4$L/T=2.67E-5 4$M/T=3.99E-6 6                            
  69GES G  N/T=2.62E-7 4                                                         
  69GES G  KC=0.000262 4$LC=2.67E-5 4$MC=3.99E-6 6                               
@@ -3585,20 +3630,24 @@
  69GE  L 1478.7    107/2-              0.30 PS   8                              
  69GE cL J$7/2, 5/2 from |g(|q) of 1479|g; |g(|q) of 1105|g consistent          
  69GE2cL with J=7/2                                                             
- 69GE  G 545.50    201.6       (M1+E2)   +0.05   5     0.001473311        2     
+ 69GE  G 545.50    201.6       (M1+E2)   +0.05   5     0.0014733                
+ 69GE cG $Branching ratio=11 {I2}                                               
  69GES G  K/T=0.00131 29$L/T=0.000136 32$M/T=2.0E-5 5                           
  69GES G  N/T=1.32E-6 29                                                        
  69GES G  KC=0.00131 29$LC=0.000137 32$MC=2.0E-5 5                              
  69GES G  NC=1.32E-6 29                                                         
- 69GE  G 1105.20   20          E2                      2.81E-4 429        2     
+ 69GE  G 1105.20   20          E2                      2.81E-4 4                
+ 69GE cG $Branching ratio=29 {I2}                                               
  69GE2 G FLAG=A                                                                 
  69GES G  K/T=0.0002507 35$L/T=2.56E-5 4$M/T=3.83E-6 5                          
  69GES G  N/T=2.503E-7 35$IPC/T=9.18E-7 14                                      
  69GES G  KC=0.0002508 35$LC=2.56E-5 4$MC=3.83E-6 5                             
  69GES G  NC=2.504E-7 35$IPC=9.18E-7 14                                         
  69GE cG MR$|d(O/Q)=-0.05 {I6}                                                  
- 69GE  G 1245.9    4                                            7         2     
- 69GE  G 1478.65   9 9.6       (M1+E2)                 2.16E-41352        2     
+ 69GE  G 1245.9    4                                                            
+ 69GE cG $Branching ratio=7 {I2}                                                
+ 69GE  G 1478.65   9 9.6       (M1+E2)                 2.16E-413                
+ 69GE cG $Branching ratio=52 {I2}                                               
  69GES G  K/T=0.000131 4$L/T=1.33E-5 4$M/T=1.99E-6 6                            
  69GES G  N/T=1.309E-7 35$IPC/T=6.9E-5 9                                        
  69GES G  KC=0.000131 4$LC=1.33E-5 4$MC=1.99E-6 6                               
@@ -3607,56 +3656,67 @@
  69GE  L 1539.3    103/2-              0.35 PS   14                             
  69GE cL J$1/2, 3/2 from |g(|q) of 1452|g and 1165|g; excitation                
  69GE2cL function excludes J=1/2                                                
- 69GE  G 1165.30   134.2       (M1)                    2.31E-4 330        2     
+ 69GE  G 1165.30   134.2       (M1)                    2.31E-4 3                
+ 69GE cG $Branching ratio=30 {I2}                                               
  69GES G  K/T=0.0002035 28$L/T=2.067E-5 29$M/T=3.09E-6 4                        
  69GES G  N/T=2.040E-7 29$IPC/T=3.17E-6 5                                       
  69GES G  KC=0.0002036 29$LC=2.067E-5 29$MC=3.09E-6 4                           
  69GES G  NC=2.040E-7 29$IPC=3.17E-6 5                                          
- 69GE  G 1452.46   136.1       M1+E2     -0.45   25    2.05E-4 549        2 A   
+ 69GE  G 1452.46   136.1       M1+E2     -0.45   25    2.05E-4 5            A   
+ 69GE cG $Branching ratio=49 {I2}                                               
  69GES G  K/T=0.0001335 22$L/T=1.353E-5 22$M/T=2.020E-6 33                      
  69GES G  N/T=1.335E-7 21$IPC/T=5.62E-5 26                                      
  69GES G  KC=0.0001335 22$LC=1.353E-5 22$MC=2.020E-6 33                         
  69GES G  NC=1.335E-7 21$IPC=5.62E-5 26                                         
- 69GE  G 1539.5    3 1.4                                        21        2     
+ 69GE  G 1539.5    3 1.4                                                        
+ 69GE cG $Branching ratio=21 {I2}                                               
  69GE  L 1590.8    10 7/2+             2.1 PS    14                             
  69GE cL J$5/2, 7/2, and 9/2 from |g(|q) of 779|g; excitation function          
  69GE2cL excludes J=5/2 and 9/2                                                 
- 69GE  G 778.62    125.2       M1+E2     +0.48   6     5.49E-4 976        3 A   
+ 69GE  G 778.62    125.2       M1+E2     +0.48   6     5.49E-4 9            A   
+ 69GE cG $Branching ratio=76 {I3}                                               
  69GE cG MR$large solution ruled out by (HI,xn|g)                               
  69GEF G FLAG=F                                                                 
  69GES G  K/T=0.000491 8$L/T=5.02E-5 9$M/T=7.50E-6 13                           
  69GES G  N/T=4.93E-7 8                                                         
  69GES G  KC=0.000491 8$LC=5.03E-5 9$MC=7.51E-6 13                              
  69GES G  NC=4.93E-7 8                                                          
- 69GE  G 1192.7    3 7.0                                        24        2     
+ 69GE  G 1192.7    3 7.0                                                        
+ 69GE cG $Branching ratio=24 {I2}                                               
  69GEF G FLAG=F                                                                 
  69GE  L 1601.2    105/2+              0.52 PS   17                             
  69GE cL J$5/2, 7/2 from |g(|q) of 789|g; J=3/2, 5/2 from |g(|q)                
  69GE2cL of 1227|g                                                              
  69GE  G 391.0                                                                 ?
  69GE cG E$Given in decay scheme of 1978Pa15 but not in their Table             
- 69GE  G 789.03    11          M1+E2                   0.00057 655        2     
+ 69GE  G 789.03    11          M1+E2                   0.00057 6                
+ 69GE cG $Branching ratio=55 {I2}                                               
  69GE2 G FLAG=A                                                                 
  69GES G  K/T=0.00051 6$L/T=5.3E-5 6$M/T=7.9E-6 9                               
  69GES G  N/T=5.1E-7 6                                                          
  69GES G  KC=0.00051 6$LC=5.3E-5 6$MC=7.9E-6 9                                  
  69GES G  NC=5.1E-7 6                                                           
  69GE cG MR$+0.36 {I13} or +0.8 {I+4-2}                                         
- 69GE  G 1227.4    3           D(+Q)     +0.09   10             19        2     
- 69GE  G 1601.2    3 2.4       (E1(+M2)) -0.06   6              26        2     
+ 69GE  G 1227.4    3           D(+Q)     +0.09   10                             
+ 69GE cG $Branching ratio=19 {I2}                                               
+ 69GE  G 1601.2    3 2.4       (E1(+M2)) -0.06   6                              
+ 69GE cG $Branching ratio=26 {I2}                                               
  69GE  L 1611.1    105/2-                                                       
  69GE cL J$5/2 or 7/2 from |g(|q) and excitation functions of                   
  69GE2cL 1378|g and 1611|g                                                      
- 69GE  G 1237.0    6                                            9         2     
+ 69GE  G 1237.0    6                                                            
+ 69GE cG $Branching ratio=9 {I2}                                                
  69GE cG E$uncertainty given as 6 keV in 1978Pa15 is assumed by the             
  69GE2cG evaluator to be a misprint                                             
- 69GE  G 1378.4    3 5.9       (M1+E2)   +1.3    2     2.13E-4 361        3     
+ 69GE  G 1378.4    3 5.9       (M1+E2)   +1.3    2     2.13E-4 3                
+ 69GE cG $Branching ratio=61 {I3}                                               
  69GES G  K/T=0.0001518 22$L/T=1.543E-5 23$M/T=2.303E-6 34                      
  69GES G  N/T=1.517E-7 22$IPC/T=4.31E-5 11                                      
  69GES G  KC=0.0001519 22$LC=1.543E-5 23$MC=2.303E-6 34                         
  69GES G  NC=1.517E-7 22$IPC=4.31E-5 11                                         
  69GE cG M$J=5/2 is adopted                                                     
- 69GE  G 1611.3    4 4.2       (M1+E2)   +1.7    +3-8  2.50E-41030        3     
+ 69GE  G 1611.3    4 4.2       (M1+E2)   +1.7    +3-8  2.50E-410                
+ 69GE cG $Branching ratio=30 {I3}                                               
  69GES G  K/T=0.0001120 20$L/T=1.136E-5 21$M/T=1.695E-6 32                      
  69GES G  N/T=1.117E-7 20$IPC/T=0.000124 8                                      
  69GES G  KC=0.0001120 20$LC=1.136E-5 21$MC=1.695E-6 32                         
@@ -3665,32 +3725,47 @@
  69GE  L 1613.3    117/2-                                                       
  69GE cL J$7/2 compatible with |g(|q) and excitation functions of               
  69GE2cL 1381|g and 1614|g                                                      
- 69GE  G 1239.0    6                                            7         2     
+ 69GE  G 1239.0    6                                                            
+ 69GE cG $Branching ratio=7 {I2}                                                
  69GE cG E$uncertainty given as 6 keV in 1978Pa15 is assumed by the             
  69GE2cG evaluator to be a misprint                                             
- 69GE  G 1380.7    4 3.9       Q+O       -0.03   4              48        3     
- 69GE  G 1613.5    5 5.9       D+Q       -0.05   3              45        3     
+ 69GE  G 1380.7    4 3.9       Q+O       -0.03   4                              
+ 69GE cG $Branching ratio=48 {I3}                                               
+ 69GE  G 1613.5    5 5.9       D+Q       -0.05   3                              
+ 69GE cG $Branching ratio=45 {I3}                                               
  69GE  L 1666.1    10 1/2(-)                                                    
  69GE cL J$1/2 very likely from |g(|q) and excitation function of               
  69GE2cL 1433|g                                                                 
- 69GE  G 1433.45   155.2                                        100             
+ 69GE  G 1433.45   155.2                                                        
+ 69GE cG $Branching ratio=100                                                   
  69GE cG E$ this |g is reported in 1973Is02 as originating from a level         
  69GE2cG at 1433 keV.                                                           
  69GE  L 1725.8    111/2-,3/2-                                                  
- 69GE  G 1351.7    5 2.2                                        23        2     
- 69GE  G 1639.0    5 3.8                                        57        3     
- 69GE  G 1726.0    5                                            20        2     
+ 69GE  G 1351.7    5 2.2                                                        
+ 69GE cG $Branching ratio=23 {I2}                                               
+ 69GE  G 1639.0    5 3.8                                                        
+ 69GE cG $Branching ratio=57 {I3}                                               
+ 69GE  G 1726.0    5                                                            
+ 69GE cG $Branching ratio=20 {I2}                                               
  69GE  L 1763.6    111/2+                                                       
- 69GE  G 1389.5    5                                            52        4     
- 69GE  G 1677.0    7 1.5                                        48        4     
+ 69GE  G 1389.5    5                                                            
+ 69GE cG $Branching ratio=52 {I4}                                               
+ 69GE  G 1677.0    7 1.5                                                        
+ 69GE cG $Branching ratio=48 {I4}                                               
  69GE  L 1767.2    113/2-                                                       
- 69GE  G 1534.6    4 2.1                                        39        3     
- 69GE  G 1680.1    7 3.6                                        23        3     
- 69GE  G 1767.3    5 3.0                                        38        3     
+ 69GE  G 1534.6    4 2.1                                                        
+ 69GE cG $Branching ratio=39 {I3}                                               
+ 69GE  G 1680.1    7 3.6                                                        
+ 69GE cG $Branching ratio=23 {I3}                                               
+ 69GE  G 1767.3    5 3.0                                                        
+ 69GE cG $Branching ratio=38 {I3}                                               
  69GE  L 1891.3    113/2-                                                       
- 69GE  G 1658.2    5 1.2                                        42        3     
- 69GE  G 1804.5    5 2.1                                        46        3     
- 69GE  G 1891.8    5 2.1                                        12        3     
+ 69GE  G 1658.2    5 1.2                                                        
+ 69GE cG $Branching ratio=42 {I3}                                               
+ 69GE  G 1804.5    5 2.1                                                        
+ 69GE cG $Branching ratio=46 {I3}                                               
+ 69GE  G 1891.8    5 2.1                                                        
+ 69GE cG $Branching ratio=12 {I3}                                               
                                                                                 
  69GE    70GE(P,D)                     1975SHYV                  26NDS    202601
  69GE  H TYP=FUL$AUT=C.D. NESARAJA$CIT=NDS 207, 1 (2026)$CUT=1-Apr-2023$        
@@ -3899,8 +3974,7 @@
  69GE cG E(L)$From 1982Pa03                                                     
  69GE cG E(N)$From 1979Pa13                                                     
  69GE cG RI$From 1997Be65                                                       
- 69GE CG TI$LABEL=RI                                                            
- 69GE cG TI$From 1979Zo02                                                       
+ 69GE cG $I|g in comments from 1979Zo02                                         
  69GE cG M(F)$From |g(|q) and linear polarization (1979Zo02).                   
  69GE2cG Linear polarization values were not provided by the authors.           
  69GE cG M(H)$From |g(|q) (1979Pa13) and |D|p from level scheme.                
@@ -3939,7 +4013,8 @@
  69GE  L 374.0     103/2-                                                       
  69GE  G 287.19    3                                                        A   
  69GE  L 398.0     109/2+                                                       
- 69GE  G 397.96    3 100     1                                  100.0     20G   
+ 69GE  G 397.96    3 100     1                                              G   
+ 69GE cG $I|g=100.0 {I20}                                                       
  69GE  L 812.2     105/2+                                                       
  69GE  G 812.18    3                                                        A   
  69GE  L 862.1     107/2-                                                       
@@ -4004,7 +4079,8 @@
  69GE cL J$13/2(+) from |g(|q) and yield ratio (1982Pa03); 13/2 from            
  69GE2cL |g(|q) (1979Zo02); 13/2+ (1997Be65)                                    
  69GE  G 610.8     1 0.8     4                                                  
- 69GE  G 667.56    6 12.0    10M1+E2     +0.45   4     7.76E-41313.13     11XC  
+ 69GE  G 667.56    6 12.0    10M1+E2     +0.45   4     7.76E-413            XC  
+ 69GE cG $I|g=13.13 {I11}                                                       
  69GE cG MR$weighted average of +0.51 {I5} (1979Zo02), +0.45 {I10}              
  69GE2cG (1979Pa13), and +0.39 {I5} (1982Pa03)                                  
  69GE2 G A2=0.25 2 $ A4=0.06 2 (1979Pa13)                                       
@@ -4012,7 +4088,8 @@
  69GES G  N/T=6.97E-7 11                                                        
  69GES G  KC=0.000694 11$LC=7.12E-5 12$MC=1.064E-5 18                           
  69GES G  NC=6.98E-7 11                                                         
- 69GE  G 1620.23   7 4.6     5                                  4.6       6 G   
+ 69GE  G 1620.23   7 4.6     5                                              G   
+ 69GE cG $I|g=4.6 {I6}                                                          
  69GE cG E$Not reported by 1979Pa13.                                            
  69GE cG RI$angular distribution correction is for a pure E2 transition.        
  69GE  L 2248.2    1011/2-                                                      
@@ -4024,7 +4101,8 @@
  69GE cL T$from 1997Be65; other: 1.3 ps {I+6-3} (1982Pa03)                      
  69GE cL J$15/2+ (1997Be65)                                                     
  69GE  G 465.0     3 0.2     1                                                  
- 69GE  G 1076.27   175.4     3 M1+E2     +0.44   6     2.72E-4 45.0       13YC  
+ 69GE  G 1076.27   175.4     3 M1+E2     +0.44   6     2.72E-4 4            YC  
+ 69GE cG $I|g=5.0 {I13}                                                         
  69GE cG MR$weighted average of +0.35 {I15} (1979Pa13), and +0.46 {I6}          
  69GExcG (1982Pa03)                                                             
  69GE2 G A2=0.35 5 $ A4=0.00 6 (1982Pa03)                                       
@@ -4033,7 +4111,8 @@
  69GES G  KC=0.000243 4$LC=2.48E-5 4$MC=3.70E-6 5                               
  69GES G  NC=2.44E-7 4                                                          
  69GE cG MR$Other: -0.05 {I2} (1979Zo02)                                        
- 69GE  G 1132.59   8 3.9     2 E2                      2.67E-4 44.6       10 C  
+ 69GE  G 1132.59   8 3.9     2 E2                      2.67E-4 4             C  
+ 69GE cG $I|g=4.6 {I10}                                                         
  69GEF G FLAG=Y                                                                 
  69GES G  K/T=0.0002372 33$L/T=2.424E-5 34$M/T=3.62E-6 5                        
  69GES G  N/T=2.368E-7 33$IPC/T=2.007E-6 28                                     
@@ -4055,7 +4134,8 @@
  69GE2cL distance (1979Zo02)                                                    
  69GE  G 271.7     2 0.5     2                                                  
  69GE  G 737.0     3 0.3     1 [E2]                                             
- 69GE  G 1347.92   1235.3    17E2                      2.21E-4 343.5      34FC  
+ 69GE  G 1347.92   1235.3    17E2                      2.21E-4 3            FC  
+ 69GE cG $I|g=43.5 {I34}                                                        
  69GE cG MR$|d(O/Q)=0.00 {I2} (1982Pa03)                                        
  69GE2 G A2=0.467 34 $ A4=0.035 42 (1979Zo02)                                   
  69GES G  K/T=0.0001625 23$L/T=1.655E-5 23$M/T=2.469E-6 35                      
@@ -4074,7 +4154,8 @@
  69GE2cL distance (1979Zo02)                                                    
  69GE  G 241.7     3 0.9     2                                                  
  69GE  G 1057.9    2 0.9     2 [E1]                                             
- 69GE  G 1668.62   2410.6    5 (E1(+M2)) -0.01   4     4.50E-4 610.4      9 HC  
+ 69GE  G 1668.62   2410.6    5 (E1(+M2)) -0.01   4     4.50E-4 6            HC  
+ 69GE cG $I|g=10.4 {I9}                                                         
  69GE3 G FLAG=I                                                                 
  69GE cG MR$Other: |d(O/Q)=-0.13 {I2} (1979Zo02), -0.01 {I6}(1982Pa03)          
  69GE2 G A2=-0.21 3 $ A4=0.00 3 (1979Pa13)                                      
@@ -4089,7 +4170,8 @@
  69GExcL (1997Be65)                                                             
  69GE  G 402.2     3 1.3     6                                                  
  69GE  G 674.0     3 3.1     2                                                  
- 69GE  G 1139.16   8 8.5     4 (E2)                    2.64E-4 49.8       14JC  
+ 69GE  G 1139.16   8 8.5     4 (E2)                    2.64E-4 4            JC  
+ 69GE cG $I|g=9.8 {I14}                                                         
  69GE cG RI$not corrected for angular distribution (1979Zo02)                   
  69GE2 G A2=0.34 7 $ A4=-0.06 8 (1982Pa03)                                      
  69GES G  K/T=0.0002342 33$L/T=2.393E-5 34$M/T=3.57E-6 5                        
@@ -4120,7 +4202,8 @@
  69GE cL T$other: 2.4 ps {I5} (1997Be65)                                        
  69GE cL J$19/2 from |g(|q) (1979Pa13); |p=- from linear                        
  69GE2cL polarization (1979Zo02); 19/2- (1997Be65)                              
- 69GE  G 591.86    6 4.9     5 (E1(+M2)) -0.01   2     4.68E-4 76.4       4 HC  
+ 69GE  G 591.86    6 4.9     5 (E1(+M2)) -0.01   2     4.68E-4 7            HC  
+ 69GE cG $I|g=6.4 {I4}                                                          
  69GE3 G FLAG=IG                                                                
  69GE cG MR$Other: -0.05 {I2} (1979Zo02)                                        
  69GE2 G A2=-0.22 2 $ A4=0.03 3 (1979Pa13)                                      
@@ -4128,13 +4211,15 @@
  69GES G  N/T=4.14E-7 6                                                         
  69GES G  KC=0.000419 6$LC=4.27E-5 6$MC=6.36E-6 9                               
  69GES G  NC=4.14E-7 6                                                          
- 69GE  G 673.37    5 6.6     5 E2                      9.78E-4147.8       5 GC  
+ 69GE  G 673.37    5 6.6     5 E2                      9.78E-414            GC  
+ 69GE cG $I|g=7.8 {I5}                                                          
  69GEF G FLAG=X                                                                 
  69GES G  K/T=0.000872 12$L/T=9.06E-5 13$M/T=1.351E-5 19                        
  69GES G  N/T=8.71E-7 12                                                        
  69GES G  KC=0.000873 12$LC=9.07E-5 13$MC=1.352E-5 19                           
  69GES G  NC=8.72E-7 12                                                         
- 69GE  G 994.04    3 20.4    11E1+M2     -0.03   2     1.55E-4 220.2      7 FC  
+ 69GE  G 994.04    3 20.4    11E1+M2     -0.03   2     1.55E-4 2            FC  
+ 69GE cG $I|g=20.2 {I7}                                                         
  69GE3 G FLAG=IG                                                                
  69GE2 G A2=-0.270 9 $ A4=0.11 13 (1979Zo02)                                    
  69GES G  K/T=0.0001388 21$L/T=1.407E-5 21$M/T=2.098E-6 32                      
@@ -4162,7 +4247,8 @@
  69GExcL (1979Zo02)                                                             
  69GE cL J$21/2 from |g(|q) and yield; |p=- from RUL (1979Pa13)                 
  69GE  G 303.2     1                                                            
- 69GE  G 518.60    5 15.5    7 M1+E2     +0.08   1     1.29E-3 212.9      6 XC  
+ 69GE  G 518.60    5 15.5    7 M1+E2     +0.08   1     1.29E-3 2            XC  
+ 69GE cG $I|g=12.9 {I6}                                                         
  69GE3 G FLAG=IG                                                                
  69GEF G FL=3749.1                                                              
  69GE2 G A2=-0.10 1 $ A4=0.04 2 (1979Pa13)                                      
@@ -4188,7 +4274,8 @@
  69GE cL J$(23/2) from |g(|q) and yield (1979Pa13); 23/2- most likely           
  69GE2cL from systematics (1997Be65)                                            
  69GE  G 288.3     3 0.5     3                                                  
- 69GE  G 327.17    5 11.6    6 M1+E2     -0.11   4     0.00384 88.4       4 XC  
+ 69GE  G 327.17    5 11.6    6 M1+E2     -0.11   4     0.00384 8            XC  
+ 69GE cG $I|g=8.4 {I4}                                                          
  69GE3 G FLAG=IG                                                                
  69GE cG MR$Other: -0.02 {I3} (1979Zo02)                                        
  69GE2 G A2=-0.39 3 $ A4=0.13 5 (1979Pa13)                                      
@@ -4361,8 +4448,11 @@
  69GE  L 2106        (3/2)-                            1        0.11      4     
  69GE  L 2145        (9/2)                             4        0.29      7     
                                                                                 
- 69GE    70GE(3HE,A),69GA(3HE,T)       1967FO05,1988CH38         26NDS    202601
+ 69GE    70GE(3HE,A)                   1967FO05,1988CH38         26NDS    202601
+ 69GE  H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 69GE2 H COM=Adjusted DSID for correct dataset sorting during JSON conversion   
  69GE  H TYP=FUL$AUT=C.D. NESARAJA$CIT=NDS 207, 1 (2026)$CUT=1-Apr-2023$        
+ 69GE c  Also contains ({+3}He,t) data                                          
  69GE c  {+69}Ga({+3}He,t):                                                     
  69GE c  1988Ch38: {+3}He beam at E=29.8 MeV from the Princeton AVF cyclotron   
  69GE2c  bombarded a natural {+69}Ga target. Tritons were detected in singles at
