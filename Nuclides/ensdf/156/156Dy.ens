@@ -2574,6 +2574,8 @@
 156DY  G 2577.3    13  0.33   7                                                 
                                                                                 
 156DY    156DY(D,D')                   1968GR08                  12NDS    201210
+156DY  H TYP=FMT$DAT=26-Feb-2026$AUT=C. Morse$                                  
+156DY2 H COM=Small adjustments for JSON translation                             
 156DY  H TYP=FUL$AUT=C. W. REICH$CIT=NDS 113, 2537 (2012)$CUT=1-Mar-2012$       
 156DY D  DATA SET UPDATED (JUNE, 2002) BY CW REICH TO INCLUDE CROSS-SECTION     
 156DY2D   DATA, REVISED COMMENTS, AND ADDITIONAL JPI ASSIGNMENTS.               
@@ -2590,40 +2592,60 @@
 156DY cL J$Values as reported by 1968Gr08. Assignment of E2, E3, or multiple    
 156DY2cL excitation is based on the ratio of 90|' and 125|' cross sections.     
 156DY3cL These values are in agreement with the Adopted Values.                 
-156DY cL S$Label=(d|s/d|W)(|mb/sr)                                              
-156DY cL S$Values at |q=125|'.                                                  
+156DY cL $(d|s/d|W): Values at |q=125|'.                                        
 156DY CL BAND(A)$K{+|p}=0+ g.s. band.                                           
 156DY CL BAND(B)$First excited K{+|p}=0+ band.                                  
 156DY CL BAND(C)$K{+|p}=2+ |g-vibrational band.                                 
-156DY  L    0          0+                                         11500     A   
-156DY  L  138          2+                                          2030     A   
-156DY  L  403          4+                                           104     A   
-156DY  L  674          0+                                             7     B   
-156DY  L  768          6+                                             6     A   
-156DY  L  828          2+                                             5     B   
-156DY  L  890          2+                                            98     C   
+156DY  L    0          0+                                                   A   
+156DY cL $d|s/d|W(|mb/sr)=11500                                                 
+156DY  L  138          2+                                                   A   
+156DY cL $d|s/d|W(|mb/sr)=2030                                                  
+156DY  L  403          4+                                                   A   
+156DY cL $d|s/d|W(|mb/sr)=104                                                   
+156DY  L  674          0+                                                   B   
+156DY cL $d|s/d|W(|mb/sr)=7                                                     
+156DY  L  768          6+                                                   A   
+156DY cL $d|s/d|W(|mb/sr)=6                                                     
+156DY  L  828          2+                                                   B   
+156DY cL $d|s/d|W(|mb/sr)=5                                                     
+156DY  L  890          2+                                                   C   
+156DY cL $d|s/d|W(|mb/sr)=98                                                    
 156DY2 L BE2=0.225                                                              
-156DY  L 1087          4+                                             5     B   
-156DY  L 1165          4+                                             8     C   
-156DY  L 1367          3-                                           193         
+156DY  L 1087          4+                                                   B   
+156DY cL $d|s/d|W(|mb/sr)=5                                                     
+156DY  L 1165          4+                                                   C   
+156DY cL $d|s/d|W(|mb/sr)=8                                                     
+156DY  L 1367          3-                                                       
+156DY cL $d|s/d|W(|mb/sr)=193                                                   
 156DY2 L BE3=0.194                                                              
-156DY  L 1404         (3-)                                           12     Q   
-156DY  L 1523          5-,6+                                         13         
+156DY  L 1404         (3-)                                                  Q   
+156DY cL $d|s/d|W(|mb/sr)=12                                                    
+156DY  L 1523          5-,6+                                                    
+156DY cL $d|s/d|W(|mb/sr)=13                                                    
 156DY cL J$1968Gr08 report J{+|p}=(5-). If this peak corresponds to the 1526.1  
 156DY2cL level, then J{+|p}=5-. However, it may also contain a contribution from
 156DY3cL the 1525.2, 6+, level.                                                 
-156DY  L 1609         (3-)                                           14     Q   
-156DY  L 1794          4+                                            19     Q   
-156DY  L 1927         (3-)                                            3     Q   
-156DY  L 1948         (3-)                                            4     Q   
-156DY  L 2071                                                         3         
-156DY  L 2086          2+                                             9     Q   
-156DY  L 2135                                                         4         
-156DY  L 2179         (3-)                                           13     Q   
+156DY  L 1609         (3-)                                                  Q   
+156DY cL $d|s/d|W(|mb/sr)=14                                                    
+156DY  L 1794          4+                                                   Q   
+156DY cL $d|s/d|W(|mb/sr)=19                                                    
+156DY  L 1927         (3-)                                                  Q   
+156DY cL $d|s/d|W(|mb/sr)=3                                                     
+156DY  L 1948         (3-)                                                  Q   
+156DY cL $d|s/d|W(|mb/sr)=4                                                     
+156DY  L 2071                                                                   
+156DY cL $d|s/d|W(|mb/sr)=3                                                     
+156DY  L 2086          2+                                                   Q   
+156DY cL $d|s/d|W(|mb/sr)=9                                                     
+156DY  L 2135                                                                   
+156DY cL $d|s/d|W(|mb/sr)=4                                                     
+156DY  L 2179         (3-)                                                  Q   
+156DY cL $d|s/d|W(|mb/sr)=13                                                    
 156DY cL L$Angular distribution in (p,t) is well described by L=3. If this is   
 156DY2cL the same as the 2169 level in {+156}Ho |e decay (56~min), then         
 156DY3cL band-structure arguments indicate J{+|p}=3+.                           
-156DY  L 2187                                                        14         
+156DY  L 2187                                                                   
+156DY cL $d|s/d|W(|mb/sr)=14                                                    
                                                                                 
 156DY    COULOMB EXCITATION            1982RO07,1977RO27,1963BJ0412NDS    201210
 156DY  H TYP=FUL$AUT=C. W. REICH$CIT=NDS 113, 2537 (2012)$CUT=1-Mar-2012$       
