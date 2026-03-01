@@ -7756,6 +7756,8 @@
 156GD2c  following muon capture. No other information was given.                
                                                                                 
 156GD    156GD(N,N'G)                  1996KO41,1983BEZC         12NDS    201210
+156GD  H TYP=FMT$AUT=C. Morse$DAT=26-Feb-2026$                                  
+156GD2 H COM=Small adjustments for JSON translation                             
 156GD  H TYP=FUL$AUT=C. W. REICH$CIT=NDS 113, 2537 (2012)$CUT=1-Mar-2012$       
 156GD D  DATA SET EXPANDED BY CW REICH (FEBRUARY,2002) TO INCLUDE PARTIAL       
 156GD2D  LEVEL SCHEME AND FEEDING PROBABILITIES, ETC.                           
@@ -7782,9 +7784,8 @@
 156GD cL E$Nominal values from 1996Ko41, unless noted otherwise.                
 156GD cL E(Y)$Energies as given by 1983BeZC.                                    
 156GD cL J$From adopted values                                                  
-156GD cL S$Label=relative level population                                      
-156GD cL S$Experimental values for fast-reactor-neutron irradiation (1983BeZC), 
-156GD2cL as reported by 1996Ko41.                                               
+156GD cL $Relative level population: Experimental values for                    
+156GD2cL fast-reactor-neutron irradiation (1983BeZC), as reported by 1996Ko41.  
 156GD CL BAND(A)$g.s. band.                                                     
 156GD CL BAND(B)$First excited K{+|p}=0+ band.                                  
 156GD CL BAND(C)$K{+|p}=2+, |g-vibrational band.                                
@@ -7840,46 +7841,73 @@
 156GD  G  2663.3   6   1.7   5                                                  
 156GD  G  2824.1   6   1.5   4                                                  
 156GD  L     0          0+                                                  A   
-156GD  L    88          2+                                         150      A   
-156GD  L   288          4+                                          41      A   
-156GD  L   584          6+                                           6.9    A   
-156GD  L  1049          0+                                           4.3    B   
-156GD  L  1129          2+                                          10      B   
-156GD  L  1169          0+                                           2.8    D   
-156GD  L  1242          1-                                           7.6    E   
-156GD  L  1247          3+                                           6.9    C   
-156GD  L  1258          2+                                           6.2    D   
-156GD  L  1276          3-                                           7.8    E   
-156GD  L  1297          4+                                           3.0    B   
-156GD  L  1366          1-                                           5.3    F   
-156GD  L  1408          5-                                           2.6    E   
+156GD  L    88          2+                                                  A   
+156GD cL $relative level population=150                                         
+156GD  L   288          4+                                                  A   
+156GD cL $relative level population=41                                          
+156GD  L   584          6+                                                  A   
+156GD cL $relative level population=6.9                                         
+156GD  L  1049          0+                                                  B   
+156GD cL $relative level population=4.3                                         
+156GD  L  1129          2+                                                  B   
+156GD cL $relative level population=10                                          
+156GD  L  1169          0+                                                  D   
+156GD cL $relative level population=2.8                                         
+156GD  L  1242          1-                                                  E   
+156GD cL $relative level population=7.6                                         
+156GD  L  1247          3+                                                  C   
+156GD cL $relative level population=6.9                                         
+156GD  L  1258          2+                                                  D   
+156GD cL $relative level population=6.2                                         
+156GD  L  1276          3-                                                  E   
+156GD cL $relative level population=7.8                                         
+156GD  L  1297          4+                                                  B   
+156GD cL $relative level population=3.0                                         
+156GD  L  1366          1-                                                  F   
+156GD cL $relative level population=5.3                                         
+156GD  L  1408          5-                                                  E   
+156GD cL $relative level population=2.6                                         
 156GD  L  1416.0       10+                                                  A   
 156GD2 L FLAG=Y                                                                 
-156GD  L  1462          4+                                           2.4    D   
-156GD  L  1506          5+                                           2.7    C   
-156GD  L  1539          3-                                           3.6    F   
+156GD  L  1462          4+                                                  D   
+156GD cL $relative level population=2.4                                         
+156GD  L  1506          5+                                                  C   
+156GD cL $relative level population=2.7                                         
+156GD  L  1539          3-                                                  F   
+156GD cL $relative level population=3.6                                         
 156GD  L  1540          6+                                                  B   
-156GD  L  1622          5+                                           2.0    K   
+156GD  L  1622          5+                                                  K   
+156GD cL $relative level population=2.0                                         
 156GD  L  1637.9        7-                                                  E   
 156GD2 L FLAG=Y                                                                 
-156GD  L  1715          0+                                           0.4    G   
-156GD  L  1753          6+                                           0.5    K   
+156GD  L  1715          0+                                                  G   
+156GD cL $relative level population=0.4                                         
+156GD  L  1753          6+                                                  K   
+156GD cL $relative level population=0.5                                         
 156GD  L  1765.9        6+                                                  D   
 156GD2 L FLAG=Y                                                                 
-156GD  L  1771          2+                                           1.5    G   
+156GD  L  1771          2+                                                  G   
+156GD cL $relative level population=1.5                                         
 156GD  L  1848.2        8+                                                  B   
 156GD2 L FLAG=Y                                                                 
 156GD  L  1849.6        7+                                                  C   
 156GD2 L FLAG=Y                                                                 
-156GD  L  1851          0+                                           0.5    J   
-156GD  L  1851          3-                                           1.5    H   
-156GD  L  1861          4+                                           0.5    I   
+156GD  L  1851          0+                                                  J   
+156GD cL $relative level population=0.5                                         
+156GD  L  1851          3-                                                  H   
+156GD cL $relative level population=1.5                                         
+156GD  L  1861          4+                                                  I   
+156GD cL $relative level population=0.5                                         
 156GD  L  1909.3        7+                                                  K   
 156GD2 L FLAG=Y                                                                 
-156GD  L  1916          3+                                           1.9        
-156GD  L  1946          1-                                           1.0        
-156GD  L  1961          5+                                           0.6        
-156GD  L  1965          1+                                           0.6        
+156GD  L  1916          3+                                                      
+156GD cL $relative level population=1.9                                         
+156GD  L  1946          1-                                                      
+156GD cL $relative level population=1.0                                         
+156GD  L  1961          5+                                                      
+156GD cL $relative level population=0.6                                         
+156GD  L  1965          1+                                                      
+156GD cL $relative level population=0.6                                         
 156GD  L  2010.8       (8)+                                                 C   
 156GD2 L FLAG=Y                                                                 
 156GD cL J$1983BeZC report J{+|p}=8+.                                           
@@ -7908,6 +7936,8 @@
 156GD cL J$1983BeZC report J=(1,2).                                             
                                                                                 
 156GD    156GD(P,P'),(D,D')            1981GO13,1967BL05         12NDS    201210
+156GD  H TYP=FMT$AUT=C. Morse$DAT=26-Feb-2026$                                  
+156GD2 H COM=Small adjustments for JSON format                                  
 156GD  H TYP=FUL$AUT=C. W. REICH$CIT=NDS 113, 2537 (2012)$CUT=1-Mar-2012$       
 156GD D  DATA SET UPDATED (FEBRUARY, 2002) BY CW REICH TO INCLUDE CROSS         
 156GD2D  SECTIONS, REVISED JPI ASSIGNMENTS AND MODIFICATIONS TO VARIOUS         
@@ -7944,37 +7974,52 @@
 156GD cL J$From adopted values. Where these differ from those inferred from     
 156GD2cL these inelastic-scattering data (primarily from 1981Go13 and/or        
 156GD3cL 1967Bl05), this is pointed out.                                        
-156GD cL S$Label=d|s/d|W(|mb/sr)                                                
-156GD cL S$(d,d') cross sections at 125|' (1967Bl05).                           
+156GD cL $d|s/d|W: (d,d') cross sections at 125|' (1967Bl05).                   
 156GD CL BAND(A)$K{+|p}=0+ g.s. band.                                           
 156GD CL BAND(B)$First excited K{+|p}=0+ band.                                  
 156GD CL BAND(C)$K{+|p}=2+ |g-vibrational band.                                 
 156GD CL BAND(E)$K{+|p}=1- octupole-vibrational band.                           
-156GD  L    0         0+                                          9760      A   
-156GD  L   89         2+                                          2350      A   
-156GD  L  288         4+                                           180      A   
-156GD  L  585         6+                                            19      A   
-156GD  L 1048         0+                                             5      B   
-156GD  L 1130         2+                                             5      B   
-156GD  L 1154         2+                                            46      C   
-156GD  L 1242         1-                                             9      E   
-156GD  L 1276         3-                                           116      E   
+156GD  L    0         0+                                                    A   
+156GD cL $d|s/d|W(|mb/sr)=9760                                                  
+156GD  L   89         2+                                                    A   
+156GD cL $d|s/d|W(|mb/sr)=2350                                                  
+156GD  L  288         4+                                                    A   
+156GD cL $d|s/d|W(|mb/sr)=180                                                   
+156GD  L  585         6+                                                    A   
+156GD cL $d|s/d|W(|mb/sr)=19                                                    
+156GD  L 1048         0+                                                    B   
+156GD cL $d|s/d|W(|mb/sr)=5                                                     
+156GD  L 1130         2+                                                    B   
+156GD cL $d|s/d|W(|mb/sr)=5                                                     
+156GD  L 1154         2+                                                    C   
+156GD cL $d|s/d|W(|mb/sr)=46                                                    
+156GD  L 1242         1-                                                    E   
+156GD cL $d|s/d|W(|mb/sr)=9                                                     
+156GD  L 1276         3-                                                    E   
+156GD cL $d|s/d|W(|mb/sr)=116                                                   
 156GD  L 1298         4+                                                    B   
 156GD cL E,J$From 1981Go13. 1967Bl05 do not report a level at 1298~keV.         
 156GD2cL Instead, they propose this 4+ level to be at 1324~keV.                 
-156GD  L 1324                                                        2         ?
+156GD  L 1324                                                                  ?
+156GD cL $d|s/d|W(|mb/sr)=2                                                     
 156GD cL J$1967Bl05 assign this as the 4+ member of the first excited K{+|p}=0+ 
 156GD2cL band. Other studies put this 4+ state at 1298~keV and do not support   
 156GD3cL the existence of a level at this energy.                               
-156GD  L 1355         4+                                            13      C   
-156GD  L 1410         5-                                            13      E   
-156GD  L 1462         4+                                            10          
-156GD  L 1511         4+                                             2          
+156GD  L 1355         4+                                                    C   
+156GD cL $d|s/d|W(|mb/sr)=13                                                    
+156GD  L 1410         5-                                                    E   
+156GD cL $d|s/d|W(|mb/sr)=13                                                    
+156GD  L 1462         4+                                                        
+156GD cL $d|s/d|W(|mb/sr)=10                                                    
+156GD  L 1511         4+                                                        
+156GD cL $d|s/d|W(|mb/sr)=2                                                     
 156GD cL J$1967Bl05 report J{+|p}=(2+).                                         
 156GD  L 1770         2+                                                        
-156GD  L 1827         2+                                             5          
+156GD  L 1827         2+                                                        
+156GD cL $d|s/d|W(|mb/sr)=5                                                     
 156GD cL J$1967Bl05 report J{+|p}=(1-).                                         
-156GD  L 1852         3-                                            42          
+156GD  L 1852         3-                                                        
+156GD cL $d|s/d|W(|mb/sr)=42                                                    
 156GD  L 1952                                                                   
 156GD cL J$Peak may possibly be associated with either or both of the 1952.36,  
 156GD2cL 4-, and the 1952.39, 0-, levels. However, since both of these levels   
@@ -7986,7 +8031,8 @@
 156GD  L 2093      5  3-                                                        
 156GD cL J$Associated with the 2103.28, 3-, adopted level. 1981Go13 assign      
 156GD2cL J{+|p}=4+,(3-).                                                        
-156GD  L 2177      5  2+                                            12          
+156GD  L 2177      5  2+                                                        
+156GD cL $d|s/d|W(|mb/sr)=12                                                    
 156GD cL J$Peak associated with both the 2174.338, 2+, and the 2181.384, 2+,    
 156GD2cL adopted levels. 1981Go13 assign J{+|p}=4+, while 1967Bl05 assign (2+). 
 156GD  L 2257      5  4+                                                        
