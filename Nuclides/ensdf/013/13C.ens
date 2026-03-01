@@ -1,4 +1,6 @@
  13C     ADOPTED LEVELS, GAMMAS                                  24NDS    202410
+ 13C   H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 13C 2 H COM=Adjusted XREF d to match DSID of modified 12C(t,d) dataset         
  13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
  13C 2 H CIT=NDS 198, 1 (2024)$CUT=1-Aug-2024$                                  
  13C  dG $Transition strength is calculated by Java-RULER (version 08-Feb-2024) 
@@ -36,7 +38,7 @@
  13C   Xa12C(N,N'),(N,N'G):RES                                                  
  13C   Xb12C(P,PI+)                                                             
  13C   Xc12C(D,P),(D,PG)                                                        
- 13C   Xd12C(T,D),13C(T,T),(T,T')                                               
+ 13C   Xd12C(T,D)                                                               
  13C   Xe12C(3HE,2P)                                                            
  13C   Xf12C(A,3HE)                                                             
  13C   Xg12C(7LI,6LI),(8LI,7LI)                                                 
@@ -1331,17 +1333,19 @@
  13C  c  1975Na15: {+14}N({+10}B,{+11}C) E=100 MeV; measured |s(|q). {+13}C     
  13C 2c  levels deduced S-factors. See also (1976Na09: theory).                 
  13C  c  1979Mo14: {+10}B({+14}N,{+13}C){+11}C, S{-1}S{-2}=1.1 for {+11}C{-g.s.}
- 13C  CL S$LABEL=C{-2}{+2}S{-2}                                                 
- 13C  cL E,J,L,S$From DWBA analysis of spectroscopic factors in (1975Na15).     
- 13C   L 0           1/2-                              1,2      0.62            
+ 13C  cL E,J,L$(also C{+2}S) From DWBA analysis of spectroscopic factors in     
+ 13C 2cL (1975Na15).                                                            
+ 13C   L 0           1/2-                              1,2                      
  13C  cL E$also reported in (1966Co27).                                         
- 13C  cL S$deduced from C{-1}{+2}S{-1}C{-s}{+2}S{-2}=0.68 (1975Na15) and        
- 13C 2cL assuming C{-1}{+2}S{-1} given by (1967Co32).                           
+ 13C  cL $C{-2}{+2}S{-2}=0.62,                                                  
+ 13C 2cL deduced from C{-1}{+2}S{-1}C{-s}{+2}S{-2}=0.68 (1975Na15) and          
+ 13C 3cL assuming C{-1}{+2}S{-1} given by (1967Co32).                           
  13C   L 3090        1/2+                                                       
  13C  cL E$Reported in (1966Co27).                                              
- 13C   L 3680        3/2-                              0,1,2    0.22            
- 13C  cL S$deduced from C{-1}{+2}S{-1}C{-s}{+2}S{-2}=0.24 (1975Na15) and        
- 13C 2cL assuming C{-1}{+2}S{-1} given by (1967Co32).                           
+ 13C   L 3680        3/2-                              0,1,2                    
+ 13C  cL $C{-2}{+2}S{-2}=0.22,                                                  
+ 13C 2cL deduced from C{-1}{+2}S{-1}C{-s}{+2}S{-2}=0.24 (1975Na15) and          
+ 13C 3cL assuming C{-1}{+2}S{-1} given by (1967Co32).                           
  13C   L 7550        5/2-                                                       
  13C   L 11850       7/2+                                                       
                                                                                 
@@ -1517,6 +1521,57 @@
  13C 4cL On the other hand, (1994Fa10) suggests this is a 13/2-                 
  13C 5cL level with a (1d{-5/2}){+2}(1p{-3/2}){+-1} configuration.              
                                                                                 
+ 13C     12C(T,D)                      1966GL01,1988SI08         24NDS    202410
+ 13C   H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 13C 2 H COM=Adjusted DSID to facilitate dataset sorting during JSON conversion 
+ 13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
+ 13C 2 H CIT=NDS 198, 1 (2024)$CUT=1-Aug-2024$                                  
+ 13C  c  Also includes {+13}C(t,t),(t,t')                                       
+ 13C  c  1961Ba10: {+12}C(t,d{-0}) E=5.5 MeV; measured angular distribution.    
+ 13C  c  1966Gl01: {+12}C(t,d) E=8,12 MeV; measured |s(E{-d},|q); {+13}C        
+ 13C 2c  deduced levels, reduced width. Enriched {+13}C targets.                
+ 13C  c  1988Si08: {+12}C(t,d), {+13}C(t,t),(t,t') E=38 MeV; measured |s(|q);   
+ 13C 2c  deduced potential parameters. {+13}C levels deduced |b{-2}, |b{-4},    
+ 13C 3c  single particle |G of the resonances, spectroscopic factors. Optical   
+ 13C 4c  DWBA analyses.                                                         
+ 13C  c  1961Ba10: {+12}C(t,d{-0}); analyzed {+13}C production                  
+ 13C  c  2008Za05: {+12}C(t,d); calculated energy and angular distributions.    
+ 13C  c  2007Li55: {+13}C(t,t') E<40 MeV; analyzed elastic scattering |s and    
+ 13C 2c  angular distribution data to obtain a set of global optical model      
+ 13C 3c  potential parameters. Compared results to other calculations.          
+ 13C  c  2009Pa07: {+13}C(t,t) E=38 MeV; analyzed |s(|q) using global           
+ 13C 2c  optical model potential GDP08; deduced set of global optical           
+ 13C 3c  potential parameters.                                                  
+ 13C  c  2015Pa10: {+13}C(t,t) E=4-118.5 MeV; analyzed |s(|q) for 142 sets      
+ 13C 2c  of experimental data; deduced optical model parameters.                
+ 13C  CL S$LABEL=C{+2}S (Finite Range=0)                                        
+ 13C  cL E,J,S$From DWBA analysis of spectroscopic factors in                   
+ 13C 2cL (1988Si08: {+12}C(t,d)).                                               
+ 13C  cL E(A),J(A)$Also reported in (1966Gl01 and 1988Si08: {+13}C(t,t')).      
+ 13C  cL E(B),J(B)$Also reported in (1988Si08: {+13}C(t,t')).                   
+ 13C   L 0           1/2-                                       0.74            
+ 13C 3 L FLAG=A                                                                 
+ 13C  cL $|b{-2}=-0.428 {I40}, |b{-4}=-0.20 {I10} (1988Si08).                   
+ 13C  cL S$See also S=0.81 (1966Gl01).                                          
+ 13C   L 3088        1/2+                                       0.28            
+ 13C 3 L FLAG=A                                                                 
+ 13C  cL S$See also S=0.90 (1966Gl01).                                          
+ 13C   L 3684        3/2-                                       0.14            
+ 13C 3 L FLAG=A                                                                 
+ 13C  cL S$See also 0.28 (1966Gl01).                                            
+ 13C   L 3854        5/2+                                       0.61            
+ 13C 3 L FLAG=A                                                                 
+ 13C  cL S$See also S=0.77 (1966Gl01).                                          
+ 13C   L 6860        5/2+                                       0.03            
+ 13C 3 L FLAG=B                                                                 
+ 13C   L 7490        7/2+                                       0.03            
+ 13C   L 7550        5/2-                                       0.02            
+ 13C 3 L FLAG=B                                                                 
+ 13C   L 7690        3/2+                                       0.015          ?
+ 13C   L 8200        3/2+                                       0.014           
+ 13C   L 9500        9/2+                                       0.006           
+ 13C   L 10750       7/2-                                       0.09            
+                                                                                
  13C     12C(3HE,2P)                                             24NDS    202410
  13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
  13C 2 H CIT=NDS 198, 1 (2024)$CUT=1-Aug-2024$                                  
@@ -1636,13 +1691,13 @@
  13C  c  2002Ke11: {+12}C({+14}N,{+13}N) E=100 MeV; analyzed |s(|q). {+13}C     
  13C 2c  deduced neutron binding potential radius, possible core deformation.   
  13C 3c  Coupled channels approach.                                             
- 13C  cL E,J,L,S$From DWBA analysis in, for example,                            
+ 13C  cL E,J,L$(also C{+2}S) From DWBA analysis in, for example,                
  13C 2cL (1974De03,1975Na15) as noted.                                          
- 13C  CL S$LABEL=C{-2}{+2}S{-2}                                                 
- 13C   L 0           1/2-                              0,1      0.72            
+ 13C   L 0           1/2-                              0,1                      
  13C  cL E,J$See (1974De03,1975Na15).                                           
  13C  cL L$(1974De03,1975Na15).                                                 
- 13C  cL S$deduced from C{+2}{-1}S{-1}C{+2}{-2}S{-2}=0.50 (1975Na15) and        
+ 13C  cL $C{-2}{+2}S{-2}=0.72,                                                  
+ 13C 2cL deduced from C{+2}{-1}S{-1}C{+2}{-2}S{-2}=0.50 (1975Na15) and          
  13C 2cL assuming C{+2}{-1}S{-1} given by (1967Co32). See also the product      
  13C 3cL S-factor=0.51 (1974De03) and 0.53 (1973De35).                          
  13C   L 3090        1/2+                              1                        
@@ -1655,9 +1710,10 @@
  13C  cL E$See (1974De03,1975Na15,1997Zi05).                                    
  13C  cL J$See (1974De03,1975Na15).                                             
  13C  cL L$(1975Na15).                                                          
- 13C   L 6870        5/2+                                       0.57            
+ 13C   L 6870        5/2+                                                       
  13C  cL E,J$See (1975Na15).                                                    
- 13C  cL S$deduced from C{+2}{-1}S{-1}C{+2}{-2}S{-2}=0.39 (1975Na15) and        
+ 13C  cL $C{-2}{+2}S{-2}=0.57,                                                  
+ 13C 2cL deduced from C{+2}{-1}S{-1}C{+2}{-2}S{-2}=0.39 (1975Na15) and          
  13C 2cL assuming C{+2}{-1}S{-1} given by (1967Co32). See also the product      
  13C 3cL S-factor=0.37 (1974De03).                                              
  13C   L 7.3E3     3                                                            
@@ -5293,54 +5349,6 @@
  13C 2cL E{-x}=11970 keV also reported in (1971Du09).                           
  13C   L 12108     5                   81 KEV    8                              
  13C  cL $E(level),|G: from (1973Go03).                                         
-                                                                                
- 13C     12C(T,D),13C(T,T),(T,T')      1966GL01,1988SI08         24NDS    202410
- 13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
- 13C 2 H CIT=NDS 198, 1 (2024)$CUT=1-Aug-2024$                                  
- 13C  c  1961Ba10: {+12}C(t,d{-0}) E=5.5 MeV; measured angular distribution.    
- 13C  c  1966Gl01: {+12}C(t,d) E=8,12 MeV; measured |s(E{-d},|q); {+13}C        
- 13C 2c  deduced levels, reduced width. Enriched {+13}C targets.                
- 13C  c  1988Si08: {+12}C(t,d), {+13}C(t,t),(t,t') E=38 MeV; measured |s(|q);   
- 13C 2c  deduced potential parameters. {+13}C levels deduced |b{-2}, |b{-4},    
- 13C 3c  single particle |G of the resonances, spectroscopic factors. Optical   
- 13C 4c  DWBA analyses.                                                         
- 13C  c  1961Ba10: {+12}C(t,d{-0}); analyzed {+13}C production                  
- 13C  c  2008Za05: {+12}C(t,d); calculated energy and angular distributions.    
- 13C  c  2007Li55: {+13}C(t,t') E<40 MeV; analyzed elastic scattering |s and    
- 13C 2c  angular distribution data to obtain a set of global optical model      
- 13C 3c  potential parameters. Compared results to other calculations.          
- 13C  c  2009Pa07: {+13}C(t,t) E=38 MeV; analyzed |s(|q) using global           
- 13C 2c  optical model potential GDP08; deduced set of global optical           
- 13C 3c  potential parameters.                                                  
- 13C  c  2015Pa10: {+13}C(t,t) E=4-118.5 MeV; analyzed |s(|q) for 142 sets      
- 13C 2c  of experimental data; deduced optical model parameters.                
- 13C  CL S$LABEL=C{+2}S (Finite Range=0)                                        
- 13C  cL E,J,S$From DWBA analysis of spectroscopic factors in                   
- 13C 2cL (1988Si08: {+12}C(t,d)).                                               
- 13C  cL E(A),J(A)$Also reported in (1966Gl01 and 1988Si08: {+13}C(t,t')).      
- 13C  cL E(B),J(B)$Also reported in (1988Si08: {+13}C(t,t')).                   
- 13C   L 0           1/2-                                       0.74            
- 13C 3 L FLAG=A                                                                 
- 13C  cL $|b{-2}=-0.428 {I40}, |b{-4}=-0.20 {I10} (1988Si08).                   
- 13C  cL S$See also S=0.81 (1966Gl01).                                          
- 13C   L 3088        1/2+                                       0.28            
- 13C 3 L FLAG=A                                                                 
- 13C  cL S$See also S=0.90 (1966Gl01).                                          
- 13C   L 3684        3/2-                                       0.14            
- 13C 3 L FLAG=A                                                                 
- 13C  cL S$See also 0.28 (1966Gl01).                                            
- 13C   L 3854        5/2+                                       0.61            
- 13C 3 L FLAG=A                                                                 
- 13C  cL S$See also S=0.77 (1966Gl01).                                          
- 13C   L 6860        5/2+                                       0.03            
- 13C 3 L FLAG=B                                                                 
- 13C   L 7490        7/2+                                       0.03            
- 13C   L 7550        5/2-                                       0.02            
- 13C 3 L FLAG=B                                                                 
- 13C   L 7690        3/2+                                       0.015          ?
- 13C   L 8200        3/2+                                       0.014           
- 13C   L 9500        9/2+                                       0.006           
- 13C   L 10750       7/2-                                       0.09            
                                                                                 
  13C     12C(7LI,6LI),(8LI,7LI)                                  24NDS    202410
  13C   H TYP=FUL$AUT=J.H. Kelley, C.G. Sheu and J. E. Purcell$                  
