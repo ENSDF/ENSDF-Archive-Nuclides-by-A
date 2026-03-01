@@ -5595,6 +5595,8 @@
  45SC  G 2403                                                                   
                                                                                 
  45SC    45SC(P,P'),(D,D')                                       08NDS    200802
+ 45SC  H TYP=FMT$AUT=C. Morse$DAT=26-Feb-2026$                                  
+ 45SC2 H COM=Small changes for JSON translation                                 
  45SC  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45SC c  1968Ha31: E(d)=7.5 MeV. Measured |s(|q=22.5|'-157.5|', 7.5|'           
  45SC2c  steps); multi-angle spect. Absolute |s(|q) determined from the         
@@ -5619,28 +5621,25 @@
  45SC3cL J|p of 1662-keV, 1801-keV, and 2032-keV states to be 9/2-, 5/2+,       
  45SC4cL and 11/2+, respectively, to normalize theoretical cross sections       
  45SC CL S$LABEL=B*R                                                            
- 45SC cL L,S       From 1971Ma57, except as noted. |bR from 1968Pe10 and        
+ 45SC cL $L,|bR: From 1971Ma57, except as noted. |bR from 1968Pe10 and          
  45SC2cL 1971Ma57 are in very good agreement, except as noted                   
- 45SC cL E(A),L(B),S(D)$From 1968Pe10                                           
+ 45SC cL E(A),L(B)$From 1968Pe10 (including |bR)                                
  45SC cL E(E)      From 1968Ha31                                                
  45SC cL E(F)      From 1971Ma57                                                
- 45SC cL S(G)      |s(|q) was weak and flat (1968Pe10)                          
  45SC cL E(H)      Reported by 1971Ma57 only                                    
- 45SC cL L(I),S(J) L(d,d')=2 from similarity of shape to L=2 transfers in       
+ 45SC cL L(I)$L(d,d')=2 from similarity of shape to L=2 transfers in            
  45SC2cL even-even nuclei. |bR(1236)=0.25 and |bR(1660)=0.16                    
  45SC cL E(K)      From 1975Da16                                                
  45SC cL E(L)      From (p,p'|g) data of 1980Bu08                               
- 45SC tL L(M),S(N) {TV} Unresolved multiplet in 1971Ma57.                       
+ 45SC tL L(M)${TV} Unresolved multiplet in 1971Ma57.                            
  45SC2tL {U  Ex   }  {U L }  {U |bR }   |\   {U  Ex   }  {UL}  {U |bR }         
  45SC3tL 2128 {I30}   3   0.20   |\   3069 {I30}  3  0.19                       
  45SC4tL 2318 {I20}   2   0.27   |\   3184 {I30}  2  0.16                       
  45SC5tL 2607 {I30}  2+4  0.19   |\   4109 {I30}  3  0.31                       
  45SC cL E(O)      See discussion in the Adopted Levels                         
- 45SC cL S(P)      |s(|q) was flat (1968Pe10)                                   
- 45SC cL S(Q)      |s(|q) was forward peaked (1968Pe10)                         
  45SC cL E(R)      1970Br03 noted that there is a group of states between       
  45SC2cL 3724 keV and 3881 keV                                                  
- 45SC cL E(S),L(T),S(U)$E=3431 {I20}, L=3, |bR=0.57 and E=4245 {I20}, L=3,      
+ 45SC cL E(S),L(T)$E=3431 {I20}, L=3, |bR=0.57 and E=4245 {I20}, L=3,           
  45SC2cL |bR=0.76 (1968Pe10)                                                    
  45SC  L 0.0                                                                    
  45SC  L 14        20                                                           
@@ -5648,7 +5647,8 @@
  45SC  L 376       4  3/2-                             2        0.46            
  45SCF L FLAG=E                                                                 
  45SC  L 570       30 5/2+                             (2)                      
- 45SCF L FLAG=FG                                                                
+ 45SC cL $|bR: |s(|q) was weak and flat (1968Pe10)                              
+ 45SCF L FLAG=F                                                                 
  45SC  L 720       4                                   2        0.37            
  45SCF L FLAG=E                                                                 
  45SC  L 940       30                                  3        0.09           ?
@@ -5656,86 +5656,92 @@
  45SC  L 1066      4  3/2-                             2        0.25            
  45SCF L FLAG=E                                                                 
  45SC  L 1236      4  11/2-                            2        0.61            
- 45SCF L FLAG=EIJ                                                               
+ 45SCF L FLAG=EI                                                                
  45SC  L 1303      7  3/2+                                                      
  45SC  L 1407      4  7/2-                                                      
- 45SCF L FLAG=EG                                                                
+ 45SC cL $|bR: |s(|q) was weak and flat (1968Pe10)                              
+ 45SCF L FLAG=E                                                                 
  45SC  L 1425      6  7/2,9/2+                                                  
- 45SCF L FLAG=GK                                                                
+ 45SC cL $|bR: |s(|q) was weak and flat (1968Pe10)                              
+ 45SCF L FLAG=K                                                                 
  45SC  L 1551      8  1/2-                             (4)                      
  45SCF L FLAG=BK                                                                
  45SC  L 1660      4  7/2-,9/2-                        2        0.36            
- 45SCF L FLAG=EIJ                                                               
+ 45SCF L FLAG=EI                                                                
  45SC  L 1716      30                                  2+6,7,8  0.03           ?
  45SCF L FLAG=FH                                                                
  45SC  L 1805      7  5/2+                                                      
  45SC  L 2033      7 11/2+                             (3,4)                    
  45SC  L 2094.9    103/2-,5/2+                                                  
- 45SCF L FLAG=LMN                                                               
+ 45SCF L FLAG=LM                                                                
  45SC  L 2107      7 15/2                                                       
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 2152.1      (1/2-),1/2+                                                
- 45SCF L FLAG=LMNO                                                              
+ 45SCF L FLAG=LMO                                                               
  45SC  L 2227      7                                                            
  45SC  L 2299      7 7/2-,9/2,11/2                                              
- 45SCF L FLAG=MNO                                                               
+ 45SCF L FLAG=MO                                                                
  45SC  L 2340.8    6 7/2,9/2,11/2-                                              
- 45SCF L FLAG=LMN                                                               
+ 45SCF L FLAG=LM                                                                
  45SC  L 2350.4    103/2                                                        
  45SCF L FLAG=L                                                                 
  45SC  L 2385      7                                                            
  45SC  L 2506      30                                  (4,5)                    
- 45SCF L FLAG=FP                                                                
+ 45SC cL $|s(|q) was flat (1968Pe10)                                            
+ 45SCF L FLAG=F                                                                 
  45SC  L 2562      7                                                            
- 45SCF L FLAG=P                                                                 
+ 45SC cL $|s(|q) was flat (1968Pe10)                                            
  45SC  L 2596      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 2634      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 2700      7                                                            
- 45SCF L FLAG=Q                                                                 
+ 45SC cL $|s(|q) was forward peaked (1968Pe10)                                  
  45SC  L 2764      7                                   2        0.15            
  45SC  L 2790      7                                                            
  45SC  L 2943      7                                   3        0.35            
  45SC  L 2990      7                                                            
  45SC  L 3021      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 3059      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 3111      7                                   2        0.19            
- 45SCF L FLAG=BD                                                                
+ 45SCF L FLAG=B                                                                 
  45SC  L 3156      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 3206      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 3224      7                                                            
  45SC  L 3281      7                                   (1)      0.26            
- 45SCF L FLAG=BDQ                                                               
+ 45SC cL $|s(|q) was forward peaked (1968Pe10)                                  
+ 45SCF L FLAG=B                                                                 
  45SC  L 3329      7                                   3        0.41            
- 45SCF L FLAG=BDQ                                                               
+ 45SC cL $|s(|q) was forward peaked (1968Pe10)                                  
+ 45SCF L FLAG=B                                                                 
  45SC  L 3349      7                                   (1)      0.39            
- 45SCF L FLAG=BD                                                                
+ 45SCF L FLAG=B                                                                 
  45SC  L 3392      7                                                            
  45SC  L 3443      7                                   3        0.28            
- 45SCF L FLAG=STU                                                               
+ 45SCF L FLAG=ST                                                                
  45SC  L 3498      7                                                            
  45SC  L 3606      7                                   3        0.32            
  45SC  L 3715      20                                  (2)      0.23            
- 45SCF L FLAG=ABDR                                                              
+ 45SCF L FLAG=ABR                                                               
  45SC  L 3763      30                                  3        0.24           ?
  45SCF L FLAG=FHR                                                               
  45SC  L 3890      30                                  3        0.27            
- 45SCF L FLAG=FQR                                                               
+ 45SC cL $|s(|q) was forward peaked (1968Pe10)                                  
+ 45SCF L FLAG=FR                                                                
  45SC  L 3914      7                                                            
  45SC  L 3975      7                                   3        0.30            
  45SC  L 4031      7                                   3        0.54            
- 45SCF L FLAG=BD                                                                
+ 45SCF L FLAG=B                                                                 
  45SC  L 4072      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 4129      7                                                            
- 45SCF L FLAG=MN                                                                
+ 45SCF L FLAG=M                                                                 
  45SC  L 4299      30                                  2        0.22            
- 45SCF L FLAG=FSTU                                                              
+ 45SCF L FLAG=FST                                                               
  45SC  L 4427      30                                  2        0.23           ?
  45SCF L FLAG=FH                                                                
                                                                                 
