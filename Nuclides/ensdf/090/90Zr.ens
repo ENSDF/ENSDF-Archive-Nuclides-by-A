@@ -4133,6 +4133,8 @@
  90ZR  G 3660.1    5  100                                                       
                                                                                 
  90ZR    90ZR(N,N')                    1975GU20,1990WA13         20NDS    202005
+ 90ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 90ZR2 H COM=Small adjustments for JSON format                                  
  90ZR  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
  90ZR2 H CUT=1-Mar-2020$                                                        
  90ZR c  1975Gu20: E=1.8-4.0 MeV. Measured |s(E,|q), neutron time-of-flight,    
@@ -4144,7 +4146,7 @@
  90ZR c  For discussion of isotopic decomposition of matrix elements, see       
  90ZR2c  1988Wa27, 1990Wa13.                                                    
  90ZR cL E$From 1975Gu20.                                                       
- 90ZR cL L,S$From 1990Wa13.                                                     
+ 90ZR cL $L,|b{-L}R: From 1990Wa13.                                             
  90ZR CL S$LABEL=BL*R                                                           
  90ZR  L 0                                                                      
  90ZR  L 1749      15                                                           
@@ -4155,6 +4157,8 @@
  90ZR  L 3300      20                                                           
                                                                                 
  90ZR    90ZR(P,P')                    1983VA03,1981FU01         20NDS    202005
+ 90ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 90ZR2 H COM=Small adjustments for JSON translation                             
  90ZR  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
  90ZR2 H CUT=1-Mar-2020$                                                        
  90ZR c  1983Va03: E=25.05 MeV. Measured |s(|q,E(p')), magnetic spectrograph,   
@@ -4186,9 +4190,9 @@
  90ZR c  E=500 MeV (1987Ba22).                                                  
  90ZR c  E=800 MeV, FWHM=120 keV (1983Ba06).                                    
  90ZR c  E=16 MeV (1994PlZZ, 1994PlZY).                                         
- 90ZR cL E,L,S$From 1983Va03 for levels below 6250 keV and from 1981Fu01 for    
- 90ZR2cL levels above 6250 keV, except where noted. Energies of 1981Fu01 are    
- 90ZR3cL systematically high and have been lowered by 15 keV by the             
+ 90ZR cL $E,L,|b{-L}R: From 1983Va03 for levels below 6250 keV and from         
+ 90ZR2cL 1981Fu01 for levels above 6250 keV, except where noted. Energies of    
+ 90ZR3cL 1981Fu01 are systematically high and have been lowered by 15 keV by the
  90ZR4cL evaluators. 1981Fu01 report an uncertainty of 5 keV.                   
  90ZR cL L$Most of the parentheses on L values have been added by the           
  90ZR2cL evaluators.                                                            
@@ -4394,6 +4398,8 @@
  90ZR  L 6420      15 1+,1-,2+                                              B   
                                                                                 
  90ZR    90ZR(D,D')                    1973BA28                  20NDS    202005
+ 90ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 90ZR2 H COM=Small adjustments for JSON translation                             
  90ZR  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
  90ZR2 H CUT=1-Mar-2020$                                                        
  90ZR c  1973Ba28: E(d)=15 MeV. Measured |s(|q) with magnetic spectrograph,     
@@ -4403,8 +4409,8 @@
  90ZR c  Data are from 1973Ba28, except as noted. Others: 1982Cl03, 1975Ba41,   
  90ZR2c  1996Ka10.                                                              
  90ZR cL E$From 1973Ba28.                                                       
- 90ZR cL L,S$From comparison with DWBA calculations (1973Ba28), except where    
- 90ZR2cL noted. L=4 and 6 give poor fits to the data, and are                   
+ 90ZR cL $L,|b*R: From comparison with DWBA calculations (1973Ba28), except     
+ 90ZR2cL where noted. L=4 and 6 give poor fits to the data, and are             
  90ZR3cL considered tentative.                                                  
  90ZR CL S$LABEL=B*R                                                            
  90ZR  L 0                                                                      
@@ -4432,26 +4438,30 @@
  90ZR c  1994So26: E=20 MeV. Measured deformation parameters |b{-2}             
  90ZR2c  and |b{-3}.                                                            
  90ZR cL E$From 1968Fl06.                                                       
- 90ZR cL L,S$From comparison with DWBA calculations (1968Fl06).                 
- 90ZR CL S$LABEL=BL                                                             
- 90ZR cL S$From 1968Fl06                                                        
+ 90ZR cL L$(also |b{-L}) From comparison with DWBA calculations (1968Fl06).     
  90ZR  L 0                                                                      
  90ZR  L 1750      15                                                           
- 90ZR  L 2180      15                                   2        0.070          
- 90ZR cL S$other: |b{-2}=0.09 (1994So26)                                        
- 90ZR  L 2300      15                                   5        0.039          
- 90ZR  L 2750      15                                   3        0.12           
- 90ZR cL S$other: |b{-3}=0.16 (1994So26)                                        
- 90ZR  L 3090      15                                   4        0.027          
- 90ZR  L 3290      15                                   2        0.040          
- 90ZR cL S$other: |b{-2}=0.03 (1994So26)                                        
- 90ZR  L 3440      15                                   6        0.016          
+ 90ZR  L 2180      15                                   2                       
+ 90ZR cL $|b{-L}=0.070. Other: |b{-2}=0.09 (1994So26)                           
+ 90ZR  L 2300      15                                   5                       
+ 90ZR cL $|b{-L}=0.039                                                          
+ 90ZR  L 2750      15                                   3                       
+ 90ZR cL $|b{-L}=0.12. Other: |b{-3}=0.16 (1994So26)                            
+ 90ZR  L 3090      15                                   4                       
+ 90ZR cL $|b{-L}=0.027                                                          
+ 90ZR  L 3290      15                                   2                       
+ 90ZR cL $|b{-L}=0.040. Other: |b{-2}=0.03 (1994So26)                           
+ 90ZR  L 3440      15                                   6                       
+ 90ZR cL $|b{-L}=0.016                                                          
  90ZR  L 3580      15                                   (1)                     
- 90ZR  L 3820      15                                   2        0.047          
- 90ZR cL S$other: |b{-2}=0.03 (1994So26)                                        
- 90ZR  L 3990      15                                   5        0.027          
- 90ZR  L 4040      15                                   (2,5)    0.022          
- 90ZR  L 4220      15                                   (2)      0.037          
+ 90ZR  L 3820      15                                   2                       
+ 90ZR cL $|b{-L}=0.047. Other: |b{-2}=0.03 (1994So26)                           
+ 90ZR  L 3990      15                                   5                       
+ 90ZR cL $|b{-L}=0.027                                                          
+ 90ZR  L 4040      15                                   (2,5)                   
+ 90ZR cL $|b{-L}=0.022                                                          
+ 90ZR  L 4220      15                                   (2)                     
+ 90ZR cL $|b{-L}=0.037                                                          
  90ZR  L 4330      15                                   4                       
  90ZR  L 4370      15                                                           
  90ZR  L 4450      15                                   3                       
@@ -4481,13 +4491,15 @@
  90ZR  L 2750                                                                   
                                                                                 
  90ZR    90ZR(3HE,3HE')                1967GI05                  20NDS    202005
+ 90ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 90ZR2 H COM=Small adjustments for JSON translation                             
  90ZR  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
  90ZR2 H CUT=1-Mar-2020$                                                        
  90ZR c  1967Gi05: E({+3}He)=43.7 MeV. Measured |s(|q) with semi,               
  90ZR2c  |q=14|'-123|'. FWHM=200 keV.                                           
  90ZR c  Other: 1993Fa09, 1993Be07, 1981Ya02                                    
  90ZR cL E$From 1967Gi05.                                                       
- 90ZR cL L,S$From comparison with DWBA calculations (1967Gi05).                 
+ 90ZR cL $L,|b*R: From comparison with DWBA calculations (1967Gi05).            
  90ZR CL S$LABEL=B*R                                                            
  90ZR  L 0                                                                      
  90ZR  L 2180                                           2        0.52           
@@ -4498,6 +4510,8 @@
  90ZR  L 5630                                                                   
                                                                                 
  90ZR    90ZR(A,A')                    1986LA18                  20NDS    202005
+ 90ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 90ZR2 H COM=Small adjustments for JSON translation                             
  90ZR  H TYP=FUL$AUT=S. K. Basu, E.A. MCCUTCHAN$CIT=NDS 165, 1 (2020)$          
  90ZR2 H CUT=1-Mar-2020$                                                        
  90ZR c  1986La18: E|a=35.4 MeV. Magnetic spectrograph, FWHM=35-50 keV.         
@@ -4531,8 +4545,8 @@
  90ZR2c  1987Ry01, 1990Bu25.                                                    
  90ZR cL E$From 1986La18 with general statement that uncertainty is 10-15       
  90ZR2cL keV, except where noted.                                               
- 90ZR cL L,S$From comparison with DWBA calculations (1986La18), except where    
- 90ZR2cL noted.                                                                 
+ 90ZR cL $L,|b*R: From comparison with DWBA calculations (1986La18), except     
+ 90ZR2cL where noted.                                                           
  90ZR CL S$LABEL=B*R                                                            
  90ZR  L 0                                                                      
  90ZR  L 2194                                           2        0.42           
