@@ -2892,6 +2892,8 @@
  92ZR  G 2895.1    10 100    18                                                 
                                                                                 
  92ZR    92ZR(N,N')                    1990WA13,1988WA27,1975GU2012NDS    201210
+ 92ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 92ZR2 H COM=Small adjustments for JSON translation                             
  92ZR  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92ZR c  Other: 1974Mc13 (E(n)=1.5 MeV, g.s. and 934 level only).               
  92ZR c  1990Wa13,1988Wa27: E(n)=8,10,24 MeV, FWHM=135,188,410 keV,             
@@ -2906,7 +2908,7 @@
  92ZR2cL |s(calc) (optical-statistical model                                    
  92ZR3cL calculations with corrections for width fluctuation and correlation    
  92ZR4cL of resonances).                                                        
- 92ZR cL S         Deformation lengths, |b{-L}R, from DWBA analysis (1988Wa27); 
+ 92ZR cL $Deformation lengths, |b{-L}R, from DWBA analysis (1988Wa27);          
  92ZR2cL average of 8-MeV and 24-MeV data.                                      
  92ZR CL S$LABEL=BL*R                                                           
  92ZR cL E(A)      Level at approximately this energy excited in (p,p') was     
@@ -2980,14 +2982,13 @@
  92ZR4cL additional level at 2750 {I10}, reported                               
  92ZR3cL by 1966St15 and 1967Ma14, has been reassigned by 1968Di05 to {+90}Zr.  
  92ZR cL L         Deduced from DWBA analysis of |s(|q) (1966St15).             
- 92ZR cL S         |b{-L}-values from 1966St15.                                 
- 92ZR cL S(D),L(DF)$From 1968Di05.                                              
+ 92ZR cL $|b{-L} values from 1966St15.                                          
+ 92ZR cL L(D)$From 1968Di05.                                                    
  92ZR cL E(A)      Observed by 1968Di05 only.                                   
  92ZR cL E(C)      Observed by 1967Ma14 only.                                   
  92ZR cL E(E)      Reported by 1969Di05 only. Energy similar to that of known   
  92ZR2cL {+90}Zr state but, based on peak strength in the {+92}Zr spectrum,     
  92ZR3cL authors conclude that it cannot be ascribed to {+90}Zr alone.          
- 92ZR CL S$LABEL=BL                                                             
  92ZR cL E(G)      Possible doublet; 1968Di05 report peak broader than expected 
  92ZR2cL for single level (1968Di05).                                           
  92ZR cL L(H)      From 1983Ba06.                                               
@@ -3000,23 +3001,33 @@
  92ZR3cL Note, however, that observed |G for this L=0+1+4 resonance is less     
  92ZR4cL than that in (|g,n) for GDR alone. Other: 1982Ka27.                    
  92ZR  L 0.0                                                                    
- 92ZR  L 930       10                                  2        0.13            
- 92ZR  L 1370      14                                  0                    F   
- 92ZR  L 1490      10                                  4        0.068           
- 92ZR  L 1850      10                                  2        0.055       H   
- 92ZR  L 2050      10                                  2        0.043           
+ 92ZR  L 930       10                                  2                        
+ 92ZR cL $|b{-L}=0.13                                                           
+ 92ZR  L 1370      14                                  0                    D   
+ 92ZR  L 1490      10                                  4                        
+ 92ZR cL $|b{-L}=0.068                                                          
+ 92ZR  L 1850      10                                  2                    H   
+ 92ZR cL $|b{-L}=0.055                                                          
+ 92ZR  L 2050      10                                  2                        
+ 92ZR cL $|b{-L}=0.043                                                          
  92ZR  L 2180      22                                                       E  ?
- 92ZR  L 2330      10                                  3        0.18            
- 92ZR  L 2470      10                                  5        0.075       D   
+ 92ZR  L 2330      10                                  3                        
+ 92ZR cL $|b{-L}=0.18                                                           
+ 92ZR  L 2470      10                                  5                    D   
+ 92ZR cL $|b{-L}=0.075 (1968Di05)                                               
  92ZR  L 2651                                                               C  ?
  92ZR  L 2815                                                                   
- 92ZR  L 2850      10                                  (2)      0.054           
+ 92ZR  L 2850      10                                  (2)                      
+ 92ZR cL $|b{-L}=0.054                                                          
  92ZR  L 2950                                                               C   
- 92ZR  L 3040      10                                  2        0.039           
+ 92ZR  L 3040      10                                  2                        
+ 92ZR cL $|b{-L}=0.039                                                          
  92ZR  L 3180      32                                                           
- 92ZR  L 3220      10                                   4       0.06        D   
+ 92ZR  L 3220      10                                   4                   D   
+ 92ZR cL $|b{-L}=0.06 (1968Di05)                                                
  92ZR  L 3320      10                                                           
- 92ZR  L 3440      10                                   4       0.09        D   
+ 92ZR  L 3440      10                                   4                   D   
+ 92ZR cL $|b{-L}=0.09 (1968Di05)                                                
  92ZRF L FLAG=G                                                                 
  92ZR  L 3620      10                                                           
  92ZR  L 3870      10                                                           
@@ -3025,7 +3036,8 @@
  92ZR  L 4020      10                                                           
  92ZR  L 4150      10                                                           
  92ZR  L 4300      10                                                           
- 92ZR  L 4430      10                                  (2)      0.064       G   
+ 92ZR  L 4430      10                                  (2)                  G   
+ 92ZR cL $|b{-L}=0.064                                                          
  92ZR  L 4720      47                                                       A   
  92ZR  L 8.8E+3     2 1+                               0                    I   
  92ZR cL J         from L=0.                                                    
@@ -3089,25 +3101,29 @@
  92ZR2cL keV.                                                                   
  92ZR cL E(A)      Reported by 1965Jo11 only. Possible J|p=3- {+90}Zr           
  92ZR2cL contaminant, by analogy with (p,p'); see 1968Di05.                     
- 92ZR cL L         From DWBA and CC analyses by 1992Se02. See 1965Jo11 for      
+ 92ZR cL L$From DWBA and |a analyses by 1992Se02. See 1965Jo11 for              
  92ZR2cL additional tentative assignments.                                      
- 92ZR cL S         From 1 phonon CC analysis by 1992Se02; |b{-L}=0.098 from     
- 92ZR2cL 2-quadrupole phonon CC analysis for 1380, 1496 and 1847 levels.        
- 92ZR CL S$LABEL=BL                                                             
- 92ZR cL L(B),S(B)$From DWBA analysis by 1965Jo11.                              
+ 92ZR cL $|b{-L} from 1 phonon |a analysis by 1992Se02; |b{-L}=0.098 from       
+ 92ZR2cL 2-quadrupole phonon |a analysis for 1380, 1496 and 1847 levels.        
  92ZR  L 0.0                                                                    
- 92ZR  L 940       5                                   2        0.098           
+ 92ZR  L 940       5                                   2                        
+ 92ZR cL $|b{-L}=0.098                                                          
  92ZR  L 1380      7                                   0                        
- 92ZR  L 1490      7                                   4        0.067           
- 92ZR  L 1840      9                                   2        0.047           
+ 92ZR  L 1490      7                                   4                        
+ 92ZR cL $|b{-L}=0.067                                                          
+ 92ZR  L 1840      9                                   2                        
+ 92ZR cL $|b{-L}=0.047                                                          
  92ZR  L 2040      10                                                           
- 92ZR  L 2340      12                                  3        0.143           
+ 92ZR  L 2340      12                                  3                        
+ 92ZR cL $|b{-L}=0.143                                                          
  92ZR  L 2480      12                                                           
  92ZR  L 2750      14                                                       A  ?
  92ZR  L 2850      14                                                           
  92ZR  L 3040      15                                                           
  92ZR  L 3250      16                                                           
- 92ZR  L 3440      17                                  (3)      0.07        B   
+ 92ZR  L 3440      17                                  (3)                      
+ 92ZR cL L$From DWBA analysis by 1965Jo11.                                      
+ 92ZR cL $|b{-L}=0.07 (1965Jo11)                                                
  92ZR  L 3670      18                                                           
  92ZR  L 3900      20                                                           
  92ZR  L 4050      20                                                           
@@ -3126,16 +3142,17 @@
  92ZR cL E         From 1970Fl03. No uncertainties stated by authors.           
  92ZR cL E(A)      State at this energy excited in (p,p') was ascribed by       
  92ZR2cL 1968Di05 to {+90}Zr target impurity.                                   
- 92ZR cL S         |b{-L} values from 1970Fl03.                                 
- 92ZR CL S$LABEL=BL                                                             
+ 92ZR cL $|b{-L} values from 1970Fl03.                                          
  92ZR  L 0.0                                                                    
- 92ZR  L 930                                           2        0.11            
+ 92ZR  L 930                                           2                        
+ 92ZR cL $|b{-L}=0.11                                                           
  92ZR cL           Other |b{-L}: 0.10 (1994So26; independent analysis of data   
  92ZR2cL of 1970Fl03).                                                          
  92ZR  L 1490                                          4                        
  92ZR  L 1850                                          2                        
  92ZR  L 2050                                                                   
- 92ZR  L 2340                                          3        0.14            
+ 92ZR  L 2340                                          3                        
+ 92ZR cL $|b{-L}=0.14                                                           
  92ZR cL           Other |b{-L}: 0.19 (1994So26; independent analysis of data   
  92ZR2cL of 1970Fl03).                                                          
  92ZR  L 2750                                                               A  ?
@@ -3163,15 +3180,18 @@
  92ZR2cL Additional, probably complex, peaks appear in the spectrum of 1967Bi08.
  92ZR cL E(A),L(A)$From 1967Bi08 only. Had the 1380 level been excited, it could
  92ZR2cL not have been resolved from this state.                                
- 92ZR cL S         |b{-L} values; from 1967Bi08 for 1500 level, from 1968Ru01   
+ 92ZR cL $|b{-L} values from 1967Bi08 for 1500 level, from 1968Ru01             
  92ZR2cL otherwise.                                                             
- 92ZR CL S$LABEL=BL                                                             
  92ZR cL L         From 1968Ru01, except as noted.                              
  92ZR  L 0.0                                                                    
- 92ZR  L 930                                           2        0.10            
- 92ZR  L 1500                                          (4)      0.041       A   
- 92ZR  L 1850                                          2        0.07            
- 92ZR  L 2340                                          3        0.16            
+ 92ZR  L 930                                           2                        
+ 92ZR cL $|b{-L}=0.10                                                           
+ 92ZR  L 1500                                          (4)                  A   
+ 92ZR cL $|b{-L}=0.041                                                          
+ 92ZR  L 1850                                          2                        
+ 92ZR cL $|b{-L}=0.07                                                           
+ 92ZR  L 2340                                          3                        
+ 92ZR cL $|b{-L}=0.16                                                           
  92ZR  L 7.0E+03    4                                                           
  92ZR cL           E: from 1981Ya02. Low energy octupole giant resonance.       
  92ZR  L 15E+03    AP                                                           
@@ -3181,6 +3201,8 @@
  92ZR2cL 7 MeV.                                                                 
                                                                                 
  92ZR    92ZR(A,A')                    1986SI17                  12NDS    201210
+ 92ZR  H TYP=FMT$AUT=C. Morse$DAT=2-Mar-2026$                                   
+ 92ZR2 H COM=Small changes for JSON translation                                 
  92ZR  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 113, 2187 (2012)$CUT=15-Sep-2012$  
  92ZR c  Others: 1965Br09, 1966Bi05, 1969Bi03, 1974Ku22, 1980ToZS, 1982Co09,    
  92ZR2c  1983Ko36, 1987Ry01, 1988Si17, 1995Lu01.                                
@@ -3214,7 +3236,7 @@
  92ZR3cL deducing adopted energies.                                             
  92ZR cL L         Based on DWBA analysis of |s(|q); from 1986Si17 for E<5700   
  92ZR2cL and from 1980ToZS for E|>5700.                                         
- 92ZR cL S         |b{-L}R values from 1986Si17. Some deformation lengths are   
+ 92ZR cL $|b{-L}R values from 1986Si17. Some deformation lengths are            
  92ZR2cL given by 1974Ku22 also, and |b{-3} is given for several levels by      
  92ZR3cL 1980ToZS.                                                              
  92ZR CL S$LABEL=BL*R                                                           
@@ -3568,7 +3590,7 @@
  92ZR3cL does not include the uncertainty in S(n).                              
  92ZR cL L,J       From 2008Ta29                                                
  92ZR cL E(A)      This resonance is a doublet (2008Ta29).                      
- 92ZR cL S         Capture kernel K=g|G{-n}|G{-|g}/(|G{-n}+|G{-|g}) where       
+ 92ZR cL $Capture kernel K=g|G{-n}|G{-|g}/(|G{-n}+|G{-|g}) where                
  92ZR2cL statistical factor g=(2J+1)/12.                                        
  92ZR  L SN+.15943  2 1                                1                        
  92ZR cL $K=0.00092 {I3}                                                        
