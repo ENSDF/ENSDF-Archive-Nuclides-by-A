@@ -527,7 +527,7 @@ Nuclide,Z,A,Elem,Datasets,Records,Lines,Datasets,comments,levels,g,ec,b,a,part,O
 58Mn,25,58,Mn,7,375,676,7,54,141,139,,5,,,20100112,20100112,FUL,Caroline D.Nesaraja+,
 58Fe,26,58,Fe,27,1717,3161,27,230,903,434,3,17,,,20100112,20260227,FMT,C.Morse,Small changes for JSON translation
 58Co,27,58,Co,21,1995,3443,21,223,1086,573,,,,,20151031,20260220,FMT,C.Morse,Small changes for compatibility with JSON format
-58Ni,28,58,Ni,27,3291,5925,27,361,1461,1315,12,,,16,20100112,20260227,FMT,C.Morse,Small changes for JSON translation
+58Ni,28,58,Ni,27,3294,5931,27,361,1461,1315,12,,,16,20100112,20260710,FMT,C.Morse,Added Q-value
 58Cu,29,58,Cu,7,596,1366,7,101,281,176,3,,,,20100112,20260220,FMT,C.Morse,Small adjustments for compatibility with JSON format
 58Zn,30,58,Zn,3,80,165,3,30,16,20,,,,,20140731,20140731,FUL,Balraj Singh,
 59K,19,59,K,2,20,68,2,12,1,,,,,,20230915,20230915,FUL,Balraj Singh,
@@ -988,7 +988,7 @@ Nuclide,Z,A,Elem,Datasets,Records,Lines,Datasets,comments,levels,g,ec,b,a,part,O
 92Mo,42,92,Mo,25,1860,3703,25,252,735,754,3,,,1,20120915,20260302,FMT,C.Morse,Small changes for JSON translation
 92Tc,43,92,Tc,7,466,934,7,73,148,199,11,,,,20120915,20120915,FUL,Coral M.Baglin,
 92Ru,44,92,Ru,5,291,633,5,57,89,107,5,,,4,20120915,20120915,FUL,Coral M.Baglin,
-92Rh,45,92,Rh,4,212,462,4,38,69,84,,,,1,20120915,20120915,FUL,Coral M.Baglin,
+92Rh,45,92,Rh,4,213,462,4,39,69,84,,,,,20120915,20260708,FMT,C.Morse,Moved 2p energy to comment
 92Pd,46,92,Pd,2,43,82,2,19,8,6,,,,,20120915,20120915,FUL,Coral M.Baglin,
 92Ag,47,92,Ag,2,17,43,2,9,1,,,,,,20160731,20160731,FUL,Balraj Singh,
 93Se,34,93,Se,1,6,19,1,1,1,,,,,,20101215,20101215,FUL,Coral M.Baglin,
@@ -1548,7 +1548,7 @@ Nuclide,Z,A,Elem,Datasets,Records,Lines,Datasets,comments,levels,g,ec,b,a,part,O
 128Ag,47,128,Ag,1,7,18,1,2,1,,,,,,20150228,20150228,FUL,Zoltan Elekes+,
 128Cd,48,128,Cd,4,104,186,4,15,34,35,,,,,20150228,20150228,FUL,Zoltan Elekes+,
 128In,49,128,In,3,61,130,3,10,14,16,,4,,,20150228,20150228,FUL,Zoltan Elekes+,
-128Sn,50,128,Sn,10,472,840,10,44,132,200,,38,,,20150228,20150228,FUL,Zoltan Elekes+,
+128Sn,50,128,Sn,10,473,843,10,44,132,200,,38,,,20150228,20260709,FMT,C.Morse,Removed tentatively assigned negative sign from g-factor for compliance with JSON format
 128Sb,51,128,Sb,3,79,164,3,14,20,24,,2,,,20150228,20150228,FUL,Zoltan Elekes+,
 128Te,52,128,Te,16,1251,2332,16,90,446,612,2,22,,,20150228,20150228,FUL,Zoltan Elekes+,
 128I,53,128,I,9,2688,5088,9,75,1122,1448,,,,,20150228,20150228,FUL,Zoltan Elekes+,
@@ -1682,7 +1682,7 @@ Nuclide,Z,A,Elem,Datasets,Records,Lines,Datasets,comments,levels,g,ec,b,a,part,O
 136In,49,136,In,1,7,20,1,2,1,,,,,,20180401,20180401,FUL,E.A.Mccutchan,
 136Sn,50,136,Sn,3,41,87,3,12,10,7,,,,,20180401,20180401,FUL,E.A.Mccutchan,
 136Sb,51,136,Sb,3,51,158,3,18,12,9,,,,,20180401,20180401,FUL,E.A.Mccutchan,
-136Te,52,136,Te,6,217,408,6,36,62,71,,16,,,20180401,20180401,FUL,E.A.Mccutchan,
+136Te,52,136,Te,6,218,411,6,36,62,71,,16,,,20180401,20260709,FMT,C.Morse,Removed tentatively-assigned positive sign from g-factor for compliance with JSON format
 136I,53,136,I,5,230,474,5,47,60,84,,9,,,20180401,20180401,FUL,E.A.Mccutchan,
 136Xe,54,136,Xe,14,1265,2252,14,160,413,528,,48,,38,20180401,20250131,FMT,C.Morse,Moved NOT mult to comment
 136Cs,55,136,Cs,5,186,347,5,36,73,53,,,,,20180401,20180401,FUL,E.A.Mccutchan,
@@ -3126,7 +3126,7 @@ Nuclide,Z,A,Elem,Datasets,Records,Lines,Datasets,comments,levels,g,ec,b,a,part,O
 237Cf,98,237,Cf,1,6,22,1,1,1,,,,,,20060315,20060315,FUL,M.S.Basunia,
 238Th,90,238,Th,1,10,19,1,5,1,,,,,,20140601,20140601,FUL,E.Browne+,
 238Pa,91,238,Pa,2,21,32,2,9,2,1,,,,,20140601,20140601,FUL,E.Browne+,
-238U,92,238,U,10,2639,4586,10,260,738,1585,,4,4,,20140601,20140601,FUL,E.Browne+,
+238U,92,238,U,10,2635,4586,10,259,738,1585,,,4,,20140601,20260722,FMT,C.Morse,Moved unplaced betas to a comment for compatibility with JSON format.
 238Np,93,238,Np,7,1081,2494,7,133,427,466,,,22,,20140601,20140601,FUL,E.Browne+,
 238Pu,94,238,Pu,10,723,1436,10,115,194,317,24,9,16,,20140601,20260107,FMT,C.Morse,Fix DSID for XREF linking
 238Am,95,238,Am,1,12,37,1,6,2,,,,,,20140601,20140601,FUL,E.Browne+,
